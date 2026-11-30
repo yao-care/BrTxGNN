@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Etoricoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "benign prostatic hyperplasia (disease)", "kyphoscoliotic heart disease", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-11-24
-description: "Etoricoxib: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 29)"
+last_modified_at: 2026-11-30
+description: "Etoricoxib: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 33 (ativos: 30)"
 ---
 
 # Etoricoxib
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e apenas **1 publicação** vinculada
 | Nova Indicação Prevista | Transtorno de enxaqueca (migraine disorder) |
 | Pontuação de Previsão TxGNN | 0,9990 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 29 de 32) |
-| Número de Registros | 32 (ativos: 29) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 30 de 33) |
+| Número de Registros | 33 (ativos: 30) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -82,6 +82,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 100290206 | HETORI | ORGANON FARMACÊUTICA LTDA. | Ativo |
 | 100290226 | ETORICOXIBE | ORGANON FARMACÊUTICA LTDA. | Ativo |
 | 100431582 | ETORICOXIBE | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100431618 | HECOK | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 102351392 | ETORICOXIBE | EMS S/A | Ativo |
 | 102980581 | TEROCOXI | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 103700814 | ETORICOXIBE | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
@@ -107,9 +108,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 170420011 | ETORICOXIBE | MCG INDUSTRIA FARMACEUTICA E IMPORTAÇAO LTDA | Ativo |
 | 178170922 | ECOXE | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
 | 178170963 | ECIBE | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
-| 101710199 | ETORICOXIBE | MERCK SHARP & DOHME FARMACEUTICA LTDA. | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 33 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 528
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Pirfenidone: nova indicação prevista, Mastocitoma extracutâneo (extracutaneous mastocytoma) (nível de evidência L5). Indicação original: Outros produtos para o aparelho respiratório"
 monitor_inn: "pirfenidone"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
@@ -50,8 +50,8 @@ A pontuação é alta (0,9971), mas trata-se de uma previsão puramente computac
 | Nova Indicação Prevista | Mastocitoma extracutâneo (extracutaneous mastocytoma) |
 | Pontuação de Previsão TxGNN | 0,9971 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 5) |
-| Número de Registros | 5 (ativos: 4) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
+| Número de Registros | 6 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -102,6 +102,7 @@ Não há literatura relacionada à indicação principal (mastocitoma extracutâ
 | 100470649 | PIRFENIDONA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 110390235 | PIRFENIDONA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
 | 122140114 | EGURINEL | ADIUM S.A. | Ativo |
+| 155370148 | PIRFENIDONA | ACCORD FARMACÊUTICA LTDA | Ativo |
 | 155730075 | ESDONA | TEVA FARMACÊUTICA LTDA. | Ativo |
 | 101000663 | ESBRIET | PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. | Cancelado |
 

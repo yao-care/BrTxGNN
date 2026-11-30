@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "EZETIMIBE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Ezetimibe: nova indicação prevista, Deficiência da proteína de transferência de ésteres de colesterol (nível de evidência L5). Indicação original: Antilipêmicos"
 ---
 
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência da proteína de tr
 | Nova Indicação Prevista | Deficiência da proteína de transferência de ésteres de colesterol |
 | Pontuação de Previsão TxGNN | 0,9909 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 34 de 64) |
-| Número de Registros | 64 (ativos: 34) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 36 de 66) |
+| Número de Registros | 66 (ativos: 36) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -95,6 +95,7 @@ Principais registros:
 | 101460091 | SINVASCOR EZE | LABORATÓRIOS BALDACCI LTDA | Ativo |
 | 102351132 | EZETIMIBA | EMS S/A | Ativo |
 | 102351139 | EZETIMIBA + SINVASTATINA | EMS S/A | Ativo |
+| 102351492 | ROSUVASTATINA CÁLCICA + EZETIMIBA | EMS S/A | Ativo |
 | 104540195 | NUSTENDI | DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA | Ativo |
 | 105250108 | ROSUCOR EZE | TORRENT DO BRASIL LTDA | Ativo |
 | 105730018 | RUNNER EZE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
@@ -112,12 +113,11 @@ Principais registros:
 | 123520302 | EZETIMIBA + SINVASTATINA | RANBAXY FARMACÊUTICA LTDA | Ativo |
 | 135170028 | EZETIMIBA | ALTHAIA S.A. INDUSTRIA FARMACEUTICA | Ativo |
 | 135170030 | ZETERINA | ALTHAIA S.A. INDUSTRIA FARMACEUTICA | Ativo |
+| 135170104 | ROSUVASTATINA CÁLCICA + EZETIMIBA | ALTHAIA S.A. INDUSTRIA FARMACEUTICA | Ativo |
 | 155840553 | EZETIMIBA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 155840647 | EZETIMIBA + SINVASTATINA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
-| 156510106 | EZETIMIBA + SINVASTATINA | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
-| 167730407 | EZETIMIBA | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 64 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 66 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

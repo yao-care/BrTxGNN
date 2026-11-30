@@ -5,7 +5,7 @@ parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 470
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Nimesulide: known uses and market status in Brazil; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 | Novas indicações previstas | Nenhuma (nenhum candidato do modelo atingiu pontuação de 0,99 ou mais) |
 | Usos conhecidos registrados para este medicamento | 0 |
 | Nível de evidência | Não aplicável |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 61 de 142) |
-| Número de Registros | 142 (ativos: 61) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 62 de 143) |
+| Número de Registros | 143 (ativos: 62) |
 
 ## Usos conhecidos registrados para este medicamento
 
@@ -90,6 +90,7 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 | 103920073 | NIMELIT | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 103920174 | NIMESULIDA | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 103920175 | NIMESULIDA | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
+| 103920252 | NIMESULIDA | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 104300041 | ARFLEX RETARD | DIFFUCAP - CHEMOBRÁS QUÍMICA E FARMACÊUTICA LTDA | Ativo |
 | 104300052 | NIMESULIDA | DIFFUCAP - CHEMOBRÁS QUÍMICA E FARMACÊUTICA LTDA | Ativo |
 | 104400236 | DOLMERA | CELLERA FARMACEUTICA S.A. | Ativo |
@@ -105,9 +106,8 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 | 105830542 | NIMESULIDA | GERMED FARMACEUTICA LTDA | Ativo |
 | 105830983 | NIDUE | GERMED FARMACEUTICA LTDA | Ativo |
 | 105831009 | NIMESULIDA | GERMED FARMACEUTICA LTDA | Ativo |
-| 109740367 | NIMESULIDA BETACICLODEXTRINA | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 142 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

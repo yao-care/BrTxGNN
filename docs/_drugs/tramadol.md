@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 649
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 monitor_inn: "Tramadol"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
 description: "Tramadol: nova indicação prevista, Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nível de evidência L5). Indicação original: Não consta nos dados loca…"
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) |
 | Pontuação de Previsão TxGNN | 0.9999 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 111) |
-| Número de Registros | 111 (ativos: 53) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 54 de 112) |
+| Número de Registros | 112 (ativos: 54) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -106,6 +106,7 @@ Atualmente não há literatura relacionada para a indicação principal prevista
 | 103110141 | CLORIDRATO DE TRAMADOL | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Ativo |
 | 103700502 | CLORIDRATO DE TRAMADOL (PORT 344/98 - LISTA A2) | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700503 | CLORIDRATO DE TRAMADOL (PORT. 344/98, L-A2) | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
+| 103700820 | TRAMALIV RETARD | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103720296 | TROL PAR | SUPERA FARMA LABORATÓRIOS S.A | Ativo |
 | 103720297 | TROL | SUPERA FARMA LABORATÓRIOS S.A | Ativo |
 | 104540183 | DAISAN | DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA | Ativo |
@@ -122,9 +123,8 @@ Atualmente não há literatura relacionada para a indicação principal prevista
 | 105831025 | CLORIDRATO DE TRAMADOL + PARACETAMOL | GERMED FARMACEUTICA LTDA | Ativo |
 | 112363356 | ULTRACET | JANSSEN-CILAG FARMACÊUTICA LTDA | Ativo |
 | 113430156 | CLORIDRATO DE TRAMADOL (PORTARIA 344/98 - LISTA A2) | HIPOLABOR FARMACEUTICA LTDA | Ativo |
-| 113430174 | CLORIDRATO DE TRAMADOL (PORT. 344/98 - LISTA A2) | HIPOLABOR FARMACEUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 111 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 112 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

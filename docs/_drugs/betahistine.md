@@ -5,7 +5,7 @@ parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 124
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Betahistine: usos conhecidos e situação de mercado no Brasil; atualmente sem novo candidato a indicação"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ O modelo TxGNN não apresenta, para Betahistine, nenhum candidato com pontuaçã
 | Novas indicações previstas | Nenhuma (nenhum candidato do modelo atingiu pontuação de 0,99 ou mais) |
 | Usos conhecidos registrados para este medicamento | 2 |
 | Nível de evidência | Não se aplica |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 27 de 42) |
-| Número de Registros | 42 (ativos: 27) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 28 de 43) |
+| Número de Registros | 43 (ativos: 28) |
 
 ## Usos conhecidos registrados para este medicamento
 
@@ -79,6 +79,7 @@ O modelo TxGNN não apresenta, para Betahistine, nenhum candidato com pontuaçã
 | 100431088 | BETINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431129 | DICLORIDRATO DE BETAISTINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431596 | DICLORIDRATO DE BETAISTINA | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100431619 | BETINA XR | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 101180157 | LABIRIN | APSEN FARMACEUTICA S/A | Ativo |
 | 101180596 | LABIRIN | APSEN FARMACEUTICA S/A | Ativo |
 | 101180655 | DICLORIDRATO DE BETAISTINA | APSEN FARMACEUTICA S/A | Ativo |
@@ -105,9 +106,8 @@ O modelo TxGNN não apresenta, para Betahistine, nenhum candidato com pontuaçã
 | 156510105 | DICLORIDRATO DE BETAISTINA | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
 | 100431089 | DICLORIDRATO DE BETAISTINA | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100470547 | DICLORIDRATO DE BETAISTINA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
-| 100820146 | BETASERC | ABBOTT PRODUTOS PARA SAÚDE LTDA. | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 42 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 43 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

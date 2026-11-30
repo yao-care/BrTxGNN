@@ -322,9 +322,9 @@
       "date": "2026-11-19"
     },
     "empagliflozin": {
-      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 30)",
+      "tail": "No Brasil, registros na ANVISA: 32 (ativos: 32)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-25"
+      "date": "2026-11-30"
     },
     "etonogestrel": {
       "tail": "No Brasil, registros na ANVISA: 8 (ativos: 5)",
@@ -332,9 +332,9 @@
       "date": "2026-11-19"
     },
     "etoricoxib": {
-      "tail": "No Brasil, registros na ANVISA: 32 (ativos: 29)",
+      "tail": "No Brasil, registros na ANVISA: 33 (ativos: 30)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-11-30"
     },
     "fenticonazole": {
       "tail": "No Brasil, registros na ANVISA: 18 (ativos: 6)",
@@ -447,9 +447,9 @@
       "date": "2026-11-19"
     },
     "levetiracetam": {
-      "tail": "No Brasil, registros na ANVISA: 54 (ativos: 49)",
+      "tail": "No Brasil, registros na ANVISA: 55 (ativos: 50)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-11-30"
     },
     "levodopa": {
       "tail": "No Brasil, registros na ANVISA: 27 (ativos: 13)",
@@ -1973,6 +1973,27 @@
       "date": "2026-11-25",
       "from": "\"Valsartan: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 144 (ativos: 44)\"",
       "to": "\"Valsartan: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 148 (ativos: 48)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/empagliflozin.md",
+      "date": "2026-11-30",
+      "from": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 30)\"",
+      "to": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 32)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/etoricoxib.md",
+      "date": "2026-11-30",
+      "from": "\"Etoricoxib: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 29)\"",
+      "to": "\"Etoricoxib: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 33 (ativos: 30)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levetiracetam.md",
+      "date": "2026-11-30",
+      "from": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 54 (ativos: 49)\"",
+      "to": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 55 (ativos: 50)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

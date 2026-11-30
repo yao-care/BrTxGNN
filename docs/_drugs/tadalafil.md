@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 603
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 monitor_inn: "TADALAFIL"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 description: "Tadalafil: nova indicação prevista, Hipertricose universal congênita tipo Ambras (Ambras type hypertrichosis universalis congenita) (nível de evidência L5). Indicação original: Não consta nos dados l…"
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Hipertricose universal congêni
 | Nova Indicação Prevista | Hipertricose universal congênita tipo Ambras (Ambras type hypertrichosis universalis congenita) |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 26 de 49) |
-| Número de Registros | 49 (ativos: 26) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 27 de 50) |
+| Número de Registros | 50 (ativos: 27) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -131,12 +131,12 @@ Entre as demais previsões, a única publicação identificada refere-se à enxa
 | 183260202 | TADALAFILA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
 | 183260236 | TADALAFILA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
 | 186100021 | CIALIS | GRÜNENTHAL DO BRASIL FARMACÊUTICA LTDA. | Ativo |
+| 194270119 | TADALAFILA | MOMENTA FARMACÊUTICA LTDA. | Ativo |
 | 100470625 | TADALAFILA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 101810652 | TADALAFILA | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 101810653 | TADALAFILA | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
-| 101810654 | TADIFIL | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 50 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

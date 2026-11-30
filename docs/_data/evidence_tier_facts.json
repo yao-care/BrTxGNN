@@ -1136,10 +1136,21 @@
     "u": "/drugs/lidocaine/",
     "l": "L5",
     "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 182,
-    "lv": 54,
+    "lt": 183,
+    "lv": 55,
     "r": 2,
     "rs": "Removido: “Foram listados 20 registros válidos, todos de medicamentos de ingrediente único (lista…",
+    "x": 0
+   },
+   {
+    "t": "Tramadol",
+    "u": "/drugs/tramadol/",
+    "l": "L5",
+    "i": "Displasia acromesomélica tipo Hunter-Thompson",
+    "lt": 112,
+    "lv": 54,
+    "r": 3,
+    "rs": "Removido: “já que não há registros vigentes”",
     "x": 0
    },
    {
@@ -1151,17 +1162,6 @@
     "lv": 53,
     "r": 4,
     "rs": "Removido: “(medicamento comercializado, com 20 registros válidos)”",
-    "x": 0
-   },
-   {
-    "t": "Tramadol",
-    "u": "/drugs/tramadol/",
-    "l": "L5",
-    "i": "Displasia acromesomélica tipo Hunter-Thompson",
-    "lt": 111,
-    "lv": 53,
-    "r": 3,
-    "rs": "Removido: “já que não há registros vigentes”",
     "x": 0
    },
    {
@@ -1180,8 +1180,8 @@
     "u": "/drugs/levetiracetam/",
     "l": "L5",
     "i": "beta-ketothiolase deficiency",
-    "lt": 54,
-    "lv": 49,
+    "lt": 55,
+    "lv": 50,
     "r": 1,
     "rs": "“Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser…",
     "x": 0
@@ -1352,6 +1352,17 @@
     "x": 0
    },
    {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 66,
+    "lv": 36,
+    "r": 2,
+    "rs": "“Lista parcial (pelo menos 20 registros; abaixo, os 5 principais):” → “Principais registros:”",
+    "x": 0
+   },
+   {
     "t": "Fexofenadine",
     "u": "/drugs/fexofenadine/",
     "l": "L5",
@@ -1385,17 +1396,6 @@
     "x": 0
    },
    {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 64,
-    "lv": 34,
-    "r": 2,
-    "rs": "“Lista parcial (pelo menos 20 registros; abaixo, os 5 principais):” → “Principais registros:”",
-    "x": 0
-   },
-   {
     "t": "Captopril",
     "u": "/drugs/captopril/",
     "l": "L5",
@@ -1404,6 +1404,17 @@
     "lv": 32,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "x": 0
+   },
+   {
+    "t": "Empagliflozin",
+    "u": "/drugs/empagliflozin/",
+    "l": "L5",
+    "i": "Síndrome do membro rígido focal",
+    "lt": 32,
+    "lv": 32,
+    "r": 2,
+    "rs": "Removido: “Há 8 registros válidos no total; são listados os 5 principais.”",
     "x": 0
    },
    {
@@ -1462,17 +1473,6 @@
     "x": 0
    },
    {
-    "t": "Empagliflozin",
-    "u": "/drugs/empagliflozin/",
-    "l": "L5",
-    "i": "Síndrome do membro rígido focal",
-    "lt": 30,
-    "lv": 30,
-    "r": 2,
-    "rs": "Removido: “Há 8 registros válidos no total; são listados os 5 principais.”",
-    "x": 0
-   },
-   {
     "t": "Esomeprazole",
     "u": "/drugs/esomeprazole/",
     "l": "L5",
@@ -1481,6 +1481,17 @@
     "lv": 30,
     "r": 3,
     "rs": "“; a tabela mostra apenas os cinco primeiros.” → “.”",
+    "x": 0
+   },
+   {
+    "t": "Etoricoxib",
+    "u": "/drugs/etoricoxib/",
+    "l": "L5",
+    "i": "Transtorno de enxaqueca",
+    "lt": 33,
+    "lv": 30,
+    "r": 2,
+    "rs": "Removido: “Os dados de registro disponíveis são parciais. A lista detalhada de registros não está disponível…",
     "x": 0
    },
    {
@@ -1536,17 +1547,6 @@
     "lv": 29,
     "r": 2,
     "rs": "“Os registros abaixo correspondem aos cinco primeiros da lista, que pode estar incompleta (pelo menos 20…” →…",
-    "x": 0
-   },
-   {
-    "t": "Etoricoxib",
-    "u": "/drugs/etoricoxib/",
-    "l": "L5",
-    "i": "Transtorno de enxaqueca",
-    "lt": 32,
-    "lv": 29,
-    "r": 2,
-    "rs": "Removido: “Os dados de registro disponíveis são parciais. A lista detalhada de registros não está disponível…",
     "x": 0
    },
    {
@@ -1616,6 +1616,17 @@
     "x": 0
    },
    {
+    "t": "Tadalafil",
+    "u": "/drugs/tadalafil/",
+    "l": "L5",
+    "i": "Hipertricose universal congênita tipo Ambras",
+    "lt": 50,
+    "lv": 27,
+    "r": 2,
+    "rs": "Removido: “A tadalafila não tem registro comercializado no Brasil nos dados compilados, e h”",
+    "x": 0
+   },
+   {
     "t": "Clotrimazole",
     "u": "/drugs/clotrimazole/",
     "l": "L5",
@@ -1635,17 +1646,6 @@
     "lv": 26,
     "r": 5,
     "rs": "Removido: “(Exibidos os 5 primeiros de 9 registros cancelados.)”",
-    "x": 0
-   },
-   {
-    "t": "Tadalafil",
-    "u": "/drugs/tadalafil/",
-    "l": "L5",
-    "i": "Hipertricose universal congênita tipo Ambras",
-    "lt": 49,
-    "lv": 26,
-    "r": 2,
-    "rs": "Removido: “A tadalafila não tem registro comercializado no Brasil nos dados compilados, e h”",
     "x": 0
    },
    {
@@ -3398,6 +3398,17 @@
     "x": 0
    },
    {
+    "t": "Pirfenidone",
+    "u": "/drugs/pirfenidone/",
+    "l": "L5",
+    "i": "Mastocitoma extracutâneo",
+    "lt": 6,
+    "lv": 5,
+    "r": 3,
+    "rs": "Removido: “já que o medicamento está comercializado no Brasil, com 3 registros válidos de 3”",
+    "x": 0
+   },
+   {
     "t": "Prilocaine",
     "u": "/drugs/prilocaine/",
     "l": "L5",
@@ -3593,17 +3604,6 @@
     "lv": 4,
     "r": 3,
     "rs": "Removido: “> Para completar esta seção, é necessário re-executar a consulta TFDA/ANVISA com retorno dos…",
-    "x": 0
-   },
-   {
-    "t": "Pirfenidone",
-    "u": "/drugs/pirfenidone/",
-    "l": "L5",
-    "i": "Mastocitoma extracutâneo",
-    "lt": 5,
-    "lv": 4,
-    "r": 3,
-    "rs": "Removido: “já que o medicamento está comercializado no Brasil, com 3 registros válidos de 3”",
     "x": 0
    },
    {

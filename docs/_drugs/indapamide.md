@@ -7,7 +7,7 @@ title: INDAPAMIDE
 drugbank_id: DB00808
 permalink: /drugs/indapamide/
 search_exclude: true
-last_modified_at: 2026-11-03
+last_modified_at: 2026-11-30
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 34) |
-| Número de Registros | 34 (ativos: 15) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 34) |
+| Número de Registros | 34 (ativos: 14) |
 | DrugBank ID | [DB00808](https://go.drugbank.com/drugs/DB00808) |
 | Novas indicações previstas | Nenhuma |
 
