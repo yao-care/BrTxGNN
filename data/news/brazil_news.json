@@ -1,10 +1,46 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-11-29T20:03:17.367599+00:00",
-  "total_fetched": 98,
-  "unique_count": 95,
-  "health_related_count": 40,
+  "fetched_at": "2026-11-30T06:51:23.370066+00:00",
+  "total_fetched": 96,
+  "unique_count": 94,
+  "health_related_count": 38,
   "news": [
+    {
+      "id": "b1a62aaf5924",
+      "title": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo - G1",
+      "published": "2026-11-30T01:08:31+00:00",
+      "summary": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo&nbsp;&nbsp;G1Isso é Fantástico — quando a cólica menstrual sinaliza endometriose?&nbsp;&nbsp;G1Falta de capacitação compromete tratamento da endometriose&nbsp;&nbsp;Repórter DiárioQuantos talentos perdemos para a ciência quando ignoramos as doenças menstruais?&nbsp;&nbsp;Governo FederalSUS muda protocolo e passa a tratar suspeita de endometriose antes de exames&nbsp;&nbsp;Diário do Centro do Mundo",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0cfb24c992cd",
+      "title": "Psicóloga que recebeu “não” por ser mãe abre própria clínica em VG e realiza sonho de infância - VG Notícias",
+      "published": "2026-11-29T19:08:00+00:00",
+      "summary": "Psicóloga que recebeu “não” por ser mãe abre própria clínica em VG e realiza sonho de infância&nbsp;&nbsp;VG Notícias",
+      "sources": [
+        {
+          "name": "VG Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjBBNVQ1Wm4zaHdNbXB1Y09xa205TGJOSUJ3XzIyOGlZQ1JUNlVNVHBfRlJvRHhDQXFIcjdRSElHaGZDa0UwOXVxakxJUlNSaW9KeUZPRThrUnBxSGpoc01OcWJrc3FjVmotVkxHSzQ0ZmxOa18ycWhEZWJteHpfY2swck5nNHg0X0FHTFFSVlRSZW9nRnVzR0dHb3dwa0kwZTFiQ2NMS0ZnX1R5MnpXVnlQN0Fpem5MeDlpMEhqUFY4b25Cc0h1b3hUa0d3aEJxdnFjQll3Ymg5T0dnRWkw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "803805dba85b",
+      "title": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu' - G1",
+      "published": "2026-11-29T18:02:16+00:00",
+      "summary": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'&nbsp;&nbsp;G1Paraíba terá mais casos de câncer de próstata que de mama nos próximos anos, aponta INCA&nbsp;&nbsp;Jornal da ParaíbaParaíba registra 426 mortes por câncer de próstata em 2025, alta de 16% em relação ao ano anterior&nbsp;&nbsp;WSCOMPancada durante luta de judô leva médico a descobrir câncer de próstata, na Paraíba&nbsp;&nbsp;Vitrine do CaririPrin",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5"
+        }
+      ]
+    },
     {
       "id": "97a4bd43aa5b",
       "title": "Pesquisador viraliza ao usar Juliet e camisa de futebol em convite de defesa de doutorado em física - O Tempo",
@@ -18,26 +54,14 @@
       ]
     },
     {
-      "id": "56dbfa98bb94",
-      "title": "Doença renal: 11 sinais de que seus rins podem não estar bem - UOL",
-      "published": "2026-11-29T15:00:00+00:00",
-      "summary": "Doença renal: 11 sinais de que seus rins podem não estar bem&nbsp;&nbsp;UOLOs 3 principais fatores que causam insuficiência renal silenciosa&nbsp;&nbsp;Vietnam.vnDoença renal crónica: detetar antes dos sintomas&nbsp;&nbsp;Observador",
+      "id": "19ba267bbef5",
+      "title": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo - Folha de S.Paulo",
+      "published": "2026-11-29T13:56:00+00:00",
+      "summary": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo&nbsp;&nbsp;Folha de S.PauloVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdEpPRlZKa2sxVHVzNnRHWVZMQ3JRNWdhcEd3cV9yTTY1MWpPZzVONnZqZUlHUkZqVUFuWHBmZTFCRGtFeGZtR3JRZWhRcTVzYWFGbTROdEFsR01QeW1tUm9yc092TkFMSDZ3bFF4RmxtNzdiR2lLejNsSWVOUjUxUDFyQ080WnNIeXpqc0lERklzcUhYOTdMVEZvT1RpVnZsNDdMTXhYMlNMNURYUU9lVjQ5MlFvUk80OU1qWjJKQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "014068f6bb55",
-      "title": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer - UOL",
-      "published": "2026-11-29T13:30:00+00:00",
-      "summary": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5"
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWVJb0xWQXZkT0dBZ0FpZG5sdWdkbURteXdCbnV4cW4tOWpEcVJRbDhGazBPMGZVQktqeWJsU2p6cVJaSm41QTFScU5VR2I0TVhzbk1LTDlnX2pJdHJMTFc3emgyV09PSkktSU1ydkFSUVZ0SndleGdRUTM0WDlKV2s3OEdCZUVyVHlSMUNpTnpCYVRJQktZdXo5QmZxR3pUQ1VRdDNSY19IU3AxTzBnX3RGdGF4RUEwMHhBR1BPOHUyWUhMLUJLMC1vbw?oc=5"
         }
       ]
     },
@@ -57,7 +81,7 @@
       "id": "36f49ac77f09",
       "title": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos - GZH",
       "published": "2026-11-29T09:03:27+00:00",
-      "summary": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos&nbsp;&nbsp;GZHCheck-up cardíaco antes dos 40 anos: quais exames ajudam a identificar riscos?&nbsp;&nbsp;Folha BVSanta Casa de Porto Alegre inaugura Centro Cardiovascular&nbsp;&nbsp;Medicina S/A",
+      "summary": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos&nbsp;&nbsp;GZHCuidados e exames necessários para uma vida saudável após os 40 ANOS&nbsp;&nbsp;Portal A12Santa Casa de Porto Alegre inaugura Centro Cardiovascular&nbsp;&nbsp;Medicina S/ACheck-up cardíaco antes dos 40 anos: quais exames ajudam a identificar riscos?&nbsp;&nbsp;Folha BV",
       "sources": [
         {
           "name": "GZH",
@@ -66,14 +90,26 @@
       ]
     },
     {
-      "id": "b055b16610dc",
-      "title": "Pesquisadora de Rio Claro levanta discussão sobre futuro das montanhas - Jornal Cidade",
-      "published": "2026-11-29T09:00:00+00:00",
-      "summary": "Pesquisadora de Rio Claro levanta discussão sobre futuro das montanhas&nbsp;&nbsp;Jornal Cidade",
+      "id": "39c3f710d89f",
+      "title": "Dr. Kalil: Dormir pouco aumenta risco para o coração, alerta especialista - CNN Brasil",
+      "published": "2026-11-29T09:00:12+00:00",
+      "summary": "Dr. Kalil: Dormir pouco aumenta risco para o coração, alerta especialista&nbsp;&nbsp;CNN BrasilConsumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil&nbsp;&nbsp;CNN BrasilVocê sabia que roncar NÃO é normal? Entenda a importância do sono reparador&nbsp;&nbsp;Portal A12O hábito simples que pode melhorar seu sono e reduzir o risco de doenças&nbsp;&nbsp;GloboSono insuficiente pode aumentar fatores de risco para AVC em jovens&nbsp;&nbsp;Metrópoles",
       "sources": [
         {
-          "name": "Jornal Cidade",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXdlcWM2RGtLQmlPeVV3ck51ajVCdjg5ejdEZFpNMHRhaW80blhORHpOR1RDMnRRSGxzS2FtOU44bUdWVlhZZnJwWEJHb1pMWnlNU2FaSlBLbldVU1ZkYXRmWVd0aGhuWWRyaW0wVUJ5S3E2MlBPRFQtYW00NjI5U3RrNk9pS1pmeHFRZFg2VkxuTmRVVXNqYndtY3h1eDRiT281bmFobHcwb2dQa3VnbTlHMEc1aGPSAbwBQVVfeXFMUFJzRHpvZVpTNEY1NjFxbWlaaVVNZ1ZHdzFqTXNxTkNrNzZyNWJtZl9Odndld082RXlHYjJHSEdySDk0eHZFS3NJSDVvNzU5Y25rXzFLWHZUVlVKUGJzdVJ4WjQ2dUczWWozUmszOTB3ZjMzUGdoZHN5bGQ5ZlZoNk8zZ2hkVU8wZ3VkVUM3bU1menY0Sm1QbTlDUFVidVRwYTZlcnhkYzZzZk1Nb3YwT3FlMjFoQUR4Q19GVms?oc=5"
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1JYZlJ1YWlzbkduM1JLVzlaR3F0dHdtcldUUVdhUDNpZURUTkc5TXRxWldteWRJb0hyckhxenFhV1RxbGd5RWlkby1QYjFNbUhZSGpRVlVuWDhGVVBiTFV6R2JaMHp5X2ZIRVNUMjlvM3M1MV9NSHhlTGF5TndieXhoZkpMM1ZPdE1XdEQwbDhyRTRJbTctVjVFUDk2UFpYNXI1OVFrVG1TQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "014068f6bb55",
+      "title": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer - UOL",
+      "published": "2026-11-29T08:30:00+00:00",
+      "summary": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer&nbsp;&nbsp;UOL",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5"
         }
       ]
     },
@@ -93,47 +129,11 @@
       "id": "ceab86ce581d",
       "title": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño - G1",
       "published": "2026-11-29T00:04:36+00:00",
-      "summary": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño&nbsp;&nbsp;G1Minas faz dia de mutirão contra a dengue&nbsp;&nbsp;G1Estados fazem Dia D contra dengue, zika e chikungunya&nbsp;&nbsp;Agência BrasilPadilha lança painel de monitoramento e campanha nacional contra a dengue durante Dia D — Ministério da Saúde&nbsp;&nbsp;Governo FederalDia D mostra que 10 minutos por semana podem ajudar a frear avanço da dengue&nbsp;&nbsp;Campo Grande News",
+      "summary": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño&nbsp;&nbsp;G1Minas faz dia de mutirão contra a dengue&nbsp;&nbsp;G1Brasil tem Dia D de combate à dengue | Repórter Brasil | TV Brasil | Notícias&nbsp;&nbsp;TV Brasil |Padilha lança painel de monitoramento e campanha nacional contra a dengue durante Dia D — Ministério da Saúde&nbsp;&nbsp;Governo FederalSecretaria da Saúde participa do Dia D de Mobilização Nacional contra a Dengue&nbsp;&nbsp;",
       "sources": [
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHJtY1RXdEtSeDFYNmRqRTRWc080TlIzZ0dVM3BWcTJfVWZNT2xLTkhrdW96UjRaUElHZGc2M3cyX09EcFA0eWlkUC00bjQ3cVctejBpd0p2SmtLSTY1ZVRXaklYRHo4Tk9YWWlBNUttczluRF95NGhUQi04QkxMTzR1SUNvYVZsVW9yY0tFVkFzM0FGSWZmUVpjTVdULVNFY2dvNjVLZ3RGeUVMQ3NuN2VtMDdndWhGQ0t0QWxTNlVlc1l4Tmh1MU1XTmY4NmdqUHBTVUhXTlNQMmV1UjU4SFVfdVV0amE1cXJRMGdRZm81Q2dabnp6Q0tUVdIBigJBVV95cUxPVk5paTVYajVnQXpFb0NhZnU4REY4UnZJS0hVODE4emU3QmkzSWxmOWRiZ2ZjWUNHMnM5ajJRMU4wYmtmUFNWUWZjekE2Zl9tQW9aTS14dy1EaGRuZHdDNTMxMnJ6MVVKNFpaeEtmcE9mQ29lWEp0WWRBX253V2xoRUZ2NGpZdkd1bmtrWGY1N0tXd2w4SDY4MUMyWHZsdHdDTHQ3bC1VUDh5QjA5RHVVbmlqZk9XUjdiUG9ON3FqOGxqVVdCVWMxTnFpS1FFVFhmVG0wakRfVDhjaUpmNFpZMUF5VEdDYUhET3gwWW50SDdXOXdNOVY3N3Z4OGNqczJLQlZQZDZnOWVfQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c9c2bbfb0ca7",
-      "title": "Cadela caramelo passa 11 anos esperando por adoção em abrigo até que problema de saúde muda o rumo de sua história - Amo Meu Pet",
-      "published": "2026-11-29T00:04:00+00:00",
-      "summary": "Cadela caramelo passa 11 anos esperando por adoção em abrigo até que problema de saúde muda o rumo de sua história&nbsp;&nbsp;Amo Meu Pet",
-      "sources": [
-        {
-          "name": "Amo Meu Pet",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOemZRbGtJalBRVm1lV1pFSkVqRUQ2QTJLbmtlcXdWa0hvVUpHMHBsWmpFNVpTcUh3MlVITHdldTE3a3pPQ21RZjVJOEN0MTItWTlfaldqNXpqZ1dtUEQwQmNsRjNEYUdGSWpnQmF3eHZHWXVYN1BJQlFsOThlQWdPUnFLd1JHSnZRMG5DLVFKWkZ4Y2Nkb2NRby1YZ2UxMTRQeE8tTHlQYng5WkRGdDBvY0tzSU8tVHFGZUp6SWtzZ3AteUMwM1BZX0FUeE1udkZYVVdYcFE4clZOWlNsd29CZVNJRi1nUdIB6wFBVV95cUxPMWxqTXRMVl9qcFRseGJrX29BQWlVNXlmSTNnTjBCalZPb0NoWl9aMXJsa3EyR0x2VU5Rc3hTQ2hBdWFqdVNqYU56bzVuNXBnXzg0bkFQZWdqWDJiVUtzZjNjTTgxcmpJVk9URkdfRHdHMkNJLUhzNkNvT3U5VWctR1RGYVlyOXVsdHFuMjdtUDQ4bm8tY0NzWVBUN0hoR3ZRenltMG1BSVRTX0ZzZjAyU29URjRpLTBfSzgyVG9UaUdudzdlQWtYZ0RfYy03ODhIVzNRRXlIX3IyNmVrR3cxdHlwMU1TRlFnanNz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9c869ee0b137",
-      "title": "Consumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil - CNN Brasil",
-      "published": "2026-11-28T22:30:29+00:00",
-      "summary": "Consumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil&nbsp;&nbsp;CNN BrasilSono insuficiente pode aumentar fatores de risco para AVC em jovens&nbsp;&nbsp;MetrópolesEstresse e falta de sono podem pesar na saúde mental: especialista explica por que dormir bem é essencial e alerta para os efeitos da falta de descanso&nbsp;&nbsp;Estado de MinasDormir bem é tão importante quanto fazer exercícios; veja o que acontece com o corpo durante o sono&nbsp;&nbsp;Meio NewsO hábito simples ",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjFScmxlQlBxQS1weENlSXhsOHVmSWtuQ3hQOWZURURhVlhoTDBEdUpINWszWWwwWE9KclZmck1UV1BtRGd0NGdKZmZ1NlI3VHMxRkE2SVVtNG5KM3FuMFgtS0FuV2pmZDVvVTZmRWxqMUJlSlBYeTluc0FVRWtPX3FVZ1kyRzlTS3VGcGJzb0V4Qy05d1lGaGdReGVXT0JaNWkxSThCQ1ZGWU5T?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2a998739e712",
-      "title": "Primeiro dia do Vestibular 2027 da Ufrgs é de expectativas e emoção entre candidatos - Correio do Povo",
-      "published": "2026-11-28T20:12:41+00:00",
-      "summary": "Primeiro dia do Vestibular 2027 da Ufrgs é de expectativas e emoção entre candidatos&nbsp;&nbsp;Correio do Povo",
-      "sources": [
-        {
-          "name": "Correio do Povo",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGVRVVpnc20zVHpxOFB2cVFBeWF5cTRGeXdpeFcySFJBOUt0NkVadmZmWVpCcEFBamtKaE5pSk1rWW12MTJLLVFyNmxsUkJCRUw4cEg3TzNRVklNZnpNWDBYellfYUowQU9MOGxlaWI2MUdSTmYybHFRNkFlVG1zMl9kWWpmWEF2MWVtRjViem9RYzRaeWE5VlpuVVNnOWM1QUZrOVQ0cFBSTWxkV0lFUWtBRWkxTjJsX0RYWFJUemMwQnJUdlFNWHR0NG1ka3JZX1JQNjNxUDJ6REJOQW9oNDR3?oc=5"
         }
       ]
     },
@@ -189,7 +189,7 @@
       "id": "0b740b321de7",
       "title": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
       "published": "2026-11-28T16:30:00+00:00",
-      "summary": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloPesquisa revela como o cérebro prepara as palavras antes da fala&nbsp;&nbsp;MetrópolesEstudo aponta que cérebro monta \"rascunho\" de palavras antes da fala ser emitida&nbsp;&nbsp;sentidohorario.com.brComo seu cérebro pensa na próxima palavra que vai falar? Entenda&nbsp;&nbsp;TNH1Estudo descobre área do cérebro que faz \"rascunho\" da fala&nbsp;&nbsp;BOL",
+      "summary": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.Paulo",
       "sources": [
         {
           "name": "Folha de S.Paulo",
@@ -246,14 +246,26 @@
       ]
     },
     {
-      "id": "919d2f70ffee",
-      "title": "Dor nas costas é sinal de abdômen fraco? Estudo questiona explicação comum - G1",
-      "published": "2026-11-28T07:00:02+00:00",
-      "summary": "Dor nas costas é sinal de abdômen fraco? Estudo questiona explicação comum&nbsp;&nbsp;G1Dor nas costas: estudo questiona relação com abdômen fraco&nbsp;&nbsp;Correio do Povo PenedoEstudo mostra que ‘barriga de cerveja’ pode aumentar a dor lombar, e fortalecer a musculatura não seria suficiente&nbsp;&nbsp;O GLOBO",
+      "id": "4125e23449d5",
+      "title": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil - Governo Federal",
+      "published": "2026-11-27T22:28:56+00:00",
+      "summary": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil&nbsp;&nbsp;Governo Federal",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZVloS0hQZ3B2UWdEc3ZkTkFYSmtTUUdIRzQxU0NDNXF3VU8zaGlKa3ExQ0NCQllYWnVHTjEwbU1aYWJMbUkwZEl2bU5ycXk1eGhOT0RHNXBNX3E4TU15ZmpIa3pkZURoMEpON2tDUGJZME5aZkZDbVNUbWViQV9MUjJCYXppcWVVVlFWLWx3SVRkcWgyRER5c1d2YWlOSkd2d1ZCMnBpYVRKU05lZ3BiWVdacG85UXdlczJkNEdyNFJxYnPSAdIBQVVfeXFMTmNsS09TY2VVTGhHRHFMb29UekRuRkJCbEpNUkpwWkY1WVZHZ0lhM25wMmRCcnV5bnJ2QW1qRm15ZGM2N0hwclVzWmZUbVpvRkdPS1dUXzlMOFhrazJMd3VVY056YmVNOWdWQlR1RUZBU3JiTEZxa0lScndfRkRlZ3JobXJUTl9jM3l3LXBvZDB0czNrNHg3TlN4c1UzYlRIQWVmLUxBbW5CZUhuZ05Ed1ZrLTRzRVhwdzAyLUY5Z2dLSUM1VG9JQTh3VVlyMlVNTGl3?oc=5"
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVd1OWdqbG9HbmxuN1I0UENqbi1Lc1hWRXBQREdIbXFlZ1VwOUlxeHJsS2hJZVdXTHFhTVA0X3RwdENrZ0o4OW5fTE9lTTZ2LTRFU19DZnBZbmtkQVMxQm5abXV5ZlpiWnBpOFZtMWd1SDQ2WVkzZG9Qa3dHeTdSaV9rb3JJVTJPYkdib3h4a2JoX2NBUnZ0QTE5QXNVaXdaWWhQNGNNdTJUWWUzMWM2TkJYaVZLYWM1NnFtZlhwajFBSVpjRXpJTkRONGdrei10OWdEVnhiRXpWd0Q1bGRJbUZMR0FyV0NUdE5qNVlhaGxuejFMeVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8c9dd1cddba",
+      "title": "Jean-Jacques Rousseau, filósofo, sobre a amizade: \"Um verdadeiro amigo entrega seu coração sem reservas, sem condições e unicamente porque ama.\" - Minha Vida Saúde",
+      "published": "2026-11-27T21:18:27+00:00",
+      "summary": "Jean-Jacques Rousseau, filósofo, sobre a amizade: \"Um verdadeiro amigo entrega seu coração sem reservas, sem condições e unicamente porque ama.\"&nbsp;&nbsp;Minha Vida Saúde",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JSk5EaFIxamtkOHpycmppT3Q0c1Z3MDZpVWpaVTBGSS1TMFNPcjE2RzlFZVJLcVJ2NHlmMDdhYTktaGFhbC15aTRXV0hTZ2ppdmV6NERWQUVvd255Wmg0Y9IBZkFVX3lxTE9CV01fTnhGWlFXZ3FJbVRuX3FCQ0JjYWxXN3ktZ1FDdE9HUXUwTlhmdmtaZHd4OFVDa1ZkX24xQzNyZjE1MG85MlRWNkVzOUVvTVFTMXpHdV9UTWRpS01WME5lbUtPQQ?oc=5"
         }
       ]
     },
@@ -266,18 +278,6 @@
         {
           "name": "Midia Jur",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVVSeDA4aTNiV1EyV3hKaFhkUGdsSkIxc2VMSWU4eU1mSGZJOG5TUi02MWNPNjAzRWc3Y1JNYVRfMHlKOHd3N1V6X2F0UVJlRjRHQlpOTUtrbXBweW1YaDAtTk85Ui1HcW9mLWFqbXBIWkcxYnZOOW1oZkNPS19NbDRlUDl2ekd6WTByaWFpM2FJSTBxd2hzQUlJay05bG1hMDAwNA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "268eb4583bf0",
-      "title": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos - CNN Brasil",
-      "published": "2026-11-27T20:48:55+00:00",
-      "summary": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos&nbsp;&nbsp;CNN BrasilSaiba como identificar e prevenir a transmissão da mpox&nbsp;&nbsp;TV Brasil |DF recebe 250 doses de vacina contra mpox; número de casos chega a 78&nbsp;&nbsp;MetrópolesMPOX: ENTENDA A TRANSMISSÃO E SAIBA COMO SE PREVENIR DA DOENÇA&nbsp;&nbsp;O GonçalenseCeará registra aumento de 44% nos casos de mpox em uma semana; Fortaleza concentra maioria&nbsp;&nbsp;Ceará Agora",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5"
         }
       ]
     },
@@ -306,38 +306,14 @@
       ]
     },
     {
-      "id": "d9402dae791f",
-      "title": "Tratamentos a laser para varizes permitem recuperação mais rápida - Revista Encontro",
-      "published": "2026-11-27T12:06:00+00:00",
-      "summary": "Tratamentos a laser para varizes permitem recuperação mais rápida&nbsp;&nbsp;Revista Encontro",
-      "sources": [
-        {
-          "name": "Revista Encontro",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmZtbnFqSDJJTGVuOVdwSHF4T0N2VER3blQ0eGpqQ0RZMl9ROElTTXRKd0JGOUFnbGExaVk5cWtMNTNPeVpFR054d3ZZZWxxSHRkNXFHOElNZG9nNVA3OE9pZWl5THd1eHN4aGo1LTJxekpuSi15TDBFc3UtXy1rb1VfdENiYjN5Sk1HeFprcC14TTFWSW5OZWJnVFFqQ2RpUjNibXp0YVFIQk9TRG9LQkowMGpJNjZkMkI1WWotbUVERUdtV2c?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4efd9f78c722",
       "title": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado - O GLOBO",
       "published": "2026-11-27T07:30:00+00:00",
-      "summary": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado&nbsp;&nbsp;O GLOBOBrasileiros sabem que sol causa câncer de pele, mas 72% não passam protetor&nbsp;&nbsp;UOL NotíciasMaioria dos brasileiros não usa protetor solar facial todos os dias; conheça os riscos&nbsp;&nbsp;TerraDatafolha: 58% dos brasileiros não usam protetor solar facial diariamente&nbsp;&nbsp;SBTEspecialistas dão dicas de cuidados para evitar manchas solares no rosto nas fé",
+      "summary": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado&nbsp;&nbsp;O GLOBOSol forte exige proteção além do protetor solar e reforço na hidratação&nbsp;&nbsp;Diario de PernambucoAs manchas clareiam, mas o melasma exige uma rotina para não voltar&nbsp;&nbsp;Correio BrazilienseVerão à vista: como proteger a pele e os cabelos dos danos solares&nbsp;&nbsp;Jornal PequenoEspecialistas dão dicas de cuidados para evitar manchas solares no rosto nas",
       "sources": [
         {
           "name": "O GLOBO",
           "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOR0pnSWN6Smd5ZmxHWTM4UE1hVlNKMkY4WVBIUTc4aFc2RWx5R2JYS2Z6WUlwa25RMU1mWDhyaHlWX3FUUjlEcWJlMFJNV2ZVTlA3Q3NDZm5rXzRZc3htc2dhU1N6aGRqdWFIVXlYLVJxXzdqdWg3a2hjUjdyeF96SE5sd3o0MGx5LXd4T1pyY09KeW9lTmFSQXUzZE5pSTRtUHRyZzVpUkZwOUltWWJLcVFOV2tOQ0hrcWtqcC0xZl93UVg1am5tMmJLZFN5RlRYbHhPMlZxR09KWUI3VUZ6UmxVanpNc3c2STA0MUZ5aGdLcE9jLWtBaWVOWDZmX1BIbFHSAZACQVVfeXFMUFI0N040MkJ5Y0lOREVHRll0VGwxWWx1M3VSdFNGRHhjYmFLZXg2b0JYTzlKN3VJeGlDVzMyblBndzgtdXhmSW4wc24yUlhNWmFkSlo2WjFyUWplMkRzS2c0MXBKaG1STlh1NUhVaFljRmw3Z29JaElZelh5WXNON2dLM2pobHJsbm5FUkJUTno0Z1FJeVBVeHNHb2tWd3JwUlVMZnRKQnRaNUdYSU43ZVlvbld0X1o4UVV6QlRCdlBOZlNXVjBHT0lScVNNOUNPcDJISVRycnFlMUsxQ0Z0ZTBEZnhmLTc4TGhNdzVXajB2RWNjNDBHRXBfRTZ1Q2JhelNGLVdUeVRsb1h2TW5qRFY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1dc440279948",
-      "title": "O que ocorre no intestino de quem toma café regularmente - Folha de S.Paulo",
-      "published": "2026-11-26T23:40:00+00:00",
-      "summary": "O que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;Folha de S.PauloCafé é mais benéfico para homens do que mulheres? O que diz estudo sul-coreano com 44 mil participantes&nbsp;&nbsp;VEJABeber café em horários inadequados pode prejudicar silenciosamente o seu coração.&nbsp;&nbsp;Vietnam.vnConsumo excessivo de café acende alerta: 26% dos brasileiros tomaram mais de seis xícaras por dia em 2025&nbsp;&nbsp;Ceará AgoraPesquisadores associam o café a menor risco de doença no fígado e ",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdElaZ19Hc3VGU2dhT1p4elZpVnJhamtTY194NXBUbzQ2SzlVNlJtS3M0enl1djJnLWJLc3R2NmdjNVZ3RDgwLUhGYmtyMVR2UEMzRXV1ZnRDYmZfMkNrWW1UNkNEcUVycEQyZG85ZGtlZ3JGaVdTYnVtUzBlRGVRSW91MW5tYzVpeU9VTGpfOXlfNTNBVm9qdXpzUTZ3dHdiM2M0RWJLblN4elp0LU1CWQ?oc=5"
         }
       ]
     },
@@ -354,22 +330,10 @@
       ]
     },
     {
-      "id": "4e068fdc9777",
-      "title": "O que significa quando a pessoa não se sentir feliz o tempo todo? - Minha Vida Saúde",
-      "published": "2026-11-26T17:58:20+00:00",
-      "summary": "O que significa quando a pessoa não se sentir feliz o tempo todo?&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX05SWjM4M29GUXB2amY4Vm16RnhIeF96LWFxVm10Ni1yVzQ3Q2J1M1lBZVpfVkZBZEQzblFjSjBHX1lnSGtIRHBxS19uWDZqejhpU3hvUC1tVVdOVVNJT9IBZkFVX3lxTE9jNW9JSWlHS2Ytc2NiRENDM2hkckhxRVZ1cXZtbUxGVmcydm9EVWxnQUxXVmVUWFFZNW40LVk0Qzl6VzdGNkNBY2ozVWJIRGpLYlBNTlBJbmRLNFktdG5uZF9INU1rQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7b8565011964",
       "title": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados - Governo Federal",
       "published": "2026-11-26T17:26:38+00:00",
-      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;Governo FederalVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Ministério da Saúde reforça vacinação contra Covid-19 com envio de doses aos estados; veja quem pode se imunizar&nbsp;&nbsp;O GLOBOMinistério da Saúde envia mensagens no WhatsApp incentivando vacinação contra covid&nbsp;&nbsp;InfoMoneyBuscas por Covid sobem 1.000% no Google, e Ministério da Saúde reforç",
+      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;Governo FederalVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Ministério da Saúde enviará alertas para atualizar vacina contra covid&nbsp;&nbsp;TV Brasil |Ministério da Saúde reforça vacinação contra Covid-19 com envio de doses aos estados; veja quem pode se imunizar&nbsp;&nbsp;O GLOBOBuscas por Covid sobem 1.000% no Google, e Ministério da Saúde reforça vacinação",
       "sources": [
         {
           "name": "Governo Federal",
@@ -405,7 +369,7 @@
       "id": "730e6e06b857",
       "title": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem - UOL",
       "published": "2026-11-26T15:15:05+00:00",
-      "summary": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem&nbsp;&nbsp;UOL‘Não preciso mais tomar remédios’: exercícios como Crossfit e Hyrox trazem benefícios para idosos, mas exigem cuidados&nbsp;&nbsp;Extra onlinePor que pessoas com mais de 65 anos devem ter uma rotina de exercício físico?&nbsp;&nbsp;TerraDieta ou treino? Estudo revela o que importa para viver mais&nbsp;&nbsp;CNN BrasilO que importa mais para a longevidade: comer bem ou praticar exercícios ",
+      "summary": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem&nbsp;&nbsp;UOL‘Não preciso mais tomar remédios’: exercícios como Crossfit e Hyrox trazem benefícios para idosos, mas exigem cuidados&nbsp;&nbsp;Extra onlinePor que pessoas com mais de 65 anos devem ter uma rotina de exercício físico?&nbsp;&nbsp;TerraDieta ou treino? Estudo revela o que importa para viver mais&nbsp;&nbsp;CNN BrasilExercícios físicos passam a integrar estratégias de longevidade&nbsp;&nb",
       "sources": [
         {
           "name": "UOL",
@@ -414,14 +378,26 @@
       ]
     },
     {
-      "id": "40cd6555af70",
-      "title": "Sobe para 19 o número de casos confirmados de Mpox na Bahia em 2026 - Jornal Correio",
-      "published": "2026-11-25T21:08:17+00:00",
-      "summary": "Sobe para 19 o número de casos confirmados de Mpox na Bahia em 2026&nbsp;&nbsp;Jornal CorreioTrês casos de Mpox são confirmados no sudoeste da Bahia&nbsp;&nbsp;G1Bahia registra 19 casos de mpox; Salvador concentra maioria&nbsp;&nbsp;Rádio MetrópoleMpox: Bahia tem redução de 24% nos casos em 2026&nbsp;&nbsp;bahia.baPrefeito tranquiliza população diante de casos de Mpox em Paramirim&nbsp;&nbsp;Achei Sudoeste",
+      "id": "a5bd9e4123bb",
+      "title": "Câncer de intestino: 6 sintomas que você pode não se dar conta - DOL",
+      "published": "2026-11-26T02:42:01+00:00",
+      "summary": "Câncer de intestino: 6 sintomas que você pode não se dar conta&nbsp;&nbsp;DOLCasos de câncer de intestino e de ovário estão aumentando entre adultos jovens&nbsp;&nbsp;TerraCâncer cresce entre jovens e acende alerta; veja 5 fatores associados ao aumento dos casos antes dos 50 anos&nbsp;&nbsp;Jornal CorreioCancro colorretal: Há um sintoma que os doentes têm vergonha de revelar&nbsp;&nbsp;Notícias ao MinutoCÂNCER INTESTINAL: o perigo de se acostumar com os sintomas&nbsp;&nbsp;Clic Folha",
       "sources": [
         {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3J1V0pzWkhpbFZrMGdMeWZrejljQ2dpLVI0WHNUWUtQNUVIZWI1a09DS3dDc1hyUUNSX2picGhMMW5CZ1hOakpLYTVVZXlidnpFZ1FXUVBXeTdGZUFyNmZFY3Fmbnc0ZG53WFlxSlhFSmd4eHpYUGZjT1o2anJkOXZEOHR1cDRCX1o3UEZKQjd2RlNQVlJVZVR3b3dtT2NYb0NCSVp5cG5JY1J0Qi1WQVRR?oc=5"
+          "name": "DOL",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNnZPbHllTjBPZUlBVXBKX01hUVBDa2w0WXZERWZ3dUxweTg2T2c5LXNQaXU3eGoxQm9td21Bc2hVQzAzbjczc2RfV2U4Y240MTdEa3IzY3lMbVZ5M1ZPWTZFbVpYTVBZbTZ0QTFhOGNjd1R5WWc3eGdHcnJIcGZyeng5MzdzS0Zya3E2eGJoY1N1X0lfemhHWG1LSEhPTkLSAbABQVVfeXFMUGJsYWk4OHU0YUlIUDdBdE5EUGprOGZTQVY5eWxJLURYV3h4UHNyUlV5RFlONUVLVEJ5Y0hGeU8tTENuT0cwdFAtb1JZS2NVQUFTVDhseHpfVEpldl9vcTFlVl9laG1mRVd4STBEMVl2VzJ1aTBMS2hQZWRXR2w5RWFncmNIMTFJZGhwQ0ZueGs1LXR4RENvd1V0eEZFcm9WU1FSaGlFUFd6T3NYZ3gzZTU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b76c51eb5eca",
+      "title": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença - BBC",
+      "published": "2026-11-25T21:13:08+00:00",
+      "summary": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença&nbsp;&nbsp;BBCO que a Folha pensa: Não baixar a guarda contra a mpox&nbsp;&nbsp;Folha de S.PauloMunicípio segue Ministério da Saúde e incentiva cuidados com Mpox&nbsp;&nbsp;G1Mpox dispara em novembro e Brasil registra mais casos no mês do que no restante do ano&nbsp;&nbsp;Rádio MetrópoleRio de Janeiro registra 450 casos confirmados de Mpox em 2026&nbsp;&nbsp;Diário de Petrópolis",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWmFHWWhvdWJoYndnenE5NUlrZ0EyTlMxN1pLbUc4RnFyMXg5azZLaTNKdDduM2tCc2s5OUhVb0Z0Tm5LSmdCaUlDX1l4WVlncWpmZE5LQU1rUlJuZ0FOLThWRdIBaEFVX3lxTE80NW1ubm1aTWc2NFNDU0xMOG94SGNISGczYkhrTGRSc0UyanozdkFpRzdlQ1NERG12MWdkT3NQd3Nma2E0MUZ3WHpBZm1mSGZfTVJ4eDdGX3NjT1RtbkVMekNUNjRZUkZp?oc=5"
         }
       ]
     },
@@ -438,21 +414,9 @@
       ]
     },
     {
-      "id": "b449ea898fce",
-      "title": "A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher' - BBC",
-      "published": "2026-11-25T17:35:07+00:00",
-      "summary": "A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher'&nbsp;&nbsp;BBCInfluencer internada com psicose descobre que quadro era causado por tumor&nbsp;&nbsp;MetrópolesInfluenciadora de 26 anos enfrenta diagnóstico raro após internação psiquiátrica equivocada; entenda&nbsp;&nbsp;GZHFenômeno nas redes sociais, ‘Tube Girl’ descobre doença rara após ser internada por sintomas psiquiátricos&nbsp;&nbsp;Portal AbrantesInfluenciadora passa 2",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndGZpckJESTdWYkZ3eXBkLTBrZldNS29iN0xJLVRXcEw1aHZ5UkdKc2Y3WWh3QmlleGUxNlRhb0FuQUhxclduQnNwM0xaQkdQUy0yX3BDNzZHSTlsQ2EzMmNzVdIBaEFVX3lxTE1WczZ0dUg4UGJTWGd2MlpoS2MwWWEycG5PU1BjOE1iWWdsRWowZHNtMlBTOXVrd2RjaE5Fbl9lNXdIbHpxNW8xMm54MWZiZTZmY3puU1FCamljQ0hCbW9DX2d0XzhXVF9K?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2112a854e024",
       "title": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia? - Minha Vida Saúde",
-      "published": "2026-11-25T16:52:47+00:00",
+      "published": "2026-11-25T17:37:22+00:00",
       "summary": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia?&nbsp;&nbsp;Minha Vida Saúde",
       "sources": [
         {
@@ -482,6 +446,18 @@
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmNjd295WDRzX0huSE1qR2xSLWk3ZHFxcWxkVXNGNl9ocFBoZzRTTDFtSVZXTHBDdHZ4SkVkcE1XUG9qUE5DWW1qanFXZXJQUlNHQnNDQkFTZVBfN1gxb0VHTTUyTTItVGd0MHlVY0w4WDRSelFVUjBCQWpoU1A5LUZoTlBiRVVCclZBUE5xQ2hfTXBYN05WbjZmZV9RTGlCaGZQUWUwZzE0OXRSdUdia04wNkxJV1F2aDFlWTlXQVhsci1QekFFclYxNjVYUTBYUEJXc29XSdIB5gFBVV95cUxNMVczcnEzcXJxczA4MzI2bXRIRGxValRMYkZYSUx4UmtWRF9xZGd2TURQMmREMzc5cTZmWlFVTkUyUG5vY2haZ0RVOFJIQjNDSU9aTWMzbGVTcEp5Snh5eWRnbDN6R0dWdDV0dlpEZjFvSktDTU5tUFJ4cjBkMUp6WUdRTE5IcmVWUWFkRWpScUZ1MmV2R094Y2dJeU9QNWVObFBtR244ZW9kQzVSNXFiVDJEQmk5b3ZCbUpMQUFmdVVWUU5YMFNOTEF5cENGcFRVTFF2Mjhfa3VPMVRvb3BmMWZVdmZaQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a8c0c0db8e6f",
+      "title": "Bahia tem três casos de Mpox confirmados e investiga nova suspeita da doença - Jornal Correio",
+      "published": "2026-11-23T20:39:41+00:00",
+      "summary": "Bahia tem três casos de Mpox confirmados e investiga nova suspeita da doença&nbsp;&nbsp;Jornal CorreioTrês casos de Mpox são confirmados no sudoeste da Bahia&nbsp;&nbsp;G1Bahia registra 19 casos de mpox; Salvador concentra maioria&nbsp;&nbsp;Rádio MetrópoleMpox: Bahia tem redução de 24% nos casos em 2026&nbsp;&nbsp;bahia.baPrefeito tranquiliza população diante de casos de Mpox em Paramirim&nbsp;&nbsp;Achei Sudoeste",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUZBaTNxS2xib0Y1ZTR6UjZOUGRMZkcwQ0RLZ0gtMVgtOTAzUTE5emp3Z0l2TEc0azJ3VjZ4d2wzMEFLODVVX2pyVkhad285TG5DRWpfSS1HYm9RRXhjdHpxX0FOdUtwSXJwMnhlVENoU2RfTkJveGQ1ZDNvQnN4MHRoVkt5SjZPOHI2UHltQnpUblQyRURTN0JUM2szM2FzMzUtS192NUEyTzduUHY0NUZyQmdfY2V4clA4?oc=5"
         }
       ]
     }

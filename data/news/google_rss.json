@@ -1,13 +1,13 @@
 {
   "source": "google_rss_br",
-  "fetched_at": "2026-11-29T20:03:16.515433+00:00",
-  "count": 95,
+  "fetched_at": "2026-11-30T06:51:22.618446+00:00",
+  "count": 94,
   "news": [
     {
       "id": "ceab86ce581d",
       "title": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño - G1",
       "published": "2026-11-29T00:04:36+00:00",
-      "summary": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño&nbsp;&nbsp;G1Minas faz dia de mutirão contra a dengue&nbsp;&nbsp;G1Estados fazem Dia D contra dengue, zika e chikungunya&nbsp;&nbsp;Agência BrasilPadilha lança painel de monitoramento e campanha nacional contra a dengue durante Dia D — Ministério da Saúde&nbsp;&nbsp;Governo FederalDia D mostra que 10 minutos por semana podem ajudar a frear avanço da dengue&nbsp;&nbsp;Campo Grande News",
+      "summary": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño&nbsp;&nbsp;G1Minas faz dia de mutirão contra a dengue&nbsp;&nbsp;G1Brasil tem Dia D de combate à dengue | Repórter Brasil | TV Brasil | Notícias&nbsp;&nbsp;TV Brasil |Padilha lança painel de monitoramento e campanha nacional contra a dengue durante Dia D — Ministério da Saúde&nbsp;&nbsp;Governo FederalSecretaria da Saúde participa do Dia D de Mobilização Nacional contra a Dengue&nbsp;&nbsp;",
       "sources": [
         {
           "name": "G1",
@@ -28,14 +28,26 @@
       ]
     },
     {
-      "id": "268eb4583bf0",
-      "title": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos - CNN Brasil",
-      "published": "2026-11-27T20:48:55+00:00",
-      "summary": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos&nbsp;&nbsp;CNN BrasilSaiba como identificar e prevenir a transmissão da mpox&nbsp;&nbsp;TV Brasil |DF recebe 250 doses de vacina contra mpox; número de casos chega a 78&nbsp;&nbsp;MetrópolesMPOX: ENTENDA A TRANSMISSÃO E SAIBA COMO SE PREVENIR DA DOENÇA&nbsp;&nbsp;O GonçalenseCeará registra aumento de 44% nos casos de mpox em uma semana; Fortaleza concentra maioria&nbsp;&nbsp;Ceará Agora",
+      "id": "b1a62aaf5924",
+      "title": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo - G1",
+      "published": "2026-11-30T01:08:31+00:00",
+      "summary": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo&nbsp;&nbsp;G1Isso é Fantástico — quando a cólica menstrual sinaliza endometriose?&nbsp;&nbsp;G1Falta de capacitação compromete tratamento da endometriose&nbsp;&nbsp;Repórter DiárioQuantos talentos perdemos para a ciência quando ignoramos as doenças menstruais?&nbsp;&nbsp;Governo FederalSUS muda protocolo e passa a tratar suspeita de endometriose antes de exames&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b76c51eb5eca",
+      "title": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença - BBC",
+      "published": "2026-11-25T21:13:08+00:00",
+      "summary": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença&nbsp;&nbsp;BBCO que a Folha pensa: Não baixar a guarda contra a mpox&nbsp;&nbsp;Folha de S.PauloMunicípio segue Ministério da Saúde e incentiva cuidados com Mpox&nbsp;&nbsp;G1Mpox dispara em novembro e Brasil registra mais casos no mês do que no restante do ano&nbsp;&nbsp;Rádio MetrópoleRio de Janeiro registra 450 casos confirmados de Mpox em 2026&nbsp;&nbsp;Diário de Petrópolis",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWmFHWWhvdWJoYndnenE5NUlrZ0EyTlMxN1pLbUc4RnFyMXg5azZLaTNKdDduM2tCc2s5OUhVb0Z0Tm5LSmdCaUlDX1l4WVlncWpmZE5LQU1rUlJuZ0FOLThWRdIBaEFVX3lxTE80NW1ubm1aTWc2NFNDU0xMOG94SGNISGczYkhrTGRSc0UyanozdkFpRzdlQ1NERG12MWdkT3NQd3Nma2E0MUZ3WHpBZm1mSGZfTVJ4eDdGX3NjT1RtbkVMekNUNjRZUkZp?oc=5"
         }
       ]
     },
@@ -43,23 +55,11 @@
       "id": "7b8565011964",
       "title": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados - Governo Federal",
       "published": "2026-11-26T17:26:38+00:00",
-      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;Governo FederalVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Ministério da Saúde reforça vacinação contra Covid-19 com envio de doses aos estados; veja quem pode se imunizar&nbsp;&nbsp;O GLOBOMinistério da Saúde envia mensagens no WhatsApp incentivando vacinação contra covid&nbsp;&nbsp;InfoMoneyBuscas por Covid sobem 1.000% no Google, e Ministério da Saúde reforç",
+      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;Governo FederalVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Ministério da Saúde enviará alertas para atualizar vacina contra covid&nbsp;&nbsp;TV Brasil |Ministério da Saúde reforça vacinação contra Covid-19 com envio de doses aos estados; veja quem pode se imunizar&nbsp;&nbsp;O GLOBOBuscas por Covid sobem 1.000% no Google, e Ministério da Saúde reforça vacinação",
       "sources": [
         {
           "name": "Governo Federal",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZzB3cVVfX2RZMEl0WmQ1SDFUZE1tVkUtdm5rWEdXWUhyemZrXzZuOURYU2lVamcyV1hQaFR6SzZ1T1RnNlhMSkJrS2hBTkt3MDR3dFBKWWJPVGVMTkxYeU05LTNrOTBpY3lRY2ZRdjE3Y3Z4MC1sOFRzNk5sbHVFbU5zQkkxbXRMdENoczdneENLeWxDLWpnemlZbXo0UkFhckpRaG5LTk9tM3paLUVIMU9veUo5RGR6UFBoRFRlbXRuUnZnOW9aU2JtQXN4VEFEczd2cFRxLVhBQURUdTB3N1l0LTQ3bTV1a0t0Wi13UEZVVEtjb2k1MERvdDVkZDVp?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "639d0059bdb9",
-      "title": "Dieta centenária: 6 hábitos alimentares associados à longevidade - UOL",
-      "published": "2026-11-29T08:30:00+00:00",
-      "summary": "Dieta centenária: 6 hábitos alimentares associados à longevidade&nbsp;&nbsp;UOLOs sete hábitos dos centenários: o que as 'blue zones' ensinam sobre envelhecer bem&nbsp;&nbsp;ExameDieta centenária: 6 hábitos alimentares ligados à longevidade&nbsp;&nbsp;Diário do Centro do MundoConheça 6 hábitos alimentares associados à longevidade&nbsp;&nbsp;DOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWozRVJuVkN4WUVfUWRMZDhwandZQlNNOHNBSFNmTERJMnlkeWtoWENScjNNVDFkd2t3YlVWOEV2akM2cWVQSmNCaWJEX2trVmhFV2JORDNwVTBlMkJtOUVQZlpTQURnelJQSFhBVHpqaGt2bml2UUpSaEkxU2otWlFhVjBrTGZRY3FOdzJ4Y1VnWHczZi1VbFJDelduMFk5OHdiVGU0ZjNSYUFkMzhZeTQ4MUpXYjZJOHJhbTQxYnhyT0Vl?oc=5"
         }
       ]
     },
@@ -76,10 +76,34 @@
       ]
     },
     {
+      "id": "19ba267bbef5",
+      "title": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo - Folha de S.Paulo",
+      "published": "2026-11-29T13:56:00+00:00",
+      "summary": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo&nbsp;&nbsp;Folha de S.PauloVeja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWVJb0xWQXZkT0dBZ0FpZG5sdWdkbURteXdCbnV4cW4tOWpEcVJRbDhGazBPMGZVQktqeWJsU2p6cVJaSm41QTFScU5VR2I0TVhzbk1LTDlnX2pJdHJMTFc3emgyV09PSkktSU1ydkFSUVZ0SndleGdRUTM0WDlKV2s3OEdCZUVyVHlSMUNpTnpCYVRJQktZdXo5QmZxR3pUQ1VRdDNSY19IU3AxTzBnX3RGdGF4RUEwMHhBR1BPOHUyWUhMLUJLMC1vbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "36f49ac77f09",
+      "title": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos - GZH",
+      "published": "2026-11-29T09:03:27+00:00",
+      "summary": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos&nbsp;&nbsp;GZHCuidados e exames necessários para uma vida saudável após os 40 ANOS&nbsp;&nbsp;Portal A12Santa Casa de Porto Alegre inaugura Centro Cardiovascular&nbsp;&nbsp;Medicina S/ACheck-up cardíaco antes dos 40 anos: quais exames ajudam a identificar riscos?&nbsp;&nbsp;Folha BV",
+      "sources": [
+        {
+          "name": "GZH",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNN3k5cWI4c3hlTG03MGxnREFRT1ZON3RXZXBjdUg3Tk1JR2dOc1VqS1VQMHNDWjRNalpocmRCTWQySTVwRm1WdVI2V0N4ajRFNTliLWQ3aHRVNVgtRDJ3RjJlaHY4MEU2cjdqczhTdDNfZUZaSndveG1YQ2poZ1dwVXhWb0NtWVg0TERtc0JQVEVua1hhUTBDdXFMTV9vSlJNcW9Lcy1fdXFvMUU5QWxkYTlHbTBtWW5nOG5ZcnRmNWhpZzNUTkxyb0pIaGdyZmtOZVdjRlFYN1FrNkYya2ZiUWdhemMwTHpuNjlOcHVGa1JpNlRXN1dJb01FZEVUajlBUVh3QVJmMVhnR3VtbVgwcXI5TnpjaXJ2?oc=5"
+        }
+      ]
+    },
+    {
       "id": "4efd9f78c722",
       "title": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado - O GLOBO",
       "published": "2026-11-27T07:30:00+00:00",
-      "summary": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado&nbsp;&nbsp;O GLOBOBrasileiros sabem que sol causa câncer de pele, mas 72% não passam protetor&nbsp;&nbsp;UOL NotíciasMaioria dos brasileiros não usa protetor solar facial todos os dias; conheça os riscos&nbsp;&nbsp;TerraDatafolha: 58% dos brasileiros não usam protetor solar facial diariamente&nbsp;&nbsp;SBTEspecialistas dão dicas de cuidados para evitar manchas solares no rosto nas fé",
+      "summary": "Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado&nbsp;&nbsp;O GLOBOSol forte exige proteção além do protetor solar e reforço na hidratação&nbsp;&nbsp;Diario de PernambucoAs manchas clareiam, mas o melasma exige uma rotina para não voltar&nbsp;&nbsp;Correio BrazilienseVerão à vista: como proteger a pele e os cabelos dos danos solares&nbsp;&nbsp;Jornal PequenoEspecialistas dão dicas de cuidados para evitar manchas solares no rosto nas",
       "sources": [
         {
           "name": "O GLOBO",
@@ -88,14 +112,38 @@
       ]
     },
     {
-      "id": "36f49ac77f09",
-      "title": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos - GZH",
-      "published": "2026-11-29T09:03:27+00:00",
-      "summary": "Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos&nbsp;&nbsp;GZHCheck-up cardíaco antes dos 40 anos: quais exames ajudam a identificar riscos?&nbsp;&nbsp;Folha BVSanta Casa de Porto Alegre inaugura Centro Cardiovascular&nbsp;&nbsp;Medicina S/A",
+      "id": "639d0059bdb9",
+      "title": "Dieta centenária: 6 hábitos alimentares associados à longevidade - UOL",
+      "published": "2026-11-29T08:30:00+00:00",
+      "summary": "Dieta centenária: 6 hábitos alimentares associados à longevidade&nbsp;&nbsp;UOLOs sete hábitos dos centenários: o que as 'blue zones' ensinam sobre envelhecer bem&nbsp;&nbsp;ExameDieta centenária: 6 hábitos alimentares ligados à longevidade&nbsp;&nbsp;Diário do Centro do MundoConheça 6 hábitos alimentares associados à longevidade&nbsp;&nbsp;DOL",
       "sources": [
         {
-          "name": "GZH",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNN3k5cWI4c3hlTG03MGxnREFRT1ZON3RXZXBjdUg3Tk1JR2dOc1VqS1VQMHNDWjRNalpocmRCTWQySTVwRm1WdVI2V0N4ajRFNTliLWQ3aHRVNVgtRDJ3RjJlaHY4MEU2cjdqczhTdDNfZUZaSndveG1YQ2poZ1dwVXhWb0NtWVg0TERtc0JQVEVua1hhUTBDdXFMTV9vSlJNcW9Lcy1fdXFvMUU5QWxkYTlHbTBtWW5nOG5ZcnRmNWhpZzNUTkxyb0pIaGdyZmtOZVdjRlFYN1FrNkYya2ZiUWdhemMwTHpuNjlOcHVGa1JpNlRXN1dJb01FZEVUajlBUVh3QVJmMVhnR3VtbVgwcXI5TnpjaXJ2?oc=5"
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWozRVJuVkN4WUVfUWRMZDhwandZQlNNOHNBSFNmTERJMnlkeWtoWENScjNNVDFkd2t3YlVWOEV2akM2cWVQSmNCaWJEX2trVmhFV2JORDNwVTBlMkJtOUVQZlpTQURnelJQSFhBVHpqaGt2bml2UUpSaEkxU2otWlFhVjBrTGZRY3FOdzJ4Y1VnWHczZi1VbFJDelduMFk5OHdiVGU0ZjNSYUFkMzhZeTQ4MUpXYjZJOHJhbTQxYnhyT0Vl?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "803805dba85b",
+      "title": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu' - G1",
+      "published": "2026-11-29T18:02:16+00:00",
+      "summary": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'&nbsp;&nbsp;G1Paraíba terá mais casos de câncer de próstata que de mama nos próximos anos, aponta INCA&nbsp;&nbsp;Jornal da ParaíbaParaíba registra 426 mortes por câncer de próstata em 2025, alta de 16% em relação ao ano anterior&nbsp;&nbsp;WSCOMPancada durante luta de judô leva médico a descobrir câncer de próstata, na Paraíba&nbsp;&nbsp;Vitrine do CaririPrin",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "39c3f710d89f",
+      "title": "Dr. Kalil: Dormir pouco aumenta risco para o coração, alerta especialista - CNN Brasil",
+      "published": "2026-11-29T09:00:12+00:00",
+      "summary": "Dr. Kalil: Dormir pouco aumenta risco para o coração, alerta especialista&nbsp;&nbsp;CNN BrasilConsumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil&nbsp;&nbsp;CNN BrasilVocê sabia que roncar NÃO é normal? Entenda a importância do sono reparador&nbsp;&nbsp;Portal A12O hábito simples que pode melhorar seu sono e reduzir o risco de doenças&nbsp;&nbsp;GloboSono insuficiente pode aumentar fatores de risco para AVC em jovens&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1JYZlJ1YWlzbkduM1JLVzlaR3F0dHdtcldUUVdhUDNpZURUTkc5TXRxWldteWRJb0hyckhxenFhV1RxbGd5RWlkby1QYjFNbUhZSGpRVlVuWDhGVVBiTFV6R2JaMHp5X2ZIRVNUMjlvM3M1MV9NSHhlTGF5TndieXhoZkpMM1ZPdE1XdEQwbDhyRTRJbTctVjVFUDk2UFpYNXI1OVFrVG1TQQ?oc=5"
         }
       ]
     },
@@ -112,62 +160,14 @@
       ]
     },
     {
-      "id": "56dbfa98bb94",
-      "title": "Doença renal: 11 sinais de que seus rins podem não estar bem - UOL",
-      "published": "2026-11-29T15:00:00+00:00",
-      "summary": "Doença renal: 11 sinais de que seus rins podem não estar bem&nbsp;&nbsp;UOLOs 3 principais fatores que causam insuficiência renal silenciosa&nbsp;&nbsp;Vietnam.vnDoença renal crónica: detetar antes dos sintomas&nbsp;&nbsp;Observador",
+      "id": "3b67dc69894a",
+      "title": "O que ocorre no intestino de quem toma café regularmente - G1",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "O que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;G1Veja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdEpPRlZKa2sxVHVzNnRHWVZMQ3JRNWdhcEd3cV9yTTY1MWpPZzVONnZqZUlHUkZqVUFuWHBmZTFCRGtFeGZtR3JRZWhRcTVzYWFGbTROdEFsR01QeW1tUm9yc092TkFMSDZ3bFF4RmxtNzdiR2lLejNsSWVOUjUxUDFyQ080WnNIeXpqc0lERklzcUhYOTdMVEZvT1RpVnZsNDdMTXhYMlNMNURYUU9lVjQ5MlFvUk80OU1qWjJKQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9c869ee0b137",
-      "title": "Consumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil - CNN Brasil",
-      "published": "2026-11-28T22:30:29+00:00",
-      "summary": "Consumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil&nbsp;&nbsp;CNN BrasilSono insuficiente pode aumentar fatores de risco para AVC em jovens&nbsp;&nbsp;MetrópolesEstresse e falta de sono podem pesar na saúde mental: especialista explica por que dormir bem é essencial e alerta para os efeitos da falta de descanso&nbsp;&nbsp;Estado de MinasDormir bem é tão importante quanto fazer exercícios; veja o que acontece com o corpo durante o sono&nbsp;&nbsp;Meio NewsO hábito simples ",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjFScmxlQlBxQS1weENlSXhsOHVmSWtuQ3hQOWZURURhVlhoTDBEdUpINWszWWwwWE9KclZmck1UV1BtRGd0NGdKZmZ1NlI3VHMxRkE2SVVtNG5KM3FuMFgtS0FuV2pmZDVvVTZmRWxqMUJlSlBYeTluc0FVRWtPX3FVZ1kyRzlTS3VGcGJzb0V4Qy05d1lGaGdReGVXT0JaNWkxSThCQ1ZGWU5T?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "730e6e06b857",
-      "title": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem - UOL",
-      "published": "2026-11-26T15:15:05+00:00",
-      "summary": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem&nbsp;&nbsp;UOL‘Não preciso mais tomar remédios’: exercícios como Crossfit e Hyrox trazem benefícios para idosos, mas exigem cuidados&nbsp;&nbsp;Extra onlinePor que pessoas com mais de 65 anos devem ter uma rotina de exercício físico?&nbsp;&nbsp;TerraDieta ou treino? Estudo revela o que importa para viver mais&nbsp;&nbsp;CNN BrasilO que importa mais para a longevidade: comer bem ou praticar exercícios ",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONWZJVFcxVXp4YXFGTDQ2SHk5YW11MzFYVEluZ2thUUhKRjJoMW9vWDhEQk5sekl0dFhnSlVBc2o0LXFHWlZhYjhiXzI5MFZESzhFcnV5M0U3bVNTeG0tVmFRQ2Z6a0l1bWstX1Q4S05lVDdZVXdOQ0RSQ3I5UVZyb3VSUWRhZ05IQjVjaUtTSTg0c1d3Y0JaLVRGam1sOV90Nl9rcjEzRi1Ha3BieG5KTlplWGM2YWVEbmY1VG4yb3RILWhOZWFIbkpJTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f757f89faf93",
-      "title": "Como o Alzheimer afeta pessoas de 40 a 59 anos no RN - Tribuna do Norte",
-      "published": "2026-11-28T20:00:00+00:00",
-      "summary": "Como o Alzheimer afeta pessoas de 40 a 59 anos no RN&nbsp;&nbsp;Tribuna do Norte",
-      "sources": [
-        {
-          "name": "Tribuna do Norte",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEVQWEpPUTNGZXczNkpvcGtUOUczdDVoN19QSVd1Z3pBaEN4ZWJQVHJ3anBkMkFObUc1X25uRXRpWkdwdGlHWnhVbDRsMUx2RGJCeXBtNEZpRnFGMjAtNXJ3c2NnY19rNW5XOFpqLTdQZnNJUFE2SGhtalJRTWh3Qjk0WElsaExrLWdCdmJGT0NDTGJkTlJramluYy14d1J4eW9ybGZn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c9c2bbfb0ca7",
-      "title": "Cadela caramelo passa 11 anos esperando por adoção em abrigo até que problema de saúde muda o rumo de sua história - Amo Meu Pet",
-      "published": "2026-11-29T00:04:00+00:00",
-      "summary": "Cadela caramelo passa 11 anos esperando por adoção em abrigo até que problema de saúde muda o rumo de sua história&nbsp;&nbsp;Amo Meu Pet",
-      "sources": [
-        {
-          "name": "Amo Meu Pet",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOemZRbGtJalBRVm1lV1pFSkVqRUQ2QTJLbmtlcXdWa0hvVUpHMHBsWmpFNVpTcUh3MlVITHdldTE3a3pPQ21RZjVJOEN0MTItWTlfaldqNXpqZ1dtUEQwQmNsRjNEYUdGSWpnQmF3eHZHWXVYN1BJQlFsOThlQWdPUnFLd1JHSnZRMG5DLVFKWkZ4Y2Nkb2NRby1YZ2UxMTRQeE8tTHlQYng5WkRGdDBvY0tzSU8tVHFGZUp6SWtzZ3AteUMwM1BZX0FUeE1udkZYVVdYcFE4clZOWlNsd29CZVNJRi1nUdIB6wFBVV95cUxPMWxqTXRMVl9qcFRseGJrX29BQWlVNXlmSTNnTjBCalZPb0NoWl9aMXJsa3EyR0x2VU5Rc3hTQ2hBdWFqdVNqYU56bzVuNXBnXzg0bkFQZWdqWDJiVUtzZjNjTTgxcmpJVk9URkdfRHdHMkNJLUhzNkNvT3U5VWctR1RGYVlyOXVsdHFuMjdtUDQ4bm8tY0NzWVBUN0hoR3ZRenltMG1BSVRTX0ZzZjAyU29URjRpLTBfSzgyVG9UaUdudzdlQWtYZ0RfYy03ODhIVzNRRXlIX3IyNmVrR3cxdHlwMU1TRlFnanNz?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUV3VWViSG1MUzhhWXlMWHJvMUwwRFh5Tm1SMXl2MkpOZnBjRU1Ta3UyOVFIRGdnN0xaY010T05fd2NhTHBvRXBsT0pyOEI5YnY4bVJEczJJSDN5RFFOdHZyS0V3UEJUUHEwQVFWMG5DQnAyazB3dm9GRm9CYUJjZVJaUDZXLU9pVndreWFQWC16Z1BhZndaazRVVm83eDRIcU5ZSUVaSXBQTG9W0gG7AUFVX3lxTE9UT3FTMk1kSFNQa2dBX2w3SE9kdEQtaDBlTjZnaVBRV1ViaHdGSE9HYkhiMmZfMHZMWU9zRWNfc09YVlM2UHRFLUE5dXlkamRUZ0hrS2JDVEpTejk1enpCMGwtVVN0STFjUEY2cVJCVi1INWxVVjZjOVBmZThTV01EcnUxSTdpLUxheURJOTRzVVZyalBaOGRHVnFpd3RBZFBBeVA1TGJUZmVydkU3NUZBSDZ3WXVScGhCSHc?oc=5"
         }
       ]
     },
@@ -184,30 +184,6 @@
       ]
     },
     {
-      "id": "014068f6bb55",
-      "title": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer - UOL",
-      "published": "2026-11-29T13:30:00+00:00",
-      "summary": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1dc440279948",
-      "title": "O que ocorre no intestino de quem toma café regularmente - Folha de S.Paulo",
-      "published": "2026-11-26T23:40:00+00:00",
-      "summary": "O que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;Folha de S.PauloCafé é mais benéfico para homens do que mulheres? O que diz estudo sul-coreano com 44 mil participantes&nbsp;&nbsp;VEJABeber café em horários inadequados pode prejudicar silenciosamente o seu coração.&nbsp;&nbsp;Vietnam.vnConsumo excessivo de café acende alerta: 26% dos brasileiros tomaram mais de seis xícaras por dia em 2025&nbsp;&nbsp;Ceará AgoraPesquisadores associam o café a menor risco de doença no fígado e ",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdElaZ19Hc3VGU2dhT1p4elZpVnJhamtTY194NXBUbzQ2SzlVNlJtS3M0enl1djJnLWJLc3R2NmdjNVZ3RDgwLUhGYmtyMVR2UEMzRXV1ZnRDYmZfMkNrWW1UNkNEcUVycEQyZG85ZGtlZ3JGaVdTYnVtUzBlRGVRSW91MW5tYzVpeU9VTGpfOXlfNTNBVm9qdXpzUTZ3dHdiM2M0RWJLblN4elp0LU1CWQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "820df022324c",
       "title": "Oncologista de 98 anos revela seu hábito para viver mais: ‘É preciso levantar-se da mesa com um pouco de fome’ - O GLOBO",
       "published": "2026-11-25T13:09:07+00:00",
@@ -220,62 +196,50 @@
       ]
     },
     {
-      "id": "40cd6555af70",
-      "title": "Sobe para 19 o número de casos confirmados de Mpox na Bahia em 2026 - Jornal Correio",
-      "published": "2026-11-25T21:08:17+00:00",
-      "summary": "Sobe para 19 o número de casos confirmados de Mpox na Bahia em 2026&nbsp;&nbsp;Jornal CorreioTrês casos de Mpox são confirmados no sudoeste da Bahia&nbsp;&nbsp;G1Bahia registra 19 casos de mpox; Salvador concentra maioria&nbsp;&nbsp;Rádio MetrópoleMpox: Bahia tem redução de 24% nos casos em 2026&nbsp;&nbsp;bahia.baPrefeito tranquiliza população diante de casos de Mpox em Paramirim&nbsp;&nbsp;Achei Sudoeste",
+      "id": "730e6e06b857",
+      "title": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem - UOL",
+      "published": "2026-11-26T15:15:05+00:00",
+      "summary": "Quanto treino de força por semana está ligado a uma vida mais longa? Dados de 30 anos respondem&nbsp;&nbsp;UOL‘Não preciso mais tomar remédios’: exercícios como Crossfit e Hyrox trazem benefícios para idosos, mas exigem cuidados&nbsp;&nbsp;Extra onlinePor que pessoas com mais de 65 anos devem ter uma rotina de exercício físico?&nbsp;&nbsp;TerraDieta ou treino? Estudo revela o que importa para viver mais&nbsp;&nbsp;CNN BrasilExercícios físicos passam a integrar estratégias de longevidade&nbsp;&nb",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONWZJVFcxVXp4YXFGTDQ2SHk5YW11MzFYVEluZ2thUUhKRjJoMW9vWDhEQk5sekl0dFhnSlVBc2o0LXFHWlZhYjhiXzI5MFZESzhFcnV5M0U3bVNTeG0tVmFRQ2Z6a0l1bWstX1Q4S05lVDdZVXdOQ0RSQ3I5UVZyb3VSUWRhZ05IQjVjaUtTSTg0c1d3Y0JaLVRGam1sOV90Nl9rcjEzRi1Ha3BieG5KTlplWGM2YWVEbmY1VG4yb3RILWhOZWFIbkpJTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a8c0c0db8e6f",
+      "title": "Bahia tem três casos de Mpox confirmados e investiga nova suspeita da doença - Jornal Correio",
+      "published": "2026-11-23T20:39:41+00:00",
+      "summary": "Bahia tem três casos de Mpox confirmados e investiga nova suspeita da doença&nbsp;&nbsp;Jornal CorreioTrês casos de Mpox são confirmados no sudoeste da Bahia&nbsp;&nbsp;G1Bahia registra 19 casos de mpox; Salvador concentra maioria&nbsp;&nbsp;Rádio MetrópoleMpox: Bahia tem redução de 24% nos casos em 2026&nbsp;&nbsp;bahia.baPrefeito tranquiliza população diante de casos de Mpox em Paramirim&nbsp;&nbsp;Achei Sudoeste",
       "sources": [
         {
           "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3J1V0pzWkhpbFZrMGdMeWZrejljQ2dpLVI0WHNUWUtQNUVIZWI1a09DS3dDc1hyUUNSX2picGhMMW5CZ1hOakpLYTVVZXlidnpFZ1FXUVBXeTdGZUFyNmZFY3Fmbnc0ZG53WFlxSlhFSmd4eHpYUGZjT1o2anJkOXZEOHR1cDRCX1o3UEZKQjd2RlNQVlJVZVR3b3dtT2NYb0NCSVp5cG5JY1J0Qi1WQVRR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUZBaTNxS2xib0Y1ZTR6UjZOUGRMZkcwQ0RLZ0gtMVgtOTAzUTE5emp3Z0l2TEc0azJ3VjZ4d2wzMEFLODVVX2pyVkhad285TG5DRWpfSS1HYm9RRXhjdHpxX0FOdUtwSXJwMnhlVENoU2RfTkJveGQ1ZDNvQnN4MHRoVkt5SjZPOHI2UHltQnpUblQyRURTN0JUM2szM2FzMzUtS192NUEyTzduUHY0NUZyQmdfY2V4clA4?oc=5"
         }
       ]
     },
     {
-      "id": "919d2f70ffee",
-      "title": "Dor nas costas é sinal de abdômen fraco? Estudo questiona explicação comum - G1",
-      "published": "2026-11-28T07:00:02+00:00",
-      "summary": "Dor nas costas é sinal de abdômen fraco? Estudo questiona explicação comum&nbsp;&nbsp;G1Dor nas costas: estudo questiona relação com abdômen fraco&nbsp;&nbsp;Correio do Povo PenedoEstudo mostra que ‘barriga de cerveja’ pode aumentar a dor lombar, e fortalecer a musculatura não seria suficiente&nbsp;&nbsp;O GLOBO",
+      "id": "f757f89faf93",
+      "title": "Como o Alzheimer afeta pessoas de 40 a 59 anos no RN - Tribuna do Norte",
+      "published": "2026-11-28T20:00:00+00:00",
+      "summary": "Como o Alzheimer afeta pessoas de 40 a 59 anos no RN&nbsp;&nbsp;Tribuna do Norte",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZVloS0hQZ3B2UWdEc3ZkTkFYSmtTUUdIRzQxU0NDNXF3VU8zaGlKa3ExQ0NCQllYWnVHTjEwbU1aYWJMbUkwZEl2bU5ycXk1eGhOT0RHNXBNX3E4TU15ZmpIa3pkZURoMEpON2tDUGJZME5aZkZDbVNUbWViQV9MUjJCYXppcWVVVlFWLWx3SVRkcWgyRER5c1d2YWlOSkd2d1ZCMnBpYVRKU05lZ3BiWVdacG85UXdlczJkNEdyNFJxYnPSAdIBQVVfeXFMTmNsS09TY2VVTGhHRHFMb29UekRuRkJCbEpNUkpwWkY1WVZHZ0lhM25wMmRCcnV5bnJ2QW1qRm15ZGM2N0hwclVzWmZUbVpvRkdPS1dUXzlMOFhrazJMd3VVY056YmVNOWdWQlR1RUZBU3JiTEZxa0lScndfRkRlZ3JobXJUTl9jM3l3LXBvZDB0czNrNHg3TlN4c1UzYlRIQWVmLUxBbW5CZUhuZ05Ed1ZrLTRzRVhwdzAyLUY5Z2dLSUM1VG9JQTh3VVlyMlVNTGl3?oc=5"
+          "name": "Tribuna do Norte",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEVQWEpPUTNGZXczNkpvcGtUOUczdDVoN19QSVd1Z3pBaEN4ZWJQVHJ3anBkMkFObUc1X25uRXRpWkdwdGlHWnhVbDRsMUx2RGJCeXBtNEZpRnFGMjAtNXJ3c2NnY19rNW5XOFpqLTdQZnNJUFE2SGhtalJRTWh3Qjk0WElsaExrLWdCdmJGT0NDTGJkTlJramluYy14d1J4eW9ybGZn?oc=5"
         }
       ]
     },
     {
-      "id": "b449ea898fce",
-      "title": "A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher' - BBC",
-      "published": "2026-11-25T17:35:07+00:00",
-      "summary": "A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher'&nbsp;&nbsp;BBCInfluencer internada com psicose descobre que quadro era causado por tumor&nbsp;&nbsp;MetrópolesInfluenciadora de 26 anos enfrenta diagnóstico raro após internação psiquiátrica equivocada; entenda&nbsp;&nbsp;GZHFenômeno nas redes sociais, ‘Tube Girl’ descobre doença rara após ser internada por sintomas psiquiátricos&nbsp;&nbsp;Portal AbrantesInfluenciadora passa 2",
+      "id": "014068f6bb55",
+      "title": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer - UOL",
+      "published": "2026-11-29T08:30:00+00:00",
+      "summary": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer&nbsp;&nbsp;UOL",
       "sources": [
         {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndGZpckJESTdWYkZ3eXBkLTBrZldNS29iN0xJLVRXcEw1aHZ5UkdKc2Y3WWh3QmlleGUxNlRhb0FuQUhxclduQnNwM0xaQkdQUy0yX3BDNzZHSTlsQ2EzMmNzVdIBaEFVX3lxTE1WczZ0dUg4UGJTWGd2MlpoS2MwWWEycG5PU1BjOE1iWWdsRWowZHNtMlBTOXVrd2RjaE5Fbl9lNXdIbHpxNW8xMm54MWZiZTZmY3puU1FCamljQ0hCbW9DX2d0XzhXVF9K?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b740b321de7",
-      "title": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
-      "published": "2026-11-28T16:30:00+00:00",
-      "summary": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloPesquisa revela como o cérebro prepara as palavras antes da fala&nbsp;&nbsp;MetrópolesEstudo aponta que cérebro monta \"rascunho\" de palavras antes da fala ser emitida&nbsp;&nbsp;sentidohorario.com.brComo seu cérebro pensa na próxima palavra que vai falar? Entenda&nbsp;&nbsp;TNH1Estudo descobre área do cérebro que faz \"rascunho\" da fala&nbsp;&nbsp;BOL",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDBrQi1EbWJJZnpBVy0wNUhPejU5ang4UWlqSE0tZE5EQm5OYWZWY2lxSXppaTl0a3J1U3ZpS05La0pGY1FiVHZZYVBieldkVGZ0cHVTZkNvc0N6Rk1vc1dUOVFoXzlLOGQ1ay1DU1JqcmdTM3E4TEdWajlHNkNtU2lwZHR4VGItWE5lSmkzeEhjVDIyM0FfVUttWmlHa1k4Wm8tRi1MZl9YcXFQQVA2THQzZjJXalVM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6537b9f61f94",
-      "title": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer - G1",
-      "published": "2026-11-28T08:00:01+00:00",
-      "summary": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer&nbsp;&nbsp;G1Disfunção erétil após o câncer de próstata tem tratamento&nbsp;&nbsp;Portal iGDisfunção erétil: Doppler ajuda a orientar tratamento com ondas de choque&nbsp;&nbsp;THMaisDisfunção erétil pode ser sinalizador de problemas cardíacos&nbsp;&nbsp;AJN1Disfunção erétil tem cura e acompanhamento&nbsp;&nbsp;Imirante.com",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5"
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5"
         }
       ]
     },
@@ -304,14 +268,26 @@
       ]
     },
     {
-      "id": "d9402dae791f",
-      "title": "Tratamentos a laser para varizes permitem recuperação mais rápida - Revista Encontro",
-      "published": "2026-11-27T12:06:00+00:00",
-      "summary": "Tratamentos a laser para varizes permitem recuperação mais rápida&nbsp;&nbsp;Revista Encontro",
+      "id": "6537b9f61f94",
+      "title": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer - G1",
+      "published": "2026-11-28T08:00:01+00:00",
+      "summary": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer&nbsp;&nbsp;G1Disfunção erétil após o câncer de próstata tem tratamento&nbsp;&nbsp;Portal iGDisfunção erétil: Doppler ajuda a orientar tratamento com ondas de choque&nbsp;&nbsp;THMaisDisfunção erétil pode ser sinalizador de problemas cardíacos&nbsp;&nbsp;AJN1Disfunção erétil tem cura e acompanhamento&nbsp;&nbsp;Imirante.com",
       "sources": [
         {
-          "name": "Revista Encontro",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmZtbnFqSDJJTGVuOVdwSHF4T0N2VER3blQ0eGpqQ0RZMl9ROElTTXRKd0JGOUFnbGExaVk5cWtMNTNPeVpFR054d3ZZZWxxSHRkNXFHOElNZG9nNVA3OE9pZWl5THd1eHN4aGo1LTJxekpuSi15TDBFc3UtXy1rb1VfdENiYjN5Sk1HeFprcC14TTFWSW5OZWJnVFFqQ2RpUjNibXp0YVFIQk9TRG9LQkowMGpJNjZkMkI1WWotbUVERUdtV2c?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a5bd9e4123bb",
+      "title": "Câncer de intestino: 6 sintomas que você pode não se dar conta - DOL",
+      "published": "2026-11-26T02:42:01+00:00",
+      "summary": "Câncer de intestino: 6 sintomas que você pode não se dar conta&nbsp;&nbsp;DOLCasos de câncer de intestino e de ovário estão aumentando entre adultos jovens&nbsp;&nbsp;TerraCâncer cresce entre jovens e acende alerta; veja 5 fatores associados ao aumento dos casos antes dos 50 anos&nbsp;&nbsp;Jornal CorreioCancro colorretal: Há um sintoma que os doentes têm vergonha de revelar&nbsp;&nbsp;Notícias ao MinutoCÂNCER INTESTINAL: o perigo de se acostumar com os sintomas&nbsp;&nbsp;Clic Folha",
+      "sources": [
+        {
+          "name": "DOL",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNnZPbHllTjBPZUlBVXBKX01hUVBDa2w0WXZERWZ3dUxweTg2T2c5LXNQaXU3eGoxQm9td21Bc2hVQzAzbjczc2RfV2U4Y240MTdEa3IzY3lMbVZ5M1ZPWTZFbVpYTVBZbTZ0QTFhOGNjd1R5WWc3eGdHcnJIcGZyeng5MzdzS0Zya3E2eGJoY1N1X0lfemhHWG1LSEhPTkLSAbABQVVfeXFMUGJsYWk4OHU0YUlIUDdBdE5EUGprOGZTQVY5eWxJLURYV3h4UHNyUlV5RFlONUVLVEJ5Y0hGeU8tTENuT0cwdFAtb1JZS2NVQUFTVDhseHpfVEpldl9vcTFlVl9laG1mRVd4STBEMVl2VzJ1aTBMS2hQZWRXR2w5RWFncmNIMTFJZGhwQ0ZueGs1LXR4RENvd1V0eEZFcm9WU1FSaGlFUFd6T3NYZ3gzZTU?oc=5"
         }
       ]
     },
@@ -340,14 +316,14 @@
       ]
     },
     {
-      "id": "02bdc573675d",
-      "title": "Que tubarão é esse? Vídeo de pescadores com cabeça de animal das profundezas intriga a web; assista - O GLOBO",
-      "published": "2026-11-25T17:17:17+00:00",
-      "summary": "Que tubarão é esse? Vídeo de pescadores com cabeça de animal das profundezas intriga a web; assista&nbsp;&nbsp;O GLOBO",
+      "id": "007d174c974f",
+      "title": "UFMG atualiza probabilidade de rebaixamento para a última rodada da Série A - Rádio Itatiaia",
+      "published": "2026-11-29T23:55:36+00:00",
+      "summary": "UFMG atualiza probabilidade de rebaixamento para a última rodada da Série A&nbsp;&nbsp;Rádio Itatiaia",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdi1jaFNrWTI4ay1KN0gyMTBuc05VdXo1S243OVFSaFFQaUhmWXlhWFVtSWFOcTU5VTdGQnJJR0t1NHMwYVJuZ3FzUlZ1emdNOWR2STBIdWFvUEE0YkxhZXFFMG9oYTZnSGwzcWhVM19rb1Azc3k2TWhNa2VxU2Q3V00yRTRSRUo2akNINHZ3b1FvUkJXcHVtN3Z0a29PNUVOT3ZnMzMzTHoxMzUzaW1zLU9USjNTQmVOWExSU0EzUXktZG00eFRoR1c2TnRxRVBrWmRFQmRYdU15QzA0RkZobGF5QzUzOTdJUlh0ZDgyZm5sRm1rN3h6RHFhY010UdIBjAJBVV95cUxObUZUckt2RUhhcjV5U0RVQXhlaThWS1RpYzBjTDg0b3pZU29wbmpwZmxrNHJOWFh2UFlxMVFQc251SFRtYld1MW8yZkpWVEZBUVI5RW1tdi1UcmZOazVXWWNtWXowcHhZeENRdjhfYlplSFFuSVdyMFRRMjd4bkFkTGRZOG03MWVkWGRzamtxMWFabXV2Wmtaa3c1U3pEUG9HSjhhS1hDSk03TTBYRnVERTFGQU9qR1FVQkF1Q2MwUnpKSHowdjVlZHU4SkhjZjRzbjNWdWxjRVFxa1doNUFCMjZRMFpqQkhrTWJXdHNoeWM5TjJQcHpQSXpPOWEtYUdfMXByMzVUX1pORUtu?oc=5"
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSmVwcTM3bXhnU2RxNEkwSjlGN205aXJWN3k3OFkzemJvSUtIZEJMVmE5ekhFMlhhNU8tZVVGRkRTNkxicmlOZG5DYlNKUHhRa3Jrc0R2V2NRU1lFQW5sZnJ1cnV5aWJabEdfT1lDTWNta3FWb3QyX3dsMGpPMzlxVmJMQkZjaG1fSGlQS2NGM3RhS3pkSDViSnFHR3c3TzkyaW1PeFhnUlZNdURsZUJhRnhFekZxN05tWEFvVnA3QngtUkhsR2tYQ1VOeHlDNlM4RkZ6V21BTndid1BkbW5NeDVya1hTWjZ3WWdlZmVQMA?oc=5"
         }
       ]
     },
@@ -364,14 +340,14 @@
       ]
     },
     {
-      "id": "4bdb08e3bc7f",
-      "title": "James Webb identifica galáxia de 13 bilhões de anos quase intocada - UOL",
-      "published": "2026-11-28T20:29:10+00:00",
-      "summary": "James Webb identifica galáxia de 13 bilhões de anos quase intocada&nbsp;&nbsp;UOL",
+      "id": "ae706a47a5fd",
+      "title": "Opinião - Mensageiro Sideral: Missão europeia avalia estragos após impacto de sonda contra asteroide - Folha de S.Paulo",
+      "published": "2026-11-29T12:00:00+00:00",
+      "summary": "Opinião - Mensageiro Sideral: Missão europeia avalia estragos após impacto de sonda contra asteroide&nbsp;&nbsp;Folha de S.Paulo",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ2ZpbG9RWkhLYUhGX0otWlpNWXRGVjQzczF0TkxTOXdnUU1FeHM2ZXNpMV91YmZNcmkxaTdwbVpSQm9laXQ4c3JaVEY3WldQcE9OTDJjSTVOeUk0dmJIZThQUm1nMXQ4ZDFTenZSNmlFSlFueXhobndwcjBZaW1yRGRHOTMtZFJfS2tYcHJrS2s4dGMxN1VSMm5WVUVEQTl3eTNPekJXTjJ6cURuX0Z6RkNRTFZXYnY5MUhwUmZFU05uU2YxWUE?oc=5"
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDJibDJoTUZJQkI3VzR1YUZienhrUHJtVG1uZ0drU2xvZHdxX0phREFSSGNiLWlfZWMwRklPYWlFUFdZbi1HRnFrVVN1Q2F2SDJqSEtSTWNRRHoyWFVDZndoNE9tYWVySmMxV1VGQll1UV9aekROM0ZOcE1pWUxoVnRBX0VEVG1JcWpiaWVrOE1Oem9IMTJkbVNLdC1IS29SWlRVRzY0N1RNRnFlS21ORnZCcFBJMEtON3NoN2ZueXU0RTkwMTlkcXZ0eTIydTJiTTFkQ29B?oc=5"
         }
       ]
     },
@@ -388,26 +364,14 @@
       ]
     },
     {
-      "id": "88f88b1ddec8",
-      "title": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo - Globo",
-      "published": "2026-11-28T17:25:35+00:00",
-      "summary": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo&nbsp;&nbsp;Globo",
+      "id": "faaf25e67507",
+      "title": "Nave espacial chinesa retorna à Terra, e missão é considerada 'sucesso completo' - O GLOBO",
+      "published": "2026-11-30T04:51:40+00:00",
+      "summary": "Nave espacial chinesa retorna à Terra, e missão é considerada 'sucesso completo'&nbsp;&nbsp;O GLOBO",
       "sources": [
         {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFZNXzVHTTI0d0F6Q0NzbUhtQVhJcjVEV2dtRnhpVUJGblUxMFMyNzRjWUFoR3otNG5nMUw0a1dyWEtRcENWWnVmZVo5SVpHeWhRbzdaM09hMHI5TTQ4OWRMcDlwRG4xbmMzRmt3bWpCZVNXUVNXVGZ4dmlTdGt6dnl3dDhDbW5NYUN4djRjMmNuODlaWXhmZDV5NkRzVzNQRWlSQkw1d0Q3b1NKQVgyNUcwU2JMSUZ1SEVSQmVUYU4xYS1aa0l5Z3FsNFVUakHSAd4BQVVfeXFMTTVWQ1UtZzBscE5NSXdmOUpZQTFRaHZyZzVOOU0yVjZyMUNqNFRtbU51bWhxRlNsQnBnOFh6Y1NkMmd2M2UtV3JWWG5UNC0zSGxtSThXMHdCZVdWVDJkc3VkbmdSaG1zLWtUWmlpQjBVUWhXMjQ4dl8zdVRzd1NmNEk1X2Z4VWFEeTA4bVp5WG01YzVGZ3g4ZGkzTklHUWdvRnZMMUhjem00OHBUOE1EOGVVakNDb3BzTlVpSW16TXU1cHdBRkJ1MHZWY3JiM1BhUGVBQWVCTWRkMURLQ2pn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0e713fcfd6dc",
-      "title": "Cientistas encontram dezenas de espécies potencialmente novas em montanhas da Amazônia - BBC",
-      "published": "2026-11-26T19:02:37+00:00",
-      "summary": "Cientistas encontram dezenas de espécies potencialmente novas em montanhas da Amazônia&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNk1GY1ZIdXk0UTFTSHRsazZodW50NU56VUVIa1dLaWdMTWVRN0tWRHpaRER3Qnk3QnpzRzBiNmpPa0E0WUNBdmlweDRvb0lUcHUwNmZvbXI5ODVGNW5uUmxzY9IBaEFVX3lxTE55TG91U29vb2Etdkd2dG01TXVmQUZ0SFhFT050cWRMRDNiRGlfTDZIbWl5S3NUenpCMzZKNTdNYkxXWUw5NnJPVTk4TG1LejdiUkRXNU1yMVBaTTdjZU1KVnZvRVQxX1VJ?oc=5"
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVFA0LU9makVKcHI4M18tRG9qb003dEFRNEJiN2RmMTgxclA2ZllqX2o4WE04TzJFbnlZOHJibFR6RXY0b0JBbjdENGdpQlFFc0dabWYzNkhUdzlSU2hreTQtUDJrNU43cFRnVkFCNkNjejNfemxfYmt1V1FlbFhrMEdnREFaZ2xVWERFMjF3ZU16ZlpicnZrbjVWTjdaMG5pS1Mzem5FX1g2Q3dYcklOTUhPSm9DbjRmVy1GNTBjRFhHLUFoT1lsejJBU1pXZ9IB3AFBVV95cUxNOGFyRGdNN0Q5cnZUekhQS3ZiaHJWNHJBVXo5YzF6OVdBUWEzOTVEUnE2YzZwblYySnNOR1NiZHBoci1QSEdnbnJwVEc4enZBdlBHZC1fVnBBZ09oZ1RZMUJSbnBUQlpqX0htMXhXcGFKNW1sSFNpS1Zna19YSGRtby1la0tVczNXek5KVENtcmlMNzhJNXJCQUNIS1A2eWJwRFlObFE0ODNEd25SamtLSW9JWWRLQ3BWblA4RmFmVjQtaHZFa2VpeVZ0SDBSLWNweHVVRVd3NjR1dmRG?oc=5"
         }
       ]
     },
@@ -424,38 +388,14 @@
       ]
     },
     {
-      "id": "ae706a47a5fd",
-      "title": "Opinião - Mensageiro Sideral: Missão europeia avalia estragos após impacto de sonda contra asteroide - Folha de S.Paulo",
-      "published": "2026-11-29T12:00:00+00:00",
-      "summary": "Opinião - Mensageiro Sideral: Missão europeia avalia estragos após impacto de sonda contra asteroide&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDJibDJoTUZJQkI3VzR1YUZienhrUHJtVG1uZ0drU2xvZHdxX0phREFSSGNiLWlfZWMwRklPYWlFUFdZbi1HRnFrVVN1Q2F2SDJqSEtSTWNRRHoyWFVDZndoNE9tYWVySmMxV1VGQll1UV9aekROM0ZOcE1pWUxoVnRBX0VEVG1JcWpiaWVrOE1Oem9IMTJkbVNLdC1IS29SWlRVRzY0N1RNRnFlS21ORnZCcFBJMEtON3NoN2ZueXU0RTkwMTlkcXZ0eTIydTJiTTFkQ29B?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6e70bcd24660",
-      "title": "A psicologia afirma que a geração que voltava para casa a pé no escuro e jantava cereais não apenas sobreviveu ao abandono: construiu um sistema operacional emocional baseado na autossuficiência: Fotos - www.purepeople.com.br",
-      "published": "2026-11-28T08:59:00+00:00",
-      "summary": "A psicologia afirma que a geração que voltava para casa a pé no escuro e jantava cereais não apenas sobreviveu ao abandono: construiu um sistema operacional emocional baseado na autossuficiência: Fotos&nbsp;&nbsp;www.purepeople.com.br",
-      "sources": [
-        {
-          "name": "www.purepeople.com.br",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSWM1SzdpY3BESzZ5ZzVjS2tpcTZkLWhGX09oZlNuQ09yTUJVTUVEek9OQjlZWHlmZ1Z4MFc1Q3RLYkljM1k5SFd6d25SdlJxdUMyamZLSXlGZVNwYjdoZG9aVlJyYjJhZ09jUDNPSnl1ZlZCM0pwMHVzT2h3dzlpTEdHaERUNVdEejBUeGk1MW5sdWNVZ0ZkbG5tQ2NjNk43VV83YUw0U1Eza1BiM3daclJiQlE1ZGpxYkZ4VFJjcTRlQ0JRUENVNDFpb1dlYjNFRmNzQ0NKbktTX1hfZThrVzhtYVhfZGZYMndYNC1vbjg5aEVob0xHS0RxTEYzU19adDlYeHNGZ3h3aVlQRTkxdVJ0Rm9KYUcz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6cbf2f4534a3",
-      "title": "Por que os europeus estão comprando cada vez mais minicarros - BBC",
-      "published": "2026-11-28T16:27:17+00:00",
-      "summary": "Por que os europeus estão comprando cada vez mais minicarros&nbsp;&nbsp;BBC",
+      "id": "0e713fcfd6dc",
+      "title": "Cientistas encontram dezenas de espécies potencialmente novas em montanhas da Amazônia - BBC",
+      "published": "2026-11-26T19:02:37+00:00",
+      "summary": "Cientistas encontram dezenas de espécies potencialmente novas em montanhas da Amazônia&nbsp;&nbsp;BBC",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vYmdOT1hzWi1pVE1fVGh1ZmhqYktOdHB0MjRZbEJueXZ2amhWZ3RVejZCV0xuNTBPaEhuMFVDbThhM2steTlWTnVlS1RtTUZCOHZQT1lEek5SNmYtRzJQWkJlb9IBaEFVX3lxTFBrUk1jZzk2X05qV2o1b0prelhYVzdYem9EbXhHLW05WVlKcVd6RDlOeVdqaGlBZGlSaGlaclpqLUt2d1RfOVdCVWRUb2JFRG9yMUlkbWYwWnlhQktDSnlzUnRSYnpOenVI?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNk1GY1ZIdXk0UTFTSHRsazZodW50NU56VUVIa1dLaWdMTWVRN0tWRHpaRER3Qnk3QnpzRzBiNmpPa0E0WUNBdmlweDRvb0lUcHUwNmZvbXI5ODVGNW5uUmxzY9IBaEFVX3lxTE55TG91U29vb2Etdkd2dG01TXVmQUZ0SFhFT050cWRMRDNiRGlfTDZIbWl5S3NUenpCMzZKNTdNYkxXWUw5NnJPVTk4TG1LejdiUkRXNU1yMVBaTTdjZU1KVnZvRVQxX1VJ?oc=5"
         }
       ]
     },
@@ -468,6 +408,18 @@
         {
           "name": "Brazil Journal",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcE5rcTZzWUp6U24tMlBKVS1FYUtmWjhCaU54X29KTHZJUlNJR2dGbTVFRlNEb3BjMU9PNkx0eUs1LWxwbjBmVllpN3J1QjhVbWoxOWI4LWlvNzJFV3lqVGk1X3FCUk1QbjlQbS02T3d3SkxaazVremQ0aUl6bGFiOU16N1c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6e70bcd24660",
+      "title": "A psicologia afirma que a geração que voltava para casa a pé no escuro e jantava cereais não apenas sobreviveu ao abandono: construiu um sistema operacional emocional baseado na autossuficiência: Fotos - www.purepeople.com.br",
+      "published": "2026-11-28T08:59:00+00:00",
+      "summary": "A psicologia afirma que a geração que voltava para casa a pé no escuro e jantava cereais não apenas sobreviveu ao abandono: construiu um sistema operacional emocional baseado na autossuficiência: Fotos&nbsp;&nbsp;www.purepeople.com.br",
+      "sources": [
+        {
+          "name": "www.purepeople.com.br",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSWM1SzdpY3BESzZ5ZzVjS2tpcTZkLWhGX09oZlNuQ09yTUJVTUVEek9OQjlZWHlmZ1Z4MFc1Q3RLYkljM1k5SFd6d25SdlJxdUMyamZLSXlGZVNwYjdoZG9aVlJyYjJhZ09jUDNPSnl1ZlZCM0pwMHVzT2h3dzlpTEdHaERUNVdEejBUeGk1MW5sdWNVZ0ZkbG5tQ2NjNk43VV83YUw0U1Eza1BiM3daclJiQlE1ZGpxYkZ4VFJjcTRlQ0JRUENVNDFpb1dlYjNFRmNzQ0NKbktTX1hfZThrVzhtYVhfZGZYMndYNC1vbjg5aEVob0xHS0RxTEYzU19adDlYeHNGZ3h3aVlQRTkxdVJ0Rm9KYUcz?oc=5"
         }
       ]
     },
@@ -496,230 +448,14 @@
       ]
     },
     {
-      "id": "4619a621ed29",
-      "title": "Arthur C. Brooks, professor de Harvard: 'Metade da sua felicidade é genética e um quarto é circunstancial': Fotos - www.purepeople.com.br",
-      "published": "2026-11-27T21:56:00+00:00",
-      "summary": "Arthur C. Brooks, professor de Harvard: 'Metade da sua felicidade é genética e um quarto é circunstancial': Fotos&nbsp;&nbsp;www.purepeople.com.br",
-      "sources": [
-        {
-          "name": "www.purepeople.com.br",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQOEh0MHNCSy04eXRNSDlOYTRSWlB1cnloX0kwR0Y2Rmh2NGFIUmphaGxUamJzX0l3a3FnYlc3WVQwZy1waFR4dkVBS3dSc3lMa2pKejdKR25lcWJ6eXVpQUg0QUhmeWU5aXFaMkJUeWtOLVk2UVFWU3BPbXNaYkVnV0FleVU3SldfdUJHZzRmZ2NreTN2M2lyRlYtR2dNeEhZRmo3QjV4UGt2QklnVXdCS3JwV05KM2JReWV2dHdudkZpTUV3dWRiS2tHMHNLUzB0ejZJM3pTVkQ0bjFqelQ0NnItbUpTTjliNEJXbnNmVTQyeWpvRUUzb0tpR1VzV0F3R2dRVHdqTkN0SzQ2LWpoeGtGTXUybzlQa3Nr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2112a854e024",
-      "title": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia? - Minha Vida Saúde",
-      "published": "2026-11-25T16:52:47+00:00",
-      "summary": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia?&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMkFEQWNPUmNJVG1KQXpQVlk3S2FZbVVqd0VMUERyTUVWRXlTTWtsTWh5endLMEdvUzhXZWlVaDJDeXNhOFRzVXJSMVhTZFFrdGRTa3ZBaWh2OWJWOWk3LdIBZkFVX3lxTE1jRWRmdVowemJPTU5kSWEzU3Q4N21CcGp1TXlmYTNCbkRZdlVOdUl4LS1IT1hIQmltWUwzQ2VSdGRqRWY3VFZhTTRnLW1LdWw2WUFtNnRkdDJhM3ktcmwzdnM0Tk5vZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1e9dc0bdb3e6",
-      "title": "CNPq divulga vencedoras do 3º Prêmio Mulheres e Ciência - Governo Federal",
-      "published": "2026-11-27T17:47:00+00:00",
-      "summary": "CNPq divulga vencedoras do 3º Prêmio Mulheres e Ciência&nbsp;&nbsp;Governo Federal",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTN4anZmRDNnYksxMTIxbVh3N3N6R2tOZVFSQlI0dUdGN1JGZTVDemlINGg2V2hNd09JOTd4WjA2aTVBVEs2LUJkLXBEN0hCTVh3ZEotcWJMOTl3QkJNNFBMYjY2aDQ1aWIzMTNTeFpDSWJRMmljbWFsRFdjWnROcGRsVUYwYWlQVWlTRkJVWFNweFdlMEpIR0hNYklLakdfMGc0eU1ReU8tcEZ4OC1ERw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "43f71c77c003",
-      "title": "Humanoides e humanoides - - A Terra e Redonda",
-      "published": "2026-11-27T16:05:06+00:00",
-      "summary": "Humanoides e humanoides -&nbsp;&nbsp;A Terra e Redonda",
-      "sources": [
-        {
-          "name": "A Terra e Redonda",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12MWJ6MFZSRWI1S1NiMUxXa2NPckV3anF3MUM3OGExbDVzVDNaN01Fd2JhdW1lNU9PLWRkWmoxRWkzSXA2dmhiTXNJTkRSbFNCdWl3Z1UyRHN2bVExYnRXNC1WRzY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d37e82fed9dd",
-      "title": "USP abre 10 mil vagas em curso gratuito, 100% online e com certificado, que será realizado em janeiro de 2027 - Hora Brasil",
-      "published": "2026-11-28T09:45:23+00:00",
-      "summary": "USP abre 10 mil vagas em curso gratuito, 100% online e com certificado, que será realizado em janeiro de 2027&nbsp;&nbsp;Hora Brasil",
-      "sources": [
-        {
-          "name": "Hora Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOajZwdnZNckJtbEc3N1plOEpwLWtGdkdfUmxjZVNDWG43cFg5c2ZYM1dEYmtIcGJZYjVtT0lfQmI1Y3dLN2I2RlFDWFg1TWJSNkpUM2dSZUhpeEZRQWxVbTlfWU93REpsYkU1dXpZamVwdVE0b2JPTDhuSGw2TWQ2UmlGOHBjT0tvd1JUeUZ2Y2h5TXRjck5NUXpEaDRMZUNnS2czeER6d2tPQmZDVW13V0hvZGlLRXFBT3dNcjJ0VmZ3LVotaXVsOVkyeHduV1pUVGZaeXpiNzBpcFRGeHVVUEI1bw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a0976a886078",
-      "title": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego - DW.com",
-      "published": "2026-11-28T21:21:22+00:00",
-      "summary": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego&nbsp;&nbsp;DW.com",
-      "sources": [
-        {
-          "name": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnZuYTlIRlpodmdVVXdCbjhIS3hCYVFzUEE5QlIwNDJmekRiT19qZkZSaXhWTTZUQ1BQV0tfTHJDeHhjODNfQUpWaDVBQnRCalh0LVZzOUplSm1aQ01VaXJ5SnhuQm5MN0NtQ3FWdTFqRVp6S1c2WEZTNUNWTkhCd3JSb1A3RFpMNl83NC1VZDVDSkNWa1pFZXNlMElxX2llelF3N0hBdTNnZ0Q5Rk9oVmM4UldiVUXSAbcBQVVfeXFMTXdkYUZOeEJtOXo4WTlZU3RLcnpfYUJGSTBPUG51ejVzMlJ1S010R3FaVVVJOTl1Zk5NQzh6aEpiS3FZb2Z0Sjg1ZWVzUURDc2ZjaUJXRExjSU1pSHNxVEFEZ3lWQVNaZDI5RVZlRndmcHJHeDZabE5ZVW8yZm5Gb2ZEdWVJYWxvY20zdlhZS0RUQ3NzY3hYNE1MQjBVSzVZR2VnOFIyMVB1bEVRVFRzYi15WWJHUTlr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d7d5ae29269f",
-      "title": "Arqueólogos descobrem pedra de 5.300 anos entre ossos humanos que atormenta pessoas até os dias de hoje e com o tamanho menor que uma uva - Diário do Litoral",
-      "published": "2026-11-25T14:59:00+00:00",
-      "summary": "Arqueólogos descobrem pedra de 5.300 anos entre ossos humanos que atormenta pessoas até os dias de hoje e com o tamanho menor que uma uva&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZGhfYlF4dHRpcFN2eWxMcV8wbEpPV2k0TjRhR3hWMFVKV2ZzMUZOZ0JOcG1HNWZMVnBmZHN1dHB3VElBb3hGRmNkcXVLRS1RV0VPRnEwNDlWZVdSbDFWMUNNVnh6c21qenZXX1NFM3ZMaU5MZlJkd1Z2R29kaTJKQ1haZk43eGtEZXdJbndRdGNtYVJLNjI4R0pFRU9ISU10TDhDcm82RFFqRDNRTVcxUGJSd21tU3FqS2dXOVRGV1JBekpmZTNrLUhRV2V3UzcyQ1Vvc3plTG81WlQwc2ZrLVVuVUJWcjVwcFhSdzhCNVdQY1plNmpudlp1eFF3RFVTTmx2MGNJcmI5R2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "42c2e03307fd",
-      "title": "Gustavo Xuxa, ex-Grêmio, está em coma e tem quadro neurológico irreversível - Correio do Povo",
-      "published": "2026-11-29T17:48:18+00:00",
-      "summary": "Gustavo Xuxa, ex-Grêmio, está em coma e tem quadro neurológico irreversível&nbsp;&nbsp;Correio do Povo",
-      "sources": [
-        {
-          "name": "Correio do Povo",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFhwMl9iV0lrRHpzZTVfRUtiTThPYk4zb3VadG9VWHJOMHM4Qmg1dXhBWlk1ejY0QmdoeUxvRWllZWNaX0xCbTdTMFBDUmRBOVVSaGpjRDBzMnBObUt6RERYdUFlVWlHelJHT0ZfeHRqSnU3elFUQ0l4bTVIdE9WanZIZXFvSWxWZmpqUnh6UUZiTXZNTDNUS3QycEZ3b2V1R0JGdF84ZW9rNVlhYzN3UHZBSWZTdXFWNkYyUHVqMlFKV0k2UXI0YjE2X1pBb25TMlIw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e023ac2b26bb",
-      "title": "Vídeo mostra filha de influenciadora dando choques nos pais em RO; Física explica fenômeno - G1",
-      "published": "2026-11-29T14:33:46+00:00",
-      "summary": "Vídeo mostra filha de influenciadora dando choques nos pais em RO; Física explica fenômeno&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVS1QbTJIaGprVmFyT3hXWF9odnFLUEdWakt0Zi1iMm9FTHVDTmVuNHlVakMtSXpEdFRPQjIzc09uSll6N0Njd2VYOS0ybTYtOVBidXVVRHVyOE03Q2JLMmlQSUhIRENGNmhBV3V2b0dDRGZjenB2NHJIUzFPTDdYOVFPME1HQTBmRDZfYlZXTWZwY25aT0FUM25KMzRBOURPT0VicVRzWVkxMGdZSFVWRGt2SW8zaHAwS2dtcVBlU1l1YmlFMy1SV2hxaTNNc0ZPazNBbTVzSlFCNk9xNHZvaUkzZ3Fucmw4djNWZ1haYk3SAf8BQVVfeXFMTjBPQVpnUFd4ZjdoRkFiSFNMMldKaFJtZ0lfZ3B1eU1kMGRhOEc4cFNIUWVPVVJQQ3BNTE1zTDlqd1FaTmhYV1BURV9IQ0VxdlNPNF8xSzVmMHdoNU12X1NLei1BSHRFX01FUWF5VWFsRWd0MXpZb2RZcjhMeTZ4U1ZwNjFhU1gzMU9yZHg2SFgzNkVEQ1NxcUFCNG9VeHdqRHlFSTROZVpGNUlUMGloamJBQTVzamdlVnZxczZUWVdOSzlkVEs5Wi00RDZFMEdZUjEyczlmUUxHV3M1eDNjQlJ6b0x1QVRFOW5ES0NDWnc3X2gtclJhbXAzNV8tclFN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b2780597040e",
-      "title": "Análise: game da UFBA quer ensinar como se monitoram corais - CNN Brasil",
-      "published": "2026-11-28T17:49:28+00:00",
-      "summary": "Análise: game da UFBA quer ensinar como se monitoram corais&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUlicXp6TlE5bldTck0tMl9YWVgyZHowX0JLU3JKaEM1cHhjcjk2UGwtdTktNVpIUnBkdTFNcFVNNGpLU0JIZzNnck9CVWVoX2V0Q1ZhRFk2dVJKa0NhX3Zfdi1OdmpZRW9OSUVVemVvd0I0MEtMcWt0V3ZhLXkyUWhFZDRrWkZLOGpNUzk4RVVyZG1wXy00ajdTUDYxbzh0Q294MmhBRENjRjRTbkVHWXlfNHNIdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ff37c88e7227",
-      "title": "Estudante do DF vence desafio da Nasa com plataforma que monitora queimada - Metrópoles",
-      "published": "2026-11-29T08:00:00+00:00",
-      "summary": "Estudante do DF vence desafio da Nasa com plataforma que monitora queimada&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2tXVGhtOTluWjgtYVhxc29vemthN2VzQU9nYmNaemhaUVZySnBuV3JuaWo4WmlGV19aUVlYYlhvQTB6VHZrOHdQTmNiWWJzdkVkOGw1S01fR3JUeHFka1NheTRSajBfcWdkcEc3MlVwYUhZRGtYZHZBTUNQcHd0SWoyc296MG5RNko5SGh6d0IzcU9LM0FsdkJIUzV1ZjYzd05jM19MVHBzbmhvM0NVeHNuR01ZSUxJb2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f878770e0404",
-      "title": "Psicóloga e doutora em Neurociências: quem era a mulher morta pelo irmão em Canoas - GZH",
-      "published": "2026-11-27T01:40:18+00:00",
-      "summary": "Psicóloga e doutora em Neurociências: quem era a mulher morta pelo irmão em Canoas&nbsp;&nbsp;GZH",
-      "sources": [
-        {
-          "name": "GZH",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVm1jTGw4bTNGUUkyc1JlWVozN3U0ZUNmS2dqTmF0STlXQ1UydGVheGlvWThSc2VxcnM4R1dFR2RzOGZYSjJKb0Y3aEgzdlB6YUpvb3RvQ3F2eFlkYXpFU2dJX2xOYnRNbkVDdF9IdDRGOTQ2Q3Q4elFFNm4tVW9oak5UZlZPd2RxNkFYMXdoM2lWV19hZDVGU2NlbFlVUkdSTDBQaFBMWkxXTHI2aG1EQmR5eEM4clRyNG5UbGl4NmFtc0hYcVp5MDhGRlNvTVhtWlh6RGFpanpEUGFqVVJpTVIzOHNZSVZSSHdjU2hiUlh5bmF4ay1jSGRsb3dIWTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f18a1e64618f",
-      "title": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.” - Minha Vida Saúde",
-      "published": "2026-11-29T10:03:37+00:00",
-      "summary": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.”&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByWDlnRGJHYkNZQkdKckZKTUdyY0xnUjRfdmd3Q3hJN3lxbk96Sm5ZcWk2cy1uWV9CVkVLRV9zMXN3ZzZwM1htUGNSSkd5VzB5c0JmR25zY2U1M3kzYzZFStIBZkFVX3lxTE1YX2hWZlZJNXpYTzlfVEwteDdHM0Zsb2IzOWFUbEZLZ1QzVDBOcmN3N0hSYjZPanJvUm5qaVdKMXlDaHFWcWdwUHd1bHZSQjJPaHZ6UWVDdDFRWjlEYWRNb0V2cnhzZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cf1c01c0417d",
-      "title": "A brasileira premiada que descobriu 6 novas espécies de tamanduá: 'Não conhecemos quase nada da nossa fauna' - BBC",
-      "published": "2026-11-23T12:41:15+00:00",
-      "summary": "A brasileira premiada que descobriu 6 novas espécies de tamanduá: 'Não conhecemos quase nada da nossa fauna'&nbsp;&nbsp;BBC",
+      "id": "6cbf2f4534a3",
+      "title": "Por que os europeus estão comprando cada vez mais minicarros - BBC",
+      "published": "2026-11-28T16:27:17+00:00",
+      "summary": "Por que os europeus estão comprando cada vez mais minicarros&nbsp;&nbsp;BBC",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZURlUDdIWjh5M3dDUkxQblFfTVJmeGJDM3Vudk1LMU9oZnZ1YUxRWTkwZnFrLWtFWlJhVkN4cnlfVlo5SEtMc0pZRDBhem1pVi1VcGlHWmxuUHlOUWxiMWFnVdIBaEFVX3lxTE9Zd19faGhZckdWYU5kSE1qZmNEbUNscWtYVm13cElVaGxSVEdTblhMbzZYU1FETFpsZF91M0xUbk9VbERDNVZ6LTNnZXJRYjJlVi0xUjlrMVZ5MUtJUm40UkozU0NENG82?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "49c13267ffdf",
-      "title": "Alcântara (MA) deve ter lançamento de foguete sul-coreano neste domingo (29) - Folha de S.Paulo",
-      "published": "2026-11-28T17:03:00+00:00",
-      "summary": "Alcântara (MA) deve ter lançamento de foguete sul-coreano neste domingo (29)&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVldoTjdCZ3NKaGd1UXBwUDNnYlB5RV9QaF9kQ2gyZFdHY1d6X3Nac2gxd2dwbHpqd0wwRERjWHgwQWtnVGJaYjk3MEUwVWRieTBXdzdQMHk2ZUlhMjJQdVA0ZnI4TUowVzhNdXBCSTRHdWJFeExPZHp4czZ0azVfdVg0RUEwRVV2NlN3Z0hISWUwWjEwTVh5blQ5eVFfMkZ3M0dCdkxmTThTbGotczE2ZHFmX1Q2UU01MkdrbkJiT1dxZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "581ed13eb8d0",
-      "title": "Além do forró: em Itaúnas, a noite também é para ver a Lua e as estrelas de telescópio - Folha Vitória",
-      "published": "2026-11-29T12:00:00+00:00",
-      "summary": "Além do forró: em Itaúnas, a noite também é para ver a Lua e as estrelas de telescópio&nbsp;&nbsp;Folha Vitória",
-      "sources": [
-        {
-          "name": "Folha Vitória",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcVptREE4NWJDZWUzUlJZOTNOZDZSeTYwZEt0ZXgwRzBhdEdUc0ZaekYtYW1jVTg4R0dmVzBpNXJKU3JKWG9aejg0SjF6a2hVVnpWTHFaM0hPS1VxejBKWXZqNm1oR0RLLXQtUzJmcDczWkFSRnJaanhvV2l0LXQzckVFaF84bldNamRj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b940e2dc04c8",
-      "title": "A psicologia confirma: pessoas que preferem andar sem ouvir música ou podcasts não o fazem porque são ultrapassadas; entenda - Rádio Itatiaia",
-      "published": "2026-11-29T04:07:37+00:00",
-      "summary": "A psicologia confirma: pessoas que preferem andar sem ouvir música ou podcasts não o fazem porque são ultrapassadas; entenda&nbsp;&nbsp;Rádio Itatiaia",
-      "sources": [
-        {
-          "name": "Rádio Itatiaia",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVd6M01LQUtNN19iYTctWGdRM0NQMXBTam5iOTVsQ1oxWkhxN1RQeWtZVGFCM19vdjdwQWM3MWJ4d1g1LXpsQl9zX1RSYldrYjYtbklid0R4RWRTXzhBR1Z6UlFvZmZNVi1lRC11aTRSOFdxMnpxUkstSklxQnRqcU1PSFcyaVVNSVlYUHFEQVpnVDhsaTRvYmczbDNWcXF2TXg0eWZDcHJucnBOWjVQN2w5UWFxRFJjRTBYVTNoMGl2Vm1LYkE1R0lYZzVhYWh3ZlNHVHR4aFZ0bUFod21hNk5XSy1pRjFkWnp4Y1liZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "889aff04aa4c",
-      "title": "Peptídeos populares na internet podem ter bactérias e até favorecer tumores, alerta Átila Iamarino - Jornal Correio",
-      "published": "2026-11-28T19:04:37+00:00",
-      "summary": "Peptídeos populares na internet podem ter bactérias e até favorecer tumores, alerta Átila Iamarino&nbsp;&nbsp;Jornal Correio",
-      "sources": [
-        {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHZ0YWs4MFpZRFJBMEdHTWd2SDFTLWo4djNzclpDQkl1LXpwUndqNG9aLWhFQ2ZpTE5IdHNWVURfRTVmaGFwUlJpZnR5QXItcU5UNVRDejRWV1hXTjd3bEh5b0M4U3pBTVNlV0NBUEpHMkRwcUhMeFdIMjNkVjRETXJrZEdGRWRPVktCdzRldHhLaFRwd29PT0xQWGo4ajMtUHFqWllOeFRuVjlXaVhnZ1ZXZHpSQ25XNjJvb2paaEVsR2lESk05Z2JDVW5EZ3hBNElBMmowT25lQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a5a4c489d201",
-      "title": "Aluna do Colégio São Mateus embarca na segunda-feira (30), para representar o Brasil em Olimpíada Internacional de Matemática na Tailândia - Portal RDX",
-      "published": "2026-11-27T14:40:14+00:00",
-      "summary": "Aluna do Colégio São Mateus embarca na segunda-feira (30), para representar o Brasil em Olimpíada Internacional de Matemática na Tailândia&nbsp;&nbsp;Portal RDX",
-      "sources": [
-        {
-          "name": "Portal RDX",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOY3J2R3ZaQ3VfWVhIaDg4REllQ0ppNFFsUm5zRHJPa3k5M3FGSDBYdVluUnItNFZNNE81WDlvLWszS04waXpXaFRDN3haaXBwRXpCazVlcThHRFlPZFZ6Q1VJbnpycXo4QlVWOWFwbHMtc1FiTnVzWFdpdEFrVFlYdWF4c0o0RVRpSTdWNWpwRjdvaWM0MlZfNGQxb09EU3QyQktXbV93eFlFOHA1QnU1QVFSeUQ5Vm8tclRwdkhRckF4dGNRVWxkTzAwYlZMZldnV3JCT3VnT2ZDdjlXLVUxQWNJWDM1bkZyY1Y4cnlHRkhVQ254UTVLcjhMLWpmTjZTWVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vYmdOT1hzWi1pVE1fVGh1ZmhqYktOdHB0MjRZbEJueXZ2amhWZ3RVejZCV0xuNTBPaEhuMFVDbThhM2steTlWTnVlS1RtTUZCOHZQT1lEek5SNmYtRzJQWkJlb9IBaEFVX3lxTFBrUk1jZzk2X05qV2o1b0prelhYVzdYem9EbXhHLW05WVlKcVd6RDlOeVdqaGlBZGlSaGlaclpqLUt2d1RfOVdCVWRUb2JFRG9yMUlkbWYwWnlhQktDSnlzUnRSYnpOenVI?oc=5"
         }
       ]
     },
@@ -736,38 +472,146 @@
       ]
     },
     {
-      "id": "6e978ac96f44",
-      "title": "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial - BBC",
-      "published": "2026-11-27T18:34:04+00:00",
-      "summary": "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial&nbsp;&nbsp;BBC",
+      "id": "4259c7a7d286",
+      "title": "Por que algumas pessoas não gostam de comemorar o próprio aniversário? A psicologia explica - Rádio Itatiaia",
+      "published": "2026-11-29T20:17:22+00:00",
+      "summary": "Por que algumas pessoas não gostam de comemorar o próprio aniversário? A psicologia explica&nbsp;&nbsp;Rádio Itatiaia",
       "sources": [
         {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xWi1FS2gxeFZpSnowTmdHb092TW1iYk8tUURwM1lER2RNY2YxQlpGbEJTTTJDdTlfYkFQdnM2VDRESjk1X29CX0ZzUk9LTDNBajJuclZqZWZCYkVwUTRGeG9lUdIBaEFVX3lxTFBVbEUtdkpPbWV6NFFlWjZhU0JNZlFiVHJLOGI1SEZ2eE1nV3hlWkk4NFJ3SC1NVFlEaTZ2cTZXTW1xRDRUV0NwZjJxQTd2Wng5UnBTeVVUQndMMTM3eDZRSXMwMVBmTVdk?oc=5"
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2RQZnRjZjltalg0Qjl1bjZJVG00cnhNV2NVR0FUWkRleEljOEpoal9saE5LNnpYTFB4TzVsRVhmV0Zqcm9RNkZBZzBpMWk3VEN4bThMMFJBZVVUb3E1MklodC1sd0t2US1ZLThMODdjS0g2Q09YNVU4NzVPUVlYOHdjMWtsVHVBMDVOanRHQWhEUHBVZTVJM21XRU5BamRnLW1jSWM0dVMwQmp5MWRMYzI4eThubWZPUTc0OFQ4RWJtNEdi?oc=5"
         }
       ]
     },
     {
-      "id": "6cb6afd0e854",
-      "title": "O efeito surpresa do El Niño no Pantanal - DW.com",
-      "published": "2026-11-27T10:46:19+00:00",
-      "summary": "O efeito surpresa do El Niño no Pantanal&nbsp;&nbsp;DW.com",
+      "id": "e023ac2b26bb",
+      "title": "Vídeo mostra filha de influenciadora dando choques nos pais em RO; Física explica fenômeno - G1",
+      "published": "2026-11-29T14:33:46+00:00",
+      "summary": "Vídeo mostra filha de influenciadora dando choques nos pais em RO; Física explica fenômeno&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVS1QbTJIaGprVmFyT3hXWF9odnFLUEdWakt0Zi1iMm9FTHVDTmVuNHlVakMtSXpEdFRPQjIzc09uSll6N0Njd2VYOS0ybTYtOVBidXVVRHVyOE03Q2JLMmlQSUhIRENGNmhBV3V2b0dDRGZjenB2NHJIUzFPTDdYOVFPME1HQTBmRDZfYlZXTWZwY25aT0FUM25KMzRBOURPT0VicVRzWVkxMGdZSFVWRGt2SW8zaHAwS2dtcVBlU1l1YmlFMy1SV2hxaTNNc0ZPazNBbTVzSlFCNk9xNHZvaUkzZ3Fucmw4djNWZ1haYk3SAf8BQVVfeXFMTjBPQVpnUFd4ZjdoRkFiSFNMMldKaFJtZ0lfZ3B1eU1kMGRhOEc4cFNIUWVPVVJQQ3BNTE1zTDlqd1FaTmhYV1BURV9IQ0VxdlNPNF8xSzVmMHdoNU12X1NLei1BSHRFX01FUWF5VWFsRWd0MXpZb2RZcjhMeTZ4U1ZwNjFhU1gzMU9yZHg2SFgzNkVEQ1NxcUFCNG9VeHdqRHlFSTROZVpGNUlUMGloamJBQTVzamdlVnZxczZUWVdOSzlkVEs5Wi00RDZFMEdZUjEyczlmUUxHV3M1eDNjQlJ6b0x1QVRFOW5ES0NDWnc3X2gtclJhbXAzNV8tclFN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a0976a886078",
+      "title": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego - DW.com",
+      "published": "2026-11-28T21:21:22+00:00",
+      "summary": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego&nbsp;&nbsp;DW.com",
       "sources": [
         {
           "name": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGVjRlBONGxIZ3huU2syLU1qZjNJNjdDVFlfOE1XaUhVZjhvaVlVWTVEdWotblVCTVV1TG0tX3pIS2kyaUJlWXowZkd0RFdUTmJrd0RIeVpvdTVFdDBvM0RveVhRWVdsLTJfaUhMaUtCUDY4bFFpUXhRREtxdFdKZEpERUk2MmtS0gGIAUFVX3lxTFBsMFBVWXJ5ZmdnU25MMHJzTXE2UVRWbGx2VWUtVlhlLWNDUVdZUV9uRmhyVm5RTFhOMkp4X0JkeHY3RHJqWU81S2s4eGtCZVJlMF9oY2d1Ry00dEtSRXFRWnB6SHZ2eDlNMkZ2NlNRTVRjSWpackY2b3k3eUFsTG1LZXQ3d1lzMFU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnZuYTlIRlpodmdVVXdCbjhIS3hCYVFzUEE5QlIwNDJmekRiT19qZkZSaXhWTTZUQ1BQV0tfTHJDeHhjODNfQUpWaDVBQnRCalh0LVZzOUplSm1aQ01VaXJ5SnhuQm5MN0NtQ3FWdTFqRVp6S1c2WEZTNUNWTkhCd3JSb1A3RFpMNl83NC1VZDVDSkNWa1pFZXNlMElxX2llelF3N0hBdTNnZ0Q5Rk9oVmM4UldiVUXSAbcBQVVfeXFMTXdkYUZOeEJtOXo4WTlZU3RLcnpfYUJGSTBPUG51ejVzMlJ1S010R3FaVVVJOTl1Zk5NQzh6aEpiS3FZb2Z0Sjg1ZWVzUURDc2ZjaUJXRExjSU1pSHNxVEFEZ3lWQVNaZDI5RVZlRndmcHJHeDZabE5ZVW8yZm5Gb2ZEdWVJYWxvY20zdlhZS0RUQ3NzY3hYNE1MQjBVSzVZR2VnOFIyMVB1bEVRVFRzYi15WWJHUTlr?oc=5"
         }
       ]
     },
     {
-      "id": "d4d2b7d79dd9",
-      "title": "Desinformação é obstáculo para gestão de riscos do clima - Revista Liberta",
-      "published": "2026-11-28T07:57:07+00:00",
-      "summary": "Desinformação é obstáculo para gestão de riscos do clima&nbsp;&nbsp;Revista Liberta",
+      "id": "f18a1e64618f",
+      "title": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.” - Minha Vida Saúde",
+      "published": "2026-11-29T10:03:37+00:00",
+      "summary": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.”&nbsp;&nbsp;Minha Vida Saúde",
       "sources": [
         {
-          "name": "Revista Liberta",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkcxb0NSTlVpaU9ZNkhEaHdRRERtWWI2T2l6ZTYtM0owajVvbUx5RHAzMEx5V09FR29KX3ppTUdIVGYzR29aSjFWNmlScGlEYllQckhnbE5NN1kxVHBGZDJaWDdMT1lNNXVGcDcyMG5sYUhGRmtkSEM4NlhLSE9jMmFSdw?oc=5"
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByWDlnRGJHYkNZQkdKckZKTUdyY0xnUjRfdmd3Q3hJN3lxbk96Sm5ZcWk2cy1uWV9CVkVLRV9zMXN3ZzZwM1htUGNSSkd5VzB5c0JmR25zY2U1M3kzYzZFStIBZkFVX3lxTE1YX2hWZlZJNXpYTzlfVEwteDdHM0Zsb2IzOWFUbEZLZ1QzVDBOcmN3N0hSYjZPanJvUm5qaVdKMXlDaHFWcWdwUHd1bHZSQjJPaHZ6UWVDdDFRWjlEYWRNb0V2cnhzZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "622ba6f5908e",
+      "title": "Ex-Paraná Clube tem quadro neurológico irreversível após parada cardíaca - UmDois Esportes",
+      "published": "2026-11-29T15:17:00+00:00",
+      "summary": "Ex-Paraná Clube tem quadro neurológico irreversível após parada cardíaca&nbsp;&nbsp;UmDois Esportes",
+      "sources": [
+        {
+          "name": "UmDois Esportes",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbloza1QyNkhhUEI5Tkg0cWFYbzYtMndwWmxwSHVnRjRxUVd4bS1BbFpJUmM2MXJXSjUzVlpuZURROEVFdUkyODR5QW9BTWRxV2dBYUNJamtaS09JU1VzNHVqLXowOU10U3BBcllGWkcxN2NsTFJZN0w5ajdMOU1NTFltT2dtNmVKUEItVGJyOXRkaWE1YUVvSzNoTkczWGxxM053WTBvckxxVWkxU3pWbg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8c9dd1cddba",
+      "title": "Jean-Jacques Rousseau, filósofo, sobre a amizade: \"Um verdadeiro amigo entrega seu coração sem reservas, sem condições e unicamente porque ama.\" - Minha Vida Saúde",
+      "published": "2026-11-27T21:18:27+00:00",
+      "summary": "Jean-Jacques Rousseau, filósofo, sobre a amizade: \"Um verdadeiro amigo entrega seu coração sem reservas, sem condições e unicamente porque ama.\"&nbsp;&nbsp;Minha Vida Saúde",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JSk5EaFIxamtkOHpycmppT3Q0c1Z3MDZpVWpaVTBGSS1TMFNPcjE2RzlFZVJLcVJ2NHlmMDdhYTktaGFhbC15aTRXV0hTZ2ppdmV6NERWQUVvd255Wmg0Y9IBZkFVX3lxTE9CV01fTnhGWlFXZ3FJbVRuX3FCQ0JjYWxXN3ktZ1FDdE9HUXUwTlhmdmtaZHd4OFVDa1ZkX24xQzNyZjE1MG85MlRWNkVzOUVvTVFTMXpHdV9UTWRpS01WME5lbUtPQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ff37c88e7227",
+      "title": "Estudante do DF vence desafio da Nasa com plataforma que monitora queimada - Metrópoles",
+      "published": "2026-11-29T08:00:00+00:00",
+      "summary": "Estudante do DF vence desafio da Nasa com plataforma que monitora queimada&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2tXVGhtOTluWjgtYVhxc29vemthN2VzQU9nYmNaemhaUVZySnBuV3JuaWo4WmlGV19aUVlYYlhvQTB6VHZrOHdQTmNiWWJzdkVkOGw1S01fR3JUeHFka1NheTRSajBfcWdkcEc3MlVwYUhZRGtYZHZBTUNQcHd0SWoyc296MG5RNko5SGh6d0IzcU9LM0FsdkJIUzV1ZjYzd05jM19MVHBzbmhvM0NVeHNuR01ZSUxJb2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7d80960da13b",
+      "title": "Estudantes de Alegre conquistam vaga em evento científico no México - Aqui Notícias",
+      "published": "2026-11-29T12:22:27+00:00",
+      "summary": "Estudantes de Alegre conquistam vaga em evento científico no México&nbsp;&nbsp;Aqui Notícias",
+      "sources": [
+        {
+          "name": "Aqui Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXRUa2NKUmVyMHA3UlBaNDc3N29hSXA1RlU0RWUwX2pCQjA1TkhIVmljQUh2c0xjdWU1MjFSQ3RWNnF3NWxzYVQtdGY2TWtqWFNvUUpBN0lGalBSMGR4UjBERXAycFhYVHRNSkdjc2N3ejBhMlNJbTJKeWNpekdmQ3Q1V05RdFl1endlNDhfelktUGY3V1RWWkNhdTBaeFJsZ05r?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f878770e0404",
+      "title": "Psicóloga e doutora em Neurociências: quem era a mulher morta pelo irmão em Canoas - GZH",
+      "published": "2026-11-27T01:40:18+00:00",
+      "summary": "Psicóloga e doutora em Neurociências: quem era a mulher morta pelo irmão em Canoas&nbsp;&nbsp;GZH",
+      "sources": [
+        {
+          "name": "GZH",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVm1jTGw4bTNGUUkyc1JlWVozN3U0ZUNmS2dqTmF0STlXQ1UydGVheGlvWThSc2VxcnM4R1dFR2RzOGZYSjJKb0Y3aEgzdlB6YUpvb3RvQ3F2eFlkYXpFU2dJX2xOYnRNbkVDdF9IdDRGOTQ2Q3Q4elFFNm4tVW9oak5UZlZPd2RxNkFYMXdoM2lWV19hZDVGU2NlbFlVUkdSTDBQaFBMWkxXTHI2aG1EQmR5eEM4clRyNG5UbGl4NmFtc0hYcVp5MDhGRlNvTVhtWlh6RGFpanpEUGFqVVJpTVIzOHNZSVZSSHdjU2hiUlh5bmF4ay1jSGRsb3dIWTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1e9dc0bdb3e6",
+      "title": "CNPq divulga vencedoras do 3º Prêmio Mulheres e Ciência - Governo Federal",
+      "published": "2026-11-27T17:47:00+00:00",
+      "summary": "CNPq divulga vencedoras do 3º Prêmio Mulheres e Ciência&nbsp;&nbsp;Governo Federal",
+      "sources": [
+        {
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTN4anZmRDNnYksxMTIxbVh3N3N6R2tOZVFSQlI0dUdGN1JGZTVDemlINGg2V2hNd09JOTd4WjA2aTVBVEs2LUJkLXBEN0hCTVh3ZEotcWJMOTl3QkJNNFBMYjY2aDQ1aWIzMTNTeFpDSWJRMmljbWFsRFdjWnROcGRsVUYwYWlQVWlTRkJVWFNweFdlMEpIR0hNYklLakdfMGc0eU1ReU8tcEZ4OC1ERw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2112a854e024",
+      "title": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia? - Minha Vida Saúde",
+      "published": "2026-11-25T17:37:22+00:00",
+      "summary": "O que significa quando uma pessoa não quer abraçar ou ser abraçada, segundo a psicologia?&nbsp;&nbsp;Minha Vida Saúde",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMkFEQWNPUmNJVG1KQXpQVlk3S2FZbVVqd0VMUERyTUVWRXlTTWtsTWh5endLMEdvUzhXZWlVaDJDeXNhOFRzVXJSMVhTZFFrdGRTa3ZBaWh2OWJWOWk3LdIBZkFVX3lxTE1jRWRmdVowemJPTU5kSWEzU3Q4N21CcGp1TXlmYTNCbkRZdlVOdUl4LS1IT1hIQmltWUwzQ2VSdGRqRWY3VFZhTTRnLW1LdWw2WUFtNnRkdDJhM3ktcmwzdnM0Tk5vZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cf1c01c0417d",
+      "title": "A brasileira premiada que descobriu 6 novas espécies de tamanduá: 'Não conhecemos quase nada da nossa fauna' - BBC",
+      "published": "2026-11-23T12:41:15+00:00",
+      "summary": "A brasileira premiada que descobriu 6 novas espécies de tamanduá: 'Não conhecemos quase nada da nossa fauna'&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aZURlUDdIWjh5M3dDUkxQblFfTVJmeGJDM3Vudk1LMU9oZnZ1YUxRWTkwZnFrLWtFWlJhVkN4cnlfVlo5SEtMc0pZRDBhem1pVi1VcGlHWmxuUHlOUWxiMWFnVdIBaEFVX3lxTE9Zd19faGhZckdWYU5kSE1qZmNEbUNscWtYVm13cElVaGxSVEdTblhMbzZYU1FETFpsZF91M0xUbk9VbERDNVZ6LTNnZXJRYjJlVi0xUjlrMVZ5MUtJUm40UkozU0NENG82?oc=5"
         }
       ]
     },
@@ -784,26 +628,218 @@
       ]
     },
     {
-      "id": "0ccae234f3db",
-      "title": "Drama familiar em enchente histórica de SC transformou mulher em referência mundial sobre El Niño - NSC Total",
-      "published": "2026-11-28T18:00:00+00:00",
-      "summary": "Drama familiar em enchente histórica de SC transformou mulher em referência mundial sobre El Niño&nbsp;&nbsp;NSC Total",
+      "id": "88f88b1ddec8",
+      "title": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo - Globo",
+      "published": "2026-11-28T17:25:35+00:00",
+      "summary": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo&nbsp;&nbsp;Globo",
       "sources": [
         {
-          "name": "NSC Total",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYjA2em5WYVpsYmpwWHg5LVhHQ2FQSWdldnE1cEpPSDlBNGE5am9mYkFOMFNDOE8xUlhuOHo1NnZBYmZ1LU9WNkwyYUd0eGFidTZuaDd4N0tXYlRxSGdNSlRYMVpNMWdmQmdpYTllc1BhbVJYTGRJZHNhZF91aDR2NDhkMEdIVDJXbmMyMG83UTlUNWEwYU10SllVMDZWVk51TTRqQ1hQNkdRSlV5VENkdlMtMXY2b1JhT3hLekNSbHBDTkN3Q1JoVEc0ZmRoYWQ5?oc=5"
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFZNXzVHTTI0d0F6Q0NzbUhtQVhJcjVEV2dtRnhpVUJGblUxMFMyNzRjWUFoR3otNG5nMUw0a1dyWEtRcENWWnVmZVo5SVpHeWhRbzdaM09hMHI5TTQ4OWRMcDlwRG4xbmMzRmt3bWpCZVNXUVNXVGZ4dmlTdGt6dnl3dDhDbW5NYUN4djRjMmNuODlaWXhmZDV5NkRzVzNQRWlSQkw1d0Q3b1NKQVgyNUcwU2JMSUZ1SEVSQmVUYU4xYS1aa0l5Z3FsNFVUakHSAd4BQVVfeXFMTTVWQ1UtZzBscE5NSXdmOUpZQTFRaHZyZzVOOU0yVjZyMUNqNFRtbU51bWhxRlNsQnBnOFh6Y1NkMmd2M2UtV3JWWG5UNC0zSGxtSThXMHdCZVdWVDJkc3VkbmdSaG1zLWtUWmlpQjBVUWhXMjQ4dl8zdVRzd1NmNEk1X2Z4VWFEeTA4bVp5WG01YzVGZ3g4ZGkzTklHUWdvRnZMMUhjem00OHBUOE1EOGVVakNDb3BzTlVpSW16TXU1cHdBRkJ1MHZWY3JiM1BhUGVBQWVCTWRkMURLQ2pn?oc=5"
         }
       ]
     },
     {
-      "id": "558993c5852b",
-      "title": "Psicologia aponta: pessoas que choram ao ouvir uma música da juventude não são sensíveis demais; a nostalgia pode trazer à tona lembranças e emoções intensas - Purepeople",
-      "published": "2026-11-25T20:13:00+00:00",
-      "summary": "Psicologia aponta: pessoas que choram ao ouvir uma música da juventude não são sensíveis demais; a nostalgia pode trazer à tona lembranças e emoções intensas&nbsp;&nbsp;Purepeople",
+      "id": "d7d5ae29269f",
+      "title": "Arqueólogos descobrem pedra de 5.300 anos entre ossos humanos que atormenta pessoas até os dias de hoje e com o tamanho menor que uma uva - Diário do Litoral",
+      "published": "2026-11-25T14:59:00+00:00",
+      "summary": "Arqueólogos descobrem pedra de 5.300 anos entre ossos humanos que atormenta pessoas até os dias de hoje e com o tamanho menor que uma uva&nbsp;&nbsp;Diário do Litoral",
+      "sources": [
+        {
+          "name": "Diário do Litoral",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZGhfYlF4dHRpcFN2eWxMcV8wbEpPV2k0TjRhR3hWMFVKV2ZzMUZOZ0JOcG1HNWZMVnBmZHN1dHB3VElBb3hGRmNkcXVLRS1RV0VPRnEwNDlWZVdSbDFWMUNNVnh6c21qenZXX1NFM3ZMaU5MZlJkd1Z2R29kaTJKQ1haZk43eGtEZXdJbndRdGNtYVJLNjI4R0pFRU9ISU10TDhDcm82RFFqRDNRTVcxUGJSd21tU3FqS2dXOVRGV1JBekpmZTNrLUhRV2V3UzcyQ1Vvc3plTG81WlQwc2ZrLVVuVUJWcjVwcFhSdzhCNVdQY1plNmpudlp1eFF3RFVTTmx2MGNJcmI5R2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4125e23449d5",
+      "title": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil - Governo Federal",
+      "published": "2026-11-27T22:28:56+00:00",
+      "summary": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil&nbsp;&nbsp;Governo Federal",
+      "sources": [
+        {
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVd1OWdqbG9HbmxuN1I0UENqbi1Lc1hWRXBQREdIbXFlZ1VwOUlxeHJsS2hJZVdXTHFhTVA0X3RwdENrZ0o4OW5fTE9lTTZ2LTRFU19DZnBZbmtkQVMxQm5abXV5ZlpiWnBpOFZtMWd1SDQ2WVkzZG9Qa3dHeTdSaV9rb3JJVTJPYkdib3h4a2JoX2NBUnZ0QTE5QXNVaXdaWWhQNGNNdTJUWWUzMWM2TkJYaVZLYWM1NnFtZlhwajFBSVpjRXpJTkRONGdrei10OWdEVnhiRXpWd0Q1bGRJbUZMR0FyV0NUdE5qNVlhaGxuejFMeVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b2780597040e",
+      "title": "Análise: game da UFBA quer ensinar como se monitoram corais - CNN Brasil",
+      "published": "2026-11-28T17:49:28+00:00",
+      "summary": "Análise: game da UFBA quer ensinar como se monitoram corais&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUlicXp6TlE5bldTck0tMl9YWVgyZHowX0JLU3JKaEM1cHhjcjk2UGwtdTktNVpIUnBkdTFNcFVNNGpLU0JIZzNnck9CVWVoX2V0Q1ZhRFk2dVJKa0NhX3Zfdi1OdmpZRW9OSUVVemVvd0I0MEtMcWt0V3ZhLXkyUWhFZDRrWkZLOGpNUzk4RVVyZG1wXy00ajdTUDYxbzh0Q294MmhBRENjRjRTbkVHWXlfNHNIdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "76afdc4af4f5",
+      "title": "A psicologia afirma: os filhos adultos que se sentem culpados depois de estabelecer um limite razoável com um dos pais não são egoístas; eles aprenderam que manter a família confortável fazia parte de ser 'bom' - Purepeople",
+      "published": "2026-11-23T22:24:00+00:00",
+      "summary": "A psicologia afirma: os filhos adultos que se sentem culpados depois de estabelecer um limite razoável com um dos pais não são egoístas; eles aprenderam que manter a família confortável fazia parte de ser 'bom'&nbsp;&nbsp;Purepeople",
       "sources": [
         {
           "name": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaS1qMUVwS2lpT2VTbWdPWlBycVJROUlEZEFibVVXX3RrclVHQ2k2N2ZnekZvaXF0UF9OZTRQUDkyQ2FGNFNMSWhXdWZGY0FNa2hMUEk0dnNGWjZ2dnozZ211SlNhTXFNWEVVRDJMYTFqZy1ZWnowRzRNS0paTXc0dDNYTVZKUHRlNXR5VUJZMHVVNGR5dERxOHJESjUtTGtmZHRTTXkxRXFCZERILXNYdTZaYXV0bDJYbXFFMmhpZlFaYnAyWDExRjg1aEZGTVpRV3l2amh1bmwxSWM3ai11NlVTZmMycWhkNTZWVGtXY3duVDTSAfgBQVVfeXFMTXNXaG0tclRZTFZnWXVRR0piYmVqUkZkemNDTGFCM2hMd1B1Rk5YbUE3VkpjUHRHZldwNmFWeWl4MVhDeGhWNjRWaWFtYzE4N2g3VG1HR2hDRkdlbWt2aGt1ZXhvRFdZYjBPS0dDRjZFNVM0LUhXQmd3cU4yN1BhdkgwOFJ6dU5LX3U3Q3pZa2tHZm5jSzFoQV90bm9YTk1nOWZpT2wwMGU5b3gzWE5RUjRrdktScVhKcVVEVTdPZkpsSVZnbmZ6WW1BSko0RjhobTFrZm1qTTBNazJyMXo5TjJZMjczLWJFbXNockFUTDltcjdMdm02YTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS3FiSVRubnU2Q0ZLa1JOa2F0a1RocFpuZlRZZUJxUmx1NWpSeGVoRXM5RmR2ZUNTblp1aHMzcDI3MjRibF9uaFFlQWVBeUJUUXY0cFR5MjJ4Um4tQVcteXB6dXJSZ2tqWDNhaVJia2FTMUNXd0R2bkRNdUE0WTZ6X3l6TU5sZHNkbk4xMXVON3pVUEtncmM4Z2NvUGh1bWhMbVJ0aUpsUHZzc3pXcFVtdVo3VXlITWdkUGFEclhnSW16dkJELTI0VnNKV1hJYzZZektwdG5vNko5eDlqX2d1aGJieDU1N3ktcE5WNzFBTmJGWjhSdC1NQ3owQkFjbWExd21aMDM2WXZfQjJFdkJMOHI1TUZUX2lMaDNOM015TdIBpAJBVV95cUxQb3p6U0NmVFNXY1FfT2liU2lWazZ1MWtQeENaZE9lTlM1NlVZVmhVUU9jUTFxaURHaUQyaGhLWnN5UFRGUUhNSGx4TVJaZU9CZFJLRldfckFhWmxmVEswcm50TjQwaS1QRnprU2dwY3NKMjlMTVFiTXVTMm1jdHFNRlZXUUJHQlJfbkRJTTVpaDVwZXJGUllxVU5mX0xULXJ2YXFoNzN4dGx6MklvWTFoemp1eVpMR0ZwS0dYRzQwRHZEVjdhY0pfSGh3WXhWRDZwWFdPbi1MV3pBdE84Tlpla3JpQnRsRjItOWlGckFEMzh2VjIwc2pJamwtYWNIVFVmZlZkX0NFZnhpU2FiS2Y1Wm8tcjE0Sk9BN3VPTDByOU9UT0g0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "581ed13eb8d0",
+      "title": "Além do forró: em Itaúnas, a noite também é para ver a Lua e as estrelas de telescópio - Folha Vitória",
+      "published": "2026-11-29T12:00:00+00:00",
+      "summary": "Além do forró: em Itaúnas, a noite também é para ver a Lua e as estrelas de telescópio&nbsp;&nbsp;Folha Vitória",
+      "sources": [
+        {
+          "name": "Folha Vitória",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcVptREE4NWJDZWUzUlJZOTNOZDZSeTYwZEt0ZXgwRzBhdEdUc0ZaekYtYW1jVTg4R0dmVzBpNXJKU3JKWG9aejg0SjF6a2hVVnpWTHFaM0hPS1VxejBKWXZqNm1oR0RLLXQtUzJmcDczWkFSRnJaanhvV2l0LXQzckVFaF84bldNamRj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "889aff04aa4c",
+      "title": "Peptídeos populares na internet podem ter bactérias e até favorecer tumores, alerta Átila Iamarino - Jornal Correio",
+      "published": "2026-11-28T19:04:37+00:00",
+      "summary": "Peptídeos populares na internet podem ter bactérias e até favorecer tumores, alerta Átila Iamarino&nbsp;&nbsp;Jornal Correio",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHZ0YWs4MFpZRFJBMEdHTWd2SDFTLWo4djNzclpDQkl1LXpwUndqNG9aLWhFQ2ZpTE5IdHNWVURfRTVmaGFwUlJpZnR5QXItcU5UNVRDejRWV1hXTjd3bEh5b0M4U3pBTVNlV0NBUEpHMkRwcUhMeFdIMjNkVjRETXJrZEdGRWRPVktCdzRldHhLaFRwd29PT0xQWGo4ajMtUHFqWllOeFRuVjlXaVhnZ1ZXZHpSQ25XNjJvb2paaEVsR2lESk05Z2JDVW5EZ3hBNElBMmowT25lQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1f0bb38c70dd",
+      "title": "Lua hoje: confira a fase da Lua deste domingo 29/11/2026 - Olhar Digital",
+      "published": "2026-11-29T09:54:28+00:00",
+      "summary": "Lua hoje: confira a fase da Lua deste domingo 29/11/2026&nbsp;&nbsp;Olhar Digital",
+      "sources": [
+        {
+          "name": "Olhar Digital",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmlKcWN2MUwxZW42UWthS0FMMHIxbjhPcm1QNzlwckNySzRNTUxVVXl0MW40dlZTdVdBLWp5cGk2cTBpU0xrNGxncEJkQVV2eGoyN3A0YzlfWGV1MFlqdXMtWVRMdWcza3ZPRWYwcmhHbjJTZzNMWmUzSzlUbjM0UnppRVpmREpGSnNzWF9GRVF3VU9HeXNDaVZFVUpqblpzMWxGRGk5b0NyZ3BQTnpEOVp3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a10bee8cfc2f",
+      "title": "Shopping recebe feira de ciências com alunos de escolas municipais da Capital - Campo Grande News",
+      "published": "2026-11-29T17:01:00+00:00",
+      "summary": "Shopping recebe feira de ciências com alunos de escolas municipais da Capital&nbsp;&nbsp;Campo Grande News",
+      "sources": [
+        {
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM1BMQlNBenYzMWQwOU84dXNWbzNjUjJNTFJ4TXFFa3Ztb1NMWnpyNkcwMDd2WVMxbTBtUUpIb3ZMUVRCQWRlVlh1OVJKaU5vN0k4N3N2clhXaE5OX0dOV1o4eVd6QXlNMmcyWlYwVEo2VC1UejNCcW5MWksxTHNZTHduXzJKbl9YbXdPQUZONEVEZ0tiVTJDckV0ajFpcTlIM1drYjJUcjl1WVVkZnZpczlabnF4ZjRWVExRaE01T1hJcjE2TFo4NS1kQk5tMzA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ecee1217bde8",
+      "title": "Dia da Onça-pintada: biólogo revela curiosidades do imponente animal - Metrópoles",
+      "published": "2026-11-29T05:00:00+00:00",
+      "summary": "Dia da Onça-pintada: biólogo revela curiosidades do imponente animal&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHlwNjQ1SUZyLXc3cE52T1dfb2JpcUl4OVdUbDMzcTVLUlFxdXFPUWRSYmdIbDdYdE1XT2RETVdtWWt5VlAyVHQ0SDhmTFBadU5PRzhuOEE2V3BQSWxGR2FkZzB5c1lFVFF4MU9TUEpUODhTU3JsTnZuZlc4MERPY3hqUzVtMTlPV1V5OURqMmI0ZFZGUFVfOGxRdGliX1NuRjRpbXFRc1RRNjZwT1NmWmFB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9644e8432475",
+      "title": "Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas - Estadão",
+      "published": "2026-11-29T14:00:00+00:00",
+      "summary": "Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc09hVFRBd3U5RmZZZXZzc0lEeWdNUWNIWmtkTnpIVjNNb0ZCdHNlU0VzUTdqUnJKdC11YmNVMEFIaUE5NTlVd3p4RHd3T0N2cXo4SThQY2hSMnhiT2hIS29PWTBKVEctTWM2X01TalZSWm52S3lkZEl2TDUyYlV2cUIwZF9xd2JxcXZPZVlDRXhHMF9EckJOUXVidG1iUVE0RVhyX0p0bTRfcDZ6OFV2TjZHblRZcTFYSXRVOUp6ckZUVlRiMmVobXdzUFBuWGkxMzExSWxWOFNhQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b940e2dc04c8",
+      "title": "A psicologia confirma: pessoas que preferem andar sem ouvir música ou podcasts não o fazem porque são ultrapassadas; entenda - Rádio Itatiaia",
+      "published": "2026-11-29T04:07:37+00:00",
+      "summary": "A psicologia confirma: pessoas que preferem andar sem ouvir música ou podcasts não o fazem porque são ultrapassadas; entenda&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVd6M01LQUtNN19iYTctWGdRM0NQMXBTam5iOTVsQ1oxWkhxN1RQeWtZVGFCM19vdjdwQWM3MWJ4d1g1LXpsQl9zX1RSYldrYjYtbklid0R4RWRTXzhBR1Z6UlFvZmZNVi1lRC11aTRSOFdxMnpxUkstSklxQnRqcU1PSFcyaVVNSVlYUHFEQVpnVDhsaTRvYmczbDNWcXF2TXg0eWZDcHJucnBOWjVQN2w5UWFxRFJjRTBYVTNoMGl2Vm1LYkE1R0lYZzVhYWh3ZlNHVHR4aFZ0bUFod21hNk5XSy1pRjFkWnp4Y1liZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0b740b321de7",
+      "title": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
+      "published": "2026-11-28T16:30:00+00:00",
+      "summary": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDBrQi1EbWJJZnpBVy0wNUhPejU5ang4UWlqSE0tZE5EQm5OYWZWY2lxSXppaTl0a3J1U3ZpS05La0pGY1FiVHZZYVBieldkVGZ0cHVTZkNvc0N6Rk1vc1dUOVFoXzlLOGQ1ay1DU1JqcmdTM3E4TEdWajlHNkNtU2lwZHR4VGItWE5lSmkzeEhjVDIyM0FfVUttWmlHa1k4Wm8tRi1MZl9YcXFQQVA2THQzZjJXalVM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d4d2b7d79dd9",
+      "title": "Desinformação é obstáculo para gestão de riscos do clima - Revista Liberta",
+      "published": "2026-11-28T07:57:07+00:00",
+      "summary": "Desinformação é obstáculo para gestão de riscos do clima&nbsp;&nbsp;Revista Liberta",
+      "sources": [
+        {
+          "name": "Revista Liberta",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkcxb0NSTlVpaU9ZNkhEaHdRRERtWWI2T2l6ZTYtM0owajVvbUx5RHAzMEx5V09FR29KX3ppTUdIVGYzR29aSjFWNmlScGlEYllQckhnbE5NN1kxVHBGZDJaWDdMT1lNNXVGcDcyMG5sYUhGRmtkSEM4NlhLSE9jMmFSdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "43f71c77c003",
+      "title": "Humanoides e humanoides - - A Terra e Redonda",
+      "published": "2026-11-27T16:05:06+00:00",
+      "summary": "Humanoides e humanoides -&nbsp;&nbsp;A Terra e Redonda",
+      "sources": [
+        {
+          "name": "A Terra e Redonda",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12MWJ6MFZSRWI1S1NiMUxXa2NPckV3anF3MUM3OGExbDVzVDNaN01Fd2JhdW1lNU9PLWRkWmoxRWkzSXA2dmhiTXNJTkRSbFNCdWl3Z1UyRHN2bVExYnRXNC1WRzY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e70cbe12862d",
+      "title": "Arthur C. Brooks, professor de Harvard: 'Metade da sua felicidade é genética e um quarto é circunstancial' - Purepeople",
+      "published": "2026-11-27T21:56:00+00:00",
+      "summary": "Arthur C. Brooks, professor de Harvard: 'Metade da sua felicidade é genética e um quarto é circunstancial'&nbsp;&nbsp;Purepeople",
+      "sources": [
+        {
+          "name": "Purepeople",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRUl0TmtOa0FMZFNzZVppSnNIZmFuai1IVF9ZZS02S3FFRTVXVVBKY1JlNDB4X2VlNTZXTjBFdzN5eGhVRWtGaW96WGo2cTljZjRCZldWQ1pWTENjRXhLU25PSDNIRzNzbVlBSTBVd2tIbWJjdTVfNEdaMnh0WkpUS2NlYkpDcVgtbDRqOGNqWGxzeWtIZXk5TFFXSXZtSzlCZ1J3Tl9WVW1Ic2RlTHBfQ1VhbE1McW8wMXUzU25tMFpwSmYwam9yY3FUUDJMWi1nSmlTSkoweW9qMk93YnpyS29jTWMtb1F6NXpxXzU4QTNWT1Q2cmk5VF9OTGt3cWQyTF9YUU9RcUlKTHJNZndXcGMxZDljVVFtZnJB0gGgAkFVX3lxTFAtZkE0blgxelByX3dtcnNQVmV2UW5Tdk14akQ3Q2pkbGpoMmNUU2ZDVVpFU2M1b3ZPNFVtTzFhaHVHZ2w5S3V0ZVJkdEgtQlN3QU02MHlZMVZCcW03NTJCcmcyaDlJMmNSNmFYM0lKc3dJNmJKWmlDMzBrR1lDS3pkQWJXZWFPM2dwYmt0amhnUkpjWml5UVdfSk82U0huM0IybUxrM0JpcU1kS3FUWU1DLU1qZ3pubW1yY3p3LVI0N0RYZm1RMDVfU0hKdDhwcFotSlB3TWxzSEpOcERkZndEQWM4NWN1ekxOOXFldjJOVUszY092d0pnZlFjM1M5aGQzWms5Z01lYXVMZ0hOVHpDNk5RVktCM2FJSGpKcUJZMw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "49c13267ffdf",
+      "title": "Alcântara (MA) deve ter lançamento de foguete sul-coreano neste domingo (29) - Folha de S.Paulo",
+      "published": "2026-11-28T17:03:00+00:00",
+      "summary": "Alcântara (MA) deve ter lançamento de foguete sul-coreano neste domingo (29)&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVldoTjdCZ3NKaGd1UXBwUDNnYlB5RV9QaF9kQ2gyZFdHY1d6X3Nac2gxd2dwbHpqd0wwRERjWHgwQWtnVGJaYjk3MEUwVWRieTBXdzdQMHk2ZUlhMjJQdVA0ZnI4TUowVzhNdXBCSTRHdWJFeExPZHp4czZ0azVfdVg0RUEwRVV2NlN3Z0hISWUwWjEwTVh5blQ5eVFfMkZ3M0dCdkxmTThTbGotczE2ZHFmX1Q2UU01MkdrbkJiT1dxZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0cfb24c992cd",
+      "title": "Psicóloga que recebeu “não” por ser mãe abre própria clínica em VG e realiza sonho de infância - VG Notícias",
+      "published": "2026-11-29T19:08:00+00:00",
+      "summary": "Psicóloga que recebeu “não” por ser mãe abre própria clínica em VG e realiza sonho de infância&nbsp;&nbsp;VG Notícias",
+      "sources": [
+        {
+          "name": "VG Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjBBNVQ1Wm4zaHdNbXB1Y09xa205TGJOSUJ3XzIyOGlZQ1JUNlVNVHBfRlJvRHhDQXFIcjdRSElHaGZDa0UwOXVxakxJUlNSaW9KeUZPRThrUnBxSGpoc01OcWJrc3FjVmotVkxHSzQ0ZmxOa18ycWhEZWJteHpfY2swck5nNHg0X0FHTFFSVlRSZW9nRnVzR0dHb3dwa0kwZTFiQ2NMS0ZnX1R5MnpXVnlQN0Fpem5MeDlpMEhqUFY4b25Cc0h1b3hUa0d3aEJxdnFjQll3Ymg5T0dnRWkw?oc=5"
         }
       ]
     },
@@ -832,18 +868,6 @@
       ]
     },
     {
-      "id": "7d80960da13b",
-      "title": "Estudantes de Alegre conquistam vaga em evento científico no México - Aqui Notícias",
-      "published": "2026-11-29T12:22:27+00:00",
-      "summary": "Estudantes de Alegre conquistam vaga em evento científico no México&nbsp;&nbsp;Aqui Notícias",
-      "sources": [
-        {
-          "name": "Aqui Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXRUa2NKUmVyMHA3UlBaNDc3N29hSXA1RlU0RWUwX2pCQjA1TkhIVmljQUh2c0xjdWU1MjFSQ3RWNnF3NWxzYVQtdGY2TWtqWFNvUUpBN0lGalBSMGR4UjBERXAycFhYVHRNSkdjc2N3ejBhMlNJbTJKeWNpekdmQ3Q1V05RdFl1endlNDhfelktUGY3V1RWWkNhdTBaeFJsZ05r?oc=5"
-        }
-      ]
-    },
-    {
       "id": "b881fae7151f",
       "title": "'Jurassic Park' faz decolar popularidade de dinos, diz pesquisa - Folha de S.Paulo",
       "published": "2026-11-28T10:00:00+00:00",
@@ -856,14 +880,38 @@
       ]
     },
     {
-      "id": "cfa0e33c481a",
-      "title": "A distorção da realidade: confira o perfil psicológico de Faruk na novela Iludida - R7",
-      "published": "2026-11-23T05:00:00+00:00",
-      "summary": "A distorção da realidade: confira o perfil psicológico de Faruk na novela Iludida&nbsp;&nbsp;R7",
+      "id": "558993c5852b",
+      "title": "Psicologia aponta: pessoas que choram ao ouvir uma música da juventude não são sensíveis demais; a nostalgia pode trazer à tona lembranças e emoções intensas - Purepeople",
+      "published": "2026-11-25T20:13:00+00:00",
+      "summary": "Psicologia aponta: pessoas que choram ao ouvir uma música da juventude não são sensíveis demais; a nostalgia pode trazer à tona lembranças e emoções intensas&nbsp;&nbsp;Purepeople",
       "sources": [
         {
-          "name": "R7",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVQ3VThaQXMxTjU0WXY3TWpTWUJobHBob2Zza2RHcVp3Q2NNazNBaHg2ODVvMW9rbXpiUTk0M3VHNEJWLXBKWm5ULXNPSTZTVDFvV1lkb1FqM3RfUFdMUlNrZG1meDFmTW1lZFI2ZTVfdGZ4Y1RiNThMWEp3cUJ4Yk03QlVuSEZUcV9scjd4dzVrYmNrd3dBNjFjQ21iNE5QS2wwMTJMbGFYSHp3NkFPb2o5R1B0YldtRkhvcmhNRVBrWXNpRDlnM0tVNHVFQ1ZvRzJCeGdzUGVXOWh6MHkw?oc=5"
+          "name": "Purepeople",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaS1qMUVwS2lpT2VTbWdPWlBycVJROUlEZEFibVVXX3RrclVHQ2k2N2ZnekZvaXF0UF9OZTRQUDkyQ2FGNFNMSWhXdWZGY0FNa2hMUEk0dnNGWjZ2dnozZ211SlNhTXFNWEVVRDJMYTFqZy1ZWnowRzRNS0paTXc0dDNYTVZKUHRlNXR5VUJZMHVVNGR5dERxOHJESjUtTGtmZHRTTXkxRXFCZERILXNYdTZaYXV0bDJYbXFFMmhpZlFaYnAyWDExRjg1aEZGTVpRV3l2amh1bmwxSWM3ai11NlVTZmMycWhkNTZWVGtXY3duVDTSAfgBQVVfeXFMTXNXaG0tclRZTFZnWXVRR0piYmVqUkZkemNDTGFCM2hMd1B1Rk5YbUE3VkpjUHRHZldwNmFWeWl4MVhDeGhWNjRWaWFtYzE4N2g3VG1HR2hDRkdlbWt2aGt1ZXhvRFdZYjBPS0dDRjZFNVM0LUhXQmd3cU4yN1BhdkgwOFJ6dU5LX3U3Q3pZa2tHZm5jSzFoQV90bm9YTk1nOWZpT2wwMGU5b3gzWE5RUjRrdktScVhKcVVEVTdPZkpsSVZnbmZ6WW1BSko0RjhobTFrZm1qTTBNazJyMXo5TjJZMjczLWJFbXNockFUTDltcjdMdm02YTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "df66594e9995",
+      "title": "Mega El Niños provocaram secas prolongadas, incêndios e inundações que ajudaram a eliminar mais de 80% das espécies marinhas há 252 milhões de anos - Diário do Litoral",
+      "published": "2026-11-29T21:01:00+00:00",
+      "summary": "Mega El Niños provocaram secas prolongadas, incêndios e inundações que ajudaram a eliminar mais de 80% das espécies marinhas há 252 milhões de anos&nbsp;&nbsp;Diário do Litoral",
+      "sources": [
+        {
+          "name": "Diário do Litoral",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbENkWWV6OHZ0WncydWUySW0yRFh1ZHNXTmZJTkd3X211VkN3QmdQNGlmSUFkb2JHajhLRm8yVmJ1WnQtVTZiUVVvU1hFRS1vb1oxc29qNzE4YUFGbXg0bm85Rk42S0E0VVowQXZlYVFpT2RIOUhnaXp6Z293alNadEJUejZxZm1wendGOWZ1X1hUM3RKU3pZcW1EdUJEdXJSWWhOLU1wMVJGRnBlU0hReUdzMllTVTJXa21QTzI1ZXozbFdpSmNnbnBOUTBhODZpdU5wTzliTU9DYlJ0Q0RnOHpNeXk0X1FobW8xVUxEUVZDNVltUWRuSnc2c0s4SlNIdEQzRXh4Wi1jZTUtTG9Eb1VoY2kxTnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "58c4ee551b98",
+      "title": "Ozempic e Wegovy: por que algumas pessoas perdem mais peso que outras? - Exame",
+      "published": "2026-11-26T14:01:38+00:00",
+      "summary": "Ozempic e Wegovy: por que algumas pessoas perdem mais peso que outras?&nbsp;&nbsp;Exame",
+      "sources": [
+        {
+          "name": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmRtelVvbEZMRXVka2tRQnhKb3BuNWFoM3FvQzNqaDlpR2Z0dk9sMVFOcEdYWnJQTGxiVkgtazhnb0IxcFNQSXJGLTc2S2g5alpqR0JESEJzQTNoSnM5ekFtczBaRzlzZW9EWThYTzFiM2hQak95Z1laTmxDQklTNXp5aDlJNGI1SnBIdDhHcjRoM0x6STgyaE1wMA?oc=5"
         }
       ]
     },
@@ -880,18 +928,6 @@
       ]
     },
     {
-      "id": "76afdc4af4f5",
-      "title": "A psicologia afirma: os filhos adultos que se sentem culpados depois de estabelecer um limite razoável com um dos pais não são egoístas; eles aprenderam que manter a família confortável fazia parte de ser 'bom' - Purepeople",
-      "published": "2026-11-23T22:24:00+00:00",
-      "summary": "A psicologia afirma: os filhos adultos que se sentem culpados depois de estabelecer um limite razoável com um dos pais não são egoístas; eles aprenderam que manter a família confortável fazia parte de ser 'bom'&nbsp;&nbsp;Purepeople",
-      "sources": [
-        {
-          "name": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS3FiSVRubnU2Q0ZLa1JOa2F0a1RocFpuZlRZZUJxUmx1NWpSeGVoRXM5RmR2ZUNTblp1aHMzcDI3MjRibF9uaFFlQWVBeUJUUXY0cFR5MjJ4Um4tQVcteXB6dXJSZ2tqWDNhaVJia2FTMUNXd0R2bkRNdUE0WTZ6X3l6TU5sZHNkbk4xMXVON3pVUEtncmM4Z2NvUGh1bWhMbVJ0aUpsUHZzc3pXcFVtdVo3VXlITWdkUGFEclhnSW16dkJELTI0VnNKV1hJYzZZektwdG5vNko5eDlqX2d1aGJieDU1N3ktcE5WNzFBTmJGWjhSdC1NQ3owQkFjbWExd21aMDM2WXZfQjJFdkJMOHI1TUZUX2lMaDNOM015TdIBpAJBVV95cUxQb3p6U0NmVFNXY1FfT2liU2lWazZ1MWtQeENaZE9lTlM1NlVZVmhVUU9jUTFxaURHaUQyaGhLWnN5UFRGUUhNSGx4TVJaZU9CZFJLRldfckFhWmxmVEswcm50TjQwaS1QRnprU2dwY3NKMjlMTVFiTXVTMm1jdHFNRlZXUUJHQlJfbkRJTTVpaDVwZXJGUllxVU5mX0xULXJ2YXFoNzN4dGx6MklvWTFoemp1eVpMR0ZwS0dYRzQwRHZEVjdhY0pfSGh3WXhWRDZwWFdPbi1MV3pBdE84Tlpla3JpQnRsRjItOWlGckFEMzh2VjIwc2pJamwtYWNIVFVmZlZkX0NFZnhpU2FiS2Y1Wm8tcjE0Sk9BN3VPTDByOU9UT0g0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "12db92d4c850",
       "title": "Revista Liberta 63: a conta do colapso climático já chegou - ICL Notícias",
       "published": "2026-11-28T09:00:30+00:00",
@@ -904,50 +940,38 @@
       ]
     },
     {
-      "id": "05be92ebab34",
-      "title": "Candidatos avaliam 1ª fase da Unesp como fácil, mas apontam química e textos longos como desafios - G1",
-      "published": "2026-11-22T20:05:13+00:00",
-      "summary": "Candidatos avaliam 1ª fase da Unesp como fácil, mas apontam química e textos longos como desafios&nbsp;&nbsp;G1",
+      "id": "ae32322dc19a",
+      "title": "Por que o alerta de “A geração ansiosa” é tão importante - Gazeta do Povo",
+      "published": "2026-11-29T17:00:00+00:00",
+      "summary": "Por que o alerta de “A geração ansiosa” é tão importante&nbsp;&nbsp;Gazeta do Povo",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVHgzTTE2X0trcWZMcFpfd2dUQW9yMUtkb2tFMjduWVBFNTQ5Sm5lTkctVGtDZDVDc01oUDRmVGUwMEZ0YXQ1d1llR0l3VVFTczJHcDhESlVtVEJJVEdYdzlRMVUwS2VNY0pQTHhXMDg1UU5sTXRBTk5WVlpYVjRXR29BWlVSNFUwYmFtcE5CWHJ2dkRFdnJwQ3JRS1pqbnZmNC1lSlE3NzhYLVc5dWxKY2RLUl9KV044X3NwRVI3X1dDQlBEVUZ4dDZKeVRBMFg1b1RhOUUwd3VsaVFnQ0c2UWRGd19iTVAtOWNlOFJJZzRVeXNDTWd6X3hR0gGIAkFVX3lxTFA4Ry1uV1NtamVIWUdQdngxRF9ZbnoyZ21TcjlTU1QtbTZ4dkNVazRyWnlEdjFNTVVIZ3E3QlU4anl5UkdRTXM4eTNYZzI2dmJMOHh3Nm00MnBYU3lZcXFYTk9penNrUTh0RlBpUWRKX1JaRkV2bW1MaG1Da1BORXlLa3VKdTN3V0x5RDdSSzJYY0pyTXhNelpFWEljbS01ZkpwVTBIeS1kQnJ3SUZFRl83ZDZPNlU3dFVLVWFxalRwWU5ETmdBZWtxZjBCbWROeXdfSFI1V29LcnlvUENIbFVzYVRCbWNobzBDOXZwMTN4UGx6ZUlqTk1BQ08ta1M3WldVNC1kTTFyYg?oc=5"
+          "name": "Gazeta do Povo",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbG9vWVFYejhYcEpmd0pBQmgyZEhhUEZ1bkc5cUxZRzJtYUYxeGR5VWh2WXRmYWY5cXgxQnJ5dWsxb2x5Um9BMWg4VkJkUmNjUzNMbE9NQXJYV0Nfc3NFYzNhazk2b19rVEJwdThYdWtlWV9Eem0tUG9iRkZhREQ4Ri16b3ZFMkpNUUtWQzdR?oc=5"
         }
       ]
     },
     {
-      "id": "fdeed598fb1f",
-      "title": "USP seleciona alunos para cursos a distância e gratuitos de aperfeiçoamento, atualização e difusão - Hora Brasil",
-      "published": "2026-11-25T08:29:34+00:00",
-      "summary": "USP seleciona alunos para cursos a distância e gratuitos de aperfeiçoamento, atualização e difusão&nbsp;&nbsp;Hora Brasil",
+      "id": "5dd4256334f2",
+      "title": "Ricardo Felício: 'Charles foi exagerado?' - Revista Oeste",
+      "published": "2026-11-29T14:00:00+00:00",
+      "summary": "Ricardo Felício: 'Charles foi exagerado?'&nbsp;&nbsp;Revista Oeste",
       "sources": [
         {
-          "name": "Hora Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObC11YnBNeFcwcWJBLXZEYnBCRDcxNGl3OWc1aVNwNnZwRHpCMEtSaUtGc05PVjlhNU15cTBvOUZXOE8wdmpLLUhEdWk4RVlWSGI5XzU4RjR4VG9pQ1FGazZhWks2VHNuY0diTWdiWDhuVGZyOFFEblBhOVVDLUc4VUVSek5IaVg5ZUU3TlBuSGtsTHlvbnF5Q2J1YUVWWDQ1QVZpQUJrMVJpdW96bXRNWElrMGUzUGhHUEpWQXZEOW81NVBvZWJLTGY3OXhJY3E3TjA4WE93?oc=5"
+          "name": "Revista Oeste",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KdjlhbW1NXzRfUDc5eTY0Y2ltNlJldXBnN2p5MEJQNG5zaG1fdnR0RlNxMU9SMFJHNmtFLWJicENuRHFMT3RSSEdKOVhsaFlWRDRTS2FHWmV6SldYTzZGcnZnUQ?oc=5"
         }
       ]
     },
     {
-      "id": "dd38762a065a",
-      "title": "Miragem superior: vídeo viral mostra navios que parecem flutuar nos Emirados Árabes; entenda o fenômeno - O GLOBO",
-      "published": "2026-11-27T19:59:33+00:00",
-      "summary": "Miragem superior: vídeo viral mostra navios que parecem flutuar nos Emirados Árabes; entenda o fenômeno&nbsp;&nbsp;O GLOBO",
+      "id": "8decaa8fecb2",
+      "title": "Plataforma Lattes atinge 10 milhões de currículos e lança novo visual - Governo Federal",
+      "published": "2026-11-24T19:41:00+00:00",
+      "summary": "Plataforma Lattes atinge 10 milhões de currículos e lança novo visual&nbsp;&nbsp;Governo Federal",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeWFmZF9UUjRRcVZTd2t1ODNqY1Focm9YeFNSYjIxZ3hZOGlzUWlYZWkyOU52S3BlQlNYdUh4RVlkaTV3VWdnRnNndkpMYk5ZZTFPbmthOU93cnBpRktuVHNJajJxcWVUdnVGaW8zYUFoZ0JxWXIxR3dfQnJKdHVlQkhSV0J2VTJJY1ctZzY4OThNVlZlVVBNRzdJaEZmdGVDUjk1eE1QNHVmeU80NlR2ZFFhRGtoOWRuT2VWUWNUSGk4d0gxZ1FmdlZsSm5qbXZXcUM4S1luNVRmcnR2OWxIREJhOUtEZVdDRzQxVEhnaHNkZDhkZkdwUVZ5OW1KUFBoNnNv0gGSAkFVX3lxTE1OSlZaaE8wV0w3aF9jMWw2Z09MVmI1SEJ1ZUpMWmVodXhpYUszQjRoVVJ1MjVRR2lsU056RnFmaUtGUl9wZlBGeTdPcTQxZ095ZE5OSnFLOU8xR1hCa2FyeDdhT3BZS0NycFRieTFzNVAwT3d0MGVLZTNTNUR6VW1QOENCLXVya0NzNHYwWnZ6bmJObVhrMktPNGZoOERrc0VaMkhOc1ZtU2JSTHpOVGZBVnNKejJPSWx4RGpEckwwVWpObVpsdWdmZjFUazYzVVJuXzR2dmpuNnh6LXpwZXo5YjlpQTBIajJKZGNMWnE4YndvMWV2ci15QnFKVGpTOHBDc0c0RTVTYVpjWk5JYUNHbmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d5bff5816f87",
-      "title": "Com acolhimento e sem evasão: como uma escola da Maré ficou entre as melhores do mundo - O GLOBO",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Com acolhimento e sem evasão: como uma escola da Maré ficou entre as melhores do mundo&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcmVYRFBVT3RvaV9jVEJQQ2Qzb1NkY0RxWUFTcUJnc29iY1BVXzJLTFMwZHUyZ1VwTjJoSU1BRWl5OFNTX1ZPc0lfZnp1MldrTU5vaVNQMVUtNnBTQTkyQkFaTUduV3h2MUlneUxaMzVUb2tYWXZ0RXd4R2RWZHhuUVBtYXJPUzgzYU43bGtYR29zX1g0MjhrYVd1SFR4cEExUGNrdHdobHM3MGZYOWhzcGVXbUg0NmNyZTlwZk85eHJfTzQ4cnJ5N1Z2NEdFT255SWtmVTNsZnZSekFMVFN2RG9pUXNCbTlMOGtDU1o5bG5CX05Pc2hFYWZVRdIBigJBVV95cUxNN095ZTZQOUU5M3haYW9BdTZQOHduTnV3STh4VnNmMms4RDdTTnJiQ3hIcnZkYTV5S0FTSG1UTUpBSTI4QjF0SS1ueFNkajgwampyUFoyWXRJSzlZNkZ4d0hOV2RjMXpYeUVHZjRZWjNqUk1mNU9tSWgycG1CeS1Ta0MteExyTHhDOHZLTS1SUDdGQ2FiQ2RQOVJBOW12VExGOWxDeUt3SmpVOGVzQXNMN01NRFFmY0Ftb3U2alI3bXVxQUJ0aFBGSGE5N05RTTJjbm5PcUZELWdlWElidlMyS2FPQzc1Yk15aE9yU0VaWkxSdUpkeVJQMkZpeTBvV3YzOW5NS01FRkRaQQ?oc=5"
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWY0VDhuQU45ZmV6TVpqdHdMbENMU2xUeGZDQXFmbXNWR3d2VkRtUWh6MGNnTU9KZmVQeGNTMDJGZzZVam9lNHU1OExDbWVndGowQXVXMlFmdWhjREdHdE9OdzQ0RWM0YUJmWFo2dGhqMVpyTXhjUHVVTmFtLVhxdURIUTY2a1hUNDlwVmhTbFRpWDlsMlZ0dE9WY3U2U3lqZDVWZjZVdEMtM2VhUkExODhZVkk4WktER1QyY3ZVS0tTc01Yb0doanVFQVFVNmN6QlgycTJZNGVMUQ?oc=5"
         }
       ]
     },
@@ -964,6 +988,42 @@
       ]
     },
     {
+      "id": "762ccc001654",
+      "title": "Planeta Vênus poderá ser visto a olho nu em todo o Brasil no fim de novembro - CNN Brasil",
+      "published": "2026-11-26T06:37:34+00:00",
+      "summary": "Planeta Vênus poderá ser visto a olho nu em todo o Brasil no fim de novembro&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1VOV05WamEtaVozTnJmbmJwNG5qOW1JdFhfd0FDZTdnU1lGYWptYjZjVFZ2M3BSZGZEZ2lubjNZSjRBOGYxM0F3TnFTci1wenRoY0x5Q0pMUHJxZzQtNHRFbVJJWUsycmd3QmN3MjVwcjdYMTBCUHIyeEdlb2dqTVZBUHh1cmswQnAxek01YWRlWHFNTXU5UVBLZWlJZTFMT29FMWFuSC1ocW5HVExJclRNN0I?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d5bff5816f87",
+      "title": "Com acolhimento e sem evasão: como uma escola da Maré ficou entre as melhores do mundo - O GLOBO",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Com acolhimento e sem evasão: como uma escola da Maré ficou entre as melhores do mundo&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcmVYRFBVT3RvaV9jVEJQQ2Qzb1NkY0RxWUFTcUJnc29iY1BVXzJLTFMwZHUyZ1VwTjJoSU1BRWl5OFNTX1ZPc0lfZnp1MldrTU5vaVNQMVUtNnBTQTkyQkFaTUduV3h2MUlneUxaMzVUb2tYWXZ0RXd4R2RWZHhuUVBtYXJPUzgzYU43bGtYR29zX1g0MjhrYVd1SFR4cEExUGNrdHdobHM3MGZYOWhzcGVXbUg0NmNyZTlwZk85eHJfTzQ4cnJ5N1Z2NEdFT255SWtmVTNsZnZSekFMVFN2RG9pUXNCbTlMOGtDU1o5bG5CX05Pc2hFYWZVRdIBigJBVV95cUxNN095ZTZQOUU5M3haYW9BdTZQOHduTnV3STh4VnNmMms4RDdTTnJiQ3hIcnZkYTV5S0FTSG1UTUpBSTI4QjF0SS1ueFNkajgwampyUFoyWXRJSzlZNkZ4d0hOV2RjMXpYeUVHZjRZWjNqUk1mNU9tSWgycG1CeS1Ta0MteExyTHhDOHZLTS1SUDdGQ2FiQ2RQOVJBOW12VExGOWxDeUt3SmpVOGVzQXNMN01NRFFmY0Ftb3U2alI3bXVxQUJ0aFBGSGE5N05RTTJjbm5PcUZELWdlWElidlMyS2FPQzc1Yk15aE9yU0VaWkxSdUpkeVJQMkZpeTBvV3YzOW5NS01FRkRaQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a7642d024c86",
+      "title": "Superlua acontece nesta terça-feira (24); saiba como observar o fenômeno - G1",
+      "published": "2026-11-24T03:00:00+00:00",
+      "summary": "Superlua acontece nesta terça-feira (24); saiba como observar o fenômeno&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWZhbFpfM0dsSk8tT0xRVlBxRWIzdXlvX1d3cG9DLUE0RlhRLTRDT3BTbDk4aVkxZjhib3JpcVFhVFE3cy1jSFdYYjdNVGRINFFWVDdfakFGQUpqSWlOeGZzS2ZIMF9MbzdJTmRid0JTM1VBU01wM0xtVk4yQ3dPaE9wTkdVbTEtaXRtRUhEZk7SAZ8BQVVfeXFMTWdNTTcxaGZ1NlhYcFQ4WXV1R2E2NlhkcGg3ZXVrb0RFSEItc19LakhHR0hKTHpGRER6VkF2QWJlcnJSWHhjWExQa2kxWXQwREJSRkIxNF9UaVdNRXJpOXRYVHhtcldrS2wwd0xXenVwWlR5RXVCS2pRRHhRZ0xTVWYyVmtxVDRUbGxoMEw3MEY2YzBRLXFUVjRHTVJib00w?oc=5"
+        }
+      ]
+    },
+    {
       "id": "1d5e0d4b6436",
       "title": "Inscrições abertas para o curso online grátis de Inteligência Artificial Aplicada à Saúde - Hora Brasil",
       "published": "2026-11-26T16:27:12+00:00",
@@ -976,110 +1036,74 @@
       ]
     },
     {
-      "id": "6fb9e2358b6a",
-      "title": "'Meu despertador natural': Artista é acordada todos os dias às 5h30 por passarinho que chega para exigir alimento - Amo Meu Pet",
-      "published": "2026-11-27T15:18:00+00:00",
-      "summary": "'Meu despertador natural': Artista é acordada todos os dias às 5h30 por passarinho que chega para exigir alimento&nbsp;&nbsp;Amo Meu Pet",
-      "sources": [
-        {
-          "name": "Amo Meu Pet",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPenZtMjRobFlzY250blVhM1ltOW54eUZvNnhNQlZ4aHMzT1dMUmxJWHExdkFtemFlem5oRzNMXzNEeE4xdVNiaUNSNjljbzBObkgzTEJPbFJuNWh3RXRKZXk2bzB6bHdSeFQwb004TFczRHh1ZldnQTV0YllJQWJLQzdyVndKbVo1V2FKemZFV01fYTZlMVdBREZIYVExV3F3dzB4b0dKSmlMbHYwQXROMXo0dl9pRndzdzNFWXRQRDlBYmNCUmEwZFI1eENXN19ubWlBaDQwT1RTY0NVUDRPNGNHNzFKQdIB6wFBVV95cUxOXzJxUFcxbGN5dWRoNUJOUDNWbzJTQ0FKV3k2R2FkaFRTekM0TF9yVkVaTEJ4N3l1LW1kZ3hDa2RQX3JKR01KRVZMNGNGWU9SZl9GUmxYSlNId3NWYWhTbTRJelRQdXBON1FsajJoODhTTU1aZWJsdnd6U2JEdVU3eXpDZllQTUExSGxNN3A5VU5XdnBlaFdfdVdZRlRUekNDT1VuMkN2ejVMVHNiVEp5bDhtdno1OFAzTmJDZzJyV01HUUNJUDRNRnJVMkNQVkJTbm5fbmx4LW5MUXhhY19kZmY0c2F3ZnlEVTQ4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cf3c4d583940",
-      "title": "UNESC - SC abre processo seletivo para doutorado em Ciência e Engenharia de Materiais - PCI Concursos",
-      "published": "2026-11-23T17:29:05+00:00",
-      "summary": "UNESC - SC abre processo seletivo para doutorado em Ciência e Engenharia de Materiais&nbsp;&nbsp;PCI Concursos",
-      "sources": [
-        {
-          "name": "PCI Concursos",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3E1VlNrZmFNRVNnWDhtU1l6QUdJaUNJOHpuRVN1d3FtamxsYnVfaEJqek5rVFVTQnAxSjVham5hc1pzQmc0VHBPMEZEeUdRS0VPcm5VWTdxU0poUjV0Mlh2VEhhUHZsOTNvNVJFa2RSQzNMOHBUMnVwbmR6OGFYaDVlWVBKX1BESExOdl9aT3dQRGJYQ2dkb2Jhc0w3WHJ6X3lkU0Vrc3dBT3kweDRKQkx4Wk9fb2xOanh6SGJ0dUJldw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2362e4648cf1",
-      "title": "A psicologia sugere: as pessoas que guardam caixas, sacolas ou embalagens para usá-las mais tarde não são desorganizadas, mas buscam um controle preventivo - Purepeople",
-      "published": "2026-11-24T20:21:00+00:00",
-      "summary": "A psicologia sugere: as pessoas que guardam caixas, sacolas ou embalagens para usá-las mais tarde não são desorganizadas, mas buscam um controle preventivo&nbsp;&nbsp;Purepeople",
-      "sources": [
-        {
-          "name": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNGNnUFJhX3ZJdW1aazRGZU1ZR0pJcldwN045dTJvRTM0bFhvVkREZ0tQdXVucG9wUWI3bVVkNFJnSy1WMDYtc09PMnFkRjR5QjBzc2hNaXBqVFc0ZnJreW8tRnNEcUpjMG1XdU9MS0d6NzZPWEJENnRuNU1MeGtxS3lzazVyN3U0UXRWamgwbUt0dlM3Q29MSzBIOVEzOElLa2M3TUE4WXJWVFRnaVA5SGgwV3hwMDd3WGl5bXNpT2VEbVVlWnk4S0R5cU40aUc4aEhhWHdENGxvQXU4TEdKN2xnV0dDZ2pqb3k5SnhyUVZTY0HSAfgBQVVfeXFMUF8wSjJ4UjRJQV9yaGV5UmdyaWxMTU5NRURwNHpOZGpBWno0elY5dlpSUjdicEkwMThKdGxtai1CTXMzQTZqbEtoRm45M1FBRF9tWnVhR2FjQ3REX2x6eEhnT0RoZkROSHBHOFRnSE5PNTdjWjJaazg1MUJET0xDdUpEM19OTWtZbHFpUW1iZmpWaGZ4N1ZFNXBwNFYxVWkwS3JHTXdrcGw4TGFVUk5wa01nWHptVlJlbENRZkhBd3JteExfSE5DVVFMWmlZM08wMGFNZUtmbS1PSk02VlV1MGlJOHNXM3dxc1BTdVVfTklTYWVNZEw2STI?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1004fa8e3654",
-      "title": "Caso Suzane Richthofen: o que o documentário da Netflix revela sobre a distância entre a imagem que mostramos e quem realmente somos, avalia psicóloga - CNN Brasil",
-      "published": "2026-11-26T22:00:43+00:00",
-      "summary": "Caso Suzane Richthofen: o que o documentário da Netflix revela sobre a distância entre a imagem que mostramos e quem realmente somos, avalia psicóloga&nbsp;&nbsp;CNN Brasil",
+      "id": "18dd5edffa4e",
+      "title": "Satélites da NASA registram o momento em que o deserto do Atacama virou um tapete gigante de flores raras após o El Niño - CNN Brasil",
+      "published": "2026-11-24T10:46:46+00:00",
+      "summary": "Satélites da NASA registram o momento em que o deserto do Atacama virou um tapete gigante de flores raras após o El Niño&nbsp;&nbsp;CNN Brasil",
       "sources": [
         {
           "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNWt3d2VoV3FRVy1ub0c5OWdYUnJyRXV4YUZtRnJqNEppMDV6YWVfX0NEUVdhVXFfRElTM05YX1JnS2pNRVM3VTJLR0VVdmdvYVViSU9IV2N4SE5feTJVRnUtdF90Ri1EUGJMN2NFMzhQUUhESTItb1A0UWVLeHZGZ3N4WFpmYnJYdlpsWkttUk9aenJyd2hHOURPT05TcWRSX2l3bnUzRV81YVhDdW1OUU5NRUZPQ0tEdnBfYVJUUHJfRlA5U2pobDljTEY5Qnd4RzU1R1Z1Uy1QVmZfTGp6VVJVR3hzc09vX0ZZa3A3X0NYVXlzMlVROUIzMUN6MTFOMVNqMHVCT2FGcjdzcVhqWkVOSDk5aklSQnBv?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQb1BjNzlvb1h5QWRENnpDcEtvcU9zUkpvWUJWN2lCZGgydmllVEd6eV9taTBzSzZKM0dZV3hLX1hzY0daYV9jTFBucjZNVkRxZjN3OFRaa0xOZlFDWXFXdllqSk5mMFg3YjlQMGs4MXlDZ1UtWFlEX0szVldscVBXVl9ROExXcUxPVkVOV3ZoTVBtYV9Sd3p0ZTVUazBLdHp2bEtoTGF0ZEtvQW0tWVhLb0tuRVRKQUN3d2lNZW5VMlpFdld1bTA0Z0lmdk1ETWp6NFhhZ3Q2MzR1bWJjM3JoODNVQ1V5b0hwZFlmeVBFMA?oc=5"
         }
       ]
     },
     {
-      "id": "4e068fdc9777",
-      "title": "O que significa quando a pessoa não se sentir feliz o tempo todo? - Minha Vida Saúde",
-      "published": "2026-11-26T17:58:20+00:00",
-      "summary": "O que significa quando a pessoa não se sentir feliz o tempo todo?&nbsp;&nbsp;Minha Vida Saúde",
+      "id": "4acc3e4a6eae",
+      "title": "Professora de Cocal do Sul conquista prêmio nacional com novo jeito de ensinar tabuada - Portal Engeplus",
+      "published": "2026-11-29T14:14:45+00:00",
+      "summary": "Professora de Cocal do Sul conquista prêmio nacional com novo jeito de ensinar tabuada&nbsp;&nbsp;Portal Engeplus",
       "sources": [
         {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX05SWjM4M29GUXB2amY4Vm16RnhIeF96LWFxVm10Ni1yVzQ3Q2J1M1lBZVpfVkZBZEQzblFjSjBHX1lnSGtIRHBxS19uWDZqejhpU3hvUC1tVVdOVVNJT9IBZkFVX3lxTE9jNW9JSWlHS2Ytc2NiRENDM2hkckhxRVZ1cXZtbUxGVmcydm9EVWxnQUxXVmVUWFFZNW40LVk0Qzl6VzdGNkNBY2ozVWJIRGpLYlBNTlBJbmRLNFktdG5uZF9INU1rQQ?oc=5"
+          "name": "Portal Engeplus",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZW9tdVRscFFONUs5Vy0yRVd6RFZuVG9CbVhyR3NfZzdJOHM0aXFEMERzNzNXaF92MzVxcm5QZWM4UnAzX1U4T09VZDRSSk1pQy14VWlvNU95dENSM1JyOXJfSDh2V3dIdW1UNkp4YXFPcDRmYWtDUm1RVkhPUm5oblNSVURrc0hXaUs5MjdjZnprNEdsem04WHlJTzVVX0ZVMjM4cHhZQ3o3SGVXNmpV?oc=5"
         }
       ]
     },
     {
-      "id": "70d246e411a3",
-      "title": "23ª Semana Nacional de Ciência e Tecnologia começa nesta terça-feira (24) com programação gratuita em Brasília - Governo Federal",
-      "published": "2026-11-23T19:39:06+00:00",
-      "summary": "23ª Semana Nacional de Ciência e Tecnologia começa nesta terça-feira (24) com programação gratuita em Brasília&nbsp;&nbsp;Governo Federal",
+      "id": "6cb6afd0e854",
+      "title": "O efeito surpresa do El Niño no Pantanal - DW.com",
+      "published": "2026-11-27T10:46:19+00:00",
+      "summary": "O efeito surpresa do El Niño no Pantanal&nbsp;&nbsp;DW.com",
       "sources": [
         {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdlN0ZEdaYU94NDZtcHI4ZzJjSDJBakZtVDlPSGxqa0tfVjRaSnZLa0IyMkVJT3F5REJBTy1ET2R6REkxRW5uSWUzVENUR0lhZFVMMnRiSHZkQmJBazFHeVJhSll1ZVlNQlhiTVljbjVvUFF0dEEwTGVVaGxPWS1qSm9VMFZ1Mkl0bXN2cUZfYXY1bHpucEI4MEpEZ1RGd2szSDNIYmY0clBfQW9iVW90LXN3MTRFTndkdm84YmlsLXY5WE5WX3I1ekJCWlp0cGFvc0E2UEtUVE5kZVJySm1EcXJjM0JTWUc0VFB2WlZKUU5LTTh3QU9YN1NQcU1jd29VY1E?oc=5"
+          "name": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGVjRlBONGxIZ3huU2syLU1qZjNJNjdDVFlfOE1XaUhVZjhvaVlVWTVEdWotblVCTVV1TG0tX3pIS2kyaUJlWXowZkd0RFdUTmJrd0RIeVpvdTVFdDBvM0RveVhRWVdsLTJfaUhMaUtCUDY4bFFpUXhRREtxdFdKZEpERUk2MmtS0gGIAUFVX3lxTFBsMFBVWXJ5ZmdnU25MMHJzTXE2UVRWbGx2VWUtVlhlLWNDUVdZUV9uRmhyVm5RTFhOMkp4X0JkeHY3RHJqWU81S2s4eGtCZVJlMF9oY2d1Ry00dEtSRXFRWnB6SHZ2eDlNMkZ2NlNRTVRjSWpackY2b3k3eUFsTG1LZXQ3d1lzMFU?oc=5"
         }
       ]
     },
     {
-      "id": "8ee0dbaf609b",
-      "title": "Batatas espaciais: cientistas descobrem como cultivar alimento em solo semelhante ao da Lua - G1",
-      "published": "2026-11-23T06:00:00+00:00",
-      "summary": "Batatas espaciais: cientistas descobrem como cultivar alimento em solo semelhante ao da Lua&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd2tCalpDVERTR3hNTmU0b2g4aXczRGtjR1BheWhHSGRBbFpGcXFpSENRWlRTMWxFUERybUF2eDhYVDh2eWRtLUREX2pPSmZ6QVQyRnFORVo5SGFFckNiTnprSXFfdEUzMEV0MFB3VkxkcHhGLTBqRGIzOU1oc3JCS20xRlMxckx5VHVaUXlVTmEtWHdxeXNLU1hBRWlPZ2ZISlRvcnRLZ1hySERJakNuQzFYdDYyZGRrUmplX0pDclladE5ielNXVEJKbkNXd0xlU2lNeEQ1TFVPa2F1OG9PbnR0NGprNF82TElKb25Nc9IB_gFBVV95cUxQbkJPNVA3MlhSU1I3elc5YmdsR3VMQ2dxWVROM2N6M2R3dlB5V0tKXzVwNktOWmlRN3hDSUNVeXczNEdzNDV2MnJJR01Va2lHbE43NnZONzMxXzVsOWw3Yi1JeFpNZzRlMmFBak9tY05qcWE5OGRwUnNSbl9tRGtnT3FodExiMzBZT0EzR3RXYUJ3Y2ZHckNnZzFIMURPdlZaazBtSElXYnFJdkR5aFBEY0YtUEk4a3lzcjVtTUl1WTNjRjMwbTlsSC1Nd2ZMSFl2WnY2d1hoOUNaV0ZaODMzSmtYM0xDcnpKVEFKUnU4eFF2T0JxQTFscFdMM1JLQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "97c920df16c9",
-      "title": "Frustração com COP31 não deve desencorajar - O GLOBO",
-      "published": "2026-11-24T03:10:00+00:00",
-      "summary": "Frustração com COP31 não deve desencorajar&nbsp;&nbsp;O GLOBO",
+      "id": "02bdc573675d",
+      "title": "Que tubarão é esse? Vídeo de pescadores com cabeça de animal das profundezas intriga a web; assista - O GLOBO",
+      "published": "2026-11-25T17:17:17+00:00",
+      "summary": "Que tubarão é esse? Vídeo de pescadores com cabeça de animal das profundezas intriga a web; assista&nbsp;&nbsp;O GLOBO",
       "sources": [
         {
           "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVlzZjlSLTJoTFdQUWpCaWlnay1qSDAwUXVQS3hoX1hSWUxna2pHTWpELTFPMXllR1dLTTRUaTkzZXJGeXlZOGIwLWhWUnNEOWU1eGNXcUNXeGZYbThreTMwV0tHbnRYRERtZFJNbmNBdWhGZktVVmpxenQ1RzlpTW9TYUFRTENBTVNOWGd6a2huTURFR0NuakJoQWhTd3BjUzZwQWpqM21kd9IBuAFBVV95cUxNMXdCNGlIMFlpOUZvbEtIOWxZZzAtNk1EdmJZRURBOVo2YW9pOWJGODA0bmdsa3g3ODBGWWNlRUpBNkhOZHNMQTdDRDhHNy1SbUFfdkhQeHFZSldxY2JzNEluRU1SaUhyRVkyR0hPdGt1MXpCNURDQ2ZUZVlVdVRSUmQzYTJLU0VZYXF4dHlLZS1NRWhSbGNFVzNOTWc2M3dPNl9RNkZnX1dBNkQ2REhMN3FVY0paMnkx?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdi1jaFNrWTI4ay1KN0gyMTBuc05VdXo1S243OVFSaFFQaUhmWXlhWFVtSWFOcTU5VTdGQnJJR0t1NHMwYVJuZ3FzUlZ1emdNOWR2STBIdWFvUEE0YkxhZXFFMG9oYTZnSGwzcWhVM19rb1Azc3k2TWhNa2VxU2Q3V00yRTRSRUo2akNINHZ3b1FvUkJXcHVtN3Z0a29PNUVOT3ZnMzMzTHoxMzUzaW1zLU9USjNTQmVOWExSU0EzUXktZG00eFRoR1c2TnRxRVBrWmRFQmRYdU15QzA0RkZobGF5QzUzOTdJUlh0ZDgyZm5sRm1rN3h6RHFhY010UdIBjAJBVV95cUxObUZUckt2RUhhcjV5U0RVQXhlaThWS1RpYzBjTDg0b3pZU29wbmpwZmxrNHJOWFh2UFlxMVFQc251SFRtYld1MW8yZkpWVEZBUVI5RW1tdi1UcmZOazVXWWNtWXowcHhZeENRdjhfYlplSFFuSVdyMFRRMjd4bkFkTGRZOG03MWVkWGRzamtxMWFabXV2Wmtaa3c1U3pEUG9HSjhhS1hDSk03TTBYRnVERTFGQU9qR1FVQkF1Q2MwUnpKSHowdjVlZHU4SkhjZjRzbjNWdWxjRVFxa1doNUFCMjZRMFpqQkhrTWJXdHNoeWM5TjJQcHpQSXpPOWEtYUdfMXByMzVUX1pORUtu?oc=5"
         }
       ]
     },
     {
-      "id": "33d28cc958d0",
-      "title": "Poeira lunar e papelão reciclado podem ajudar NASA a construir base na Lua - Olhar Digital",
-      "published": "2026-11-28T20:43:00+00:00",
-      "summary": "Poeira lunar e papelão reciclado podem ajudar NASA a construir base na Lua&nbsp;&nbsp;Olhar Digital",
+      "id": "6e978ac96f44",
+      "title": "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial - BBC",
+      "published": "2026-11-27T18:34:04+00:00",
+      "summary": "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial&nbsp;&nbsp;BBC",
       "sources": [
         {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1ptVk9sYURyaXhYY0tCeHVwS2dmSDFxQzBxbXNaNGUtUmRLUW5NY2dZbERvT0dVZklpYkthMTM3MFBOcmNhSWdTbkhmRTZtMUw4c2w5SmhoazdVRnhPZGE3S2lhUWNLRXg0dWRHRXZGQXJuNWdkamF2QkljaUVpUHFvY0NKNVp3M3NNbUNJcnJpUC05bkRVYkt3Q09DSUtndkozYXdXekJvNEdCWGxxVkJyRkNKZ3ZoQ2lMWUljVkI2empwTkdqOHlsdw?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xWi1FS2gxeFZpSnowTmdHb092TW1iYk8tUURwM1lER2RNY2YxQlpGbEJTTTJDdTlfYkFQdnM2VDRESjk1X29CX0ZzUk9LTDNBajJuclZqZWZCYkVwUTRGeG9lUdIBaEFVX3lxTFBVbEUtdkpPbWV6NFFlWjZhU0JNZlFiVHJLOGI1SEZ2eE1nV3hlWkk4NFJ3SC1NVFlEaTZ2cTZXTW1xRDRUV0NwZjJxQTd2Wng5UnBTeVVUQndMMTM3eDZRSXMwMVBmTVdk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "583009645b04",
+      "title": "Entenda o que pode acontecer com o céu caso Elon Musk lance 1 milhão de satélites ao espaço - VEJA",
+      "published": "2026-11-27T19:27:26+00:00",
+      "summary": "Entenda o que pode acontecer com o céu caso Elon Musk lance 1 milhão de satélites ao espaço&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnljcnc0OUlIR3ppdW1QT0tjLUVkWVFtb3UxM19aQ1p6WjVkTDZlN2xYd1B3aWVfWjZCTUY5R1BNTG9nTHFaei1SWHl0aC1Zc0dFLXhfYzU1LWNsX1ZTbVp4djlOcHpHYTJEa3VkeWlVOEg5d3FYeFQyV2dOUjdSLUVXZ3B4aFNvYTBMMEZZTXA0TnFJTDB5Ul9DeExFY0pxT2taQ2xNaExBUDQ4ZGtHM2dRRVlfRXI2TmpBVzhhVk9FU1hF?oc=5"
         }
       ]
     },
@@ -1096,30 +1120,6 @@
       ]
     },
     {
-      "id": "2a998739e712",
-      "title": "Primeiro dia do Vestibular 2027 da Ufrgs é de expectativas e emoção entre candidatos - Correio do Povo",
-      "published": "2026-11-28T20:12:41+00:00",
-      "summary": "Primeiro dia do Vestibular 2027 da Ufrgs é de expectativas e emoção entre candidatos&nbsp;&nbsp;Correio do Povo",
-      "sources": [
-        {
-          "name": "Correio do Povo",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGVRVVpnc20zVHpxOFB2cVFBeWF5cTRGeXdpeFcySFJBOUt0NkVadmZmWVpCcEFBamtKaE5pSk1rWW12MTJLLVFyNmxsUkJCRUw4cEg3TzNRVklNZnpNWDBYellfYUowQU9MOGxlaWI2MUdSTmYybHFRNkFlVG1zMl9kWWpmWEF2MWVtRjViem9RYzRaeWE5VlpuVVNnOWM1QUZrOVQ0cFBSTWxkV0lFUWtBRWkxTjJsX0RYWFJUemMwQnJUdlFNWHR0NG1ka3JZX1JQNjNxUDJ6REJOQW9oNDR3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b055b16610dc",
-      "title": "Pesquisadora de Rio Claro levanta discussão sobre futuro das montanhas - Jornal Cidade",
-      "published": "2026-11-29T09:00:00+00:00",
-      "summary": "Pesquisadora de Rio Claro levanta discussão sobre futuro das montanhas&nbsp;&nbsp;Jornal Cidade",
-      "sources": [
-        {
-          "name": "Jornal Cidade",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXdlcWM2RGtLQmlPeVV3ck51ajVCdjg5ejdEZFpNMHRhaW80blhORHpOR1RDMnRRSGxzS2FtOU44bUdWVlhZZnJwWEJHb1pMWnlNU2FaSlBLbldVU1ZkYXRmWVd0aGhuWWRyaW0wVUJ5S3E2MlBPRFQtYW00NjI5U3RrNk9pS1pmeHFRZFg2VkxuTmRVVXNqYndtY3h1eDRiT281bmFobHcwb2dQa3VnbTlHMEc1aGPSAbwBQVVfeXFMUFJzRHpvZVpTNEY1NjFxbWlaaVVNZ1ZHdzFqTXNxTkNrNzZyNWJtZl9Odndld082RXlHYjJHSEdySDk0eHZFS3NJSDVvNzU5Y25rXzFLWHZUVlVKUGJzdVJ4WjQ2dUczWWozUmszOTB3ZjMzUGdoZHN5bGQ5ZlZoNk8zZ2hkVU8wZ3VkVUM3bU1menY0Sm1QbTlDUFVidVRwYTZlcnhkYzZzZk1Nb3YwT3FlMjFoQUR4Q19GVms?oc=5"
-        }
-      ]
-    },
-    {
       "id": "dbd0f5c399f3",
       "title": "Como pesquisa de brasileiro feita no espaço pode ajudar a entender o Alzheimer - Globo",
       "published": "2026-11-27T14:45:13+00:00",
@@ -1128,18 +1128,6 @@
         {
           "name": "Globo",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDAwdnkyUGhBdnVFTm8yYVFWemEzMEZ0QW41dkpFWDFSN1BSbnQ4eFNHM2kxc1lVeXlEUVJLN3pzdUpXRkd1Mk9aRjBLSXhqVDM2a0dHc3BWcGNCNnY3TklIMTJ0QXByRjlWSnZFeWZCbS1fNW5RN3NtOWtlU1BCQmNhMUZnd0RYaFJVcU1jbVFqUjVzTFpvMEdwZDRoeGhXbF94QXY5R1FUdy1pZ1JkUE1hdW5GOExaY1l3ZXV3TUxsVzZsQjlTdlllWmJ0RHRZ0gHfAUFVX3lxTFAzVURrMEZqQ1ZjYno2ZnlTeUtGMTh5c1Z2ajdMY3RORzhrOHpETFZtdlNYemtFTGZXTF94bFQwOGE4WEhYRWxxMWFrejdLdmdEcFR3YTBTWmNBTk52U1J4ZlF6MHNXZ1VOMi1DaEZmVDBzb2VWeEE3aEVLQ00tV1YyRV9yM212d1FLTDdaUlFhSXhHak1sZlNxM2VHQnk4Q1MtRHdOd21wUW85V1ppY2RZYWYydTlRRVJ3NjBsbFRSWE5VOWhoX1JyTVBYOUJkZm1VQzUxN2NaVVlXSUtPdzg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ecee1217bde8",
-      "title": "Dia da Onça-pintada: biólogo revela curiosidades do imponente animal - Metrópoles",
-      "published": "2026-11-29T05:00:00+00:00",
-      "summary": "Dia da Onça-pintada: biólogo revela curiosidades do imponente animal&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHlwNjQ1SUZyLXc3cE52T1dfb2JpcUl4OVdUbDMzcTVLUlFxdXFPUWRSYmdIbDdYdE1XT2RETVdtWWt5VlAyVHQ0SDhmTFBadU5PRzhuOEE2V3BQSWxGR2FkZzB5c1lFVFF4MU9TUEpUODhTU3JsTnZuZlc4MERPY3hqUzVtMTlPV1V5OURqMmI0ZFZGUFVfOGxRdGliX1NuRjRpbXFRc1RRNjZwT1NmWmFB?oc=5"
         }
       ]
     }

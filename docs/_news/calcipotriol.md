@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CALCIPOTRIOL. 10 indicações previstas."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Notícias sobre CALCIPOTRIOL
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CALCIPOTRIOL?">
-<strong>CALCIPOTRIOL</strong> tem atualmente <strong>119 notícias</strong> e 10 indicações previstas.
+<strong>CALCIPOTRIOL</strong> tem atualmente <strong>117 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Esta página combina as indicações previstas por IA para CALCIPOTRIOL com as n
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (119)
+## Notícias relacionadas (117)
+
+### [Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">câncer</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5)
+
+---
 
 ### [Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5)
 
@@ -969,30 +977,6 @@ Fonte: [R7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDZXaFJETFZiRzA
 2026-10-31 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de cólon</span>
 
 Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHk5T0M1Q0FwNS01XzJPTmw5RXR6TEt0V3BWanB2bFBtMkNyUC1jQzRhX0lyRXZOeGU5OHk5U2tIbWdoVXNKbWhlRGFQdGtjbkg3RHBsQVFoS3RsVUh5RWotbXRNVFVMRk56MDNoUUFOWXNCVzVzRTNBekV4ckNYVWhwRXMwTEp6Q0hSSmMzYlQ5dHZub0I3VFByNUtGTVF6VmRHOWhOMA?oc=5)
-
----
-
-### [SUS detecta quase 10 mil testes positivos para HPV de alto risco - ICL Notícias](https://news.google.com/rss/articles/CBMid0FVX3lxTE1CbVBHcWZOMk1lODAteVFXNVhFOGZaT0pESU9JcndSb1k0ZWVGeFVtSWVKUVJacXhQSWNUVktmT185U1h2UHppQkRYX3c5OUxhYlBKbjliUzFoYkVMaWFJQmdITU1yU3VGQl9RZDlmQU81Yk1MTHdZ?oc=5)
-
-2026-10-31 <span class="news-indication-tag">câncer</span>
-
-Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMid0FVX3lxTE1CbVBHcWZOMk1lODAteVFXNVhFOGZaT0pESU9JcndSb1k0ZWVGeFVtSWVKUVJacXhQSWNUVktmT185U1h2UHppQkRYX3c5OUxhYlBKbjliUzFoYkVMaWFJQmdITU1yU3VGQl9RZDlmQU81Yk1MTHdZ?oc=5)
-
----
-
-### [Paula Gibi convive com câncer há 13 anos e encontra no humor uma forma de enfrentar a doença](https://news.google.com/rss/articles/CBMiekFVX3lxTE95ekd6dDMyUnFScDRPMndLVHJhbkxreUptVmt0bFRwdld4UXJDeWx5SjNIUzk4Sl9hSGxGTkVuU2c2SjRLUDVMcEVhenhRcHNzbUlZaEI3bkV3X3dYdFBHYnJkR3R4d0NLQUdrZ0pyWVhYdTh1X1lrdXNn0gF_QVVfeXFMUHA2MjJfMEM0OTVGOWp6bzZyOTFtMGNDdzRkT1JEUG9aelFYZUh6eHA1NjVJelZMVGdmZ1BjMDB2dDJGZnlXUm92RkxMMnd6clktaUs0SHhaQ0c4aDdTRFZjZnlZa1FqMnVTRlRHcGxjT1pvZUs1Z25hMEZVX0lZSQ?oc=5)
-
-2026-10-30 <span class="news-indication-tag">câncer</span>
-
-Fonte: [OBemdito](https://news.google.com/rss/articles/CBMiekFVX3lxTE95ekd6dDMyUnFScDRPMndLVHJhbkxreUptVmt0bFRwdld4UXJDeWx5SjNIUzk4Sl9hSGxGTkVuU2c2SjRLUDVMcEVhenhRcHNzbUlZaEI3bkV3X3dYdFBHYnJkR3R4d0NLQUdrZ0pyWVhYdTh1X1lrdXNn0gF_QVVfeXFMUHA2MjJfMEM0OTVGOWp6bzZyOTFtMGNDdzRkT1JEUG9aelFYZUh6eHA1NjVJelZMVGdmZ1BjMDB2dDJGZnlXUm92RkxMMnd6clktaUs0SHhaQ0c4aDdTRFZjZnlZa1FqMnVTRlRHcGxjT1pvZUs1Z25hMEZVX0lZSQ?oc=5)
-
----
-
-### [Vacinas oferecidas pelo SUS ajudam a prevenir diferentes tipos de câncer - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDYwUUYxN2NyMHd6UEFzT1FWcFhFLUVQTkdGdUliNFpnZUhnVHN6UGRNY2lQWGk5Umd6VlhVZWwyRkxibUJ3cXE4MWplcG9Odk9hOW5vczQwN0dsUExidzR6cjdfZGhIX2Ftbk9odzF1d1JuZWFpWWtVQmwwMW1XUUxqLWUyVXlFcGVUNF9oS2VITWZWNmljQTlPemM3VldPcERDYnp6UUJjU2I5T3hyU3ZLOGd1M3FT?oc=5)
-
-2026-10-30 <span class="news-indication-tag">câncer</span>
-
-Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDYwUUYxN2NyMHd6UEFzT1FWcFhFLUVQTkdGdUliNFpnZUhnVHN6UGRNY2lQWGk5Umd6VlhVZWwyRkxibUJ3cXE4MWplcG9Odk9hOW5vczQwN0dsUExidzR6cjdfZGhIX2Ftbk9odzF1d1JuZWFpWWtVQmwwMW1XUUxqLWUyVXlFcGVUNF9oS2VITWZWNmljQTlPemM3VldPcERDYnp6UUJjU2I5T3hyU3ZLOGd1M3FT?oc=5)
 
 ---
 
