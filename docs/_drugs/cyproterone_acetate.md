@@ -75,7 +75,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-O medicamento está comercializado, com 20 registros válidos.
+O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201p-cyproterone_acetate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O medicamento está comercializado, com 20 registros válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201p-cyproterone_acetate-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,7 +130,13 @@ Consulte a bula para as demais informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão se apoia apenas na pontuação do modelo TxGNN (deep learning) e em literatura geral, sem ensaios clínicos nem dados de eficácia do acetato de ciproterona em enxaqueca. Além disso, o sinal de risco vascular e tromboembólico sugere cautela. No Brasil, o medicamento está comercializado, com 20 registros válidos.
+A previsão se apoia apenas na pontuação do modelo TxGNN (deep learning) e em literatura geral, sem ensaios clínicos nem dados de eficácia do acetato de ciproterona em enxaqueca. Além disso, o sinal de risco vascular e tromboembólico sugere cautela. No Brasil, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201p-cyproterone_acetate-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “No Brasil, o medicamento está comercializado, com 20 registros válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201p-cyproterone_acetate-2 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação (MOA) e da bula (advertências e contraindicações) na ANVISA
@@ -152,6 +164,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “; abaixo, os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „comercializado, com 20 registros válidos“ → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „comercializado, com 20 registros válidos“ (justificativa) → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

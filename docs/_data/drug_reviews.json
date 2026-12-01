@@ -45805,6 +45805,146 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-acetonida_de_triamcinolone-1",
+   "drug": "acetonida_de_triamcinolone",
+   "file": "acetonida_de_triamcinolone.md",
+   "action": "correct",
+   "claim": "A lista abaixo pode ser parcial: há pelo menos 20 registros, dos quais 19 válidos e 1 cancelado.",
+   "replacement": "A lista abaixo pode ser parcial (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„… pelo menos 20 registros, dos quais 19 válidos e 1 cancelado“ → lista pode ser parcial; situação e números no resumo rápido e na tabela",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"dos quais 19 válidos e 1 cancelado\" fixa a situação dos registros (página parcial)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-ascorbic_acid-1",
+   "drug": "ascorbic_acid",
+   "file": "ascorbic_acid.md",
+   "action": "correct",
+   "claim": "Os dados compilados indicam 20 registros, dos quais 19 válidos e 1 cancelado; a lista abaixo pode ser parcial.",
+   "replacement": "A lista abaixo pode ser parcial (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„20 registros, dos quais 19 válidos e 1 cancelado“ → lista pode ser parcial; situação e números no resumo rápido e na tabela",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "total (20) apresentado como fato e situação fixa (19 válidos, 1 cancelado) em página parcial",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-atorvastatin_calcium-1",
+   "drug": "atorvastatin_calcium",
+   "file": "atorvastatin_calcium.md",
+   "action": "correct",
+   "claim": "A lista abaixo pode ser parcial (pelo menos 20 registros identificados, dos quais 18 válidos e 2 cancelados).",
+   "replacement": "A lista abaixo pode ser parcial (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„pelo menos 20 registros…, dos quais 18 válidos e 2 cancelados“ → lista pode ser parcial; situação e números no resumo rápido e na tabela",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"dos quais 18 válidos e 2 cancelados\" fixa a situação dos registros",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-cyproterone_acetate-1",
+   "drug": "cyproterone_acetate",
+   "file": "cyproterone_acetate.md",
+   "action": "correct",
+   "claim": "O medicamento está comercializado, com 20 registros válidos.",
+   "replacement": "O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„comercializado, com 20 registros válidos“ → registros na ANVISA; situação e números no resumo rápido e na tabela",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "número fixo de registros válidos apresentado como total em página parcial",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-cyproterone_acetate-2",
+   "drug": "cyproterone_acetate",
+   "file": "cyproterone_acetate.md",
+   "action": "correct",
+   "claim": "No Brasil, o medicamento está comercializado, com 20 registros válidos.",
+   "replacement": "No Brasil, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„comercializado, com 20 registros válidos“ (justificativa) → registros na ANVISA; situação e números no resumo rápido e na tabela",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "justificativa da decisão: só retirada a premissa do número fixo; decisão inalterada",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-olmesartan-1",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "correct",
+   "claim": "| Indicação Original | Não disponível nos dados compilados (sem registro na ANVISA) |",
+   "replacement": "| Indicação Original | Não disponível nos dados compilados |",
+   "summary": "„Não disponível nos dados compilados (sem registro na ANVISA)“ → „Não disponível nos dados compilados“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"sem registro na ANVISA\" contradiz os dados (registros ativos e cancelados na tabela); mesmo erro já corrigido no resumo (br-lic-20261124c-olmesartan-1)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201p-calcium_dihydrate_chloride-1",
+   "drug": "calcium_dihydrate_chloride",
+   "file": "calcium_dihydrate_chloride.md",
+   "action": "correct",
+   "claim": "A ausência de indicação original registrada e de registros na ANVISA reforça que este fármaco, nesta forma de nomenclatura, não possui presença regulatória formal no Brasil.",
+   "replacement": "A indicação original não está registrada nos dados compilados; os registros na ANVISA que contêm este componente constam do resumo rápido (situação e números atualizados).",
+   "summary": "„ausência … de registros na ANVISA … não possui presença regulatória formal no Brasil“ → indicação original não registrada; registros no resumo rápido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "afirma ausência de registros na ANVISA, mas os dados têm registros (resumo rápido: ativos pelo menos 19); página noindex, sem tabela de programa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

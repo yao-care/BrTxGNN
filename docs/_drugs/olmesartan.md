@@ -55,13 +55,19 @@ O modelo TxGNN prevê que pode ser eficaz para **Angina de Prinzmetal (Prinzmeta
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Não disponível nos dados compilados (sem registro na ANVISA) |
+| Indicação Original | Não disponível nos dados compilados |
 | Nova Indicação Prevista | Angina de Prinzmetal (Prinzmetal angina) |
 | Pontuação de Previsão TxGNN | 0,9984 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 11) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201p-olmesartan-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Não disponível nos dados compilados (sem registro na ANVISA)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201p-olmesartan-1 -->
 
 ---
 
@@ -163,6 +169,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o fármaco não possui registro no Brasil” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “a indicação original não consta nos dados compilados (nenhum registro na ANVISA).” → “a indicação original não consta nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Não disponível nos dados compilados (sem registro na ANVISA)“ → „Não disponível nos dados compilados“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

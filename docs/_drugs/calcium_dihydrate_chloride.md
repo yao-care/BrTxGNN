@@ -66,7 +66,13 @@ CALCIUM DIHYDRATE CHLORIDE (provavelmente cloreto de cálcio di-hidratado, CaCl�
 
 O modelo TxGNN retornou uma lista de indicações previstas vazia (`predicted_indications: []`), o que significa que o pipeline de reposicionamento não gerou candidatos para este fármaco. Isso pode ocorrer por três razões principais: (1) o identificador DrugBank não foi resolvido, impedindo o mapeamento do fármaco no grafo de conhecimento; (2) o nome "CALCIUM DIHYDRATE CHLORIDE" é uma forma não padronizada — o nome correto seria **Calcium Chloride Dihydrate** (DB06724 no DrugBank), e essa discrepância pode ter causado falha no mapeamento; ou (3) o fármaco foi encontrado no DrugBank (log de consulta indica 1 resultado), mas o ID não foi propagado para o campo `drugbank_id`.
 
-A ausência de indicação original registrada e de registros na ANVISA reforça que este fármaco, nesta forma de nomenclatura, não possui presença regulatória formal no Brasil. Cloreto de cálcio di-hidratado é amplamente utilizado como excipiente e eletrólito hospitalar, mas frequentemente registrado como parte de formulações compostas, não como monofármaco com indicação principal individual.
+A indicação original não está registrada nos dados compilados; os registros na ANVISA que contêm este componente constam do resumo rápido (situação e números atualizados). Cloreto de cálcio di-hidratado é amplamente utilizado como excipiente e eletrólito hospitalar, mas frequentemente registrado como parte de formulações compostas, não como monofármaco com indicação principal individual.
+
+<!-- review:begin br-lic-20261201p-calcium_dihydrate_chloride-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “A ausência de indicação original registrada e de registros na ANVISA reforça que este fármaco, nesta forma de nomenclatura, não possui presença regulatória formal no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201p-calcium_dihydrate_chloride-1 -->
 
 ---
 
@@ -120,6 +126,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Nenhum registro encontrado na base ANVISA para "CALCIUM DIHYDRATE CHLORIDE"” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(TFDA/ANVISA)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro“ → „Sem previsões de reposicionamento disponíveis“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „ausência … de registros na ANVISA … não possui presença regulatória formal no Brasil“ → indicação original não registrada; registros no resumo rápido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 
