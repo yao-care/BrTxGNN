@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "MAGNESIUM SULFATE"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: nova indicação prevista, Doença trombótica (thrombotic disease) (nível de evidência L3). Indicação original: ELETROLITOS SIMPLES"
 ---
 
@@ -54,7 +54,7 @@ O sulfato de magnésio é um sal de magnésio com registro vigente no Brasil. O 
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nas informações compiladas. Em termos gerais, o magnésio atua como antagonista fisiológico do cálcio e pode reduzir a agregação plaquetária. Esse mecanismo é plausível para um efeito antitrombótico.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Magnesium Sulfate (tradução não oficial): “O magnésio previne convulsões em pacientes com pré-eclâmpsia e controla convulsões em pacientes com eclâmpsia ao bloquear a transmissão neuromuscular e diminuir a quantidade de acetilcolina liberada na placa motora pelo impulso do nervo motor. O magnésio tem efeito depressor sobre o sistema nervoso central.” Texto original em inglês: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a), versão de 2026-09-30; acessado em 2026-12-01). Em termos gerais, o magnésio atua como antagonista fisiológico do cálcio e pode reduzir a agregação plaquetária. Esse mecanismo é plausível para um efeito antitrombótico.
 
 Os estudos pré-clínicos apoiam essa direção. Em coelhos e cães, o sulfato de magnésio reduziu a formação de trombos e a deposição de plaquetas em artérias lesionadas. Em ratos, a infusão preveniu e retardou a trombose carotídea induzida quimicamente, com prejuízo da coagulação *in vivo*.
 
@@ -111,6 +111,18 @@ Consulte a bula para advertências e contraindicações.
 - Complementar os dados de mecanismo de ação.
 - Obter as advertências e contraindicações da bula na ANVISA.
 - Avaliar o risco de interações, especialmente com antirretrovirais, aminoglicosídeos e bloqueadores de canais de cálcio.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

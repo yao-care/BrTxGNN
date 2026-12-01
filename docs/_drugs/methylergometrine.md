@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 452
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "methylergometrine"
 predicted_indications: ["hypertrichosis (disease)", "pulmonary hypertension", "migraine disorder", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "kyphoscoliotic heart disease", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis"]
 description: "Methylergometrine: nova indicação prevista, Hipertricose (hypertrichosis (disease)) (nível de evidência L5). Indicação original: OCITOCICOS NAO HORMONAIS"
@@ -55,7 +55,7 @@ O modelo TxGNN prevê que pode ser eficaz para **hipertricose (hypertrichosis)**
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação compilados para este fármaco. Segundo informações conhecidas, a metilergometrina é um alcaloide semissintético do ergot que age sobre a musculatura lisa uterina e sobre receptores serotoninérgicos e alfa-adrenérgicos. Sua utilização original está ligada à contração uterina.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Methylergometrine (tradução não oficial): “O maleato de metilergometrina atua diretamente sobre a musculatura lisa do útero e aumenta o tônus, a frequência e a amplitude das contrações rítmicas. Assim, induz um efeito uterotônico tetânico rápido e sustentado, que encurta o terceiro estágio do trabalho de parto e reduz a perda sanguínea.” Texto original em inglês: "Methylergonovine maleate acts directly on the smooth muscle of the uterus and increases the tone, rate, and amplitude of rhythmic contractions. Thus, it induces a rapid and sustained tetanic uterotonic effect which shortens the third stage of labor and reduces blood loss." ([DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8), versão de 2026-10-23; acessado em 2026-12-01). Segundo informações conhecidas, a metilergometrina é um alcaloide semissintético do ergot que age sobre a musculatura lisa uterina e sobre receptores serotoninérgicos e alfa-adrenérgicos. Sua utilização original está ligada à contração uterina.
 
 **A previsão não parece razoável do ponto de vista biológico.** Não há vínculo mecanístico claro entre o fármaco e a hipertricose. A pontuação elevada do TxGNN parece refletir proximidade na rede de conhecimento, e não uma justificativa biológica real. A hipertricose é, aliás, um efeito adverso reconhecido de outros agentes (como o minoxidil), e não um alvo terapêutico desta classe de fármacos.
 
@@ -127,12 +127,13 @@ As advertências e contraindicações oficiais da bula não estavam disponíveis
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro no Brasil está cancelado e há preocupações de segurança relevantes” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
 
 <!-- review:end log -->
 

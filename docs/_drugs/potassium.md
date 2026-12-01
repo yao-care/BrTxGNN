@@ -5,7 +5,7 @@ parent: Evidência Alta (L1-L2)
 nav_order: 536
 evidence_level: L1
 indication_count: 5
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 monitor_inn: "Potassium"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant renovascular hypertension", "malignant hypertensive renal disease"]
 description: "Potassium: nova indicação prevista, Transtorno hipertensivo (hypertensive disorder) (nível de evidência L1). Indicação original: OUTROS PRODUTOS COM ACAO NO TRATO URINARIO"
@@ -55,7 +55,7 @@ O modelo TxGNN prevê que pode ser eficaz para **transtorno hipertensivo (hypert
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação cadastrados para este fármaco. Segundo informações conhecidas, o potássio é o cátion mais abundante no meio intracelular e é essencial para o potencial de membrana e a função celular. Seus usos no Brasil (reposição de eletrólitos, reidratação oral e suplementação mineral) estão ligados ao equilíbrio hidroeletrolítico.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Potassium (tradução não oficial): “O íon potássio (K + ) é o principal cátion intracelular da maioria dos tecidos do corpo. Os íons potássio participam de diversos processos fisiológicos essenciais, incluindo a manutenção da tonicidade intracelular; a transmissão do impulso nervoso; a contração dos músculos cardíaco, esquelético e liso; e a manutenção da função renal normal.” Texto original em inglês: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), versão de 2026-11-03; acessado em 2026-12-01). Segundo informações conhecidas, o potássio é o cátion mais abundante no meio intracelular e é essencial para o potencial de membrana e a função celular. Seus usos no Brasil (reposição de eletrólitos, reidratação oral e suplementação mineral) estão ligados ao equilíbrio hidroeletrolítico.
 
 A relação com a hipertensão é fisiológica: maior ingestão de potássio promove natriurese (excreção de sódio), vasodilatação por ativação da Na⁺/K⁺-ATPase e de canais de potássio retificadores de entrada na musculatura lisa vascular, e atenua a elevação da pressão arterial sensível ao sódio. Meta-análises de ensaios randomizados (PMID 32500831, 23558164) apoiam um efeito de redução da pressão arterial.
 
@@ -160,7 +160,7 @@ Para transtorno hipertensivo há meta-análises de ensaios randomizados e ensaio
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
@@ -168,6 +168,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Todos os 6 registros encontram-se **válidos** (6 de 6)” → “Há registros **válidos** e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “(Há um sexto registro cancelado, MATURE, nº 177940035, com a indicação de vitaminas ou minerais associados a outros fármacos.)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

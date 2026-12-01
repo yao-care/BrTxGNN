@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 518
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Perindopril: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disea… (nível de evidência L5). Indicação original: Anti-hipertensivos"
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e **1 publicação** (sem relevância
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, o perindopril é um IECA: bloqueia a formação de angiotensina II, reduzindo a pressão arterial e a pressão intraglomerular. Sua eficácia na hipertensão está estabelecida, e os IECA são amplamente reconhecidos também pela proteção renal.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Perindopril (tradução não oficial): “O erbumina de perindopril é um pró-fármaco do perindoprilato, que inibe a ECA em seres humanos e animais. Acredita-se que o mecanismo pelo qual o perindoprilato reduz a pressão arterial seja principalmente a inibição da atividade da ECA.” Texto original em inglês: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), versão de 2024-03-13; acessado em 2026-12-01). Segundo informações conhecidas, o perindopril é um IECA: bloqueia a formação de angiotensina II, reduzindo a pressão arterial e a pressão intraglomerular. Sua eficácia na hipertensão está estabelecida, e os IECA são amplamente reconhecidos também pela proteção renal.
 
 A hipertensão e a lesão renal hipertensiva compartilham a mesma via fisiopatológica (sistema renina-angiotensina-aldosterona), o que torna a previsão biologicamente plausível. Contudo, não há evidência específica para a nefropatia hipertensiva maligna. A pontuação elevada do modelo provavelmente reflete a indicação já existente para hipertensão e a proximidade na rede de conhecimento, e não evidência nova.
 
@@ -128,12 +128,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Há ainda um sexto registro (TRIPLIXAM, inibidores da ECA, associações), também cancelado.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

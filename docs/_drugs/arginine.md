@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 73
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: nova indicação prevista, Gastroparesia (Gastroparesis) (nível de evidência L4). Indicação original: Vitaminas e suplementos minerais"
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
@@ -59,7 +59,7 @@ O modelo TxGNN prevê que ela pode ser eficaz para **gastroparesia (Gastroparesi
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação documentados para este medicamento. Segundo informações conhecidas, a arginina é o substrato da enzima óxido nítrico sintase neuronal (nNOS) nos neurônios nitrérgicos do sistema nervoso entérico. O relaxamento mediado por óxido nítrico (NO) é central para a acomodação gástrica e para o relaxamento do esfíncter pilórico.
+Segundo a seção “Clinical Pharmacology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Arginine (tradução não oficial): “A infusão intravenosa de R-Gene ® 10 frequentemente induz uma elevação acentuada do nível plasmático do hormônio de crescimento humano (HGH) em indivíduos com função hipofisária intacta. Essa elevação geralmente é diminuída ou ausente em pacientes com comprometimento dessa função.” Texto original em inglês: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), versão de 2024-04-02; acessado em 2026-12-01). Segundo informações conhecidas, a arginina é o substrato da enzima óxido nítrico sintase neuronal (nNOS) nos neurônios nitrérgicos do sistema nervoso entérico. O relaxamento mediado por óxido nítrico (NO) é central para a acomodação gástrica e para o relaxamento do esfíncter pilórico.
 
 A relação com a indicação original é indireta: o uso aprovado é nutricional (reposição de aminoácidos em nutrição parenteral), enquanto a gastroparesia é um distúrbio da motilidade gástrica. A ligação proposta é fisiológica: estudo em camundongos (PMID 25057793) indica que a gastroparesia induzida por glicocorticoides está associada à depleção de L-arginina, e que a suplementação pode reverter o atraso do esvaziamento gástrico. Outros estudos em roedores descrevem comprometimento da sinalização nitrérgica e neuropatia mientérica em modelos de Parkinson e diabetes, o que sustenta uma justificativa plausível, porém indireta, via NO.
 
@@ -179,7 +179,7 @@ A previsão se apoia apenas em estudos pré-clínicos em roedores e em uma pontu
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
@@ -187,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Foram encontrados 18 registros, e os 18 estão válidos” → “Há registros válidos e cancelados na ANVISA (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Principais registros (5 de 18):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

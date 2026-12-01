@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 175
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: nova indicação prevista, Queratose seborreica (Seborrheic Keratosis) (nível de evidência L3). Indicação original: Não registrada nos dados da ANVISA compilados para este relatório"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -55,7 +55,7 @@ O modelo TxGNN prevê que ele pode ser eficaz para **queratose seborreica (sebor
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação na base compilada. Segundo as informações da análise de reposicionamento, o calcipotriol é um análogo da vitamina D3 que ativa o receptor de vitamina D nos queratinócitos. Isso inibe a proliferação celular, favorece a diferenciação e induz apoptose.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Calcipotriol (tradução não oficial): “O calcipotriol é um análogo sintético da vitamina D3 que possui afinidade de ligação ao receptor semelhante à da vitamina D3 natural. No entanto, o mecanismo de ação exato que contribui para a eficácia clínica no tratamento da psoríase é desconhecido.” Texto original em inglês: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), versão de 2024-05-09; acessado em 2026-12-01). Segundo as informações da análise de reposicionamento, o calcipotriol é um análogo da vitamina D3 que ativa o receptor de vitamina D nos queratinócitos. Isso inibe a proliferação celular, favorece a diferenciação e induz apoptose.
 
 A queratose seborreica é um tumor epitelial benigno, de crescimento lento, comum em idosos e em áreas expostas ao sol. Esses efeitos sobre os queratinócitos explicam de forma plausível a regressão de lesões epidérmicas hiperqueratóticas benignas, como a queratose seborreica plana e as verrugas senis, relatada na literatura.
 
@@ -113,11 +113,12 @@ A base de evidências é, porém, fraca: consiste em pequenas séries clínicas 
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “O fármaco não possui registro ativo no Brasil nos dados compilados, e a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 
