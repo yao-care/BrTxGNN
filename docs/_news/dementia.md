@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre demência (dementia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre demência (dementia). 22 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre demência (dementia). 21 notícias, 4 medicamentos relacionados."
 permalink: /news/dementia/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 ---
 
 # Notícias sobre demência (dementia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre demência (dementia)?">
-<strong>demência (dementia)</strong> tem atualmente <strong>22 notícias</strong> e 4 medicamentos relacionados.
+<strong>demência (dementia)</strong> tem atualmente <strong>21 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «demência» e l
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (21)
 
 ### [Exercício no trabalho x lazer: esforço físico profissional parece elevar risco de demência](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOEEzNmJTY1dkaWlOUkpaT2l1SDg1eTBjdlNMYjJ1ZUhDUWp4UG5XeUM2NzJ0ekRYWHR4YS1oNFp3cUp2eUJEMzFkRjZObTZfYVNSNk1TNElVckl0bFZaemlDUC1GRmg5T0V0SzVDeU5QWDk4eTRBWU5RQkhZMXpEejNlRUZXajF0djh0TFRHdDdJeVhjYmwxMmg1M2JNbkR5ajM1VWtudnlrUnd5ODF0cmM0UjROYkVpLTBidElqaFFleWc?oc=5)
 
@@ -200,14 +200,6 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb
 2026-11-04
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTENVQWx0dnRlaUdlRWFyTzMwVG42R3lIWUpDbDJiX19oZWw0dWF1OW16NU5jdU1ONmppeGJEeFNKdmFnOGJZVUp1UDB6U096WTlmTjRSb0FjSDRZcVc5M21ic1d4SDVuNk9sZHhreUxSMHB5elZEQk1lYV9IUTVyMzc4OXh3V1RoNUVlRTJ3MHU2c3VUa2dsc0lMRHNDUTZRSmhvd2VwelFGM0FFLThTemNkYlZlOC1HSHdF?oc=5)
-
----
-
-### [Como reduzir o risco de Alzheimer? 7 hábitos para adotar hoje](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYk84SlJuLUFNQzVlUmd6RGo2TjJHNnNMbG9NUmZ3RmIyTlFTYmFXU2RxR1BzQmVEcXdjOXFCVzQzTlVlZnl6a0Z1QVJyZllCZFljMnZUbWx3UDRhdTEwMjFaVjdvaFg1ZTF2VUVJZFg5a0JRM2FIR1NpUFBwQ0dWZnlzSk5mYURCbmRHZXZwdmNhOFl3WXY5anhPUThOMGhfYUZQSFdzMHk2dXlzREY5bHc5cENSaHFfemJRa3ZmTG4?oc=5)
-
-2026-10-31
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYk84SlJuLUFNQzVlUmd6RGo2TjJHNnNMbG9NUmZ3RmIyTlFTYmFXU2RxR1BzQmVEcXdjOXFCVzQzTlVlZnl6a0Z1QVJyZllCZFljMnZUbWx3UDRhdTEwMjFaVjdvaFg1ZTF2VUVJZFg5a0JRM2FIR1NpUFBwQ0dWZnlzSk5mYURCbmRHZXZwdmNhOFl3WXY5anhPUThOMGhfYUZQSFdzMHk2dXlzREY5bHc5cENSaHFfemJRa3ZmTG4?oc=5)
 
 ---
 

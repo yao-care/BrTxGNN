@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com TENECTEPLASE. 7 indicações previstas."
 permalink: /news/tenecteplase/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # Notícias sobre TENECTEPLASE
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TENECTEPLASE?">
-<strong>TENECTEPLASE</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
+<strong>TENECTEPLASE</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Esta página combina as indicações previstas por IA para TENECTEPLASE com as n
 <p><a href="{{ '/drugs/tenecteplase/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [O que o café sem açúcar faz com o cérebro e o corpo? Veja o que acontece - O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzVkRUpRVWQ1aTVUNnUyMzR1MmNITzlueFJzTHpVcWJlODYtOVdjNHNWdTMwSkJTN2o5cVNZbmhEU0d1UmpKcjBtN0NRM3lCUm0wa0JucWhUdFA0a0RnVGdGRFp6RXVCUHFRWXZHMndIU2tIVkptOFctTDFORGNoTHpZVGlNcENyVzcyd004dW45aDZRdW92U1NwdFA4YkRIT1lKeEs3Y01ZUXZGbG5oQkNCZFhMazJ0RHdRUHBNSFNOaFpwTmfSAdQBQVVfeXFMTXQ2d0JrY0Y1MGxwazdSdTVmM1NWNXlUbF9wbWphTW9tZjI1alpubWlkdUJLcWtfWDJ3UlFyZnUxYXNJZ0lHTDQ2bnlfR0VUUDduZUZTS1VzMWpuSzhhUGJLVUxTc0Nlc0o4dFFmdHdTRGtGc2wxeXI5Q3lQNnBJWlFTbFZNSG5XLVZjUC1pT2Z0YjBJSnVuaWlyZmo2V3FUYTg4NGs0cnNXX2Vjd1kyVC01UjNONWxJa05qWkR2eHZaVUVEcl9nb1hrNGJPY2ZGUXZoLU4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cardiovascular</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzVkRUpRVWQ1aTVUNnUyMzR1MmNITzlueFJzTHpVcWJlODYtOVdjNHNWdTMwSkJTN2o5cVNZbmhEU0d1UmpKcjBtN0NRM3lCUm0wa0JucWhUdFA0a0RnVGdGRFp6RXVCUHFRWXZHMndIU2tIVkptOFctTDFORGNoTHpZVGlNcENyVzcyd004dW45aDZRdW92U1NwdFA4YkRIT1lKeEs3Y01ZUXZGbG5oQkNCZFhMazJ0RHdRUHBNSFNOaFpwTmfSAdQBQVVfeXFMTXQ2d0JrY0Y1MGxwazdSdTVmM1NWNXlUbF9wbWphTW9tZjI1alpubWlkdUJLcWtfWDJ3UlFyZnUxYXNJZ0lHTDQ2bnlfR0VUUDduZUZTS1VzMWpuSzhhUGJLVUxTc0Nlc0o4dFFmdHdTRGtGc2wxeXI5Q3lQNnBJWlFTbFZNSG5XLVZjUC1pT2Z0YjBJSnVuaWlyZmo2V3FUYTg4NGs0cnNXX2Vjd1kyVC01UjNONWxJa05qWkR2eHZaVUVEcl9nb1hrNGJPY2ZGUXZoLU4?oc=5)
+
+---
 
 ### [Exames preventivos e bons hábitos: cuidados com o coração devem começar antes dos 60 anos](https://news.google.com/rss/articles/CBMimAJBVV95cUxNN3k5cWI4c3hlTG03MGxnREFRT1ZON3RXZXBjdUg3Tk1JR2dOc1VqS1VQMHNDWjRNalpocmRCTWQySTVwRm1WdVI2V0N4ajRFNTliLWQ3aHRVNVgtRDJ3RjJlaHY4MEU2cjdqczhTdDNfZUZaSndveG1YQ2poZ1dwVXhWb0NtWVg0TERtc0JQVEVua1hhUTBDdXFMTV9vSlJNcW9Lcy1fdXFvMUU5QWxkYTlHbTBtWW5nOG5ZcnRmNWhpZzNUTkxyb0pIaGdyZmtOZVdjRlFYN1FrNkYya2ZiUWdhemMwTHpuNjlOcHVGa1JpNlRXN1dJb01FZEVUajlBUVh3QVJmMVhnR3VtbVgwcXI5TnpjaXJ2?oc=5)
 

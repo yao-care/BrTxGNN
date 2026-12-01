@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com TIRZEPATIDA. 0 indicações previstas."
 permalink: /news/tirzepatida/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 ---
 
 # Notícias sobre TIRZEPATIDA
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TIRZEPATIDA?">
-<strong>TIRZEPATIDA</strong> tem atualmente <strong>8 notícias</strong> e 0 indicações previstas.
+<strong>TIRZEPATIDA</strong> tem atualmente <strong>7 notícias</strong> e 0 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina as indicações previstas por IA para TIRZEPATIDA com as no
 
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (7)
 
 ### [Opinião - Bruno Gualano: Na era das canetas, suar pra quê? - Folha de S.Paulo](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUhVMXBXTEptY3BTNmxCMHNENU56Q3hxRk96T2k1LTU2MVR6TjVMQ3pmX0xZVjNQS1A0WndCWDFBdGJSeEk1VEhCbWFHQ2NPc19vWkxtMlk1MEVEdVRwQmFnbVhFTzlpalg5YnNFcFZVQjFMV0p6WkZ4cFRfUGVFa01vUkdEV0lEUEFFb2lNaVVtOGt6LTgtZDFNR01fQQ?oc=5)
 
@@ -84,14 +84,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb2E4MWdhZH
 2026-11-11 <span class="news-drug-tag">TIRZEPATIDA</span>
 
 Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ONm1OWXU1VG5qRXh4TUoyejFfN3lPX1VMeVpYc1NscnlySFJNYy1QODFoNElKVmJoUTVsOTUwOHNsTlVxcXEtNHExTWUzUWhiUjlEUG1HVHJqNlNud3RtZEZ4ONIBaEFVX3lxTE1qWnlNRWJmekF5LVJ1enNQMTAtT1RiTFJ6Y09fNjU5TkNhY2NhdThEeUN4ejhFNWNBdFYybWxpZmZJcTFHbjhjQmV0NTk3VXhuMXVzRGRRbmRGdGdxRWN3YXFmYlBKYmtK?oc=5)
-
----
-
-### [Estudos sugerem que Mounjaro e Ozempic podem ajudar na longevidade - Gazeta do Povo](https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3U2YWd3NDNreTlPSzRmVDZaRVVpMk1VbTBlMk5aNHgyNU1rOFFyeVI3S1Ayb0VPblIwRWE3SlhZaW1HT2pFalR6bU1UTHNZZGZ0ZlRwYlVhc3k2RkJmY0JURXhPTjVxNmpCb2N4amQtZEFSdTJ5d2JDdjF2ZU9sa00tTVNMMk9DVjA1Zi04QU5GeDk1WjVF?oc=5)
-
-2026-10-31 <span class="news-drug-tag">TIRZEPATIDA</span>
-
-Fonte: [Gazeta do Povo](https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3U2YWd3NDNreTlPSzRmVDZaRVVpMk1VbTBlMk5aNHgyNU1rOFFyeVI3S1Ayb0VPblIwRWE3SlhZaW1HT2pFalR6bU1UTHNZZGZ0ZlRwYlVhc3k2RkJmY0JURXhPTjVxNmpCb2N4amQtZEFSdTJ5d2JDdjF2ZU9sa00tTVNMMk9DVjA1Zi04QU5GeDk1WjVF?oc=5)
 
 ---
 

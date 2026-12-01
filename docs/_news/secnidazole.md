@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Secnidazole. 6 indicações previstas."
 permalink: /news/secnidazole/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Notícias sobre Secnidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Secnidazole?">
-<strong>Secnidazole</strong> tem atualmente <strong>117 notícias</strong> e 6 indicações previstas.
+<strong>Secnidazole</strong> tem atualmente <strong>119 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Esta página combina as indicações previstas por IA para Secnidazole com as no
 <p><a href="{{ '/drugs/secnidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (117)
+## Notícias relacionadas (119)
+
+### [Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa1pKRzZiRWtwRVZjc2dteG5KOU9jU3VvQ3RXbUlfS2ZZREtsVlBxelo3YU9Bbkc1QWJyc1htTGVneFh0VlJqa01COVRaLWRuLTYtOFpYYmlpblkzcG1rRUpkRm1GVEpyUXRtWXNLTDZnR0k5Z0pwaEs4dzhIZF9JekRLS0xqRjZMNndFNXItb1BGdjVLUGx1Rjc0ZU4wcXp4RF9tYjFoYjZTT2RXM3ZZNnNaVDZjOEFsUmJBV3BxNEpyWlRfYVFmTFVkQ3dZRlRYTE5lc1RvSEU1VFptd3ZPU2NGRVV3TlpTUXl5eE1B?oc=5)
+
+2026-11-30 <span class="news-indication-tag">menopausa</span> <span class="news-indication-tag">climatério</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa1pKRzZiRWtwRVZjc2dteG5KOU9jU3VvQ3RXbUlfS2ZZREtsVlBxelo3YU9Bbkc1QWJyc1htTGVneFh0VlJqa01COVRaLWRuLTYtOFpYYmlpblkzcG1rRUpkRm1GVEpyUXRtWXNLTDZnR0k5Z0pwaEs4dzhIZF9JekRLS0xqRjZMNndFNXItb1BGdjVLUGx1Rjc0ZU4wcXp4RF9tYjFoYjZTT2RXM3ZZNnNaVDZjOEFsUmJBV3BxNEpyWlRfYVFmTFVkQ3dZRlRYTE5lc1RvSEU1VFptd3ZPU2NGRVV3TlpTUXl5eE1B?oc=5)
+
+---
+
+### [Com câncer, modelo ouviu que cicatriz não era comercial: 'Tive que me reinventar'](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZE9fWHdmbzJ4cERhMlRCTU15QUtyb2R2OTczU0FGdXRsemxVUFdGS0dRVDNfeDByVE9qSmdCQ1l6bnB5Z3JwRzRYLTJ3TF9BandpcFNqVW5GNFZ1RE1sUjlET0FPVV9EaVkxZ005V0NwSmZ3RmhrU1pNWGJQQ3hRQkZxMnB4cm5GRE9abV9EQ016SUJQQm0tR29UeHV6QUhub0RhQllBSWtVU3I4b0p6eUVpdGZKMGd0S1djVzZueDFqNW5IdmxXRzhQTWJ3cU9OcUJiZ2ktelo?oc=5)
+
+2026-11-30 <span class="news-indication-tag">câncer</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZE9fWHdmbzJ4cERhMlRCTU15QUtyb2R2OTczU0FGdXRsemxVUFdGS0dRVDNfeDByVE9qSmdCQ1l6bnB5Z3JwRzRYLTJ3TF9BandpcFNqVW5GNFZ1RE1sUjlET0FPVV9EaVkxZ005V0NwSmZ3RmhrU1pNWGJQQ3hRQkZxMnB4cm5GRE9abV9EQ016SUJQQm0tR29UeHV6QUhub0RhQllBSWtVU3I4b0p6eUVpdGZKMGd0S1djVzZueDFqNW5IdmxXRzhQTWJ3cU9OcUJiZ2ktelo?oc=5)
+
+---
+
+### [Combinação de atividade física e melatonina pode prevenir perda óssea ligada à menopausa - Agência FAPESP](https://news.google.com/rss/articles/CBMivAFBVV95cUxOc3N4UkpvdkExZ013Zl90ODVTTFBNUW5mdkFkbUhnZ2d6RUxUc2dfc3hPY3B1aHpIYUZMWWY4TURNV2ljNDhrN1hXaDVqNUNyQkNidGg5eDAzb2hPaVFQM2hmZWVBOVJocEpmUmIyZXlPZFRadTMzVGY3emwxREFNUm9rcFRlcElkTGJXVkpCem1RbTNoV29scGluUVVfUnYycFVybUtHU2xBWldwX0tqUkhPVFJtOWFmX0M1Zg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">menopausa</span>
+
+Fonte: [Agência FAPESP](https://news.google.com/rss/articles/CBMivAFBVV95cUxOc3N4UkpvdkExZ013Zl90ODVTTFBNUW5mdkFkbUhnZ2d6RUxUc2dfc3hPY3B1aHpIYUZMWWY4TURNV2ljNDhrN1hXaDVqNUNyQkNidGg5eDAzb2hPaVFQM2hmZWVBOVJocEpmUmIyZXlPZFRadTMzVGY3emwxREFNUm9rcFRlcElkTGJXVkpCem1RbTNoV29scGluUVVfUnYycFVybUtHU2xBWldwX0tqUkhPVFJtOWFmX0M1Zg?oc=5)
+
+---
 
 ### [Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5)
 
@@ -93,14 +117,6 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0dUV3U0VjVZQn
 2026-11-27 <span class="news-indication-tag">câncer</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGNNTXo4ZzNEakljYldJdzBITjRWejJsT0RvNFJrOUw1WTFDZUpsejdQUlB5cGVfMFpkQzIzOGVNMDVJR0FWMWhSR2Z2bkkxZU1pMkV5Y1NTd005VElTQTcwSzdYUmdlV2ZyS1lVblhwS1hEdFlvT3B3WWkzZ1RCY240a3JFOFdSbjJtVmhucDVYVXEyaEpvbERfaG9NVkNmalFmT194ZVl0M2RJb2RjbVk1dU1YUVV4VlprU2lrTlY2aTBIelVPX2NiUElMT1hLVmtB?oc=5)
-
----
-
-### [Datafolha: 58% dos brasileiros não utilizam protetor facial diariamente; entenda os riscos e o que é recomendado - O GLOBO](https://news.google.com/rss/articles/CBMiggJBVV95cUxOR0pnSWN6Smd5ZmxHWTM4UE1hVlNKMkY4WVBIUTc4aFc2RWx5R2JYS2Z6WUlwa25RMU1mWDhyaHlWX3FUUjlEcWJlMFJNV2ZVTlA3Q3NDZm5rXzRZc3htc2dhU1N6aGRqdWFIVXlYLVJxXzdqdWg3a2hjUjdyeF96SE5sd3o0MGx5LXd4T1pyY09KeW9lTmFSQXUzZE5pSTRtUHRyZzVpUkZwOUltWWJLcVFOV2tOQ0hrcWtqcC0xZl93UVg1am5tMmJLZFN5RlRYbHhPMlZxR09KWUI3VUZ6UmxVanpNc3c2STA0MUZ5aGdLcE9jLWtBaWVOWDZmX1BIbFHSAZACQVVfeXFMUFI0N040MkJ5Y0lOREVHRll0VGwxWWx1M3VSdFNGRHhjYmFLZXg2b0JYTzlKN3VJeGlDVzMyblBndzgtdXhmSW4wc24yUlhNWmFkSlo2WjFyUWplMkRzS2c0MXBKaG1STlh1NUhVaFljRmw3Z29JaElZelh5WXNON2dLM2pobHJsbm5FUkJUTno0Z1FJeVBVeHNHb2tWd3JwUlVMZnRKQnRaNUdYSU43ZVlvbld0X1o4UVV6QlRCdlBOZlNXVjBHT0lScVNNOUNPcDJISVRycnFlMUsxQ0Z0ZTBEZnhmLTc4TGhNdzVXajB2RWNjNDBHRXBfRTZ1Q2JhelNGLVdUeVRsb1h2TW5qRFY?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiggJBVV95cUxOR0pnSWN6Smd5ZmxHWTM4UE1hVlNKMkY4WVBIUTc4aFc2RWx5R2JYS2Z6WUlwa25RMU1mWDhyaHlWX3FUUjlEcWJlMFJNV2ZVTlA3Q3NDZm5rXzRZc3htc2dhU1N6aGRqdWFIVXlYLVJxXzdqdWg3a2hjUjdyeF96SE5sd3o0MGx5LXd4T1pyY09KeW9lTmFSQXUzZE5pSTRtUHRyZzVpUkZwOUltWWJLcVFOV2tOQ0hrcWtqcC0xZl93UVg1am5tMmJLZFN5RlRYbHhPMlZxR09KWUI3VUZ6UmxVanpNc3c2STA0MUZ5aGdLcE9jLWtBaWVOWDZmX1BIbFHSAZACQVVfeXFMUFI0N040MkJ5Y0lOREVHRll0VGwxWWx1M3VSdFNGRHhjYmFLZXg2b0JYTzlKN3VJeGlDVzMyblBndzgtdXhmSW4wc24yUlhNWmFkSlo2WjFyUWplMkRzS2c0MXBKaG1STlh1NUhVaFljRmw3Z29JaElZelh5WXNON2dLM2pobHJsbm5FUkJUTno0Z1FJeVBVeHNHb2tWd3JwUlVMZnRKQnRaNUdYSU43ZVlvbld0X1o4UVV6QlRCdlBOZlNXVjBHT0lScVNNOUNPcDJISVRycnFlMUsxQ0Z0ZTBEZnhmLTc4TGhNdzVXajB2RWNjNDBHRXBfRTZ1Q2JhelNGLVdUeVRsb1h2TW5qRFY?oc=5)
 
 ---
 
@@ -189,6 +205,14 @@ Fonte: [Brazil Journal](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmF
 2026-11-25 <span class="news-indication-tag">câncer</span>
 
 Fonte: [Gshow](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYUk1MlhCcUdad3FNSjcxc3dEMUlJai1vZl9oSGpXTWJQeVNCQXB6b3FibEN1OFFUNVFMdTNidzk4ZzVPVVlPMGlUcUdpM0NvemhVMFlsamlUV0dlSzdWT29WalJJVmExYlU3TkE5YV8zSGR0RXdHSzZWTktub0xVdy04eTRUTndHYWt0dkJOSTJwTVZxWDE2aFlWTkYzdHRrQm14dmQ3U09fSHJybERHQ0FESUtvM254amxYRmx4ejRKUnhXdTU0X0d30gHYAUFVX3lxTE81VmJzVE93czRvYzBMWGluMmN2QUsya01YQU50QXNVTHp4LUlCSUZFWUlUMU5VTzdNNm5SSnV3NTlLZXBRSEhvdFpvNmdTMkVscGR4eWpxV29ITm9RUHV5ZXZUT1pSb3FISkJDeWl4NTZQRVpsVXhsTUFoX2lOZXpIcTZrVW5rRl9FdERnQmRyMXB3OHBuclNJY2ptU2pnSU9HMTNaX2ExZklHNE1ncXpCZ1FqMEowb1JxSGFQaE9QTG9WUGFSUGVEcVZ5bzVCMGk5QlJUbVNTcw?oc=5)
+
+---
+
+### [Por que as ondas de calor afetam mais as mulheres?](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVdtR2E1VUpFRUpOaWx4RkF1WkloTlhZVmxmdDlXcDJMSTRkaWMtRkNjY1VnNzFPZS04MG9zQ3JZVU5jLUxoSGc3X1A2M0VzTVlfUDdFSGVuQUlWd2xiRVFn0gFnQVVfeXFMT0RwTkxVQUM1RXF4UWN0QUMzZzEtTmVTSWYzbGYtTm1Ba1BXTTlGV192c0taeW43VG51cTBhZnhnV0NOU3RvV0xzN21LTXdjOGRNTUhJT2xVZF84alM3OUVseW4xdmJNbw?oc=5)
+
+2026-11-25 <span class="news-indication-tag">menopausa</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVdtR2E1VUpFRUpOaWx4RkF1WkloTlhZVmxmdDlXcDJMSTRkaWMtRkNjY1VnNzFPZS04MG9zQ3JZVU5jLUxoSGc3X1A2M0VzTVlfUDdFSGVuQUlWd2xiRVFn0gFnQVVfeXFMT0RwTkxVQUM1RXF4UWN0QUMzZzEtTmVTSWYzbGYtTm1Ba1BXTTlGV192c0taeW43VG51cTBhZnhnV0NOU3RvV0xzN21LTXdjOGRNTUhJT2xVZF84alM3OUVseW4xdmJNbw?oc=5)
 
 ---
 
@@ -965,14 +989,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb1dFYmVGZUFzNTl
 2026-11-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de reto</span> <span class="news-indication-tag">câncer retal</span>
 
 Fonte: [R7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDZXaFJETFZiRzAtWlNsaHoyZHdUVmdTZGNfVVhKQXdsc3NKTVl4T2NLajB1UlhOektVLTZjRmVxbzZfX2RrV3VEQ0hzaV83cVdYSUNhRlF4RXVYck1tSmVwU3E2azVIdDhSSnYwRDhMal9EdEhIdTVHb1VzeXZYNmdlZWNaVFdtc19ndDNMRGctbkw4NDNNNFMzNG9XUXhtUl8xYk1iUnZISkVZbnd1ZW02QkJPdVB6NWNWZGViekIwVEtDUGw1bm9ZX1U?oc=5)
-
----
-
-### [Estudo descobre como bactéria intestinal pode favorecer câncer de cólon](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHk5T0M1Q0FwNS01XzJPTmw5RXR6TEt0V3BWanB2bFBtMkNyUC1jQzRhX0lyRXZOeGU5OHk5U2tIbWdoVXNKbWhlRGFQdGtjbkg3RHBsQVFoS3RsVUh5RWotbXRNVFVMRk56MDNoUUFOWXNCVzVzRTNBekV4ckNYVWhwRXMwTEp6Q0hSSmMzYlQ5dHZub0I3VFByNUtGTVF6VmRHOWhOMA?oc=5)
-
-2026-10-31 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de cólon</span>
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHk5T0M1Q0FwNS01XzJPTmw5RXR6TEt0V3BWanB2bFBtMkNyUC1jQzRhX0lyRXZOeGU5OHk5U2tIbWdoVXNKbWhlRGFQdGtjbkg3RHBsQVFoS3RsVUh5RWotbXRNVFVMRk56MDNoUUFOWXNCVzVzRTNBekV4ckNYVWhwRXMwTEp6Q0hSSmMzYlQ5dHZub0I3VFByNUtGTVF6VmRHOWhOMA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre menopausa (menopause)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre menopausa (menopause). 8 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre menopausa (menopause). 11 notícias, 14 medicamentos relacionados."
 permalink: /news/menopause/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # Notícias sobre menopausa (menopause)
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre menopausa (menopause)?">
-<strong>menopausa (menopause)</strong> tem atualmente <strong>8 notícias</strong> e 14 medicamentos relacionados.
+<strong>menopausa (menopause)</strong> tem atualmente <strong>11 notícias</strong> e 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,37 @@ Esta página reúne as notícias de saúde mais recentes sobre «menopausa» e l
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (11)
+
+### [Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa1pKRzZiRWtwRVZjc2dteG5KOU9jU3VvQ3RXbUlfS2ZZREtsVlBxelo3YU9Bbkc1QWJyc1htTGVneFh0VlJqa01COVRaLWRuLTYtOFpYYmlpblkzcG1rRUpkRm1GVEpyUXRtWXNLTDZnR0k5Z0pwaEs4dzhIZF9JekRLS0xqRjZMNndFNXItb1BGdjVLUGx1Rjc0ZU4wcXp4RF9tYjFoYjZTT2RXM3ZZNnNaVDZjOEFsUmJBV3BxNEpyWlRfYVFmTFVkQ3dZRlRYTE5lc1RvSEU1VFptd3ZPU2NGRVV3TlpTUXl5eE1B?oc=5)
+
+2026-11-30
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa1pKRzZiRWtwRVZjc2dteG5KOU9jU3VvQ3RXbUlfS2ZZREtsVlBxelo3YU9Bbkc1QWJyc1htTGVneFh0VlJqa01COVRaLWRuLTYtOFpYYmlpblkzcG1rRUpkRm1GVEpyUXRtWXNLTDZnR0k5Z0pwaEs4dzhIZF9JekRLS0xqRjZMNndFNXItb1BGdjVLUGx1Rjc0ZU4wcXp4RF9tYjFoYjZTT2RXM3ZZNnNaVDZjOEFsUmJBV3BxNEpyWlRfYVFmTFVkQ3dZRlRYTE5lc1RvSEU1VFptd3ZPU2NGRVV3TlpTUXl5eE1B?oc=5)
+
+---
+
+### [Combinação de atividade física e melatonina pode prevenir perda óssea ligada à menopausa - Agência FAPESP](https://news.google.com/rss/articles/CBMivAFBVV95cUxOc3N4UkpvdkExZ013Zl90ODVTTFBNUW5mdkFkbUhnZ2d6RUxUc2dfc3hPY3B1aHpIYUZMWWY4TURNV2ljNDhrN1hXaDVqNUNyQkNidGg5eDAzb2hPaVFQM2hmZWVBOVJocEpmUmIyZXlPZFRadTMzVGY3emwxREFNUm9rcFRlcElkTGJXVkpCem1RbTNoV29scGluUVVfUnYycFVybUtHU2xBWldwX0tqUkhPVFJtOWFmX0M1Zg?oc=5)
+
+2026-11-30
+
+Fonte: [Agência FAPESP](https://news.google.com/rss/articles/CBMivAFBVV95cUxOc3N4UkpvdkExZ013Zl90ODVTTFBNUW5mdkFkbUhnZ2d6RUxUc2dfc3hPY3B1aHpIYUZMWWY4TURNV2ljNDhrN1hXaDVqNUNyQkNidGg5eDAzb2hPaVFQM2hmZWVBOVJocEpmUmIyZXlPZFRadTMzVGY3emwxREFNUm9rcFRlcElkTGJXVkpCem1RbTNoV29scGluUVVfUnYycFVybUtHU2xBWldwX0tqUkhPVFJtOWFmX0M1Zg?oc=5)
+
+---
 
 ### [Depressão na menopausa e na menstruação segundo a psicologia - Rádio Itatiaia](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWwzc1U4RzFEekF4TDU1bTRDMjFYT0tWZzRyS2FEZGhlTjNydG5nZ25IbHZfQlJHMXVRT2xJaDRBOE9IN2ZwbjloZlBIRjhFb3hHcmJrX1o1b0JTYzhSZnZCejVia28zejJ5UUdNVDZTTlI2YWVKTWJiczRMa2YwalJPUVJBYWN2Q1AwNVppX29vR3FfRU1qRHZ3d3o?oc=5)
 
 2026-11-27
 
 Fonte: [Rádio Itatiaia](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWwzc1U4RzFEekF4TDU1bTRDMjFYT0tWZzRyS2FEZGhlTjNydG5nZ25IbHZfQlJHMXVRT2xJaDRBOE9IN2ZwbjloZlBIRjhFb3hHcmJrX1o1b0JTYzhSZnZCejVia28zejJ5UUdNVDZTTlI2YWVKTWJiczRMa2YwalJPUVJBYWN2Q1AwNVppX29vR3FfRU1qRHZ3d3o?oc=5)
+
+---
+
+### [Por que as ondas de calor afetam mais as mulheres?](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVdtR2E1VUpFRUpOaWx4RkF1WkloTlhZVmxmdDlXcDJMSTRkaWMtRkNjY1VnNzFPZS04MG9zQ3JZVU5jLUxoSGc3X1A2M0VzTVlfUDdFSGVuQUlWd2xiRVFn0gFnQVVfeXFMT0RwTkxVQUM1RXF4UWN0QUMzZzEtTmVTSWYzbGYtTm1Ba1BXTTlGV192c0taeW43VG51cTBhZnhnV0NOU3RvV0xzN21LTXdjOGRNTUhJT2xVZF84alM3OUVseW4xdmJNbw?oc=5)
+
+2026-11-25
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVdtR2E1VUpFRUpOaWx4RkF1WkloTlhZVmxmdDlXcDJMSTRkaWMtRkNjY1VnNzFPZS04MG9zQ3JZVU5jLUxoSGc3X1A2M0VzTVlfUDdFSGVuQUlWd2xiRVFn0gFnQVVfeXFMT0RwTkxVQUM1RXF4UWN0QUMzZzEtTmVTSWYzbGYtTm1Ba1BXTTlGV192c0taeW43VG51cTBhZnhnV0NOU3RvV0xzN21LTXdjOGRNTUhJT2xVZF84alM3OUVseW4xdmJNbw?oc=5)
 
 ---
 
