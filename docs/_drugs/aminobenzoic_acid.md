@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "aminobenzoic acid"
 predicted_indications: ["hereditary angioedema with C1Inh deficiency", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "Camurati-Engelmann disease", "posterior leukoencephalopathy syndrome", "geleophysic dysplasia", "aortic valve insufficiency", "carcinosarcoma", "pseudoxanthoma elasticum, forme fruste"]
-last_modified_at: 2026-11-24
-description: "Aminobenzoic Acid: nova indicação prevista, Angioedema hereditário com deficiência de C1Inh (hereditary angioedema with C1Inh deficiency) (nível de evidência L5). Indicação original: OUTROS PRODS NAO…"
+last_modified_at: 2026-12-01
+description: "Aminobenzoic Acid: nova indicação prevista, Angioedema hereditário com deficiência de C1Inh (hereditary angioedema with C1Inh deficiency) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 2)"
 ---
 
 # Aminobenzoic Acid
@@ -45,13 +45,19 @@ O modelo TxGNN prevê que pode ser eficaz para **Angioedema hereditário com def
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | OUTROS PRODS  NAO ENQUADRADOS EM CLASSE TERAPEUTICA ESPECIF |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Angioedema hereditário com deficiência de C1Inh (hereditary angioedema with C1Inh deficiency) |
 | Pontuação de Previsão TxGNN | 0,9973 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
 | Número de Registros | 2 (ativos: 2) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-aminobenzoic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / OUTROS PRODS  NAO ENQUADRADOS EM CLASSE TERAPEUTICA ESPECIF” O texto anterior era a classe/indicação de um produto com vários componentes (PANTOGAR), no qual Aminobenzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-aminobenzoic_acid-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -96,6 +102,20 @@ Atualmente não há literatura relacionada.
 - Demonstração de uma ligação plausível com a deficiência de C1Inh e a via da bradicinina
 - Estudos pré-clínicos que testem a hipótese
 - Bula com advertências e contraindicações para avaliação de segurança
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Indicação Original: «OUTROS PRODS  NAO ENQUADRADOS EM CLASSE » → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «OUTROS PRODS NAO…» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

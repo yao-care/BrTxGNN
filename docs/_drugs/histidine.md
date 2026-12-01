@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
-last_modified_at: 2026-11-24
-description: "Histidine: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: PRODUTOS PARA DIETAS ESPECIAIS"
+last_modified_at: 2026-12-01
+description: "Histidine: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 15)"
 ---
 
 # Histidine
@@ -45,13 +45,19 @@ O modelo TxGNN prevê que pode ser eficaz para **gastroparesia (gastroparesis (d
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENTES PARENTERAIS; REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | gastroparesia (gastroparesis (disease)) |
 | Pontuação de Previsão TxGNN | 0,9955 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 32) |
 | Número de Registros | 32 (ativos: 15) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-histidine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENTES PARENTERAIS; REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL” O texto anterior era a classe/indicação de um produto com vários componentes (OLICLINOMEL), no qual Histidine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-histidine-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -142,6 +148,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “A lista mostra 5 dos 17 registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENT» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

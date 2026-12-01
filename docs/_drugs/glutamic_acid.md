@@ -5,8 +5,8 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 346
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
-description: "Glutamic Acid: nova indicação prevista, Osteoporose pós-menopausa (postmenopausal osteoporosis) (nível de evidência L4). Indicação original: Polivitamínicos com minerais"
+last_modified_at: 2026-12-01
+description: "Glutamic Acid: nova indicação prevista, Osteoporose pós-menopausa (postmenopausal osteoporosis) (nível de evidência L4). No Brasil, registros na ANVISA: 10 (ativos: 10)"
 monitor_inn: "GLUTAMIC ACID"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
 ---
@@ -41,19 +41,31 @@ Nível de evidência: **L4** | Indicações previstas: **4**
 O ácido glutâmico é um aminoácido usado originalmente em formulações de nutrição parenteral, reposição hidroeletrolítica e polivitamínicos com minerais.
 O modelo TxGNN prevê que pode ser eficaz para **osteoporose pós-menopausa (postmenopausal osteoporosis)**, mas atualmente há **0 ensaios clínicos** e **10 publicações** associadas, nenhuma delas com ensaio clínico do ácido glutâmico propriamente dito nessa condição.
 
+<!-- review:begin br-lic-20261201y-glutamic_acid-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (ORGANONEURO CEREBRAL), no qual Glutamic Acid é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-glutamic_acid-3 -->
+
 ---
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Polivitamínicos com minerais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Osteoporose pós-menopausa (postmenopausal osteoporosis) |
 | Pontuação de Previsão TxGNN | 0,9934 |
 | Nível de Evidência | L4 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 10) |
 | Número de Registros | 10 (ativos: 10) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-glutamic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Polivitamínicos com minerais” O texto anterior era a classe/indicação de um produto com vários componentes (ORGANONEURO CEREBRAL), no qual Glutamic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-glutamic_acid-1 -->
 
 ---
 
@@ -168,6 +180,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(Listados os 5 principais, de um total de 10 registros cancelados.)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Polivitamínicos com minerais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Polivitamínicos com minerais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: O ácido glutâmico é um aminoácido usado | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

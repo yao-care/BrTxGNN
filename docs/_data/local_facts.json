@@ -21,11 +21,12 @@
   "items_current": 6544
  },
  "reviews": {
-  "records": 1410,
-  "pages": 550,
-  "public_pages_with_records": 512,
+  "records": 1463,
+  "pages": 553,
+  "public_pages_with_records": 513,
   "by_action": {
-   "correct": 990,
+   "annotate": 7,
+   "correct": 1036,
    "mechanism": 420
   }
  },
@@ -166,6 +167,15 @@
    "i": "Neoplasia do nervo trigêmeo"
   },
   {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "l": "L4",
+   "lt": 3,
+   "lv": 3,
+   "r": 8,
+   "i": "dry eye syndrome"
+  },
+  {
    "t": "Doxycycline",
    "u": "/drugs/doxycycline/",
    "l": "L5",
@@ -200,15 +210,6 @@
    "lv": 6,
    "r": 7,
    "i": "alopecia areata"
-  },
-  {
-   "t": "Levometionina",
-   "u": "/drugs/levometionina/",
-   "l": "L5",
-   "lt": 88,
-   "lv": 21,
-   "r": 7,
-   "i": "Acne"
   }
  ],
  "example": {
@@ -222,151 +223,137 @@
  },
  "recent_reviews": [
   {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zinc Oxide",
-   "u": "/drugs/zinc-oxide/",
-   "s": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vonoprazan",
-   "u": "/drugs/vonoprazan/",
-   "s": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco…",
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
    "t": "Valine",
    "u": "/drugs/valine/",
-   "s": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
    "t": "Tyrosine",
    "u": "/drugs/tyrosine/",
-   "s": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+   "s": "note: Tirosina é um aminoácido usado em produt",
    "d": "2026-12-01"
   },
   {
    "t": "Tryptophan",
    "u": "/drugs/tryptophan/",
-   "s": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
+   "s": "note: Triptofano é um aminoácido essencial, us",
    "d": "2026-12-01"
   },
   {
-   "t": "Thiocolchicoside",
-   "u": "/drugs/thiocolchicoside/",
-   "s": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Treonina é um aminoácido essencial, orig",
    "d": "2026-12-01"
   },
   {
-   "t": "Terlipressin",
-   "u": "/drugs/terlipressin/",
-   "s": "„embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)“ → „embora o…",
+   "t": "Sodium Acetate",
+   "u": "/drugs/sodium-acetate/",
+   "s": "note: Acetato de sódio é uma fonte de eletróli",
    "d": "2026-12-01"
   },
   {
-   "t": "Teprotumumab",
-   "u": "/drugs/teprotumumab/",
-   "s": "„No Brasil, o único registro existente o classifica como \"imunossupressor\".“ → „Nos dados da ANVISA, o…",
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
-   "t": "Sotatercept",
-   "u": "/drugs/sotatercept/",
-   "s": "„Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sodium Citrate",
-   "u": "/drugs/sodium-citrate/",
-   "s": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Selenium",
-   "u": "/drugs/selenium/",
-   "s": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Saquinavir",
-   "u": "/drugs/saquinavir/",
-   "s": "„Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Rifampicin",
-   "u": "/drugs/rifampicin/",
-   "s": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ranitidine",
-   "u": "/drugs/ranitidine/",
-   "s": "„O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Primidone",
-   "u": "/drugs/primidone/",
-   "s": "„No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium Bicarbonate",
-   "u": "/drugs/potassium-bicarbonate/",
-   "s": "„Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comerc“ → „Esclarecer a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Polymyxin B",
-   "u": "/drugs/polymyxin-b/",
-   "s": "„(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenytoin",
-   "u": "/drugs/phenytoin/",
-   "s": "„Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido",
+   "t": "Potassium Acetate",
+   "u": "/drugs/potassium-acetate/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
    "t": "Phenylalanine",
    "u": "/drugs/phenylalanine/",
-   "s": "„Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via…",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
-   "t": "Perampanel",
-   "u": "/drugs/perampanel/",
-   "s": "„O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.“ → „O fármaco tem registros na ANVISA…",
+   "t": "Mepyramine",
+   "u": "/drugs/mepyramine/",
+   "s": "description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais»",
    "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
+  },
+  {
+   "t": "Magnesium Carbonate",
+   "u": "/drugs/magnesium-carbonate/",
+   "s": "description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Isoleucine",
+   "u": "/drugs/isoleucine/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "note: O ácido glutâmico é um aminoácido usado",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "s": "note: A cisteína é um aminoácido usado em nutr",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Citric Acid",
+   "u": "/drugs/citric-acid/",
+   "s": "description: «ANTICONVULSIVANTES» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Carbinoxamina Maleate",
+   "u": "/drugs/carbinoxamina-maleate/",
+   "s": "description: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Benzoic Acid",
+   "u": "/drugs/benzoic-acid/",
+   "s": "description: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aminobenzoic Acid",
+   "u": "/drugs/aminobenzoic-acid/",
+   "s": "description: «OUTROS PRODS NAO…» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Acetic Acid",
+   "u": "/drugs/acetic-acid/",
+   "s": "note: O ácido acético é um componente de conce",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zolmitriptan",
    "u": "/drugs/zolmitriptan/",
@@ -378,41 +365,55 @@
    "u": "/drugs/zinc-sulfate/",
    "s": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
    "d": "2026-12-01"
-  },
+  }
+ ],
+ "recent_licence_reviews": [
   {
-   "t": "Zinc Oxide",
-   "u": "/drugs/zinc-oxide/",
-   "s": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vonoprazan",
-   "u": "/drugs/vonoprazan/",
-   "s": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco…",
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
    "t": "Valine",
    "u": "/drugs/valine/",
-   "s": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   },
   {
    "t": "Tyrosine",
    "u": "/drugs/tyrosine/",
-   "s": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+   "s": "note: Tirosina é um aminoácido usado em produt",
    "d": "2026-12-01"
   },
   {
    "t": "Tryptophan",
    "u": "/drugs/tryptophan/",
-   "s": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
+   "s": "note: Triptofano é um aminoácido essencial, us",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Treonina é um aminoácido essencial, orig",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sodium Acetate",
+   "u": "/drugs/sodium-acetate/",
+   "s": "note: Acetato de sódio é uma fonte de eletróli",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Potassium Acetate",
+   "u": "/drugs/potassium-acetate/",
+   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
    "d": "2026-12-01"
   }
  ],

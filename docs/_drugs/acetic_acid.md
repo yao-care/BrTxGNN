@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 20
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Acetic Acid: nova indicação prevista, Transtorno pós-bacteriano (post-bacterial disorder) (nível de evidência L5). Indicação original: Produtos para hemodiálise"
+last_modified_at: 2026-12-01
+description: "Acetic Acid: nova indicação prevista, Transtorno pós-bacteriano (post-bacterial disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 4 (ativos: 4)"
 monitor_inn: "acetic acid"
 predicted_indications: ["post-bacterial disorder", "postinfectious vasculitis", "post-infectious syndrome", "Chagas cardiomyopathy", "infective urethral stricture", "infection-related hemolytic uremic syndrome", "drug-induced osteoporosis", "pityriasis simplex", "tinea corporis"]
 ---
@@ -42,17 +42,29 @@ O ácido acético é um componente de concentrados ácidos para hemodiálise, re
 O modelo TxGNN prevê que pode ser eficaz para **transtorno pós-bacteriano (post-bacterial disorder)**,
 mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção específica. Trata-se apenas de uma previsão computacional.
 
+<!-- review:begin br-lic-20261201y-acetic_acid-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (FARMARIN CPHD), no qual Acetic Acid é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-acetic_acid-3 -->
+
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Produtos para hemodiálise |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Transtorno pós-bacteriano (post-bacterial disorder) |
 | Pontuação de Previsão TxGNN | 0,9998 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
 | Número de Registros | 4 (ativos: 4) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-acetic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Produtos para hemodiálise” O texto anterior era a classe/indicação de um produto com vários componentes (FARMARIN CPHD), no qual Acetic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-acetic_acid-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -151,6 +163,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: acetic acid prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1c28375-9b03-4590-9d39-ab28403da93d) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Produtos para hemodiálise» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Produtos para hemodiálise» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: O ácido acético é um componente de conce | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 634
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Threonine: nova indicação prevista, Gastroparesia (Gastroparesis) (nível de evidência L5). Indicação original: Produtos para dietas especiais"
+last_modified_at: 2026-12-01
+description: "Threonine: nova indicação prevista, Gastroparesia (Gastroparesis) (nível de evidência L5). No Brasil, registros na ANVISA: 33 (ativos: 15)"
 monitor_inn: "THREONINE"
 predicted_indications: ["gastroparesis (disease)"]
 ---
@@ -42,17 +42,29 @@ Treonina é um aminoácido essencial, originalmente usado em produtos para dieta
 O modelo TxGNN prevê que pode ser eficaz para **Gastroparesia (Gastroparesis)**,
 mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão computacional.
 
+<!-- review:begin br-lic-20261201y-threonine-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Threonine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-threonine-3 -->
+
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Produtos para dietas especiais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Gastroparesia (Gastroparesis) |
 | Pontuação de Previsão TxGNN | 0,9932 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 33) |
 | Número de Registros | 33 (ativos: 15) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-threonine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Produtos para dietas especiais” O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Threonine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-threonine-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -161,6 +173,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(medicamento comercializado, com 17 registros válidos de 17)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Dos 17 registros encontrados, 17 estão válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “São listados abaixo os 5 principais.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: Treonina é um aminoácido essencial, orig | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

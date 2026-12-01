@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 123
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Benzoic Acid: nova indicação prevista, Bronquite (bronchitis) (nível de evidência L5). Indicação original: Expectorantes balsâmicos e mucolítico"
+last_modified_at: 2026-12-01
+description: "Benzoic Acid: nova indicação prevista, Bronquite (bronchitis) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)"
 monitor_inn: "benzoic acid"
 predicted_indications: ["bronchitis", "severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "dry eye syndrome", "palmar fibromatosis", "Ledderhose disease", "infantile digital fibromatosis", "hereditary angioedema with C1Inh deficiency", "posterior leukoencephalopathy syndrome", "C1 inhibitor deficiency"]
 ---
@@ -46,13 +46,19 @@ mas atualmente há **0 ensaios clínicos** e **2 publicações** recuperadas, ne
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Expectorantes balsâmicos e mucolítico |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Bronquite (bronchitis) |
 | Pontuação de Previsão TxGNN | 0,9998 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
 | Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-benzoic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Expectorantes balsâmicos e mucolítico” O texto anterior era a classe/indicação de um produto com vários componentes (PENETRO), no qual Benzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-benzoic_acid-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -140,6 +146,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 101430027 (PENETRO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (pr“ → „o ácido benzoico consta nos dados da ANVISA como componente de um produto expectorante bal“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma no“ → „Avaliar a viabilidade regulatória de uma nova indicação (situação do registro PENETRO no r“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

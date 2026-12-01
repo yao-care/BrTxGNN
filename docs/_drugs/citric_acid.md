@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 225
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "citric acid"
 predicted_indications: ["stomach disease", "pharyngitis", "acute laryngopharyngitis", "postgastrectomy syndrome", "nasal cavity disease", "papillary conjunctivitis", "blepharoconjunctivitis", "rhinitis"]
-description: "Citric Acid: nova indicação prevista, doença gástrica (stomach disease) (nível de evidência L5). Indicação original: ANTICONVULSIVANTES"
+description: "Citric Acid: nova indicação prevista, doença gástrica (stomach disease) (nível de evidência L5). No Brasil, registros na ANVISA: 11 (ativos: 11)"
 ---
 
 # Citric Acid
@@ -45,13 +45,19 @@ O modelo TxGNN prevê que pode ser útil para **doença gástrica (stomach disea
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | ANTICONVULSIVANTES; ANTIACIDO; LAXANTES IRRITANTES OU ESTIMULANTES; ANTIACIDOS E ANTIULCEROSOS SIMPLES |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | doença gástrica (stomach disease) |
 | Pontuação de Previsão TxGNN | 0.9974 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 11) |
 | Número de Registros | 11 (ativos: 11) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-citric_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / ANTICONVULSIVANTES; ANTIACIDO; LAXANTES IRRITANTES OU ESTIMULANTES; ANTIACIDOS E ANTIULCEROSOS SIMPLES” O texto anterior era a classe/indicação de um produto com vários componentes (SONRISAL), no qual Citric Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-citric_acid-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -141,6 +147,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5) |
 | 2026-11-24 | Removido: “A lista mostra apenas 5 dos 11 registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Há 11 registros, todos válidos, de produtos de ingrediente único.“ → „Os registros são de produtos de ingrediente único; a situação de cada um está na tabela ab“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «ANTICONVULSIVANTES; ANTIACIDO; LAXANTES » → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «ANTICONVULSIVANTES» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

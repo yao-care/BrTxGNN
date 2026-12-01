@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 431
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 monitor_inn: "MAGNESIUM CARBONATE"
 predicted_indications: ["gastroduodenitis", "gastroparesis (disease)", "stomach disease", "duodenal obstruction"]
-description: "Magnesium Carbonate: nova indicação prevista, Gastroduodenitis (nível de evidência L5). Indicação original: ANALGESICOS NAO NARCOTICOS"
+description: "Magnesium Carbonate: nova indicação prevista, Gastroduodenitis (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 3)"
 ---
 
 # Magnesium Carbonate
@@ -51,13 +51,19 @@ mas há **0 ensaios clínicos** e apenas **1 publicação** (um estudo in vitro)
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | ANALGESICOS NAO NARCOTICOS; ANTIACIDO |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Gastroduodenitis |
 | Pontuação de Previsão TxGNN | 0.9994 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 3) |
 | Número de Registros | 3 (ativos: 3) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-magnesium_carbonate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / ANALGESICOS NAO NARCOTICOS; ANTIACIDO” O texto anterior era a classe/indicação de um produto com vários componentes (MAGNESIA BISURADA), no qual Magnesium Carbonate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-magnesium_carbonate-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -147,6 +153,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Carbonato de magnésio é um sal de magnésio usado como antiácido e em associações analgésicas não narcóticas, com registros hoje todos cancel” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 3 registros estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «ANALGESICOS NAO NARCOTICOS; ANTIACIDO» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

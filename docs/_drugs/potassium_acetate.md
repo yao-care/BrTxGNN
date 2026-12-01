@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 537
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Potassium Acetate: nova indicação prevista, Acidose Tubular Renal (Renal Tubular Acidosis) (nível de evidência L5). Indicação original: Nutrientes parenterais"
+last_modified_at: 2026-12-01
+description: "Potassium Acetate: nova indicação prevista, Acidose Tubular Renal (Renal Tubular Acidosis) (nível de evidência L5). No Brasil, registros na ANVISA: 4 (ativos: 4)"
 monitor_inn: "POTASSIUM ACETATE"
 predicted_indications: ["renal tubular acidosis"]
 ---
@@ -46,13 +46,19 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Nutrientes parenterais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Acidose Tubular Renal (Renal Tubular Acidosis) |
 | Pontuação de Previsão TxGNN | 0,9990 |
 | Nível de Evidência | L5 (apenas previsão do modelo, sem estudos diretos) |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
 | Número de Registros | 4 (ativos: 4) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-potassium_acetate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Nutrientes parenterais” O texto anterior era a classe/indicação de um produto com vários componentes (NUTRIFLEX LIPID), no qual Potassium Acetate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-potassium_acetate-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -115,6 +121,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

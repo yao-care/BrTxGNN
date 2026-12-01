@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 444
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "mepyramine"
 predicted_indications: ["nasal cavity disease"]
-description: "Mepyramine: nova indicação prevista, Nasal cavity disease (nível de evidência L5). Indicação original: DESCONGESTIONANTES NASAIS TOPICOS"
+description: "Mepyramine: nova indicação prevista, Nasal cavity disease (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 3)"
 ---
 
 # Mepyramine
@@ -46,13 +46,19 @@ mas atualmente há **0 ensaios clínicos** e apenas **4 publicações** indireta
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | DESCONGESTIONANTES NASAIS TOPICOS; ANALGESICOS CONTRA ENXAQUECA; OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Nasal cavity disease |
 | Pontuação de Previsão TxGNN | 0.9974 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 19) |
 | Número de Registros | 19 (ativos: 3) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-mepyramine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / DESCONGESTIONANTES NASAIS TOPICOS; ANALGESICOS CONTRA ENXAQUECA; OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO” O texto anterior era a classe/indicação de um produto com vários componentes (ENGOV), no qual Mepyramine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-mepyramine-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -140,6 +146,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «DESCONGESTIONANTES NASAIS TOPICOS; ANALG» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

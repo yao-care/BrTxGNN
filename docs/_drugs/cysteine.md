@@ -5,8 +5,8 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 248
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
-description: "Cysteine: nova indicação prevista, Síndrome do olho seco (Dry Eye Syndrome) (nível de evidência L4). Indicação original: Nutrientes parenterais"
+last_modified_at: 2026-12-01
+description: "Cysteine: nova indicação prevista, Síndrome do olho seco (Dry Eye Syndrome) (nível de evidência L4). No Brasil, registros na ANVISA: 3 (ativos: 3)"
 monitor_inn: "Cysteine"
 predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
 ---
@@ -42,17 +42,29 @@ A cisteína é um aminoácido usado em nutrição parenteral, com registros no B
 O modelo TxGNN prevê que pode ser eficaz para a **síndrome do olho seco (Dry Eye Syndrome)**,
 mas atualmente há **0 ensaios clínicos** e apenas **estudos pré-clínicos e de formulação** na literatura, sem evidência clínica direta.
 
+<!-- review:begin br-lic-20261201y-cysteine-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (PRIMENE), no qual Cysteine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-cysteine-3 -->
+
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Nutrientes parenterais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Síndrome do olho seco (Dry Eye Syndrome) |
 | Pontuação de Previsão TxGNN | 0,9998 |
 | Nível de Evidência | L4 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 3) |
 | Número de Registros | 3 (ativos: 3) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-cysteine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Nutrientes parenterais” O texto anterior era a classe/indicação de um produto com vários componentes (PRIMENE), no qual Cysteine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-cysteine-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -133,6 +145,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 106830185 (NUMETA NEO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com os 3 registros válidos (3 de 3).“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: A cisteína é um aminoácido usado em nutr | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

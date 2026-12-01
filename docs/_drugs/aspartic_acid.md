@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 82
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Aspartic Acid: nova indicação prevista, Acidose Tubular Renal (Renal Tubular Acidosis) (nível de evidência L5). Indicação original: Nutrientes parenterais"
+last_modified_at: 2026-12-01
+description: "Aspartic Acid: nova indicação prevista, Acidose Tubular Renal (Renal Tubular Acidosis) (nível de evidência L5). No Brasil, registros na ANVISA: 9 (ativos: 9)"
 monitor_inn: "ASPARTIC ACID"
 predicted_indications: ["renal tubular acidosis"]
 ---
@@ -46,13 +46,19 @@ mas atualmente há **0 ensaios clínicos** e **4 publicações** de relevância 
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Nutrientes parenterais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Acidose Tubular Renal (Renal Tubular Acidosis) |
 | Pontuação de Previsão TxGNN | 0,9947 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 9 de 9) |
 | Número de Registros | 9 (ativos: 9) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-aspartic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Nutrientes parenterais” O texto anterior era a classe/indicação de um produto com vários componentes (KABIVEN), no qual Aspartic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-aspartic_acid-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -146,6 +152,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento está comercializado, com 9 registros válidos de 9.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

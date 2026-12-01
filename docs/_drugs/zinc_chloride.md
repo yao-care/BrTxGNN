@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 681
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
-description: "Zinc Chloride: nova indicação prevista, Retinopatia Diabética Não Proliferativa Grave (severe nonproliferativ… (nível de evidência L5). Indicação original: Nutrientes parenterais"
+last_modified_at: 2026-12-01
+description: "Zinc Chloride: nova indicação prevista, Retinopatia Diabética Não Proliferativa Grave (severe nonproliferativ… (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)"
 monitor_inn: "ZINC CHLORIDE"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "Sjogren syndrome", "dry eye syndrome"]
 ---
@@ -46,13 +46,19 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Nutrientes parenterais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Retinopatia Diabética Não Proliferativa Grave (severe nonproliferative diabetic retinopathy) |
 | Pontuação de Previsão TxGNN | 0,9934 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
 | Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-zinc_chloride-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Nutrientes parenterais” O texto anterior era a classe/indicação de um produto com vários componentes (ADDAVEN), no qual Zinc Chloride é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-zinc_chloride-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -119,6 +125,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “o único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 100410165 (ADDAVEN) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
+| 2026-12-01 | Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

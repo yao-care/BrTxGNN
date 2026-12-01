@@ -5,8 +5,8 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 659
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Tyrosine: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). Indicação original: Produtos para dietas especiais"
+last_modified_at: 2026-12-01
+description: "Tyrosine: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 10 (ativos: 10)"
 monitor_inn: "Tyrosine"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "angle-closure glaucoma", "hyperthyroidism", "postural orthostatic tachycardia syndrome", "hyperthyroxinemia", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma"]
 ---
@@ -41,17 +41,29 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 Tirosina é um aminoácido usado em produtos para dietas especiais e em soluções de nutrição parenteral (reposição hidroeletrolítica e alimentação parenteral).
 O modelo TxGNN prevê que pode ser eficaz para **síndrome da cauda equina (cauda equina syndrome)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção específica. Trata-se de uma previsão puramente computacional.
 
+<!-- review:begin br-lic-20261201y-tyrosine-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Tyrosine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-tyrosine-3 -->
+
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Produtos para dietas especiais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Síndrome da cauda equina (cauda equina syndrome) |
 | Pontuação de Previsão TxGNN | 0,9977 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 10) |
 | Número de Registros | 10 (ativos: 10) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-tyrosine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Produtos para dietas especiais” O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tyrosine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-tyrosine-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -138,6 +150,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Há ainda outros cinco registros cancelados (SMOFKABIVEN, OLIMEL, NUMETA PED, NUMETA NEO e AMINOVEN), totalizando 10” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, não há registro válido da tirosina no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: Tirosina é um aminoácido usado em produt | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

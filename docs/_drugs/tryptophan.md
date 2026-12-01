@@ -5,8 +5,8 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 658
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Tryptophan: nova indicação prevista, Síndrome das Pernas Inquietas (Restless Legs Syndrome) (nível de evidência L3). Indicação original: Produtos para dietas especiais"
+last_modified_at: 2026-12-01
+description: "Tryptophan: nova indicação prevista, Síndrome das Pernas Inquietas (Restless Legs Syndrome) (nível de evidência L3). No Brasil, registros na ANVISA: 17 (ativos: 17)"
 monitor_inn: "Tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 ---
@@ -42,17 +42,29 @@ Triptofano é um aminoácido essencial, usado no Brasil como componente de produ
 O modelo TxGNN prevê que pode ser eficaz para **Síndrome das Pernas Inquietas (Restless Legs Syndrome)**,
 atualmente com **0 ensaios clínicos** registrados e **6 publicações** (nenhuma delas um ensaio controlado nesta indicação) apoiando esta direção.
 
+<!-- review:begin br-lic-20261201y-tryptophan-3 -->
+
+> **Nota de verificação (2026-12-01)**: A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Tryptophan é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-tryptophan-3 -->
+
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | Produtos para dietas especiais |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Síndrome das Pernas Inquietas (Restless Legs Syndrome) |
 | Pontuação de Previsão TxGNN | 0,9972 |
 | Nível de Evidência | L3 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 17 de 17) |
 | Número de Registros | 17 (ativos: 17) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-tryptophan-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / Produtos para dietas especiais” O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tryptophan é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-tryptophan-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -150,6 +162,9 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-01 | „O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «Produtos para dietas especiais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | note: Triptofano é um aminoácido essencial, us | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

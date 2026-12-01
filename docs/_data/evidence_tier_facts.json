@@ -595,8 +595,8 @@
     "i": "restless legs syndrome",
     "lt": 17,
     "lv": 17,
-    "r": 2,
-    "rs": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
+    "r": 5,
+    "rs": "note: Triptofano é um aminoácido essencial, us",
     "x": 0
    },
    {
@@ -727,8 +727,8 @@
     "i": "dry eye syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 5,
-    "rs": "„Além disso, o medicamento é comercializado no Brasil, com os 3 registros válidos (3 de 3).“ → „Além disso, o…",
+    "r": 8,
+    "rs": "note: A cisteína é um aminoácido usado em nutr",
     "x": 0
    },
    {
@@ -749,8 +749,8 @@
     "i": "Osteoporose pós-menopausa",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "„Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado“ → „O medicamento…",
+    "r": 6,
+    "rs": "note: O ácido glutâmico é um aminoácido usado",
     "x": 0
    },
    {
@@ -925,8 +925,8 @@
     "i": "sclerosing cholangitis",
     "lt": 15,
     "lv": 15,
-    "r": 3,
-    "rs": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -986,7 +986,7 @@
   "with_current": 434,
   "none_current": 3,
   "without_data": 8,
-  "with_reviews": 426,
+  "with_reviews": 427,
   "rows": [
    {
     "t": "Metamizole",
@@ -2227,8 +2227,8 @@
     "i": "gastroparesia",
     "lt": 32,
     "lv": 15,
-    "r": 1,
-    "rs": "Removido: “A lista mostra 5 dos 17 registros.”",
+    "r": 3,
+    "rs": "description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2249,8 +2249,8 @@
     "i": "Colangite esclerosante",
     "lt": 15,
     "lv": 15,
-    "r": 3,
-    "rs": "„Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via…",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2260,8 +2260,8 @@
     "i": "gastroparesis (disease)",
     "lt": 33,
     "lv": 15,
-    "r": 4,
-    "rs": "Removido: “São listados abaixo os 5 principais.”",
+    "r": 7,
+    "rs": "note: Treonina é um aminoácido essencial, orig",
     "x": 0
    },
    {
@@ -2271,8 +2271,8 @@
     "i": "gastroparesis (disease)",
     "lt": 30,
     "lv": 14,
-    "r": 3,
-    "rs": "Removido: “Todos os 16 registros estão válidos. São listados os 5 principais:”",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2304,8 +2304,8 @@
     "i": "gastroparesis (disease)",
     "lt": 31,
     "lv": 14,
-    "r": 3,
-    "rs": "“Principais registros (5 de 16):” → “Principais registros:”",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2315,8 +2315,8 @@
     "i": "Miopatia visceral familiar",
     "lt": 28,
     "lv": 14,
-    "r": 3,
-    "rs": "Removido: “dado que não há registros vigentes no Brasil”",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2425,8 +2425,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 41,
     "lv": 13,
-    "r": 4,
-    "rs": "“Principais registros (5 de 20):” → “Principais registros:”",
+    "r": 7,
+    "rs": "note: Acetato de sódio é uma fonte de eletróli",
     "x": 0
    },
    {
@@ -2524,8 +2524,8 @@
     "i": "doença gástrica",
     "lt": 11,
     "lv": 11,
-    "r": 3,
-    "rs": "„Há 11 registros, todos válidos, de produtos de ingrediente único.“ → „Os registros são de produtos de…",
+    "r": 5,
+    "rs": "description: «ANTICONVULSIVANTES» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2612,8 +2612,8 @@
     "i": "Doença da cavidade nasal",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Removido: “A lista mostra apenas os 5 principais registros.”",
+    "r": 4,
+    "rs": "description: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -2711,8 +2711,8 @@
     "i": "Síndrome da cauda equina",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+    "r": 6,
+    "rs": "note: Tirosina é um aminoácido usado em produt",
     "x": 0
    },
    {
@@ -2733,8 +2733,8 @@
     "i": "renal tubular acidosis",
     "lt": 9,
     "lv": 9,
-    "r": 3,
-    "rs": "„Além disso, o medicamento está comercializado, com 9 registros válidos de 9.“ → „Além disso, o medicamento…",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -3470,8 +3470,8 @@
     "i": "Transtorno pós-bacteriano",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.“ → „Além disso, o…",
+    "r": 6,
+    "rs": "note: O ácido acético é um componente de conce",
     "x": 0
    },
    {
@@ -3613,8 +3613,8 @@
     "i": "renal tubular acidosis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "r": 3,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -3833,8 +3833,8 @@
     "i": "gastroduodenitis",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "„, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números…",
+    "r": 5,
+    "rs": "description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -3844,8 +3844,8 @@
     "i": "nasal cavity disease",
     "lt": 19,
     "lv": 3,
-    "r": 1,
-    "rs": "Removido: “já que não há registro vigente”",
+    "r": 3,
+    "rs": "description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -3998,8 +3998,8 @@
     "i": "Angioedema hereditário com deficiência de C1Inh",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «OUTROS PRODS NAO…» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -4504,8 +4504,8 @@
     "i": "Bronquite",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "„Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma no“ → „Avaliar a…",
+    "r": 6,
+    "rs": "description: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais»",
     "x": 0
    },
    {
@@ -5736,8 +5736,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removido: “o único registro no Brasil está cancelado”",
+    "r": 5,
+    "rs": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
     "x": 0
    },
    {

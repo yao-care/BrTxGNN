@@ -8,8 +8,8 @@ indication_count: 5
 drugbank_id: DB00748
 monitor_inn: "Carbinoxamine"
 predicted_indications: ["nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic"]
-last_modified_at: 2026-11-24
-description: "Carbinoxamina Maleate: nova indicação prevista, Doença da cavidade nasal (nasal cavity disease) (nível de evidência L5). Indicação original: PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE"
+last_modified_at: 2026-12-01
+description: "Carbinoxamina Maleate: nova indicação prevista, Doença da cavidade nasal (nasal cavity disease) (nível de evidência L5). No Brasil, registros na ANVISA: 10 (ativos: 10)"
 ---
 
 # Carbinoxamina Maleate
@@ -47,13 +47,19 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE; ANALGESICOS NAO NARCOTICOS; PRODUTO P.TERAPIA SINTOMATICA DA GRIPE |
+| Indicação Original | Não consta nos dados locais |
 | Nova Indicação Prevista | Doença da cavidade nasal (nasal cavity disease) |
 | Pontuação de Previsão TxGNN | 0.9988 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 10) |
 | Número de Registros | 10 (ativos: 10) |
 | Decisão Recomendada | Hold |
+
+<!-- review:begin br-lic-20261201y-carbinoxamina_maleate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Indicação Original / PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE; ANALGESICOS NAO NARCOTICOS; PRODUTO P.TERAPIA SINTOMATICA DA GRIPE” O texto anterior era a classe/indicação de um produto com vários componentes (NASALIV), no qual Carbinoxamina Maleate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201y-carbinoxamina_maleate-1 -->
 
 ## Por que Esta Previsão é Razoável?
 
@@ -116,6 +122,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Carbzah (carbinoxamine maleate) prescribing information, IPG Pharmaceuticals, inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a845fc15-c675-4e33-840c-6a74e79d0ced) |
 | 2026-11-24 | Removido: “A lista mostra apenas os 5 principais registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Indicação Original: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | description: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

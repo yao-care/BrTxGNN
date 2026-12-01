@@ -46161,6 +46161,1081 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-threonine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Produtos para dietas especiais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Threonine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-threonine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Produtos para dietas especiais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Threonine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-threonine-3",
+   "action": "annotate",
+   "claim": "Treonina é um aminoácido essencial, originalmente usado em produtos para dietas especiais e em nutrição parenteral.",
+   "summary": "note: Treonina é um aminoácido essencial, orig",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Threonine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "calcium_chloride",
+   "file": "calcium_chloride.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PERITOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-calcium_chloride-1",
+   "action": "correct",
+   "claim": "| Indicação Original | PRODUTOS PARA HEMODIALISE; REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL; ELETROLITOS SIMPLES; OUTROS DERIVADOS DO SANGUE E SUBSTITUTOS; SOLUCOES PARA DIALISE PERITONIAL |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «PRODUTOS PARA HEMODIALISE; REPOSICAO HID» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PERITOSTERIL), no qual Calcium Chloride é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "leucine",
+   "file": "leucine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 OLICLINOMEL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-leucine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | NUTRIENTES PARENTERAIS; REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «NUTRIENTES PARENTERAIS; REPOSICAO HIDROE» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (OLICLINOMEL), no qual Leucine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ORGANONEURO CEREBRAL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-glutamic_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Polivitamínicos com minerais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Polivitamínicos com minerais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ORGANONEURO CEREBRAL), no qual Glutamic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ORGANONEURO CEREBRAL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-glutamic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Polivitamínicos com minerais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Polivitamínicos com minerais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ORGANONEURO CEREBRAL), no qual Glutamic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-glutamic_acid-3",
+   "action": "annotate",
+   "claim": "O ácido glutâmico é um aminoácido usado originalmente em formulações de nutrição parenteral, reposição hidroeletrolítica e polivitamínicos com minerais.",
+   "summary": "note: O ácido glutâmico é um aminoácido usado ",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (ORGANONEURO CEREBRAL), no qual Glutamic Acid é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PRIMENE（本藥只是成分之一）",
+   "id": "br-lic-20261201y-cysteine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PRIMENE), no qual Cysteine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PRIMENE（本藥只是成分之一）",
+   "id": "br-lic-20261201y-cysteine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PRIMENE), no qual Cysteine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-cysteine-3",
+   "action": "annotate",
+   "claim": "A cisteína é um aminoácido usado em nutrição parenteral, com registros no Brasil para nutrientes parenterais e reposição hidroeletrolítica.",
+   "summary": "note: A cisteína é um aminoácido usado em nutr",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (PRIMENE), no qual Cysteine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "zinc_chloride",
+   "file": "zinc_chloride.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ADDAVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-zinc_chloride-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ADDAVEN), no qual Zinc Chloride é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "zinc_chloride",
+   "file": "zinc_chloride.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ADDAVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-zinc_chloride-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ADDAVEN), no qual Zinc Chloride é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-isoleucine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Isoleucine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-isoleucine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Isoleucine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "valine",
+   "file": "valine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-valine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Valine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "valine",
+   "file": "valine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-valine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Valine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 FARMARIN CPHD（本藥只是成分之一）",
+   "id": "br-lic-20261201y-acetic_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Produtos para hemodiálise |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Produtos para hemodiálise» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (FARMARIN CPHD), no qual Acetic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 FARMARIN CPHD（本藥只是成分之一）",
+   "id": "br-lic-20261201y-acetic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Produtos para hemodiálise",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Produtos para hemodiálise» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (FARMARIN CPHD), no qual Acetic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-acetic_acid-3",
+   "action": "annotate",
+   "claim": "O ácido acético é um componente de concentrados ácidos para hemodiálise, registrados na ANVISA como \"produtos para hemodiálise\".",
+   "summary": "note: O ácido acético é um componente de conce",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (FARMARIN CPHD), no qual Acetic Acid é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "sodium_acetate",
+   "file": "sodium_acetate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ENDODIAL - CPHD（本藥只是成分之一）",
+   "id": "br-lic-20261201y-sodium_acetate-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Produtos para hemodiálise |",
+   "replacement": "| Indicação Original | ELETROLITOS SIMPLES |",
+   "summary": "Indicação Original: «Produtos para hemodiálise» → «ELETROLITOS SIMPLES»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ENDODIAL - CPHD), no qual Sodium Acetate é apenas um dos componentes; foi substituído pelo texto do registro do produto próprio deste fármaco."
+  },
+  {
+   "drug": "sodium_acetate",
+   "file": "sodium_acetate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ENDODIAL - CPHD（本藥只是成分之一）",
+   "id": "br-lic-20261201y-sodium_acetate-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Produtos para hemodiálise",
+   "replacement": "ELETROLITOS SIMPLES",
+   "summary": "description: «Produtos para hemodiálise» → «ELETROLITOS SIMPLES»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ENDODIAL - CPHD), no qual Sodium Acetate é apenas um dos componentes; foi substituído pelo texto do registro do produto próprio deste fármaco."
+  },
+  {
+   "drug": "sodium_acetate",
+   "file": "sodium_acetate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-sodium_acetate-3",
+   "action": "annotate",
+   "claim": "Acetato de sódio é uma fonte de eletrólitos e agente alcalinizante sistêmico (o acetato é metabolizado em bicarbonato), originalmente usado em produtos para hemodiálise, reposição hidroeletrolítica e tratamento da acidose metabólica.",
+   "summary": "note: Acetato de sódio é uma fonte de eletróli",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (ENDODIAL - CPHD), no qual Sodium Acetate é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KABIVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-aspartic_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KABIVEN), no qual Aspartic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KABIVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-aspartic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KABIVEN), no qual Aspartic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "potassium_acetate",
+   "file": "potassium_acetate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NUTRIFLEX LIPID（本藥只是成分之一）",
+   "id": "br-lic-20261201y-potassium_acetate-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (NUTRIFLEX LIPID), no qual Potassium Acetate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "potassium_acetate",
+   "file": "potassium_acetate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NUTRIFLEX LIPID（本藥只是成分之一）",
+   "id": "br-lic-20261201y-potassium_acetate-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (NUTRIFLEX LIPID), no qual Potassium Acetate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "alanine",
+   "file": "alanine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-alanine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Alanine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "alanine",
+   "file": "alanine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-alanine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Alanine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "benzoic_acid",
+   "file": "benzoic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PENETRO（本藥只是成分之一）",
+   "id": "br-lic-20261201y-benzoic_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Expectorantes balsâmicos e mucolítico |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PENETRO), no qual Benzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "benzoic_acid",
+   "file": "benzoic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PENETRO（本藥只是成分之一）",
+   "id": "br-lic-20261201y-benzoic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Expectorantes balsâmicos e mucolítico",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PENETRO), no qual Benzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-serine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Serine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-serine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Serine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-tryptophan-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Produtos para dietas especiais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tryptophan é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-tryptophan-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Produtos para dietas especiais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tryptophan é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-tryptophan-3",
+   "action": "annotate",
+   "claim": "Triptofano é um aminoácido essencial, usado no Brasil como componente de produtos para dietas especiais e de nutrição parenteral (soluções de aminoácidos).",
+   "summary": "note: Triptofano é um aminoácido essencial, us",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Tryptophan é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "aminobenzoic_acid",
+   "file": "aminobenzoic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PANTOGAR（本藥只是成分之一）",
+   "id": "br-lic-20261201y-aminobenzoic_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | OUTROS PRODS  NAO ENQUADRADOS EM CLASSE TERAPEUTICA ESPECIF |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «OUTROS PRODS  NAO ENQUADRADOS EM CLASSE » → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PANTOGAR), no qual Aminobenzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "aminobenzoic_acid",
+   "file": "aminobenzoic_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PANTOGAR（本藥只是成分之一）",
+   "id": "br-lic-20261201y-aminobenzoic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "OUTROS PRODS NAO…",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «OUTROS PRODS NAO…» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (PANTOGAR), no qual Aminobenzoic Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-phenylalanine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Nutrientes parenterais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Phenylalanine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 AMINOVEN（本藥只是成分之一）",
+   "id": "br-lic-20261201y-phenylalanine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Nutrientes parenterais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (AMINOVEN), no qual Phenylalanine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 OLICLINOMEL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-histidine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENTES PARENTERAIS; REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENT» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (OLICLINOMEL), no qual Histidine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 OLICLINOMEL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-histidine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "PRODUTOS PARA DIETAS ESPECIAIS",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (OLICLINOMEL), no qual Histidine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-tyrosine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | Produtos para dietas especiais |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tyrosine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 KETOSTERIL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-tyrosine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Produtos para dietas especiais",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «Produtos para dietas especiais» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (KETOSTERIL), no qual Tyrosine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "br-lic-20261201y-tyrosine-3",
+   "action": "annotate",
+   "claim": "Tirosina é um aminoácido usado em produtos para dietas especiais e em soluções de nutrição parenteral (reposição hidroeletrolítica e alimentação parenteral).",
+   "summary": "note: Tirosina é um aminoácido usado em produt",
+   "note": "A indicação original citada neste trecho é a de um produto com vários componentes (KETOSTERIL), no qual Tyrosine é apenas um componente; não é uma indicação aprovada do próprio fármaco (ver o resumo rápido)."
+  },
+  {
+   "drug": "citric_acid",
+   "file": "citric_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SONRISAL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-citric_acid-1",
+   "action": "correct",
+   "claim": "| Indicação Original | ANTICONVULSIVANTES; ANTIACIDO; LAXANTES IRRITANTES OU ESTIMULANTES; ANTIACIDOS E ANTIULCEROSOS SIMPLES |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «ANTICONVULSIVANTES; ANTIACIDO; LAXANTES » → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (SONRISAL), no qual Citric Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "citric_acid",
+   "file": "citric_acid.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SONRISAL（本藥只是成分之一）",
+   "id": "br-lic-20261201y-citric_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "ANTICONVULSIVANTES",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «ANTICONVULSIVANTES» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (SONRISAL), no qual Citric Acid é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "magnesium_carbonate",
+   "file": "magnesium_carbonate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 MAGNESIA BISURADA（本藥只是成分之一）",
+   "id": "br-lic-20261201y-magnesium_carbonate-1",
+   "action": "correct",
+   "claim": "| Indicação Original | ANALGESICOS NAO NARCOTICOS; ANTIACIDO |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «ANALGESICOS NAO NARCOTICOS; ANTIACIDO» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (MAGNESIA BISURADA), no qual Magnesium Carbonate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "magnesium_carbonate",
+   "file": "magnesium_carbonate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 MAGNESIA BISURADA（本藥只是成分之一）",
+   "id": "br-lic-20261201y-magnesium_carbonate-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "ANALGESICOS NAO NARCOTICOS",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (MAGNESIA BISURADA), no qual Magnesium Carbonate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "mepyramine",
+   "file": "mepyramine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ENGOV（本藥只是成分之一）",
+   "id": "br-lic-20261201y-mepyramine-1",
+   "action": "correct",
+   "claim": "| Indicação Original | DESCONGESTIONANTES NASAIS TOPICOS; ANALGESICOS CONTRA ENXAQUECA; OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «DESCONGESTIONANTES NASAIS TOPICOS; ANALG» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ENGOV), no qual Mepyramine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "mepyramine",
+   "file": "mepyramine.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ENGOV（本藥只是成分之一）",
+   "id": "br-lic-20261201y-mepyramine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "DESCONGESTIONANTES NASAIS TOPICOS",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (ENGOV), no qual Mepyramine é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "carbinoxamina_maleate",
+   "file": "carbinoxamina_maleate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NASALIV（本藥只是成分之一）",
+   "id": "br-lic-20261201y-carbinoxamina_maleate-1",
+   "action": "correct",
+   "claim": "| Indicação Original | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE; ANALGESICOS NAO NARCOTICOS; PRODUTO P.TERAPIA SINTOMATICA DA GRIPE |",
+   "replacement": "| Indicação Original | Não consta nos dados locais |",
+   "summary": "Indicação Original: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (NASALIV), no qual Carbinoxamina Maleate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
+  },
+  {
+   "drug": "carbinoxamina_maleate",
+   "file": "carbinoxamina_maleate.md",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NASALIV（本藥只是成分之一）",
+   "id": "br-lic-20261201y-carbinoxamina_maleate-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE",
+   "replacement": "Não consta nos dados locais",
+   "summary": "description: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais»",
+   "note": "O texto anterior era a classe/indicação de um produto com vários componentes (NASALIV), no qual Carbinoxamina Maleate é apenas um dos componentes; os dados locais não têm produto próprio deste fármaco com indicação."
   }
  ]
 }
