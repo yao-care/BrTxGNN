@@ -115,7 +115,13 @@ Os dados de advertências e contraindicações da bula não estavam disponíveis
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão não tem nenhum ensaio clínico ou publicação, não há vínculo mecanístico plausível com a deficiência de fatores de coagulação, e a alta pontuação do modelo TxGNN (deep learning) pode refletir similaridades aprendidas entre doenças relacionadas, não evidência biológica. No Brasil, o medicamento é comercializado, com 1 registro válido de 1.
+- A previsão não tem nenhum ensaio clínico ou publicação, não há vínculo mecanístico plausível com a deficiência de fatores de coagulação, e a alta pontuação do modelo TxGNN (deep learning) pode refletir similaridades aprendidas entre doenças relacionadas, não evidência biológica. No Brasil, o medicamento tem registro na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-evolocumab-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “No Brasil, o medicamento é comercializado, com 1 registro válido de 1.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-evolocumab-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula da ANVISA (advertências e contraindicações), pendência que bloqueia a triagem de segurança
@@ -140,6 +146,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “(registro cancelado)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
+| 2026-12-01 | „No Brasil, o medicamento é comercializado, com 1 registro válido de 1.“ → „No Brasil, o medicamento tem registro na ANVISA (situação e números atualizados no resumo “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

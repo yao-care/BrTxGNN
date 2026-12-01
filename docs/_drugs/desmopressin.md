@@ -103,7 +103,13 @@ As advertências e contraindicações da bula brasileira não estavam disponíve
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos, a única publicação é uma revisão geral antiga e não existe vínculo mecanístico plausível entre a desmopressina e a deficiência de protrombina. Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.
+- Não há ensaios clínicos, a única publicação é uma revisão geral antiga e não existe vínculo mecanístico plausível entre a desmopressina e a deficiência de protrombina. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-desmopressin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-desmopressin-1 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação (MOA) no DrugBank.
@@ -125,11 +131,12 @@ As advertências e contraindicações da bula brasileira não estavam disponíve
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

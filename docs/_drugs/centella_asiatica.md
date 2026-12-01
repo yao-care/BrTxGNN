@@ -38,8 +38,14 @@ Nível de evidência: **L5** | Indicações previstas: **3**
 
 ## Resumo em Uma Frase
 
-Centella asiatica é um extrato vegetal de uso tradicional, registrado no Brasil com 16 registros no total.
+Centella asiatica é um extrato vegetal de uso tradicional, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
 O modelo TxGNN prevê que pode ser eficaz para **insônia (insomnia)**, mas a previsão se apoia em **0 ensaios clínicos** e **1 publicação** (um estudo pré-clínico em larvas de peixe-zebra).
+
+<!-- review:begin br-lic-20261201s-centella_asiatica-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, registrado no Brasil com 16 registros no total” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-centella_asiatica-1 -->
 
 ## Visão Geral Rápida
 
@@ -111,6 +117,19 @@ Consulte a bula para informações de segurança.
 - Estudos em mamíferos e, depois, ensaios clínicos em humanos com insônia
 - Dados de mecanismo de ação e padronização do extrato
 - Informações de segurança da bula aprovada pela ANVISA (advertências, contraindicações e interações)
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „, registrado no Brasil com 16 registros no total“ → „, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

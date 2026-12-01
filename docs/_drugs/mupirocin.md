@@ -123,7 +123,13 @@ Consulte a bula para as demais informações de segurança (advertências e cont
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão se apoia apenas na pontuação do modelo (L5), sem ensaios clínicos ou literatura. Além disso, a via tópica é incompatível com o tratamento do empiema pleural, e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.
+- A previsão se apoia apenas na pontuação do modelo (L5), sem ensaios clínicos ou literatura. Além disso, a via tópica é incompatível com o tratamento do empiema pleural, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-mupirocin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-mupirocin-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter a bula da ANVISA para advertências e contraindicações, etapa de segurança que hoje está bloqueada.
@@ -142,6 +148,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Pirnuo (mupirocin) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89c43f7b-1a88-45bf-a356-07518d4e7870) |
 | 2026-11-24 | “Os 8 registros estão válidos (8 de 8)” → “Há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

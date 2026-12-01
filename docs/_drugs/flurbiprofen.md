@@ -81,13 +81,17 @@ A pontuação alta do TxGNN parece refletir proximidade computacional com fenót
 
 <!-- licenses:end -->
 
-O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos quais 6 estão válidos e 4 cancelados.
-
 <!-- review:begin br-lic-20261124c-flurbiprofen-1 -->
 
 > **Correção de verificação (2026-11-24)**: Texto original: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.” Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela). Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
 
 <!-- review:end br-lic-20261124c-flurbiprofen-1 -->
+
+<!-- review:begin br-lic-20261201s-flurbiprofen-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos quais 6 estão válidos e 4 cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-flurbiprofen-1 -->
 
 ## Considerações de Segurança
 
@@ -118,7 +122,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
-| 2026-11-24 | Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-11-24 | Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos q“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

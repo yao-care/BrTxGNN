@@ -128,7 +128,13 @@ A tabela mostra até 30 registros (os ativos primeiro), de 63 registros nos dado
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão vem do modelo TxGNN (deep learning) (nível L5), sem ensaios clínicos nem literatura de suporte, e sem vínculo mecanístico plausível. O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).
+A previsão vem do modelo TxGNN (deep learning) (nível L5), sem ensaios clínicos nem literatura de suporte, e sem vínculo mecanístico plausível. O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-glimepiride-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-glimepiride-1 -->
 
 **Para prosseguir, é necessário:**
 - Evidência clínica ou pré-clínica que sustente o uso em síndrome do membro rígido focal (hoje inexistente)
@@ -153,6 +159,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
 | 2026-11-24 | “Dos 13 registros encontrados, 13 estão válidos. Os 5 principais:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

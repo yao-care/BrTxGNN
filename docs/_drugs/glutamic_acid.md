@@ -134,7 +134,13 @@ Para advertências e contraindicações formais, consulte a bula.
 
 **Justificativa:**
 - Não há ensaios clínicos do ácido glutâmico na osteoporose pós-menopausa; a literatura refere-se a compostos relacionados (vitamina K2, vitamina D3, ácido poli-γ-glutâmico) ou a modelos animais. A evidência é de nível L4 e a pontuação do modelo não é respaldada por dados clínicos diretos.
-- Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado, e há contraindicações potencialmente relevantes (doença renal, hipercalcemia, doenças cardiovasculares).
+- O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e há contraindicações potencialmente relevantes (doença renal, hipercalcemia, doenças cardiovasculares).
+
+<!-- review:begin br-lic-20261201s-glutamic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-glutamic_acid-1 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação (MOA) e da relação direta entre o ácido glutâmico e o metabolismo ósseo
@@ -161,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “(Listados os 5 principais, de um total de 10 registros cancelados.)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

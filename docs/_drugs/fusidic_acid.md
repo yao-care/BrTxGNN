@@ -99,7 +99,13 @@ Para advertências e contraindicações oficiais, consulte a bula.
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão tem pontuação alta no modelo, mas sem ensaios clínicos e com uma única série de casos que não envolve o ácido fusídico (nível L4). Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não há dados de segurança de bula.
+- A previsão tem pontuação alta no modelo, mas sem ensaios clínicos e com uma única série de casos que não envolve o ácido fusídico (nível L4). Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e não há dados de segurança de bula.
+
+<!-- review:begin br-lic-20261201s-fusidic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não há dados de segurança de bula.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-fusidic_acid-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), pois a ausência desses dados impede a triagem de segurança.
@@ -124,6 +130,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975) |
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

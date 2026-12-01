@@ -39,8 +39,14 @@ Nível de evidência: **L5** | Indicações previstas: **6**
 
 ## Resumo em Uma Frase
 
-Atezolizumabe é um anticorpo monoclonal inibidor de PD-L1, comercializado no Brasil sob o nome Tecentriq.
+Atezolizumabe é um anticorpo monoclonal inibidor de PD-L1; nos dados da ANVISA, consta com o nome Tecentriq.
 O modelo TxGNN prevê que pode ser eficaz para **adenocarcinoma do ligamento uterino (uterine ligament adenocarcinoma)**, mas **não há ensaios clínicos nem publicações** nos dados compilados para este relatório que apoiem diretamente essa previsão. Trata-se, portanto, de uma previsão exclusivamente do modelo.
+
+<!-- review:begin br-lic-20261201s-atezolizumabe-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, comercializado no Brasil sob o nome Tecentriq” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-atezolizumabe-1 -->
 
 ## Visão Geral Rápida
 
@@ -99,6 +105,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “os detalhes do registro regulatório estão vazios” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(ANVISA/TFDA)” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
+| 2026-12-01 | „, comercializado no Brasil sob o nome Tecentriq“ → „; nos dados da ANVISA, consta com o nome Tecentriq“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

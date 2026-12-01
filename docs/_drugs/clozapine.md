@@ -84,7 +84,13 @@ Os riscos conhecidos do fármaco (agranulocitose, miocardite, convulsões e efei
 
 ## Informações de Comercialização no Brasil
 
-Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados. Os registros válidos são todos de medicamentos com clozapina isolada:
+A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). Os registros válidos são todos de medicamentos com clozapina isolada:
+
+<!-- review:begin br-lic-20261201s-clozapine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-clozapine-1 -->
 
 <!-- licenses:begin -->
 
@@ -135,11 +141,12 @@ Consulte a bula para as advertências e contraindicações oficiais.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
+| 2026-12-01 | „Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

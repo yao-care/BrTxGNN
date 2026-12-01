@@ -170,7 +170,13 @@ As advertências e contraindicações do texto de bula não estavam disponíveis
 **Decisão: Proceed with Guardrails**
 
 **Justificativa:**
-- A doxorrubicina é componente consolidado dos esquemas multiagentes padrão do sarcoma de Ewing, com ensaios de Fase 3 e Fase 2 e literatura de alto nível, o que sustenta o nível L2. No entanto, o papel isolado da doxorrubicina não é separado dos demais fármacos, e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.
+- A doxorrubicina é componente consolidado dos esquemas multiagentes padrão do sarcoma de Ewing, com ensaios de Fase 3 e Fase 2 e literatura de alto nível, o que sustenta o nível L2. No entanto, o papel isolado da doxorrubicina não é separado dos demais fármacos, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-doxorubicin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-doxorubicin-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter o texto de bula da ANVISA (advertências e contraindicações), hoje indisponível.
@@ -202,6 +208,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
 | 2026-11-24 | Removido: “, já que não há registro vigente” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

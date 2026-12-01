@@ -76,7 +76,13 @@ Vale ressaltar que a plausibilidade mecanística é um argumento de classe, e n�
 
 ## Informações de Comercialização no Brasil
 
-Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.
+Os registros são de medicamentos com lornoxicam isolado; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.
+
+<!-- review:begin br-lic-20261201s-lornoxicam-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-lornoxicam-1 -->
 
 <!-- licenses:begin -->
 
@@ -105,6 +111,18 @@ Consulte a bula para informações de segurança.
 - Obter os dados de mecanismo de ação.
 - Obter as advertências e contraindicações da bula na ANVISA para a triagem de segurança.
 - Comparar o lornoxicam com AINEs já estabelecidos na crise aguda de enxaqueca.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.“ → „Os registros são de medicamentos com lornoxicam isolado; a situação de cada um está na tab“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

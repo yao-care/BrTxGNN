@@ -111,8 +111,14 @@ Para advertências principais e demais informações de segurança, consulte a b
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão principal (neoplasia do nervo trigêmeo) é L5, sem ensaios, sem literatura e sem vínculo mecanístico plausível; a pontuação alta vem do modelo TxGNN (deep learning) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. No Brasil, a primidona está comercializada, com 2 registros válidos de 3.
+- A previsão principal (neoplasia do nervo trigêmeo) é L5, sem ensaios, sem literatura e sem vínculo mecanístico plausível; a pontuação alta vem do modelo TxGNN (deep learning) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. No Brasil, a primidona tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
 - As previsões do espectro de epilepsias reflexas (por exemplo, audiogênicas e por micção) são biologicamente mais coerentes, mas têm evidência apenas indireta (L4) e são pouco relevantes, pois a primidona já é anticonvulsivante.
+
+<!-- review:begin br-lic-20261201s-primidone-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “No Brasil, a primidona está comercializada, com 2 registros válidos de 3.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-primidone-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter a bula da ANVISA (advertências e contraindicações), pois a lacuna atual impede a triagem de segurança.
@@ -137,6 +143,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Mysoline (primidone) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46) |
+| 2026-12-01 | „No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem registros na ANVISA (situação e números atualizados no resumo r“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

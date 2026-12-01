@@ -98,8 +98,6 @@ Foram priorizados ensaios randomizados e revisões sistemáticas.
 
 ## Informações de Comercialização no Brasil
 
-Todos os 16 registros encontrados estão válidos.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Situação |
@@ -129,6 +127,12 @@ Todos os 16 registros encontrados estão válidos.
 
 <!-- review:end br-lic-20261124b-epinephrine-1 -->
 
+<!-- review:begin br-lic-20261201s-epinephrine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Todos os 16 registros encontrados estão válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-epinephrine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base no grafo de conhecimento, não em texto de bula)**: o grafo de conhecimento do TxGNN associa a epinefrina a contraindicações em diversas condições, entre elas: hipertensão, doença arterial coronariana, infarto do miocárdio, fibrilação atrial, doença cardiovascular, hipertireoidismo, diabetes mellitus e cetoacidose diabética, glaucoma de ângulo fechado, epilepsia, doença hepática e renal, hiperplasia prostática benigna, miastenia gravis e insuficiência respiratória.
@@ -141,7 +145,13 @@ Consulte a bula para advertências e contraindicações oficiais, pois os textos
 **Decisão: Proceed with Guardrails**
 
 **Justificativa:**
-Há vários ensaios de Phase 3 concluídos com epinefrina inalatória em asma, o que sustenta o nível de evidência L1, e o mecanismo adrenérgico é diretamente plausível. Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as evidências em bronquiolite são inconsistentes e os dados de segurança de bula não estão disponíveis.
+Há vários ensaios de Phase 3 concluídos com epinefrina inalatória em asma, o que sustenta o nível de evidência L1, e o mecanismo adrenérgico é diretamente plausível. Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), as evidências em bronquiolite são inconsistentes e os dados de segurança de bula não estão disponíveis.
+
+<!-- review:begin br-lic-20261201s-epinephrine-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as evidências” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-epinephrine-2 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar as bulas da ANVISA (advertências e contraindicações), etapa que bloqueia a triagem de segurança.
@@ -166,6 +176,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Definir a situação regulatória: não há registro vigente no Brasil, e seria preciso verificar a via para uma formulação inalatória” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-11-24 | Removido: “; abaixo, os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Todos os 16 registros encontrados estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as ev“ → „Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

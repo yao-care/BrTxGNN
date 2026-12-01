@@ -64,7 +64,13 @@ A pontuação alta do modelo (0,9982) é o único suporte da previsão. Não há
 
 ## Informações de Comercialização no Brasil
 
-A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três válidos são de produtos em associação (com hidroclorotiazida). Esses registros descrevem os produtos combinados e não a amilorida como único princípio ativo.
+Entre os registros compilados da amilorida há produtos em associação (com hidroclorotiazida); a situação de cada registro está na tabela abaixo. Esses registros descrevem os produtos combinados e não a amilorida como único princípio ativo.
+
+<!-- review:begin br-lic-20261201s-amilorida-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três válidos são de produtos em associação (com hidroclorotiazida).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-amilorida-2 -->
 
 <!-- licenses:begin -->
 
@@ -94,7 +100,13 @@ A amilorida está comercializada no Brasil, mas, entre os registros compilados, 
 
 <!-- licenses:end -->
 
-Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.
+A situação de cada registro está na tabela acima (números atualizados no resumo rápido).
+
+<!-- review:begin br-lic-20261201s-amilorida-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-amilorida-1 -->
 
 ## Considerações de Segurança
 
@@ -127,6 +139,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “mas os detalhes individuais de cada registro (nome comercial, forma farmacêutica, indicação aprovada) estão ausentes neste pacote — sendo ne” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “O fármaco possui status **Comercializado** com **20 registros ativos**. Os detalhes individuais dos registros (nome comercial, forma farmacê” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
+| 2026-12-01 | „Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três vál“ → „Entre os registros compilados da amilorida há produtos em associação (com hidroclorotiazid“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Nível de evidência: **L5** | Indicações previstas: **2**
 
 ## Resumo em Uma Frase
 
-Baricitinibe é um medicamento com registro local no Brasil, comercializado como OLUMIANT.
+Baricitinibe é um medicamento com registro local no Brasil (marca OLUMIANT nos dados da ANVISA).
 O modelo TxGNN prevê que pode ser eficaz para a **síndrome de microftalmia colobomatosa com displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)**.
 Até o momento, há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se de uma previsão exclusivamente computacional.
+
+<!-- review:begin br-lic-20261201s-baricitinib-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, comercializado como OLUMIANT” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-baricitinib-1 -->
 
 ## Visão Geral Rápida
 
@@ -95,11 +101,12 @@ Para advertências e contraindicações, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
+| 2026-12-01 | „, comercializado como OLUMIANT“ → „ (marca OLUMIANT nos dados da ANVISA)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

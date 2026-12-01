@@ -38,7 +38,13 @@ Nível de evidência: **L5** | Indicações previstas: **0**
 
 ## Resumo em Uma Frase
 
-Alcaftadina é um anti-histamínico oftálmico antagonista H1, indicado para a prevenção do prurido ocular associado à conjuntivite alérgica. O modelo TxGNN **não gerou previsões de reposicionamento** para este fármaco no ciclo atual, em razão de lacunas críticas nos dados de entrada — principalmente a ausência de DrugBank ID e de mecanismo de ação (MOA). Com **1 registro ativo** na ANVISA e zero candidatos computacionais, a avaliação de novas indicações não pode ser conduzida neste momento.
+Alcaftadina é um anti-histamínico oftálmico antagonista H1, indicado para a prevenção do prurido ocular associado à conjuntivite alérgica. O modelo TxGNN **não gerou previsões de reposicionamento** para este fármaco no ciclo atual, em razão de lacunas críticas nos dados de entrada — principalmente a ausência de DrugBank ID e de mecanismo de ação (MOA). Com registro na ANVISA (situação e números atualizados no resumo rápido) e zero candidatos computacionais, a avaliação de novas indicações não pode ser conduzida neste momento.
+
+<!-- review:begin br-lic-20261201s-alcaftadina-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Com **1 registro ativo** na ANVISA e zero candidatos computacionais” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-alcaftadina-1 -->
 
 ---
 
@@ -67,7 +73,13 @@ O grafo de conhecimento do TxGNN utiliza o DrugBank ID como chave primária para
 A ausência do MOA impede a inferência por similaridade mecanística entre indicações, que é um dos principais sinais utilizados pelo modelo para sugerir reposicionamentos biologicamente plausíveis.
 
 **3. Detalhes do registro ANVISA não recuperados**
-Embora haja confirmação de 1 registro ativo, os campos de número de registro, nome comercial, forma farmacêutica e indicação aprovada retornaram vazios. Isso impossibilita a validação da indicação original e a análise de sobreposição com novas indicações candidatas.
+Embora haja registro na ANVISA (situação e números atualizados no resumo rápido), os campos de número de registro, nome comercial, forma farmacêutica e indicação aprovada retornaram vazios. Isso impossibilita a validação da indicação original e a análise de sobreposição com novas indicações candidatas.
+
+<!-- review:begin br-lic-20261201s-alcaftadina-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Embora haja confirmação de 1 registro ativo, os campos” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-alcaftadina-2 -->
 
 Do ponto de vista farmacológico geral, alcaftadina é um antagonista seletivo do receptor H1 de histamina, formulado exclusivamente como colírio de uso tópico ocular. Fármacos com absorção sistêmica mínima possuem escopo de reposicionamento naturalmente restrito, o que torna ainda mais importante a obtenção de dados farmacocinéticos e do MOA completo antes de avançar na análise.
 
@@ -92,6 +104,20 @@ As lacunas críticas nos dados de entrada impediram a execução do pipeline TxG
 - Complementar os campos do registro ANVISA: número de registro, nome comercial, forma farmacêutica e fabricante
 - Re-executar o **pipeline TxGNN** com o DrugBank ID correto para gerar candidatos de reposicionamento
 - Verificar se existem dados de **biodisponibilidade sistêmica** — fundamentais dado o perfil de uso tópico do fármaco
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Com **1 registro ativo** na ANVISA e zero candidatos computacionais“ → „Com registro na ANVISA (situação e números atualizados no resumo rápido) e zero candidatos“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Embora haja confirmação de 1 registro ativo, os campos“ → „Embora haja registro na ANVISA (situação e números atualizados no resumo rápido), os campo“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

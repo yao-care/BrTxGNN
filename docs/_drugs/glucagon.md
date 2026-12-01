@@ -95,11 +95,11 @@ Nenhuma publicação testou o glucagon na síndrome do intestino irritável. A l
 
 <!-- licenses:end -->
 
-Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).
+Segundo os dados compilados para este relatório, o glucagon tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela acima).
 
 <!-- review:begin br-lic-20261106-glucagon-1 -->
 
-> **Correção de verificação (2026-11-24)**: Texto original: “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2 registros, dos quais 1 está válido e 1 cancelado. Os detalhes dos registros (número, nome comercial, forma farmacêutica) não estão disponíveis nos dados.” Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+> **Correção de verificação (2026-12-01)**: Texto original: “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2 registros, dos quais 1 está válido e 1 cancelado. Os detalhes dos registros (número, nome comercial, forma farmacêutica) não estão disponíveis nos dados.” Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
 
 <!-- review:end br-lic-20261106-glucagon-1 -->
 
@@ -130,7 +130,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-11-24 | “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2…” → “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com…” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2…” → “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com…” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 
 <!-- review:end log -->

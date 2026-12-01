@@ -39,8 +39,14 @@ Nível de evidência: **L3** | Indicações previstas: **7**
 
 ## Resumo em Uma Frase
 
-Abatacepte é uma proteína de fusão que bloqueia a coestimulação de células T, comercializada no Brasil sob a marca ORENCIA.
+Abatacepte é uma proteína de fusão que bloqueia a coestimulação de células T; nos dados da ANVISA, consta com a marca ORENCIA.
 O modelo TxGNN prevê que pode ser eficaz para **Espondilite anquilosante (ankylosing spondylitis)**, mas a evidência real é fraca: há apenas **1 ensaio clínico piloto direto** (fase 2, aberto, 30 pacientes) e a literatura de revisão descreve o abatacepte como pouco eficaz na doença axial.
+
+<!-- review:begin br-lic-20261201s-abatacepte-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, comercializada no Brasil sob a marca ORENCIA” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-abatacepte-1 -->
 
 ## Visão Geral Rápida
 
@@ -109,11 +115,12 @@ Consulte a bula para informações de segurança. Entre os dados compilados, a l
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
+| 2026-12-01 | „, comercializada no Brasil sob a marca ORENCIA“ → „; nos dados da ANVISA, consta com a marca ORENCIA“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

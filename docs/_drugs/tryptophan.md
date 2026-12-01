@@ -79,7 +79,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-Dos 17 registros encontrados, os 17 estão válidos. Principais registros:
+A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). Principais registros:
+
+<!-- review:begin br-lic-20261201s-tryptophan-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos 17 registros encontrados, os 17 estão válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-tryptophan-2 -->
 
 <!-- licenses:begin -->
 
@@ -119,7 +125,13 @@ Consulte a bula para as demais informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-A pontuação do modelo é alta, mas a evidência para SPI se limita a estudos pequenos e antigos de 1986-1987, sem ensaios clínicos registrados. O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há 17 interações medicamentosas (várias graves, de natureza serotoninérgica) e o grafo de conhecimento aponta contraindicações relevantes. É uma questão de pesquisa, não uma candidata pronta para avançar.
+A pontuação do modelo é alta, mas a evidência para SPI se limita a estudos pequenos e antigos de 1986-1987, sem ensaios clínicos registrados. O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), há 17 interações medicamentosas (várias graves, de natureza serotoninérgica) e o grafo de conhecimento aponta contraindicações relevantes. É uma questão de pesquisa, não uma candidata pronta para avançar.
+
+<!-- review:begin br-lic-20261201s-tryptophan-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-tryptophan-1 -->
 
 **Para prosseguir, é necessário:**
 - Ensaio clínico controlado e randomizado moderno de triptofano em SPI, com desfechos validados
@@ -127,6 +139,20 @@ A pontuação do modelo é alta, mas a evidência para SPI se limita a estudos p
 - Obter e analisar a bula na ANVISA (advertências e contraindicações)
 - Avaliação de segurança, com foco em interações serotoninérgicas, na síndrome de eosinofilia-mialgia e nas populações de risco
 - Esclarecer a via de administração e a forma farmacêutica adequadas, já que os produtos registrados são nutrientes parenterais cancelados
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

@@ -81,7 +81,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicamentos com um único princípio ativo.
+Os registros do fármaco na ANVISA são de medicamentos com princípio ativo isolado; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.
+
+<!-- review:begin br-lic-20261201s-mefenamic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicamentos com um único princípio ativo.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-mefenamic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,11 +132,12 @@ Para advertências e contraindicações formais, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
+| 2026-12-01 | „O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicam“ → „Os registros do fármaco na ANVISA são de medicamentos com princípio ativo isolado; a situa“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -160,8 +160,14 @@ Consulte a bula para advertências e contraindicações oficiais.
 - Obter e analisar as advertências e contraindicações da bula na ANVISA, etapa necessária antes da triagem de segurança.
 - Complementar os dados de mecanismo de ação (por exemplo, via DrugBank).
 - Buscar estudos clínicos em humanos com óxido de zinco (tópico) em acne e confirmar qual intervenção foi usada no estudo de face dividida.
-- Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no Brasil, o que exigiria novo registro ou reativação.
+- Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).
 - Verificar a compatibilidade da via de administração e a forma farmacêutica (não informada nos registros).
+
+<!-- review:begin br-lic-20261201s-zinc_oxide-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no Brasil, o que exigiria novo registro ou reativação.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-zinc_oxide-1 -->
 
 <!-- review:begin log -->
 
@@ -174,6 +180,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o medicamento está comercializado no Brasil, com 20 registros válidos, e os dados de segurança da bula não estão disponíveis” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c) |
+| 2026-12-01 | „Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e núm“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

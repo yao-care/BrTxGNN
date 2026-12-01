@@ -39,8 +39,14 @@ Nível de evidência: **L5** | Indicações previstas: **3**
 
 ## Resumo em Uma Frase
 
-Benznidazol é um antiparasitário da classe dos nitroimidazóis, comercializado no Brasil.
+Benznidazol é um antiparasitário da classe dos nitroimidazóis, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
 O modelo TxGNN prevê que pode ser eficaz para **Analbuminemia congênita (congenital analbuminemia)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção.
+
+<!-- review:begin br-lic-20261201s-benznidazol-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Benznidazol é um antiparasitário da classe dos nitroimidazóis, comercializado no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-benznidazol-1 -->
 
 ---
 
@@ -79,7 +85,13 @@ A pontuação elevada (0,9951) é apenas uma previsão computacional, provavelme
 
 <!-- licenses:end -->
 
-Dos registros, um é válido e um está cancelado (ROCHAGAN).
+A situação de cada registro, inclusive o do ROCHAGAN, está na tabela acima (números atualizados no resumo rápido).
+
+<!-- review:begin br-lic-20261201s-benznidazol-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos registros, um é válido e um está cancelado (ROCHAGAN).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-benznidazol-2 -->
 
 ---
 
@@ -112,6 +124,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “O fármaco possui **2 registros ativos** no Brasil, porém os detalhes individuais (número de registro, nome comercial, forma farmacêutica e i” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: benznidazole prescribing information, Exeltis USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8983d6a0-f63f-4f8e-bba4-38223f39e29b) |
+| 2026-12-01 | „Benznidazol é um antiparasitário da classe dos nitroimidazóis, comercializado no Brasil.“ → „Benznidazol é um antiparasitário da classe dos nitroimidazóis, com registros na ANVISA (si“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Dos registros, um é válido e um está cancelado (ROCHAGAN).“ → „A situação de cada registro, inclusive o do ROCHAGAN, está na tabela acima (números atuali“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

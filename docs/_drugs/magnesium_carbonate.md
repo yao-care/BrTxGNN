@@ -90,8 +90,6 @@ Outras previsões do modelo têm evidências igualmente fracas:
 
 ## Informações de Comercialização no Brasil
 
-Os 3 registros estão válidos.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Situação |
@@ -101,6 +99,12 @@ Os 3 registros estão válidos.
 | 137640185 | PHILLTABS | Ativo |
 
 <!-- licenses:end -->
+
+<!-- review:begin br-lic-20261201s-magnesium_carbonate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 3 registros estão válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-magnesium_carbonate-1 -->
 
 ## Considerações de Segurança
 
@@ -117,7 +121,13 @@ Para advertências e contraindicações em bula, consulte a bula do medicamento.
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão tem pontuação alta (0,9994), mas as evidências se limitam a um estudo in vitro (L4), sem nenhum ensaio clínico. A indicação é essencialmente uma extensão do uso antiácido já conhecido, e os 3 registros no Brasil estão válidos. O tratamento atual da úlcera péptica se baseia em inibidores da bomba de prótons e erradicação do *H. pylori*.
+- A previsão tem pontuação alta (0,9994), mas as evidências se limitam a um estudo in vitro (L4), sem nenhum ensaio clínico. A indicação é essencialmente uma extensão do uso antiácido já conhecido, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros). O tratamento atual da úlcera péptica se baseia em inibidores da bomba de prótons e erradicação do *H. pylori*.
+
+<!-- review:begin br-lic-20261201s-magnesium_carbonate-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, e os 3 registros no Brasil estão válidos” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-magnesium_carbonate-2 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação (MOA) a partir do DrugBank
@@ -135,6 +145,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Carbonato de magnésio é um sal de magnésio usado como antiácido e em associações analgésicas não narcóticas, com registros hoje todos cancel” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os 3 registros estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

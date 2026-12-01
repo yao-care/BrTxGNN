@@ -39,8 +39,14 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Acetazolamida é um inibidor da anidrase carbônica, com registros ativos e cancelados no Brasil.
+Acetazolamida é um inibidor da anidrase carbônica, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
 O modelo TxGNN prevê que pode ser eficaz para **hipertermia maligna induzida por exercício (exercise-induced malignant hyperthermia)**, mas **não há ensaios clínicos nem publicações** que apoiem essa direção; trata-se apenas de uma previsão do modelo.
+
+<!-- review:begin br-lic-20261201s-acetazolamida-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, com registros ativos e cancelados no Brasil” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-acetazolamida-1 -->
 
 ## Visão Geral Rápida
 
@@ -82,7 +88,11 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
-Dos registros listados, 1 está válido e 2 estão cancelados.
+<!-- review:begin br-lic-20261201s-acetazolamida-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos registros listados, 1 está válido e 2 estão cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-acetazolamida-2 -->
 
 ## Considerações de Segurança
 
@@ -111,6 +121,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Embora o sistema confirme **5 registros ativos** na ANVISA, todos os campos de detalhe (número de registro, nome comercial, forma farmacêuti” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
+| 2026-12-01 | „, com registros ativos e cancelados no Brasil“ → „, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Dos registros listados, 1 está válido e 2 estão cancelados.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

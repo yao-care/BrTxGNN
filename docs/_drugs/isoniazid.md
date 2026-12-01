@@ -135,7 +135,13 @@ Para advertências e contraindicações da bula, consulte o documento oficial.
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão se baseia sobretudo na pontuação do modelo TxGNN (deep learning), 0.9936 para conjuntivite, que pode refletir semelhanças que o modelo aprendeu entre doenças relacionadas, não evidência biológica; não há ensaios clínicos, e a literatura trata de conjuntivite ligada à tuberculose (tratando a infecção de base), não de efeito direto sobre a conjuntivite em geral. Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.
+- A previsão se baseia sobretudo na pontuação do modelo TxGNN (deep learning), 0.9936 para conjuntivite, que pode refletir semelhanças que o modelo aprendeu entre doenças relacionadas, não evidência biológica; não há ensaios clínicos, e a literatura trata de conjuntivite ligada à tuberculose (tratando a infecção de base), não de efeito direto sobre a conjuntivite em geral. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-isoniazid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-isoniazid-1 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação da isoniazida
@@ -148,11 +154,12 @@ Para advertências e contraindicações da bula, consulte o documento oficial.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

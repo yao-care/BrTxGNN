@@ -56,7 +56,13 @@ mas atualmente há **0 ensaios clínicos** e **2 publicações** recuperadas, ne
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação. Segundo as informações conhecidas, o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (produto PENETRO). Isso sugere uma ligação conceitual com o alívio de sintomas respiratórios.
+Atualmente, não há dados detalhados sobre o mecanismo de ação. Segundo as informações conhecidas, o ácido benzoico consta nos dados da ANVISA como componente de um produto expectorante balsâmico e mucolítico (PENETRO). Isso sugere uma ligação conceitual com o alívio de sintomas respiratórios.
+
+<!-- review:begin br-lic-20261201s-benzoic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (produto PENETRO)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-benzoic_acid-1 -->
 
 A bronquite é uma inflamação das vias aéreas associada a tosse e excesso de secreção. Um fármaco usado para fluidificar ou eliminar secreções brônquicas tem, em tese, relação com o alívio sintomático dessa condição. Essa proximidade entre a indicação original e a nova é a principal razão pela qual a previsão parece plausível.
 
@@ -113,8 +119,14 @@ Nota complementar: o grafo de conhecimento utilizado pelo TxGNN (PrimeKG) regist
 - Obter a bula na ANVISA e analisar advertências e contraindicações, etapa que bloqueia a triagem de segurança
 - Obter dados do mecanismo de ação (por exemplo, via DrugBank)
 - Realizar busca de literatura específica sobre ácido benzoico e bronquite/expectoração, além de verificar ensaios clínicos
-- Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma nova indicação
+- Avaliar a viabilidade regulatória de uma nova indicação (situação do registro PENETRO no resumo rápido e na tabela de registros)
 - Esclarecer a forma farmacêutica e a via de administração compatíveis com a nova indicação
+
+<!-- review:begin br-lic-20261201s-benzoic_acid-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma nova indicação” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-benzoic_acid-2 -->
 
 <!-- review:begin log -->
 
@@ -126,6 +138,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro na ANVISA está cancelado e faltam dados de segurança de bula” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 101430027 (PENETRO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (pr“ → „o ácido benzoico consta nos dados da ANVISA como componente de um produto expectorante bal“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma no“ → „Avaliar a viabilidade regulatória de uma nova indicação (situação do registro PENETRO no r“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

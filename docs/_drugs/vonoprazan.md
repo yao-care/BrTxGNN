@@ -130,7 +130,13 @@ Para as demais informações de segurança (advertências e contraindicações),
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), pois a ausência desses dados impede a triagem de segurança.
 - Complementar os dados do mecanismo de ação (DrugBank).
 - Buscar evidência direta (ensaios clínicos e literatura) para doença ulcerosa péptica ativa, avaliando os ensaios fase 3 em úlcera gástrica/duodenal já publicados.
-- Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.
+- Esclarecer a situação regulatória atual no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-vonoprazan-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-vonoprazan-1 -->
 
 <!-- review:begin log -->
 
@@ -142,6 +148,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Voquezna (vonoprazan fumarate) prescribing information, Phathom Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914) |
+| 2026-12-01 | „Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a situação regulatória atual no Brasil (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

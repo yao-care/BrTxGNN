@@ -89,13 +89,32 @@ Não há dados de interações medicamentosas. Consulte a bula para as demais in
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão é puramente computacional (nível L5), sem ensaios clínicos nem literatura, e sem racional farmacológico plausível para um gás inerte. O fármaco não é comercializado no Brasil.
+- A previsão é puramente computacional (nível L5), sem ensaios clínicos nem literatura, e sem racional farmacológico plausível para um gás inerte. A situação do registro nos dados da ANVISA está no resumo rápido e na tabela de registros.
+
+<!-- review:begin br-lic-20261201s-nitrogen-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O fármaco não é comercializado no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-nitrogen-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter os dados de mecanismo de ação (por exemplo, via API do DrugBank) e confirmar o papel do nitrogênio como gás transportador ou diluente
 - Obter e analisar a bula da ANVISA (advertências e contraindicações), pois a ausência desses dados impede a triagem de segurança
 - Buscar ensaios clínicos e literatura específicos para a síndrome de microdeleção 16q24.1 e o nitrogênio
 - Avaliar a compatibilidade de via de administração e a situação regulatória no Brasil
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „O fármaco não é comercializado no Brasil.“ → „A situação do registro nos dados da ANVISA está no resumo rápido e na tabela de registros.“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

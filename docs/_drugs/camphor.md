@@ -80,7 +80,13 @@ Observação: os resultados mais relevantes são indiretos. Outros achados recup
 
 ## Informações de Comercialização no Brasil
 
-Dos 16 registros encontrados, 16 têm licença válida e o medicamento está comercializado no país. Principais exemplos:
+A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). Principais exemplos:
+
+<!-- review:begin br-lic-20261201s-camphor-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos 16 registros encontrados, 16 têm licença válida e o medicamento está comercializado no país.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-camphor-1 -->
 
 <!-- licenses:begin -->
 
@@ -116,7 +122,13 @@ Nota adicional: a literatura compilada sugere que óleos essenciais com propried
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão para enxaqueca tem apenas suporte pré-clínico em animais (L4), sem ensaios clínicos, e os relatos humanos apontam mais para possível desencadeamento de cefaleia do que para benefício. Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 registros.
+- A previsão para enxaqueca tem apenas suporte pré-clínico em animais (L4), sem ensaios clínicos, e os relatos humanos apontam mais para possível desencadeamento de cefaleia do que para benefício. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-camphor-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 registros.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-camphor-2 -->
 
 **Para prosseguir, é necessário:**
 - Dados do mecanismo de ação (MOA) e das advertências e contraindicações da bula da ANVISA
@@ -141,6 +153,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registros vigentes no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Dos 16 registros encontrados, 16 têm licença válida e o medicamento está comercializado no“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 reg“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

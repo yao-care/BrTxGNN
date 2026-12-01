@@ -124,7 +124,13 @@ Para advertências e demais contraindicações, consulte a bula.
 **Decisão: Hold**
 
 **Justificativa:**
-- Para a indicação de maior pontuação (ceratoconjuntivite epitelial punctata), não há ensaios clínicos e a única publicação é um relato de casos indireto (nível L4). Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os dados de mecanismo e de bula estão ausentes.
+- Para a indicação de maior pontuação (ceratoconjuntivite epitelial punctata), não há ensaios clínicos e a única publicação é um relato de casos indireto (nível L4). Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e os dados de mecanismo e de bula estão ausentes.
+
+<!-- review:begin br-lic-20261201s-doxycycline-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os dados” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-doxycycline-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter o mecanismo de ação no DrugBank e as advertências e contraindicações da bula na ANVISA (lacunas de dados de gravidade bloqueante e alta).
@@ -163,6 +169,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 121100437 (VIBRAMICINA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 100470330 (DOXICICLINA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

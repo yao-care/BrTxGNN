@@ -87,7 +87,11 @@ Atualmente não há literatura relacionada.
 
 <!-- review:end br-lic-20261124b-lanadelumab-1 -->
 
-Dos registros localizados, 1 está válido e 2 estão cancelados.
+<!-- review:begin br-lic-20261201s-lanadelumab-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos registros localizados, 1 está válido e 2 estão cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-lanadelumab-1 -->
 
 ## Considerações de Segurança
 
@@ -117,6 +121,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “(a lista acima pode não mostrar todos eles)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Dos registros localizados, 1 está válido e 2 estão cancelados.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

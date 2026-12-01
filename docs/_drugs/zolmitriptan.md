@@ -103,7 +103,13 @@ Para as advertências formais, consulte a bula.
 **Decisão: Hold**
 
 **Justificativa:**
-Há uma lista extensa de contraindicações cardiovasculares e cerebrovasculares, e o medicamento está comercializado no Brasil, com 1 licença válida de 2.
+Há uma lista extensa de contraindicações cardiovasculares e cerebrovasculares, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-zolmitriptan-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “e o medicamento está comercializado no Brasil, com 1 licença válida de 2.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-zolmitriptan-1 -->
 
 **Para prosseguir, é necessário:**
 - Estudos clínicos ou observacionais específicos sobre zolmitriptana em enxaqueca com aura do tronco encefálico
@@ -128,6 +134,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “(registro cancelado)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4) |
+| 2026-12-01 | „e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

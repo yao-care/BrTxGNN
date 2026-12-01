@@ -76,7 +76,7 @@ Para a neuralgia do trigêmeo (indicação alternativa, não a de maior pontuaç
 
 ## Informações de Comercialização no Brasil
 
-Todos os 12 registros estão válidos (12 de 12 licenças válidas). Principais registros:
+ Principais registros:
 
 <!-- review:begin br-lic-20261124b-phenytoin-1 -->
 
@@ -102,6 +102,12 @@ Todos os 12 registros estão válidos (12 de 12 licenças válidas). Principais 
 | 178170938 | HIDANTAL | Ativo |
 
 <!-- licenses:end -->
+
+<!-- review:begin br-lic-20261201s-phenytoin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Todos os 12 registros estão válidos (12 de 12 licenças válidas).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-phenytoin-1 -->
 
 ## Considerações de Segurança
 
@@ -146,6 +152,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 107150095 (DANTALIN) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
 | 2026-11-24 | “Principais registros (máximo de 5):” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

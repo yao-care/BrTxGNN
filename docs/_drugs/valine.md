@@ -75,8 +75,6 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-Todos os 15 registros estão válidos.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Situação |
@@ -105,6 +103,12 @@ Todos os 15 registros estão válidos.
 
 <!-- review:end br-lic-20261124b-valine-1 -->
 
+<!-- review:begin br-lic-20261201s-valine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Todos os 15 registros estão válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-valine-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -114,7 +118,13 @@ Consulte a bula para informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-Não há ensaios clínicos, e a literatura disponível é apenas indireta (associações metabólicas), sem dados de intervenção com valina. Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados de segurança da bula não estão disponíveis.
+Não há ensaios clínicos, e a literatura disponível é apenas indireta (associações metabólicas), sem dados de intervenção com valina. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e os dados de segurança da bula não estão disponíveis.
+
+<!-- review:begin br-lic-20261201s-valine-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-valine-2 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar as advertências e contraindicações da bula na ANVISA
@@ -131,6 +141,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “São listados os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Todos os 15 registros estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

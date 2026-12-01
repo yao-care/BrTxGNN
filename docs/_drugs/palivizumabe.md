@@ -80,7 +80,13 @@ A pontuação de 0,9994 é um resultado computacional do modelo. Ela não é cor
 
 <!-- licenses:end -->
 
-Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbVie).
+Os registros são da AstraZeneca do Brasil, da Abbott e da AbbVie; a situação de cada um está na tabela acima e os números atualizados, no resumo rápido.
+
+<!-- review:begin br-lic-20261201s-palivizumabe-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbVie).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-palivizumabe-1 -->
 
 ---
 
@@ -106,11 +112,12 @@ Consulte a bula para informações de segurança.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-01 | „Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbV“ → „Os registros são da AstraZeneca do Brasil, da Abbott e da AbbVie; a situação de cada um es“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

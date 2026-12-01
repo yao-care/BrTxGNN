@@ -87,8 +87,6 @@ Foram recuperadas 20 publicações; abaixo estão as mais relevantes para hipert
 
 ## Informações de Comercialização no Brasil
 
-O medicamento é comercializado no Brasil: os 3 registros existentes estão válidos (3 de 3).
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Empresa detentora | Situação |
@@ -98,6 +96,12 @@ O medicamento é comercializado no Brasil: os 3 registros existentes estão vál
 | 193570006 | TERGLY | VOLPHARMA DISTRIBUIDORA DE PRODUTOS HOSPITALARES E | Ativo |
 
 <!-- licenses:end -->
+
+<!-- review:begin br-lic-20261201s-terlipressin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O medicamento é comercializado no Brasil: os 3 registros existentes estão válidos (3 de 3).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-terlipressin-1 -->
 
 ## Considerações de Segurança
 
@@ -110,7 +114,13 @@ Cabe destacar que, entre as previsões do modelo, a vasoconstrição sistêmica 
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão de hipertensão pulmonar tem plausibilidade fisiológica e alguns estudos pequenos, mas sem ensaios registrados nem estudos controlados na indicação, e as evidências vêm sobretudo de cirrose. Além disso, faltam dados de segurança da bula, embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3). As demais previsões (glaucoma, glaucoma hereditário, cardiopatia cifoescoliótica, esotropia, cefaleia) são apenas computacionais, sem evidência (L5).
+A previsão de hipertensão pulmonar tem plausibilidade fisiológica e alguns estudos pequenos, mas sem ensaios registrados nem estudos controlados na indicação, e as evidências vêm sobretudo de cirrose. Além disso, faltam dados de segurança da bula, embora o medicamento tenha registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros). As demais previsões (glaucoma, glaucoma hereditário, cardiopatia cifoescoliótica, esotropia, cefaleia) são apenas computacionais, sem evidência (L5).
+
+<!-- review:begin br-lic-20261201s-terlipressin-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-terlipressin-2 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), etapa bloqueante para a triagem de segurança
@@ -135,6 +145,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Terlivaz (terlipressin) prescribing information, Keenova Hospital Products Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354) |
+| 2026-12-01 | „O medicamento é comercializado no Brasil: os 3 registros existentes estão válidos (3 de 3)“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)“ → „embora o medicamento tenha registros na ANVISA (situação e números atualizados no resumo r“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

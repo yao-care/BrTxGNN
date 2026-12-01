@@ -85,7 +85,13 @@ Atualmente não há literatura relacionada à síndrome da imunodeficiência adq
 
 ## Informações de Comercialização no Brasil
 
-Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e 13 foram cancelados. Os registros não trazem texto de indicação aprovada nem forma farmacêutica. Os principais são:
+Os registros compilados são de produtos de ingrediente único; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido. Os registros não trazem texto de indicação aprovada nem forma farmacêutica. Os principais são:
+
+<!-- review:begin br-lic-20261201s-saquinavir-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e 13 foram cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-saquinavir-1 -->
 
 <!-- licenses:begin -->
 
@@ -136,11 +142,12 @@ As advertências e contraindicações da bula da ANVISA não estavam disponívei
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL114 (saquinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL114) |
+| 2026-12-01 | „Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros compilados são de produtos de ingrediente único; a situação de cada um está n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

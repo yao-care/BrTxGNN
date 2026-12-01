@@ -69,8 +69,6 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6 cancelados, num total de 8 registros.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Empresa detentora | Situação |
@@ -85,6 +83,12 @@ Os registros locais indicam o medicamento como comercializado, com 2 registros v
 | 111240018 | SEROPHENE | SERONO PRODUTOS FARMACÊUTICOS LTDA | Cancelado |
 
 <!-- licenses:end -->
+
+<!-- review:begin br-lic-20261201s-clomifene-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6 cancelados, num total de 8 registros.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-clomifene-1 -->
 
 ## Considerações de Segurança
 
@@ -116,6 +120,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “(registros hoje apenas cancelados) outros” | Não aparece mais após a regeneração do relatório (2026-11-12: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Milophene (clomiphene citrate) prescribing information, Burel Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b56131e5-efc7-43af-ac13-4a2ae918df4e) |
+| 2026-12-01 | „Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

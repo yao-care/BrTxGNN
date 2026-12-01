@@ -100,8 +100,14 @@ Não há ensaios clínicos nem literatura que sustentem a previsão (nível L5).
 - Obter os dados de mecanismo de ação no DrugBank
 - Fazer busca sistemática de ensaios clínicos e literatura sobre gastroduodenite
 - Avaliar se há real valor de reposicionamento, dado que a indicação se sobrepõe à antiácida original
-- Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comercialização
+- Esclarecer a situação do registro e a viabilidade regulatória de comercialização (situação e números atualizados no resumo rápido e na tabela de registros)
 - Definir forma farmacêutica e via de administração compatíveis com a nova indicação
+
+<!-- review:begin br-lic-20261201s-potassium_bicarbonate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comercialização” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-potassium_bicarbonate-1 -->
 
 <!-- review:begin log -->
 
@@ -114,6 +120,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 173900005 (LUFTAGASTRO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: sodium bicarbonate prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50c858a-00c8-4cb2-ad73-8797f19e656d) |
+| 2026-12-01 | „Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comerc“ → „Esclarecer a situação do registro e a viabilidade regulatória de comercialização (situação“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

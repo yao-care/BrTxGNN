@@ -113,10 +113,16 @@ Todas as previsões estão no nível L5 (apenas previsão do modelo), sem ensaio
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), lacuna que bloqueia a triagem de segurança.
 - Obter dados do mecanismo de ação no DrugBank.
-- Esclarecer o motivo e a situação do cancelamento do registro no Brasil.
+- Esclarecer a situação do registro no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).
 - Realizar busca dedicada de literatura e ensaios, priorizando osteoporose induzida por fármacos (mais coerente biologicamente), com possível reclassificação para L3–L4 se confirmada.
 - Avaliar a compatibilidade de vias de administração (por exemplo, para indicações oculares) e a similaridade com a indicação original.
 - Tratar as previsões de carcinoma urotelial e de retinopatia diabética como grupos correlacionados, e não como evidências independentes.
+
+<!-- review:begin br-lic-20261201s-sotatercept-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Esclarecer o motivo e a situação do cancelamento do registro no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-sotatercept-1 -->
 
 <!-- review:begin log -->
 
@@ -128,6 +134,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “O registro brasileiro está cancelado e n” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Winrevair (sotatercept-csrk) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7) |
+| 2026-12-01 | „Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do registro no Brasil (situação e números atualizados no resumo rápi“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

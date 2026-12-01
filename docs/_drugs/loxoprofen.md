@@ -86,7 +86,13 @@ Observação: o risco de exposição a AINEs durante a gestação é relevante p
 **Decisão: Hold**
 
 **Justificativa:**
-Não há ensaios clínicos nem literatura que sustentem a previsão (nível L5), não há ligação mecanística plausível, e o medicamento é comercializado no Brasil (4 de 4 registros válidos). A pontuação alta do modelo, isoladamente, não é suficiente para avançar.
+Não há ensaios clínicos nem literatura que sustentem a previsão (nível L5), não há ligação mecanística plausível, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros). A pontuação alta do modelo, isoladamente, não é suficiente para avançar.
+
+<!-- review:begin br-lic-20261201s-loxoprofen-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, e o medicamento é comercializado no Brasil (4 de 4 registros válidos)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-loxoprofen-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula da ANVISA (advertências e contraindicações)
@@ -118,6 +124,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 104540188 (LOXONIN FLEX) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 105730495 (OXOTRON) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL19299 (loxoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19299) |
+| 2026-12-01 | „, e o medicamento é comercializado no Brasil (4 de 4 registros válidos)“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

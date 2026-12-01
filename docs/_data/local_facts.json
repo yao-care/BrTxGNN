@@ -21,11 +21,11 @@
   "items_current": 6544
  },
  "reviews": {
-  "records": 1274,
-  "pages": 540,
-  "public_pages_with_records": 503,
+  "records": 1395,
+  "pages": 549,
+  "public_pages_with_records": 511,
   "by_action": {
-   "correct": 862,
+   "correct": 983,
    "mechanism": 412
   }
  },
@@ -114,7 +114,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "polyclonal hyperviscosity syndrome"
   },
   {
@@ -132,7 +132,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "16q24.1 microdeletion syndrome"
   },
   {
@@ -141,7 +141,7 @@
    "l": "L4",
    "lt": 4,
    "lv": 0,
-   "r": 0,
+   "r": 2,
    "i": "Colangite Esclerosante"
   },
   {
@@ -157,6 +157,24 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Phenytoin",
+   "u": "/drugs/phenytoin/",
+   "l": "L5",
+   "lt": 12,
+   "lv": 12,
+   "r": 9,
+   "i": "Neoplasia do nervo trigêmeo"
+  },
+  {
+   "t": "Doxycycline",
+   "u": "/drugs/doxycycline/",
+   "l": "L5",
+   "lt": 4,
+   "lv": 4,
+   "r": 8,
+   "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
    "t": "Lenalidomida",
    "u": "/drugs/lenalidomida/",
    "l": "L1",
@@ -166,22 +184,13 @@
    "i": "Leucemia mieloide"
   },
   {
-   "t": "Phenytoin",
-   "u": "/drugs/phenytoin/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 12,
-   "r": 8,
-   "i": "Neoplasia do nervo trigêmeo"
-  },
-  {
-   "t": "Doxycycline",
-   "u": "/drugs/doxycycline/",
+   "t": "Estradiol Cypionate",
+   "u": "/drugs/estradiol-cypionate/",
    "l": "L5",
    "lt": 4,
    "lv": 4,
    "r": 7,
-   "i": "punctate epithelial keratoconjunctivitis"
+   "i": "symptomatic form of fragile X syndrome in female carrier"
   },
   {
    "t": "Hydrocortisone Acetate",
@@ -200,15 +209,6 @@
    "lv": 21,
    "r": 7,
    "i": "Acne"
-  },
-  {
-   "t": "Estradiol Cypionate",
-   "u": "/drugs/estradiol-cypionate/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 4,
-   "r": 6,
-   "i": "symptomatic form of fragile X syndrome in female carrier"
   }
  ],
  "example": {
@@ -222,198 +222,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Teriparatida",
-   "u": "/drugs/teriparatida/",
-   "s": "“comercializado no Brasil em quatro registros válidos.” → “comercializado no Brasil, com registros válidos…",
-   "d": "2026-11-25"
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Potassium Iodide",
-   "u": "/drugs/potassium-iodide/",
-   "s": "“Todos os 11 registros encontrados estão válidos.” → “Todos os registros encontrados estão válidos.”",
-   "d": "2026-11-25"
+   "t": "Zinc Sulfate",
+   "u": "/drugs/zinc-sulfate/",
+   "s": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lenalidomida",
-   "u": "/drugs/lenalidomida/",
-   "s": "“(de 11 no total; 10 válidos e 2 cancelados):” → “:”",
-   "d": "2026-11-25"
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Iron",
-   "u": "/drugs/iron/",
-   "s": "Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.”",
-   "d": "2026-11-25"
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Citalopram",
-   "u": "/drugs/citalopram/",
-   "s": "“com 5 registros válidos e 15 cancelados; a lista de registros pode estar incompleta.” → “com registros…",
-   "d": "2026-11-25"
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Apixaban",
-   "u": "/drugs/apixaban/",
-   "s": "“35 registros no total: 28 válidos e 7 cancelados.” → “registros válidos e cancelados (números atualizados no…",
-   "d": "2026-11-25"
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "“Além disso, o fármaco não consta como comercializado no Brasil, e os dados de segurança da bula estão…",
-   "d": "2026-11-24"
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "“e a viabilidade regulatória, já que não há registro no Brasil” → “e a viabilidade regulatória”",
-   "d": "2026-11-24"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tamoxifen",
-   "u": "/drugs/tamoxifen/",
-   "s": "Removido: “Essa informação diverge da realidade esperada para um fármaco amplamente usado e deve ser…",
-   "d": "2026-11-24"
+   "t": "Thiocolchicoside",
+   "u": "/drugs/thiocolchicoside/",
+   "s": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sofosbuvir",
-   "u": "/drugs/sofosbuvir/",
-   "s": "“do sofosbuvir no Brasil, pois os registros compilados indicam zero licenças.” → “do sofosbuvir no Brasil.”",
-   "d": "2026-11-24"
+   "t": "Terlipressin",
+   "u": "/drugs/terlipressin/",
+   "s": "„embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)“ → „embora o…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Teprotumumab",
+   "u": "/drugs/teprotumumab/",
+   "s": "„No Brasil, o único registro existente o classifica como \"imunossupressor\".“ → „Nos dados da ANVISA, o…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sotatercept",
+   "u": "/drugs/sotatercept/",
+   "s": "„Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sodium Citrate",
+   "u": "/drugs/sodium-citrate/",
+   "s": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Selenium",
+   "u": "/drugs/selenium/",
+   "s": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Saquinavir",
+   "u": "/drugs/saquinavir/",
+   "s": "„Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros…",
+   "d": "2026-12-01"
   },
   {
    "t": "Salbutamol",
    "u": "/drugs/salbutamol/",
-   "s": "Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros…",
-   "d": "2026-11-24"
+   "s": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rasburicase",
-   "u": "/drugs/rasburicase/",
-   "s": "“de acesso, já que não há registro no Brasil.” → “de acesso.”",
-   "d": "2026-11-24"
+   "t": "Rifampicin",
+   "u": "/drugs/rifampicin/",
+   "s": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Propofol",
-   "u": "/drugs/propofol/",
-   "s": "“no Brasil, pois os dados compilados indicam ausência de registros ativos.” → “no Brasil.”",
-   "d": "2026-11-24"
+   "t": "Ranitidine",
+   "u": "/drugs/ranitidine/",
+   "s": "„O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "Removido: “- Não há registro no Brasil, o que também dificulta qualquer avanço regulatório.”",
-   "d": "2026-11-24"
+   "t": "Primidone",
+   "u": "/drugs/primidone/",
+   "s": "„No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Olmesartan",
-   "u": "/drugs/olmesartan/",
-   "s": "“a indicação original não consta nos dados compilados (nenhum registro na ANVISA).” → “a indicação original…",
-   "d": "2026-11-24"
+   "t": "Potassium Bicarbonate",
+   "u": "/drugs/potassium-bicarbonate/",
+   "s": "„Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comerc“ → „Esclarecer a…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Nitrazepam",
-   "u": "/drugs/nitrazepam/",
-   "s": "“e a segunda carece de vínculo mecanístico. Além disso, o fármaco não está registrado nem comercializado no…",
-   "d": "2026-11-24"
+   "t": "Polymyxin B",
+   "u": "/drugs/polymyxin-b/",
+   "s": "„(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Naproxen",
-   "u": "/drugs/naproxen/",
-   "s": "“do naproxeno no Brasil, já que não constam registros nos dados compilados” → “do naproxeno no Brasil”",
-   "d": "2026-11-24"
+   "t": "Phenytoin",
+   "u": "/drugs/phenytoin/",
+   "s": "„Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Levonorgestrel",
-   "u": "/drugs/levonorgestrel/",
-   "s": "Removido: “O detalhamento por registro não está disponível nos dados compilados para este relatório.”",
-   "d": "2026-11-24"
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "„Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Levetiracetam",
-   "u": "/drugs/levetiracetam/",
-   "s": "“Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Lactulose",
-   "u": "/drugs/lactulose/",
-   "s": "Removido: “Não há detalhamento de registros individuais (nome comercial, forma farmacêutica) disponível para…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ivermectin",
-   "u": "/drugs/ivermectin/",
-   "s": "Removido: “A lista de registros pode estar incompleta (dados parciais) e não foi detalhada nos dados…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Isotretinoin",
-   "u": "/drugs/isotretinoin/",
-   "s": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Irbesartan",
-   "u": "/drugs/irbesartan/",
-   "s": "“no Brasil, que pode estar parcial.” → “no Brasil.”",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Indacaterol",
-   "u": "/drugs/indacaterol/",
-   "s": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
-   "d": "2026-11-24"
+   "t": "Perampanel",
+   "u": "/drugs/perampanel/",
+   "s": "„O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.“ → „O fármaco tem registros na ANVISA…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Teriparatida",
-   "u": "/drugs/teriparatida/",
-   "s": "“comercializado no Brasil em quatro registros válidos.” → “comercializado no Brasil, com registros válidos…",
-   "d": "2026-11-25"
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Potassium Iodide",
-   "u": "/drugs/potassium-iodide/",
-   "s": "“Todos os 11 registros encontrados estão válidos.” → “Todos os registros encontrados estão válidos.”",
-   "d": "2026-11-25"
+   "t": "Zinc Sulfate",
+   "u": "/drugs/zinc-sulfate/",
+   "s": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lenalidomida",
-   "u": "/drugs/lenalidomida/",
-   "s": "“(de 11 no total; 10 válidos e 2 cancelados):” → “:”",
-   "d": "2026-11-25"
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Iron",
-   "u": "/drugs/iron/",
-   "s": "Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.”",
-   "d": "2026-11-25"
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Citalopram",
-   "u": "/drugs/citalopram/",
-   "s": "“com 5 registros válidos e 15 cancelados; a lista de registros pode estar incompleta.” → “com registros…",
-   "d": "2026-11-25"
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Apixaban",
-   "u": "/drugs/apixaban/",
-   "s": "“35 registros no total: 28 válidos e 7 cancelados.” → “registros válidos e cancelados (números atualizados no…",
-   "d": "2026-11-25"
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "“Além disso, o fármaco não consta como comercializado no Brasil, e os dados de segurança da bula estão…",
-   "d": "2026-11-24"
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "“e a viabilidade regulatória, já que não há registro no Brasil” → “e a viabilidade regulatória”",
-   "d": "2026-11-24"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

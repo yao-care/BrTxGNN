@@ -119,15 +119,41 @@ Para advertências e contraindicações, consulte a bula; não há dados dispon�
 **Decisão: Hold**
 
 **Justificativa:**
-Para colangite esclerosante, a previsão é apenas computacional, com evidência indireta (L4) e sem ensaios clínicos. O selênio não tem registro no Brasil, e os dados de segurança da bula não estão disponíveis. A insuficiência cardíaca (L2) é a direção mais promissora, mas depende dos resultados dos ensaios de Fase 3 em andamento (conclusão prevista entre 2029 e 2031).
+Para colangite esclerosante, a previsão é apenas computacional, com evidência indireta (L4) e sem ensaios clínicos. A situação dos registros do selênio no Brasil está no resumo rápido e na tabela de registros, e os dados de segurança da bula não estão disponíveis. A insuficiência cardíaca (L2) é a direção mais promissora, mas depende dos resultados dos ensaios de Fase 3 em andamento (conclusão prevista entre 2029 e 2031).
+
+<!-- review:begin br-lic-20261201s-selenium-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O selênio não tem registro no Brasil, e os dados” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-selenium-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula e as informações de segurança (advertências e contraindicações) na ANVISA
 - Complementar os dados de mecanismo de ação (por exemplo, via DrugBank)
 - Acompanhar os resultados dos ensaios NCT07543562, NCT07234422 e NCT06694727 em insuficiência cardíaca
-- Definir a via regulatória no Brasil, já que não há registro vigente
+- Definir a via regulatória no Brasil (situação dos registros no resumo rápido e na tabela de registros)
 - Para colangite esclerosante, buscar estudos translacionais ou intervencionistas antes de qualquer avanço
 - Remapear a indicação "hiperuricemia (obsoleta)" para um termo atual da ontologia, caso seja reavaliada
+
+<!-- review:begin br-lic-20261201s-selenium-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, já que não há registro vigente” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-selenium-2 -->
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „O selênio não tem registro no Brasil, e os dados“ → „A situação dos registros do selênio no Brasil está no resumo rápido e na tabela de registr“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

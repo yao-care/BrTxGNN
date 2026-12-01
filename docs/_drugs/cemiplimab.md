@@ -38,9 +38,15 @@ Nível de evidência: **L5** | Indicações previstas: **5**
 
 ## Resumo em Uma Frase
 
-Cemiplimabe é um anticorpo monoclonal que bloqueia a proteína PD-1, comercializado no Brasil como LIBTAYO e registrado como antineoplásico.
+Cemiplimabe é um anticorpo monoclonal que bloqueia a proteína PD-1; nos dados da ANVISA, consta como LIBTAYO, na classe dos antineoplásicos.
 O modelo TxGNN prevê que pode ser eficaz para **carcinoma adenoescamoso da vesícula biliar (gallbladder adenosquamous carcinoma)**,
 mas, até o momento, **não há ensaios clínicos nem publicações** nos dados compilados para este relatório que apoiem essa direção.
+
+<!-- review:begin br-lic-20261201s-cemiplimab-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, comercializado no Brasil como LIBTAYO e registrado como antineoplásico” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-cemiplimab-1 -->
 
 ## Visão Geral Rápida
 
@@ -73,7 +79,11 @@ Essa ligação, porém, é puramente computacional. Não foram fornecidos ensaio
 
 <!-- licenses:end -->
 
-Há 1 registro válido e 1 cancelado, num total de 2 registros.
+<!-- review:begin br-lic-20261201s-cemiplimab-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Há 1 registro válido e 1 cancelado, num total de 2 registros.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-cemiplimab-2 -->
 
 ## Considerações de Segurança
 
@@ -95,6 +105,19 @@ Consulte a bula para as demais informações de segurança, como advertências e
 - Dados de mecanismo de ação e avaliação de biomarcadores (como expressão de PD-L1 e instabilidade de microssatélites) neste tipo de tumor.
 - Obtenção e análise da bula na ANVISA (advertências e contraindicações).
 - Avaliação da via de administração e da viabilidade de um estudo exploratório de fase 2.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „, comercializado no Brasil como LIBTAYO e registrado como antineoplásico“ → „; nos dados da ANVISA, consta como LIBTAYO, na classe dos antineoplásicos“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Há 1 registro válido e 1 cancelado, num total de 2 registros.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

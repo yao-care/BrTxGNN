@@ -139,8 +139,8 @@
     "i": "Transtorno afetivo bipolar maníaco",
     "lt": 13,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.“ → „A situação de cada registro está na…",
     "x": 0
    },
    {
@@ -183,8 +183,8 @@
     "i": "Sarcoma de Ewing",
     "lt": 36,
     "lv": 8,
-    "r": 2,
-    "rs": "Removido: “, já que não há registro vigente”",
+    "r": 3,
+    "rs": "„e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem…",
     "x": 0
    },
    {
@@ -249,8 +249,8 @@
     "i": "Transtorno de cefaleia",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicam“ → „Os registros…",
     "x": 0
    },
    {
@@ -355,7 +355,7 @@
   "with_current": 54,
   "none_current": 1,
   "without_data": 2,
-  "with_reviews": 52,
+  "with_reviews": 54,
   "rows": [
    {
     "t": "Abatacepte",
@@ -364,8 +364,8 @@
     "i": "Espondilite anquilosante",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„, comercializada no Brasil sob a marca ORENCIA“ → „; nos dados da ANVISA, consta com a marca ORENCIA“",
     "x": 0
    },
    {
@@ -485,8 +485,8 @@
     "i": "Lipossarcoma",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros “ → „Há registros…",
     "x": 0
    },
    {
@@ -518,8 +518,8 @@
     "i": "urinary tract infection (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 6,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 7,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 de 4 registros válidos, e não “ → „Além disso, o…",
     "x": 0
    },
    {
@@ -562,8 +562,8 @@
     "i": "peptic ulcer perforation",
     "lt": 140,
     "lv": 15,
-    "r": 3,
-    "rs": "Removido: “Há 20 registros válidos”",
+    "r": 4,
+    "rs": "„O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco…",
     "x": 0
    },
    {
@@ -573,8 +573,8 @@
     "i": "Conjuntivite",
     "lt": 33,
     "lv": 5,
-    "r": 2,
-    "rs": "Removido: “pois não há dados de forma farmacêutica nos registros (todos cancelados)”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -595,8 +595,8 @@
     "i": "restless legs syndrome",
     "lt": 17,
     "lv": 17,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo…",
     "x": 0
    },
    {
@@ -617,8 +617,8 @@
     "i": "Infecção pelo vírus da hepatite B",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Removido: “já que não há registro vigente”",
+    "r": 3,
+    "rs": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco…",
     "x": 0
    },
    {
@@ -661,8 +661,8 @@
     "i": "lipossarcoma",
     "lt": 2,
     "lv": 1,
-    "r": 5,
-    "rs": "Licenças ativas: 2 → 1 (de 2)",
+    "r": 6,
+    "rs": "„Dos registros listados, um está válido e um está cancelado.“ → removido",
     "x": 0
    },
    {
@@ -727,8 +727,8 @@
     "i": "dry eye syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 5,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com os 3 registros válidos (3 de 3).“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -749,8 +749,8 @@
     "i": "Osteoporose pós-menopausa",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "r": 3,
+    "rs": "„Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado“ → „O medicamento…",
     "x": 0
    },
    {
@@ -848,8 +848,8 @@
     "i": "Bronquite",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 4,
+    "rs": "„(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na…",
     "x": 0
    },
    {
@@ -892,8 +892,8 @@
     "i": "Colangite Esclerosante",
     "lt": 4,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
     "x": 0
    },
    {
@@ -925,8 +925,8 @@
     "i": "sclerosing cholangitis",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Removido: “São listados os 5 principais:”",
+    "r": 3,
+    "rs": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento…",
     "x": 0
    },
    {
@@ -958,8 +958,8 @@
     "i": "Acne",
     "lt": 187,
     "lv": 35,
-    "r": 3,
-    "rs": "Removido: “Além disso, o medicamento está comercializado no Brasil, com 20 registros válidos, e os dados de…",
+    "r": 4,
+    "rs": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
     "x": 0
    }
   ],
@@ -986,7 +986,7 @@
   "with_current": 434,
   "none_current": 3,
   "without_data": 8,
-  "with_reviews": 420,
+  "with_reviews": 426,
   "rows": [
    {
     "t": "Metamizole",
@@ -1963,8 +1963,8 @@
     "i": "neuroblastoma",
     "lt": 20,
     "lv": 18,
-    "r": 2,
-    "rs": "Removido: “Os cinco principais registros:”",
+    "r": 3,
+    "rs": "„Os dados compilados mostram situação de comercialização \"Comercializado\", com 18 registros“ → „A situação de…",
     "x": 0
    },
    {
@@ -2084,8 +2084,8 @@
     "i": "Distrofia retiniana com ou sem anomalias extraoculares",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes m“ → „Os registros…",
     "x": 0
    },
    {
@@ -2095,8 +2095,8 @@
     "i": "Conjuntivite papilar",
     "lt": 98,
     "lv": 17,
-    "r": 2,
-    "rs": "Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros…",
+    "r": 3,
+    "rs": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
     "x": 0
    },
    {
@@ -2117,8 +2117,8 @@
     "i": "migraine disorder",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "Removido: “já que não há registros vigentes no Brasil”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 reg“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -2128,8 +2128,8 @@
     "i": "Estenose anorretal",
     "lt": 54,
     "lv": 16,
-    "r": 1,
-    "rs": "Removido: “já que não há registro vigente”",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 16 registros válidos de 16, e fa“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -2139,8 +2139,8 @@
     "i": "obstructive lung disease",
     "lt": 16,
     "lv": 16,
-    "r": 3,
-    "rs": "Removido: “; abaixo, os 5 principais”",
+    "r": 5,
+    "rs": "„Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as ev“ → „Contudo, o…",
     "x": 0
    },
    {
@@ -2205,8 +2205,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 62,
     "lv": 15,
-    "r": 3,
-    "rs": "“Todos os 15 registros encontrados têm licença válida. Os cinco primeiros:” → “Os registros estão na tabela…",
+    "r": 4,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 15 registros válidos de 15.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -2249,8 +2249,8 @@
     "i": "Colangite esclerosante",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Removido: “São listados os 5 principais:”",
+    "r": 3,
+    "rs": "„Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via…",
     "x": 0
    },
    {
@@ -2370,8 +2370,8 @@
     "i": "Síndrome do membro rígido focal",
     "lt": 63,
     "lv": 13,
-    "r": 3,
-    "rs": "“Dos 13 registros encontrados, 13 estão válidos. Os 5 principais:” → “Os registros estão na tabela abaixo (os…",
+    "r": 4,
+    "rs": "„O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).“ → „O medicamento tem…",
     "x": 0
    },
    {
@@ -2491,8 +2491,8 @@
     "i": "Neoplasia do nervo trigêmeo",
     "lt": 12,
     "lv": 12,
-    "r": 8,
-    "rs": "“Principais registros (máximo de 5):” → “Principais registros:”",
+    "r": 9,
+    "rs": "„Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido",
     "x": 0
    },
    {
@@ -2524,8 +2524,8 @@
     "i": "doença gástrica",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Removido: “A lista mostra apenas 5 dos 11 registros.”",
+    "r": 3,
+    "rs": "„Há 11 registros, todos válidos, de produtos de ingrediente único.“ → „Os registros são de produtos de…",
     "x": 0
    },
    {
@@ -2590,8 +2590,8 @@
     "i": "neoplasia da epiglote",
     "lt": 12,
     "lv": 10,
-    "r": 2,
-    "rs": "Removido: “A lista detalhada de registros (nome comercial, forma farmacêutica) não está disponível nos dados…",
+    "r": 3,
+    "rs": "„Segundo os dados compilados, o medicamento consta como comercializado, com 10 registros vá“ → removido",
     "x": 0
    },
    {
@@ -2634,8 +2634,8 @@
     "i": "Pseudoacondroplasia",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "Removido: “já que não há registro vigente”",
+    "r": 5,
+    "rs": "„Os 10 registros encontram-se válidos (10 de 10 licenças válidas).“ → „A situação de cada registro está na…",
     "x": 0
    },
    {
@@ -2711,8 +2711,8 @@
     "i": "Síndrome da cauda equina",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Removido: “Além disso, não há registro válido da tirosina no Brasil”",
+    "r": 3,
+    "rs": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
     "x": 0
    },
    {
@@ -2733,8 +2733,8 @@
     "i": "renal tubular acidosis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento está comercializado, com 9 registros válidos de 9.“ → „Além disso, o medicamento…",
     "x": 0
    },
    {
@@ -2898,8 +2898,8 @@
     "i": "pleural empyema (disease)",
     "lt": 20,
     "lv": 8,
-    "r": 2,
-    "rs": "“Os 8 registros estão válidos (8 de 8)” → “Há registros válidos e cancelados (números atualizados no resumo…",
+    "r": 3,
+    "rs": "„e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros…",
     "x": 0
    },
    {
@@ -2942,8 +2942,8 @@
     "i": "Carcinoma de mama feminino",
     "lt": 8,
     "lv": 7,
-    "r": 2,
-    "rs": "Removido: “Os detalhes de cada registro (número, nome comercial e forma farmacêutica) não constam nos dados…",
+    "r": 3,
+    "rs": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 7 registros “ → removido",
     "x": 0
    },
    {
@@ -2997,8 +2997,8 @@
     "i": "Hipertireoidismo",
     "lt": 8,
     "lv": 7,
-    "r": 3,
-    "rs": "Removido: “; a tabela acima mostra os 5 principais”",
+    "r": 4,
+    "rs": "„Os dados compilados incluem 8 registros no total (7 válidos e 1 cancelado).“ → „A situação de cada registro…",
     "x": 0
    },
    {
@@ -3107,8 +3107,8 @@
     "i": "Displasia acromesomélica tipo Hunter-Thompson",
     "lt": 10,
     "lv": 6,
-    "r": 2,
-    "rs": "Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e…",
+    "r": 3,
+    "rs": "„O flurbiprofeno consta como comercializado no Brasil, com 10 registros no total, dos q“ → removido",
     "x": 0
    },
    {
@@ -3118,8 +3118,8 @@
     "i": "conjunctivitis",
     "lt": 29,
     "lv": 6,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3195,8 +3195,8 @@
     "i": "bloqueio de ramo obsoleto",
     "lt": 23,
     "lv": 5,
-    "r": 4,
-    "rs": "“Os registros válidos de produto isolado estão listados abaixo” → “Os registros estão listados abaixo”",
+    "r": 5,
+    "rs": "„Há 23 registros no total, dos quais 5 válidos (4 de produto isolado e 1 em associação) e 1“ → „Há registros…",
     "x": 0
    },
    {
@@ -3206,8 +3206,8 @@
     "i": "esotropia",
     "lt": 6,
     "lv": 5,
-    "r": 3,
-    "rs": "“(um registro antigo do ZALTRAP, omitido da tabela acima)” → “(um registro antigo do ZALTRAP)”",
+    "r": 4,
+    "rs": "„Há 6 registros no total, dos quais 5 estão válidos e 1 cancelado“ → „A tabela acima traz os registros do…",
     "x": 0
    },
    {
@@ -3217,8 +3217,8 @@
     "i": "Paroxismo tortícolo benigno da infância",
     "lt": 7,
     "lv": 5,
-    "r": 4,
-    "rs": "Removido: “; a tabela lista os 5 principais”",
+    "r": 5,
+    "rs": "„Foram identificados 7 registros, dos quais 5 válidos e 2 cancelados.“ → „A situação de cada registro está na…",
     "x": 0
    },
    {
@@ -3272,8 +3272,8 @@
     "i": "Encefalite subaguda de Rasmussen",
     "lt": 10,
     "lv": 5,
-    "r": 1,
-    "rs": "Removido: “Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial…",
+    "r": 2,
+    "rs": "„O medicamento consta como comercializado no Brasil, com 5 registros válidos e 5 cancelados“ → removido",
     "x": 0
    },
    {
@@ -3294,8 +3294,8 @@
     "i": "acute intermittent porphyria",
     "lt": 8,
     "lv": 5,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3305,8 +3305,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 10,
     "lv": 5,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3316,8 +3316,8 @@
     "i": "Amenorreia",
     "lt": 8,
     "lv": 5,
-    "r": 2,
-    "rs": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
+    "r": 3,
+    "rs": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 5 registros “ → removido",
     "x": 0
    },
    {
@@ -3338,8 +3338,8 @@
     "i": "Ceratite de exposição",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Removido: “já que não há registro vigente”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não “ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3437,8 +3437,8 @@
     "i": "Conjuntivite papilar",
     "lt": 5,
     "lv": 5,
-    "r": 5,
-    "rs": "",
+    "r": 6,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3470,8 +3470,8 @@
     "i": "Transtorno pós-bacteriano",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3492,8 +3492,8 @@
     "i": "Glaucoma hereditário primário",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 3,
+    "rs": "„o produto tem registros válidos no Brasil (4 de 4) e é comercializado“ → „o produto tem registros na ANVISA…",
     "x": 0
    },
    {
@@ -3536,8 +3536,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 4,
     "lv": 4,
-    "r": 7,
-    "rs": "Removido: “já que não há registro válido no Brasil”",
+    "r": 8,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os “ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3558,8 +3558,8 @@
     "i": "symptomatic form of fragile X syndrome in female carrier",
     "lt": 4,
     "lv": 4,
-    "r": 6,
-    "rs": "Removido: “dado que não há registro vigente no país”",
+    "r": 7,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3569,8 +3569,8 @@
     "i": "Síndrome nefrogênica de antidiurese inapropriada",
     "lt": 5,
     "lv": 4,
-    "r": 1,
-    "rs": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
+    "r": 2,
+    "rs": "„Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido",
     "x": 0
    },
    {
@@ -3591,8 +3591,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 6,
-    "rs": "Removido: “Considerar que não há registro ativo no Brasil, o que exigiria novo processo regulatório”",
+    "r": 7,
+    "rs": "„, e o medicamento é comercializado no Brasil (4 de 4 registros válidos)“ → „, e o medicamento tem registros…",
     "x": 0
    },
    {
@@ -3635,8 +3635,8 @@
     "i": "insomnia (disease)",
     "lt": 11,
     "lv": 4,
-    "r": 1,
-    "rs": "Removido: “dado que não há registro válido no país”",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3668,8 +3668,8 @@
     "i": "doença renal hipertensiva maligna",
     "lt": 21,
     "lv": 3,
-    "r": 4,
-    "rs": "Removido: “O fármaco possui status Comercializado com 20 registros ativos. Os detalhes individuais dos…",
+    "r": 6,
+    "rs": "„A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três vál“ → „Entre os…",
     "x": 0
    },
    {
@@ -3723,8 +3723,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 14,
     "lv": 3,
-    "r": 3,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "r": 4,
+    "rs": "„e o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „e o medicamento tem registros…",
     "x": 0
    },
    {
@@ -3756,8 +3756,8 @@
     "i": "Eczema atópico",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 4,
+    "rs": "„Além disso, os 3 registros brasileiros estão válidos e o medicamento está comercializado, “ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3778,8 +3778,8 @@
     "i": "Hemoglobinopatia",
     "lt": 5,
     "lv": 3,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 3,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3789,8 +3789,8 @@
     "i": "Síndrome da cauda equina",
     "lt": 11,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3833,8 +3833,8 @@
     "i": "gastroduodenitis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Removido: “Carbonato de magnésio é um sal de magnésio usado como antiácido e em associações analgésicas não…",
+    "r": 3,
+    "rs": "„, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números…",
     "x": 0
    },
    {
@@ -3899,8 +3899,8 @@
     "i": "Enxaqueca",
     "lt": 7,
     "lv": 3,
-    "r": 1,
-    "rs": "Removido: “já que não há registro válido no Brasil”",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3, e não “ → „Além disso, o…",
     "x": 0
    },
    {
@@ -3932,8 +3932,8 @@
     "i": "open-angle glaucoma",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 4,
+    "rs": "„embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)“ → „embora o…",
     "x": 0
    },
    {
@@ -3965,8 +3965,8 @@
     "i": "peptic ulcer perforation",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removido: “Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1”",
+    "r": 3,
+    "rs": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a…",
     "x": 0
    },
    {
@@ -3976,8 +3976,8 @@
     "i": "Faringite",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 3,
+    "rs": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
     "x": 0
    },
    {
@@ -4097,8 +4097,8 @@
     "i": "febre tifoide",
     "lt": 18,
     "lv": 2,
-    "r": 2,
-    "rs": "Removido: “Esta lista pode estar incompleta, pois os registros são parciais, e nenhum registro detalhado está…",
+    "r": 3,
+    "rs": "„Os dados locais indicam 2 registros válidos e 16 cancelados.“ → removido",
     "x": 10
    },
    {
@@ -4108,8 +4108,8 @@
     "i": "46,XY disorder of sex development due to testicular steroidogenesis defect",
     "lt": 8,
     "lv": 2,
-    "r": 2,
-    "rs": "Removido: “(registros hoje apenas cancelados) outros”",
+    "r": 3,
+    "rs": "„Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6“ → removido",
     "x": 0
    },
    {
@@ -4251,8 +4251,8 @@
     "i": "Neoplasia do nervo trigêmeo",
     "lt": 3,
     "lv": 2,
-    "r": 2,
-    "rs": "Removido: “(registros cancelados)”",
+    "r": 3,
+    "rs": "„No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem…",
     "x": 0
    },
    {
@@ -4306,8 +4306,8 @@
     "i": "hipertermia maligna induzida por exercício",
     "lt": 3,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “Embora o sistema confirme 5 registros ativos na ANVISA, todos os campos de detalhe (número de…",
+    "r": 4,
+    "rs": "„Dos registros listados, 1 está válido e 2 estão cancelados.“ → removido",
     "x": 0
    },
    {
@@ -4317,8 +4317,8 @@
     "i": "Fibromatose gengival",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„, comercializado no Brasil com o nome ALECENSA“ → „; nos dados da ANVISA, consta com o nome ALECENSA“",
     "x": 0
    },
    {
@@ -4328,8 +4328,8 @@
     "i": "displasia conodisplásica craniofacial",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Dos 3 registros, 1 está válido e 2 estão cancelados.“ → „A situação de cada registro está na tabela acima…",
     "x": 0
    },
    {
@@ -4339,8 +4339,8 @@
     "i": "pulmonary hypertension",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “Além disso, o único registro no Brasil está cancelado”",
+    "r": 3,
+    "rs": "„(comercializado como PIQRAY)“ → „(marca PIQRAY nos dados da ANVISA)“",
     "x": 0
    },
    {
@@ -4350,8 +4350,8 @@
     "i": "Deficiência do cofator II da heparina",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "“Os dados compilados não trazem detalhes de nome comercial, forma farmacêutica ou texto de indicação.” → “Os…",
+    "r": 3,
+    "rs": "„Há um registro válido no Brasil, e a situação de comercialização é \"Comercializado\".“ → removido",
     "x": 0
    },
    {
@@ -4405,8 +4405,8 @@
     "i": "Adenocarcinoma do ligamento uterino",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Removido: “(ANVISA/TFDA)”",
+    "r": 5,
+    "rs": "„, comercializado no Brasil sob o nome Tecentriq“ → „; nos dados da ANVISA, consta com o nome Tecentriq“",
     "x": 0
    },
    {
@@ -4427,8 +4427,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„, comercializado como OLUMIANT“ → „ (marca OLUMIANT nos dados da ANVISA)“",
     "x": 0
    },
    {
@@ -4449,8 +4449,8 @@
     "i": "Distúrbio primário de liberação plaquetária",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “Os detalhes individuais do registro (número, nome comercial, forma farmacêutica e indicação…",
+    "r": 3,
+    "rs": "„, comercializado no Brasil com o nome Benlysta“ → „; nos dados da ANVISA, consta com o nome Benlysta“",
     "x": 0
    },
    {
@@ -4493,8 +4493,8 @@
     "i": "Analbuminemia congênita",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “O fármaco possui 2 registros ativos no Brasil, porém os detalhes individuais (número de registro…",
+    "r": 4,
+    "rs": "„Dos registros, um é válido e um está cancelado (ROCHAGAN).“ → „A situação de cada registro, inclusive o do…",
     "x": 0
    },
    {
@@ -4504,8 +4504,8 @@
     "i": "Bronquite",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “Além disso, o único registro na ANVISA está cancelado e faltam dados de segurança de bula”",
+    "r": 4,
+    "rs": "„Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma no“ → „Avaliar a…",
     "x": 0
    },
    {
@@ -4581,8 +4581,8 @@
     "i": "carcinoma adenoescamoso da vesícula biliar",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Há 1 registro válido e 1 cancelado, num total de 2 registros.“ → removido",
     "x": 0
    },
    {
@@ -4592,8 +4592,8 @@
     "i": "insomnia (disease)",
     "lt": 16,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„, registrado no Brasil com 16 registros no total“ → „, com registros na ANVISA (situação e números…",
     "x": 0
    },
    {
@@ -4614,8 +4614,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “O registro único no Brasil está cancelado, o que limita a viabilidade prática”",
+    "r": 3,
+    "rs": "„(comercializado como CETROTIDE)“ → „(marca CETROTIDE nos dados da ANVISA)“",
     "x": 0
    },
    {
@@ -4625,8 +4625,8 @@
     "i": "Linfoma de grandes células B ALK-positivo",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 3,
+    "rs": "„Há 3 registros associados à clorambucila: 1 válido e 2 cancelados.“ → „Os registros associados à…",
     "x": 0
    },
    {
@@ -4757,8 +4757,8 @@
     "i": "Amenorreia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "“Não há detalhes de nome comercial, forma farmacêutica ou texto de indicação nos dados locais disponíveis.” →…",
+    "r": 2,
+    "rs": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 1 registro v“ → removido",
     "x": 0
    },
    {
@@ -4845,8 +4845,8 @@
     "i": "symptomatic form of hemophilia in female carriers",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “(registro cancelado)”",
+    "r": 3,
+    "rs": "„No Brasil, o medicamento é comercializado, com 1 registro válido de 1.“ → „No Brasil, o medicamento tem…",
     "x": 0
    },
    {
@@ -4922,8 +4922,8 @@
     "i": "Esclerose hepatoportal",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 3,
+    "rs": "„Além disso, o único registro brasileiro está válido e o medicamento é comercializado.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -4977,8 +4977,8 @@
     "i": "Deficiência de potássio",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removido: “Além disso, o único registro brasileiro está cancelado”",
+    "r": 4,
+    "rs": "„Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial“ → „Esclarecer a…",
     "x": 0
    },
    {
@@ -5032,8 +5032,8 @@
     "i": "Poliomielite bulbar",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1.“ → „Além disso, o…",
     "x": 0
    },
    {
@@ -5054,8 +5054,8 @@
     "i": "serpinopatia com polimerização tóxica de serpina",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Removido: “(a lista acima pode não mostrar todos eles)”",
+    "r": 2,
+    "rs": "„Dos registros localizados, 1 está válido e 2 estão cancelados.“ → removido",
     "x": 0
    },
    {
@@ -5109,8 +5109,8 @@
     "i": "Transtorno de enxaqueca",
     "lt": 3,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.“ → „Os registros são de…",
     "x": 0
    },
    {
@@ -5197,8 +5197,8 @@
     "i": "insônia",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Há 1 registro válido e 1 cancelado, dos 2 registros totais.“ → removido",
     "x": 0
    },
    {
@@ -5230,8 +5230,8 @@
     "i": "Neoplasia benigna da língua",
     "lt": 3,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbV“ → „Os registros…",
     "x": 0
    },
    {
@@ -5263,8 +5263,8 @@
     "i": "Neoplasia Endócrina Múltipla",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “Além disso, o único registro no Brasil está cancelado”",
+    "r": 3,
+    "rs": "„Verificar a situação regulatória atual do produto no Brasil, dado o cancelamento do regist“ → „Verificar a…",
     "x": 0
    },
    {
@@ -5285,8 +5285,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “(sem registro vigente)”",
+    "r": 3,
+    "rs": "„O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.“ → „O fármaco tem registros na ANVISA…",
     "x": 0
    },
    {
@@ -5340,8 +5340,8 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removido: “e o único registro brasileiro está cancelado”",
+    "r": 4,
+    "rs": "„Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comerc“ → „Esclarecer a…",
     "x": 0
    },
    {
@@ -5461,8 +5461,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 14,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "r": 2,
+    "rs": "„Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros…",
     "x": 0
    },
    {
@@ -5516,8 +5516,8 @@
     "i": "acute lymphoblastic leukemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “O registro brasileiro está cancelado e n”",
+    "r": 3,
+    "rs": "„Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do…",
     "x": 0
    },
    {
@@ -5538,8 +5538,8 @@
     "i": "monosomy X",
     "lt": 2,
     "lv": 1,
-    "r": 3,
-    "rs": "Removido: “já que o registro está cancelado”",
+    "r": 4,
+    "rs": "„No Brasil, o único registro existente o classifica como \"imunossupressor\".“ → „Nos dados da ANVISA, o…",
     "x": 0
    },
    {
@@ -5747,8 +5747,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removido: “(registro cancelado)”",
+    "r": 3,
+    "rs": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros…",
     "x": 0
    },
    {
@@ -5769,8 +5769,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a…",
     "x": 0
    },
    {
@@ -5780,8 +5780,8 @@
     "i": "16q24.1 microdeletion syndrome",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„O fármaco não é comercializado no Brasil.“ → „A situação do registro nos dados da ANVISA está no resumo…",
     "x": 0
    },
    {

@@ -104,7 +104,13 @@ Consulte a bula para informações de segurança. Não foram encontradas intera�
 - Confirmar o mecanismo de ação no DrugBank.
 - Realizar revisão sistemática da literatura sobre PCSK9/inclisirana e homeostase do potássio para verificar se há alguma hipótese biológica.
 - Confirmar os registros no ClinicalTrials.gov para descartar erro de mapeamento nos ensaios associados à malformação aórtica.
-- Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial do produto no Brasil.
+- Esclarecer a situação regulatória e a disponibilidade comercial do produto no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-inclisiran-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial do produto no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-inclisiran-1 -->
 
 <!-- review:begin log -->
 
@@ -117,6 +123,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 100681184 (SYBRAVA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
+| 2026-12-01 | „Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial“ → „Esclarecer a situação regulatória e a disponibilidade comercial do produto no Brasil (situ“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

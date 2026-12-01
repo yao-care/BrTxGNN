@@ -87,13 +87,32 @@ Consulte a bula para as advertências e contraindicações oficiais.
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos nem literatura para a indicação prevista, e não existe vínculo mecanístico plausível entre um antibacteriano e a hiperviscosidade policlonal. Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.
+- Não há ensaios clínicos nem literatura para a indicação prevista, e não existe vínculo mecanístico plausível entre um antibacteriano e a hiperviscosidade policlonal. Além disso, a viabilidade prática depende da situação do registro no Brasil (atualizada no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-gemifloxacin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-gemifloxacin-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), pois a triagem de segurança está bloqueada sem esses dados
 - Obter dados do mecanismo de ação no DrugBank
 - Se houver interesse, priorizar hipóteses anti-infecciosas (peste septicêmica, endomiometrite) com testes de suscetibilidade in vitro e modelos animais
 - Avaliar a viabilidade regulatória e comercial, dado o cancelamento do registro
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a viabilidade prática depende da situação do registro no Brasil (atualizada no“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

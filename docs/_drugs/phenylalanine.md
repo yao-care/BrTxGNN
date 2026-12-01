@@ -75,8 +75,6 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-Os 15 registros estão válidos.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Situação |
@@ -105,6 +103,12 @@ Os 15 registros estão válidos.
 
 <!-- review:end br-lic-20261124b-phenylalanine-1 -->
 
+<!-- review:begin br-lic-20261201s-phenylalanine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 15 registros estão válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-phenylalanine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo o grafo de conhecimento, não a bula)**: o grafo de conhecimento do TxGNN aponta associação de contraindicação com fenilcetonúria e outros distúrbios do metabolismo da fenilalanina, doença renal (incluindo doença renal crônica e insuficiência renal terminal), nefrolitíase, nefrocalcinose, hipercalcemia (incluindo hipercalcemia humoral da malignidade), sarcoidose, doenças do metabolismo do fósforo, doença cardíaca e cardiovascular, nefropatia aguda por urato, intoxicação digitálica, fibrilação ventricular e piureter.
@@ -124,7 +128,13 @@ Consulte a bula para as advertências e contraindicações oficiais.
 - Complementar os dados de mecanismo de ação via DrugBank
 - Gerar evidência pré-clínica ou mecanística que relacione a fenilalanina à fisiopatologia da colangite esclerosante
 - Avaliar o risco das contraindicações apontadas no grafo de conhecimento (renais, cardiovasculares e do metabolismo da fenilalanina) em pacientes com doença hepatobiliar
-- Definir a via de administração e a viabilidade regulatória, dado que não há produto comercializado no país
+- Definir a via de administração e a viabilidade regulatória (situação e números atualizados no resumo rápido e na tabela de registros)
+
+<!-- review:begin br-lic-20261201s-phenylalanine-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Definir a via de administração e a viabilidade regulatória, dado que não há produto comercializado no país” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-phenylalanine-2 -->
 
 <!-- review:begin log -->
 
@@ -135,6 +145,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “São listados os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os 15 registros estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via de administração e a viabilidade regulatória (situação e números atualizados“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

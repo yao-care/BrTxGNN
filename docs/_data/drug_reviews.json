@@ -3471,9 +3471,9 @@
    "file": "binimetinibe.md",
    "action": "correct",
    "claim": "O fármaco está comercializado no Brasil com 2 registros, mas os detalhes dos registros e dados de segurança não foram populados nesta versão do pack.",
-   "replacement": "O fármaco está comercializado no Brasil, com registros na ANVISA (números atualizados no resumo rápido).",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：generic）",
+   "replacement": "O fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido).",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：generic）；2026-12-01 寫死狀態句改寫：\"comercializado\" depende do único registro válido; página noindex sem tabela",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -3481,9 +3481,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "“O fármaco está comercializado no Brasil com 2 registros, mas os detalhes dos registros e dados de segurança…” → “O fármaco está comercializado no Brasil, com registros na ANVISA (números atualizados no resumo rápido).”",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "br-lic-20261106-binimetinibe-1",
@@ -3506,6 +3506,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-binimetinibe-1",
+     "drug": "binimetinibe",
+     "file": "binimetinibe.md",
+     "action": "correct",
+     "claim": "O fármaco está comercializado no Brasil com 2 registros, mas os detalhes dos registros e dados de segurança não foram populados nesta versão do pack.",
+     "replacement": "O fármaco está comercializado no Brasil, com registros na ANVISA (números atualizados no resumo rápido).",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：generic）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“O fármaco está comercializado no Brasil com 2 registros, mas os detalhes dos registros e dados de segurança…” → “O fármaco está comercializado no Brasil, com registros na ANVISA (números atualizados no resumo rápido).”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -6958,9 +6980,9 @@
    "file": "danazol.md",
    "action": "correct",
    "claim": "Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com 4 registros no total, dos quais 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.",
-   "replacement": "Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+   "replacement": "Segundo os dados compilados para este relatório, o danazol tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela acima).",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）；2026-12-01 寫死狀態句改寫：\"comercializado\"/\"válidos\" dependem do único registro válido",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -6968,9 +6990,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "“Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com 4…” → “Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com…”",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "br-lic-20261106-danazol-1",
@@ -6993,6 +7015,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-danazol-1",
+     "drug": "danazol",
+     "file": "danazol.md",
+     "action": "correct",
+     "claim": "Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com 4 registros no total, dos quais 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.",
+     "replacement": "Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com 4…” → “Segundo os dados compilados para este relatório, o danazol consta como comercializado no Brasil, com…”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -10890,9 +10934,9 @@
    "file": "glucagon.md",
    "action": "correct",
    "claim": "Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2 registros, dos quais 1 está válido e 1 cancelado. Os detalhes dos registros (número, nome comercial, forma farmacêutica) não estão disponíveis nos dados.",
-   "replacement": "Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+   "replacement": "Segundo os dados compilados para este relatório, o glucagon tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela acima).",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）；2026-12-01 寫死狀態句改寫：\"comercializado\"/\"válidos\" dependem do único registro válido",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -10900,9 +10944,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "“Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2…” → “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com…”",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "br-lic-20261106-glucagon-1",
@@ -10925,6 +10969,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-glucagon-1",
+     "drug": "glucagon",
+     "file": "glucagon.md",
+     "action": "correct",
+     "claim": "Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2 registros, dos quais 1 está válido e 1 cancelado. Os detalhes dos registros (número, nome comercial, forma farmacêutica) não estão disponíveis nos dados.",
+     "replacement": "Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com 2…” → “Segundo os dados compilados para este relatório, o glucagon consta como comercializado no Brasil, com…”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -13150,7 +13216,7 @@
    "checked": "2026-11-06",
    "summary": "Removido: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*”",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
-   "anchor": "Os 10 registros encontram-se válidos (10 de 10 licenças válidas). A forma farmacêutica não consta nos dados compilados.",
+   "anchor": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
    "history": [
     {
      "id": "br-lic-20261106-lithium_carbonate-1",
@@ -13174,6 +13240,30 @@
      "anchor": "Os 10 registros encontram-se válidos (10 de 10 licenças válidas). A forma farmacêutica não consta nos dados compilados.",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-lithium_carbonate-1",
+     "drug": "lithium_carbonate",
+     "file": "lithium_carbonate.md",
+     "action": "correct",
+     "claim": "*Mostrados os 5 primeiros de 10 registros, todos cancelados.*",
+     "replacement": "",
+     "note": "Removido: a afirmação de que os registros estariam cancelados, vencidos ou inválidos não correspondia aos dados de registro (dados abertos de medicamentos da ANVISA, em 2026-11-06). Os números atualizados de registros estão no resumo rápido e nas informações de comercialização.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removido: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "anchor": "Os 10 registros encontram-se válidos (10 de 10 licenças válidas). A forma farmacêutica não consta nos dados compilados.",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
     }
    ]
   },
@@ -17680,9 +17770,9 @@
    "file": "penciclovir.md",
    "action": "correct",
    "claim": "Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com 4 registros no total: 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.",
-   "replacement": "Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+   "replacement": "Segundo os dados compilados para este relatório, o penciclovir tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela acima).",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）；2026-12-01 寫死狀態句改寫：\"comercializado\"/\"válidos\" dependem do único registro válido",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -17690,9 +17780,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "“Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” → “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…”",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "br-lic-20261106-penciclovir-1",
@@ -17715,6 +17805,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-penciclovir-1",
+     "drug": "penciclovir",
+     "file": "penciclovir.md",
+     "action": "correct",
+     "claim": "Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com 4 registros no total: 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.",
+     "replacement": "Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：product）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” → “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -22328,9 +22440,9 @@
    "file": "tegaserod.md",
    "action": "correct",
    "claim": "O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido (eventos cardiovasculares e cerebrovasculares) é particularmente preocupante em uma população com enxaqueca.",
-   "replacement": "Os registros do medicamento no Brasil constam como cancelados nos dados da ANVISA, e o perfil de segurança sugerido (eventos cardiovasculares e cerebrovasculares) é particularmente preocupante em uma população com enxaqueca.",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：rewrite）",
+   "replacement": "A situação dos registros do medicamento no Brasil está no resumo rápido e na tabela de registros, e o perfil de segurança sugerido (eventos cardiovasculares e cerebrovasculares) é particularmente preocupante em uma população com enxaqueca.",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：rewrite）；2026-12-01 寫死狀態句改寫：premissa de situação (reemissão)",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -22338,9 +22450,9 @@
      "accessed": "2026-10-31"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "“O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido…” → “Os registros do medicamento no Brasil constam como cancelados nos dados da ANVISA, e o perfil de segurança…”",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：0fb4c25c（2026-10-31）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "br-lic-20261031-tegaserod-1",
@@ -22363,6 +22475,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：0fb4c25c（2026-10-31）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261031-tegaserod-1",
+     "drug": "tegaserod",
+     "file": "tegaserod.md",
+     "action": "correct",
+     "claim": "O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido (eventos cardiovasculares e cerebrovasculares) é particularmente preocupante em uma população com enxaqueca.",
+     "replacement": "Os registros do medicamento no Brasil constam como cancelados nos dados da ANVISA, e o perfil de segurança sugerido (eventos cardiovasculares e cerebrovasculares) é particularmente preocupante em uma população com enxaqueca.",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：rewrite）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-10-31"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido…” → “Os registros do medicamento no Brasil constam como cancelados nos dados da ANVISA, e o perfil de segurança…”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：0fb4c25c（2026-10-31）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -24474,7 +24608,7 @@
    "checked": "2026-11-06",
    "summary": "Removido: “Há ainda outros cinco registros cancelados (SMOFKABIVEN, OLIMEL, NUMETA PED, NUMETA NEO e AMINOVEN), totalizando 10”",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
-   "anchor": "Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Brasil.",
+   "anchor": "<!-- licenses:end -->",
    "history": [
     {
      "id": "br-lic-20261106-tyrosine-1",
@@ -24498,6 +24632,30 @@
      "anchor": "Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Brasil.",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "br-lic-20261106-tyrosine-1",
+     "drug": "tyrosine",
+     "file": "tyrosine.md",
+     "action": "correct",
+     "claim": "Há ainda outros cinco registros cancelados (SMOFKABIVEN, OLIMEL, NUMETA PED, NUMETA NEO e AMINOVEN), totalizando 10.",
+     "replacement": "",
+     "note": "Removido: a afirmação de que os registros estariam cancelados, vencidos ou inválidos não correspondia aos dados de registro (dados abertos de medicamentos da ANVISA, em 2026-11-06). Os números atualizados de registros estão no resumo rápido e nas informações de comercialização.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removido: “Há ainda outros cinco registros cancelados (SMOFKABIVEN, OLIMEL, NUMETA PED, NUMETA NEO e AMINOVEN), totalizando 10”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d2611a2b（2026-11-06）",
+     "anchor": "Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Brasil.",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
     }
    ]
   },
@@ -41942,7 +42100,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “A lista detalhada de registros (nome comercial, forma farmacêutica) não está disponível nos dados compilados.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "Segundo os dados compilados, o medicamento consta como comercializado, com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-bevacizumab-1",
+     "drug": "bevacizumab",
+     "file": "bevacizumab.md",
+     "action": "correct",
+     "claim": " A lista detalhada de registros (nome comercial, forma farmacêutica) não está disponível nos dados compilados.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “A lista detalhada de registros (nome comercial, forma farmacêutica) não está disponível nos dados compilados.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "Segundo os dados compilados, o medicamento consta como comercializado, com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-bimatoprost-1",
@@ -42005,7 +42189,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial, forma farmacêutica), por isso não é apresentada tabela.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "O medicamento consta como comercializado no Brasil, com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-biperiden-1",
+     "drug": "biperiden",
+     "file": "biperiden.md",
+     "action": "correct",
+     "claim": " Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial, forma farmacêutica), por isso não é apresentada tabela.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial, forma farmacêutica), por isso não é apresentada tabela.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "O medicamento consta como comercializado no Brasil, com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-bisoprolol-1",
@@ -42047,7 +42257,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “Os detalhes de cada registro (número, nome comercial e forma farmacêutica) não constam nos dados compilados para este relatório.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "Os dados compilados indicam situação de comercialização \"Comercializado\", com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-cabazitaxel-1",
+     "drug": "cabazitaxel",
+     "file": "cabazitaxel.md",
+     "action": "correct",
+     "claim": " Os detalhes de cada registro (número, nome comercial e forma farmacêutica) não constam nos dados compilados para este relatório.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “Os detalhes de cada registro (número, nome comercial e forma farmacêutica) não constam nos dados compilados para este relatório.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "Os dados compilados indicam situação de comercialização \"Comercializado\", com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-cefazolin-1",
@@ -42298,7 +42534,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "Os dados compilados indicam situação de comercialização \"Comercializado\", com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-etonogestrel-1",
+     "drug": "etonogestrel",
+     "file": "etonogestrel.md",
+     "action": "correct",
+     "claim": " A lista detalhada de registros não está disponível nos dados compilados.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "Os dados compilados indicam situação de comercialização \"Comercializado\", com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-etoricoxib-1",
@@ -42360,7 +42622,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "O flurbiprofeno consta como **comercializado** no Brasil, com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-flurbiprofen-1",
+     "drug": "flurbiprofen",
+     "file": "flurbiprofen.md",
+     "action": "correct",
+     "claim": " Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "O flurbiprofeno consta como **comercializado** no Brasil, com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-guaifenesin-1",
@@ -42465,7 +42753,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "Segundo os dados compilados, há"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-indacaterol-1",
+     "drug": "indacaterol",
+     "file": "indacaterol.md",
+     "action": "correct",
+     "claim": " A lista detalhada de registros não está disponível nos dados compilados.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “A lista detalhada de registros não está disponível nos dados compilados.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "Segundo os dados compilados, há",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-isotretinoin-1",
@@ -42570,7 +42884,33 @@
    "checked": "2026-11-24",
    "summary": "Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso a tabela não é apresentada.”",
    "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
-   "anchor": "O fármaco consta como comercializado no Brasil, com"
+   "anchor": "<!-- licenses:end -->",
+   "history": [
+    {
+     "id": "br-lic-20261124c-salbutamol-1",
+     "drug": "salbutamol",
+     "file": "salbutamol.md",
+     "action": "correct",
+     "claim": " Os dados compilados para este relatório não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso a tabela não é apresentada.",
+     "replacement": "",
+     "note": "Removido: a frase dizia que a lista de registros não estava disponível ou não seria apresentada; esta seção agora traz a tabela de registros gerada por programa a partir dos dados abertos de medicamentos da ANVISA, com todos os registros do medicamento nos dados (os números atualizados estão no resumo rápido e na tabela).",
+     "finding": "2026-11-24 第三輪：市場段落補上程式許可證表後（整頁缺段落的公開頁補段落、段落在表不在的頁補表），正文「詳細清單不可得／表格不呈現／清單不完整／沒有註冊」等說法跟程式表與快照事實層（data-20261123-132649）不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso a tabela não é apresentada.”",
+     "method": "2026-11-24 第三輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "anchor": "O fármaco consta como comercializado no Brasil, com",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "br-lic-20261124c-tamoxifen-1",
@@ -42961,9 +43301,9 @@
    "file": "potassium_iodide.md",
    "action": "correct",
    "claim": "Todos os 11 registros encontrados estão válidos.",
-   "replacement": "Todos os registros encontrados estão válidos.",
-   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
-   "finding": "2026-11-25 第五輪：證據包收錯品項移出（config/bundle_record_exclusions.json）、依原收集規則補收 ANVISA 現行清單（2026-11-25）的新登記號後，正文寫死的張數／「資料不完整」說法跟快照事實層不符",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros.",
+   "finding": "2026-11-25 第五輪：證據包收錯品項移出（config/bundle_record_exclusions.json）、依原收集規則補收 ANVISA 現行清單（2026-11-25）的新登記號後，正文寫死的張數／「資料不完整」說法跟快照事實層不符；2026-12-01 寫死狀態句改寫：situação fixa (reemissão)",
    "sources": [
     {
      "title": "ANVISA – Dados abertos de medicamentos",
@@ -42971,9 +43311,33 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "summary": "“Todos os 11 registros encontrados estão válidos.” → “Todos os registros encontrados estão válidos.”",
-   "method": "2026-11-25 第五輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表"
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "br-lic-20261125-potassium_iodide-1",
+     "drug": "potassium_iodide",
+     "file": "potassium_iodide.md",
+     "action": "correct",
+     "claim": "Todos os 11 registros encontrados estão válidos.",
+     "replacement": "Todos os registros encontrados estão válidos.",
+     "note": "Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página.",
+     "finding": "2026-11-25 第五輪：證據包收錯品項移出（config/bundle_record_exclusions.json）、依原收集規則補收 ANVISA 現行清單（2026-11-25）的新登記號後，正文寫死的張數／「資料不完整」說法跟快照事實層不符",
+     "sources": [
+      {
+       "title": "ANVISA – Dados abertos de medicamentos",
+       "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "summary": "“Todos os 11 registros encontrados estão válidos.” → “Todos os registros encontrados estão válidos.”",
+     "method": "2026-11-25 第五輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "br-lic-20261125-teriparatida-1",
@@ -42994,6 +43358,2453 @@
    "checked": "2026-11-25",
    "summary": "“comercializado no Brasil em quatro registros válidos.” → “comercializado no Brasil, com registros válidos (números atualizados no resumo rápido e na tabela de registros).”",
    "method": "2026-11-25 第五輪人工查核：逐句對照證據包 tfda.records、快照事實層與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-abatacepte-1",
+   "drug": "abatacepte",
+   "file": "abatacepte.md",
+   "action": "correct",
+   "claim": ", comercializada no Brasil sob a marca ORENCIA",
+   "replacement": "; nos dados da ANVISA, consta com a marca ORENCIA",
+   "summary": "„, comercializada no Brasil sob a marca ORENCIA“ → „; nos dados da ANVISA, consta com a marca ORENCIA“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializada\" vira falso se o registro mudar de situação; marca mantida (consta na tabela)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-acetazolamida-1",
+   "drug": "acetazolamida",
+   "file": "acetazolamida.md",
+   "action": "correct",
+   "claim": ", com registros ativos e cancelados no Brasil",
+   "replacement": ", com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„, com registros ativos e cancelados no Brasil“ → „, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa dos registros",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-acetazolamida-2",
+   "drug": "acetazolamida",
+   "file": "acetazolamida.md",
+   "action": "correct",
+   "claim": "Dos registros listados, 1 está válido e 2 estão cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Dos registros listados, 1 está válido e 2 estão cancelados.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa de registros válidos/cancelados após a tabela; o texto da página diz \"2 estão cancelados\" (a frase do candidato dizia 3)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-acetic_acid-1",
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem na justificativa; recomendação mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-adenosina-1",
+   "drug": "adenosina",
+   "file": "adenosina.md",
+   "action": "correct",
+   "claim": "Há 23 registros no total, dos quais 5 válidos (4 de produto isolado e 1 em associação) e 18 cancelados.",
+   "replacement": "Há registros de produto isolado e em associação (situação e números atualizados no resumo rápido).",
+   "summary": "„Há 23 registros no total, dos quais 5 válidos (4 de produto isolado e 1 em associação) e 1“ → „Há registros de produto isolado e em associação (situação e números atualizados no resumo “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-aflibercepte-1",
+   "drug": "aflibercepte",
+   "file": "aflibercepte.md",
+   "action": "correct",
+   "claim": "Há 6 registros no total, dos quais 5 estão válidos e 1 cancelado",
+   "replacement": "A tabela acima traz os registros do medicamento nos dados (situação e números atualizados no resumo rápido), entre eles",
+   "summary": "„Há 6 registros no total, dos quais 5 estão válidos e 1 cancelado“ → „A tabela acima traz os registros do medicamento nos dados (situação e números atualizados “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas; o final \" (um registro antigo do ZALTRAP).\" é a substituição de br-lic-20261124b-aflibercepte-1 e fica intacto",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alcaftadina-1",
+   "drug": "alcaftadina",
+   "file": "alcaftadina.md",
+   "action": "correct",
+   "claim": "Com **1 registro ativo** na ANVISA e zero candidatos computacionais",
+   "replacement": "Com registro na ANVISA (situação e números atualizados no resumo rápido) e zero candidatos computacionais",
+   "summary": "„Com **1 registro ativo** na ANVISA e zero candidatos computacionais“ → „Com registro na ANVISA (situação e números atualizados no resumo rápido) e zero candidatos“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação/contagem fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alcaftadina-2",
+   "drug": "alcaftadina",
+   "file": "alcaftadina.md",
+   "action": "correct",
+   "claim": "Embora haja confirmação de 1 registro ativo, os campos",
+   "replacement": "Embora haja registro na ANVISA (situação e números atualizados no resumo rápido), os campos",
+   "summary": "„Embora haja confirmação de 1 registro ativo, os campos“ → „Embora haja registro na ANVISA (situação e números atualizados no resumo rápido), os campo“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação/contagem fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alectinibe_hydrochloride-1",
+   "drug": "alectinibe_hydrochloride",
+   "file": "alectinibe_hydrochloride.md",
+   "action": "correct",
+   "claim": ", comercializado no Brasil com o nome ALECENSA",
+   "replacement": "; nos dados da ANVISA, consta com o nome ALECENSA",
+   "summary": "„, comercializado no Brasil com o nome ALECENSA“ → „; nos dados da ANVISA, consta com o nome ALECENSA“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende da situação do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alfacalcidol-1",
+   "drug": "alfacalcidol",
+   "file": "alfacalcidol.md",
+   "action": "correct",
+   "claim": "Dos 3 registros, 1 está válido e 2 estão cancelados.",
+   "replacement": "A situação de cada registro está na tabela acima (números atualizados no resumo rápido).",
+   "summary": "„Dos 3 registros, 1 está válido e 2 estão cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas; a frase seguinte (princípio ativo) mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alpelisib-1",
+   "drug": "alpelisib",
+   "file": "alpelisib.md",
+   "action": "correct",
+   "claim": "(comercializado como PIQRAY)",
+   "replacement": "(marca PIQRAY nos dados da ANVISA)",
+   "summary": "„(comercializado como PIQRAY)“ → „(marca PIQRAY nos dados da ANVISA)“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende da situação do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-alteplase-1",
+   "drug": "alteplase",
+   "file": "alteplase.md",
+   "action": "correct",
+   "claim": "Há um registro válido no Brasil, e a situação de comercialização é \"Comercializado\". ",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Há um registro válido no Brasil, e a situação de comercialização é \"Comercializado\".“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa; a frase seguinte já remete à tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-aspartic_acid-1",
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "action": "correct",
+   "claim": "Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-aspartic_acid-2",
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento está comercializado, com 9 registros válidos de 9.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento está comercializado, com 9 registros válidos de 9.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem na justificativa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-atezolizumabe-1",
+   "drug": "atezolizumabe",
+   "file": "atezolizumabe.md",
+   "action": "correct",
+   "claim": ", comercializado no Brasil sob o nome Tecentriq",
+   "replacement": "; nos dados da ANVISA, consta com o nome Tecentriq",
+   "summary": "„, comercializado no Brasil sob o nome Tecentriq“ → „; nos dados da ANVISA, consta com o nome Tecentriq“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende da situação do único registro; in_record do candidato (br-moa-...) não contém a frase — sem reemissão",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-atosiban-1",
+   "drug": "atosiban",
+   "file": "atosiban.md",
+   "action": "correct",
+   "claim": "Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-axitinibe-1",
+   "drug": "axitinibe",
+   "file": "axitinibe.md",
+   "action": "correct",
+   "claim": "Dos registros listados, um está válido e um está cancelado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Dos registros listados, um está válido e um está cancelado.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-baricitinib-1",
+   "drug": "baricitinib",
+   "file": "baricitinib.md",
+   "action": "correct",
+   "claim": ", comercializado como OLUMIANT",
+   "replacement": " (marca OLUMIANT nos dados da ANVISA)",
+   "summary": "„, comercializado como OLUMIANT“ → „ (marca OLUMIANT nos dados da ANVISA)“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-belimumabe-1",
+   "drug": "belimumabe",
+   "file": "belimumabe.md",
+   "action": "correct",
+   "claim": ", comercializado no Brasil com o nome Benlysta",
+   "replacement": "; nos dados da ANVISA, consta com o nome Benlysta",
+   "summary": "„, comercializado no Brasil com o nome Benlysta“ → „; nos dados da ANVISA, consta com o nome Benlysta“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende do único registro válido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-benznidazol-1",
+   "drug": "benznidazol",
+   "file": "benznidazol.md",
+   "action": "correct",
+   "claim": "Benznidazol é um antiparasitário da classe dos nitroimidazóis, comercializado no Brasil.",
+   "replacement": "Benznidazol é um antiparasitário da classe dos nitroimidazóis, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Benznidazol é um antiparasitário da classe dos nitroimidazóis, comercializado no Brasil.“ → „Benznidazol é um antiparasitário da classe dos nitroimidazóis, com registros na ANVISA (si“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende do único registro válido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-benznidazol-2",
+   "drug": "benznidazol",
+   "file": "benznidazol.md",
+   "action": "correct",
+   "claim": "Dos registros, um é válido e um está cancelado (ROCHAGAN).",
+   "replacement": "A situação de cada registro, inclusive o do ROCHAGAN, está na tabela acima (números atualizados no resumo rápido).",
+   "summary": "„Dos registros, um é válido e um está cancelado (ROCHAGAN).“ → „A situação de cada registro, inclusive o do ROCHAGAN, está na tabela acima (números atuali“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-benzoic_acid-1",
+   "drug": "benzoic_acid",
+   "file": "benzoic_acid.md",
+   "action": "correct",
+   "claim": "o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (produto PENETRO)",
+   "replacement": "o ácido benzoico consta nos dados da ANVISA como componente de um produto expectorante balsâmico e mucolítico (PENETRO)",
+   "summary": "„o ácido benzoico foi comercializado no Brasil como expectorante balsâmico e mucolítico (pr“ → „o ácido benzoico consta nos dados da ANVISA como componente de um produto expectorante bal“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" ligado ao único registro; fato do produto mantido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-bevacizumab-1",
+   "drug": "bevacizumab",
+   "file": "bevacizumab.md",
+   "action": "correct",
+   "claim": "Segundo os dados compilados, o medicamento consta como comercializado, com 10 registros válidos e 2 cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Segundo os dados compilados, o medicamento consta como comercializado, com 10 registros vá“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-biperiden-1",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "correct",
+   "claim": "O medicamento consta como comercializado no Brasil, com 5 registros válidos e 5 cancelados, totalizando 10.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„O medicamento consta como comercializado no Brasil, com 5 registros válidos e 5 cancelados“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-buprenorphine-1",
+   "drug": "buprenorphine",
+   "file": "buprenorphine.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem na justificativa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-cabazitaxel-1",
+   "drug": "cabazitaxel",
+   "file": "cabazitaxel.md",
+   "action": "correct",
+   "claim": "Os dados compilados indicam situação de comercialização \"Comercializado\", com 7 registros válidos e 1 cancelado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 7 registros “ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-cemiplimab-1",
+   "drug": "cemiplimab",
+   "file": "cemiplimab.md",
+   "action": "correct",
+   "claim": ", comercializado no Brasil como LIBTAYO e registrado como antineoplásico",
+   "replacement": "; nos dados da ANVISA, consta como LIBTAYO, na classe dos antineoplásicos",
+   "summary": "„, comercializado no Brasil como LIBTAYO e registrado como antineoplásico“ → „; nos dados da ANVISA, consta como LIBTAYO, na classe dos antineoplásicos“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende do único registro válido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-cemiplimab-2",
+   "drug": "cemiplimab",
+   "file": "cemiplimab.md",
+   "action": "correct",
+   "claim": "Há 1 registro válido e 1 cancelado, num total de 2 registros.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Há 1 registro válido e 1 cancelado, num total de 2 registros.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-centella_asiatica-1",
+   "drug": "centella_asiatica",
+   "file": "centella_asiatica.md",
+   "action": "correct",
+   "claim": ", registrado no Brasil com 16 registros no total",
+   "replacement": ", com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„, registrado no Brasil com 16 registros no total“ → „, com registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-cetrorelix-1",
+   "drug": "cetrorelix",
+   "file": "cetrorelix.md",
+   "action": "correct",
+   "claim": "(comercializado como CETROTIDE)",
+   "replacement": "(marca CETROTIDE nos dados da ANVISA)",
+   "summary": "„(comercializado como CETROTIDE)“ → „(marca CETROTIDE nos dados da ANVISA)“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"comercializado\" depende do único registro válido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-chlorambucil-1",
+   "drug": "chlorambucil",
+   "file": "chlorambucil.md",
+   "action": "correct",
+   "claim": " O medicamento consta como comercializado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„O medicamento consta como comercializado.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa (único registro válido)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-chlorambucil-2",
+   "drug": "chlorambucil",
+   "file": "chlorambucil.md",
+   "action": "correct",
+   "claim": "Há 3 registros associados à clorambucila: 1 válido e 2 cancelados.",
+   "replacement": "Os registros associados à clorambucila estão na tabela abaixo, com a situação de cada um; os números atualizados estão no resumo rápido.",
+   "summary": "„Há 3 registros associados à clorambucila: 1 válido e 2 cancelados.“ → „Os registros associados à clorambucila estão na tabela abaixo, com a situação de cada um; “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-clindamycin-1",
+   "drug": "clindamycin",
+   "file": "clindamycin.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 15 registros válidos de 15.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 15 registros válidos de 15.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem (e \"15 de 15\" já não corresponde ao total)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-clobutinol-1",
+   "drug": "clobutinol",
+   "file": "clobutinol.md",
+   "action": "correct",
+   "claim": "Os dados locais indicam 2 registros válidos e 16 cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os dados locais indicam 2 registros válidos e 16 cancelados.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-clomifene-1",
+   "drug": "clomifene",
+   "file": "clomifene.md",
+   "action": "correct",
+   "claim": "Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6 cancelados, num total de 8 registros.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os registros locais indicam o medicamento como comercializado, com 2 registros válidos e 6“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-cysteine-1",
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com os 3 registros válidos (3 de 3).",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com os 3 registros válidos (3 de 3).“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-desmopressin-1",
+   "drug": "desmopressin",
+   "file": "desmopressin.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-dexpanthenol-1",
+   "drug": "dexpanthenol",
+   "file": "dexpanthenol.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 16 registros válidos de 16, e faltam dados de segurança da bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e faltam dados de segurança da bula.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 16 registros válidos de 16, e fa“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-doxorubicin-1",
+   "drug": "doxorubicin",
+   "file": "doxorubicin.md",
+   "action": "correct",
+   "claim": "e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.",
+   "replacement": "e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-elafibranor-1",
+   "drug": "elafibranor",
+   "file": "elafibranor.md",
+   "action": "correct",
+   "claim": "Os dados compilados indicam situação de comercialização \"Comercializado\", com 1 registro válido. ",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 1 registro v“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação/contagem fixa; a frase seguinte remete à tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-entacapone-1",
+   "drug": "entacapone",
+   "file": "entacapone.md",
+   "action": "correct",
+   "claim": "e o medicamento é comercializado no Brasil, com 3 registros válidos de 3.",
+   "replacement": "e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„e o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-epinephrine-1",
+   "drug": "epinephrine",
+   "file": "epinephrine.md",
+   "action": "correct",
+   "claim": "Todos os 16 registros encontrados estão válidos.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Todos os 16 registros encontrados estão válidos.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-epinephrine-2",
+   "drug": "epinephrine",
+   "file": "epinephrine.md",
+   "action": "correct",
+   "claim": "Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as evidências",
+   "replacement": "Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), as evidências",
+   "summary": "„Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as ev“ → „Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem; demais ressalvas mantidas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-estradiol_cypionate-1",
+   "drug": "estradiol_cypionate",
+   "file": "estradiol_cypionate.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e faltam dados de segurança da bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e faltam dados de segurança da bula.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-etonogestrel-1",
+   "drug": "etonogestrel",
+   "file": "etonogestrel.md",
+   "action": "correct",
+   "claim": "Os dados compilados indicam situação de comercialização \"Comercializado\", com 5 registros válidos e 3 cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os dados compilados indicam situação de comercialização \"Comercializado\", com 5 registros “ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-evolocumab-1",
+   "drug": "evolocumab",
+   "file": "evolocumab.md",
+   "action": "correct",
+   "claim": "No Brasil, o medicamento é comercializado, com 1 registro válido de 1.",
+   "replacement": "No Brasil, o medicamento tem registro na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„No Brasil, o medicamento é comercializado, com 1 registro válido de 1.“ → „No Brasil, o medicamento tem registro na ANVISA (situação e números atualizados no resumo “",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-flurbiprofen-1",
+   "drug": "flurbiprofen",
+   "file": "flurbiprofen.md",
+   "action": "correct",
+   "claim": "O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos quais 6 estão válidos e 4 cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos q“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-fluticasone_furoate-1",
+   "drug": "fluticasone_furoate",
+   "file": "fluticasone_furoate.md",
+   "action": "correct",
+   "claim": "Todos os 3 registros abaixo estão válidos; o medicamento está comercializado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Todos os 3 registros abaixo estão válidos; o medicamento está comercializado.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-fluticasone_furoate-2",
+   "drug": "fluticasone_furoate",
+   "file": "fluticasone_furoate.md",
+   "action": "correct",
+   "claim": "Além disso, os 3 registros brasileiros estão válidos e o medicamento está comercializado, mas faltam dados de bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), mas faltam dados de bula.",
+   "summary": "„Além disso, os 3 registros brasileiros estão válidos e o medicamento está comercializado, “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-fusidic_acid-1",
+   "drug": "fusidic_acid",
+   "file": "fusidic_acid.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não há dados de segurança de bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e não há dados de segurança de bula.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-gemifloxacin-1",
+   "drug": "gemifloxacin",
+   "file": "gemifloxacin.md",
+   "action": "correct",
+   "claim": "Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.",
+   "replacement": "Além disso, a viabilidade prática depende da situação do registro no Brasil (atualizada no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a viabilidade prática depende da situação do registro no Brasil (atualizada no“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação do único registro; conclusão mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-givosiran-1",
+   "drug": "givosiran",
+   "file": "givosiran.md",
+   "action": "correct",
+   "claim": "Além disso, o único registro brasileiro está válido e o medicamento é comercializado.",
+   "replacement": "Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o único registro brasileiro está válido e o medicamento é comercializado.“ → „Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-glatiramer-1",
+   "drug": "glatiramer",
+   "file": "glatiramer.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-glutamic_acid-1",
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "action": "correct",
+   "claim": "Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado",
+   "replacement": "O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„Os 10 registros brasileiros estão válidos (10 de 10) e o medicamento está comercializado“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem; contraindicações mantidas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-glycerin-1",
+   "drug": "glycerin",
+   "file": "glycerin.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-indacaterol-1",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "correct",
+   "claim": "Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-isoniazid-1",
+   "drug": "isoniazid",
+   "file": "isoniazid.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-ivosidenib-1",
+   "drug": "ivosidenib",
+   "file": "ivosidenib.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1.",
+   "replacement": "Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1.“ → „Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação do único registro",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-lanadelumab-1",
+   "drug": "lanadelumab",
+   "file": "lanadelumab.md",
+   "action": "correct",
+   "claim": "Dos registros localizados, 1 está válido e 2 estão cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Dos registros localizados, 1 está válido e 2 estão cancelados.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-lithium_carbonate-1",
+   "drug": "lithium_carbonate",
+   "file": "lithium_carbonate.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e a triagem de segurança não pôde ser concluída.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e a triagem de segurança não pôde ser concluída.",
+   "summary": "„Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-lornoxicam-1",
+   "drug": "lornoxicam",
+   "file": "lornoxicam.md",
+   "action": "correct",
+   "claim": "Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.",
+   "replacement": "Os registros são de medicamentos com lornoxicam isolado; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„Há 3 registros de medicamentos com lornoxicam isolado: 1 válido e 2 cancelados.“ → „Os registros são de medicamentos com lornoxicam isolado; a situação de cada um está na tab“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-loxoprofen-1",
+   "drug": "loxoprofen",
+   "file": "loxoprofen.md",
+   "action": "correct",
+   "claim": ", e o medicamento é comercializado no Brasil (4 de 4 registros válidos)",
+   "replacement": ", e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„, e o medicamento é comercializado no Brasil (4 de 4 registros válidos)“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-magnesium_carbonate-1",
+   "drug": "magnesium_carbonate",
+   "file": "magnesium_carbonate.md",
+   "action": "correct",
+   "claim": "Os 3 registros estão válidos.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os 3 registros estão válidos.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-magnesium_carbonate-2",
+   "drug": "magnesium_carbonate",
+   "file": "magnesium_carbonate.md",
+   "action": "correct",
+   "claim": ", e os 3 registros no Brasil estão válidos",
+   "replacement": ", e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-mefenamic_acid-1",
+   "drug": "mefenamic_acid",
+   "file": "mefenamic_acid.md",
+   "action": "correct",
+   "claim": "O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicamentos com um único princípio ativo.",
+   "replacement": "Os registros do fármaco na ANVISA são de medicamentos com princípio ativo isolado; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„O fármaco consta como comercializado no Brasil, com 10 registros válidos, todos de medicam“ → „Os registros do fármaco na ANVISA são de medicamentos com princípio ativo isolado; a situa“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa; dado de composição mantido",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-micafungin-1",
+   "drug": "micafungin",
+   "file": "micafungin.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 4 de 4 registros válidos, e não há dados de segurança da bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e não há dados de segurança da bula.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 4 de 4 registros válidos, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-modafinil-1",
+   "drug": "modafinil",
+   "file": "modafinil.md",
+   "action": "correct",
+   "claim": "Há 1 registro válido e 1 cancelado, dos 2 registros totais.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Há 1 registro válido e 1 cancelado, dos 2 registros totais.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-mupirocin-1",
+   "drug": "mupirocin",
+   "file": "mupirocin.md",
+   "action": "correct",
+   "claim": "e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.",
+   "replacement": "e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-nitrendipine-1",
+   "drug": "nitrendipine",
+   "file": "nitrendipine.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3, e não há dados de bula sobre segurança.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e não há dados de bula sobre segurança.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-nitrogen-1",
+   "drug": "nitrogen",
+   "file": "nitrogen.md",
+   "action": "correct",
+   "claim": "O fármaco não é comercializado no Brasil.",
+   "replacement": "A situação do registro nos dados da ANVISA está no resumo rápido e na tabela de registros.",
+   "summary": "„O fármaco não é comercializado no Brasil.“ → „A situação do registro nos dados da ANVISA está no resumo rápido e na tabela de registros.“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação do único registro (cancelado; um novo registro tornaria a frase falsa). Observação: o único registro da tabela é TRENTAL (pentoxifilina) — possível erro de mapeamento no pacote de evidências, a verificar à parte",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-orphenadrine_citrate-1",
+   "drug": "orphenadrine_citrate",
+   "file": "orphenadrine_citrate.md",
+   "action": "correct",
+   "claim": "Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes musculares centrais (simples ou em associações medicamentosas).",
+   "replacement": "Os registros de produtos com orfenadrina são classificados como relaxantes musculares centrais (simples ou em associações medicamentosas); a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes m“ → „Os registros de produtos com orfenadrina são classificados como relaxantes musculares cent“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa; classe terapêutica mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-palivizumabe-1",
+   "drug": "palivizumabe",
+   "file": "palivizumabe.md",
+   "action": "correct",
+   "claim": "Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbVie).",
+   "replacement": "Os registros são da AstraZeneca do Brasil, da Abbott e da AbbVie; a situação de cada um está na tabela acima e os números atualizados, no resumo rápido.",
+   "summary": "„Dos 3 registros, 1 está válido (AstraZeneca do Brasil) e 2 estão cancelados (Abbott e AbbV“ → „Os registros são da AstraZeneca do Brasil, da Abbott e da AbbVie; a situação de cada um es“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa; detentores (na tabela) mantidos",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-perampanel-1",
+   "drug": "perampanel",
+   "file": "perampanel.md",
+   "action": "correct",
+   "claim": "O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.",
+   "replacement": "O fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.“ → „O fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido e na ta“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-phenylalanine-1",
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "action": "correct",
+   "claim": "Os 15 registros estão válidos.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os 15 registros estão válidos.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-phenytoin-1",
+   "drug": "phenytoin",
+   "file": "phenytoin.md",
+   "action": "correct",
+   "claim": "Todos os 12 registros estão válidos (12 de 12 licenças válidas).",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa; \"Principais registros:\" e a tabela seguem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-primidone-1",
+   "drug": "primidone",
+   "file": "primidone.md",
+   "action": "correct",
+   "claim": "No Brasil, a primidona está comercializada, com 2 registros válidos de 3.",
+   "replacement": "No Brasil, a primidona tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem registros na ANVISA (situação e números atualizados no resumo r“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-rifampicin-1",
+   "drug": "rifampicin",
+   "file": "rifampicin.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e existem",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e existem",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem (e \"5 de 5\" já não corresponde ao total)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-salbutamol-1",
+   "drug": "salbutamol",
+   "file": "salbutamol.md",
+   "action": "correct",
+   "claim": "O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81 cancelados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem fixa após a tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-saquinavir-1",
+   "drug": "saquinavir",
+   "file": "saquinavir.md",
+   "action": "correct",
+   "claim": "Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e 13 foram cancelados.",
+   "replacement": "Os registros compilados são de produtos de ingrediente único; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros compilados são de produtos de ingrediente único; a situação de cada um está n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-selenium-1",
+   "drug": "selenium",
+   "file": "selenium.md",
+   "action": "correct",
+   "claim": "O selênio não tem registro no Brasil, e os dados",
+   "replacement": "A situação dos registros do selênio no Brasil está no resumo rápido e na tabela de registros, e os dados",
+   "summary": "„O selênio não tem registro no Brasil, e os dados“ → „A situação dos registros do selênio no Brasil está no resumo rápido e na tabela de registr“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação (e há registros cancelados nos dados)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-selenium-2",
+   "drug": "selenium",
+   "file": "selenium.md",
+   "action": "correct",
+   "claim": ", já que não há registro vigente",
+   "replacement": " (situação dos registros no resumo rápido e na tabela de registros)",
+   "summary": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação no item de próximos passos; ação mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-sodium_citrate-1",
+   "drug": "sodium_citrate",
+   "file": "sodium_citrate.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-terlipressin-1",
+   "drug": "terlipressin",
+   "file": "terlipressin.md",
+   "action": "correct",
+   "claim": "O medicamento é comercializado no Brasil: os 3 registros existentes estão válidos (3 de 3).",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„O medicamento é comercializado no Brasil: os 3 registros existentes estão válidos (3 de 3)“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação/contagem fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-terlipressin-2",
+   "drug": "terlipressin",
+   "file": "terlipressin.md",
+   "action": "correct",
+   "claim": "embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)",
+   "replacement": "embora o medicamento tenha registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„embora o medicamento seja comercializado, com os 3 registros brasileiros válidos (3 de 3)“ → „embora o medicamento tenha registros na ANVISA (situação e números atualizados no resumo r“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-thiocolchicoside-1",
+   "drug": "thiocolchicoside",
+   "file": "thiocolchicoside.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e faltam dados de segurança da bula.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e faltam dados de segurança da bula.",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-tryptophan-1",
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "action": "correct",
+   "claim": "O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há",
+   "replacement": "O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), há",
+   "summary": "„O medicamento é comercializado no Brasil, com 17 registros válidos de 17, há“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem; interações e contraindicações mantidas",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-tyrosine-1",
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "action": "correct",
+   "claim": "Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Brasil.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Os 10 registros abaixo estão válidos (10 de 10); o medicamento está comercializado no Bras“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação/contagem fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-valine-1",
+   "drug": "valine",
+   "file": "valine.md",
+   "action": "correct",
+   "claim": "Todos os 15 registros estão válidos.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Todos os 15 registros estão válidos.“ → removido",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "situação fixa antes da tabela",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-valine-2",
+   "drug": "valine",
+   "file": "valine.md",
+   "action": "correct",
+   "claim": "Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e os dados",
+   "summary": "„Além disso, os 15 registros brasileiros estão válidos (15 de 15), e os dados“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-zinc_sulfate-1",
+   "drug": "zinc_sulfate",
+   "file": "zinc_sulfate.md",
+   "action": "correct",
+   "claim": "Há 3 registros vigentes de produtos com sulfato de zinco isolado.",
+   "replacement": "Os registros são de produtos com sulfato de zinco isolado; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com sulfato de zinco isolado; a situação de cada um está na t“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem/situação fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-zolmitriptan-1",
+   "drug": "zolmitriptan",
+   "file": "zolmitriptan.md",
+   "action": "correct",
+   "claim": "e o medicamento está comercializado no Brasil, com 1 licença válida de 2.",
+   "replacement": "e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de situação/contagem",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-atosiban-2",
+   "drug": "atosiban",
+   "file": "atosiban.md",
+   "action": "correct",
+   "claim": "o produto tem registros válidos no Brasil (4 de 4) e é comercializado",
+   "replacement": "o produto tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„o produto tem registros válidos no Brasil (4 de 4) e é comercializado“ → „o produto tem registros na ANVISA (situação e números atualizados no resumo rápido e na ta“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem \"4 de 4\" fixa; não reescrita pelo programa (frase com ressalva)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-camphor-1",
+   "drug": "camphor",
+   "file": "camphor.md",
+   "action": "correct",
+   "claim": "Dos 16 registros encontrados, 16 têm licença válida e o medicamento está comercializado no país.",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Dos 16 registros encontrados, 16 têm licença válida e o medicamento está comercializado no“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem \"16 de 16\" fixa; o programa não reescreve",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-camphor-2",
+   "drug": "camphor",
+   "file": "camphor.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 registros.",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o medicamento está comercializado no Brasil, com 16 licenças válidas de 16 reg“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa de contagem fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-doxycycline-1",
+   "drug": "doxycycline",
+   "file": "doxycycline.md",
+   "action": "correct",
+   "claim": "Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os dados",
+   "replacement": "Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e os dados",
+   "summary": "„Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa \"4 dos 4\" fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-lithium_carbonate-2",
+   "drug": "lithium_carbonate",
+   "file": "lithium_carbonate.md",
+   "action": "correct",
+   "claim": "Os 10 registros encontram-se válidos (10 de 10 licenças válidas).",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Os 10 registros encontram-se válidos (10 de 10 licenças válidas).“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem \"10 de 10\" fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-tryptophan-2",
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "action": "correct",
+   "claim": "Dos 17 registros encontrados, os 17 estão válidos.",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Dos 17 registros encontrados, os 17 estão válidos.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem \"17 de 17\" fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-velpatasvir-1",
+   "drug": "velpatasvir",
+   "file": "velpatasvir.md",
+   "action": "correct",
+   "claim": "Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.",
+   "replacement": "Além disso, o fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco tem registros na ANVISA (situação e números atualizados no resumo rá“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "premissa \"2 de 2\" fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-citric_acid-1",
+   "drug": "citric_acid",
+   "file": "citric_acid.md",
+   "action": "correct",
+   "claim": "Há 11 registros, todos válidos, de produtos de ingrediente único.",
+   "replacement": "Os registros são de produtos de ingrediente único; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.",
+   "summary": "„Há 11 registros, todos válidos, de produtos de ingrediente único.“ → „Os registros são de produtos de ingrediente único; a situação de cada um está na tabela ab“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"11, todos válidos\" fixo",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-glimepiride-1",
+   "drug": "glimepiride",
+   "file": "glimepiride.md",
+   "action": "correct",
+   "claim": "O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).",
+   "replacement": "O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto (13 válidos de 63) e fixo",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-anastrozole-1",
+   "drug": "anastrozole",
+   "file": "anastrozole.md",
+   "action": "correct",
+   "claim": "Os dados compilados mostram situação de comercialização \"Comercializado\", com 18 registros listados como válidos.",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Os dados compilados mostram situação de comercialização \"Comercializado\", com 18 registros“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagem de válidos fixa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-polymyxin_b-1",
+   "drug": "polymyxin_b",
+   "file": "polymyxin_b.md",
+   "action": "correct",
+   "claim": "Há 20 registros válidos e o medicamento é comercializado no país.",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Há 20 registros válidos e o medicamento é comercializado no país.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto (19 válidos entre os registros compilados; página parcial, o programa não reescreve)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-polymyxin_b-2",
+   "drug": "polymyxin_b",
+   "file": "polymyxin_b.md",
+   "action": "correct",
+   "claim": "O medicamento é comercializado no Brasil, com 20 registros válidos.",
+   "replacement": "O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„O medicamento é comercializado no Brasil, com 20 registros válidos.“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto (19 válidos) e fixo",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-polymyxin_b-3",
+   "drug": "polymyxin_b",
+   "file": "polymyxin_b.md",
+   "action": "correct",
+   "claim": "(20 registros válidos; medicamento comercializado)",
+   "replacement": "(situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na tabela de registros)“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto (19 válidos) e fixo; ação do item mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-lenvatinib-1",
+   "drug": "lenvatinib",
+   "file": "lenvatinib.md",
+   "action": "correct",
+   "claim": "Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros no total).",
+   "replacement": "Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e na tabela abaixo).",
+   "summary": "„Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros “ → „Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e n“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas; o programa não reescreve (singular/plural)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-palbociclibe-1",
+   "drug": "palbociclibe",
+   "file": "palbociclibe.md",
+   "action": "correct",
+   "claim": "Os dados compilados incluem 8 registros no total (7 válidos e 1 cancelado).",
+   "replacement": "A situação de cada registro está na tabela acima (números atualizados no resumo rápido).",
+   "summary": "„Os dados compilados incluem 8 registros no total (7 válidos e 1 cancelado).“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas; o programa não reescreve (singular/plural)",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-agomelatina-1",
+   "drug": "agomelatina",
+   "file": "agomelatina.md",
+   "action": "correct",
+   "claim": "Foram identificados 7 registros, dos quais 5 válidos e 2 cancelados.",
+   "replacement": "A situação de cada registro está na tabela acima (números atualizados no resumo rápido).",
+   "summary": "„Foram identificados 7 registros, dos quais 5 válidos e 2 cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas não reescritas pelo programa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-amilorida-1",
+   "drug": "amilorida",
+   "file": "amilorida.md",
+   "action": "correct",
+   "claim": "Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.",
+   "replacement": "A situação de cada registro está na tabela acima (números atualizados no resumo rápido).",
+   "summary": "„Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas não reescritas pelo programa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-amilorida-2",
+   "drug": "amilorida",
+   "file": "amilorida.md",
+   "action": "correct",
+   "claim": "A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três válidos são de produtos em associação (com hidroclorotiazida).",
+   "replacement": "Entre os registros compilados da amilorida há produtos em associação (com hidroclorotiazida); a situação de cada registro está na tabela abaixo.",
+   "summary": "„A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três vál“ → „Entre os registros compilados da amilorida há produtos em associação (com hidroclorotiazid“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "\"os três válidos\" fixo",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-clozapine-1",
+   "drug": "clozapine",
+   "file": "clozapine.md",
+   "action": "correct",
+   "claim": "Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.",
+   "replacement": "A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).",
+   "summary": "„Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "contagens fixas não reescritas pelo programa",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-teprotumumab-1",
+   "drug": "teprotumumab",
+   "file": "teprotumumab.md",
+   "action": "correct",
+   "claim": "No Brasil, o único registro existente o classifica como \"imunossupressor\".",
+   "replacement": "Nos dados da ANVISA, o medicamento consta na classe \"imunossupressor\".",
+   "summary": "„No Brasil, o único registro existente o classifica como \"imunossupressor\".“ → „Nos dados da ANVISA, o medicamento consta na classe \"imunossupressor\".“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: há 2 registros nos dados",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-benzoic_acid-2",
+   "drug": "benzoic_acid",
+   "file": "benzoic_acid.md",
+   "action": "correct",
+   "claim": "Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma nova indicação",
+   "replacement": "Avaliar a viabilidade regulatória de uma nova indicação (situação do registro PENETRO no resumo rápido e na tabela de registros)",
+   "summary": "„Avaliar o motivo do cancelamento do registro PENETRO e a viabilidade regulatória de uma no“ → „Avaliar a viabilidade regulatória de uma nova indicação (situação do registro PENETRO no r“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: o registro PENETRO está ativo; premissa removida, ação mantida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-inclisiran-1",
+   "drug": "inclisiran",
+   "file": "inclisiran.md",
+   "action": "correct",
+   "claim": "Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial do produto no Brasil.",
+   "replacement": "Esclarecer a situação regulatória e a disponibilidade comercial do produto no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Esclarecer a situação regulatória (cancelamento do registro) e a disponibilidade comercial“ → „Esclarecer a situação regulatória e a disponibilidade comercial do produto no Brasil (situ“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: o único registro está ativo; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-pemigatinib-1",
+   "drug": "pemigatinib",
+   "file": "pemigatinib.md",
+   "action": "correct",
+   "claim": "Verificar a situação regulatória atual do produto no Brasil, dado o cancelamento do registro",
+   "replacement": "Verificar a situação regulatória atual do produto no Brasil (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„Verificar a situação regulatória atual do produto no Brasil, dado o cancelamento do regist“ → „Verificar a situação regulatória atual do produto no Brasil (situação e números atualizado“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: o único registro está ativo; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-potassium_bicarbonate-1",
+   "drug": "potassium_bicarbonate",
+   "file": "potassium_bicarbonate.md",
+   "action": "correct",
+   "claim": "Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comercialização",
+   "replacement": "Esclarecer a situação do registro e a viabilidade regulatória de comercialização (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„Esclarecer o motivo do cancelamento do registro e a viabilidade regulatória de nova comerc“ → „Esclarecer a situação do registro e a viabilidade regulatória de comercialização (situação“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: o único registro está ativo; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-sotatercept-1",
+   "drug": "sotatercept",
+   "file": "sotatercept.md",
+   "action": "correct",
+   "claim": "Esclarecer o motivo e a situação do cancelamento do registro no Brasil.",
+   "replacement": "Esclarecer a situação do registro no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do registro no Brasil (situação e números atualizados no resumo rápi“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: o único registro está ativo; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-vonoprazan-1",
+   "drug": "vonoprazan",
+   "file": "vonoprazan.md",
+   "action": "correct",
+   "claim": "Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.",
+   "replacement": "Esclarecer a situação regulatória atual no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Esclarecer o motivo do cancelamento do registro e a situação regulatória atual no Brasil.“ → „Esclarecer a situação regulatória atual no Brasil (situação e números atualizados no resum“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: os registros nos dados estão ativos; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-zinc_oxide-1",
+   "drug": "zinc_oxide",
+   "file": "zinc_oxide.md",
+   "action": "correct",
+   "claim": "Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no Brasil, o que exigiria novo registro ou reativação.",
+   "replacement": "Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e números atualizados no resumo rápido e na tabela de registros).",
+   "summary": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e núm“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: há registros válidos nos dados; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-phenylalanine-2",
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "action": "correct",
+   "claim": "Definir a via de administração e a viabilidade regulatória, dado que não há produto comercializado no país",
+   "replacement": "Definir a via de administração e a viabilidade regulatória (situação e números atualizados no resumo rápido e na tabela de registros)",
+   "summary": "„Definir a via de administração e a viabilidade regulatória, dado que não há produto comerc“ → „Definir a via de administração e a viabilidade regulatória (situação e números atualizados“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: os registros nos dados estão válidos; premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-ranitidine-1",
+   "drug": "ranitidine",
+   "file": "ranitidine.md",
+   "action": "correct",
+   "claim": "O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superado pelos IBPs.",
+   "replacement": "O fármaco teve questões de impureza (NDMA) e foi superado pelos IBPs (situação dos registros no Brasil no resumo rápido e na tabela de registros).",
+   "summary": "„O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco teve questões de impureza (NDMA) e foi superado pelos IBPs (situação dos registr“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: há registros válidos nos dados; demais fatos mantidos",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "br-lic-20261201s-calcium_dihydrate_chloride-1",
+   "drug": "calcium_dihydrate_chloride",
+   "file": "calcium_dihydrate_chloride.md",
+   "action": "correct",
+   "claim": "Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro",
+   "replacement": "Sem previsões de reposicionamento disponíveis",
+   "summary": "„Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro“ → „Sem previsões de reposicionamento disponíveis“",
+   "note": "Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização.",
+   "finding": "já incorreto: há registros nos dados (página noindex); premissa removida",
+   "sources": [
+    {
+     "title": "ANVISA – Dados abertos de medicamentos",
+     "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

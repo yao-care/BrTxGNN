@@ -79,8 +79,6 @@ Nenhuma publicação testa o ácido aspártico como tratamento da acidose tubula
 
 ## Informações de Comercialização no Brasil
 
-Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.
-
 <!-- licenses:begin -->
 
 | Registro | Produto | Situação |
@@ -97,6 +95,12 @@ Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lic-20261201s-aspartic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-aspartic_acid-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações associadas no grafo de conhecimento** (relações fármaco-doença do TxGNN/PrimeKG, não texto de bula): doença renal, piureter, doença diarreica (incluindo diarreia crônica), bloqueio atrioventricular, paralisia periódica hipercalêmica, paralisia periódica, hipoaldosteronismo, miotonia congênita e gastroparesia.
@@ -110,7 +114,13 @@ Consulte a bula para advertências e contraindicações formais.
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão se baseia apenas no modelo (L5): não há ensaios clínicos, a literatura é indireta, não há ligação mecanística comprovada, e o tratamento padrão da acidose tubular renal (álcalis) é distinto. Além disso, o medicamento está comercializado, com 9 registros válidos de 9.
+A previsão se baseia apenas no modelo (L5): não há ensaios clínicos, a literatura é indireta, não há ligação mecanística comprovada, e o tratamento padrão da acidose tubular renal (álcalis) é distinto. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-aspartic_acid-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento está comercializado, com 9 registros válidos de 9.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-aspartic_acid-2 -->
 
 **Para prosseguir, é necessário:**
 - Obter o mecanismo de ação (consulta à API do DrugBank)
@@ -134,6 +144,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os 9 registros estão válidos (9 de 9); o medicamento está comercializado.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Além disso, o medicamento está comercializado, com 9 registros válidos de 9.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

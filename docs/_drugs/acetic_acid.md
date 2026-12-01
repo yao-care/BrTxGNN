@@ -118,8 +118,14 @@ Consulte a bula para as demais informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão principal (transtorno pós-bacteriano) e as demais previsões de maior pontuação carecem de ensaios clínicos e literatura (nível L5), e não há mecanismo plausível identificado. Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.
+- A previsão principal (transtorno pós-bacteriano) e as demais previsões de maior pontuação carecem de ensaios clínicos e literatura (nível L5), e não há mecanismo plausível identificado. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
 - A única linha com algum respaldo é o uso tópico em tinea corporis (L4, "Pergunta de pesquisa"), baseado em relatos históricos e estudos in vitro, mas sem estudos controlados modernos.
+
+<!-- review:begin br-lic-20261201s-acetic_acid-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-acetic_acid-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter a bula na ANVISA (advertências e contraindicações), pois esta lacuna impede a triagem de segurança.
@@ -144,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: acetic acid prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1c28375-9b03-4590-9d39-ab28403da93d) |
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

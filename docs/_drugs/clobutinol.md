@@ -100,7 +100,11 @@ Atualmente não há literatura relacionada.
 
 <!-- review:end br-lic-20261124c-clobutinol-1 -->
 
-Os dados locais indicam 2 registros válidos e 16 cancelados.
+<!-- review:begin br-lic-20261201s-clobutinol-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os dados locais indicam 2 registros válidos e 16 cancelados.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-clobutinol-1 -->
 
 ## Considerações de Segurança
 
@@ -132,6 +136,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1474889 (clobutinol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1474889) |
 | 2026-11-24 | Removido: “Esta lista pode estar incompleta, pois os registros são parciais, e nenhum registro detalhado está disponível para listagem neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os dados locais indicam 2 registros válidos e 16 cancelados.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

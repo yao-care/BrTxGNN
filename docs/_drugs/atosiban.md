@@ -94,7 +94,11 @@ A única indicação com alguma literatura é "doença vascular". Os estudos rec
 
 <!-- licenses:end -->
 
-Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.
+<!-- review:begin br-lic-20261201s-atosiban-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-atosiban-1 -->
 
 ---
 
@@ -113,7 +117,13 @@ Para advertências e contraindicações, consulte a bula.
 
 **Justificativa:**
 - Não há ensaios clínicos nem literatura para glaucoma hereditário primário. A previsão tem nível L5 e não há vínculo mecanístico demonstrado.
-- Além disso, o produto tem registros válidos no Brasil (4 de 4) e é comercializado.
+- Além disso, o produto tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-atosiban-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “o produto tem registros válidos no Brasil (4 de 4) e é comercializado” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-atosiban-2 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula na ANVISA (advertências e contraindicações), etapa que bloqueia a triagem de segurança.
@@ -126,11 +136,13 @@ Para advertências e contraindicações, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301) |
+| 2026-12-01 | „Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „o produto tem registros válidos no Brasil (4 de 4) e é comercializado“ → „o produto tem registros na ANVISA (situação e números atualizados no resumo rápido e na ta“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

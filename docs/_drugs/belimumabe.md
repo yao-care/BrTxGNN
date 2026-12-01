@@ -39,9 +39,15 @@ Nível de evidência: **L5** | Indicações previstas: **6**
 
 ## Resumo em Uma Frase
 
-Belimumabe é um anticorpo monoclonal que inibe o estimulador de linfócitos B (BLyS/BAFF), comercializado no Brasil com o nome Benlysta.
+Belimumabe é um anticorpo monoclonal que inibe o estimulador de linfócitos B (BLyS/BAFF); nos dados da ANVISA, consta com o nome Benlysta.
 O modelo TxGNN prevê que pode ser eficaz para **Distúrbio primário de liberação plaquetária (primary release disorder of platelets)**,
 mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão computacional.
+
+<!-- review:begin br-lic-20261201s-belimumabe-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “, comercializado no Brasil com o nome Benlysta” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-belimumabe-1 -->
 
 ## Visão Geral Rápida
 
@@ -100,6 +106,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Os detalhes individuais do registro (número, nome comercial, forma farmacêutica e indicação aprovada) **não foram populados** no Evidence Pa” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
+| 2026-12-01 | „, comercializado no Brasil com o nome Benlysta“ → „; nos dados da ANVISA, consta com o nome Benlysta“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

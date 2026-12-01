@@ -38,8 +38,14 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Cetrorelix (comercializado como CETROTIDE) é um antagonista do receptor de GnRH, registrado na ANVISA na categoria "hormônios da hipófise" e usado para inibir picos prematuros de LH em mulheres submetidas à estimulação ovariana controlada em tratamentos de fertilidade.
+Cetrorelix (marca CETROTIDE nos dados da ANVISA) é um antagonista do receptor de GnRH, registrado na ANVISA na categoria "hormônios da hipófise" e usado para inibir picos prematuros de LH em mulheres submetidas à estimulação ovariana controlada em tratamentos de fertilidade.
 O modelo TxGNN prevê que pode ser eficaz para **Hipertricose (hypertrichosis)**, mas há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se apenas de uma previsão computacional.
+
+<!-- review:begin br-lic-20261201s-cetrorelix-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “(comercializado como CETROTIDE)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-cetrorelix-1 -->
 
 ---
 
@@ -132,6 +138,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “O registro único no Brasil está cancelado, o que limita a viabilidade prática” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cetrotide (cetrorelix acetate) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca7768e-28a7-4027-b1d8-e66247665f79) |
+| 2026-12-01 | „(comercializado como CETROTIDE)“ → „(marca CETROTIDE nos dados da ANVISA)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

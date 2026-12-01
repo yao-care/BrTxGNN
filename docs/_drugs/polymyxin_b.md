@@ -113,7 +113,13 @@ Para a indicação **infecção do trato respiratório** (4ª previsão, 98,89%)
 
 ## Informações de Comercialização no Brasil
 
-Há 20 registros válidos e o medicamento é comercializado no país. Principais registros:
+A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). Principais registros:
+
+<!-- review:begin br-lic-20261201s-polymyxin_b-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Há 20 registros válidos e o medicamento é comercializado no país.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-polymyxin_b-1 -->
 
 <!-- licenses:begin -->
 
@@ -160,10 +166,22 @@ Para advertências e contraindicações formais, consulte a bula.
 **Decisão: Hold** (para a indicação principal, bronquite)
 
 **Justificativa:**
-- A pontuação alta do TxGNN (0,9987) não é acompanhada de ensaios clínicos nem de evidência de eficácia; a literatura sobre bronquite é antiga e inclui sinais de segurança relevantes (broncoconstrição), e não benefício demonstrado. O medicamento é comercializado no Brasil, com 20 registros válidos.
+- A pontuação alta do TxGNN (0,9987) não é acompanhada de ensaios clínicos nem de evidência de eficácia; a literatura sobre bronquite é antiga e inclui sinais de segurança relevantes (broncoconstrição), e não benefício demonstrado. O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-polymyxin_b-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O medicamento é comercializado no Brasil, com 20 registros válidos.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-polymyxin_b-2 -->
+
+<!-- review:begin br-lic-20261201s-polymyxin_b-3 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “(20 registros válidos; medicamento comercializado)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-polymyxin_b-3 -->
 
 **Para prosseguir, é necessário:**
-- Confirmar a disponibilidade local e o status regulatório (20 registros válidos; medicamento comercializado).
+- Confirmar a disponibilidade local e o status regulatório (situação e números atualizados no resumo rápido e na tabela de registros).
 - Obter as advertências e contraindicações da bula na ANVISA, hoje ausentes (lacuna bloqueante para a triagem de segurança).
 - Obter dados do mecanismo de ação via DrugBank.
 - Para a via respiratória: aguardar resultados dos ensaios de nebulização (NCT07086391, NCT06076603) e definir estratégia de mitigação do risco de broncoespasmo e nefro/neurotoxicidade.
@@ -174,11 +192,14 @@ Para advertências e contraindicações formais, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Polymyxin B (polymyxin b sulfate) prescribing information, Xellia Pharmaceuticals USA LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b56f18c0-ef5e-4ed9-a5af-f79f3cd189b6) |
+| 2026-12-01 | „Há 20 registros válidos e o medicamento é comercializado no país.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „O medicamento é comercializado no Brasil, com 20 registros válidos.“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na tabela de registros)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

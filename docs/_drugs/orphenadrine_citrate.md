@@ -73,7 +73,13 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes musculares centrais (simples ou em associações medicamentosas). Principais registros:
+Os registros de produtos com orfenadrina são classificados como relaxantes musculares centrais (simples ou em associações medicamentosas); a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido. Principais registros:
+
+<!-- review:begin br-lic-20261201s-orphenadrine_citrate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes musculares centrais (simples ou em associações medicamentosas).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-orphenadrine_citrate-1 -->
 
 <!-- licenses:begin -->
 
@@ -120,11 +126,12 @@ Consulte a bula para informações de segurança.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: orphenadrine citrate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aec8ad3a-f717-4e74-b7b9-19debdaad79a) |
+| 2026-12-01 | „Há 17 registros válidos de produtos com orfenadrina, todos classificados como relaxantes m“ → „Os registros de produtos com orfenadrina são classificados como relaxantes musculares cent“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

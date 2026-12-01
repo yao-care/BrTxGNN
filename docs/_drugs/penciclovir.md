@@ -74,11 +74,11 @@ A pontuação alta (0,9906) é apenas uma previsão computacional. Não há ensa
 
 <!-- licenses:end -->
 
-Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com registros válidos e cancelados (números atualizados no resumo rápido).
+Segundo os dados compilados para este relatório, o penciclovir tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela acima).
 
 <!-- review:begin br-lic-20261106-penciclovir-1 -->
 
-> **Correção de verificação (2026-11-24)**: Texto original: “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com 4 registros no total: 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.” Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+> **Correção de verificação (2026-12-01)**: Texto original: “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com 4 registros no total: 1 válido e 3 cancelados. Os detalhes individuais dos registros (número, nome comercial e forma farmacêutica) não estão disponíveis nos dados compilados.” Corrigido conforme os dados abertos de medicamentos da ANVISA: o número ou a situação dos registros informado não correspondia aos dados; o texto não traz mais números fixos, e os números atualizados estão no resumo rápido e na tabela de registros desta página. Atualizado em 2026-12-01: números e situação fixos dos registros removidos; a situação atual está no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
 
 <!-- review:end br-lic-20261106-penciclovir-1 -->
 
@@ -107,7 +107,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-11-24 | “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” → “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” → “Segundo os dados compilados para este relatório, o penciclovir consta como **comercializado** no Brasil, com…” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Denavir (penciclovir) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61229829-55a0-4d6f-a423-4b48a2b4d8e5) |
 
 <!-- review:end log -->

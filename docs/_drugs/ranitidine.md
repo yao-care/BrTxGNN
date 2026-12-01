@@ -151,7 +151,13 @@ Para advertências e contraindicações da bula, consulte a bula do medicamento.
 **Decisão: Hold**
 
 **Justificativa:**
-- A indicação prevista é a própria indicação original, sem valor adicional de reposicionamento. As evidências são antigas, em sua maioria revisões, e nenhum ensaio testa a ranitidina diretamente. O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superado pelos IBPs.
+- A indicação prevista é a própria indicação original, sem valor adicional de reposicionamento. As evidências são antigas, em sua maioria revisões, e nenhum ensaio testa a ranitidina diretamente. O fármaco teve questões de impureza (NDMA) e foi superado pelos IBPs (situação dos registros no Brasil no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-ranitidine-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superado pelos IBPs.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-ranitidine-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula da ANVISA (advertências e contraindicações), lacuna considerada bloqueante para a triagem de segurança.
@@ -171,6 +177,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Vale notar que a ranitidina está comercializada no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Há 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
+| 2026-12-01 | „O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco teve questões de impureza (NDMA) e foi superado pelos IBPs (situação dos registr“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

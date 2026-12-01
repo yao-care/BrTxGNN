@@ -71,7 +71,13 @@ Por isso, a plausibilidade mecanística é frágil e hipotética. Ela exigiria i
 
 <!-- licenses:end -->
 
-Os dados compilados indicam situação de comercialização "Comercializado", com 1 registro válido. Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicação; o registro está na tabela acima.
+<!-- review:begin br-lic-20261201s-elafibranor-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os dados compilados indicam situação de comercialização "Comercializado", com 1 registro válido.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-elafibranor-1 -->
+
+Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicação; o registro está na tabela acima.
 
 <!-- review:begin br-lic-20261124c-elafibranor-1 -->
 
@@ -107,6 +113,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “Não há detalhes de nome comercial, forma farmacêutica ou texto de indicação nos dados locais disponíveis.” → “Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicação; o registro está na tabela acima.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os dados compilados indicam situação de comercialização "Comercializado", com 1 registro v“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

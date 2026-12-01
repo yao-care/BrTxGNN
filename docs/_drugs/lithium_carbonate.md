@@ -82,13 +82,19 @@ Atualmente não há literatura relacionada para a pseudoacondroplasia.
 
 ## Informações de Comercialização no Brasil
 
-Os 10 registros encontram-se válidos (10 de 10 licenças válidas). A forma farmacêutica não consta nos dados compilados.
+A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). A forma farmacêutica não consta nos dados compilados.
 
 <!-- review:begin br-lic-20261106-lithium_carbonate-1 -->
 
 > **Correção de verificação (2026-11-06)**: Texto original: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*” Removido: a afirmação de que os registros estariam cancelados, vencidos ou inválidos não correspondia aos dados de registro (dados abertos de medicamentos da ANVISA, em 2026-11-06). Os números atualizados de registros estão no resumo rápido e nas informações de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
 
 <!-- review:end br-lic-20261106-lithium_carbonate-1 -->
+
+<!-- review:begin br-lic-20261201s-lithium_carbonate-2 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Os 10 registros encontram-se válidos (10 de 10 licenças válidas).” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-lithium_carbonate-2 -->
 
 <!-- licenses:begin -->
 
@@ -126,7 +132,13 @@ As advertências e contraindicações da bula não estavam disponíveis; consult
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos nem literatura para a pseudoacondroplasia, e o vínculo mecanístico é especulativo. Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e a triagem de segurança não pôde ser concluída.
+- Não há ensaios clínicos nem literatura para a pseudoacondroplasia, e o vínculo mecanístico é especulativo. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros), e a triagem de segurança não pôde ser concluída.
+
+<!-- review:begin br-lic-20261201s-lithium_carbonate-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e a triagem de segurança não pôde ser concluída.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-lithium_carbonate-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter e analisar a bula da ANVISA (advertências e contraindicações).
@@ -149,9 +161,11 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-11-06 | Removido: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-11-06 | Removido: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544) |
+| 2026-12-01 | „Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Os 10 registros encontram-se válidos (10 de 10 licenças válidas).“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

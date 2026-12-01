@@ -105,7 +105,13 @@ Para advertências e contraindicações, consulte a bula.
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há evidência de que o velpatasvir tenha atividade contra o HBV, que não possui alvo NS5A. Os ensaios e as publicações associados tratam do HCV ou da coinfecção HCV/HBV, e a pontuação alta do TxGNN vem do modelo (aprendizado profundo) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.
+- Não há evidência de que o velpatasvir tenha atividade contra o HBV, que não possui alvo NS5A. Os ensaios e as publicações associados tratam do HCV ou da coinfecção HCV/HBV, e a pontuação alta do TxGNN vem do modelo (aprendizado profundo) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. Além disso, o fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-velpatasvir-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-velpatasvir-1 -->
 
 **Para prosseguir, é necessário:**
 - Estudos pré-clínicos in vitro de atividade anti-HBV do velpatasvir
@@ -130,6 +136,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL3545062 (velpatasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545062) |
+| 2026-12-01 | „Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco tem registros na ANVISA (situação e números atualizados no resumo rá“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

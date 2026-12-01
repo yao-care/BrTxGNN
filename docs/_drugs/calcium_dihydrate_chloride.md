@@ -38,7 +38,13 @@ Nível de evidência: **L5** | Indicações previstas: **0**
 
 ## Resumo em Uma Frase
 
-CALCIUM DIHYDRATE CHLORIDE (provavelmente cloreto de cálcio di-hidratado, CaCl₂·2H₂O) é uma substância química/farmacêutica com aplicações conhecidas como eletrólito e agente de reposição de cálcio, porém o Evidence Pack não contém indicação original nem indicação prevista pelo TxGNN. Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro, esta avaliação não pode prosseguir com a análise padrão. Nenhuma evidência clínica ou de literatura foi recuperada para uma nova indicação específica.
+CALCIUM DIHYDRATE CHLORIDE (provavelmente cloreto de cálcio di-hidratado, CaCl₂·2H₂O) é uma substância química/farmacêutica com aplicações conhecidas como eletrólito e agente de reposição de cálcio, porém o Evidence Pack não contém indicação original nem indicação prevista pelo TxGNN. Sem previsões de reposicionamento disponíveis, esta avaliação não pode prosseguir com a análise padrão. Nenhuma evidência clínica ou de literatura foi recuperada para uma nova indicação específica.
+
+<!-- review:begin br-lic-20261201s-calcium_dihydrate_chloride-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-calcium_dihydrate_chloride-1 -->
 
 ---
 
@@ -113,6 +119,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Nenhum registro encontrado na base ANVISA para "CALCIUM DIHYDRATE CHLORIDE"” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(TFDA/ANVISA)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | „Sem previsões de reposicionamento disponíveis e sem registro no mercado brasileiro“ → „Sem previsões de reposicionamento disponíveis“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

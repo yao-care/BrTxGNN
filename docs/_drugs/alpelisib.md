@@ -38,8 +38,14 @@ Nível de evidência: **L5** | Indicações previstas: **1**
 
 ## Resumo em Uma Frase
 
-Alpelisibe (comercializado como PIQRAY) foi originalmente registrado na ANVISA como agente antineoplásico.
+Alpelisibe (marca PIQRAY nos dados da ANVISA) foi originalmente registrado na ANVISA como agente antineoplásico.
 O modelo TxGNN prevê que pode ser eficaz para **Hipertensão Pulmonar (Pulmonary Hypertension)**, mas atualmente há **0 ensaios clínicos** e apenas **1 publicação**, que é um relato de caso de evento adverso pulmonar (e não de benefício), associada a esta previsão.
+
+<!-- review:begin br-lic-20261201s-alpelisib-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “(comercializado como PIQRAY)” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-alpelisib-1 -->
 
 ## Visão Geral Rápida
 
@@ -124,6 +130,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-01 | „(comercializado como PIQRAY)“ → „(marca PIQRAY nos dados da ANVISA)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

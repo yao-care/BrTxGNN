@@ -117,13 +117,32 @@ Para advertências e contraindicações, consulte a bula.
 **Decisão: Hold**
 
 **Justificativa:**
-- Todas as dez previsões têm apenas nível L4 ou L5, sem nenhum ensaio clínico. A previsão de maior pontuação (síndrome da cauda equina) não tem vínculo mecanístico, e a pontuação alta vem do modelo TxGNN (deep learning) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.
+- Todas as dez previsões têm apenas nível L4 ou L5, sem nenhum ensaio clínico. A previsão de maior pontuação (síndrome da cauda equina) não tem vínculo mecanístico, e a pontuação alta vem do modelo TxGNN (deep learning) e pode refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica. Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
+
+<!-- review:begin br-lic-20261201s-glycerin-1 -->
+
+> **Correção de verificação (2026-12-01)**: Texto original: “Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.” Removidos números ou situação fixos dos registros (revisão de 2026-12-01): mudam com os dados semanais da ANVISA; os números e a situação atualizados estão no resumo rápido e na tabela de registros da seção de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20261201s-glycerin-1 -->
 
 **Para prosseguir, é necessário:**
 - Obter as advertências e contraindicações da bula na ANVISA (lacuna que bloqueia a triagem de segurança).
 - Obter os dados de mecanismo de ação no DrugBank.
 - Se houver interesse, priorizar a investigação do glaucoma (efeito osmótico na pressão intraocular), com revisão específica da literatura sobre glicerina oral em glaucoma, e da síndrome do intestino irritável com predomínio de constipação.
 - Avaliar a compatibilidade de vias de administração para qualquer nova indicação.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
