@@ -645,3 +645,7 @@ gate（`src/brtxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：565 個藥中 523 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 43 個）。頁面沒有改。
+
+## 待查清單原適應症交叉驗證 3 項收尾（2026-12-01）
+
+用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目：fosaprepitant、loxoprofen、parecoxib 的「Indicação Original」格是本藥全部 ANVISA 登記的治療類別（CLASSE_TERAPEUTICA）原文（ANTIEMETICOS E ANTINAUSEANTES、ANTINFLAMATORIOS），查證正確、頁面不改，3 項標 resolved（附理由）。

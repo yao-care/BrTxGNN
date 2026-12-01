@@ -5,34 +5,40 @@
    "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
    "drug": "fosaprepitant",
    "file": "fosaprepitant.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Antieméticos e antinauseantes",
    "foreign_phrases": [
     "antieméticos"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：格內是本藥全部 ANVISA 登記的治療類別（CLASSE_TERAPEUTICA）原文「ANTIEMETICOS E ANTINAUSEANTES」；本站原適應症格照 ANVISA 原文，不改"
   },
   {
    "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
    "drug": "loxoprofen",
    "file": "loxoprofen.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Anti-inflamatórios",
    "foreign_phrases": [
     "anti-inflamatórios"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：格內是本藥全部 ANVISA 登記的治療類別（CLASSE_TERAPEUTICA）原文「ANTINFLAMATORIOS」；本站原適應症格照 ANVISA 原文，不改"
   },
   {
    "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
    "drug": "parecoxib",
    "file": "parecoxib.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Antiinflamatórios",
    "foreign_phrases": [
     "antiinflamatórios"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：格內是本藥全部 ANVISA 登記的治療類別（CLASSE_TERAPEUTICA）原文「ANTINFLAMATORIOS」；本站原適應症格照 ANVISA 原文，不改"
   },
   {
    "file": "aceclofenaco.md",
