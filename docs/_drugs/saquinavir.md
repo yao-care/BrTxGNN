@@ -146,7 +146,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL114 (saquinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL114) |
+| 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL114 (saquinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL114) |
 | 2026-12-01 | „Foram compilados 14 registros de produtos de ingrediente único, dos quais 1 está válido e “ → „Os registros compilados são de produtos de ingrediente único; a situação de cada um está n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->

@@ -6,3 +6,7 @@
 - 24 頁：threonine、calcium_chloride、leucine、glutamic_acid、cysteine、zinc_chloride、isoleucine、valine、acetic_acid、sodium_acetate、aspartic_acid、potassium_acetate、alanine、benzoic_acid、serine、tryptophan、aminobenzoic_acid、phenylalanine、histidine、tyrosine、citric_acid、magnesium_carbonate、mepyramine、carbinoxamina_maleate。紀錄 `br-lic-20261201y-<藥>-N`：格子 24 筆、description 22 筆（field: description）、正文以配方適應症為前提的推論句加註 7 筆（模型預測與等級不動）。改成本藥自己品項原文的：sodium_acetate。
 - 照留：固定複方（本藥只以該複方上市）、本藥自己品項的類別／ATC 原文、拼法不同的本藥品項。`scripts/apply_drug_reviews.py` 加 correct＋field: "description"（照 CHTxGNN）。
 - 量測與判讀：母目錄分身以兩支偵測（A：原適應症文字只對得到多成分／診斷用／非本藥品項；B：本藥單方品項找不到支持）全量掃 28 站，A 命中的頁逐頁判讀；更正後同一支偵測重掃，本站剩下的命中都屬照留類。
+
+## 作用機轉紀錄補做（2026-12-01）
+
+- 2026-12-01 補做（用戶要求不留待決事項）：`scripts/apply_drug_reviews.py` 的 mechanism 分支補上「頁面停在前版節錄時換成新版」（以前同 id 重發的 mechanism 紀錄套不上，要手改頁面）；ChEMBL 來源紀錄的查核紀錄表摘要原本照樣板寫成美國仿單節錄，49 筆改成 ChEMBL 資料庫寫法（只改顯示摘要），`scripts/build_mechanism_reviews.py` 之後的 ChEMBL 紀錄用 SUMMARY_CHEMBL。
