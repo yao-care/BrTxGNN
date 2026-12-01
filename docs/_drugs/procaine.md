@@ -55,7 +55,7 @@ O modelo TxGNN prevê, como principal candidata, a **metemoglobinemia (methemogl
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação da procaína nos dados compilados para este relatório. Segundo informações conhecidas, ela é um anestésico local que bloqueia canais de sódio. Os dados farmacológicos associam o composto aos receptores de rianodina RyR1 e RyR2, mas sem dados de bioatividade que confirmem um alvo principal.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Procaine é (tradução não oficial): “Bloqueador da subunidade alfa do canal de sódio”. Texto original em inglês: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, ela é um anestésico local que bloqueia canais de sódio. Os dados farmacológicos associam o composto aos receptores de rianodina RyR1 e RyR2, mas sem dados de bioatividade que confirmem um alvo principal.
 
 **A previsão não parece ser razoável do ponto de vista terapêutico.** A literatura indica que a procaína e outros anestésicos locais (como a lidocaína) podem provocar metemoglobinemia, provavelmente porque metabólitos de aminas aromáticas oxidam a hemoglobina. A pontuação alta do TxGNN (modelo de deep learning) provavelmente reflete semelhanças que o modelo aprendeu entre doenças relacionadas, e não evidência biológica nem benefício terapêutico. Trata-se de um **sinal de segurança (evento adverso)**, não de uma oportunidade de reposicionamento.
 
@@ -181,13 +181,14 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “e os registros no Brasil estão todos cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “dos 4 registros encontrados, 4 têm licença válida” → “há registros com licença válida e registros cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

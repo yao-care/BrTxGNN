@@ -870,7 +870,7 @@
     "i": "Metemoglobinemia",
     "lt": 40,
     "lv": 7,
-    "r": 3,
+    "r": 4,
     "rs": "“dos 4 registros encontrados, 4 têm licença válida” → “há registros com licença válida e registros cancelados…",
     "x": 0
    },
@@ -986,7 +986,7 @@
   "with_current": 434,
   "none_current": 3,
   "without_data": 8,
-  "with_reviews": 427,
+  "with_reviews": 431,
   "rows": [
    {
     "t": "Metamizole",
@@ -995,7 +995,7 @@
     "i": "rheumatoid arthritis",
     "lt": 497,
     "lv": 172,
-    "r": 3,
+    "r": 4,
     "rs": "Removido: “Abaixo, os 5 principais:”",
     "x": 0
    },
@@ -1369,7 +1369,7 @@
     "i": "Conjuntivite da rosácea",
     "lt": 63,
     "lv": 36,
-    "r": 3,
+    "r": 4,
     "rs": "Removido: “dado que não há registro válido”",
     "x": 0
    },
@@ -1512,7 +1512,7 @@
     "i": "Doença da cavidade nasal",
     "lt": 127,
     "lv": 30,
-    "r": 2,
+    "r": 3,
     "rs": "Removido: “e o medicamento é comercializado no Brasil, com 20 registros válidos”",
     "x": 0
    },
@@ -2568,7 +2568,7 @@
     "i": "Artrite Reumatoide",
     "lt": 12,
     "lv": 11,
-    "r": 3,
+    "r": 4,
     "rs": "Removido: “Reavaliação da situação regulatória, considerando que os 12 registros estão válidos”",
     "x": 0
    },
@@ -3162,7 +3162,7 @@
     "i": "nasal cavity disease",
     "lt": 7,
     "lv": 6,
-    "r": 4,
+    "r": 5,
     "rs": "Removido: “a tabela lista apenas os 5 principais.”",
     "x": 0
    },
@@ -3569,7 +3569,7 @@
     "i": "Síndrome nefrogênica de antidiurese inapropriada",
     "lt": 5,
     "lv": 4,
-    "r": 2,
+    "r": 3,
     "rs": "„Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido",
     "x": 0
    },
@@ -3822,8 +3822,8 @@
     "i": "gastroduodenite",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
    },
    {
@@ -3855,7 +3855,7 @@
     "i": "Uretrite por Ureaplasma",
     "lt": 7,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "Removido: “dado que não há registro vigente no Brasil”",
     "x": 0
    },
@@ -4020,8 +4020,8 @@
     "i": "gota",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
    },
    {
@@ -4031,8 +4031,8 @@
     "i": "ureter tuberculosis",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
    },
    {
@@ -4075,8 +4075,8 @@
     "i": "Uretrite por Ureaplasma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
    },
    {
@@ -4570,7 +4570,7 @@
     "i": "Uretrite por Ureaplasma",
     "lt": 2,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removido: “O único registro no Brasil está cancelado”",
     "x": 0
    },
@@ -4724,7 +4724,7 @@
     "i": "Linfedema sindrômico",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removido: “já que não há registro válido no Brasil”",
     "x": 0
    },
@@ -5692,7 +5692,7 @@
     "i": "megaloblastic anemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removido: “O único registro no Brasil está cancelado, e h”",
     "x": 0
    },
@@ -5769,7 +5769,7 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 1,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "„Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a…",
     "x": 0
    },
@@ -5791,7 +5791,7 @@
     "i": "migraine disorder",
     "lt": 2,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "“O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido…”…",
     "x": 0
    }

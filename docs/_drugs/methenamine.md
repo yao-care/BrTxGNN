@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** que apoiem dire
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados. Segundo informações conhecidas, a metenamina é um pró-fármaco antisséptico urinário: em urina ácida (pH < 6), é hidrolisada em formaldeído, que exerce atividade bactericida inespecífica. Seu uso estabelecido é a profilaxia de infecções do trato urinário.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Methenamine é (tradução não oficial): “Inibidor do DNA”. Texto original em inglês: "DNA inhibitor" ([ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a metenamina é um pró-fármaco antisséptico urinário: em urina ácida (pH < 6), é hidrolisada em formaldeído, que exerce atividade bactericida inespecífica. Seu uso estabelecido é a profilaxia de infecções do trato urinário.
 
 A uretrite é uma infecção da uretra, de modo que há exposição urinária plausível ao fármaco. Isso explica, em parte, a pontuação elevada do modelo.
 
@@ -138,12 +138,13 @@ Não há advertências ou contraindicações da bula nos dados compilados; consu
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “e os registros brasileiros estão todos cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104) |
 
 <!-- review:end log -->
 

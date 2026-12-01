@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, o gemifloxacino pertence à classe das fluoroquinolonas, que inibem a DNA girase e a topoisomerase IV bacterianas, e sua utilidade como antibacteriano é reconhecida.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Gemifloxacin é (tradução não oficial): “Inibidor da DNA girase; inibidor da topoisomerase IV”. Texto original em inglês: "DNA gyrase inhibitor; Topoisomerase IV inhibitor" ([ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, o gemifloxacino pertence à classe das fluoroquinolonas, que inibem a DNA girase e a topoisomerase IV bacterianas, e sua utilidade como antibacteriano é reconhecida.
 
 Na prática, **a previsão principal não parece razoável do ponto de vista biológico**. A hiperviscosidade policlonal decorre do aumento de imunoglobulinas ou proteínas séricas, algo que um antibacteriano não deveria corrigir. A pontuação elevada (0,9989) vem do modelo TxGNN (deep learning) e pode refletir semelhanças que o modelo aprendeu entre doenças relacionadas, não evidência biológica, sem ensaios ou literatura que a sustentem. Outras previsões do topo da lista (hiperamilasemia, analbuminemia congênita, gamopatia monoclonal, entre outras) também carecem de base mecanística.
 
@@ -105,11 +105,12 @@ Consulte a bula para as advertências e contraindicações oficiais.
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-01 | „Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a viabilidade prática depende da situação do registro no Brasil (atualizada no“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621) |
 
 <!-- review:end log -->
 

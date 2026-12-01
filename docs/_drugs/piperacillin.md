@@ -59,7 +59,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Artrite Reumatoide (rheumatoid 
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, a piperacilina é uma penicilina de espectro ampliado que inibe a síntese da parede celular bacteriana, e é comercializada em associação com o inibidor de beta-lactamase tazobactam.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Piperacillin é (tradução não oficial): “Inibidor da proteína de ligação à penicilina bacteriana”. Texto original em inglês: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a piperacilina é uma penicilina de espectro ampliado que inibe a síntese da parede celular bacteriana, e é comercializada em associação com o inibidor de beta-lactamase tazobactam.
 
 **Não há vínculo mecanístico crível** entre esse mecanismo e a artrite reumatoide. A piperacilina não tem atividade imunomoduladora ou anti-inflamatória conhecida relevante para a doença. A pontuação alta do TxGNN (0,9994) é apenas uma previsão do modelo TxGNN (aprendizado profundo).
 
@@ -164,13 +164,14 @@ Para advertências e contraindicações, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Todos os 12 registros estão **válidos** (12 de 12); o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Reavaliação da situação regulatória, considerando que os 12 registros estão válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

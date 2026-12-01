@@ -57,7 +57,7 @@ O modelo TxGNN prevê que pode ser eficaz para **linfedema sindrômico (syndromi
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados. Segundo a literatura consultada, a dietilcarbamazina é principalmente um microfilaricida, que atua sobre o sistema neuromuscular dos parasitas e favorece a citotoxicidade mediada por fatores imunes. É um tratamento de referência para a filariose linfática.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Diethylcarbamazine é (tradução não oficial): “Modulador positivo do receptor GABA-A de nematódeos”. Texto original em inglês: "Nematode GABA-A receptor positive modulator" ([ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937), CC BY-SA 3.0; acessado em 2026-12-01). Segundo a literatura consultada, a dietilcarbamazina é principalmente um microfilaricida, que atua sobre o sistema neuromuscular dos parasitas e favorece a citotoxicidade mediada por fatores imunes. É um tratamento de referência para a filariose linfática.
 
 A ligação com o linfedema é **indireta**. A filariose pode causar obstrução linfática e linfedema secundário, além de complicações como eosinofilia pulmonar tropical e quiluria com proteinúria. O linfedema sindrômico, porém, é uma condição genética e não infecciosa. Um fármaco que elimina parasitas não deveria corrigir a patologia de base.
 
@@ -119,12 +119,13 @@ Consulte a bula para informações de segurança. Não foram encontradas intera�
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937) |
 
 <!-- review:end log -->
 

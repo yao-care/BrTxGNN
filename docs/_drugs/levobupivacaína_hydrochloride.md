@@ -55,7 +55,7 @@ A levobupivacaína é um anestésico local de longa duração. O modelo TxGNN pr
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação registrados para este fármaco. De modo geral, a levobupivacaína é um anestésico local do tipo amida que bloqueia canais de sódio dependentes de voltagem, interrompendo a condução do impulso nervoso.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Levobupivacaína Hydrochloride é (tradução não oficial): “Bloqueador da subunidade alfa da proteína do canal de sódio tipo IV”. Texto original em inglês: "Sodium channel protein type IV alpha subunit blocker" ([ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749), CC BY-SA 3.0; acessado em 2026-12-01). De modo geral, a levobupivacaína é um anestésico local do tipo amida que bloqueia canais de sódio dependentes de voltagem, interrompendo a condução do impulso nervoso.
 
 Uma ligação plausível, porém não comprovada, seria a redução da nocicepção visceral ou da inflamação neurogênica na mucosa gastroduodenal. Essa hipótese não foi confirmada por nenhum estudo.
 
@@ -89,6 +89,19 @@ Consulte a bula para informações de segurança.
 - Complementar os dados de mecanismo de ação (por exemplo, via DrugBank).
 - Realizar busca sistemática de estudos pré-clínicos e clínicos sobre anestésicos locais em doenças gastroduodenais.
 - Avaliar a compatibilidade de vias de administração e formulações com o tecido gastroduodenal.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

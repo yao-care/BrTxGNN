@@ -55,7 +55,7 @@ O modelo TxGNN prevê que pode ser eficaz para **síndrome nefrogênica de antid
 
 ## Por que Esta Previsão é Razoável?
 
-Indacaterol é um agonista beta-2 adrenérgico de ação ultralonga, que age relaxando a musculatura lisa brônquica por meio da via do AMP cíclico. Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório; a descrição acima baseia-se no conhecimento farmacológico geral da classe.
+Indacaterol é um agonista beta-2 adrenérgico de ação ultralonga, que age relaxando a musculatura lisa brônquica por meio da via do AMP cíclico. Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Indacaterol é (tradução não oficial): “Agonista do receptor adrenérgico beta-2”. Texto original em inglês: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; acessado em 2026-12-01).
 
 A síndrome nefrogênica de antidiurese inapropriada é causada por variantes de ganho de função do receptor V2 da vasopressina (AVPR2). Não há, nos dados compilados, nenhum vínculo mecanístico plausível entre o agonismo beta-2 adrenérgico e essa via. A pontuação elevada do TxGNN reflete apenas uma previsão do modelo, sem respaldo clínico ou da literatura, e deve ser interpretada com muita cautela.
 
@@ -117,12 +117,13 @@ A previsão para síndrome nefrogênica de antidiurese inapropriada é puramente
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, a fexofenadina é um antagonista seletivo dos receptores H1 periféricos, e sua eficácia em condições alérgicas (como rinite alérgica e urticária) é estabelecida.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Fexofenadine é (tradução não oficial): “Antagonista do receptor H1 da histamina”. Texto original em inglês: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a fexofenadina é um antagonista seletivo dos receptores H1 periféricos, e sua eficácia em condições alérgicas (como rinite alérgica e urticária) é estabelecida.
 
 A rosácea ocular tem componentes inflamatórios e possivelmente histaminérgicos, de modo que um efeito de bloqueio H1 é plausível. No entanto, os principais motores da doença são a disfunção das glândulas meibomianas, a presença de *Demodex* e a ativação da imunidade inata, que não são tratados diretamente por um anti-histamínico. Além disso, a fexofenadina é um fármaco oral sistêmico, com liberação limitada na superfície ocular.
 
@@ -158,13 +158,14 @@ Advertências e contraindicações da bula brasileira não estavam disponíveis;
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Foram encontrados 20 registros **válidos** atualmente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, não há registro válido da fexofenadina no Brasil (todos os 20 estão cancelados), e a via oral sistêmica é pouco adequada para do” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

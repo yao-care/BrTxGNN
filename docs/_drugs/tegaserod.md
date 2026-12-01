@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e apenas **1 publicação** (uma revi
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, tegaserod é um agonista parcial do receptor 5-HT4 com atividade procinética (estimula a motilidade gastrointestinal). Essa informação baseia-se em conhecimento geral de farmacologia e não foi verificada contra os dados fornecidos.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Tegaserod é (tradução não oficial): “Agonista parcial do receptor de serotonina 4 (5-HT4)”. Texto original em inglês: "Serotonin 4 (5-HT4) receptor partial agonist" ([ChEMBL CHEMBL1516474 (tegaserod maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1516474), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, tegaserod é um agonista parcial do receptor 5-HT4 com atividade procinética (estimula a motilidade gastrointestinal). Essa informação baseia-se em conhecimento geral de farmacologia e não foi verificada contra os dados fornecidos.
 
 A relação com a enxaqueca é indireta. A enxaqueca envolve sinalização serotoninérgica (receptores 5-HT1B/1D/1F, entre outros). Além disso, a estase gástrica e as náuseas durante as crises podem prejudicar a absorção de medicamentos orais para enxaqueca, e por isso os procinéticos já foram estudados como adjuvantes. Tegaserod não possui um mecanismo antienxaqueca direto estabelecido.
 
@@ -113,11 +113,12 @@ A pontuação vem do modelo TxGNN (deep learning) e pode refletir semelhanças q
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-01 | “O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido…” → “Os registros do medicamento no Brasil constam como cancelados nos dados da ANVISA, e o perfil de segurança…” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1516474 (tegaserod maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1516474) |
 
 <!-- review:end log -->
 

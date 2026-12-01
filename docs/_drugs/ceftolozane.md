@@ -55,7 +55,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Uretrite por Ureaplasma (Ureapl
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação na base compilada. Segundo informações conhecidas, a ceftolozana é uma cefalosporina que inibe a síntese da parede celular bacteriana, otimizada para *Pseudomonas aeruginosa* e bacilos Gram-negativos multirresistentes. Está disponível apenas como combinação intravenosa com tazobactam.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Ceftolozane é (tradução não oficial): “Inibidor da proteína de ligação à penicilina bacteriana”. Texto original em inglês: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a ceftolozana é uma cefalosporina que inibe a síntese da parede celular bacteriana, otimizada para *Pseudomonas aeruginosa* e bacilos Gram-negativos multirresistentes. Está disponível apenas como combinação intravenosa com tazobactam.
 
 **Neste caso, a previsão não parece razoável.** As espécies de *Ureaplasma* não possuem parede celular, de modo que os beta-lactâmicos são esperados como intrinsecamente ineficazes. A pontuação alta vem do modelo TxGNN (deep learning) e pode refletir semelhanças que o modelo aprendeu entre doenças relacionadas, como a classe "uretrite", e não evidência biológica.
 
@@ -116,11 +116,12 @@ Para advertências e contraindicações, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “O único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
 
 <!-- review:end log -->
 

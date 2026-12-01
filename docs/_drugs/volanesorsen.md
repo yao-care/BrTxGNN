@@ -59,7 +59,7 @@ O modelo TxGNN prevê que pode ser eficaz para **anemia megaloblástica (Megalob
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, volanesorsen é um oligonucleotídeo antisense que inibe o RNA mensageiro da APOC3 (apolipoproteína C-III) e, com isso, reduz os triglicerídeos.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Volanesorsen é (tradução não oficial): “Inibidor antissenso da região 3'UTR do mRNA da apolipoproteína C-III”. Texto original em inglês: "Apolipoprotein C-III mRNA 3'UTR antisense inhibitor" ([ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, volanesorsen é um oligonucleotídeo antisense que inibe o RNA mensageiro da APOC3 (apolipoproteína C-III) e, com isso, reduz os triglicerídeos.
 
 Não é possível identificar um vínculo mecanístico plausível entre essa inibição e a anemia megaloblástica, que é causada por deficiência de vitamina B12 ou de folato. A pontuação alta do modelo TxGNN (deep learning) pode refletir similaridades que o modelo aprendeu entre doenças relacionadas, não evidência biológica, e não é sustentada por nenhum ensaio ou publicação. Por isso, esta previsão deve ser tratada com cautela.
 
@@ -113,12 +113,13 @@ Para as demais informações de segurança (advertências e contraindicações),
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “O único registro no Brasil está cancelado, e h” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 157700003 (WAYLIVRA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
 
 <!-- review:end log -->
 

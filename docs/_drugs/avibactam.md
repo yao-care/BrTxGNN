@@ -59,7 +59,7 @@ O modelo TxGNN prevê que pode ser eficaz para **tuberculose do ureter (ureter t
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, o avibactam é um inibidor de beta-lactamases que não é um beta-lactâmico (cobre enzimas das classes A e C de Ambler e algumas da classe D) e é comercializado em combinação com a ceftazidima. A relação com a pielonefrite vem do modelo TxGNN (deep learning), e não de texto de bula; pode refletir similaridades que o modelo aprendeu entre doenças relacionadas, não evidência biológica.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Avibactam é (tradução não oficial): “Inibidor da beta-lactamase bacteriana TEM”. Texto original em inglês: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, o avibactam é um inibidor de beta-lactamases que não é um beta-lactâmico (cobre enzimas das classes A e C de Ambler e algumas da classe D) e é comercializado em combinação com a ceftazidima. A relação com a pielonefrite vem do modelo TxGNN (deep learning), e não de texto de bula; pode refletir similaridades que o modelo aprendeu entre doenças relacionadas, não evidência biológica.
 
 A pontuação alta (0,9911) provavelmente reflete similaridades que o modelo TxGNN (deep learning) aprendeu entre doenças relacionadas, como infecções do trato urinário, e não evidência biológica. Há, porém, uma justificativa mecanística teórica: o *Mycobacterium tuberculosis* produz uma beta-lactamase de classe A codificada no cromossomo (BlaC), e o avibactam demonstrou, in vitro, inibir essa enzima. Isso é apenas raciocínio de contexto, sem respaldo em estudos incluídos nos dados compilados.
 
@@ -104,6 +104,19 @@ A previsão para tuberculose do ureter tem pontuação alta, mas não conta com 
 - Avaliar a compatibilidade de via de administração (ainda pendente)
 
 **Observação sobre as demais previsões:** as indicações de ranking inferior (esquistossomose urinária, síndrome de hiperviscosidade policlonal e hiperamilasemia) também são L5 e não têm justificativa mecanística plausível. Provavelmente refletem similaridades que o modelo TxGNN (deep learning) aprendeu entre doenças relacionadas, não evidência biológica, e não são recomendadas para avanço.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

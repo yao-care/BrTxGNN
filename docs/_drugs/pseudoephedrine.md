@@ -56,7 +56,7 @@ atualmente com **0 ensaios clínicos** e **7 publicações** (em sua maioria pr�
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, a pseudoefedrina é um simpatomimético de ação indireta com atividade alfa-adrenérgica, que causa vasoconstrição da mucosa nasal e reduz a congestão. Seus registros brasileiros a apresentam quase sempre em associação (com loratadina, desloratadina, fexofenadina ou paracetamol).
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Pseudoephedrine é (tradução não oficial): “Agente liberador via transportador de norepinefrina”. Texto original em inglês: "Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a pseudoefedrina é um simpatomimético de ação indireta com atividade alfa-adrenérgica, que causa vasoconstrição da mucosa nasal e reduz a congestão. Seus registros brasileiros a apresentam quase sempre em associação (com loratadina, desloratadina, fexofenadina ou paracetamol).
 
 A nova indicação prevista, doença da cavidade nasal, é muito próxima da indicação original de descongestionante nasal sistêmico. Por isso, **não se trata de um verdadeiro sinal de reposicionamento**: o mecanismo é coerente, mas a previsão praticamente reafirma o uso já conhecido do fármaco.
 
@@ -158,12 +158,13 @@ As advertências e contraindicações da bula aprovada pela ANVISA não estavam 
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “Há 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “e o medicamento é comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

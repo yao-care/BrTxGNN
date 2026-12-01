@@ -56,7 +56,7 @@ mas atualmente há **0 ensaios clínicos** e **4 publicações** (nenhuma com ev
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação na base compilada. Segundo informações conhecidas, a feniramina é um anti-histamínico H1 de primeira geração da classe das alquilaminas, usado há muito tempo em condições alérgicas. No Brasil, aparece em colírios, geralmente associada à nafazolina (como o maleato de feniramina).
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Pheniramine é (tradução não oficial): “Antagonista do receptor H1 da histamina”. Texto original em inglês: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, a feniramina é um anti-histamínico H1 de primeira geração da classe das alquilaminas, usado há muito tempo em condições alérgicas. No Brasil, aparece em colírios, geralmente associada à nafazolina (como o maleato de feniramina).
 
 A pontuação elevada do TxGNN (0,9928) para doença da cavidade nasal vem do modelo de deep learning e pode refletir semelhanças aprendidas pelo modelo entre doenças relacionadas, não evidência biológica. A indicação original (alívio da congestão ocular, muitas vezes de causa alérgica) envolve um componente histaminérgico.
 
@@ -149,7 +149,7 @@ Consulte a bula para as advertências e interações medicamentosas oficiais; n�
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
@@ -157,6 +157,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 7 registros encontrados estão válidos;” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “com 7 registros válidos de 7” → “com registros válidos na ANVISA (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “a tabela lista apenas os 5 principais.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

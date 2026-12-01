@@ -21,13 +21,13 @@
   "items_current": 6544
  },
  "reviews": {
-  "records": 1463,
-  "pages": 553,
-  "public_pages_with_records": 513,
+  "records": 1480,
+  "pages": 557,
+  "public_pages_with_records": 517,
   "by_action": {
    "annotate": 7,
    "correct": 1036,
-   "mechanism": 420
+   "mechanism": 437
   }
  },
  "fhir": {
@@ -50,7 +50,7 @@
    "l": "L5",
    "lt": 497,
    "lv": 172,
-   "r": 3,
+   "r": 4,
    "i": "rheumatoid arthritis"
   },
   {
@@ -115,7 +115,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "polyclonal hyperviscosity syndrome"
   },
   {
@@ -151,7 +151,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "migraine disorder"
   }
  ],
