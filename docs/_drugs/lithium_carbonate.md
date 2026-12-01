@@ -60,7 +60,7 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 ## Por que Esta Previsão é Razoável?
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Lithium Carbonate (tradução não oficial): “O mecanismo de ação do lítio como agente estabilizador do humor é desconhecido.” Texto original em inglês: "The mechanism of action of lithium as a mood stabilizing agent is unknown." ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), versão de 2022-11-03; acessado em 2026-11-19). Segundo informações conhecidas, o lítio inibe a GSK-3β e modula a via Wnt/β-catenina, o que pode influenciar a biologia dos condrócitos.
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Lithium Carbonate é (tradução não oficial): “Inibidor da inositol-1(ou 4)-monofosfatase 1; inibidor da glicogênio sintase quinase-3”. Texto original em inglês: "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor" ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826), CC BY-SA 3.0; acessado em 2026-12-01). Segundo informações conhecidas, o lítio inibe a GSK-3β e modula a via Wnt/β-catenina, o que pode influenciar a biologia dos condrócitos.
 
 A relação com a indicação original é fraca: o carbonato de lítio é usado em psiquiatria, enquanto a pseudoacondroplasia é uma displasia esquelética rara. A doença é causada por mutações no gene COMP, que levam a estresse do retículo endoplasmático e morte de condrócitos. Um vínculo mecanístico direto com o lítio é especulativo e não é sustentado pelos dados disponíveis.
 
@@ -157,13 +157,13 @@ As advertências e contraindicações da bula não estavam disponíveis; consult
 
 ## Registro de verificação
 
-Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial citada (com tradução não oficial).
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “*Mostrados os 5 primeiros de 10 registros, todos cancelados.*” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544) |
+| 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-12-01; versão anterior guardada no registro) | [ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826) |
 | 2026-12-01 | „Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 10 registros encontram-se válidos (10 de 10 licenças válidas).“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
