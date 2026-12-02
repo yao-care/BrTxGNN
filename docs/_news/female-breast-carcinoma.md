@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de mama (female breast carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 8 notícias, 12 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 9 notícias, 12 medicamentos relacionados."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-02
 ---
 
 # Notícias sobre câncer de mama (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de mama (female breast carcinoma)?">
-<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>8 notícias</strong> e 12 medicamentos relacionados.
+<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>9 notícias</strong> e 12 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de mama
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+2026-12-01
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+---
 
 ### [Dia Nacional de Combate ao Câncer: 6 alimentos que ajudam a reduzir o risco da doença - O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
 

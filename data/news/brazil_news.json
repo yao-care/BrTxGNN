@@ -1,31 +1,163 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-01T01:21:18.703944+00:00",
-  "total_fetched": 103,
-  "unique_count": 100,
-  "health_related_count": 41,
+  "fetched_at": "2026-12-02T01:31:50.278505+00:00",
+  "total_fetched": 29,
+  "unique_count": 29,
+  "health_related_count": 25,
   "news": [
     {
-      "id": "7d8f6f45d23e",
-      "title": "Jovem de 26 anos de Altos é o quinto caso confirmado de Mpox no Piauí - CidadeVerde.com",
-      "published": "2026-11-30T20:20:00+00:00",
-      "summary": "Jovem de 26 anos de Altos é o quinto caso confirmado de Mpox no Piauí&nbsp;&nbsp;CidadeVerde.comPiauí registra 5 casos de mpox; prevenção segue essencial contra a doença&nbsp;&nbsp;G1Piauí confirma mais dois casos de Mpox e chega a quatro registros em 2026&nbsp;&nbsp;Portal Ponto XSesapi orienta a população sobre prevenção e cuidados contra a Mpox no Piauí&nbsp;&nbsp;www.parlamentopiaui.com.brTeresina investiga sete casos suspeitos de Mpox após confirmação de quatro registros em 2026&nbsp;&nbsp;",
+      "id": "0888cfcfef16",
+      "title": "Taxa de aids cai na maioria dos estados brasileiros - Agência Brasil",
+      "published": "2026-12-01T16:49:00+00:00",
+      "summary": "Taxa de aids cai na maioria dos estados brasileiros&nbsp;&nbsp;Agência BrasilPela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade&nbsp;&nbsp;Governo FederalMinistério da Saúde apresenta panorama do HIV e ações no Brasil&nbsp;&nbsp;G1Aids: Brasil registra queda em novas infecções, casos e mortes após 40 anos&nbsp;&nbsp;CartaCapitalGoverno estuda criar benefício para incentivar o tratamento de HIV e aids&nbsp;&nbsp;Metrópoles",
       "sources": [
         {
-          "name": "CidadeVerde.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORElDNVR0MTFDMlE5YXUwUl9CeUQyRUlfdkhIajM2ZkplVmNRWXZLcEloWjlDR3BYOWZDNXBjWWNfTlZYWWYzNW1UNXVkT1NTQUZNczI4SGYtMjRFOHI4UmpEdGM1OXhQazZhaHRObER0LUZxcktZTVQ4WTluNVg3Zzd2N2JKeHlrNzdaSGVYXzJkS1dWYVFwWk91a0FDMTZKbmpsRmdJRXB4aDRI?oc=5"
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5"
         }
       ]
     },
     {
-      "id": "c8d07f327b06",
-      "title": "Descongelamento de mamutes pode levar à liberação de 'bactérias zumbis mortais', afirma cientista - Extra online",
-      "published": "2026-11-30T15:39:29+00:00",
-      "summary": "Descongelamento de mamutes pode levar à liberação de 'bactérias zumbis mortais', afirma cientista&nbsp;&nbsp;Extra online",
+      "id": "494a6f0ab702",
+      "title": "Dezembro Laranja: ICS incentiva a proteção solar e alerta para os sinais do câncer de pele - ICS – Instituto Curitiba de Saúde",
+      "published": "2026-12-01T12:05:00+00:00",
+      "summary": "Dezembro Laranja: ICS incentiva a proteção solar e alerta para os sinais do câncer de pele&nbsp;&nbsp;ICS – Instituto Curitiba de SaúdeMitos e verdades sobre como cuidar da pele - 01/12/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloDezembro Laranja alerta para a prevenção e o diagnóstico precoce do câncer de pele&nbsp;&nbsp;G1Mutirão oferece atendimento gratuito contra câncer de pele em cinco cidades da Bahia&nbsp;&nbsp;Rádio MetrópoleMutirão oferece atendimento gratuito contra câncer de ",
       "sources": [
         {
-          "name": "Extra online",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObE9yM0ZYT19pUlFlek9vMGFiRkNMWjY3QUZxMG9zVWZBU0JqbllxQWhIVWhtbldlUU13Y29Kdm5BSGthTFdyalo0bndlcEc4Yk1GZ1ZoWDZyRXNXZnptMzBHUDVzNmFlU3JZcFFNdkwwbHlpQjE2V3lQNTRGODVJSFBxclNSWWQtUzM0bWhjOHNhcHRGbXl3OWNrVUdhTVJTYUkzU2VMcEliSzNjeXhTTnREck83RHY1anZoR2ZHREp4eE5SUlNqbFdydENZb1hubXUxemd3LXNaR1oyVXkzWlFUSTdiTEZmcE9qQ1ZGMNIB_gFBVV95cUxOekpPU244ckdKVUg4VmNZVFFnRnZRMU52aTZWX3ZsMUVKSW9aVWtpM25JZ09QVkE4Q3hsTjBKeDc2bnJDRmFIQmtjMDMxdUl4Mnp2NzBqNWl3eS1hem5MOUNiU1BKY2tyN0Y4SThRTkcwVHNjbUJDWTRTbmNRMTJaRVpfSkE3NkpkOHFpTVNxX255MUIwWkVNTmItM3hNU19Ea0s1R1RoVElkT3c4OWtJWGFkZlNXMnJxdUR2SWk5ZFo3UGUzcUQyVnZYM0tyQUxNN3MzUDFiX1JUcUJhSXhwQnNmY09rVDR0TVdCQ19uckN3d1liaWhkWC1HN2JUdw?oc=5"
+          "name": "ICS – Instituto Curitiba de Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXI4QVJvNnZhZ05LYWU0RVZzTXNkbmdpYVh6bG9oMnNodlh5Ul91ZElFYzZyYk4wLWNkMS1sVDVDT0Y4ajBHU0lQLWwwYVJPU1pXMU5qb2V5MU9fM2NVc2pPVUdvTHFXdnZVMDdpZGZLeW1FX2xGS2NGWmZuQzRDQUxtQnRrYWpWZi1xb1d1T0FPWmRrR3ktT0toWkN4V3lkUnp5ckhWRC1lZTdnSEVqeXlnYUFJd1BEYkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "60eb710bbf39",
+      "title": "Acreana convive com sequelas após diagnóstico de síndrome rara na pele há quase 10 anos: 'Não sabia o que era' - G1",
+      "published": "2026-12-01T09:00:00+00:00",
+      "summary": "Acreana convive com sequelas após diagnóstico de síndrome rara na pele há quase 10 anos: 'Não sabia o que era'&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ0ZTZDBVcG1VblNra215RVlraXQ3dURLNVhETC15dmd1S1hmeDduNDNJV0x0X1BTbFdOMm9sbDliNnJ2QnlMcDk3TzQ5SUFKM1pFa0ZsUzYwNUFoZHlnbGtobktDdWREakpib3RiOEZweDNnN1laQXFLZVYyaUQ5QnBfSzFHUzhFNjZuZUgtMWFWTktnYVV1dFU0OUZ3TDYwXzBEQ1NtYjJWMHRhV0h1SmU3SzBJOUxrTU9PbWx4TW1FMUljeWZ0VEJxSFdGT1czR3MwLWtibVcwSW1BVThrdDRjbzZIWFpiTFJ2UEw0QmhyUjTSAYICQVVfeXFMTl81Q3VydnRSZk1BQWRQVm9xZ0FPbDFQYW1ndmJVMmFocWFvdWFDZmJvYTNPVjFQUDQ5RVc4dFd4Tkppb25qOHFnOU1DcnNkWnphRzlLOWcwNXNacWhDRmtMcjBKeFkwYXpUeFJUV2RxZ05BRWVXY0F3d3dmWlNnbXA3cmlzd0F4a25YeklMZzNqSnpxX2U2NmtwRjkweUltMUVzckZhdFo5blhkbU9ocmlJUS05M1VLbVpuaDQ1RG9QajdDa3puZi1ZQUJUMDNfOFR4UkhINDM3VGxzVFZlbW9heF9ZdDhRc1dHTmVnQWthYWpLYVJiYWRqRGprZlVHeWF3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41acc7ca570e",
+      "title": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio",
+      "published": "2026-12-01T08:10:00+00:00",
+      "summary": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona&nbsp;&nbsp;Jornal Correio“Saúde e Fé” explica as causas e sintomas do câncer de intestino&nbsp;&nbsp;Portal A12Câncer colorretal em adultos mais jovens: Especialista da Mayo Clinic compartilha fatores de risco e dicas de prevenção&nbsp;&nbsp;Mayo Clinic News NetworkCasos de câncer de intestino e de ovário estão aumentando entre adultos jovens&nbsp;&nbsp;TerraNovembro Azul também alerta para a pre",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "43e1206f69e7",
+      "title": "‘Nós não somos HIV, somos pessoas que vivem com HIV’: Influenciador encontra no diagnóstico a possibilidade de levar informação - Terra",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "‘Nós não somos HIV, somos pessoas que vivem com HIV’: Influenciador encontra no diagnóstico a possibilidade de levar informação&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeUxDbk5WR0pTZjRzd0RtVjl6YjFqRlVhRGpKU2pZMGdEaFlkMFRpX05DQzg1bXlXcS11TktnVkQyY3BwX2NhcWtZblVVbi1qbXFWclUwbjZubDNMeHhhQmlWZVl5RGxFOXhWQWxMbk05bVM3ZHVIWmVCemhkTXlaX1p0OGhobFNRTzliS0xBejlqdUQzYS1Ud2FnQkFHNi0xaU40MjZ6d3JDaVlSREc2UFZ3djVGY1hYd2M5NjR3M3JJZi1kdFMtRjk3RFJydm95cmxGU1RNU0lqVGxhUWkwMXBucGRubTRLSmNielRBZU40TVM3c0o1SzdmdnA1cGRadGlKR2JPcHpHLVJzNmpVcm9NQWF3UUdseHB4ak5pSDFvUWNxS3Qxd3lRdlA0TmJIVzQteHlZM1VEQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8eb0dc51b2c7",
+      "title": "Estudo de Harvard com 200 mil pessoas comprova qual é a dieta ideal para a saúde do coração (e não é a que tem pouca gordura) - O GLOBO",
+      "published": "2026-12-01T07:30:00+00:00",
+      "summary": "Estudo de Harvard com 200 mil pessoas comprova qual é a dieta ideal para a saúde do coração (e não é a que tem pouca gordura)&nbsp;&nbsp;O GLOBOEstudo de Harvard com 200 mil pessoas revela qual dieta protege mais o coração&nbsp;&nbsp;InfoMoneySaúde do coração: segredo não é só cortar carboidratos e gorduras&nbsp;&nbsp;MetrópolesEstudo de Harvard revela a melhor dieta para a saúde do coração; confira&nbsp;&nbsp;TerraCardiologista revela os alimentos que ajudam a proteger as artérias e a prevenir ",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZEpUWFZUdk5YWDZVWTkxX1N0WGVTZ2FYczFVY1NYWjBqQWdzX3JiRWlGVzlJamRZMGtDWmJ2TUJhUGQ5NGpTTHphTXFmOW1sY2UxaHJndEFtRjlxY29XaEpaNV9VZURMRE1nUEFUYzcxbjhoYm1KbDBrVXpMTDVUa19LejdyTlRQSlQwNFA1OXBPejM4VTBJV0tjWmdNdVdjTUtKQ0ZCU0Z4S1NRWm1DeHBXcHpqOUdXaFRSWUJpa2lkNnBUaGV0bGpGNHBsUkFjQWNLQm9YZFpHWTc1b1lHMk1ZbXZCN0swaVRVMUwtSkxOOWxubEhvNWRtZ01HUm41RG1LYl9LeVpOSFnSAZoCQVVfeXFMT2hvdE1Wa3lZU18yQ2FvdDI3Y2dFNFdjWVljSU1QWFRLckVtMEZUMWFzU3RvYlJrUEV1dXVWUWRaLWtjeFVKZFpsWnB6QkZoVGZubFpIdTdkZ1pTZHhGelJKbVlHX3dRSm1CZG5jblZ5eXhHdEh6ZTRDX2s3MENDczhRVWUyR21MQjZrRGZKQlRYZi1wc1F3R01QaGhDcXprWmI2WFFGODJ6YWFzQl94cmJ3WGR5ZWZ6dkFZd0RwajhBeWtBUlhYaGxPOVdGdVdmQUY0aGVtbUU1TVV1SGRwcmRXQ29TMFF3enMyYlRHWDBrN29nd0w1eW1FYmU0cDRRNXNmWVYwaG9kQ1p3Zld4SndHdkoxUlJaem13?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6706d48a4fbb",
+      "title": "PrEP e PEP: entenda por que apenas uma das estratégias de prevenção ao HIV pode ser usada por anos - G1",
+      "published": "2026-12-01T03:00:00+00:00",
+      "summary": "PrEP e PEP: entenda por que apenas uma das estratégias de prevenção ao HIV pode ser usada por anos&nbsp;&nbsp;G1Nº de usuários de remédio que previne HIV triplica no SUS desde 2022&nbsp;&nbsp;Poder360Especialistas passam a indicar a PrEP para previnir HIV e ISTs a quem pedir&nbsp;&nbsp;UOL NotíciasPrEP não é apenas para homens: Anvisa faz alerta contra fake news&nbsp;&nbsp;Folha PEDesinformação e estigma marcam debate sobre PrEP e HIV nas redes&nbsp;&nbsp;Agência Lupa",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbE5USEFZUTdGdm1naXpfM3RuNVNXQWJPb3h0QjBseWJDaGJVNjlXRFd1UGxBaEZEelNWdFJqVEl5c0pIVi1BQ0xvUUdiZjJ6QXZkb2RPMVBoNWMySUlFMUZlWElDd3B0cXByRmFwWVdHcHNMWHpxYU930gGIAUFVX3lxTE5oYVVaNXhGV0hGbDdWTnd2RThaOG5BbmNFckpLREZTaThQaFhjeWpvS1pqQ2xReGp3cEg4YkxuNTB3OGhZRkpMbk1DY1gzSl9GaEJKQ3FuWUVKLVM3NkpSZUpGX0ZGcmpGOTNiYU0yaUFjOUxENkF0dEF5WWpVNE9LV1lPcWxqUFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "84c39634350f",
+      "title": "IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias",
+      "published": "2026-12-01T00:26:58+00:00",
+      "summary": "IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo&nbsp;&nbsp;UOL NotíciasCâncer de mama: IA guia ressonância e corta casos tardios em 80%&nbsp;&nbsp;Portal iG",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "875d9aa84292",
+      "title": "Cidade baiana confirma segundo caso de Mpox uma semana após primeiro registro - Jornal Correio",
+      "published": "2026-11-30T21:45:22+00:00",
+      "summary": "Cidade baiana confirma segundo caso de Mpox uma semana após primeiro registro&nbsp;&nbsp;Jornal CorreioSegundo caso de Mpox em Vitória da Conquista&nbsp;&nbsp;G1Laboratório Central da Bahia confirma segundo caso de Mpox em Conquista&nbsp;&nbsp;Prefeitura Municipal de Vitória da Conquista - PMVCBahia registra 19 casos de mpox em 2026; Salvador concentra maioria dos diagnósticos&nbsp;&nbsp;Alô Alô BahiaBahia tem 19 casos de Mpox em 2026; Brasil chega a 1.499 no ano&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamRHNklIZ25jNk1kQXpST1JWUXdKT1RsRmdMVDBnYlNRSGFHUEZrNDRFdlFsc2hRYS1iX2N4emJXbHctU2RYbG1zLXRXZWxpOXdmcEdDbGdRVzdRTXhBMVNnbzlSbUdOV2RhS3lER29YZjIxRm1yM3ZYSDJEWjNSdlRrY0RRaHhUVXBBMnJaNC1RS0N6ay1nQ3dNZEJXMmp6Ymk4c0o2by1YUGRzWVZNOEhBVzV0bnplSzZ2NkxmMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "54109920eae2",
+      "title": "Mpox na Paraíba: Casos confirmados aumentam quase 70% em cinco dias; João Pessoa lidera infecções - G1",
+      "published": "2026-11-30T21:00:25+00:00",
+      "summary": "Mpox na Paraíba: Casos confirmados aumentam quase 70% em cinco dias; João Pessoa lidera infecções&nbsp;&nbsp;G1Paraíba registra aumento de quase 70% nos casos de Mpox em cinco dias&nbsp;&nbsp;G1VÍDEO: Cajazeiras e Conceição registram casos de Mpox no Sertão; médica faz orientações sobre os cuidados&nbsp;&nbsp;Diário do SertãoJoão Pessoa entra em alerta após aumento expressivo de casos de Mpox; especialista faz advertência&nbsp;&nbsp;Blog Milton FigueiredoSaúde estabelece fluxo de atendimento par",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSDBpUHpnbjF2MldDTTBYbFZDeWZLVmJSNFgzakV2YTZZeGxERUVKUjJJbDdOQzFWUGRkSGJxbFJYSFB1eUU2WnRCZ0tJRHV2Z1dJVUlBUjRENHhjN0lxaUxWLW0wSFpLWEh0bS12S3liZ1RxQ3NCZ3MtWEk3UXNmb3NraXVlQU9KRFFmRDNlaW5jVnlIOGV3cHBYUzdEYzUzQk10MThUc3B6eERZSXBwZU5wYlE2emNrc1NOTkVlMGFLZ0ZsbE44MS1RRDlhTU9hX1dhUTJKYl9BV01ZMVBRdWVSdE1rZzk4aF8xX0t0c9IB_gFBVV95cUxQUFctLWRscWQzWHpJYmYwcUk1c0VyRldaS0k3bFl2cnRTNE4yUlRMTFlwMWgydDdoNXJwNjI0UGRES2NDbEk5eDhQdEZlRDE2NDdzRUliRFpvZnpVUWtnRkZRRTAyQm5kNVVnWWJBWjVNS3hKcTh4M1BmOTJyNzRZeGdtSGZCV2hZeTZZeW9QcHBJdGZBcUxRTkZMbENBQ2o2S1gyN2ZSaU5Eek5tMjI5UHRwbXdaR0FwUmNucXpvSFZrUFkyWFlUdDFjWDN5cU9fMGZFcEFtSDMwUW1ZLVgxWDh0NkVwbV9nN1RBX2pWdTZnQkhSdmpEZVlHRG9LQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16e97bd42855",
+      "title": "Sobe para cinco o número de casos de mpox no Piauí em 2026 - G1",
+      "published": "2026-11-30T20:24:26+00:00",
+      "summary": "Sobe para cinco o número de casos de mpox no Piauí em 2026&nbsp;&nbsp;G1Piauí registra 5 casos de mpox; prevenção segue essencial contra a doença&nbsp;&nbsp;G1Jovem de 26 anos de Altos é o quinto caso confirmado de Mpox no Piauí&nbsp;&nbsp;CidadeVerde.comDoença Mpox: FMS investiga mais sete casos suspeitos; saiba sintomas e como prevenir&nbsp;&nbsp;Portal Clube NewsMpox tem quatro casos confirmados no Piauí; veja onde tomar a vacina&nbsp;&nbsp;Portal Piauí Hoje",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNndNNldPUG1OZzMwclhjX0tXZ2Y1WkdXclBzMkwxSWVnQ0pTSFRFWmFvUEU1ZlVCWENxMDJZb0ZuMGtpeDBxSU5VYlBpbGJIak5SU1YzQ2R0eGp0VXVOMjV5Y3AyU1JlRWtyaXE5TkVnVTFiUjEtQXhWWjR5ZzBfWjZR0gGQAUFVX3lxTFBVOVJsUXdHOTNSR1c1RnVyNC1WSTBVcFp4dnNKZUgzSXh4UUQ3U0dYYzdCaVFVUzRLTVJnR0piYks3dkVlV3FaVWdyRUlFSUk3bWdLN2c2alZvZ21sbUFmUE5PM202Wk1qdDJHXzFfbDkyQXQySE56MXNCVFd2MU8zTy04b2d4eEl1RjFGRzJFZg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "353bc6a57cb2",
+      "title": "Nova variante da Mpox chega ao Brasil e acende alerta - iG Saúde",
+      "published": "2026-11-30T19:30:00+00:00",
+      "summary": "Nova variante da Mpox chega ao Brasil e acende alerta&nbsp;&nbsp;iG SaúdeMpox dispara e novembro tem mais casos do que todos os outros meses juntos&nbsp;&nbsp;CNN BrasilNova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves&nbsp;&nbsp;Jornal da USPMunicípio segue Ministério da Saúde e incentiva cuidados com Mpox&nbsp;&nbsp;G1O que a Folha pensa: Não baixar a guarda contra a mpox&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "iG Saúde",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHUxckpLOHlQMXA2dXVOWm9RbDFrek5walVDUVVCVnRhZXZxcFM2Qmsyd0FiaERUSHZNemhBejViTXRoQTNDVDFEdE9vMXBvb0VCVVhqQ003VGo0NlNweTNYREhPWVZhRmJIM0lMSDJNQ0R6NTg4ODVyNHZvTTVGbzVhVHJJRGVrcTN6NVFXenNiem52bVBYStIBngFBVV95cUxOUUhQZjNDNnRsMl85eUtQYW9RaEh4cGpVNEhGQ0hualdTNkdNRUdpNkR0SEtYZVFzRWhlUnF0OW02b2tRZU5MUkZPUGY5WkVFZFFUdEJPUUFXWXUyZ2w2QTRxOVJEOURLbkkySk84QXU0eW5xdTFRSlYwMmlIRDFtSHRodFJrdlRhak1kMmd2RUg3c19feFM2M19BWVZfZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9fdaea95be07",
+      "title": "Abacate não é tudo igual: estudo da USP revela diferenças nutricionais entre cinco variedades - Estadão",
+      "published": "2026-11-30T16:00:00+00:00",
+      "summary": "Abacate não é tudo igual: estudo da USP revela diferenças nutricionais entre cinco variedades&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkJzdDJyRmNxWWk1cDRmWDhTV1FIVWQxYVJCWGlTTGk1cU5laTNpV21LM1RISFVVMEQ2M1JIYWZZeThFcXo4bW9uQ1RtREZ3SDFTTFJfUEs3WmpNNkN1aG5FZ2FVQWc3anhoLWlmdUJOZ3gxZ2JMM0pLMzJrWVZNS0hieF9FWUp4Y21JTlEwVGgwU1AwcnRET2Z2dXUxZGtaM3YtaUVhNEpYUnZHenotd1hyRGNqMGlsX0FybjZ5WDJPd3R6WjM1WVFQVDhPSUpuY01sRnpZUdIB3AFBVV95cUxOU2xxSDZEX1o1b2lreUNWUFN0OXJhU09ienhUQm1TdzhSTTEyMDJfYUs5Y1BQWGJhMlo0YWI3Q1VIa040TktjaW96TDNEa1hWc3RJcnhQWGlyNHRrSVBnN2c0UFF5aERWaC1CLU0taFZvcWZXTlZuRVVUcUlZSUJnNENTWTItUVN6Wk5sUkRlai1vNW1lVktfTEFlZUZ1Umdod0JWYTgtZ2VmLTZhQ29XdDVGbXF2TF9oWkpzSDZmU3VBWUdUMDVucWhiMjFOWnhFOW8wbmYtZ0V4dXc0?oc=5"
         }
       ]
     },
@@ -33,7 +165,7 @@
       "id": "eac7d42f8b01",
       "title": "Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela - Folha de S.Paulo",
       "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela&nbsp;&nbsp;Folha de S.PauloDra. Priscila Serrano destaca a importância da reposição hormonal&nbsp;&nbsp;O GLOBOMenopausa e climatério afetam milhões de mulheres no Brasil; saiba mais no TJ Aparecida&nbsp;&nbsp;Portal A12Menopausa além das ondas de calor: tratamento avança, mas persistem desafios no acesso&nbsp;&nbsp;Futuro da Saúde“Privar uma mulher na menopausa de fazer reposição hormonal é quase u",
+      "summary": "Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela&nbsp;&nbsp;Folha de S.PauloDra. Priscila Serrano destaca a importância da reposição hormonal&nbsp;&nbsp;O GLOBOMenopausa e climatério afetam milhões de mulheres no Brasil; saiba mais no TJ Aparecida&nbsp;&nbsp;Portal A12Dra. Karla Zanolla destaca os caminhos para uma menopausa saudável e integral&nbsp;&nbsp;Estado de Minas“Privar uma mulher na menopausa de fazer reposição hormonal é quase um crime”,",
       "sources": [
         {
           "name": "Folha de S.Paulo",
@@ -45,7 +177,7 @@
       "id": "99ab07fd8735",
       "title": "Remédios para depressão: conheça os tipos de antidepressivos e indicações - UOL",
       "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Remédios para depressão: conheça os tipos de antidepressivos e indicações&nbsp;&nbsp;UOL",
+      "summary": "Remédios para depressão: conheça os tipos de antidepressivos e indicações&nbsp;&nbsp;UOLFluoxetina, escitalopram e duloxetina: estudo mostra diferenças na ação de antidepressivos&nbsp;&nbsp;G1Fluoxetina, escitalopram e duloxetina: o que muda entre os antidepressivos mais receitados no Brasil&nbsp;&nbsp;Tua SaúdeRevisão de 115 estudos compara 21 antidepressivos e vê vantagem modesta de três sobre a fluoxetina&nbsp;&nbsp;Agora RNEstudo com mais de 30 mil pacientes mostra diferenças entre fluoxetin",
       "sources": [
         {
           "name": "UOL",
@@ -57,7 +189,7 @@
       "id": "79e6c6835671",
       "title": "Sul de MG registra os primeiros casos de Mpox em 2026 - G1",
       "published": "2026-11-30T14:45:11+00:00",
-      "summary": "Sul de MG registra os primeiros casos de Mpox em 2026&nbsp;&nbsp;G1Primeiro caso de Mpox é registrado em Matias Barbosa&nbsp;&nbsp;Acessa.comPoços de Caldas e Lavras confirmam casos de Mpox&nbsp;&nbsp;G1Matias Barbosa registra 1º caso de Mpox e aumento de confirmações de Covid-19&nbsp;&nbsp;Rádio ItatiaiaPoços de Caldas oferece vacinação contra Mpox para grupos específicos&nbsp;&nbsp;SulMinasTV",
+      "summary": "Sul de MG registra os primeiros casos de Mpox em 2026&nbsp;&nbsp;G1Mpox: Matias Barbosa confirma um caso e investiga outros três&nbsp;&nbsp;G1Minas registra 64 casos confirmados de Mpox em 2026; Poços de Caldas e Lavras têm confirmações&nbsp;&nbsp;Rádio ItatiaiaUberaba confirma primeiro caso de Mpox em 2026&nbsp;&nbsp;RegionalzãoPrimeiro caso de Mpox é registrado em Matias Barbosa&nbsp;&nbsp;Acessa.com",
       "sources": [
         {
           "name": "G1",
@@ -66,21 +198,21 @@
       ]
     },
     {
-      "id": "6a8393edebcb",
-      "title": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer - Agência Brasil",
-      "published": "2026-11-30T14:44:00+00:00",
-      "summary": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer&nbsp;&nbsp;Agência BrasilAnvisa aprova dois novos medicamentos injetáveis para diabete e obesidade; veja quais&nbsp;&nbsp;EstadãoAnvisa aprova duas novas canetas à base de semaglutida e liraglutida&nbsp;&nbsp;G1Depois das canetinhas, vem aí a pílula para emagrecer&nbsp;&nbsp;ExameAnvisa aprova nova versão da semaglutida usada no Ozempic e outro medicamento GLP-1&nbsp;&nbsp;InfoMoney",
+      "id": "fe7aad4d7a09",
+      "title": "Anvisa aprova primeira caneta emagrecedora brasileira com foco em obesidade; conheça - InfoMoney",
+      "published": "2026-11-30T12:01:00+00:00",
+      "summary": "Anvisa aprova primeira caneta emagrecedora brasileira com foco em obesidade; conheça&nbsp;&nbsp;InfoMoneyAnvisa aprova primeira semaglutida sintética para perda de peso&nbsp;&nbsp;GOV.BRAlthaia quer nacionalizar produção de 1ª caneta emagrecedora sintética do país até 2027 | Empresas&nbsp;&nbsp;Valor EconômicoAnvisa aprova primeira caneta de semaglutida sintética para perda de peso&nbsp;&nbsp;CNN BrasilModuclick: o que é, para que serve, quais os efeitos colaterais e quanto custa&nbsp;&nbsp;Assi",
       "sources": [
         {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2lXaWthSGZQekVsWDdsT2kya3ctdU5FVjUwZmR2VkJZRmRFOHdmRXUxZTlVbjFzZFY5Nkh3WGNwdlR2dGJFM3ROZXF4RUhxSzRRZjRhY29lRWpHNFlXYnVheEl2clVieUtQdHItY1pCZjJnbEdjR0JacHVONjVNbWVIc3BKaEdUVVpVQjd0TV9HN01La1NhcnFHVGRiUndwR2JJNFNseFN2Q0tENmlVUl96amJTQndiNDVNMHFTbklMZw?oc=5"
+          "name": "InfoMoney",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVd1cGJfV2VvV0xEY3BnZlM1WTk3VGR0MElwbDl5MjNCMmwzU1VpSWZxaXhXMl8zdmdaRFA5bnFXQXRtOUZfVnhIT3J5THJEZzFOaWl5RnBOd0pOUVpmemhDQ0t0U3pDTTVnaU5GNGU3ckd4M1dwVzNrSy00N3ZTNHVESEMyd1h2TF93N0pIUWtVX3ZEcnRJWGpOM1NZRWl1SlQ40gGoAUFVX3lxTE9UZUJOb0JZTlRfM2piTlNxLUZaSFBpYVRoT1N3VWs4OHZKNmJPR3g3N01JelhPVU1QVXVnZGpUbmxCY3pudzBzTDNZM3JHdEtDZGNCRFpUYVZvX1Z1U0hEdUVyMHlSSlQ0eFJvbFYtZkFhc2xuSXlBNmJkeWUxS2FnRFRkU2JJWTZPckI5TU1aRHJsazltNmVkd3dmNVFZLUN0Z1Q0TTRYTA?oc=5"
         }
       ]
     },
     {
       "id": "587aad3f6e4f",
       "title": "Com câncer, modelo ouviu que cicatriz não era comercial: 'Tive que me reinventar' - UOL",
-      "published": "2026-11-30T13:34:00+00:00",
+      "published": "2026-11-30T08:34:00+00:00",
       "summary": "Com câncer, modelo ouviu que cicatriz não era comercial: 'Tive que me reinventar'&nbsp;&nbsp;UOL",
       "sources": [
         {
@@ -90,46 +222,10 @@
       ]
     },
     {
-      "id": "286417205d10",
-      "title": "O mistério dos rios de mercúrio da tumba do primeiro imperador da China começa a ter mina - Terra",
-      "published": "2026-11-30T12:36:00+00:00",
-      "summary": "O mistério dos rios de mercúrio da tumba do primeiro imperador da China começa a ter mina&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZnBKRFNWWTZBQ0RsNkdfTTF2MVg3VVpVSjIxWngzSW13WDZ5c09IRGxVMkRoYWNfbHNmTmFmZDdrNUFCallqZTZaSkUtWDRUazVNRzluWG01OWROT1BBOHVfQ1dPWEdYdHVUQzdpSWkzUF93YjF2NDUxWnVlUVdxb3J4dFZIdV9OZVRlSEFNcUFyTGlDNF81OHlPZXJRZjhjVVZ6WmhpQWpOVEJiMkJhb19VeGhQUDhHdHVSajNXZG1OYnk1YUlsNzljM1lyRVRkOHJwWnhtb2l2N3pldHREMmJCcEdPWlNHQ0xIalJQaVRTVjVjNXcxZg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "04a08c5c5934",
-      "title": "Lavanderia 24h na Rodoviária de São Carlos amplia estrutura e traz primeira máquina de higienização de capacetes da cidade - São Carlos Agora",
-      "published": "2026-11-30T11:02:00+00:00",
-      "summary": "Lavanderia 24h na Rodoviária de São Carlos amplia estrutura e traz primeira máquina de higienização de capacetes da cidade&nbsp;&nbsp;São Carlos Agora",
-      "sources": [
-        {
-          "name": "São Carlos Agora",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNaktfa1FIT1lScG94SmllaUJrYTBJT2NaUDJuNFZieWRKZ2dZdjFkb19aUXpaTkp3SGNtS2R1X0tQclNRdlY3ZnM2ME5sYkU0c2lCM0FJdW5wNmtPZHNIUnpYU2wtQUZCekxzdUhvZnd1VTZiT1RobDhDWk4tczdrWjNQVXhELW1uTDR6a2JDVEoyOW1uN3NGd1lnSXdGMXFhZndVcFAzbnM4WXFuZUo2MG5KVGZQS0tMcjh1RWNnWU9MNkh4NzZ3cHc4ODNvekZWa0E4ODlmNFN0enJnRGpmME5QZmxIVkdUWnRlSjJVX1ZSLUdHaTktYldZM1RQV0lUQmlqZ2JWTUt4UWdWRUMxeENqMWVVZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "47eb5b78437f",
-      "title": "Pesquisadores tentam retomar estudos após incêndio na Universidade Federal de Pernambuco - Folha de S.Paulo",
-      "published": "2026-11-30T09:00:00+00:00",
-      "summary": "Pesquisadores tentam retomar estudos após incêndio na Universidade Federal de Pernambuco&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjdFOUhBVFBGWFVRWFlOdWpORWxuUm5PRGpVVV9reThGYThvbFZuZkJiVnJ4anluWXZNaUdEaVcwUmpxblgyVUREYVZpbVpZZlNvMzFZY0tydks2NExzd1NEWlUwWDhrcUJoNml2TkxweGVGelhlMnFoVzRyUXVFbVFwQlJmVlZCNEg0TGlTRGRhaVZ3ZVlrYmVaNXVUM0Qxa0hGSEFWMEV4bzdweTI4YmhPM2FFRHVFcFdRcTlFU0ZZZ3JwMEk2eHBHN1FJaUxyVmVpV1RwYw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2e1a81ce8a57",
       "title": "Café pode mudar o funcionamento do intestino? Estudo avalia - Estadão",
       "published": "2026-11-30T08:07:00+00:00",
-      "summary": "Café pode mudar o funcionamento do intestino? Estudo avalia&nbsp;&nbsp;EstadãoO que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;G1Café diário pode alterar funcionamento do intestino, aponta estudo&nbsp;&nbsp;CartaCapitalSe você toma café todos os dias, precisa conhecer este efeito que poucos percebem&nbsp;&nbsp;Tribuna OnlineA Dinamarca descobriu uma relação entre o consumo de cafeína e a saúde intestinal&nbsp;&nbsp;The Portugal News",
+      "summary": "Café pode mudar o funcionamento do intestino? Estudo avalia&nbsp;&nbsp;EstadãoO que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;G1Como o café age no intestino? Estudo revela efeitos na acidez e microbiota&nbsp;&nbsp;O POVOSe você toma café todos os dias, precisa conhecer este efeito que poucos percebem&nbsp;&nbsp;Tribuna OnlineCafé diário pode alterar funcionamento do intestino, aponta estudo&nbsp;&nbsp;CartaCapital",
       "sources": [
         {
           "name": "Estadão",
@@ -141,7 +237,7 @@
       "id": "2dc4cb34a7c7",
       "title": "O que o café sem açúcar faz com o cérebro e o corpo? Veja o que acontece - O GLOBO",
       "published": "2026-11-30T07:30:00+00:00",
-      "summary": "O que o café sem açúcar faz com o cérebro e o corpo? Veja o que acontece&nbsp;&nbsp;O GLOBOCafé solúvel mantém as propriedades benéficas do café coado?&nbsp;&nbsp;EstadãoCafé com açúcar, adoçante ou puro: qual é a melhor opção para a saúde?&nbsp;&nbsp;TerraCafé sem açúcar pode beneficiar memória, metabolismo e saúde cardiovascular&nbsp;&nbsp;Revista FórumCafé sem açúcar pode influenciar cérebro, metabolismo e saúde vascular&nbsp;&nbsp;Diário do Centro do Mundo",
+      "summary": "O que o café sem açúcar faz com o cérebro e o corpo? Veja o que acontece&nbsp;&nbsp;O GLOBOPor que o mundo não vive sem café? O que a ciência já sabe e o que é dúvida no impacto da bebida&nbsp;&nbsp;G1Café sem açúcar: o que a bebida faz no cérebro e no corpo, segundo estudo&nbsp;&nbsp;TerraPor que o mesmo café tem um sabor diferente para cada pessoa?&nbsp;&nbsp;R7 EntretenimentoCafé com açúcar, adoçante ou puro: qual é a melhor opção para a saúde?&nbsp;&nbsp;kissfm.com.br",
       "sources": [
         {
           "name": "O GLOBO",
@@ -150,22 +246,10 @@
       ]
     },
     {
-      "id": "097080f6cd26",
-      "title": "Mais velha, população com HIV exige cuidado personalizado e desafia tratamento pelo SUS - Folha de S.Paulo",
-      "published": "2026-11-30T07:00:00+00:00",
-      "summary": "Mais velha, população com HIV exige cuidado personalizado e desafia tratamento pelo SUS&nbsp;&nbsp;Folha de S.PauloPreconceito e falta de teste agravam HIV no Estado&nbsp;&nbsp;Jornal do ComércioGoiás registra 1.549 casos de HIV em 2026 e SES alerta para aumento de diagnósticos entre pessoas de 50 a 59 anos&nbsp;&nbsp;Jornal OpçãoSexualidade na maturidade ainda é tabu e pode atrasar diagnóstico de HIV e outras ISTs&nbsp;&nbsp;Agência AidsDezembro Vermelho: diagnósticos de HIV aumentam 11% no Esp",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMml0TTRwV25ZLXQ2bm4wVC1uYVNHOHV2WW5FRHA1eWVlZ0NLSXNtV3Vkb2FiT2lpZjZpMzlQNXV5ZnZNQl8zV2UxclJsLXVYdi04Smg2RUIwakl4N21EMU9fSElVQ0tyaktzb1YtblpuRGVYelh0bF9rUHd5Q3JWSmJBak9wa0hqdDFOMXB5YktCNTJ6d1pMV0lPTlNtS2ZrNmtLUnZvN0gzRG5kejVQMW1yei1QTGlqb3UtQk5xS2hWb3BSMGIxNlBIR0VKODhTUy1EcDBkZFRuUmdiM2ZOdQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "42402b925458",
       "title": "Pausas curtas para se movimentar ajudam a controlar a glicose? O que novo estudo mostra e o que ainda falta saber - G1",
       "published": "2026-11-30T07:00:00+00:00",
-      "summary": "Pausas curtas para se movimentar ajudam a controlar a glicose? O que novo estudo mostra e o que ainda falta saber&nbsp;&nbsp;G1Caminhar trechos curtos ou fazer tudo de uma vez? Estudo responde o que ajuda a glicose&nbsp;&nbsp;UOLCientistas descobrem forma eficaz de prevenir diabetes através da caminhada.&nbsp;&nbsp;Vietnam.vnCaminhar de 10 a 15 minutos logo após o almoço ou jantar ajuda os músculos a absorver glicose e reduz os picos de açúcar no sangue, mostram estudos clínicos&nbsp;&nbsp;Brasi",
+      "summary": "Pausas curtas para se movimentar ajudam a controlar a glicose? O que novo estudo mostra e o que ainda falta saber&nbsp;&nbsp;G1Cientistas descobrem forma eficaz de prevenir diabetes através da caminhada.&nbsp;&nbsp;Vietnam.vnUma caminhada curta depois do jantar pode ajudar no controle da glicose?&nbsp;&nbsp;Tua SaúdePequenas caminhadas ao longo do dia podem ajudar no controle da glicose, aponta estudo&nbsp;&nbsp;Portal GIRO",
       "sources": [
         {
           "name": "G1",
@@ -174,194 +258,14 @@
       ]
     },
     {
-      "id": "e0225526acad",
-      "title": "Estudo liga traços de personalidade a risco maior de transtornos mentais - Folha de S.Paulo",
-      "published": "2026-11-30T07:00:00+00:00",
-      "summary": "Estudo liga traços de personalidade a risco maior de transtornos mentais&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOG9yWGZSMlJHcXpWNFVhOEtIX21jUzJ5N1g5NE1jYndlVGQ5SEdhSlQ2TzN6b0xkQTIxVnhKQ3c1b1hwMDUwSHYyS1cxek84bWNDR2N5eWpZdFJtZmljclIxOXk1Y2Q1RGlUVEY4aVZWWU5hQVBFNGg4ejBzTGk4TVRSRUl5TFZYZFVCdHlfNnduWE04b2h4TUJoaGhyWjlCNEI2bG55SXdZUmFkNV9wY050dEpOd1l6NVN2N1FWTzlUNW8wM3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "30d779d53b11",
-      "title": "Quando doenças são transformadas em armas biológicas - 29/11/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
-      "published": "2026-11-29T20:16:00+00:00",
-      "summary": "Quando doenças são transformadas em armas biológicas - 29/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYnhUa3ZiYm83R3Q5cHR3djJyaGJnN3BmVm45Q3JpVlRCVXRhXzdrZWpsUnNhXzNVSkhWakhJOE81Z3VFV3UyRUJsS3pVdDhpMUJGQ0xacUZTRW1KSFJoY0hOVnI3ZHZRMVp2S3lTNGk0TlU0dDZ4aUdGNHBOV1BuaGZFU1g4bGU5T0dBV2RaYWJRVEhxWExGczFPODB6YVRQR2JxNXRqZjlGa09SMFY2bHZTZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "af0ce142d4e2",
-      "title": "Isso é Fantástico — quando a cólica menstrual sinaliza endometriose? - G1",
-      "published": "2026-11-29T19:10:19+00:00",
-      "summary": "Isso é Fantástico — quando a cólica menstrual sinaliza endometriose?&nbsp;&nbsp;G1Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo&nbsp;&nbsp;G1Quantos talentos perdemos para a ciência quando ignoramos as doenças menstruais?&nbsp;&nbsp;Governo FederalDor menstrual incapacitante pode ser endometriose: 7 sinais de alerta&nbsp;&nbsp;bra1.com.brFalta de capacitação compromete tratamento da endometriose&nbsp;&nbsp;Repórter Diário",
+      "id": "b1a62aaf5924",
+      "title": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo - G1",
+      "published": "2026-11-30T01:08:31+00:00",
+      "summary": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo&nbsp;&nbsp;G1Opinião | Endometriose: validar a dor é o primeiro passo para resolver o abismo no diagnóstico&nbsp;&nbsp;EstadãoQuantos talentos perdemos para a ciência quando ignoramos as doenças menstruais?&nbsp;&nbsp;Governo FederalFalta de capacitação compromete tratamento da endometriose&nbsp;&nbsp;Repórter DiárioEndometriose: cólica que impede a rotina não é normal e deve ser tratada cedo&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDFXYjl3OEh3ZEJJM05KNHZWVUs5OV85cTBVanlDOE0xaTRoZ0gwZW53cFdmX2lsLVhKc2otSW9YVzFZdmdXWjBuXzhKU1JlRUdZVTRPNnRtTDYxOHNsMVlqaF9kQUdjWU54T0xiMnZSb0V0b0l5akdVWFV5cERXNVFIRU5EQWhQQ084RmdiR1NIRzBwRW8wekdzRHBsRjduTnJ4MGRmUUpPWFVMWnJDQVpVd3ZINjJJVGNoTEFLYTU4Qm5yQWl4MUpUTy1BYU1vZG50ZkVjZTJSckx3TnVOOXl30gHwAUFVX3lxTE9QSlA4UnRHdk9tNDFXMTZ4dkthLU9TZWVWREpPTWdDWjVCUmNpZmZPRHF1RVJsQnRMYnFxbUVrMWlaQkUyS0N1UGstVmJoYUNGaUE5OHdKME1uN3FtaVNvWkRMYXc1SC1BMkxoQVB0TV9zSFJXaEdKU2FMOUxRSnl6UGVpcFFzTU1WOHZlS015Z3hQYmVFLVM5cGRwN2dQUnNTajdEVTFlZVZuZjhyYlBQdnlHMlhxQnRPeVU4d1NMTk9wLURDcDBHMnFWV0hnZC1iR3N3czFUVE9OdVpuWjNuMkZudHRUQmRSYWw1cmFKag?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1b66f798c38b",
-      "title": "Estudo identifica circuito cerebral ligado à hipersensibilidade no autismo - Metrópoles",
-      "published": "2026-11-29T18:34:00+00:00",
-      "summary": "Estudo identifica circuito cerebral ligado à hipersensibilidade no autismo&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY0VsdDVJcXdOdkJHZEZHdVk4NWJ5Qk1BR2x0X01kTkFPUUNLMG93TE5GN2lXUDhaZV9pSTlFWUNPRmhXaXgtOTZqT3JOeUtHNXRmcy0tVWZPQklqSzBHS24weS1oV0RXTXViYlBfMHVOeFoxMFp3Y0cydkF2aTBqaUhaYVl1eGk3ZDkwazRUSmxpejRMQWNHX05ycF9vLXUwQXVfNG1oUVRRUHM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "803805dba85b",
-      "title": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu' - G1",
-      "published": "2026-11-29T18:02:16+00:00",
-      "summary": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'&nbsp;&nbsp;G1Cerca de 140 trabalhadores foram afastados por câncer de próstata em 2026 na Paraíba&nbsp;&nbsp;G1Pancada durante luta de judô leva médico a descobrir câncer de próstata, na Paraíba&nbsp;&nbsp;Jornal da ParaíbaParaíba deve ter mais casos de câncer de próstata do que de mama; veja o que explica a estimativa&nbsp;&nbsp;ncnews.com.brPrincipais notíc",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "19ba267bbef5",
-      "title": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo - Folha de S.Paulo",
-      "published": "2026-11-29T13:56:00+00:00",
-      "summary": "Hábitos do pai antes da concepção podem afetar os filhos, indica estudo&nbsp;&nbsp;Folha de S.PauloVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWVJb0xWQXZkT0dBZ0FpZG5sdWdkbURteXdCbnV4cW4tOWpEcVJRbDhGazBPMGZVQktqeWJsU2p6cVJaSm41QTFScU5VR2I0TVhzbk1LTDlnX2pJdHJMTFc3emgyV09PSkktSU1ydkFSUVZ0SndleGdRUTM0WDlKV2s3OEdCZUVyVHlSMUNpTnpCYVRJQktZdXo5QmZxR3pUQ1VRdDNSY19IU3AxTzBnX3RGdGF4RUEwMHhBR1BPOHUyWUhMLUJLMC1vbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "641f85f42078",
-      "title": "Intestino preso? Alguns alimentos podem salvar e ser laxantes naturais - Campo Grande News",
-      "published": "2026-11-29T11:58:00+00:00",
-      "summary": "Intestino preso? Alguns alimentos podem salvar e ser laxantes naturais&nbsp;&nbsp;Campo Grande NewsMédica diz quando optar pelo magnésio para soltar intestino e riscos do uso&nbsp;&nbsp;MetrópolesIntestino preso: como o consumo de kiwi influencia o funcionamento intestinal&nbsp;&nbsp;Tua Saúde",
-      "sources": [
-        {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXFLWGR1bGhEaFdKb3h1TDltaFlqdENqZzdzZ0txYkltX0tSaVVyY21hUjd0WEl1c1pzT21WLURHYnNPUklTQUNYbFZwRDNBNk1UalZUemo3OHlOVkhqdnpPNmZOazJJNk5fYkU2Vk15UjduVWRING9PSVRnei1vaGtYWU1uTU5yM3dQUzhCSEp1M0ExNHNRbFRPeE91MDY4dW1MWG1iN0ZGOUx5Y1p2QmhXeWk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f18a1e64618f",
-      "title": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.” - Minha Vida Saúde",
-      "published": "2026-11-29T10:03:37+00:00",
-      "summary": "Javier Quintero, psiquiatra: “Os melhores amigos não são aqueles que tornam a vida mais fácil, são aqueles que permanecem quando a vida se complica, aqueles que se atrevem a dizer a verdade e aqueles que permitem que você seja você mesmo.”&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByWDlnRGJHYkNZQkdKckZKTUdyY0xnUjRfdmd3Q3hJN3lxbk96Sm5ZcWk2cy1uWV9CVkVLRV9zMXN3ZzZwM1htUGNSSkd5VzB5c0JmR25zY2U1M3kzYzZFStIBZkFVX3lxTE1YX2hWZlZJNXpYTzlfVEwteDdHM0Zsb2IzOWFUbEZLZ1QzVDBOcmN3N0hSYjZPanJvUm5qaVdKMXlDaHFWcWdwUHd1bHZSQjJPaHZ6UWVDdDFRWjlEYWRNb0V2cnhzZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "014068f6bb55",
-      "title": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer - UOL",
-      "published": "2026-11-29T08:30:00+00:00",
-      "summary": "Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c484babcd74b",
-      "title": "A psicologia sugere que as pessoas que fingem não reconhecer um conhecido na rua não são mal-educadas, mas sim tendem a sofrer de fadiga mental - Minha Vida Saúde",
-      "published": "2026-11-28T17:33:50+00:00",
-      "summary": "A psicologia sugere que as pessoas que fingem não reconhecer um conhecido na rua não são mal-educadas, mas sim tendem a sofrer de fadiga mental&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeGZZQlVFNGp4bGhTMWRzTXEwZUEzVjZjT0c0Z1hUVFNQcHhLdG4zYjh0YWdIbWY5UTJUZC1HcXhoT1hud0YtSkR5MWx1RUVtUHBnRkkwak5RUWt5NEpNVNIBZkFVX3lxTE40bW1nSFk4c0luSTkyTndEU001WjNNQmE1SkNXM05YTVcwNTNUTGZVUFZSUXhLeXVnYjV4OHVSSWtGMVNuOTdmMjNhcVA2VjFoSUR6NE5seGZxYTVzejd4UUVzQU95UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "88f88b1ddec8",
-      "title": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo - Globo",
-      "published": "2026-11-28T17:25:35+00:00",
-      "summary": "Quais os efeitos que se exercitar demais causam no cérebro, segundo estudo&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFZNXzVHTTI0d0F6Q0NzbUhtQVhJcjVEV2dtRnhpVUJGblUxMFMyNzRjWUFoR3otNG5nMUw0a1dyWEtRcENWWnVmZVo5SVpHeWhRbzdaM09hMHI5TTQ4OWRMcDlwRG4xbmMzRmt3bWpCZVNXUVNXVGZ4dmlTdGt6dnl3dDhDbW5NYUN4djRjMmNuODlaWXhmZDV5NkRzVzNQRWlSQkw1d0Q3b1NKQVgyNUcwU2JMSUZ1SEVSQmVUYU4xYS1aa0l5Z3FsNFVUakHSAd4BQVVfeXFMTTVWQ1UtZzBscE5NSXdmOUpZQTFRaHZyZzVOOU0yVjZyMUNqNFRtbU51bWhxRlNsQnBnOFh6Y1NkMmd2M2UtV3JWWG5UNC0zSGxtSThXMHdCZVdWVDJkc3VkbmdSaG1zLWtUWmlpQjBVUWhXMjQ4dl8zdVRzd1NmNEk1X2Z4VWFEeTA4bVp5WG01YzVGZ3g4ZGkzTklHUWdvRnZMMUhjem00OHBUOE1EOGVVakNDb3BzTlVpSW16TXU1cHdBRkJ1MHZWY3JiM1BhUGVBQWVCTWRkMURLQ2pn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b740b321de7",
-      "title": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
-      "published": "2026-11-28T16:30:00+00:00",
-      "summary": "Estudo descobre área do cérebro que faz 'rascunho' da fala - 28/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDBrQi1EbWJJZnpBVy0wNUhPejU5ang4UWlqSE0tZE5EQm5OYWZWY2lxSXppaTl0a3J1U3ZpS05La0pGY1FiVHZZYVBieldkVGZ0cHVTZkNvc0N6Rk1vc1dUOVFoXzlLOGQ1ay1DU1JqcmdTM3E4TEdWajlHNkNtU2lwZHR4VGItWE5lSmkzeEhjVDIyM0FfVUttWmlHa1k4Wm8tRi1MZl9YcXFQQVA2THQzZjJXalVM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "252550543eee",
-      "title": "Exercício físico deve compor prescrição médica para proteger o coração - Folha de S.Paulo",
-      "published": "2026-11-28T14:14:00+00:00",
-      "summary": "Exercício físico deve compor prescrição médica para proteger o coração&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3F3ZVpFWTRQYm11RXVwUjg1VFZhM21EX0FaVmlldng2elY5Wm1sRng1R2RMemxzOXBmSk9sYlg4dkdiNjhsYjZJaWRZT1lfcTJOZDNxbU1ZSDJQS2ZRY0lQVEstNUZ4M1RSX3ZaNVlOenNwTGVPMzc0R3phQmNtMlY5aEFBN3Bid1EtT2JPdnNleTRrRkZZYTY4X3JMdVdLRVJXNG8xVUNwZnN0QWdJMU13R2lHaXh5MjJEeHRxcVR6N3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b881fae7151f",
-      "title": "'Jurassic Park' faz decolar popularidade de dinos, diz pesquisa - Folha de S.Paulo",
-      "published": "2026-11-28T10:00:00+00:00",
-      "summary": "'Jurassic Park' faz decolar popularidade de dinos, diz pesquisa&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXZsZnhxMWw5TDg0Wm9pV1VUckxIQ29JSm1SQkRXMFVrX3J0b2dNNHZVWVlUZ3NPaWRTLVh4RlhIdkN1RkNvZVkzN183R2o5RjJzaVNCNUM0dkdIMkpfaW1pQUY0aDd6TmFGWXpLMk9XeHZaanZ5dkNZckZ5akJobzFzUE4zSHlxS3hHLUJaWFdEN1dvbXdFN1l2aHBSeHNVcWRPSnZ6cVdjYXY2ZWY1X2wwVWRWdmNpMWlfUUVmZ3puNWMzaThmZUZR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6537b9f61f94",
-      "title": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer - G1",
-      "published": "2026-11-28T08:00:01+00:00",
-      "summary": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer&nbsp;&nbsp;G1Disfunção erétil após o câncer de próstata tem tratamento&nbsp;&nbsp;Portal iGDisfunção erétil: Doppler ajuda a orientar tratamento com ondas de choque&nbsp;&nbsp;THMaisDisfunção erétil pode ser sinalizador de problemas cardíacos&nbsp;&nbsp;AJN1Disfunção erétil tem cura e acompanhamento&nbsp;&nbsp;Imirante.com",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4125e23449d5",
-      "title": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil - Governo Federal",
-      "published": "2026-11-27T22:28:56+00:00",
-      "summary": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil&nbsp;&nbsp;Governo Federal",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVd1OWdqbG9HbmxuN1I0UENqbi1Lc1hWRXBQREdIbXFlZ1VwOUlxeHJsS2hJZVdXTHFhTVA0X3RwdENrZ0o4OW5fTE9lTTZ2LTRFU19DZnBZbmtkQVMxQm5abXV5ZlpiWnBpOFZtMWd1SDQ2WVkzZG9Qa3dHeTdSaV9rb3JJVTJPYkdib3h4a2JoX2NBUnZ0QTE5QXNVaXdaWWhQNGNNdTJUWWUzMWM2TkJYaVZLYWM1NnFtZlhwajFBSVpjRXpJTkRONGdrei10OWdEVnhiRXpWd0Q1bGRJbUZMR0FyV0NUdE5qNVlhaGxuejFMeVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5"
         }
       ]
     },
@@ -369,7 +273,7 @@
       "id": "db2b3803b415",
       "title": "SES confirma segundo caso de Mpox em 2026, em morador de Cuiabá - Midia Jur",
       "published": "2026-11-27T21:09:00+00:00",
-      "summary": "SES confirma segundo caso de Mpox em 2026, em morador de Cuiabá&nbsp;&nbsp;Midia JurSegundo caso de MPOX em MT é um morador de Cuiabá&nbsp;&nbsp;G1MT confirma primeiro caso de Mpox; paciente é morador de Rondonópolis&nbsp;&nbsp;MOMENTO MTApós sexo em viagem ao Nordeste, homem de MT contrai Mpox&nbsp;&nbsp;FOLHAMAXMato Grosso registra primeiro caso confirmado de Mpox em 2026&nbsp;&nbsp;Alochapada",
+      "summary": "SES confirma segundo caso de Mpox em 2026, em morador de Cuiabá&nbsp;&nbsp;Midia JurSegundo caso de mpox é confirmado em MT; sete estão em investigação&nbsp;&nbsp;G1Cuiabá registra caso de varíola dos macacos; é o segundo em MT neste ano&nbsp;&nbsp;VG NotíciasMorador de Rondonópolis é primeiro paciente infectado pela Mpox no Estado&nbsp;&nbsp;Gazeta DigitalHomem com mpox em MT pode ter contraído vírus em relação sexual durante viagem ao Nordeste&nbsp;&nbsp;Muvuca Popular",
       "sources": [
         {
           "name": "Midia Jur",
@@ -378,22 +282,10 @@
       ]
     },
     {
-      "id": "e5a5c86ec7df",
-      "title": "Exercício no trabalho x lazer: esforço físico profissional parece elevar risco de demência - UOL",
-      "published": "2026-11-27T18:30:53+00:00",
-      "summary": "Exercício no trabalho x lazer: esforço físico profissional parece elevar risco de demência&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOEEzNmJTY1dkaWlOUkpaT2l1SDg1eTBjdlNMYjJ1ZUhDUWp4UG5XeUM2NzJ0ekRYWHR4YS1oNFp3cUp2eUJEMzFkRjZObTZfYVNSNk1TNElVckl0bFZaemlDUC1GRmg5T0V0SzVDeU5QWDk4eTRBWU5RQkhZMXpEejNlRUZXajF0djh0TFRHdDdJeVhjYmwxMmg1M2JNbkR5ajM1VWtudnlrUnd5ODF0cmM0UjROYkVpLTBidElqaFFleWc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "54232dd42606",
       "title": "Novas diretrizes para câncer de próstata: rastreamento individualizado e uso da ressonância antes da biópsia - Portal Drauzio Varella",
       "published": "2026-11-26T18:06:31+00:00",
-      "summary": "Novas diretrizes para câncer de próstata: rastreamento individualizado e uso da ressonância antes da biópsia&nbsp;&nbsp;Portal Drauzio VarellaCâncer não espera Novembro Azul: saúde do homem exige cuidado o ano todo&nbsp;&nbsp;O GLOBOAprenda sobre cuidados com a saúde dos homens em diferentes fases da vida&nbsp;&nbsp;Portal A12Novembro Azul: o que define a 1ª diretriz brasileira para câncer de próstata&nbsp;&nbsp;O POVO+Governo de Minas reforça importância do cuidado com a saúde do homem com Carr",
+      "summary": "Novas diretrizes para câncer de próstata: rastreamento individualizado e uso da ressonância antes da biópsia&nbsp;&nbsp;Portal Drauzio VarellaCâncer de próstata: entidades lançam primeira diretriz conjunta para diagnóstico e tratamento&nbsp;&nbsp;EstadãoCâncer não espera Novembro Azul: saúde do homem exige cuidado o ano todo&nbsp;&nbsp;O GLOBO8 hábitos simples para proteger a saúde da próstata&nbsp;&nbsp;CicloVivoAcesso a exames complementares para diagnóstico de câncer de próstata é lei&nbsp;&n",
       "sources": [
         {
           "name": "Portal Drauzio Varella",
@@ -402,98 +294,14 @@
       ]
     },
     {
-      "id": "8ef43abb801a",
-      "title": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados - GOV.BR",
+      "id": "7b8565011964",
+      "title": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados - Governo Federal",
       "published": "2026-11-26T17:26:38+00:00",
-      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;GOV.BRVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Incentivando vacinação&nbsp;&nbsp;Diário do AmapáCom aumento de casos de Covid-19, pesquisa reforça importância da vacinação&nbsp;&nbsp;A CríticaGoverno federal usa WhatsApp para enviar alertas de saúde e amplia acesso ao SUS&nbsp;&nbsp;Portal Piauí Hoje",
+      "summary": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados&nbsp;&nbsp;Governo FederalVacinação: compromisso com a saúde pública&nbsp;&nbsp;O POVO+Incentivando vacinação&nbsp;&nbsp;Diário do AmapáGoverno federal usa WhatsApp para enviar alertas de saúde e amplia acesso ao SUS&nbsp;&nbsp;Portal Piauí HojeMinistério da Saúde envia mensagens por WhatsApp para incentivar vacinação contra covid-19&nbsp;&nbsp;UOL Notícias",
       "sources": [
         {
-          "name": "GOV.BR",
+          "name": "Governo Federal",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZzB3cVVfX2RZMEl0WmQ1SDFUZE1tVkUtdm5rWEdXWUhyemZrXzZuOURYU2lVamcyV1hQaFR6SzZ1T1RnNlhMSkJrS2hBTkt3MDR3dFBKWWJPVGVMTkxYeU05LTNrOTBpY3lRY2ZRdjE3Y3Z4MC1sOFRzNk5sbHVFbU5zQkkxbXRMdENoczdneENLeWxDLWpnemlZbXo0UkFhckpRaG5LTk9tM3paLUVIMU9veUo5RGR6UFBoRFRlbXRuUnZnOW9aU2JtQXN4VEFEczd2cFRxLVhBQURUdTB3N1l0LTQ3bTV1a0t0Wi13UEZVVEtjb2k1MERvdDVkZDVp?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a5bd9e4123bb",
-      "title": "Câncer de intestino: 6 sintomas que você pode não se dar conta - DOL",
-      "published": "2026-11-26T02:42:01+00:00",
-      "summary": "Câncer de intestino: 6 sintomas que você pode não se dar conta&nbsp;&nbsp;DOL“Saúde e Fé” explica as causas e sintomas do câncer de intestino&nbsp;&nbsp;Portal A124 possíveis sinais de alerta do câncer colorretal&nbsp;&nbsp;Vietnam.vnCasos de câncer de intestino e de ovário estão aumentando entre adultos jovens&nbsp;&nbsp;TerraCâncer antes dos 50: por que os casos aumentam entre jovens e quais sinais não ignorar&nbsp;&nbsp;BHAZ",
-      "sources": [
-        {
-          "name": "DOL",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNnZPbHllTjBPZUlBVXBKX01hUVBDa2w0WXZERWZ3dUxweTg2T2c5LXNQaXU3eGoxQm9td21Bc2hVQzAzbjczc2RfV2U4Y240MTdEa3IzY3lMbVZ5M1ZPWTZFbVpYTVBZbTZ0QTFhOGNjd1R5WWc3eGdHcnJIcGZyeng5MzdzS0Zya3E2eGJoY1N1X0lfemhHWG1LSEhPTkLSAbABQVVfeXFMUGJsYWk4OHU0YUlIUDdBdE5EUGprOGZTQVY5eWxJLURYV3h4UHNyUlV5RFlONUVLVEJ5Y0hGeU8tTENuT0cwdFAtb1JZS2NVQUFTVDhseHpfVEpldl9vcTFlVl9laG1mRVd4STBEMVl2VzJ1aTBMS2hQZWRXR2w5RWFncmNIMTFJZGhwQ0ZueGs1LXR4RENvd1V0eEZFcm9WU1FSaGlFUFd6T3NYZ3gzZTU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b76c51eb5eca",
-      "title": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença - BBC",
-      "published": "2026-11-25T21:13:08+00:00",
-      "summary": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença&nbsp;&nbsp;BBCO que a Folha pensa: Não baixar a guarda contra a mpox&nbsp;&nbsp;Folha de S.PauloNova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves&nbsp;&nbsp;Jornal da USPCasos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano&nbsp;&nbsp;CNN BrasilMunicípio segue Ministério da Saúde e incentiva cuidados com Mpox&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWmFHWWhvdWJoYndnenE5NUlrZ0EyTlMxN1pLbUc4RnFyMXg5azZLaTNKdDduM2tCc2s5OUhVb0Z0Tm5LSmdCaUlDX1l4WVlncWpmZE5LQU1rUlJuZ0FOLThWRdIBaEFVX3lxTE80NW1ubm1aTWc2NFNDU0xMOG94SGNISGczYkhrTGRSc0UyanozdkFpRzdlQ1NERG12MWdkT3NQd3Nma2E0MUZ3WHpBZm1mSGZfTVJ4eDdGX3NjT1RtbkVMekNUNjRZUkZp?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "135ff2c498e4",
-      "title": "Hérnia inguinal: o que é, causas, sintomas e tratamento - Portal Drauzio Varella",
-      "published": "2026-11-25T19:03:22+00:00",
-      "summary": "Hérnia inguinal: o que é, causas, sintomas e tratamento&nbsp;&nbsp;Portal Drauzio Varella",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXJObUhSYkZQRnNhRFJYSTVJZ2ZYdnpicDRuZjV5VHdRenFvVHVwcmhuTk96YlF1VFRad3FRTWY5ZlZOLXNmXzFOOElNd3pvRThTZTF0NHpVa2lHN1RmTXliZ3lrb00taHJMT0xJY09VYVV2bVpocnlaTkhsaURnbG1uZjBxU0tETkVqUy1nSDJHMXZBS3hBOU15eDFpMm0taWZSdA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "820df022324c",
-      "title": "Oncologista de 98 anos revela seu hábito para viver mais: ‘É preciso levantar-se da mesa com um pouco de fome’ - O GLOBO",
-      "published": "2026-11-25T13:09:07+00:00",
-      "summary": "Oncologista de 98 anos revela seu hábito para viver mais: ‘É preciso levantar-se da mesa com um pouco de fome’&nbsp;&nbsp;O GLOBOAos 97 anos, médico caminha 5 km por dia e explica o que faz para envelhecer com saúde&nbsp;&nbsp;Rádio ItatiaiaOncologista de 98 anos revela por que mantém caminhadas diárias e uma alimentação sem exageros&nbsp;&nbsp;O POVOAos 98 anos, oncologista revela hábito alimentar que associa à longevidade&nbsp;&nbsp;Terra\"Envelhecer bem\": A dica de longevidade de oncologista d",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcmtfeXh3TTB0ME5VWVM1dE41aDFKdGxQZmZ2YVdmb2tyZm9INTU1QnE0aHI2WVNzNU96SkRZaFRHU1Uyc1hYLVFJSDYzWmtWTnpfc0c0MEpoRDhaSl9kOUdTX1FfbzU0bTZ4UnlwZE51em0zRjM3Wk5qX2RvWlE0QWlQdmQ5cjdobWVfdnRRZm1pYU04dEZRLXVncTBoV1J4dkZaejZXMTJxT2R4S2tZdzF5U05Ra1ltc1NjWE5PY0drd1hHWjJPQm1wYi1LOW9CVXBNa0RkYkVobTZZQVlUdldrQzVTMlhwdDN2VThSTlVSbmRwZkHSAYQCQVVfeXFMTWVMR1QyVVBabERKd00yWXRHbDQxYUMyNUFOVFE1WnM3TWI5UHlYbVktS0toRXdQd3ZFSVozWVVIckllc2FiQjhRVl92clM5Y2NnM0o4blhFWXNhV3ZvUXRiZDFPNUVsU19aM3RHNXB0Y1dubmhONHNFRURiT0RWa1lWQWpObVpIUkVoNUI5SzVWYm9hc0dyUGYzWllYeUJWRG1LS1c2OUJhMnBYTUg1VVl6dG9BalNBaTE0Sk5zNUdRWmpGQ2NyZFpnOTc2YlFwUEFGTzF0eEZWTXhxN05CakR6VlpMek9iZFVrTjZMdHNMOXlfbVVKZ0RmeFhsb041bzFqdlM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0c27f7f77bd9",
-      "title": "Fluoxetina, escitalopram e duloxetina: estudo mostra diferenças na ação de antidepressivos - G1",
-      "published": "2026-11-25T07:00:56+00:00",
-      "summary": "Fluoxetina, escitalopram e duloxetina: estudo mostra diferenças na ação de antidepressivos&nbsp;&nbsp;G1Revisão de 115 estudos compara 21 antidepressivos e vê vantagem modesta de três sobre a fluoxetina&nbsp;&nbsp;Agora RNEstudo aponta melhor resposta sustentada de escitalopram e duloxetina que fluoxetina&nbsp;&nbsp;Diário do Centro do MundoEscitalopram, duloxetina e fluoxetina: estudo mostra diferenças na ação de antidepressivos&nbsp;&nbsp;Rádio Itatiaia",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmNjd295WDRzX0huSE1qR2xSLWk3ZHFxcWxkVXNGNl9ocFBoZzRTTDFtSVZXTHBDdHZ4SkVkcE1XUG9qUE5DWW1qanFXZXJQUlNHQnNDQkFTZVBfN1gxb0VHTTUyTTItVGd0MHlVY0w4WDRSelFVUjBCQWpoU1A5LUZoTlBiRVVCclZBUE5xQ2hfTXBYN05WbjZmZV9RTGlCaGZQUWUwZzE0OXRSdUdia04wNkxJV1F2aDFlWTlXQVhsci1QekFFclYxNjVYUTBYUEJXc29XSdIB5gFBVV95cUxNMVczcnEzcXJxczA4MzI2bXRIRGxValRMYkZYSUx4UmtWRF9xZGd2TURQMmREMzc5cTZmWlFVTkUyUG5vY2haZ0RVOFJIQjNDSU9aTWMzbGVTcEp5Snh5eWRnbDN6R0dWdDV0dlpEZjFvSktDTU5tUFJ4cjBkMUp6WUdRTE5IcmVWUWFkRWpScUZ1MmV2R094Y2dJeU9QNWVObFBtR244ZW9kQzVSNXFiVDJEQmk5b3ZCbUpMQUFmdVVWUU5YMFNOTEF5cENGcFRVTFF2Mjhfa3VPMVRvb3BmMWZVdmZaQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5529866c1903",
-      "title": "Por que as ondas de calor afetam mais as mulheres? - BBC",
-      "published": "2026-11-25T00:26:44+00:00",
-      "summary": "Por que as ondas de calor afetam mais as mulheres?&nbsp;&nbsp;BBCVerão pode agravar sintomas da menopausa; veja dicas de especialistas&nbsp;&nbsp;TerraPor que as ondas de calor afetam mais as mulheres? - 24/11/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloHomens ou mulheres? Entenda quem pode ser mais afetado pelas ondas de calor e por quê&nbsp;&nbsp;ExameOndas de calor podem afetar mais as mulheres; entenda os riscos e os motivos&nbsp;&nbsp;Francês News",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVdtR2E1VUpFRUpOaWx4RkF1WkloTlhZVmxmdDlXcDJMSTRkaWMtRkNjY1VnNzFPZS04MG9zQ3JZVU5jLUxoSGc3X1A2M0VzTVlfUDdFSGVuQUlWd2xiRVFn0gFnQVVfeXFMT0RwTkxVQUM1RXF4UWN0QUMzZzEtTmVTSWYzbGYtTm1Ba1BXTTlGV192c0taeW43VG51cTBhZnhnV0NOU3RvV0xzN21LTXdjOGRNTUhJT2xVZF84alM3OUVseW4xdmJNbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8c1ecf6a03e9",
-      "title": "Pela revisão do processo de aquisição da cladribina (Mavenclad) pelo Ministério da Saúde - Petição Pública Brasil",
-      "published": "2026-11-24T19:55:32+00:00",
-      "summary": "Pela revisão do processo de aquisição da cladribina (Mavenclad) pelo Ministério da Saúde&nbsp;&nbsp;Petição Pública Brasil",
-      "sources": [
-        {
-          "name": "Petição Pública Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaSWFoS0ZNZXUybmhMQ0piSW81ekVYc1pwRENKS1hqckExYVFidERQaDRpdjJVY084aHNIbzFQNHJ0RGdjejlta1BYWEdHTWFVX1Q5Vjd4OTFONlg4cE5xMTdn?oc=5"
         }
       ]
     }

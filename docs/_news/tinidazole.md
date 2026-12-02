@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Notícias sobre Tinidazole
@@ -43,6 +43,46 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 </div>
 
 ## Notícias relacionadas (120)
+
+### [Taxa de aids cai na maioria dos estados brasileiros - Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
+
+---
+
+### [Dezembro Laranja: ICS incentiva a proteção solar e alerta para os sinais do câncer de pele - ICS – Instituto Curitiba de Saúde](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXI4QVJvNnZhZ05LYWU0RVZzTXNkbmdpYVh6bG9oMnNodlh5Ul91ZElFYzZyYk4wLWNkMS1sVDVDT0Y4ajBHU0lQLWwwYVJPU1pXMU5qb2V5MU9fM2NVc2pPVUdvTHFXdnZVMDdpZGZLeW1FX2xGS2NGWmZuQzRDQUxtQnRrYWpWZi1xb1d1T0FPWmRrR3ktT0toWkN4V3lkUnp5ckhWRC1lZTdnSEVqeXlnYUFJd1BEYkE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">câncer</span>
+
+Fonte: [ICS – Instituto Curitiba de Saúde](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXI4QVJvNnZhZ05LYWU0RVZzTXNkbmdpYVh6bG9oMnNodlh5Ul91ZElFYzZyYk4wLWNkMS1sVDVDT0Y4ajBHU0lQLWwwYVJPU1pXMU5qb2V5MU9fM2NVc2pPVUdvTHFXdnZVMDdpZGZLeW1FX2xGS2NGWmZuQzRDQUxtQnRrYWpWZi1xb1d1T0FPWmRrR3ktT0toWkN4V3lkUnp5ckhWRC1lZTdnSEVqeXlnYUFJd1BEYkE?oc=5)
+
+---
+
+### [Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">câncer</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
+
+---
+
+### [Análise: No mundo, desafio da Aids é financiamento; no Brasil, é fazer prevenção chegar a quem precisa - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
+
+---
+
+### [IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+---
 
 ### [Estudo propõe novos critérios para terapia hormonal na menopausa, mas especialistas pedem cautela - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa1pKRzZiRWtwRVZjc2dteG5KOU9jU3VvQ3RXbUlfS2ZZREtsVlBxelo3YU9Bbkc1QWJyc1htTGVneFh0VlJqa01COVRaLWRuLTYtOFpYYmlpblkzcG1rRUpkRm1GVEpyUXRtWXNLTDZnR0k5Z0pwaEs4dzhIZF9JekRLS0xqRjZMNndFNXItb1BGdjVLUGx1Rjc0ZU4wcXp4RF9tYjFoYjZTT2RXM3ZZNnNaVDZjOEFsUmJBV3BxNEpyWlRfYVFmTFVkQ3dZRlRYTE5lc1RvSEU1VFptd3ZPU2NGRVV3TlpTUXl5eE1B?oc=5)
 
@@ -961,46 +1001,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUFaSnZ1Q3lZcXU
 2026-11-02 <span class="news-indication-tag">câncer</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLWVlSjFYYVZhTmc0NXI5ZExsblRZblJtNEh5N1JLWk45ZnprcmVEYV92cUJROHYxNUVkSnhjU0F2b1ZtZ3VhaW11Zkd1ak9JaFpKbzNqTlFWN0tLVzBzbkd4bnpwd29ZcGtxWVNoSlY4NGxSMVBaQVdXRlc2NVJJSlVuVTROWWVSV0hmRktGQVl2X1hPWlRVUlpoX1RPbTFUY0RTOVlpbHlicFluR004eXJRVlN6Q0c5ek5Xd0lLdF8wMF9FSS1vaE03RWZxX0JTdy1ZeEpMMHA0NkkybFQ3Ti0xVkktbjdfU2dPSWhyNDUxWktqUzl6aWpjMA?oc=5)
-
----
-
-### [Remédio para câncer de pulmão pode evitar avanço da doença por 7 anos - CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYURTdGNEdzRKdTdlejBFRFNqcXV2QWp5RTZQMXdvc2g3ZkVHRzFrdnNxMzNvYVRqOXRycHFQTEJtNHRjNDF0NUUwUG9IblN0OUE3NUNrNTBMOXRYeTViS1l1YWRZLWs1aDliX3lZNEhDSzRQUG5sYklnNG5KcFRYZ1BGYlJrZkttR2JxVURkTTg2OG43V3ktekRkOHJnRkhVUGIwcnA4RWs?oc=5)
-
-2026-11-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYURTdGNEdzRKdTdlejBFRFNqcXV2QWp5RTZQMXdvc2g3ZkVHRzFrdnNxMzNvYVRqOXRycHFQTEJtNHRjNDF0NUUwUG9IblN0OUE3NUNrNTBMOXRYeTViS1l1YWRZLWs1aDliX3lZNEhDSzRQUG5sYklnNG5KcFRYZ1BGYlJrZkttR2JxVURkTTg2OG43V3ktekRkOHJnRkhVUGIwcnA4RWs?oc=5)
-
----
-
-### [Câncer de Próstata Matou 50 Homens por Dia no País em 2025 - Forbes Brasil](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0YtT1pVel9zLUtvTUJnNVVuR29RX1c2b3VxS2FfZ0JpRFlZd1BHTlJnM1FGZEs3Vm56bjVlQWlsY0d4a2J6ZFAzVGswWF9fQ2hNd3F6VXJ4QTRMc2FpbmxBZkJFV1FfaXpvbHVadktsR05zUXhLTWNsRlJlZmhEaHNid2ZjM19QeWM1eDNyeWlFb0d6TnA3cWVZMzRqTUM5dzI2ZQ?oc=5)
-
-2026-11-01 <span class="news-indication-tag">câncer</span>
-
-Fonte: [Forbes Brasil](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0YtT1pVel9zLUtvTUJnNVVuR29RX1c2b3VxS2FfZ0JpRFlZd1BHTlJnM1FGZEs3Vm56bjVlQWlsY0d4a2J6ZFAzVGswWF9fQ2hNd3F6VXJ4QTRMc2FpbmxBZkJFV1FfaXpvbHVadktsR05zUXhLTWNsRlJlZmhEaHNid2ZjM19QeWM1eDNyeWlFb0d6TnA3cWVZMzRqTUM5dzI2ZQ?oc=5)
-
----
-
-### [Câncer de próstata matou 50 homens por dia no país em 2025 - Agência Brasil](https://news.google.com/rss/articles/CBMiswFBVV95cUxORDM3TmhtZm5oVFVaZnpMTnZpQkRKXzBvTmN0YTY1dkdCYlNOOFRtNXhUZGZZTkZwd3ZqQ3Q1Y2hFQXJLOW9jVU9mNGVsaEhJdEdBMzNVUENLNmhzOTBlTTk2TFBTX19lMW9OM2lZQ1U0R2p0QTFybUctcVg3aS11SXlDcy05eHZSa2dYaThYbUFsX3RaWi1SUGlldHlIN2k2Ulg1MU85ZldfNmloQlJwcWduMA?oc=5)
-
-2026-11-01 <span class="news-indication-tag">câncer</span>
-
-Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiswFBVV95cUxORDM3TmhtZm5oVFVaZnpMTnZpQkRKXzBvTmN0YTY1dkdCYlNOOFRtNXhUZGZZTkZwd3ZqQ3Q1Y2hFQXJLOW9jVU9mNGVsaEhJdEdBMzNVUENLNmhzOTBlTTk2TFBTX19lMW9OM2lZQ1U0R2p0QTFybUctcVg3aS11SXlDcy05eHZSa2dYaThYbUFsX3RaWi1SUGlldHlIN2k2Ulg1MU85ZldfNmloQlJwcWduMA?oc=5)
-
----
-
-### [Comprimido diário alcança resultado inédito no câncer que mais mata no Brasil e muda futuro de pacientes](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb1dFYmVGZUFzNTlGY2dNVnJmWUJCTm15XzVRY0RfV2dzS2hYZVRTR0VvbVVSendHNEVwcDZ3eTdpblR0d0FVTWxsVlBBRkFFUzZLb1RpTHdLLXNQLUVZdWR6Sms5TjVZT0RZR2VWaU82ZEFUYUpoOG1USTZLdXh1WVZqTHN3M2U3MmVoMWVQbE5uU1R3TGxseFAwaGpUcGVlX2VaN2kzQlRLbmNLUk01NXpoVHJXNkN1cEZ2V210YjlxZXc1ejNCZWVBSjViMW8xbDFaY3lUa3ItZ1lRbzYyakdVSUhVZWR4OW9UcNIB-wFBVV95cUxPbmpxLVpKU2ZSZVp6TUI5c0lJaWN0eEpERks4MW5icjVhNktSQ2JoNktYaGg2Um1vWGxhMjQxc3dmOFN5eFRmdHJKTEUxeWctOVpZeEU4Y1ZNZDlyeF96ODJaSW13SnlaeHMwc29iMFM4b1J4WXQ1b3lhUmt2ZUdwUnY3WUN4SHowRHd5WjZtX21wUkRnT0hjZmNmSmpoZTN5WHYxV2R0ODFhUE8zRWJkcUxMcUk5R2RpS25pMGxzQW9jSzRSMXM5UEsxbjFZcUR3TkFTbVNtdTRPVEdiMk9GbkV5bk5lVTF5d2xoX1N5TjFvd0RyV1BWQU53dw?oc=5)
-
-2026-11-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb1dFYmVGZUFzNTlGY2dNVnJmWUJCTm15XzVRY0RfV2dzS2hYZVRTR0VvbVVSendHNEVwcDZ3eTdpblR0d0FVTWxsVlBBRkFFUzZLb1RpTHdLLXNQLUVZdWR6Sms5TjVZT0RZR2VWaU82ZEFUYUpoOG1USTZLdXh1WVZqTHN3M2U3MmVoMWVQbE5uU1R3TGxseFAwaGpUcGVlX2VaN2kzQlRLbmNLUk01NXpoVHJXNkN1cEZ2V210YjlxZXc1ejNCZWVBSjViMW8xbDFaY3lUa3ItZ1lRbzYyakdVSUhVZWR4OW9UcNIB-wFBVV95cUxPbmpxLVpKU2ZSZVp6TUI5c0lJaWN0eEpERks4MW5icjVhNktSQ2JoNktYaGg2Um1vWGxhMjQxc3dmOFN5eFRmdHJKTEUxeWctOVpZeEU4Y1ZNZDlyeF96ODJaSW13SnlaeHMwc29iMFM4b1J4WXQ1b3lhUmt2ZUdwUnY3WUN4SHowRHd5WjZtX21wUkRnT0hjZmNmSmpoZTN5WHYxV2R0ODFhUE8zRWJkcUxMcUk5R2RpS25pMGxzQW9jSzRSMXM5UEsxbjFZcUR3TkFTbVNtdTRPVEdiMk9GbkV5bk5lVTF5d2xoX1N5TjFvd0RyV1BWQU53dw?oc=5)
-
----
-
-### [Câncer de intestino: avanços da medicina trazem novas opções de tratamento](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDZXaFJETFZiRzAtWlNsaHoyZHdUVmdTZGNfVVhKQXdsc3NKTVl4T2NLajB1UlhOektVLTZjRmVxbzZfX2RrV3VEQ0hzaV83cVdYSUNhRlF4RXVYck1tSmVwU3E2azVIdDhSSnYwRDhMal9EdEhIdTVHb1VzeXZYNmdlZWNaVFdtc19ndDNMRGctbkw4NDNNNFMzNG9XUXhtUl8xYk1iUnZISkVZbnd1ZW02QkJPdVB6NWNWZGViekIwVEtDUGw1bm9ZX1U?oc=5)
-
-2026-11-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de reto</span> <span class="news-indication-tag">câncer retal</span>
-
-Fonte: [R7](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDZXaFJETFZiRzAtWlNsaHoyZHdUVmdTZGNfVVhKQXdsc3NKTVl4T2NLajB1UlhOektVLTZjRmVxbzZfX2RrV3VEQ0hzaV83cVdYSUNhRlF4RXVYck1tSmVwU3E2azVIdDhSSnYwRDhMal9EdEhIdTVHb1VzeXZYNmdlZWNaVFdtc19ndDNMRGctbkw4NDNNNFMzNG9XUXhtUl8xYk1iUnZISkVZbnd1ZW02QkJPdVB6NWNWZGViekIwVEtDUGw1bm9ZX1U?oc=5)
 
 ---
 
