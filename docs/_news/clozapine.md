@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre Clozapine
@@ -45,7 +45,9 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 
 ### [Subtipo de depressão ligado ao sono atinge 1 em cada 4 em estudo; remédios comuns são ineficientes](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
 
-2026-11-24 <span class="news-indication-tag">transtorno bipolar</span> <span class="news-indication-tag">bipolar</span>
+2026-11-24 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
 
@@ -80,6 +82,11 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcU
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

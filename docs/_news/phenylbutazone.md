@@ -1,103 +1,16 @@
 ---
-layout: default
-title: "Notícias sobre Phenylbutazone"
-parent: Notícias de Saúde
-nav_exclude: true
-description: "Notícias de saúde relacionadas com Phenylbutazone. 3 indicações previstas."
+layout: id_redirect
 permalink: /news/phenylbutazone/
-last_modified_at: 2026-11-21
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Notícias sobre Phenylbutazone
-
-[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
-
----
-
-<p class="key-answer" data-question="Que notícias há sobre Phenylbutazone?">
-<strong>Phenylbutazone</strong> tem atualmente <strong>3 notícias</strong> e 3 indicações previstas.
-</p>
-
-<div class="key-takeaway">
-Esta página combina as indicações previstas por IA para Phenylbutazone com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
-</div>
-
-<div class="drug-info-card">
-<strong>Informações do medicamento</strong>
-<ul>
-<li><strong>Nível de evidência</strong>: L5</li>
-<li><strong>Indicações previstas (3)</strong>:<ul>
-<li>Síndrome de microftalmia colobomatosa com displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
-<li>Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome)</li>
-<li>Colangite Esclerosante (sclerosing cholangitis)</li>
-</ul></li>
-</ul>
-<p><a href="{{ '/drugs/phenylbutazone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
-</div>
-
-## Notícias relacionadas (3)
-
-### ['É a reta?' Como caneta emagrecedora virou 'queridinha' se ainda nem existe](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
-
-2026-11-21 <span class="news-drug-tag">TIRZEPATIDA</span> <span class="news-indication-tag">osteoartrite</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
-
----
-
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span> <span class="news-indication-tag">artrite</span>
-
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
----
-
-### [Retatrutida reduz dores no joelho em pelo menos 50%, mostra estudo - CNN Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnN5YW5PNm9NNGVaZzhsMG1MWTZiTkhRb2EyOFZXTVhfYTc3V1FtLTF0ZXRHcEVSRzAxc01tTU1oM2ZIWjgyQjZDZERyUS0wdnhrQjZWNTNodXlfSDlmOGdVZVZzS0tsYk5velhMZEpqYzNyV25RZVZpWjhyZmZPYjRUZllkT0xNMFVFOURlV256dktNWFhRQkFBaXNoQWN5X0E?oc=5)
-
-2026-11-11 <span class="news-indication-tag">artrose</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnN5YW5PNm9NNGVaZzhsMG1MWTZiTkhRb2EyOFZXTVhfYTc3V1FtLTF0ZXRHcEVSRzAxc01tTU1oM2ZIWjgyQjZDZERyUS0wdnhrQjZWNTNodXlfSDlmOGdVZVZzS0tsYk5velhMZEpqYzNyV25RZVZpWjhyZmZPYjRUZllkT0xNMFVFOURlV256dktNWFhRQkFBaXNoQWN5X0E?oc=5)
-
----
-
-
-<div class="disclaimer">
-<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
-</div>
-
-<style>
-.indication-matched {
-  background: #fff3e0;
-  padding: 4px 8px;
-  border-radius: 4px;
-  border-left: 3px solid #ff9800;
-}
-.indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 0.8em;
-  margin-left: 8px;
-}
-.news-indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-.news-drug-tag {
-  display: inline-block;
-  background: #1565c0;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-</style>
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/phenylbutazone/">
+<meta http-equiv="refresh" content="0; url=/drugs/phenylbutazone/">
+<script>location="/drugs/phenylbutazone/"</script>
+<a href="/drugs/phenylbutazone/">/drugs/phenylbutazone/</a>
+</html>

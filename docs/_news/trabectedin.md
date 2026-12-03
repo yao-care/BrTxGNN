@@ -1,0 +1,222 @@
+---
+layout: default
+title: "Notícias sobre Trabectedin"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde relacionadas com Trabectedin. 1 indicações previstas."
+permalink: /news/trabectedin/
+last_modified_at: 2026-12-03
+---
+
+# Notícias sobre Trabectedin
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Trabectedin?">
+<strong>Trabectedin</strong> tem atualmente <strong>14 notícias</strong> e 1 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Trabectedin com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (1)</strong>:<ul>
+<li>carcinoma de mama feminino (female breast carcinoma)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/trabectedin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (14)
+
+### [IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
+
+---
+
+### [GLP-1 reduz o risco de recidiva do câncer de mama?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
+
+---
+
+### [SBM alerta sobre riscos da terapia hormonal na menopausa em mulheres que já tiveram câncer de mama - Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
+
+---
+
+### [Câncer de mama tem risco reduzido com a amamentação - Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
+
+2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
+
+---
+
+### [“Eu quero ver minha sobrinha crescer”: a história de Maria Paula e o acesso ao tratamento do câncer de mama no SUS - Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
+
+2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
+
+---
+
+### [Estudo de aluna da UMC aponta relação entre amamentação e redução do risco de câncer de mama - Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
+
+2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
+
+---
+
+### [Dia Nacional de Combate ao Câncer: 6 alimentos que ajudam a reduzir o risco da doença - O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
+
+---
+
+### [FDA aprova primeiro remédio novo em 20 anos para câncer de mama em fase inicial; preço pode chegar a R$ 120 mil por mês](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
+
+2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
+
+---
+
+### [Como age o novo medicamento aprovado pela Anvisa para tratar câncer de mama](https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ24zX3ZHalV0MTF6MGZDLVRrTjJGQUZuZlZhMzU5dVZ4UVc4VXR2bmRIOE94V1czVmVrSkdodm83V0VsTXc0Zm1iTXlpbGxKaW95aUd0eVhHbnpORWVWbnV6Nm9GTmVGRHRFa0k3dzQyVndyR3VVdU9jMEVnanIxUXQ0TWg1LWtkaUItbWlkekoxaTU1cWJEcTU5SmNFVTNwazFXNTR0LTRBTjE3YVdNT3NFMEdqVmJ6N2ctTTRmWEFMSDdxeHfSAdQBQVVfeXFMTUk3VDRwSFRubHhrYWo2LW56emVGeC1wRWszVkU2bElnd0tjMW5QQS15eXg0bTA4ZHdKblVCV0tDT0prdS1kRUR1Mm0xZEItTVJYbC1SS0lMTkZ6Ny1pYkJhUzdMQUxOMzlUaUU4OHVFZGV0LVlLTHRpOEtwVDZfNVUxRWNnc0pQT3ZMU19CTXphNnlWLThUNjhlOHF2WEo2Mm9lRlZjY1pkZkFTa2lRMVlsdC1xeEktSlVzZ2k3NUJuTlVtZ0lqcVhuNTYyNzlDZlJDRHA?oc=5)
+
+2026-11-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ24zX3ZHalV0MTF6MGZDLVRrTjJGQUZuZlZhMzU5dVZ4UVc4VXR2bmRIOE94V1czVmVrSkdodm83V0VsTXc0Zm1iTXlpbGxKaW95aUd0eVhHbnpORWVWbnV6Nm9GTmVGRHRFa0k3dzQyVndyR3VVdU9jMEVnanIxUXQ0TWg1LWtkaUItbWlkekoxaTU1cWJEcTU5SmNFVTNwazFXNTR0LTRBTjE3YVdNT3NFMEdqVmJ6N2ctTTRmWEFMSDdxeHfSAdQBQVVfeXFMTUk3VDRwSFRubHhrYWo2LW56emVGeC1wRWszVkU2bElnd0tjMW5QQS15eXg0bTA4ZHdKblVCV0tDT0prdS1kRUR1Mm0xZEItTVJYbC1SS0lMTkZ6Ny1pYkJhUzdMQUxOMzlUaUU4OHVFZGV0LVlLTHRpOEtwVDZfNVUxRWNnc0pQT3ZMU19CTXphNnlWLThUNjhlOHF2WEo2Mm9lRlZjY1pkZkFTa2lRMVlsdC1xeEktSlVzZ2k3NUJuTlVtZ0lqcVhuNTYyNzlDZlJDRHA?oc=5)
+
+---
+
+### [Como age o novo medicamento aprovado pela Anvisa para tratar câncer de mama](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2NYaFFfRzRIdUV6aHdJY1FtUUt2ZjVWUDF0Mk5EUGY0WXFGeWxXWFhHMXRhVmdQR05SeGhvdDg2U0x6Q1o3WWhqMXdfelpuR3BNMWl0SE12YkQ2S2JLYVZWa3M1RFBTSTc5ZzRhN25BczBCcmMza1FOSGExeXJXX2k2U0NZb0luV09hQmZlakJrQ2FONFlwd1pZbG1OWVdhSEdfTW1vcUgtaEFRQkh1QjNHS1hkOGpiT1JNVnJYekxrNzRCV0t4Z2VxVE1LV2F4Q2FoS3pCbk1tMEROdkE?oc=5)
+
+2026-11-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2NYaFFfRzRIdUV6aHdJY1FtUUt2ZjVWUDF0Mk5EUGY0WXFGeWxXWFhHMXRhVmdQR05SeGhvdDg2U0x6Q1o3WWhqMXdfelpuR3BNMWl0SE12YkQ2S2JLYVZWa3M1RFBTSTc5ZzRhN25BczBCcmMza1FOSGExeXJXX2k2U0NZb0luV09hQmZlakJrQ2FONFlwd1pZbG1OWVdhSEdfTW1vcUgtaEFRQkh1QjNHS1hkOGpiT1JNVnJYekxrNzRCV0t4Z2VxVE1LV2F4Q2FoS3pCbk1tMEROdkE?oc=5)
+
+---
+
+### [Anvisa aprova novo medicamento para tratar câncer de mama - Agência Brasil](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTc5TE5ocGdjUkV3R25PNlZKX3c0UE5vbVlZdlR1MFZualdjbm1wLU1YWTNxQXp4WjIzbFh5Zy1uaVNzNlBpbUlLcjE4VHVKdUtBcWNrbTBWU1FXUkdQVUtOTkJFdFFBWDhGNWU2cUxtTFhaQ2s0S2JtMm9FWHNnSXdWdGRmeEszU25VTG9zZkZvT1JGM2x0QTdSUmJ6SDBlUmluczV2Q3RUVnZZcmVXWldB?oc=5)
+
+2026-11-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTc5TE5ocGdjUkV3R25PNlZKX3c0UE5vbVlZdlR1MFZualdjbm1wLU1YWTNxQXp4WjIzbFh5Zy1uaVNzNlBpbUlLcjE4VHVKdUtBcWNrbTBWU1FXUkdQVUtOTkJFdFFBWDhGNWU2cUxtTFhaQ2s0S2JtMm9FWHNnSXdWdGRmeEszU25VTG9zZkZvT1JGM2x0QTdSUmJ6SDBlUmluczV2Q3RUVnZZcmVXWldB?oc=5)
+
+---
+
+### [Câncer de mama atravessou três gerações de uma família: como a genética pode ajudar a antecipar o diagnóstico?](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYU1LUXZaSFFtZ0p3WUZacnAzbTMxNHNwR0p3M3dpb0FuelRhUXdNTjdGZDBnci1HaTBBNHhfZ3VkUFpYZlE2T01EeGozdUg0ZnNKbUxfcm02eVVuV295RjZTRzB0MWNvR1RQdzRMS0RfbDlfYURMaktwVE5RUmJlbVlHOEJnc0NSMnRiaFF2MWE1OF9GSVVNVFV1YzNFSmtnNHNiSFRPY0FSS241ZW9XYk1UUW9NZmRoUTFMNDZtTTI4VVpOT3hBTE45SFRRcXZ0UjNUeWU1RWVjaUs3VHk3eWNHcVl0WGZDUDJXUWp5cVpFZw?oc=5)
+
+2026-11-17 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYU1LUXZaSFFtZ0p3WUZacnAzbTMxNHNwR0p3M3dpb0FuelRhUXdNTjdGZDBnci1HaTBBNHhfZ3VkUFpYZlE2T01EeGozdUg0ZnNKbUxfcm02eVVuV295RjZTRzB0MWNvR1RQdzRMS0RfbDlfYURMaktwVE5RUmJlbVlHOEJnc0NSMnRiaFF2MWE1OF9GSVVNVFV1YzNFSmtnNHNiSFRPY0FSS241ZW9XYk1UUW9NZmRoUTFMNDZtTTI4VVpOT3hBTE45SFRRcXZ0UjNUeWU1RWVjaUs3VHk3eWNHcVl0WGZDUDJXUWp5cVpFZw?oc=5)
+
+---
+
+### [Câncer de mama atravessou três gerações de uma família: como a genética pode ajudar a antecipar o diagnóstico?](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYU1LUXZaSFFtZ0p3WUZacnAzbTMxNHNwR0p3M3dpb0FuelRhUXdNTjdGZDBnci1HaTBBNHhfZ3VkUFpYZlE2T01EeGozdUg0ZnNKbUxfcm02eVVuV295RjZTRzB0MWNvR1RQdzRMS0RfbDlfYURMaktwVE5RUmJlbVlHOEJnc0NSMnRiaFF2MWE1OF9GSVVNVFV1YzNFSmtnNHNiSFRPY0FSS241ZW9XYk1UUW9NZmRoUTFMNDZtTTI4VVpOT3hBTE45SFRRcXZ0UjNUeWU1RWVjaUs3VHk3eWNHcVl0WGZDUDJXUWp5cVpFZ9IBgAJBVV95cUxNMXRiTFB6OHZyUjFJeG1mN2hROVJ0ZW9qay1UeTRTZUQtZW43cEZvc2tkTC1uSllwQ2pGT2NCT3FKQjh4cUdQTEdSZjJBSlkxcHBuUEVYZnZwUGpJY3RONXdZMF9YdmhtT2pQWGNpQXFZajRHSmpWV2EyTDJDSW1iNTcwOU1CYnlpeF9GazVQbXhEZzRwcjA5OHA3cG5iYUQyVkdtS3NiMnFsWkhCMlZtMVRDT3pHMEt1SG1jMHI3dlRLeU1zSEt6Q1JtMnJXbDV3NDhTdUVGRGlnQ0lRWldXSVpVc1F6dGxyMm9ES25NWFRGbDlsYVAxVHVTMlpLVWxx?oc=5)
+
+2026-11-17 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYU1LUXZaSFFtZ0p3WUZacnAzbTMxNHNwR0p3M3dpb0FuelRhUXdNTjdGZDBnci1HaTBBNHhfZ3VkUFpYZlE2T01EeGozdUg0ZnNKbUxfcm02eVVuV295RjZTRzB0MWNvR1RQdzRMS0RfbDlfYURMaktwVE5RUmJlbVlHOEJnc0NSMnRiaFF2MWE1OF9GSVVNVFV1YzNFSmtnNHNiSFRPY0FSS241ZW9XYk1UUW9NZmRoUTFMNDZtTTI4VVpOT3hBTE45SFRRcXZ0UjNUeWU1RWVjaUs3VHk3eWNHcVl0WGZDUDJXUWp5cVpFZ9IBgAJBVV95cUxNMXRiTFB6OHZyUjFJeG1mN2hROVJ0ZW9qay1UeTRTZUQtZW43cEZvc2tkTC1uSllwQ2pGT2NCT3FKQjh4cUdQTEdSZjJBSlkxcHBuUEVYZnZwUGpJY3RONXdZMF9YdmhtT2pQWGNpQXFZajRHSmpWV2EyTDJDSW1iNTcwOU1CYnlpeF9GazVQbXhEZzRwcjA5OHA3cG5iYUQyVkdtS3NiMnFsWkhCMlZtMVRDT3pHMEt1SG1jMHI3dlRLeU1zSEt6Q1JtMnJXbDV3NDhTdUVGRGlnQ0lRWldXSVpVc1F6dGxyMm9ES25NWFRGbDlsYVAxVHVTMlpLVWxx?oc=5)
+
+---
+
+### [Mamografia pode fazer mais do que detectar câncer de mama e também fornece pistas sobre a saúde cardíaca - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeE1tUDRKYVpVTHVrNmtabzNZOG9WdFIyWDIzc3E5YVUyLWJaTUhSMmtvZnBsaU5iWlFaa3hMNkdDOFpGdFRpRHp0WVJnOHhKVXloTnV0VnRld0hCMWR5Qm50dElpeWRfLUlpXzd4YmVJRFpVV1g2QTAtanhsQnp6dXlRRmNtZHZrTGRJUkN5MVdOclpTY045UXprdXBQUWhfNXdaUGFkclhXMGpHNXRZVE1HU0M0TFllTFdlWjFUMnZzY2hHbkM0Uy1qQlY1bndfV29haE4wN3RhZWpQbjNtbGJiZzl0VGtMYnVpNlpwWGJWNl9YdTg5YWN3?oc=5)
+
+2026-11-10 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeE1tUDRKYVpVTHVrNmtabzNZOG9WdFIyWDIzc3E5YVUyLWJaTUhSMmtvZnBsaU5iWlFaa3hMNkdDOFpGdFRpRHp0WVJnOHhKVXloTnV0VnRld0hCMWR5Qm50dElpeWRfLUlpXzd4YmVJRFpVV1g2QTAtanhsQnp6dXlRRmNtZHZrTGRJUkN5MVdOclpTY045UXprdXBQUWhfNXdaUGFkclhXMGpHNXRZVE1HU0M0TFllTFdlWjFUMnZzY2hHbkM0Uy1qQlY1bndfV29haE4wN3RhZWpQbjNtbGJiZzl0VGtMYnVpNlpwWGJWNl9YdTg5YWN3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

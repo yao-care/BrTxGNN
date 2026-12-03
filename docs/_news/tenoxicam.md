@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tenoxicam. 8 indicações previstas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>2 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>3 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,27 +34,41 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>alopecia</li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 queda de cabelo</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
 
-### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
+### [Calvície: pente desenvolvido na China supera minoxidil e finasterida em testes com ratos](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5wYnNPUTlGQVpLM1pyLTcwUGxjUkpJdG9wOUI5R01UMEhNQ0FjbzZNQkl3OHVMR2tLZnRhUGgxTGEzcEhmNzhFWXVQME16SVBOazFEQ3E4UmFBYTJxWGgxRWozX0tVN2xxandWUUp0ZUh2U1RfcFV2TF93RThGakM3QzNLZmFTRWxPR3I4M3RYeGF6QlVaTmtFNERFTjllZ0dUVXNNSHoxRFczZTI4VFQ3NGhVMjd3YjFQQkxR0gHMAUFVX3lxTE1wcGxxMFJ1M29oNmxVa0tlQU5ZVG1BbzRUbDMwZGtpcU9BMHVvY2d4YVhHNmFfN3ZOa2p1NEozOUlrLVhOSTZwS3VFaTJpV0VOdzhNbWEtVDVRVXlBekpmLVc4UkhKSFZjei1seWNBXzZzM0ZnZWdsOEJ3QjdkU2tmLWdqU0dCOFlDYlFzaUQzcmNRRkp4cnFRSC03UUVqWUdHRUJveU9PcVE4d0s1WUVvT0gxbENmSHo1WWd3MXd1N1kzYTM3QTFoX0tQNQ?oc=5)
 
-2026-11-18 <span class="news-indication-tag">artrite</span>
+2026-11-23 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
 
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5wYnNPUTlGQVpLM1pyLTcwUGxjUkpJdG9wOUI5R01UMEhNQ0FjbzZNQkl3OHVMR2tLZnRhUGgxTGEzcEhmNzhFWXVQME16SVBOazFEQ3E4UmFBYTJxWGgxRWozX0tVN2xxandWUUp0ZUh2U1RfcFV2TF93RThGakM3QzNLZmFTRWxPR3I4M3RYeGF6QlVaTmtFNERFTjllZ0dUVXNNSHoxRFczZTI4VFQ3NGhVMjd3YjFQQkxR0gHMAUFVX3lxTE1wcGxxMFJ1M29oNmxVa0tlQU5ZVG1BbzRUbDMwZGtpcU9BMHVvY2d4YVhHNmFfN3ZOa2p1NEozOUlrLVhOSTZwS3VFaTJpV0VOdzhNbWEtVDVRVXlBekpmLVc4UkhKSFZjei1seWNBXzZzM0ZnZWdsOEJ3QjdkU2tmLWdqU0dCOFlDYlFzaUQzcmNRRkp4cnFRSC03UUVqWUdHRUJveU9PcVE4d0s1WUVvT0gxbENmSHo1WWd3MXd1N1kzYTM3QTFoX0tQNQ?oc=5)
 
 ---
 
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
+### [Calvície: cientistas criam pente elétrico para fazer o cabelo crescer - O GLOBO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUZsakRxQk11aXhnQ0ZwSXRXNnplbEp3YXMtT051Ul81OEJfS2luVHR5N0stNWM4QmtWczJUWW9faFNCWWtzckl1MUdmLUtyRnNlTzV4WW80eUFoc1BtMi1LbWItcGo5TllMNTNNWlpXTGRaWExKZ0h1aVVjdnRuN0FqOG9tWC1mRjFSOEluWkdQQV9SamJxaF9nY1NFeks1cGYtTUhHaWRGOHJlQ0lOUk1pV1ZxUzZrYVdYYng5UE1oQdIB0AFBVV95cUxNdUhPRUNFVzhseFpoZnQyTjJYOTBFdFlJZmczdU1tcnVPVDNSOHZMQk81UTZfNEp3OHUzN0xPT0ZkaFFnUV9PODdnWjdDWUhzM0RKTktBTC1hTWtMcGZ6dnk1OG5Kclp3SkpQWElhSTREeGF5OGRUajdaSkJuMFZLOVV1elBrTmR0MmdMc2dOMVZEVkRuUnVybS03WE5oaEIyeXhZb3pYdXVVV04yaUdoSC1jVnRfUFZWZVFwUl96RVBWQW1COU8zWnFBT1BfUzl2?oc=5)
 
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span> <span class="news-indication-tag">artrite</span>
+2026-11-16 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
 
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUZsakRxQk11aXhnQ0ZwSXRXNnplbEp3YXMtT051Ul81OEJfS2luVHR5N0stNWM4QmtWczJUWW9faFNCWWtzckl1MUdmLUtyRnNlTzV4WW80eUFoc1BtMi1LbWItcGo5TllMNTNNWlpXTGRaWExKZ0h1aVVjdnRuN0FqOG9tWC1mRjFSOEluWkdQQV9SamJxaF9nY1NFeks1cGYtTUhHaWRGOHJlQ0lOUk1pV1ZxUzZrYVdYYng5UE1oQdIB0AFBVV95cUxNdUhPRUNFVzhseFpoZnQyTjJYOTBFdFlJZmczdU1tcnVPVDNSOHZMQk81UTZfNEp3OHUzN0xPT0ZkaFFnUV9PODdnWjdDWUhzM0RKTktBTC1hTWtMcGZ6dnk1OG5Kclp3SkpQWElhSTREeGF5OGRUajdaSkJuMFZLOVV1elBrTmR0MmdMc2dOMVZEVkRuUnVybS03WE5oaEIyeXhZb3pYdXVVV04yaUdoSC1jVnRfUFZWZVFwUl96RVBWQW1COU8zWnFBT1BfUzl2?oc=5)
+
+---
+
+### [Olheiras, queda de cabelo e cansaço: o que esses sinais podem revelar sobre sua saúde - O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXhrZ3pkLUdnTjJFZ1FQa0tOWVZDR3owMW1sRmo5ZVduRFNWVmdNSzVzVE5Ed1I3Y09iOUJ3WWFlYVpGWE1XUnNqWlZ0VW5vV0NiM2RFc0FjeXY3S3VzRWRtUTF0TmdFRkh2bC1FRUtBX2ZhUEI1UXF0MXRNOTlsTmxxTzlUaUkxR2hjbVlmdFVLSDVLOWh2bklhcjBUN3R3QzVuMlFZZWwwbFNFdE9nTElrSXJHNTJsR1VQbTFMdjhfSGtZWkZTR292V0hVQ1V3bkUw0gHiAUFVX3lxTFBQc0I5RDRNNVFCSjZyN1pLUEZoMG5XRlpSTUhwVGxkVVhxZDdGRjVOOGlPUXVoWFU1NXlFbXBUYjFycng5cGxFUTZOVXlaeXlMSHpIUlhmS1BuSTMyZlFtLVlGNnVDakNEYmZBYlBlS3dPTFI1VEpDaVJQaVZ0RjZXMWI4cVRBRFhjTE01aGZia1pqSmE5VmxIaEVULVF0REZlSFU2TlUycjVub3dnLVVYUDBCSDU4bW5OMlpzT3d2eHBteTZrZnpYU2Y5SUI1VHc5c25BZnphQXh0bFRheUNLMnc?oc=5)
+
+2026-11-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXhrZ3pkLUdnTjJFZ1FQa0tOWVZDR3owMW1sRmo5ZVduRFNWVmdNSzVzVE5Ed1I3Y09iOUJ3WWFlYVpGWE1XUnNqWlZ0VW5vV0NiM2RFc0FjeXY3S3VzRWRtUTF0TmdFRkh2bC1FRUtBX2ZhUEI1UXF0MXRNOTlsTmxxTzlUaUkxR2hjbVlmdFVLSDVLOWh2bklhcjBUN3R3QzVuMlFZZWwwbFNFdE9nTElrSXJHNTJsR1VQbTFMdjhfSGtZWkZTR292V0hVQ1V3bkUw0gHiAUFVX3lxTFBQc0I5RDRNNVFCSjZyN1pLUEZoMG5XRlpSTUhwVGxkVVhxZDdGRjVOOGlPUXVoWFU1NXlFbXBUYjFycng5cGxFUTZOVXlaeXlMSHpIUlhmS1BuSTMyZlFtLVlGNnVDakNEYmZBYlBlS3dPTFI1VEpDaVJQaVZ0RjZXMWI4cVRBRFhjTE01aGZia1pqSmE5VmxIaEVULVF0REZlSFU2TlUycjVub3dnLVVYUDBCSDU4bW5OMlpzT3d2eHBteTZrZnpYU2Y5SUI1VHc5c25BZnphQXh0bFRheUNLMnc?oc=5)
 
 ---
 
@@ -87,6 +101,11 @@ Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

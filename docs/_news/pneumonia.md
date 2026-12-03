@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre pneumonia"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pneumonia. 2 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre pneumonia. 2 notícias, 1 medicamentos relacionados."
 permalink: /news/pneumonia/
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre pneumonia
@@ -15,21 +15,18 @@ last_modified_at: 2026-11-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre pneumonia?">
-<strong>pneumonia</strong> tem atualmente <strong>2 notícias</strong> e 4 medicamentos relacionados.
+<strong>pneumonia</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «pneumonia» e lista os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença.
+Esta página reúne as notícias de saúde mais recentes sobre «pneumonia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
-<strong>Relatórios de medicamentos relacionados</strong>
-<p>As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:</p>
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/clobutinol/' | relative_url }}">Clobutinol</a></li>
-<li><a href="{{ '/drugs/ganciclovir/' | relative_url }}">Ganciclovir</a></li>
-<li><a href="{{ '/drugs/oseltamivir/' | relative_url }}">Oseltamivir</a></li>
-<li><a href="{{ '/drugs/tazobactam/' | relative_url }}">Tazobactam</a></li>
 </ul>
 </div>
 

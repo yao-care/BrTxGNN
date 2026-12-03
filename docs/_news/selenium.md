@@ -1,109 +1,16 @@
 ---
-layout: default
-title: "Notícias sobre Selenium"
-parent: Notícias de Saúde
-nav_exclude: true
-description: "Notícias de saúde relacionadas com Selenium. 1 indicações previstas."
+layout: id_redirect
 permalink: /news/selenium/
-last_modified_at: 2026-11-18
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Notícias sobre Selenium
-
-[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
-
----
-
-<p class="key-answer" data-question="Que notícias há sobre Selenium?">
-<strong>Selenium</strong> tem atualmente <strong>4 notícias</strong> e 1 indicações previstas.
-</p>
-
-<div class="key-takeaway">
-Esta página combina as indicações previstas por IA para Selenium com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
-</div>
-
-<div class="drug-info-card">
-<strong>Informações do medicamento</strong>
-<ul>
-<li><strong>Nível de evidência</strong>: L4</li>
-<li><strong>Indicações previstas (1)</strong>:<ul>
-<li>colangite esclerosante (sclerosing cholangitis)</li>
-</ul></li>
-</ul>
-<p><a href="{{ '/drugs/selenium/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
-</div>
-
-## Notícias relacionadas (4)
-
-### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
-2026-11-18 <span class="news-indication-tag">artrite</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
----
-
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span> <span class="news-indication-tag">artrite</span>
-
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
----
-
-### ['Quase morri depois de uma dor de dente virar sepse e causar uma doença cardíaca rara'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DNUYyb2IydG1MS1hyLXFoQ0xrYlZfRnRFVGpIdzRNQm5SWjN4TWt2SWdwZGNrSlpOVmdyMnZwc0QtRm5OWTVlcm1sWlZIRzZiTzNlZm9vUnc3YnUxVzd0TG45c9IBaEFVX3lxTE1HMk5CZlBWNjNCUVBzMzRaZ2RLcHdkYzFtYVBmRFZWUHVzamt5eDczbnFWNVA2MUR6Y1FZbDFDd25ESERSUWo2UlRsRUlkdXRqY05oV2NtRWJhZ0pmWHBBckc2emdqZVNO?oc=5)
-
-2026-11-10 <span class="news-indication-tag">doença cardíaca</span>
-
-Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DNUYyb2IydG1MS1hyLXFoQ0xrYlZfRnRFVGpIdzRNQm5SWjN4TWt2SWdwZGNrSlpOVmdyMnZwc0QtRm5OWTVlcm1sWlZIRzZiTzNlZm9vUnc3YnUxVzd0TG45c9IBaEFVX3lxTE1HMk5CZlBWNjNCUVBzMzRaZ2RLcHdkYzFtYVBmRFZWUHVzamt5eDczbnFWNVA2MUR6Y1FZbDFDd25ESERSUWo2UlRsRUlkdXRqY05oV2NtRWJhZ0pmWHBBckc2emdqZVNO?oc=5)
-
----
-
-### ['Quase morri depois de uma dor de dente virar sepse e causar uma doença cardíaca rara'](https://news.google.com/rss/articles/CBMihgJBVV95cUxNTTkwdm14b1g4VWNjN3ZUOHdSVkoyUmZmTm5lZ3lDX3pia28zaVRxQXQyTkZaN2FWZks1cjBpb3F2S0hjN2RtbGdqSWNVUjBHbE5IeS1RaTNRdXktb3hjQ2VHeTJQc0VCSk1fSkRLSjFkMW5fa0Yxd2ZkX3lDbmRnS2dlakxvX09JdDlCSTJTNHg2M1pQZjVLbjFkU1FXX2t2U2g2RFhLcWE4a1ZJdWowdzRpNHdRMmRFRjZ2ZlRrNUFHMWhGOUoxeGhvSFU2Y3RSc1huZGRvMGIyRnlhOGZHaE9fQlZ5c3czNFNTOHU2SVNacGRKWlZ3eEVvV2x3OWRMQ3RiUVFB?oc=5)
-
-2026-11-10 <span class="news-indication-tag">doença cardíaca</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMihgJBVV95cUxNTTkwdm14b1g4VWNjN3ZUOHdSVkoyUmZmTm5lZ3lDX3pia28zaVRxQXQyTkZaN2FWZks1cjBpb3F2S0hjN2RtbGdqSWNVUjBHbE5IeS1RaTNRdXktb3hjQ2VHeTJQc0VCSk1fSkRLSjFkMW5fa0Yxd2ZkX3lDbmRnS2dlakxvX09JdDlCSTJTNHg2M1pQZjVLbjFkU1FXX2t2U2g2RFhLcWE4a1ZJdWowdzRpNHdRMmRFRjZ2ZlRrNUFHMWhGOUoxeGhvSFU2Y3RSc1huZGRvMGIyRnlhOGZHaE9fQlZ5c3czNFNTOHU2SVNacGRKWlZ3eEVvV2x3OWRMQ3RiUVFB?oc=5)
-
----
-
-
-<div class="disclaimer">
-<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
-</div>
-
-<style>
-.indication-matched {
-  background: #fff3e0;
-  padding: 4px 8px;
-  border-radius: 4px;
-  border-left: 3px solid #ff9800;
-}
-.indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 0.8em;
-  margin-left: 8px;
-}
-.news-indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-.news-drug-tag {
-  display: inline-block;
-  background: #1565c0;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-</style>
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/selenium/">
+<meta http-equiv="refresh" content="0; url=/drugs/selenium/">
+<script>location="/drugs/selenium/"</script>
+<a href="/drugs/selenium/">/drugs/selenium/</a>
+</html>

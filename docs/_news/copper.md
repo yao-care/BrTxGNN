@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Copper. 0 indicações previstas."
 permalink: /news/copper/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre Copper
@@ -35,6 +35,8 @@ Esta página combina as indicações previstas por IA para Copper com as notíci
 ### [Mina da canadense Ero Copper é interditada na Bahia após morte de trabalhador e falhas de segurança - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWJlVlJPZGZHWkJGZ2hkN0g4RXFwc1NLX3ZiSHpVWm8yXzJkelFudDI0bEtGNmEySm9mVk52anZSQzVtWVF2emxOQUczWExOcDZVMWZ1RkZKZFFXVzVCNnU4LTJrQmVkZDNYV25vQkozLWQtMGhWRFpGRmRxR1p0U0NwRUFRRVNqQXBveFNWMWtHWWotT2pXOUU3eFBMYk1yUWt5OWtDTklGT09zekl5NGp4NER5NTd6R2s5Qm44VllSaVZCdkljRzljaDNzbVhwRnpieF9JeHNJSWNmaXdzeVRaM3UxdUk?oc=5)
 
 2026-11-27 <span class="news-drug-tag">Copper</span>
+
+<span class="news-basis">Relação: “copper” → a notícia menciona este medicamento</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWJlVlJPZGZHWkJGZ2hkN0g4RXFwc1NLX3ZiSHpVWm8yXzJkelFudDI0bEtGNmEySm9mVk52anZSQzVtWVF2emxOQUczWExOcDZVMWZ1RkZKZFFXVzVCNnU4LTJrQmVkZDNYV25vQkozLWQtMGhWRFpGRmRxR1p0U0NwRUFRRVNqQXBveFNWMWtHWWotT2pXOUU3eFBMYk1yUWt5OWtDTklGT09zekl5NGp4NER5NTd6R2s5Qm44VllSaVZCdkljRzljaDNzbVhwRnpieF9JeHNJSWNmaXdzeVRaM3UxdUk?oc=5)
 
@@ -69,6 +71,11 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

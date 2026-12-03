@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transtorno bipolar (bipolar disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 1 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 1 notícias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre transtorno bipolar (bipolar disorder)
@@ -15,18 +15,19 @@ last_modified_at: 2026-11-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transtorno bipolar (bipolar disorder)?">
-<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>1 notícias</strong> e 1 medicamentos relacionados.
+<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>1 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipolar» e lista os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença.
+Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipolar» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
-<strong>Relatórios de medicamentos relacionados</strong>
-<p>As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:</p>
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+<li><a href="{{ '/drugs/enflurane/' | relative_url }}">Enflurane</a></li>
 </ul>
 </div>
 

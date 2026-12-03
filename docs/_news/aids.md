@@ -1,43 +1,76 @@
 ---
 layout: default
-title: "Notícias sobre AIDS"
+title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AIDS. 3 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 6 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# Notícias sobre AIDS
+# Notícias sobre aids
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre AIDS?">
-<strong>AIDS</strong> tem atualmente <strong>3 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre aids?">
+<strong>aids</strong> tem atualmente <strong>6 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «AIDS» e lista os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença.
+Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
-<strong>Relatórios de medicamentos relacionados</strong>
-<p>As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:</p>
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
-<li><a href="{{ '/drugs/letermovir/' | relative_url }}">Letermovir</a></li>
 <li><a href="{{ '/drugs/tinidazole/' | relative_url }}">Tinidazole</a></li>
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+<div class="related-drugs-card">
+<strong>Medicamentos cuja indicação original menciona esta doença</strong>
+<p>O texto da indicação original dos seguintes medicamentos menciona esta doença. É um uso existente, não uma previsão:</p>
+<ul>
+<li><a href="{{ '/drugs/darunavir/' | relative_url }}">DARUNAVIR</a></li>
+<li><a href="{{ '/drugs/lopinavir/' | relative_url }}">LOPINAVIR</a></li>
+<li><a href="{{ '/drugs/saquinavir/' | relative_url }}">SAQUINAVIR</a></li>
+</ul>
+</div>
+
+## Notícias relacionadas (6)
+
+### [SUS amplia vacina contra HPV para um novo público acima dos 45 anos; veja quem pode tomar](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
+
+2026-12-02
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
+
+---
+
+### [Fiocruz destaca papel da ciência brasileira no enfrentamento à Aids - Agência Brasil](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5)
+
+2026-12-02
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5)
+
+---
 
 ### [Taxa de aids cai na maioria dos estados brasileiros - Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
 
 2026-12-01
 
 Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
+
+---
+
+### [Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade - Governo Federal](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
+
+2026-12-01
+
+Fonte: [Governo Federal](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
 
 ---
 

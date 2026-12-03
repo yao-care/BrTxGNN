@@ -1,97 +1,31 @@
 {
-  "/drugs/adapalene/": [
+  "/drugs/acarbose/": [
     {
-      "url": "/news/adapalene/",
-      "title": "Notícias sobre Adapalene",
-      "count": 106
+      "url": "/news/acarbose/",
+      "title": "Notícias sobre ACARBOSE",
+      "count": 5
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "url": "/news/diabetes-mellitus/",
+      "title": "Notícias sobre açúcar no sangue (diabetes mellitus)",
+      "count": 5
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/albendazole/": [
-    {
-      "url": "/news/albendazole/",
-      "title": "Notícias sobre Albendazole",
-      "count": 127
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/dementia/",
-      "title": "Notícias sobre demência (dementia)",
-      "count": 21
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/alteplase/": [
-    {
-      "url": "/news/alteplase/",
-      "title": "Notícias sobre ALTEPLASE",
-      "count": 8
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/ambroxol/": [
-    {
-      "url": "/news/ambroxol/",
-      "title": "Notícias sobre Ambroxol",
-      "count": 117
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
+      "url": "/news/type-2-diabetes-mellitus/",
+      "title": "Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)",
       "count": 1
     }
   ],
-  "/drugs/aminophylline/": [
+  "/drugs/alprazolam/": [
     {
-      "url": "/news/aminophylline/",
-      "title": "Notícias sobre Aminophylline",
-      "count": 2
+      "url": "/news/alprazolam/",
+      "title": "Notícias sobre ALPRAZOLAM",
+      "count": 7
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/anxiety-disorder/",
+      "title": "Notícias sobre ansiedade (anxiety disorder)",
+      "count": 7
     }
   ],
   "/drugs/amiodarone/": [
@@ -104,128 +38,42 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/amoxicillin/": [
-    {
-      "url": "/news/amoxicillin/",
-      "title": "Notícias sobre Amoxicillin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/ampicillin/": [
-    {
-      "url": "/news/ampicillin/",
-      "title": "Notícias sobre Ampicillin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
     }
   ],
   "/drugs/anastrozole/": [
     {
       "url": "/news/anastrozole/",
       "title": "Notícias sobre Anastrozole",
-      "count": 106
+      "count": 5
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
+    }
+  ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Notícias sobre Atosiban",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
+    }
+  ],
+  "/drugs/axitinibe/": [
+    {
+      "url": "/news/axitinibe/",
+      "title": "Notícias sobre AXITINIBE",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/apixaban/": [
-    {
-      "url": "/news/apixaban/",
-      "title": "Notícias sobre Apixaban",
-      "count": 4
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/atenolol/": [
-    {
-      "url": "/news/atenolol/",
-      "title": "Notícias sobre ATENOLOL",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/avibactam/": [
-    {
-      "url": "/news/avibactam/",
-      "title": "Notícias sobre Avibactam",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
   "/drugs/azathioprine/": [
@@ -240,179 +88,122 @@
       "count": 2
     }
   ],
-  "/drugs/azithromycin/": [
-    {
-      "url": "/news/azithromycin/",
-      "title": "Notícias sobre Azithromycin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/aztreonam/": [
-    {
-      "url": "/news/aztreonam/",
-      "title": "Notícias sobre Aztreonam",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/bacitracin/": [
-    {
-      "url": "/news/bacitracin/",
-      "title": "Notícias sobre Bacitracin",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
   "/drugs/baclofen/": [
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 106
+      "count": 2
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Notícias sobre tabagismo (nicotine dependence)",
+      "count": 2
+    }
+  ],
+  "/drugs/belinostat/": [
+    {
+      "url": "/news/belinostat/",
+      "title": "Notícias sobre Belinostat",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "title": "Notícias sobre câncer",
+      "count": 50
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
-  "/drugs/basiliximab/": [
+  "/drugs/benralizumab/": [
     {
-      "url": "/news/basiliximab/",
-      "title": "Notícias sobre Basiliximab",
-      "count": 106
+      "url": "/news/benralizumab/",
+      "title": "Notícias sobre Benralizumab",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/dermatitis/",
+      "title": "Notícias sobre Dermatite (dermatitis)",
+      "count": 1
     }
   ],
-  "/drugs/bevacizumab/": [
+  "/drugs/bicalutamida/": [
     {
-      "url": "/news/bevacizumab/",
-      "title": "Notícias sobre Bevacizumab",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/biperiden/": [
-    {
-      "url": "/news/biperiden/",
-      "title": "Notícias sobre Biperiden",
-      "count": 21
-    },
-    {
-      "url": "/news/dementia/",
-      "title": "Notícias sobre demência (dementia)",
-      "count": 21
-    }
-  ],
-  "/drugs/bisoprolol/": [
-    {
-      "url": "/news/bisoprolol/",
-      "title": "Notícias sobre BISOPROLOL",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/brinzolamide/": [
-    {
-      "url": "/news/brinzolamide/",
-      "title": "Notícias sobre Brinzolamide",
-      "count": 2
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "Notícias sobre glaucoma",
-      "count": 2
-    },
-    {
-      "url": "/news/pressão-ocular-alta/",
-      "title": "Notícias sobre glaucoma (pressão ocular alta)",
-      "count": 2
-    }
-  ],
-  "/drugs/cabazitaxel/": [
-    {
-      "url": "/news/cabazitaxel/",
-      "title": "Notícias sobre Cabazitaxel",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "url": "/news/bicalutamida/",
+      "title": "Notícias sobre BICALUTAMIDA",
+      "count": 14
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
+      "count": 14
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Notícias sobre Bimatoprost",
+      "count": 3
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
+    }
+  ],
+  "/drugs/bosentan/": [
+    {
+      "url": "/news/bosentan/",
+      "title": "Notícias sobre Bosentan",
       "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
+    }
+  ],
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Notícias sobre Brodalumab",
+      "count": 1
     },
     {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
+      "url": "/news/eye-disease/",
+      "title": "Notícias sobre Doença ocular (eye disease)",
       "count": 1
+    }
+  ],
+  "/drugs/cabazitaxel/": [
+    {
+      "url": "/news/cabazitaxel/",
+      "title": "Notícias sobre Cabazitaxel",
+      "count": 16
+    },
+    {
+      "url": "/news/female-breast-carcinoma/",
+      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
+      "count": 14
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite (rheumatoid arthritis)",
+      "count": 2
+    }
+  ],
+  "/drugs/cabergolina/": [
+    {
+      "url": "/news/cabergolina/",
+      "title": "Notícias sobre CABERGOLINA",
+      "count": 2
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Notícias sobre glaucoma",
+      "count": 2
     }
   ],
   "/drugs/cabotegravir/": [
@@ -425,224 +216,41 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/calcipotriol/": [
-    {
-      "url": "/news/calcipotriol/",
-      "title": "Notícias sobre CALCIPOTRIOL",
-      "count": 117
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/calcium/": [
-    {
-      "url": "/news/calcium/",
-      "title": "Notícias sobre Calcium",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/camphor/": [
-    {
-      "url": "/news/camphor/",
-      "title": "Notícias sobre Camphor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/capecitabine/": [
-    {
-      "url": "/news/capecitabine/",
-      "title": "Notícias sobre Capecitabine",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/captopril/": [
-    {
-      "url": "/news/captopril/",
-      "title": "Notícias sobre CAPTOPRIL",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
     }
   ],
   "/drugs/carbamazepine/": [
     {
       "url": "/news/carbamazepine/",
       "title": "Notícias sobre CARBAMAZEPINE",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/carbocisteine/": [
-    {
-      "url": "/news/carbocisteine/",
-      "title": "Notícias sobre Carbocisteine",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
   "/drugs/carboplatin/": [
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 106
+      "count": 12
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/colonic-neoplasm/",
+      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
+      "count": 12
     }
   ],
-  "/drugs/carvedilol/": [
+  "/drugs/carfilzomibe/": [
     {
-      "url": "/news/carvedilol/",
-      "title": "Notícias sobre CARVEDILOL",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/carfilzomibe/",
+      "title": "Notícias sobre CARFILZOMIBE",
       "count": 2
-    }
-  ],
-  "/drugs/cefaclor/": [
-    {
-      "url": "/news/cefaclor/",
-      "title": "Notícias sobre Cefaclor",
-      "count": 106
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/cefdinir/": [
-    {
-      "url": "/news/cefdinir/",
-      "title": "Notícias sobre Cefdinir",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/ceftriaxone/": [
-    {
-      "url": "/news/ceftriaxone/",
-      "title": "Notícias sobre Ceftriaxone",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/melanoma/",
+      "title": "Notícias sobre melanoma",
       "count": 2
     }
   ],
@@ -650,109 +258,24 @@
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 1
-    }
-  ],
-  "/drugs/centella-asiatica/": [
-    {
-      "url": "/news/centella_asiatica/",
-      "title": "Notícias sobre Centella asiatica",
-      "count": 9
-    },
-    {
-      "url": "/news/anxiety-disorder/",
-      "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 7
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
     }
   ],
-  "/drugs/chlorthalidone/": [
+  "/drugs/chlorambucil/": [
     {
-      "url": "/news/chlorthalidone/",
-      "title": "Notícias sobre CHLORTHALIDONE",
-      "count": 108
+      "url": "/news/chlorambucil/",
+      "title": "Notícias sobre Chlorambucil",
+      "count": 14
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/ciprofloxacin/": [
-    {
-      "url": "/news/ciprofloxacin/",
-      "title": "Notícias sobre Ciprofloxacin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/citalopram/": [
-    {
-      "url": "/news/citalopram/",
-      "title": "Notícias sobre CITALOPRAM",
-      "count": 2
-    }
-  ],
-  "/drugs/clarithromycin/": [
-    {
-      "url": "/news/clarithromycin/",
-      "title": "Notícias sobre Clarithromycin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/clindamycin/": [
-    {
-      "url": "/news/clindamycin/",
-      "title": "Notícias sobre Clindamycin",
-      "count": 11
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
+      "count": 14
     }
   ],
   "/drugs/clobutinol/": [
@@ -764,28 +287,6 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notícias sobre pneumonia",
-      "count": 2
-    },
-    {
-      "url": "/news/infecção-pulmonar/",
-      "title": "Notícias sobre pneumonia (infecção pulmonar)",
-      "count": 2
-    }
-  ],
-  "/drugs/clonazepam/": [
-    {
-      "url": "/news/clonazepam/",
-      "title": "Notícias sobre CLONAZEPAM",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
       "count": 2
     }
   ],
@@ -804,28 +305,6 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/clotrimazole/": [
-    {
-      "url": "/news/clotrimazole/",
-      "title": "Notícias sobre Clotrimazole",
-      "count": 11
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
     }
   ],
   "/drugs/clozapine/": [
@@ -838,28 +317,6 @@
       "url": "/news/bipolar-disorder/",
       "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
       "count": 1
-    },
-    {
-      "url": "/news/bipolar/",
-      "title": "Notícias sobre bipolar",
-      "count": 1
-    }
-  ],
-  "/drugs/colchicine/": [
-    {
-      "url": "/news/colchicine/",
-      "title": "Notícias sobre COLCHICINE",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
     }
   ],
   "/drugs/copper/": [
@@ -869,192 +326,85 @@
       "count": 1
     }
   ],
-  "/drugs/cyproterone-acetate/": [
+  "/drugs/darunavir/": [
     {
-      "url": "/news/cyproterone_acetate/",
-      "title": "Notícias sobre Cyproterone acetate",
-      "count": 2
+      "url": "/news/darunavir/",
+      "title": "Notícias sobre DARUNAVIR",
+      "count": 6
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/hiv-infection/",
+      "title": "Notícias sobre AIDS (HIV infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/aids/",
+      "title": "Notícias sobre aids",
+      "count": 6
     }
   ],
-  "/drugs/cysteine/": [
+  "/drugs/diazoxide/": [
     {
-      "url": "/news/cysteine/",
-      "title": "Notícias sobre Cysteine",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/dantrolene/": [
-    {
-      "url": "/news/dantrolene/",
-      "title": "Notícias sobre Dantrolene",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/deferasirox/": [
-    {
-      "url": "/news/deferasirox/",
-      "title": "Notícias sobre DEFERASIROX",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/dexchlorpheniramine-maleate/": [
-    {
-      "url": "/news/dexchlorpheniramine_maleate/",
-      "title": "Notícias sobre Dexchlorpheniramine maleate",
-      "count": 1
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Notícias sobre psicose (schizophrenia)",
-      "count": 1
-    }
-  ],
-  "/drugs/digoxin/": [
-    {
-      "url": "/news/digoxin/",
-      "title": "Notícias sobre DIGOXIN",
+      "url": "/news/diazoxide/",
+      "title": "Notícias sobre Diazoxide",
       "count": 3
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/stroke/",
-      "title": "Notícias sobre acidente vascular cerebral (stroke)",
-      "count": 1
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Notícias sobre Docetaxel",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 4
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Notícias sobre Doxorubicin",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "title": "Notícias sobre câncer",
+      "count": 50
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
-  "/drugs/doxycycline/": [
+  "/drugs/enflurane/": [
     {
-      "url": "/news/doxycycline/",
-      "title": "Notícias sobre Doxycycline",
-      "count": 2
+      "url": "/news/enflurane/",
+      "title": "Notícias sobre Enflurane",
+      "count": 1
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/bipolar-disorder/",
+      "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
+      "count": 1
     }
   ],
-  "/drugs/elafibranor/": [
+  "/drugs/erdafitinib/": [
     {
-      "url": "/news/elafibranor/",
-      "title": "Notícias sobre Elafibranor",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/entacapone/": [
-    {
-      "url": "/news/entacapone/",
-      "title": "Notícias sobre ENTACAPONE",
-      "count": 21
-    },
-    {
-      "url": "/news/dementia/",
-      "title": "Notícias sobre demência (dementia)",
-      "count": 21
-    }
-  ],
-  "/drugs/etoricoxib/": [
-    {
-      "url": "/news/etoricoxib/",
-      "title": "Notícias sobre Etoricoxib",
+      "url": "/news/erdafitinib/",
+      "title": "Notícias sobre Erdafitinib",
       "count": 2
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -1062,34 +412,29 @@
     {
       "url": "/news/everolimus/",
       "title": "Notícias sobre Everolimus",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
-  "/drugs/fluconazole/": [
+  "/drugs/fludrocortisone/": [
     {
-      "url": "/news/fluconazole/",
-      "title": "Notícias sobre Fluconazole",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/fludrocortisone/",
+      "title": "Notícias sobre Fludrocortisone",
       "count": 2
+    },
+    {
+      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
+      "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Notícias sobre Doença ocular (eye disease)",
+      "count": 1
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -1104,211 +449,52 @@
       "count": 7
     }
   ],
-  "/drugs/gadobutrol/": [
-    {
-      "url": "/news/gadobutrol/",
-      "title": "Notícias sobre Gadobutrol",
-      "count": 6
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
-    }
-  ],
-  "/drugs/gadoteridol/": [
-    {
-      "url": "/news/gadoteridol/",
-      "title": "Notícias sobre Gadoteridol",
-      "count": 6
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/ganciclovir/": [
-    {
-      "url": "/news/ganciclovir/",
-      "title": "Notícias sobre Ganciclovir",
-      "count": 2
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notícias sobre pneumonia",
-      "count": 2
-    },
-    {
-      "url": "/news/infecção-pulmonar/",
-      "title": "Notícias sobre pneumonia (infecção pulmonar)",
-      "count": 2
-    }
-  ],
-  "/drugs/gefitinib/": [
-    {
-      "url": "/news/gefitinib/",
-      "title": "Notícias sobre Gefitinib",
-      "count": 127
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/dementia/",
-      "title": "Notícias sobre demência (dementia)",
-      "count": 21
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
   "/drugs/gemcitabine/": [
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 106
+      "count": 12
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/colonic-neoplasm/",
+      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
+      "count": 12
     }
   ],
-  "/drugs/gestodene/": [
+  "/drugs/glycerin/": [
     {
-      "url": "/news/gestodene/",
-      "title": "Notícias sobre Gestodene",
-      "count": 108
+      "url": "/news/glycerin/",
+      "title": "Notícias sobre Glycerin",
+      "count": 3
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/linfoma/",
-      "title": "Notícias sobre linfoma",
-      "count": 1
-    }
-  ],
-  "/drugs/glutamic-acid/": [
-    {
-      "url": "/news/glutamic_acid/",
-      "title": "Notícias sobre GLUTAMIC ACID",
-      "count": 11
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/hesperidin/": [
     {
       "url": "/news/hesperidin/",
       "title": "Notícias sobre Hesperidin",
-      "count": 106
+      "count": 5
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
-  "/drugs/imatinib/": [
+  "/drugs/hyaluronidase/": [
     {
-      "url": "/news/imatinib/",
-      "title": "Notícias sobre Imatinib",
-      "count": 106
+      "url": "/news/hyaluronidase/",
+      "title": "Notícias sobre Hyaluronidase",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/imiglucerase/": [
-    {
-      "url": "/news/imiglucerase/",
-      "title": "Notícias sobre Imiglucerase",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/inositol/": [
-    {
-      "url": "/news/inositol/",
-      "title": "Notícias sobre INOSITOL",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/dermatitis/",
+      "title": "Notícias sobre Dermatite (dermatitis)",
+      "count": 1
     }
   ],
   "/drugs/iodixanol/": [
@@ -1326,45 +512,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/iopamidol/": [
-    {
-      "url": "/news/iopamidol/",
-      "title": "Notícias sobre Iopamidol",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
     }
   ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1375,367 +534,69 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
     }
   ],
-  "/drugs/irbesartan/": [
+  "/drugs/lenalidomida/": [
     {
-      "url": "/news/irbesartan/",
-      "title": "Notícias sobre IRBESARTAN",
-      "count": 106
+      "url": "/news/lenalidomida/",
+      "title": "Notícias sobre LENALIDOMIDA",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "title": "Notícias sobre câncer",
+      "count": 50
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
-  "/drugs/isotretinoin/": [
+  "/drugs/lenvatinib/": [
     {
-      "url": "/news/isotretinoin/",
-      "title": "Notícias sobre ISOTRETINOIN",
-      "count": 106
+      "url": "/news/lenvatinib/",
+      "title": "Notícias sobre Lenvatinib",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
-  "/drugs/ivermectin/": [
+  "/drugs/lopinavir/": [
     {
-      "url": "/news/ivermectin/",
-      "title": "Notícias sobre Ivermectin",
-      "count": 11
+      "url": "/news/lopinavir/",
+      "title": "Notícias sobre LOPINAVIR",
+      "count": 6
     },
     {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/lactulose/": [
-    {
-      "url": "/news/lactulose/",
-      "title": "Notícias sobre LACTULOSE",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/lamotrigine/": [
-    {
-      "url": "/news/lamotrigine/",
-      "title": "Notícias sobre LAMOTRIGINE",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/laronidase/": [
-    {
-      "url": "/news/laronidase/",
-      "title": "Notícias sobre Laronidase",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/letermovir/": [
-    {
-      "url": "/news/letermovir/",
-      "title": "Notícias sobre Letermovir",
-      "count": 115
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/herpes-zoster/",
-      "title": "Notícias sobre herpes-zóster (herpes zoster)",
-      "count": 8
+      "url": "/news/hiv-infection/",
+      "title": "Notícias sobre AIDS (HIV infection)",
+      "count": 6
     },
     {
       "url": "/news/aids/",
-      "title": "Notícias sobre AIDS",
-      "count": 3
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/herpes-zóster/",
-      "title": "Notícias sobre herpes zoster (herpes-zóster)",
-      "count": 2
-    },
-    {
-      "url": "/news/cobreiro/",
-      "title": "Notícias sobre herpes zoster (cobreiro)",
-      "count": 2
+      "title": "Notícias sobre aids",
+      "count": 6
     }
   ],
-  "/drugs/letrozole/": [
+  "/drugs/melphalan/": [
     {
-      "url": "/news/letrozole/",
-      "title": "Notícias sobre Letrozole",
-      "count": 117
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
+      "url": "/news/melphalan/",
+      "title": "Notícias sobre Melphalan",
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
+      "count": 14
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/levobunolol/": [
-    {
-      "url": "/news/levobunolol/",
-      "title": "Notícias sobre Levobunolol",
-      "count": 2
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "Notícias sobre glaucoma",
-      "count": 2
-    },
-    {
-      "url": "/news/pressão-ocular-alta/",
-      "title": "Notícias sobre glaucoma (pressão ocular alta)",
-      "count": 2
-    }
-  ],
-  "/drugs/levofloxacina/": [
-    {
-      "url": "/news/levofloxacin/",
-      "title": "Notícias sobre Levofloxacin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/lisinopril/": [
-    {
-      "url": "/news/lisinopril/",
-      "title": "Notícias sobre LISINOPRIL",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/lorazepam/": [
-    {
-      "url": "/news/lorazepam/",
-      "title": "Notícias sobre LORAZEPAM",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/lornoxicam/": [
-    {
-      "url": "/news/lornoxicam/",
-      "title": "Notícias sobre Lornoxicam",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/lumacaftor/": [
-    {
-      "url": "/news/lumacaftor/",
-      "title": "Notícias sobre Lumacaftor",
-      "count": 4
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/magnesium/": [
-    {
-      "url": "/news/magnesium/",
-      "title": "Notícias sobre Magnesium",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/mannitol/": [
-    {
-      "url": "/news/mannitol/",
-      "title": "Notícias sobre Mannitol",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/megestrol-acetate/": [
-    {
-      "url": "/news/megestrol_acetate/",
-      "title": "Notícias sobre Megestrol acetate",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/memantine/": [
-    {
-      "url": "/news/memantine/",
-      "title": "Notícias sobre Memantine",
-      "count": 4
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
+      "url": "/news/colonic-neoplasm/",
+      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
+      "count": 12
     }
   ],
   "/drugs/metamizole/": [
@@ -1748,61 +609,24 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
     }
   ],
-  "/drugs/methotrexate/": [
+  "/drugs/milrinone/": [
     {
-      "url": "/news/methotrexate/",
-      "title": "Notícias sobre Methotrexate",
-      "count": 106
+      "url": "/news/milrinone/",
+      "title": "Notícias sobre Milrinone",
+      "count": 3
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 4
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/metronidazole/": [
-    {
-      "url": "/news/metronidazole/",
-      "title": "Notícias sobre Metronidazole",
-      "count": 11
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/minoxidil/": [
     {
       "url": "/news/minoxidil/",
       "title": "Notícias sobre Minoxidil",
-      "count": 4
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
       "count": 2
     }
   ],
@@ -1810,99 +634,11 @@
     {
       "url": "/news/mometasone/",
       "title": "Notícias sobre Mometasone",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/linfoma/",
-      "title": "Notícias sobre linfoma",
       "count": 1
-    }
-  ],
-  "/drugs/nimesulide/": [
-    {
-      "url": "/news/nimesulide/",
-      "title": "Notícias sobre Nimesulide",
-      "count": 2
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/nomegestrol-acetate/": [
-    {
-      "url": "/news/nomegestrol_acetate/",
-      "title": "Notícias sobre Nomegestrol acetate",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/norfloxacin/": [
-    {
-      "url": "/news/norfloxacin/",
-      "title": "Notícias sobre Norfloxacin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/nystatin/": [
-    {
-      "url": "/news/nystatin/",
-      "title": "Notícias sobre Nystatin",
-      "count": 11
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
+      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
+      "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
       "count": 1
     }
   ],
@@ -1910,167 +646,47 @@
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 2
+      "count": 3
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/oseltamivir/": [
-    {
-      "url": "/news/oseltamivir/",
-      "title": "Notícias sobre Oseltamivir",
-      "count": 2
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notícias sobre pneumonia",
-      "count": 2
-    },
-    {
-      "url": "/news/infecção-pulmonar/",
-      "title": "Notícias sobre pneumonia (infecção pulmonar)",
-      "count": 2
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Notícias sobre Oxaliplatin",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
-  "/drugs/paclitaxel/": [
+  "/drugs/palbociclibe/": [
     {
-      "url": "/news/paclitaxel/",
-      "title": "Notícias sobre Paclitaxel",
-      "count": 117
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/palbociclibe/",
+      "title": "Notícias sobre PALBOCICLIBE",
       "count": 2
     },
     {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/pegaspargase/": [
-    {
-      "url": "/news/pegaspargase/",
-      "title": "Notícias sobre PEGASPARGASE",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
-  "/drugs/penciclovir/": [
+  "/drugs/piperacillin/": [
     {
-      "url": "/news/penciclovir/",
-      "title": "Notícias sobre Penciclovir",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/phenobarbital/": [
-    {
-      "url": "/news/phenobarbital/",
-      "title": "Notícias sobre Phenobarbital",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/phenylbutazone/": [
-    {
-      "url": "/news/phenylbutazone/",
-      "title": "Notícias sobre Phenylbutazone",
-      "count": 3
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
+      "url": "/news/piperacillin/",
+      "title": "Notícias sobre Piperacillin",
       "count": 2
     },
     {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/phenytoin/": [
-    {
-      "url": "/news/phenytoin/",
-      "title": "Notícias sobre PHENYTOIN",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -2078,211 +694,35 @@
     {
       "url": "/news/plerixafor/",
       "title": "Notícias sobre PLERIXAFOR",
-      "count": 106
+      "count": 5
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/polymyxin-b/": [
-    {
-      "url": "/news/polymyxin_b/",
-      "title": "Notícias sobre Polymyxin B",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/potassium-hydroxide/": [
-    {
-      "url": "/news/potassium_hydroxide/",
-      "title": "Notícias sobre Potassium hydroxide",
-      "count": 4
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/potassium-sulfate/": [
-    {
-      "url": "/news/potassium_sulfate/",
-      "title": "Notícias sobre Potassium sulfate",
-      "count": 110
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/potassium/": [
-    {
-      "url": "/news/potassium/",
-      "title": "Notícias sobre Potassium",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
       "title": "Notícias sobre Prasugrel",
-      "count": 4
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
     }
   ],
-  "/drugs/praziquantel/": [
+  "/drugs/rifampicin/": [
     {
-      "url": "/news/praziquantel/",
-      "title": "Notícias sobre Praziquantel",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/propofol/": [
-    {
-      "url": "/news/propofol/",
-      "title": "Notícias sobre Propofol",
+      "url": "/news/rifampicin/",
+      "title": "Notícias sobre Rifampicin",
       "count": 2
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/ramipril/": [
-    {
-      "url": "/news/ramipril/",
-      "title": "Notícias sobre RAMIPRIL",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/relebactam/": [
-    {
-      "url": "/news/relebactam/",
-      "title": "Notícias sobre Relebactam",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/risdiplam/": [
-    {
-      "url": "/news/risdiplam/",
-      "title": "Notícias sobre Risdiplam",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -2296,11 +736,6 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
     }
   ],
   "/drugs/rivastigmine/": [
@@ -2313,596 +748,136 @@
       "url": "/news/glaucoma/",
       "title": "Notícias sobre glaucoma",
       "count": 2
-    },
-    {
-      "url": "/news/pressão-ocular-alta/",
-      "title": "Notícias sobre glaucoma (pressão ocular alta)",
-      "count": 2
     }
   ],
-  "/drugs/secnidazole/": [
+  "/drugs/saquinavir/": [
     {
-      "url": "/news/secnidazole/",
-      "title": "Notícias sobre Secnidazole",
-      "count": 117
+      "url": "/news/saquinavir/",
+      "title": "Notícias sobre SAQUINAVIR",
+      "count": 6
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "url": "/news/hiv-infection/",
+      "title": "Notícias sobre AIDS (HIV infection)",
+      "count": 6
     },
     {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/selenium/": [
-    {
-      "url": "/news/selenium/",
-      "title": "Notícias sobre Selenium",
-      "count": 4
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/serine/": [
-    {
-      "url": "/news/serine/",
-      "title": "Notícias sobre Serine",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/sirolimus/": [
-    {
-      "url": "/news/sirolimus/",
-      "title": "Notícias sobre Sirolimus",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/aids/",
+      "title": "Notícias sobre aids",
+      "count": 6
     }
   ],
   "/drugs/sorafenib/": [
     {
       "url": "/news/sorafenib/",
       "title": "Notícias sobre Sorafenib",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "count": 14
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "count": 14
     }
   ],
-  "/drugs/sorbitol/": [
+  "/drugs/sunitinib/": [
     {
-      "url": "/news/sorbitol/",
-      "title": "Notícias sobre Sorbitol",
-      "count": 108
+      "url": "/news/sunitinib/",
+      "title": "Notícias sobre Sunitinib",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/tadalafil/": [
-    {
-      "url": "/news/tadalafil/",
-      "title": "Notícias sobre TADALAFIL",
-      "count": 3
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/tamoxifen/": [
-    {
-      "url": "/news/tamoxifen/",
-      "title": "Notícias sobre Tamoxifen",
-      "count": 117
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/tazobactam/": [
-    {
-      "url": "/news/tazobactam/",
-      "title": "Notícias sobre Tazobactam",
-      "count": 2
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notícias sobre pneumonia",
-      "count": 2
-    },
-    {
-      "url": "/news/infecção-pulmonar/",
-      "title": "Notícias sobre pneumonia (infecção pulmonar)",
-      "count": 2
-    }
-  ],
-  "/drugs/telmisartan/": [
-    {
-      "url": "/news/telmisartan/",
-      "title": "Notícias sobre Telmisartan",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/tenecteplase/": [
-    {
-      "url": "/news/tenecteplase/",
-      "title": "Notícias sobre TENECTEPLASE",
-      "count": 8
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
   "/drugs/tenoxicam/": [
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 2
+      "count": 3
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/tetracycline/": [
-    {
-      "url": "/news/tetracycline/",
-      "title": "Notícias sobre Tetracycline",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/tezacaftor/": [
-    {
-      "url": "/news/tezacaftor/",
-      "title": "Notícias sobre Tezacaftor",
-      "count": 108
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 9
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/thiamine/": [
-    {
-      "url": "/news/thiamine/",
-      "title": "Notícias sobre Thiamine",
-      "count": 8
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/ticagrelor/": [
-    {
-      "url": "/news/ticagrelor/",
-      "title": "Notícias sobre TICAGRELOR",
-      "count": 6
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
+      "url": "/news/alopecia/",
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 120
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Notícias sobre menopausa (menopause)",
-      "count": 11
+      "count": 6
     },
     {
       "url": "/news/aids/",
-      "title": "Notícias sobre AIDS",
-      "count": 3
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/climatério/",
-      "title": "Notícias sobre climatério",
-      "count": 1
-    }
-  ],
-  "/drugs/tobramycin/": [
-    {
-      "url": "/news/tobramycin/",
-      "title": "Notícias sobre Tobramycin",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/tocopherol/": [
-    {
-      "url": "/news/tocopherol/",
-      "title": "Notícias sobre Tocopherol",
-      "count": 10
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
-      "count": 6
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/tolnaftate/": [
-    {
-      "url": "/news/herpes-zoster/",
-      "title": "Notícias sobre herpes-zóster (herpes zoster)",
-      "count": 8
-    },
-    {
-      "url": "/news/tolnaftate/",
-      "title": "Notícias sobre Tolnaftate",
-      "count": 6
-    },
-    {
-      "url": "/news/herpes-zóster/",
-      "title": "Notícias sobre herpes zoster (herpes-zóster)",
-      "count": 2
-    },
-    {
-      "url": "/news/cobreiro/",
-      "title": "Notícias sobre herpes zoster (cobreiro)",
-      "count": 2
-    }
-  ],
-  "/drugs/topiramate/": [
-    {
-      "url": "/news/topiramate/",
-      "title": "Notícias sobre TOPIRAMATE",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    }
-  ],
-  "/drugs/trastuzumab/": [
-    {
-      "url": "/news/trastuzumab/",
-      "title": "Notícias sobre Trastuzumab",
-      "count": 112
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/herpes-zoster/",
-      "title": "Notícias sobre herpes-zóster (herpes zoster)",
-      "count": 8
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/herpes-zóster/",
-      "title": "Notícias sobre herpes zoster (herpes-zóster)",
-      "count": 2
-    },
-    {
-      "url": "/news/cobreiro/",
-      "title": "Notícias sobre herpes zoster (cobreiro)",
-      "count": 2
-    }
-  ],
-  "/drugs/travoprost/": [
-    {
-      "url": "/news/travoprost/",
-      "title": "Notícias sobre Travoprost",
-      "count": 6
-    },
-    {
-      "url": "/news/cardiovascular/",
-      "title": "Notícias sobre cardiovascular",
+      "title": "Notícias sobre aids",
       "count": 6
     }
   ],
-  "/drugs/trimethoprim/": [
+  "/drugs/trabectedin/": [
     {
-      "url": "/news/trimethoprim/",
-      "title": "Notícias sobre Trimethoprim",
-      "count": 2
+      "url": "/news/trabectedin/",
+      "title": "Notícias sobre Trabectedin",
+      "count": 14
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/female-breast-carcinoma/",
+      "title": "Notícias sobre câncer de mama (female breast carcinoma)",
+      "count": 14
     }
   ],
-  "/drugs/valganciclovir/": [
+  "/drugs/vandetanib/": [
     {
-      "url": "/news/valganciclovir/",
-      "title": "Notícias sobre Valganciclovir",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/artrite/",
-      "title": "Notícias sobre artrite",
-      "count": 1
-    }
-  ],
-  "/drugs/valsartan/": [
-    {
-      "url": "/news/valsartan/",
-      "title": "Notícias sobre VALSARTAN",
-      "count": 108
+      "url": "/news/vandetanib/",
+      "title": "Notícias sobre Vandetanib",
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
-    }
-  ],
-  "/drugs/vancomycin/": [
-    {
-      "url": "/news/vancomycin/",
-      "title": "Notícias sobre Vancomycin",
-      "count": 106
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "title": "Notícias sobre câncer",
+      "count": 50
     }
   ],
   "/drugs/venetoclax/": [
     {
       "url": "/news/venetoclax/",
       "title": "Notícias sobre Venetoclax",
-      "count": 106
+      "count": 4
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
-    },
-    {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Notícias sobre câncer metastático (metastatic neoplasm)",
+      "count": 4
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Notícias sobre Vinblastine",
-      "count": 106
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Notícias sobre câncer (generic_cancer)",
-      "count": 106
+      "title": "Notícias sobre câncer",
+      "count": 50
     },
     {
-      "url": "/news/tumor/",
-      "title": "Notícias sobre tumor",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ],
-  "/drugs/zinc-oxide/": [
+  "/drugs/zanubrutinib/": [
     {
-      "url": "/news/zinc_oxide/",
-      "title": "Notícias sobre Zinc oxide",
-      "count": 2
+      "url": "/news/zanubrutinib/",
+      "title": "Notícias sobre Zanubrutinib",
+      "count": 5
     },
     {
-      "url": "/news/heart-disease/",
-      "title": "Notícias sobre doença cardíaca (heart_disease)",
-      "count": 2
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notícias sobre leucemia (myeloid leukemia)",
+      "count": 5
     }
   ]
 }

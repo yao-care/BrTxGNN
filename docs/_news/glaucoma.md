@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 2 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 2 notícias, 2 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre glaucoma
@@ -15,19 +15,18 @@ last_modified_at: 2026-11-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>2 notícias</strong> e 3 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>2 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e lista os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença.
+Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
-<strong>Relatórios de medicamentos relacionados</strong>
-<p>As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:</p>
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
-<li><a href="{{ '/drugs/brinzolamide/' | relative_url }}">Brinzolamide</a></li>
-<li><a href="{{ '/drugs/levobunolol/' | relative_url }}">Levobunolol</a></li>
+<li><a href="{{ '/drugs/cabergolina/' | relative_url }}">CABERGOLINA</a></li>
 <li><a href="{{ '/drugs/rivastigmine/' | relative_url }}">RIVASTIGMINE</a></li>
 </ul>
 </div>

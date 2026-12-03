@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>1 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>3 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,35 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (3)
 
 ### [Anglo XP celebra 45 anos do colégio com público recorde de 8 mil pessoas](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjVyTUx0TEp1VG4wLTJrZTRDRFFqOW9rMjFuNjdlXzU3N042Qi1LX2lDcVhUSUdNZ2IxMGxUTjNVbk5ZMXZtWl9RQU8tYlZZOWd1V1Zwc2hGWVR1SEJJMUNhNC0tYzQ1WWdyVC1RODFJQldQX1NiVXo4aGxaTFExNVBsRlJZMHVjSElkQVotTzY3eV91ajNrMG9hOWZrZjMyam94R2xtXzc4RVdkY1dsc0hrTUpGQXE1Ny1jNFN5M283NmpNaXpxYmZCMzJGN0IxZE01T2JMam5MLVY2YTBFSGdLVHp1dENSQmvSAYICQVVfeXFMUG05dWdaX1RKSVJMZ1NwWlVCMV9oUThWamFhd0xxc2kwZGEta29WVVMyZGxFOWhyRGRZMmZ4dkpYd0duZ2FyVXFyVkdnMDZhZ2h5Rm5HZ1RSMEY5bm5ETWpiVXRKcHRsNmo4SjM5S3NoMG9SeTZ4bmg4UGhfcFhxQlJ4a25Fc243cVpFVXg5Z1lfWUNmOGRTSXRzVHN6cFd5Y1d4dm4wdEMxYkpzdXRpbklkejRBRVJkaFBTZEhQT2NzQlBJeUtmdDZjQVBYNUktY3p4UHR3bWI0MjE0QkhUeFhzejVicHZ0MlVDS0Uzay1QVWJqUzZlV3pJRjN6VjBnVFJR?oc=5)
 
 2026-11-30 <span class="news-drug-tag">CELECOXIB</span>
 
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
 Fonte: [G1](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjVyTUx0TEp1VG4wLTJrZTRDRFFqOW9rMjFuNjdlXzU3N042Qi1LX2lDcVhUSUdNZ2IxMGxUTjNVbk5ZMXZtWl9RQU8tYlZZOWd1V1Zwc2hGWVR1SEJJMUNhNC0tYzQ1WWdyVC1RODFJQldQX1NiVXo4aGxaTFExNVBsRlJZMHVjSElkQVotTzY3eV91ajNrMG9hOWZrZjMyam94R2xtXzc4RVdkY1dsc0hrTUpGQXE1Ny1jNFN5M283NmpNaXpxYmZCMzJGN0IxZE01T2JMam5MLVY2YTBFSGdLVHp1dENSQmvSAYICQVVfeXFMUG05dWdaX1RKSVJMZ1NwWlVCMV9oUThWamFhd0xxc2kwZGEta29WVVMyZGxFOWhyRGRZMmZ4dkpYd0duZ2FyVXFyVkdnMDZhZ2h5Rm5HZ1RSMEY5bm5ETWpiVXRKcHRsNmo4SjM5S3NoMG9SeTZ4bmg4UGhfcFhxQlJ4a25Fc243cVpFVXg5Z1lfWUNmOGRTSXRzVHN6cFd5Y1d4dm4wdEMxYkpzdXRpbklkejRBRVJkaFBTZEhQT2NzQlBJeUtmdDZjQVBYNUktY3p4UHR3bWI0MjE0QkhUeFhzejVicHZ0MlVDS0Uzay1QVWJqUzZlV3pJRjN6VjBnVFJR?oc=5)
+
+---
+
+### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
+
+2026-11-18 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação original</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
+
+---
+
+### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
+
+2026-11-16 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação original</span>
+
+Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
 
 ---
 
@@ -78,6 +100,11 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjV
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

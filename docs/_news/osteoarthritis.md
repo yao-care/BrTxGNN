@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre osteoartrite (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre osteoartrite (osteoarthritis). 2 notícias, 8 medicamentos relacionados."
+description: "Notícias de saúde sobre osteoartrite (osteoarthritis). 2 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-03
 ---
 
 # Notícias sobre osteoartrite (osteoarthritis)
@@ -15,24 +15,21 @@ last_modified_at: 2026-11-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre osteoartrite (osteoarthritis)?">
-<strong>osteoartrite (osteoarthritis)</strong> tem atualmente <strong>2 notícias</strong> e 8 medicamentos relacionados.
+<strong>osteoartrite (osteoarthritis)</strong> tem atualmente <strong>2 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «osteoartrite» e lista os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença.
+Esta página reúne as notícias de saúde mais recentes sobre «osteoartrite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
-<strong>Relatórios de medicamentos relacionados</strong>
-<p>As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:</p>
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/azathioprine/' | relative_url }}">AZATHIOPRINE</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
-<li><a href="{{ '/drugs/gadoteridol/' | relative_url }}">Gadoteridol</a></li>
 <li><a href="{{ '/drugs/iodixanol/' | relative_url }}">Iodixanol</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
-<li><a href="{{ '/drugs/phenylbutazone/' | relative_url }}">Phenylbutazone</a></li>
-<li><a href="{{ '/drugs/potassium-hydroxide/' | relative_url }}">Potassium hydroxide</a></li>
 </ul>
 </div>
 

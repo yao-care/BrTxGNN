@@ -1,16 +1,140 @@
 ---
-layout: id_redirect
-permalink: /news/acarbose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre ACARBOSE"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
+permalink: /news/acarbose/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/acarbose/">
-<meta http-equiv="refresh" content="0; url=/drugs/acarbose/">
-<script>location="/drugs/acarbose/"</script>
-<a href="/drugs/acarbose/">/drugs/acarbose/</a>
-</html>
+
+# Notícias sobre ACARBOSE
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
+<strong>ACARBOSE</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para ACARBOSE com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>Síndrome da pessoa rígida clássica (classic stiff person syndrome)</li>
+<li>Síndrome do membro rígido focal (focal stiff limb syndrome)</li>
+<li>thiamine-responsive dysfunction syndrome</li>
+<li>opsismodisplasia (opsismodysplasia)</li>
+<li>drug-induced localized lipodystrophy</li>
+<li>centrifugal lipodystrophy</li>
+<li>pressure-induced localized lipoatrophy</li>
+<li>idiopathic localized lipodystrophy</li>
+<li>pancreatic agenesis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (5)
+
+### [Glicemia alta desde a juventude pode afetar a memória na meia-idade](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">açúcar no sangue</span>
+
+<span class="news-basis">Relação: “açúcar no sangue” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
+
+---
+
+### [Diabetes tipo 2 está ligada a maior risco de câncer em homens e mulheres](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNyWndLZXRzRWlRenk3VUdaX0NPT1Rla1RRVHVlbnU3eWFtYy1XZHRFcGtWNFNfY3puVlQ4cFpDZlRwdWpxd250VEd1eHFCMFNDTENTLTNqZ3ZBci1ia0NfYk5VRlVfUm0wSTBLRUlVVGpiQWhqRWhNVVNxanJuWDZDUzBmNjduSzczOFYxUHN1RWo3Y1FPQ0JIX1M0ODdaWUdjTUFWcEE?oc=5)
+
+2026-11-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetes tipo 2</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original; “diabetes tipo 2” → indicação original</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNyWndLZXRzRWlRenk3VUdaX0NPT1Rla1RRVHVlbnU3eWFtYy1XZHRFcGtWNFNfY3puVlQ4cFpDZlRwdWpxd250VEd1eHFCMFNDTENTLTNqZ3ZBci1ia0NfYk5VRlVfUm0wSTBLRUlVVGpiQWhqRWhNVVNxanJuWDZDUzBmNjduSzczOFYxUHN1RWo3Y1FPQ0JIX1M0ODdaWUdjTUFWcEE?oc=5)
+
+---
+
+### [Carne vermelha pode aumentar o risco de câncer? Entenda o que se sabe - Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
+
+2026-11-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
+
+---
+
+### [Estudo aponta combinação capaz de conter avanço de câncer de pulmão - CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGdjR1YzaWJjMndDaHJlU0RFN0xtZXpsQzUtU1Vuak9FMVVNTXBlc0xyVk5nSVdDb09CTEt3alpFbEtCbE5pRWZsT3F2VEpzTkF5azVWSnd2eDJvZy1QYmViWS1yblhRSkQ0QWlfVHIxY2w4Mm1PRmVGazllV05Cc1BaUDhHaXpUblVDQUU4TElsRlZFMm9DZm1nUnJsLWJQdVlFRnRB?oc=5)
+
+2026-11-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">câncer de pulmão</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGdjR1YzaWJjMndDaHJlU0RFN0xtZXpsQzUtU1Vuak9FMVVNTXBlc0xyVk5nSVdDb09CTEt3alpFbEtCbE5pRWZsT3F2VEpzTkF5azVWSnd2eDJvZy1QYmViWS1yblhRSkQ0QWlfVHIxY2w4Mm1PRmVGazllV05Cc1BaUDhHaXpUblVDQUU4TElsRlZFMm9DZm1nUnJsLWJQdVlFRnRB?oc=5)
+
+---
+
+### [Pesquisa descobre benefício de comer manga e abacate todos os dias](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUdYTlFwdy1VYUpLYVU0TkZyOWo1VXpLbVpTdFJIYUdQSVVVOGVoTnMtUWpnU3BXYkczYjZqZ0tfdjcyWHRjRU05LVp4TG1IZ19MREJjcDVXMUZLTlBvT19ubDJ0RlBINy1CVUI1bHVfUDlTOHh3Y3V6NGdfWkRHM0MtYnVpQmNjRVhUM3lOMGdsR1JrMGVqUFg2ZHJxdkhxUDJyRWRWS2JqQWc1X3RFajgzU19xcU0ya2xpdnNB?oc=5)
+
+2026-11-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUdYTlFwdy1VYUpLYVU0TkZyOWo1VXpLbVpTdFJIYUdQSVVVOGVoTnMtUWpnU3BXYkczYjZqZ0tfdjcyWHRjRU05LVp4TG1IZ19MREJjcDVXMUZLTlBvT19ubDJ0RlBINy1CVUI1bHVfUDlTOHh3Y3V6NGdfWkRHM0MtYnVpQmNjRVhUM3lOMGdsR1JrMGVqUFg2ZHJxdkhxUDJyRWRWS2JqQWc1X3RFajgzU19xcU0ya2xpdnNB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
