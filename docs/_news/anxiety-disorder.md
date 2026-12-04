@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 6 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>6 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (6)
 
 ### [Respirar devagar pode acalmar o cérebro? Estudo revela conexão entre nariz e ansiedade - O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2NhQk5rZ0szYTVqdTBrNUJQRWlTNmZ0Uk9Qa1d6UlNhblN0b1pEU1Y4b2NIM0tNdi0wd0lIQlp5eG4tSEJvWWJaWjVtTGZLczdIcko4U3gxMHF4MGhhS3Bpb1UtVHg1Ym1iQ2M3bUlOM2IwVnFMT2F1enpTUXFXSkh5ckdkeHBDOXdEOGUxSS1JUnRuRm1RV3pocGI0T3dLSkFtb3Q5ZkhFblBsclIycDdydkpWNll1LTdoUHctOXF6QzBQUmFZdFJGemtLTlpXdljSAecBQVVfeXFMTzN3elhIdS1vWDFfRUJTSG1Cblp2VHdxMGNGUUhlb3FVa2M5cUJvZ29Ra2RsZFJXd0dIZVNEOFMwWmNva2Z2Z2VJclFLTEJKcUFSdDE0cXZWVm1tbHM5MzlseGVwNmw0WDBiQzQ3V1NBM0ZFS0ExYzFNVG82U25vRWhZeXBReDR3LUpONDA4c3hzX05WZjlwX1VOek80S0VwanBvZEZJcjB3RVBJN2JMTTFiNlR0YnAxSDZkNkNUckxJTWY2enZfSzNBcFdNWnFiZlpuR25OamtXRmt5WUV2MnEzSlM2R3ow?oc=5)
 
@@ -85,14 +85,6 @@ Fonte: [Portal 6](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0ROT2JEb
 2026-11-10
 
 Fonte: [Portal 6](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZWJxMTMwaDhnOHJTeHd3eE5Tc0VrdExYZDNBUmQtVWdJZTZrOHRfLVBpbjVvOFFKOWs0b09Kd0txdEpCX01xMVhPa3hqUlQtaGV6RWM4aHBFOXJ4NmtIRVNobVlZWWdDaTd1U241dkF6czNmTUIwOEpxV1Y1eEVsQ3hvZUZBSlFDVjRTSnBGZVdnRTN6RUxpYlZJMlFpY0JZMDRNOXhZc3RtMVhJRnQyNjJ6azA2cGlobmxYTkxMNlY5cXZWMHpKOHdxcWpLWGlITGhzMkNIR2NfQWIySC1VQmNYSmxOMmFTcjhnXzNkYVVUMVUzMTVOTjgwbWhCd2VsUGlBQ2hyWkd6MEoxT3ROcQ?oc=5)
-
----
-
-### [Sinais que uma pessoa costuma dar quando a ansiedade está em nível elevado](https://news.google.com/rss/articles/CBMixAFBVV95cUxOazd3cHY1TExsWUd1eC1JSV9xY3UxbGNsblpmUERFMkk2dXNtV1hONWcwaTktU0tWNkNiakJfTUtEWDkwcDVvcHItZlNIWkN0N3F4aHBPSWt4ZWdYQXQ0WjFtNFdiR1FoNVEwSUUtVndsN3QwTWFBVi1LZ3EyV19xMWRiS0VmN3dWSGpqREY4VmhTbDNCY2VxSG1seEdJNU81UXlyTWxqT1lGQm80RDVic3J0b0E5d25kSkYxWVowcE1uMFM2?oc=5)
-
-2026-11-04
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMixAFBVV95cUxOazd3cHY1TExsWUd1eC1JSV9xY3UxbGNsblpmUERFMkk2dXNtV1hONWcwaTktU0tWNkNiakJfTUtEWDkwcDVvcHItZlNIWkN0N3F4aHBPSWt4ZWdYQXQ0WjFtNFdiR1FoNVEwSUUtVndsN3QwTWFBVi1LZ3EyV19xMWRiS0VmN3dWSGpqREY4VmhTbDNCY2VxSG1seEdJNU81UXlyTWxqT1lGQm80RDVic3J0b0E5d25kSkYxWVowcE1uMFM2?oc=5)
 
 ---
 

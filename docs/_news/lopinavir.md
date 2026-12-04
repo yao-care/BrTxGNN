@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre LOPINAVIR?">
-<strong>LOPINAVIR</strong> tem atualmente <strong>7 notícias</strong> e 3 indicações previstas.
+<strong>LOPINAVIR</strong> tem atualmente <strong>8 notícias</strong> e 3 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina as indicações previstas por IA para LOPINAVIR com as not�
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Vacina do HPV tem público ampliado; veja quem deve tomar](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5)
+
+---
 
 ### [Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5)
 

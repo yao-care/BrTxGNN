@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de pulmão (small cell lung carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 14 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 15 notícias, 1 medicamentos relacionados."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notícias sobre câncer de pulmão (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de pulmão (small cell lung carcinoma)?">
-<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
+<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>15 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de pulm
 </ul>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
 
 ### [Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
 
@@ -77,6 +77,14 @@ Fonte: [BPMoney](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcDRVS0J3T2
 2026-12-02
 
 Fonte: [InfoMoney](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5)
+
+---
+
+### [Anvisa aprova novo remédio para câncer de pulmão; entenda - O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
+
+2026-12-02
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
 
 ---
 

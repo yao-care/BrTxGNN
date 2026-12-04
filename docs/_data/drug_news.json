@@ -49,7 +49,12 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 7
+      "count": 6
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -74,6 +79,18 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
       "count": 5
+    }
+  ],
+  "/drugs/armodafinil/": [
+    {
+      "url": "/news/armodafinil/",
+      "title": "Notícias sobre Armodafinil",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -162,12 +179,12 @@
     {
       "url": "/news/bicalutamida/",
       "title": "Notícias sobre BICALUTAMIDA",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/bimatoprost/": [
@@ -222,12 +239,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Notícias sobre Cabazitaxel",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -295,6 +312,18 @@
       "count": 2
     }
   ],
+  "/drugs/carisoprodol/": [
+    {
+      "url": "/news/carisoprodol/",
+      "title": "Notícias sobre CARISOPRODOL",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/celecoxib/": [
     {
       "url": "/news/celecoxib/",
@@ -311,12 +340,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Notícias sobre Chlorambucil",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/clobutinol/": [
@@ -329,6 +358,18 @@
       "url": "/news/pneumonia/",
       "title": "Notícias sobre pneumonia",
       "count": 2
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Notícias sobre CLONAZEPAM",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/clopidogrel/": [
@@ -388,17 +429,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/desogestrel/": [
@@ -417,12 +458,17 @@
     {
       "url": "/news/diazepam/",
       "title": "Notícias sobre Diazepam",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 4
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/diazoxide/": [
@@ -547,12 +593,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Notícias sobre Flunitrazepam",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/gemcitabine/": [
@@ -711,17 +757,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/mebendazole/": [
@@ -740,12 +786,12 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/colonic-neoplasm/",
@@ -777,6 +823,18 @@
       "count": 10
     }
   ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Notícias sobre MIDAZOLAM",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/milrinone/": [
     {
       "url": "/news/milrinone/",
@@ -794,6 +852,18 @@
       "url": "/news/minoxidil/",
       "title": "Notícias sobre Minoxidil",
       "count": 3
+    }
+  ],
+  "/drugs/modafinil/": [
+    {
+      "url": "/news/modafinil/",
+      "title": "Notícias sobre Modafinil",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/mometasone/": [
@@ -937,29 +1007,29 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/sorafenib/": [
     {
       "url": "/news/sorafenib/",
       "title": "Notícias sobre Sorafenib",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/sunitinib/": [
@@ -986,28 +1056,40 @@
       "count": 4
     }
   ],
+  "/drugs/thiocolchicoside/": [
+    {
+      "url": "/news/thiocolchicoside/",
+      "title": "Notícias sobre Thiocolchicoside",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/trabectedin/": [
     {
       "url": "/news/trabectedin/",
       "title": "Notícias sobre Trabectedin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/trifarotene/": [
@@ -1032,6 +1114,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Notícias sobre Tryptophan",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notícias sobre insônia (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/vandetanib/": [
@@ -1073,6 +1167,23 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
       "count": 5
+    }
+  ],
+  "/drugs/volanesorsen/": [
+    {
+      "url": "/news/volanesorsen/",
+      "title": "Notícias sobre Volanesorsen",
+      "count": 12
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Notícias sobre doença meningocócica (meningococcal infection)",
+      "count": 9
+    },
+    {
+      "url": "/news/sickle-cell-disease-and-related-diseases/",
+      "title": "Notícias sobre doença falciforme (sickle cell disease and related diseases)",
+      "count": 3
     }
   ],
   "/drugs/zanubrutinib/": [

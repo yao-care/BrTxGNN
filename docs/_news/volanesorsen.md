@@ -1,16 +1,211 @@
 ---
-layout: id_redirect
-permalink: /news/volanesorsen/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Volanesorsen"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
+permalink: /news/volanesorsen/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/volanesorsen/">
-<meta http-equiv="refresh" content="0; url=/drugs/volanesorsen/">
-<script>location="/drugs/volanesorsen/"</script>
-<a href="/drugs/volanesorsen/">/drugs/volanesorsen/</a>
-</html>
+
+# Notícias sobre Volanesorsen
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
+<strong>Volanesorsen</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Volanesorsen com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (10)</strong>:<ul>
+<li>Anemia megaloblástica (Megaloblastic Anemia) (megaloblastic anemia (disease))</li>
+<li>colangite esclerosante (sclerosing cholangitis)</li>
+<li class="indication-matched">sickle cell disease and related diseases<span class="indication-tag">📰 doença falciforme</span></li>
+<li>sickle cell-hemoglobin E disease syndrome</li>
+<li>sickle cell-hemoglobin d disease syndrome</li>
+<li>sickle cell-beta-thalassemia disease syndrome</li>
+<li>sickle cell-hemoglobin c disease syndrome</li>
+<li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 doença meningocócica</span></li>
+<li>paroxysmal nocturnal hemoglobinuria</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (12)
+
+### [Ca Mau: menino de 10 anos diagnosticado com doença meningocócica; mais de 300 pessoas receberam antibióticos profiláticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5)
+
+---
+
+### [Uma criança está com meningite meningocócica; as autoridades de Ca Mau estão rastreando os contatos.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
+
+---
+
+### [Um estudante contraiu doença meningocócica e mais de 300 outros receberam antibióticos profiláticos.](https://news.google.com/rss/articles/CBMingFBVV95cUxPMC05dXdlNmtsd3QwYzljMEgwMk5CM2g0Y3dxSkxqNFhDN2hCTXUtZU9IRTJ0WDU0Q0JIQnZZZUlPZkJQUjF6YVdJOGc5ZWo5YXBTTENNVHAwNVdZRmp4ZGlDTUxGSEp3ZEVBY01nVV9nZGJzWE5SdTJFWTFxZTBLOUNQOElaZnJ3NXJoZzIybkpSbUxValJEbURkcm5yUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPMC05dXdlNmtsd3QwYzljMEgwMk5CM2g0Y3dxSkxqNFhDN2hCTXUtZU9IRTJ0WDU0Q0JIQnZZZUlPZkJQUjF6YVdJOGc5ZWo5YXBTTENNVHAwNVdZRmp4ZGlDTUxGSEp3ZEVBY01nVV9nZGJzWE5SdTJFWTFxZTBLOUNQOElaZnJ3NXJoZzIybkpSbUxValJEbURkcm5yUQ?oc=5)
+
+---
+
+### [Secretaria da Saúde alerta para os cuidados e a importância do diagnóstico precoce da doença falciforme - Prefeitura de Capivari](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelhRQWVBaTdGU015aWF4Z0N3ZGxlNTc5UWpDcllTT3F5QWRMdkNvd2VCamdza2ZIOFdVVUk2NGp3TGlMRUZXZkNjbFhvMUxBcl9qbzFOOE40UjFwclEtVXRuX3V1MUpBQnQyWDNRRjJvOGFVNjVjM1dvcGRTRHlIamN4UTBReDRleEVxamp6MnA1TUlJNkxPM09zNDhNeng3X0lfeTNGNk9ydUZsbFAtWlU4b0ZESEhEMGZJcGtiVnI3dXh6MHhVSTh1ZWp6RDloLVVlRg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">doença falciforme</span>
+
+<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [Prefeitura de Capivari](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelhRQWVBaTdGU015aWF4Z0N3ZGxlNTc5UWpDcllTT3F5QWRMdkNvd2VCamdza2ZIOFdVVUk2NGp3TGlMRUZXZkNjbFhvMUxBcl9qbzFOOE40UjFwclEtVXRuX3V1MUpBQnQyWDNRRjJvOGFVNjVjM1dvcGRTRHlIamN4UTBReDRleEVxamp6MnA1TUlJNkxPM09zNDhNeng3X0lfeTNGNk9ydUZsbFAtWlU4b0ZESEhEMGZJcGtiVnI3dXh6MHhVSTh1ZWp6RDloLVVlRg?oc=5)
+
+---
+
+### [Sesau abre consulta pública sobre Plano Estadual de Enfrentamento à Doença Meningocócica - Sertão na Hora](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVp1anFxaUtpblhjOWN0c2J4N25OUHBDZU5BUVJiMGlMdkZTd3BGLVNocFVlYl9DdUdxeVNvbFl2UnpYdW5iTEFpZE5JUHhpcWx2RXBDNFQ2VnJyT1NQYkM5M0dqTGRCRVI2djkzeTBLQkZUVThfTkQ1ZmpwaUVGejZQRDBkbm9rNDZTc0RhNXY5MENiRGRieHBMOUVRd2dUaW8yQ0c1cTJQTi1oY24zdDZZel9aeXRP0gG-AUFVX3lxTE4xVG44Vld4eUR4RFNLby1qNmRuTDFlYmpnc0Z4VGM4MXVHVmJxNzAtdXNwNWRYU1JzS19VWjJGUi1zaHNLWGpKbk5ETXE1ektsRi1JNll6cWpzSmRDSzA4Y0RBZzRWczRfZ0FvX3gtTm1fbjNabkdabVI1RjJVZEJfZE1jMml2a0luUnBVMTlybWdhNzBTU0o1NjdzRXhPZHNCbzNlVjROdkR3aVItOHhuQ0tyQVF0MzVJVVhPR0E?oc=5)
+
+2026-12-03 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Sertão na Hora](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVp1anFxaUtpblhjOWN0c2J4N25OUHBDZU5BUVJiMGlMdkZTd3BGLVNocFVlYl9DdUdxeVNvbFl2UnpYdW5iTEFpZE5JUHhpcWx2RXBDNFQ2VnJyT1NQYkM5M0dqTGRCRVI2djkzeTBLQkZUVThfTkQ1ZmpwaUVGejZQRDBkbm9rNDZTc0RhNXY5MENiRGRieHBMOUVRd2dUaW8yQ0c1cTJQTi1oY24zdDZZel9aeXRP0gG-AUFVX3lxTE4xVG44Vld4eUR4RFNLby1qNmRuTDFlYmpnc0Z4VGM4MXVHVmJxNzAtdXNwNWRYU1JzS19VWjJGUi1zaHNLWGpKbk5ETXE1ektsRi1JNll6cWpzSmRDSzA4Y0RBZzRWczRfZ0FvX3gtTm1fbjNabkdabVI1RjJVZEJfZE1jMml2a0luUnBVMTlybWdhNzBTU0o1NjdzRXhPZHNCbzNlVjROdkR3aVItOHhuQ0tyQVF0MzVJVVhPR0E?oc=5)
+
+---
+
+### [SC registra 50 casos de doença meningocócica até outubro - ND Mais](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5)
+
+---
+
+### [Santa Catarina emite alerta após registrar 50 casos de doença meningocócica - MAUÁ AGORA!](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDRWNTJrMjlnZkZaYzVaem16cWQtNVBWaU9WLXoxUTJuaWdjemtwT0xSb0JGUTVqYjNEdVF2UGd4eXdBc1lmb1ZVMUV3akNzUXhnX2FERk44azdlSEtwMmE2TXVNeFpuUU5IX0JpMXNqVW1OX1BwelU5UTBFUTlBdEZmUWsyYVJhUW5wTGpuQVRlLTRIWXM1a1hJV2x6dE1MQU1haHRFenpOOHlSTno4Zy1R0gG6AUFVX3lxTE1kZmxhZjVadk54dzRZM3l2OXpYX28yNmg4UDlfTU84SXdPZ0lQUXQzMU1EOHhnWWlQM3JWUTItNDdZV1l6NFk4NnROZ29LSXo0Ui1kb0QwR0VoNWVMdmw2ek50UGlPMTVnVWVXanNNaWpvaXdWcTZWYTFKM2w5TE4tbFlkSGl2dllXTUZxWHpJaTRKMHdBTnBRTGVJZWM1LVltMUpINU9kcGhiVkVrY1FUNXFSM3BUX21vQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [MAUÁ AGORA!](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDRWNTJrMjlnZkZaYzVaem16cWQtNVBWaU9WLXoxUTJuaWdjemtwT0xSb0JGUTVqYjNEdVF2UGd4eXdBc1lmb1ZVMUV3akNzUXhnX2FERk44azdlSEtwMmE2TXVNeFpuUU5IX0JpMXNqVW1OX1BwelU5UTBFUTlBdEZmUWsyYVJhUW5wTGpuQVRlLTRIWXM1a1hJV2x6dE1MQU1haHRFenpOOHlSTno4Zy1R0gG6AUFVX3lxTE1kZmxhZjVadk54dzRZM3l2OXpYX28yNmg4UDlfTU84SXdPZ0lQUXQzMU1EOHhnWWlQM3JWUTItNDdZV1l6NFk4NnROZ29LSXo0Ui1kb0QwR0VoNWVMdmw2ek50UGlPMTVnVWVXanNNaWpvaXdWcTZWYTFKM2w5TE4tbFlkSGl2dllXTUZxWHpJaTRKMHdBTnBRTGVJZWM1LVltMUpINU9kcGhiVkVrY1FUNXFSM3BUX21vQQ?oc=5)
+
+---
+
+### [Santa Catarina registrou 50 casos de doença meningocócica entre janeiro e outubro de 2026](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [ecxonline.com.br](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5)
+
+---
+
+### [Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce - Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
+
+---
+
+### [ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce - Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5)
+
+---
+
+### [ÁUDIO: Secretária Roberta Santana abre diálogo para readequação do Centro de Referência às Pessoas com Doença Falciforme](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5)
+
+2026-11-30 <span class="news-indication-tag">doença falciforme</span>
+
+<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5) · [ba.gov.br](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHlvNDAxNzBWZXpnNnNfbVB6TVN5V1RMQkk3MUFhbi1leDVwdzM4T0VRMVRkeGNnLUZWRVkwczRIVk1vVHBCUTZLZDBHN3ZLczRuNDhLZ2FpX2ZJcWxPQ2ZDNWxiWUthQXVGNUdpb3VrQkt2TmFRTHItam9ITm40UEp3QXRWUnJoYXEzVUI1VG1ZTEw1UFM5RmxlZHFFSmZCYkhKb0ZfYlAzQWdlTmdzd1lZWnRnTEVPUG1zWmF3?oc=5)
+
+---
+
+### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
+
+2026-11-27 <span class="news-indication-tag">doença falciforme</span>
+
+<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

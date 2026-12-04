@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>5 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
+
+---
 
 ### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
 

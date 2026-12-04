@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ALPRAZOLAM. 2 indicações previstas."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notícias sobre ALPRAZOLAM
@@ -35,6 +35,16 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 </div>
 
 ## Notícias relacionadas (7)
+
+### [Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L4)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
+
+---
 
 ### [Respirar devagar pode acalmar o cérebro? Estudo revela conexão entre nariz e ansiedade - O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2NhQk5rZ0szYTVqdTBrNUJQRWlTNmZ0Uk9Qa1d6UlNhblN0b1pEU1Y4b2NIM0tNdi0wd0lIQlp5eG4tSEJvWWJaWjVtTGZLczdIcko4U3gxMHF4MGhhS3Bpb1UtVHg1Ym1iQ2M3bUlOM2IwVnFMT2F1enpTUXFXSkh5ckdkeHBDOXdEOGUxSS1JUnRuRm1RV3pocGI0T3dLSkFtb3Q5ZkhFblBsclIycDdydkpWNll1LTdoUHctOXF6QzBQUmFZdFJGemtLTlpXdljSAecBQVVfeXFMTzN3elhIdS1vWDFfRUJTSG1Cblp2VHdxMGNGUUhlb3FVa2M5cUJvZ29Ra2RsZFJXd0dIZVNEOFMwWmNva2Z2Z2VJclFLTEJKcUFSdDE0cXZWVm1tbHM5MzlseGVwNmw0WDBiQzQ3V1NBM0ZFS0ExYzFNVG82U25vRWhZeXBReDR3LUpONDA4c3hzX05WZjlwX1VOek80S0VwanBvZEZJcjB3RVBJN2JMTTFiNlR0YnAxSDZkNkNUckxJTWY2enZfSzNBcFdNWnFiZlpuR25OamtXRmt5WUV2MnEzSlM2R3ow?oc=5)
 
@@ -93,16 +103,6 @@ Fonte: [Portal 6](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0ROT2JEb
 <span class="news-basis">Relação: “ansiedade” → indicação original</span>
 
 Fonte: [Portal 6](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZWJxMTMwaDhnOHJTeHd3eE5Tc0VrdExYZDNBUmQtVWdJZTZrOHRfLVBpbjVvOFFKOWs0b09Kd0txdEpCX01xMVhPa3hqUlQtaGV6RWM4aHBFOXJ4NmtIRVNobVlZWWdDaTd1U241dkF6czNmTUIwOEpxV1Y1eEVsQ3hvZUZBSlFDVjRTSnBGZVdnRTN6RUxpYlZJMlFpY0JZMDRNOXhZc3RtMVhJRnQyNjJ6azA2cGlobmxYTkxMNlY5cXZWMHpKOHdxcWpLWGlITGhzMkNIR2NfQWIySC1VQmNYSmxOMmFTcjhnXzNkYVVUMVUzMTVOTjgwbWhCd2VsUGlBQ2hyWkd6MEoxT3ROcQ?oc=5)
-
----
-
-### [Sinais que uma pessoa costuma dar quando a ansiedade está em nível elevado](https://news.google.com/rss/articles/CBMixAFBVV95cUxOazd3cHY1TExsWUd1eC1JSV9xY3UxbGNsblpmUERFMkk2dXNtV1hONWcwaTktU0tWNkNiakJfTUtEWDkwcDVvcHItZlNIWkN0N3F4aHBPSWt4ZWdYQXQ0WjFtNFdiR1FoNVEwSUUtVndsN3QwTWFBVi1LZ3EyV19xMWRiS0VmN3dWSGpqREY4VmhTbDNCY2VxSG1seEdJNU81UXlyTWxqT1lGQm80RDVic3J0b0E5d25kSkYxWVowcE1uMFM2?oc=5)
-
-2026-11-04 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação original</span>
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMixAFBVV95cUxOazd3cHY1TExsWUd1eC1JSV9xY3UxbGNsblpmUERFMkk2dXNtV1hONWcwaTktU0tWNkNiakJfTUtEWDkwcDVvcHItZlNIWkN0N3F4aHBPSWt4ZWdYQXQ0WjFtNFdiR1FoNVEwSUUtVndsN3QwTWFBVi1LZ3EyV19xMWRiS0VmN3dWSGpqREY4VmhTbDNCY2VxSG1seEdJNU81UXlyTWxqT1lGQm80RDVic3J0b0E5d25kSkYxWVowcE1uMFM2?oc=5)
 
 ---
 
