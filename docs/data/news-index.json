@@ -1,7 +1,1658 @@
 {
-  "generated": "2026-12-03T06:32:46.898446+00:00",
-  "count": 179,
+  "generated": "2026-12-04T00:17:01.354014+00:00",
+  "count": 198,
   "news": [
+    {
+      "id": "5fff2a4df210",
+      "title": "Mutirão gratuito vai identificar sinais de câncer de pele neste sábado - Agência Brasil",
+      "published": "2026-12-03T14:58:00+00:00",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdW8xdmZJSDJ5NmlJTS05YlNGU2dzM0VOYnJUWmFxOHdTRmF0eFJ4RWQwd1RicTUtdDN2ZUNxLUVCNjV3T0ZucTVyR2FLUXZjU2Zmd3FYYkVGM0c5NC1zNEU2YTZtb0k3LU1iN0NSdUJQdm54cEpKeVFHb0dZU2xETmFpVXBrUWI5Tm1salZrNjhrb2p5SnNoNFY0dm1Sa25jUzRlN3d5eng3bElKRk84Rm5iOGdMYklBdi1NZWFycWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f8cddccc8cb",
+      "title": "Padre Motta celebra 17 Anos de Ordenação Presbiteral em noite de muitos amigos no Tábua de Carne - Tribuna do Norte",
+      "published": "2026-12-03T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Tribuna do Norte",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeS11ZkhxejV2VTBSUmpkVXFQcmxQbmdQSV9PMi12azNUUWI4b1BORzZZRVkyUHg2NVZueE5JZnEyTEZaQUM0OWxYWktFQWJveGkyd1FFMmlNc2VSZU9YMndaYm9mVEI0MTRoR0N1eV9XQ0hrR3pORjFpUHE3TVpUYm1nY2RzY0huWnFja3FoM3pla2Ftem1wZVF3RjJYYnJ0Q1k4Y1Zoa3VXcWR3UXdNakoxbkZEX1FNek51eXA1eDZvdlk3NlNxSXNhUG9ybE9LMkNtNmNnMVFrVWhqWjdpRXdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "CELEBRA",
+          "name": "CELECOXIB",
+          "slug": "celecoxib",
+          "url": "/drugs/celecoxib/"
+        }
+      ]
+    },
+    {
+      "id": "eb7b1ca09ed9",
+      "title": "Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista",
+      "published": "2026-12-03T06:18:21+00:00",
+      "sources": [
+        {
+          "name": "Fato Paulista",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "828a80232c8b",
+      "title": "Cubiu: a fruta amazônica usada contra diabetes que a ciência não comprovou em humanos - Cura pela Natureza - Portal do Holanda",
+      "published": "2026-12-03T05:48:00+00:00",
+      "sources": [
+        {
+          "name": "Portal do Holanda",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWlvRV9abzhneHNkeFlJMXhWMGdqbHpjNkhxOHF5Q3NSbmJfRDZ2a3BnOUhCRVFQRkhNT2VrcERQVEctQk9GWXpTaGVWdHVFVnphWkthcWd5OFhxMDVTcFlTNHlKQ3FlNzJLY0otcFM2enU3OVREUnp0NFljdWFBdnpNODhWRHlvS3pwbXdvZ0lzLXlnSXJ4bUxNcTlEUXlMeXdvaThrUDQ5X0lLelpLN09kU1pPUzc2aURPcHk0RGRGaHFZbmczZEJWa3g2TWVJWERGcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c4ae783bc351",
+      "title": "Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre",
+      "published": "2026-12-03T05:44:00+00:00",
+      "sources": [
+        {
+          "name": "Catraca Livre",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "558348bff369",
+      "title": "Cientistas criam pente que supera minoxidil contra a calvície",
+      "published": "2026-12-03T01:45:53+00:00",
+      "sources": [
+        {
+          "name": "DOL",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7178efee97ea",
+      "title": "Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde",
+      "published": "2026-12-02T18:09:37+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c299a6581552",
+      "title": "Com investimento de R$ 1 milhão, MS inicia pesquisa para desenvolver pacu sem espinhas - A Crítica de Campo Grande",
+      "published": "2026-12-02T17:05:00+00:00",
+      "sources": [
+        {
+          "name": "A Crítica de Campo Grande",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlcS1ncHRtbjlMVVkwTDZnS0pLUkFaSHFfTGdWRFBVOUxhLWdNTFM1Q3ZUN0w1bDdXZ3VkT1JaeWhuVXBEWVlZcTJpM041ZGxwWnNfMnFudXVlVEFZazE3VHpTWmdnZjl0QkxRRjBJendlbUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d1013ae653e",
+      "title": "Pacu sem espinhas? Pesquisa inédita em MS quer transformar peixe nativo e ampliar mercado - A Onça",
+      "published": "2026-12-02T17:03:00+00:00",
+      "sources": [
+        {
+          "name": "A Onça",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1ZnFRS2RUZHZGV0tIY1oySFpJTVJUX0toWWhhZ2EyT2ZIMmpyV0k5SlR0ajVEWUJjTlRiSUt4dzNoWndYQkNwWTBrZmlOMUF4UHlnUEo5eTdMS2xYUXJNUXJvWVE2Y2c0c2Z3TG5ZdGt0M3hUWnJfUkxUTmJJWjM3NHJudVF2M2xLVTlPeTQ4dnNOY2FpcXpZWW5lM0tsaGVUV2dHYUE0NXhvX2djNU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "880156c28757",
+      "title": "Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia",
+      "published": "2026-12-02T15:52:39+00:00",
+      "sources": [
+        {
+          "name": "Na Hora da Notícia",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c40ab40c45a0",
+      "title": "Dois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais",
+      "published": "2026-12-02T15:03:41+00:00",
+      "sources": [
+        {
+          "name": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0cc508bfd92",
+      "title": "Quase metade dos cânceres evitáveis estão ligados a apenas dois hábitos de vida; saiba quais são - Folha PE",
+      "published": "2026-12-02T13:36:00+00:00",
+      "sources": [
+        {
+          "name": "Folha PE",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbHFNZlpsejNRVDB4d1RsUm9OVmQzb3JQYzFPV0hfNGhIZFlDV1p0QkppbF9WZkZaZW5KeXRWZElvTElrYXR6SDBLMXBNVlJaWDhtbG5DTUs0cUQwVlc4MktONEdQdS0yV1RKTHNyOFVqRWhzS0R4NHpRTGtLZzlyWWI4RjN6YmNZUlA4MjE2RlViQnR5Qmd3NTVxbW0ya1o1SmdMcnVLbVdWMkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee71debe32e",
+      "title": "Pesquisa inédita em MS busca desenvolver pacu sem espinhas em Y para ampliar mercado - Folha MS",
+      "published": "2026-12-02T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Folha MS",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b935cbb20198",
+      "title": "Tecnologia que acompanha o movimento dos olhos promete revolucionar avaliação de autismo e TDAH no Tocantins",
+      "published": "2026-12-02T11:46:26+00:00",
+      "sources": [
+        {
+          "name": "ac24horas",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbbfc257d6d6",
+      "title": "Avanços no tratamento de câncer de próstata, bexiga e rim são discutidos em Salvador - Jornal Correio",
+      "published": "2026-12-02T09:42:09+00:00",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTnVuWEJVeUFCQ0c4THI2b0lsYXZhUGtBZVRvaXpRSDRVUjhKU1A0Ni15X0hnQlpxeHVfSDVMMUE4LVlqd0pYTC1saXZzOGgyZVhqQnNuQy1NNk5nWlRTVWNCWlVSOVVidGZIbEZiVTJjVmZtaTF1S084NXM2a3NQOFdlcjlWemh2WUxodDZGOTA3U0JRZ0VROG0telJvMF9PRVBGdmlxS2h6NS13Vnh6WlF2S09uRUpGRURKVnkxa0c4QXBab3ByQ1JwTWlkWmdrUHBrZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afed3966b194",
+      "title": "Combate ao câncer no Brasil tem gargalo: 'Não adianta diagnosticar se você não tiver como tratar'",
+      "published": "2026-12-02T08:28:41+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DeUpsUC1vc2RRVW9ZLUktTlpWUEZBd1hNemp1YTFPNzM3R2t2SmszalNFeTV4UkNWSzVGWFlpNEpId2hCVUF2SUlBc2FzdkhTUHlCSndnVjYxdWx2cnJOdlp5QdIBaEFVX3lxTE4tcENic2d3eHh1TVlhQ0lKRmhGSkRGaVRMdHV4Wm9qRkxWMHk1UVNXVldRTmN5dEd1bGZwdURXVUp2VEpSbHZNMzZBV0prcTVEQ05NN3J3d1VDVVVzYUplYkNhX1dVU253?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a20d4ab6b8cf",
+      "title": "Fiocruz destaca papel da ciência brasileira no enfrentamento à Aids - Agência Brasil",
+      "published": "2026-12-02T00:21:00+00:00",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f864f11cc5ca",
+      "title": "Estudo pioneiro tenta eliminar espinhas do pacu em Mato Grosso do Sul",
+      "published": "2026-12-01T21:35:00+00:00",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "069d1fb5e879",
+      "title": "Pesquisa pioneira em cativeiro quer desenvolver pacu sem espinhas em MS - Dourados News",
+      "published": "2026-12-01T19:21:00+00:00",
+      "sources": [
+        {
+          "name": "Dourados News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "987d33a29d14",
+      "title": "Governo estimula pesquisa pioneira para criação de pacu sem espinhas em cativeiro",
+      "published": "2026-12-01T18:03:03+00:00",
+      "sources": [
+        {
+          "name": "Idest",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b71541fbc6e4",
+      "title": "Embrapa patenteia técnica para criar tambaqui sem espinhas - Jornal de Brasília",
+      "published": "2026-12-01T17:44:27+00:00",
+      "sources": [
+        {
+          "name": "Jornal de Brasília",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d816d3ef7f76",
+      "title": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade",
+      "published": "2026-12-01T16:32:00+00:00",
+      "sources": [
+        {
+          "name": "GOV.BR",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6cb2bf52c1c",
+      "title": "Embrapa usa edição genética para criar tambaqui sem espinhas - Jornal Correio",
+      "published": "2026-12-01T16:09:51+00:00",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "espinhas",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "KETOCONAZOLE",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levometionina",
+              "name": "LEVOMETIONINA",
+              "url": "/drugs/levometionina/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "LEVONORGESTREL",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c9760d2eddf",
+      "title": "TDAH em 2026: o que a ciência nos convida a repensar? - Diário de Balsas",
+      "published": "2026-12-01T12:49:00+00:00",
+      "sources": [
+        {
+          "name": "Diário de Balsas",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41acc7ca570e",
+      "title": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio",
+      "published": "2026-12-01T08:10:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "câncer de intestino",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1bf9a8b5da9a",
+      "title": "Toda pessoa desatenta tem TDAH? Especialista explica sinais, diagnóstico e os perigos da banalização - Bem Paraná",
+      "published": "2026-11-30T23:35:11+00:00",
+      "sources": [
+        {
+          "name": "Bem Paraná",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ab6eb3378fde",
       "title": "Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.",
@@ -1114,86 +2765,6 @@
       ]
     },
     {
-      "id": "afed3966b194",
-      "title": "Combate ao câncer no Brasil tem gargalo: 'Não adianta diagnosticar se você não tiver como tratar'",
-      "published": "2026-12-02T08:28:41+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DeUpsUC1vc2RRVW9ZLUktTlpWUEZBd1hNemp1YTFPNzM3R2t2SmszalNFeTV4UkNWSzVGWFlpNEpId2hCVUF2SUlBc2FzdkhTUHlCSndnVjYxdWx2cnJOdlp5QdIBaEFVX3lxTE4tcENic2d3eHh1TVlhQ0lKRmhGSkRGaVRMdHV4Wm9qRkxWMHk1UVNXVldRTmN5dEd1bGZwdURXVUp2VEpSbHZNMzZBV0prcTVEQ05NN3J3d1VDVVVzYUplYkNhX1dVU253?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ada2de3a9b80",
       "title": "Uma menina de 15 anos com uma forma rara de leucemia escapa da morte por pouco; os médicos apenas apontaram os sintomas.",
       "published": "2026-12-02T07:13:19+00:00",
@@ -1314,37 +2885,6 @@
       ]
     },
     {
-      "id": "a20d4ab6b8cf",
-      "title": "Fiocruz destaca papel da ciência brasileira no enfrentamento à Aids - Agência Brasil",
-      "published": "2026-12-02T00:21:00+00:00",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e58ad9fba3ba",
       "title": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata - Portal Drauzio Varella",
       "published": "2026-12-01T20:01:24+00:00",
@@ -1449,37 +2989,6 @@
               "slug": "hyaluronidase",
               "name": "Hyaluronidase",
               "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3a7c15b5fd46",
-      "title": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade - Governo Federal",
-      "published": "2026-12-01T16:32:00+00:00",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -1742,108 +3251,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41acc7ca570e",
-      "title": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio",
-      "published": "2026-12-01T08:10:00+00:00",
-      "sources": [
-        {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "câncer colorretal",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "melphalan",
-              "name": "Melphalan",
-              "url": "/drugs/melphalan/"
             }
           ]
         }
@@ -12882,25 +14289,6 @@
       ]
     },
     {
-      "id": "15920c3879a5",
-      "title": "Pesquisa descobre benefício de comer manga e abacate todos os dias",
-      "published": "2026-11-03T12:54:59+00:00",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUdYTlFwdy1VYUpLYVU0TkZyOWo1VXpLbVpTdFJIYUdQSVVVOGVoTnMtUWpnU3BXYkczYjZqZ0tfdjcyWHRjRU05LVp4TG1IZ19MREJjcDVXMUZLTlBvT19ubDJ0RlBINy1CVUI1bHVfUDlTOHh3Y3V6NGdfWkRHM0MtYnVpQmNjRVhUM3lOMGdsR1JrMGVqUFg2ZHJxdkhxUDJyRWRWS2JqQWc1X3RFajgzU19xcU0ya2xpdnNB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "75465a8c45ea",
       "title": "Carne vermelha pode aumentar o risco de câncer? Entenda o que se sabe - Jornal Correio",
       "published": "2026-11-05T08:00:00+00:00",
@@ -13561,166 +14949,6 @@
         {
           "name": "UOL Notícias",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0JYVE5rdTdwZ0g4VUJKYnhlWGw3SHJLRzZ4akZyNXF2SGNBRzZKWjZsUkM2WjF6UHJmYVdOb3Z2VTItM3RUSDdxN2F4MC1fdWhidEpSc0l2SDdDeUozMll5aEFpNmhzNGlaam5LRm9MeFZmVVNUOHVXMHp1alpDdUJuUG5HYXU4eWFkMlpZRDI4ZF82cUJOZjNwQU1XV21FWHBONi1ZLXZhMlF5Y3pIZFkzaDVQSndFSzk2OUctLWlTSXg4aFlSaG9nVzVGakVYbldN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bba0f74b482e",
-      "title": "Organoides podem antecipar resposta ao tratamento no câncer de cabeça e pescoço",
-      "published": "2026-11-03T11:30:05+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXdBV3lFRjBSSjVRLVI2SGFXbEhmeE9FZzl3TkdDWlY2czhZSXlzcEY3UlhlSEhfcVhvY2dQSW1vWEpRRlFMcmpHMmhmYzk4ZXQ0UXJPLXBHTTdlN0JzaVZNbkNGWjlMUzAzbDFQYU5EMmxtMzlKRWpqeHpTdHRuZVJzUjQtaDBBN0hVSVFYazZNVUxaMEtzTzN3b2NjZGtQa2FMcUE4VUM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1a60af8874ac",
-      "title": "Novembro Azul: casos de câncer de próstata cresceram 4 vezes em homens com menos de 50 anos nas últimas duas décadas - O GLOBO",
-      "published": "2026-11-03T07:30:00+00:00",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLXRwZVJnUWlBakhtM2l2Y3VFcWg5ckpUVm9veUpGNWxZaURwaDEyaEp4UnQ3cl8xQXNkTkhVZ1M0eTRzWTBRYTFxZnhPNGhBRFcxeUlDUWNabU55YVhFb0xzb1dDSVVwWGVQbHQ3a2xrdjlVaS1UdFJkWXZILVpnVzRBVTRfbTJwdEl4TGs1ZGxBd1FrNlBrVVE4M2c5OEo5THJhTS1KWWdsWG53eWFxNE1vOG04OUFhVUtlQU4tU254ZWRSb2FYdGFMaE95U1hzUmN6NUxDaVBQZkpnNUpESDRBUVhCSkNtYW9Qdnc4dnFjLVRqWnfSAYQCQVVfeXFMTU80Z1paM25fUlY1MWpoTmdlVGRvZ29nMTFkcjJpSE8zN3o5Y2NsUVRlNVQwa21ZSDdxM3BrQURSZ0w0ZTFmTTlxcVE1MlpIT3Z6VDNWVWxUYzhwSUpmeXFQLVBQZUJKeGt4Nl9pTE9YTk4ycjZDbFJ0eXJFTk5tRDZjeGxTUnNWYlIzWXZldERYMVZFVmd1U2F4LUVLTGlHOW0wQnlLcDVvak5uaWlRR1NRc01IOXl3bG0yYmNGVDdkQ2djYmtVdUJNalVCVm1ySzlfWTFQbERjTHphLXp6LTlndzd0V1FEOHJCYWN3akt2UnJGM3pybTBPQlF3TUdPQ0pITlI?oc=5"
         }
       ],
       "keywords": [

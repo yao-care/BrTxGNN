@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com DARUNAVIR. 4 indicações previstas."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notícias sobre DARUNAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre DARUNAVIR?">
-<strong>DARUNAVIR</strong> tem atualmente <strong>6 notícias</strong> e 4 indicações previstas.
+<strong>DARUNAVIR</strong> tem atualmente <strong>7 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5)
+
+---
 
 ### [SUS amplia vacina contra HPV para um novo público acima dos 45 anos; veja quem pode tomar](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
 
@@ -68,13 +78,13 @@ Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1
 
 ---
 
-### [Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade - Governo Federal](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
+### [Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
 
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
-Fonte: [Governo Federal](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
+Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
 
 ---
 

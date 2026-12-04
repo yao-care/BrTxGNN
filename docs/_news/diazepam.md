@@ -1,16 +1,131 @@
 ---
-layout: id_redirect
-permalink: /news/diazepam/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Diazepam"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
+permalink: /news/diazepam/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/diazepam/">
-<meta http-equiv="refresh" content="0; url=/drugs/diazepam/">
-<script>location="/drugs/diazepam/"</script>
-<a href="/drugs/diazepam/">/drugs/diazepam/</a>
-</html>
+
+# Notícias sobre Diazepam
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Diazepam?">
+<strong>Diazepam</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Diazepam com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L2</li>
+<li><strong>Indicações previstas (10)</strong>:<ul>
+<li>Insônia (insomnia (disease))</li>
+<li>síndrome da cauda equina (cauda equina syndrome)</li>
+<li>Distúrbio do sono, dificuldade de iniciar e manter o sono (sleep disorder, initiating and maintaining sleep)</li>
+<li>attention deficit hyperactivity disorder, inattentive type</li>
+<li>hallucinogen abuse</li>
+<li>antidepressant type abuse</li>
+<li>barbiturate abuse</li>
+<li>specific developmental disorder</li>
+<li>Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)</li>
+<li>obsolete neurogenic bladder (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (4)
+
+### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
+
+---
+
+### [Tecnologia que acompanha o movimento dos olhos promete revolucionar avaliação de autismo e TDAH no Tocantins](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
+
+---
+
+### [TDAH em 2026: o que a ciência nos convida a repensar? - Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
+
+---
+
+### [Toda pessoa desatenta tem TDAH? Especialista explica sinais, diagnóstico e os perigos da banalização - Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,137 @@
+---
+layout: default
+title: "Notícias sobre espinhas (acne)"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde sobre espinhas (acne). 10 notícias, 14 medicamentos relacionados."
+permalink: /news/acne/
+last_modified_at: 2026-12-04
+---
+
+# Notícias sobre espinhas (acne)
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre espinhas (acne)?">
+<strong>espinhas (acne)</strong> tem atualmente <strong>10 notícias</strong> e 14 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne as notícias de saúde mais recentes sobre «espinhas» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/acitretin/' | relative_url }}">Acitretin</a></li>
+<li><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Clotrimazole</a></li>
+<li><a href="{{ '/drugs/desogestrel/' | relative_url }}">Desogestrel</a></li>
+<li><a href="{{ '/drugs/famotidine/' | relative_url }}">Famotidine</a></li>
+<li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">KETOCONAZOLE</a></li>
+<li><a href="{{ '/drugs/levometionina/' | relative_url }}">LEVOMETIONINA</a></li>
+<li><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">LEVONORGESTREL</a></li>
+<li><a href="{{ '/drugs/mebendazole/' | relative_url }}">Mebendazole</a></li>
+<li><a href="{{ '/drugs/miconazole/' | relative_url }}">Miconazole</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/risdiplam/' | relative_url }}">Risdiplam</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos cuja indicação original menciona esta doença</strong>
+<p>O texto da indicação original dos seguintes medicamentos menciona esta doença. É um uso existente, não uma previsão:</p>
+<ul>
+<li><a href="{{ '/drugs/adapalene/' | relative_url }}">Adapalene</a></li>
+<li><a href="{{ '/drugs/trifarotene/' | relative_url }}">Trifarotene</a></li>
+</ul>
+</div>
+
+## Notícias relacionadas (10)
+
+### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
+
+2026-12-03
+
+Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
+
+---
+
+### [Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
+
+2026-12-03
+
+Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
+
+---
+
+### [Com investimento de R$ 1 milhão, MS inicia pesquisa para desenvolver pacu sem espinhas - A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlcS1ncHRtbjlMVVkwTDZnS0pLUkFaSHFfTGdWRFBVOUxhLWdNTFM1Q3ZUN0w1bDdXZ3VkT1JaeWhuVXBEWVlZcTJpM041ZGxwWnNfMnFudXVlVEFZazE3VHpTWmdnZjl0QkxRRjBJendlbUk?oc=5)
+
+2026-12-02
+
+Fonte: [A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlcS1ncHRtbjlMVVkwTDZnS0pLUkFaSHFfTGdWRFBVOUxhLWdNTFM1Q3ZUN0w1bDdXZ3VkT1JaeWhuVXBEWVlZcTJpM041ZGxwWnNfMnFudXVlVEFZazE3VHpTWmdnZjl0QkxRRjBJendlbUk?oc=5)
+
+---
+
+### [Pacu sem espinhas? Pesquisa inédita em MS quer transformar peixe nativo e ampliar mercado - A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1ZnFRS2RUZHZGV0tIY1oySFpJTVJUX0toWWhhZ2EyT2ZIMmpyV0k5SlR0ajVEWUJjTlRiSUt4dzNoWndYQkNwWTBrZmlOMUF4UHlnUEo5eTdMS2xYUXJNUXJvWVE2Y2c0c2Z3TG5ZdGt0M3hUWnJfUkxUTmJJWjM3NHJudVF2M2xLVTlPeTQ4dnNOY2FpcXpZWW5lM0tsaGVUV2dHYUE0NXhvX2djNU0?oc=5)
+
+2026-12-02
+
+Fonte: [A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1ZnFRS2RUZHZGV0tIY1oySFpJTVJUX0toWWhhZ2EyT2ZIMmpyV0k5SlR0ajVEWUJjTlRiSUt4dzNoWndYQkNwWTBrZmlOMUF4UHlnUEo5eTdMS2xYUXJNUXJvWVE2Y2c0c2Z3TG5ZdGt0M3hUWnJfUkxUTmJJWjM3NHJudVF2M2xLVTlPeTQ4dnNOY2FpcXpZWW5lM0tsaGVUV2dHYUE0NXhvX2djNU0?oc=5)
+
+---
+
+### [Pesquisa inédita em MS busca desenvolver pacu sem espinhas em Y para ampliar mercado - Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
+
+2026-12-02
+
+Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
+
+---
+
+### [Estudo pioneiro tenta eliminar espinhas do pacu em Mato Grosso do Sul](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
+
+2026-12-01
+
+Fonte: [Midiamax](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
+
+---
+
+### [Pesquisa pioneira em cativeiro quer desenvolver pacu sem espinhas em MS - Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
+
+2026-12-01
+
+Fonte: [Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
+
+---
+
+### [Governo estimula pesquisa pioneira para criação de pacu sem espinhas em cativeiro](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
+
+2026-12-01
+
+Fonte: [Idest](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
+
+---
+
+### [Embrapa patenteia técnica para criar tambaqui sem espinhas - Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
+
+2026-12-01
+
+Fonte: [Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
+
+---
+
+### [Embrapa usa edição genética para criar tambaqui sem espinhas - Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
+
+2026-12-01
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>

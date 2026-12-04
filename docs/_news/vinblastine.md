@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Vinblastine. 10 indicações previstas."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notícias sobre Vinblastine
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Vinblastine com as no
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Mutirão gratuito vai identificar sinais de câncer de pele neste sábado - Agência Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdW8xdmZJSDJ5NmlJTS05YlNGU2dzM0VOYnJUWmFxOHdTRmF0eFJ4RWQwd1RicTUtdDN2ZUNxLUVCNjV3T0ZucTVyR2FLUXZjU2Zmd3FYYkVGM0c5NC1zNEU2YTZtb0k3LU1iN0NSdUJQdm54cEpKeVFHb0dZU2xETmFpVXBrUWI5Tm1salZrNjhrb2p5SnNoNFY0dm1Sa25jUzRlN3d5eng3bElKRk84Rm5iOGdMYklBdi1NZWFycWE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdW8xdmZJSDJ5NmlJTS05YlNGU2dzM0VOYnJUWmFxOHdTRmF0eFJ4RWQwd1RicTUtdDN2ZUNxLUVCNjV3T0ZucTVyR2FLUXZjU2Zmd3FYYkVGM0c5NC1zNEU2YTZtb0k3LU1iN0NSdUJQdm54cEpKeVFHb0dZU2xETmFpVXBrUWI5Tm1salZrNjhrb2p5SnNoNFY0dm1Sa25jUzRlN3d5eng3bElKRk84Rm5iOGdMYklBdi1NZWFycWE?oc=5)
+
+---
 
 ### [Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
 
@@ -124,6 +134,16 @@ Fonte: [InfoMoney](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4
 
 ---
 
+### [Dois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Exame](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5)
+
+---
+
 ### [Anvisa aprova novo medicamento contra câncer de pulmão avançado](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
 
 2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
@@ -144,6 +164,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEhzUmtrWU
 
 ---
 
+### [Quase metade dos cânceres evitáveis estão ligados a apenas dois hábitos de vida; saiba quais são - Folha PE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbHFNZlpsejNRVDB4d1RsUm9OVmQzb3JQYzFPV0hfNGhIZFlDV1p0QkppbF9WZkZaZW5KeXRWZElvTElrYXR6SDBLMXBNVlJaWDhtbG5DTUs0cUQwVlc4MktONEdQdS0yV1RKTHNyOFVqRWhzS0R4NHpRTGtLZzlyWWI4RjN6YmNZUlA4MjE2RlViQnR5Qmd3NTVxbW0ya1o1SmdMcnVLbVdWMkE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Folha PE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbHFNZlpsejNRVDB4d1RsUm9OVmQzb3JQYzFPV0hfNGhIZFlDV1p0QkppbF9WZkZaZW5KeXRWZElvTElrYXR6SDBLMXBNVlJaWDhtbG5DTUs0cUQwVlc4MktONEdQdS0yV1RKTHNyOFVqRWhzS0R4NHpRTGtLZzlyWWI4RjN6YmNZUlA4MjE2RlViQnR5Qmd3NTVxbW0ya1o1SmdMcnVLbVdWMkE?oc=5)
+
+---
+
 ### [MetrôRio: Estação Carioca recebe ação de prevenção ao câncer de pele - Agência Brasil](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm8ybk1lbXZtT21LZ21mUkN5cXhSQzFka2d6bU11aTFqc1JlSEQwMXVzRTJPblJseUdBZ3ZsNjlLQUtucVh3blBWZjYyZ0xSODFFZEp6bk5tU1R6Tk9CbjVDNm84NkJKOEt2dVNNQkhpakV2UlhvWHBSd3EzQ2xxOHk4eFpNdW00YXhpV0E0QnF2R1JCbmF1T2VnY0pNZGV6dEZHdk1qSmpuZ0F1M2ZKZDF3WE1odjItUXdHWmRzMVVIeldXeTdSb0s2bXkxU09nQWRsalVLcUlBdw?oc=5)
 
 2026-12-02 <span class="news-indication-tag">câncer</span>
@@ -161,6 +191,16 @@ Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm
 <span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
+
+---
+
+### [Avanços no tratamento de câncer de próstata, bexiga e rim são discutidos em Salvador - Jornal Correio](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTnVuWEJVeUFCQ0c4THI2b0lsYXZhUGtBZVRvaXpRSDRVUjhKU1A0Ni15X0hnQlpxeHVfSDVMMUE4LVlqd0pYTC1saXZzOGgyZVhqQnNuQy1NNk5nWlRTVWNCWlVSOVVidGZIbEZiVTJjVmZtaTF1S084NXM2a3NQOFdlcjlWemh2WUxodDZGOTA3U0JRZ0VROG0telJvMF9PRVBGdmlxS2h6NS13Vnh6WlF2S09uRUpGRURKVnkxa0c4QXBab3ByQ1JwTWlkWmdrUHBrZg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTnVuWEJVeUFCQ0c4THI2b0lsYXZhUGtBZVRvaXpRSDRVUjhKU1A0Ni15X0hnQlpxeHVfSDVMMUE4LVlqd0pYTC1saXZzOGgyZVhqQnNuQy1NNk5nWlRTVWNCWlVSOVVidGZIbEZiVTJjVmZtaTF1S084NXM2a3NQOFdlcjlWemh2WUxodDZGOTA3U0JRZ0VROG0telJvMF9PRVBGdmlxS2h6NS13Vnh6WlF2S09uRUpGRURKVnkxa0c4QXBab3ByQ1JwTWlkWmdrUHBrZg?oc=5)
 
 ---
 
@@ -246,7 +286,7 @@ Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 
 ### [Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
 
-2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
 
 <span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
@@ -501,46 +541,6 @@ Fonte: [GMC Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3JqSU5
 <span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0dUV3U0VjVZQnFwM2JFQ09Ec01XXzFnLS0zZlZHdzJvUWJhV1BPWG1aVGpHUWNINlVZRlJJNkJEbktXLUZ4TG51XzBhX2kwZlBGMWFzNldNMnEycWJmSEt3WURwSldsWTV1Y25SUlJMcXdqOFoxSjZwU1FudFg5Zkp2WFVNQ3lKTjhQT3FvWmNmYlp4cEMtRGtKdl9oU1o2OXJwZFEydG42b3ZSMkswYlpXcGhYX2ZCYU1vQlM3ODlZQVQx?oc=5)
-
----
-
-### [Do laboratório ao paciente: como a ciência mudou o tratamento do câncer](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGNNTXo4ZzNEakljYldJdzBITjRWejJsT0RvNFJrOUw1WTFDZUpsejdQUlB5cGVfMFpkQzIzOGVNMDVJR0FWMWhSR2Z2bkkxZU1pMkV5Y1NTd005VElTQTcwSzdYUmdlV2ZyS1lVblhwS1hEdFlvT3B3WWkzZ1RCY240a3JFOFdSbjJtVmhucDVYVXEyaEpvbERfaG9NVkNmalFmT194ZVl0M2RJb2RjbVk1dU1YUVV4VlprU2lrTlY2aTBIelVPX2NiUElMT1hLVmtB?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGNNTXo4ZzNEakljYldJdzBITjRWejJsT0RvNFJrOUw1WTFDZUpsejdQUlB5cGVfMFpkQzIzOGVNMDVJR0FWMWhSR2Z2bkkxZU1pMkV5Y1NTd005VElTQTcwSzdYUmdlV2ZyS1lVblhwS1hEdFlvT3B3WWkzZ1RCY240a3JFOFdSbjJtVmhucDVYVXEyaEpvbERfaG9NVkNmalFmT194ZVl0M2RJb2RjbVk1dU1YUVV4VlprU2lrTlY2aTBIelVPX2NiUElMT1hLVmtB?oc=5)
-
----
-
-### [Dia Nacional de Combate ao Câncer: 6 alimentos que ajudam a reduzir o risco da doença - O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
-
----
-
-### [FDA aprova primeiro remédio novo em 20 anos para câncer de mama em fase inicial; preço pode chegar a R$ 120 mil por mês](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
-
----
-
-### [Novas diretrizes para câncer de próstata: rastreamento individualizado e uso da ressonância antes da biópsia - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb0xONkx4ay1MWHoxdlkyOEExc21VVUtxc3RTTlJnZ2g5aTV2OHVsZXVaUFZGeGo4b1RfM1c2RlpicDhKVERUeFRaeFpscmpnX0pUSTU0NDB5Snc2a1FlZnBTNUdrZ2NjMlBkVkxpV0pXUjZKdWNpYVBSMVB4Z3FaZGpyQTRLN3oySU1felYtNHhNR0VZVUEzZWh4ZHh2OFVKYTV3NE15eDBreU9GQUlVR3NONldNOXhEY0FSUkVpWkV1WDBCS1N2S3EySkFpV0dtYnRKampSZXVvY3J2QWpiQXhqbTVxdw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb0xONkx4ay1MWHoxdlkyOEExc21VVUtxc3RTTlJnZ2g5aTV2OHVsZXVaUFZGeGo4b1RfM1c2RlpicDhKVERUeFRaeFpscmpnX0pUSTU0NDB5Snc2a1FlZnBTNUdrZ2NjMlBkVkxpV0pXUjZKdWNpYVBSMVB4Z3FaZGpyQTRLN3oySU1felYtNHhNR0VZVUEzZWh4ZHh2OFVKYTV3NE15eDBreU9GQUlVR3NONldNOXhEY0FSUkVpWkV1WDBCS1N2S3EySkFpV0dtYnRKampSZXVvY3J2QWpiQXhqbTVxdw?oc=5)
 
 ---
 

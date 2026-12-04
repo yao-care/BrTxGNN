@@ -7,13 +7,37 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "Notícias sobre açúcar no sangue (diabetes mellitus)",
+      "title": "Notícias sobre diabetes (diabetes mellitus)",
       "count": 5
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)",
       "count": 1
+    }
+  ],
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Notícias sobre Acitretin",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
+  "/drugs/adapalene/": [
+    {
+      "url": "/news/adapalene/",
+      "title": "Notícias sobre Adapalene",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     }
   ],
   "/drugs/alprazolam/": [
@@ -56,12 +80,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Notícias sobre Atosiban",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/axitinibe/": [
@@ -92,7 +116,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 2
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -145,12 +174,24 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notícias sobre Bimatoprost",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
+    }
+  ],
+  "/drugs/biperiden/": [
+    {
+      "url": "/news/biperiden/",
+      "title": "Notícias sobre Biperiden",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/bosentan/": [
@@ -258,7 +299,7 @@
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -307,11 +348,28 @@
       "count": 2
     }
   ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/clotrimazole/",
+      "title": "Notícias sobre Clotrimazole",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Notícias sobre Clozapine",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -330,29 +388,53 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Notícias sobre Desogestrel",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Notícias sobre Diazepam",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/diazoxide/": [
     {
       "url": "/news/diazoxide/",
       "title": "Notícias sobre Diazoxide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/docetaxel/": [
@@ -382,6 +464,18 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
       "count": 5
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Notícias sobre Droperidol",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/enflurane/": [
@@ -418,6 +512,18 @@
       "url": "/news/generic-cancer/",
       "title": "Notícias sobre câncer",
       "count": 50
+    }
+  ],
+  "/drugs/famotidine/": [
+    {
+      "url": "/news/famotidine/",
+      "title": "Notícias sobre Famotidine",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -465,12 +571,12 @@
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/hesperidin/": [
@@ -518,12 +624,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
@@ -534,6 +640,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Notícias sobre KETOCONAZOLE",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     }
   ],
   "/drugs/lenalidomida/": [
@@ -565,21 +683,57 @@
       "count": 50
     }
   ],
+  "/drugs/levometionina/": [
+    {
+      "url": "/news/levometionina/",
+      "title": "Notícias sobre LEVOMETIONINA",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Notícias sobre LEVONORGESTREL",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
   "/drugs/lopinavir/": [
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/mebendazole/",
+      "title": "Notícias sobre Mebendazole",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     }
   ],
   "/drugs/melphalan/": [
@@ -611,23 +765,35 @@
       "count": 2
     }
   ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Notícias sobre Miconazole",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
   "/drugs/milrinone/": [
     {
       "url": "/news/milrinone/",
       "title": "Notícias sobre Milrinone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/minoxidil/": [
     {
       "url": "/news/minoxidil/",
       "title": "Notícias sobre Minoxidil",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mometasone/": [
@@ -646,12 +812,12 @@
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -718,12 +884,29 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notícias sobre Rifampicin",
-      "count": 2
+      "count": 12
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/risdiplam/",
+      "title": "Notícias sobre Risdiplam",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -754,17 +937,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/sorafenib/": [
@@ -795,24 +978,24 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/trabectedin/": [
@@ -825,6 +1008,30 @@
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
       "count": 14
+    }
+  ],
+  "/drugs/trifarotene/": [
+    {
+      "url": "/news/trifarotene/",
+      "title": "Notícias sobre Trifarotene",
+      "count": 10
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Notícias sobre espinhas (acne)",
+      "count": 10
+    }
+  ],
+  "/drugs/trihexyphenidyl/": [
+    {
+      "url": "/news/trihexyphenidyl/",
+      "title": "Notícias sobre Trihexyphenidyl",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/vandetanib/": [
