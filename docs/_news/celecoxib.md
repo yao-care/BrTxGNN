@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>6 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
 
 ### [Padre Motta celebra 17 Anos de Ordenação Presbiteral em noite de muitos amigos no Tábua de Carne - Tribuna do Norte](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeS11ZkhxejV2VTBSUmpkVXFQcmxQbmdQSV9PMi12azNUUWI4b1BORzZZRVkyUHg2NVZueE5JZnEyTEZaQUM0OWxYWktFQWJveGkyd1FFMmlNc2VSZU9YMndaYm9mVEI0MTRoR0N1eV9XQ0hrR3pORjFpUHE3TVpUYm1nY2RzY0huWnFja3FoM3pla2Ftem1wZVF3RjJYYnJ0Q1k4Y1Zoa3VXcWR3UXdNakoxbkZEX1FNek51eXA1eDZvdlk3NlNxSXNhUG9ybE9LMkNtNmNnMVFrVWhqWjdpRXdR?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
 
 Fonte: [Tribuna do Norte](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeS11ZkhxejV2VTBSUmpkVXFQcmxQbmdQSV9PMi12azNUUWI4b1BORzZZRVkyUHg2NVZueE5JZnEyTEZaQUM0OWxYWktFQWJveGkyd1FFMmlNc2VSZU9YMndaYm9mVEI0MTRoR0N1eV9XQ0hrR3pORjFpUHE3TVpUYm1nY2RzY0huWnFja3FoM3pla2Ftem1wZVF3RjJYYnJ0Q1k4Y1Zoa3VXcWR3UXdNakoxbkZEX1FNek51eXA1eDZvdlk3NlNxSXNhUG9ybE9LMkNtNmNnMVFrVWhqWjdpRXdR?oc=5)
+
+---
+
+### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação original</span>
+
+Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

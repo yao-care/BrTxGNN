@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Chlorambucil. 5 indicações previstas."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Chlorambucil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Chlorambucil?">
-<strong>Chlorambucil</strong> tem atualmente <strong>15 notícias</strong> e 5 indicações previstas.
+<strong>Chlorambucil</strong> tem atualmente <strong>14 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Chlorambucil com as n
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (14)
 
 ### [Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
 
@@ -176,16 +176,6 @@ Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTV
 <span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONEN5TDVaaWsySl9VRm51WGhnWE1rb09paV9fX2lqdVlNSVpVYkxKcDlyUVVTWjhKZ1RsaHZxc1hubWxiWlhFUXpnZFpDVTRZTmxrN29tSHhPMzE4cFhSVUpxRHJFSTB3OG9ENHltSm1GdS1oQ0VLLUV0NnZTNzFyVUNHUjFxUDM0UV9WMlhCLS13ME5EalluU3lIc1lGR19pY1owTTRYX3FTUG1rUTBXX3FIU2VEVjlGVm4wbGROajlNbWx6bkQ5RUQ0YlQ0LUdUU09wN0xqQ1J2RUlTWGNuWTdYVDlQMnZB?oc=5)
-
----
-
-### [Estudo aponta combinação capaz de conter avanço de câncer de pulmão - CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGdjR1YzaWJjMndDaHJlU0RFN0xtZXpsQzUtU1Vuak9FMVVNTXBlc0xyVk5nSVdDb09CTEt3alpFbEtCbE5pRWZsT3F2VEpzTkF5azVWSnd2eDJvZy1QYmViWS1yblhRSkQ0QWlfVHIxY2w4Mm1PRmVGazllV05Cc1BaUDhHaXpUblVDQUU4TElsRlZFMm9DZm1nUnJsLWJQdVlFRnRB?oc=5)
-
-2026-11-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGdjR1YzaWJjMndDaHJlU0RFN0xtZXpsQzUtU1Vuak9FMVVNTXBlc0xyVk5nSVdDb09CTEt3alpFbEtCbE5pRWZsT3F2VEpzTkF5azVWSnd2eDJvZy1QYmViWS1yblhRSkQ0QWlfVHIxY2w4Mm1PRmVGazllV05Cc1BaUDhHaXpUblVDQUU4TElsRlZFMm9DZm1nUnJsLWJQdVlFRnRB?oc=5)
 
 ---
 

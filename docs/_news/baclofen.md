@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>6 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>9 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (9)
+
+### [Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
+
+---
+
+### [Tabagismo aumenta risco de câncer de bexiga - Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
+
+---
+
+### [Sesau promove encontro sobre Controle do Tabagismo em Alagoas - Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
+
+---
 
 ### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
 

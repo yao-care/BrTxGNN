@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Melphalan?">
-<strong>Melphalan</strong> tem atualmente <strong>27 notícias</strong> e 6 indicações previstas.
+<strong>Melphalan</strong> tem atualmente <strong>26 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Melphalan com as not�
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (26)
 
 ### [Lúcia Helena: Como funciona o remédio 'feroz' para câncer de mama que pode chegar ao SUS](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlZIYWdHZGJwTWF5RjhTSFllX2txUUpFckFBd0cza21hSHAySE1xQTlpOFZhRGdfYUpDdGNsMWJfZ25vNTRkNXNlcC1JcUtjUGEtQWdCcDFKSjNQenY5YkNnNU5GUnJtNm5kMjBQd2x5R1EwU3BUd3I2cEN5OFRXVGd4ZVhHUVJQNFRadzd6TXpvX0RSRkdRdmgxWmN4d21WVmxKLTlrOGozbEJjbFZudUFTMi1ldVdvclNDNVhxQThhUjhqTjg2TDY5VjVzb0M4MTg2N1ZB?oc=5)
 
@@ -297,16 +297,6 @@ Fonte: [Grafitti News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTJi
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeE1tUDRKYVpVTHVrNmtabzNZOG9WdFIyWDIzc3E5YVUyLWJaTUhSMmtvZnBsaU5iWlFaa3hMNkdDOFpGdFRpRHp0WVJnOHhKVXloTnV0VnRld0hCMWR5Qm50dElpeWRfLUlpXzd4YmVJRFpVV1g2QTAtanhsQnp6dXlRRmNtZHZrTGRJUkN5MVdOclpTY045UXprdXBQUWhfNXdaUGFkclhXMGpHNXRZVE1HU0M0TFllTFdlWjFUMnZzY2hHbkM0Uy1qQlY1bndfV29haE4wN3RhZWpQbjNtbGJiZzl0VGtMYnVpNlpwWGJWNl9YdTg5YWN3?oc=5)
-
----
-
-### [Carne vermelha pode aumentar o risco de câncer? Entenda o que se sabe - Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
-
-2026-11-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">câncer colorretal</span>
-
-<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer colorretal (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 11 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 10 notícias, 3 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
-<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer colorre
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Câncer colorretal em adultos mais jovens: Especialista da Mayo Clinic compartilha fatores de risco e dicas de prevenção - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNelA1UVk4U19JZmp0dFFzeUJSanMtNjdiNWFjVmwtNnFqOUpVUFFGeXFrMk12UHJjandiTVd6RGg1TnB6M2YwRGFZVU5URjVId2gxWWpSMmNwNEJpcVN2eG9yVHZUQjJzdFpHOUxyaHdQMS1FRDNXR19NczJid0I5QTlWdG9iUktTYmNVbzVmR1pHVkVkSV8zMHBuS2trRzNUNlN6d2IxUnVNbWg2MHlmNGlkWG5hRzl4bW5kbHFTVmRhN1QtT2ZYYUF4LVgzOWQwMHJDT1NMWWZ3TVprVFR5dktvMWRUNl92VlpPa1pZSFRzUmx5bjI1aG1DYjE?oc=5)
 
@@ -111,14 +111,6 @@ Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWt
 2026-11-14
 
 Fonte: [Grafitti News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTJiNmN2NXNKQVhCTVF0bkZUNVpKWG9XaUtsWWhYWWE3UWc3dFg2VFdCNENnNWFMSlpwOVVjeGxOTVJpclRHRzZfTFhOZTlJek5USDI5dEdZVWpiRVQwRF96cXVCV01WSlNhRkg0TTNvLVZHNW1pRkR1NzdrWDQ4UklHY0NzQUJzR2Q1WHUtU1Z6YWQ5a2lXWC1SNXJweFFqYTNSYi1mVHNsbHR0d2o2Rlo2T1VRYXh6X2c4?oc=5)
-
----
-
-### [Carne vermelha pode aumentar o risco de câncer? Entenda o que se sabe - Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
-
-2026-11-05
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
 
 ---
 

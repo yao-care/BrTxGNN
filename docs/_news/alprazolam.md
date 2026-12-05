@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>8 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>17 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (17)
+
+### [Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
+
+---
+
+### [Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
+
+---
 
 ### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
 
@@ -46,6 +66,16 @@ Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5d
 
 ---
 
+### [Ansiedade é o tema mais buscado do ano em aplicativo da Bíblia](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Pleno.News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5)
+
+---
+
 ### [Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
 
 2026-12-03 <span class="news-indication-tag">insônia</span>
@@ -53,6 +83,66 @@ Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5d
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L4)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
+
+---
+
+### [Ansiedade social nas festas de fim de ano: veja como enfrentar esse desafio](https://news.google.com/rss/articles/CBMitAFBVV95cUxORk5nMzgzeEpUbUpBX0NUcE1sYkRkTThzaHl2X2lySzFUSVRNNzAtV280cG15OE5zbkp0QVl4RW4xOHViUFBFc0ljZmpEVDlqLW1WcEF1dlVjb21POXgwNUFPT2xjWERQal9RbGVKRERHMzZzSWwxQWI0ZUZkcnRGSXEtS2dwYXRwdVhBZjN1QmQweWJHUDBSNHRTaVBhNTZjcER3c2QybnRURE9DYzZPUnRlRzU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxORk5nMzgzeEpUbUpBX0NUcE1sYkRkTThzaHl2X2lySzFUSVRNNzAtV280cG15OE5zbkp0QVl4RW4xOHViUFBFc0ljZmpEVDlqLW1WcEF1dlVjb21POXgwNUFPT2xjWERQal9RbGVKRERHMzZzSWwxQWI0ZUZkcnRGSXEtS2dwYXRwdVhBZjN1QmQweWJHUDBSNHRTaVBhNTZjcER3c2QybnRURE9DYzZPUnRlRzU?oc=5)
+
+---
+
+### [Pesquisa revela que 17% evitam encontros sociais devido à ansiedade](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [boca.com.br](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5)
+
+---
+
+### [Perimenopausa pode aumentar sintomas de ansiedade em até 59%, aponta estudo - Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
+
+---
+
+### [Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
+
+---
+
+### [A ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
+
+---
+
+### [Estudo aponta chances 59% maiores de sintomas de ansiedade durante a transição para a menopausa - Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
 
 ---
 

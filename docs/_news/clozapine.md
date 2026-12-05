@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (9)
+
+### [Creatina pode desencadear mania em pessoas com transtorno bipolar? Psiquiatra explica riscos e orienta sobre suplementação - Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
+
+2026-12-04 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
+
+---
+
+### [Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
+
+---
+
+### [Pesquisa identifica possível papel da creatina nos mecanismos associados à mania no transtorno bipolar - BH 24 Horas](https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM09VT0lDS1Y1RW13WDVOeWpNZV9SaHVTb0NPaFJwc2VNQVAyZk1mcGY4b3VidlVtdDRQeWgwNHBVcXotNHpRWFlHckRoSFJqX3N1aGFaa0c0d1RhOXFDdTU3N0cxUlkyNVN0NF9rb1p0UUV4aDlaT0NKYzdneUxtQmpjZkkwcDh3T214VXBNZXVkU2o1YV9UVVpXbjBDS1lOZWNCYzNTVWRaRlppWGFVdWFLb3VVMzhSalJWMWlRMzd1SVp1aHNZem9YX3M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [BH 24 Horas](https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM09VT0lDS1Y1RW13WDVOeWpNZV9SaHVTb0NPaFJwc2VNQVAyZk1mcGY4b3VidlVtdDRQeWgwNHBVcXotNHpRWFlHckRoSFJqX3N1aGFaa0c0d1RhOXFDdTU3N0cxUlkyNVN0NF9rb1p0UUV4aDlaT0NKYzdneUxtQmpjZkkwcDh3T214VXBNZXVkU2o1YV9UVVpXbjBDS1lOZWNCYzNTVWRaRlppWGFVdWFLb3VVMzhSalJWMWlRMzd1SVp1aHNZem9YX3M?oc=5)
+
+---
+
+### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
+
+---
 
 ### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
 

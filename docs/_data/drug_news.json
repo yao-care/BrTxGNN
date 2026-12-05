@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Notícias sobre ACARBOSE",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notícias sobre diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -32,12 +32,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Notícias sobre Acetylcysteine",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre olho seco (dry eye syndrome)",
-      "count": 1
+      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
+      "count": 5
     }
   ],
   "/drugs/acitretin/": [
@@ -68,12 +68,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Notícias sobre ALPRAZOLAM",
-      "count": 8
+      "count": 17
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
@@ -85,12 +85,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Notícias sobre Amiodarone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/ampicillin/": [
@@ -145,12 +145,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Notícias sobre Atosiban",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/axitinibe/": [
@@ -181,17 +181,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Notícias sobre tabagismo (nicotine dependence)",
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/nicotine-dependence/",
-      "title": "Notícias sobre tabagismo (nicotine dependence)",
-      "count": 2
     }
   ],
   "/drugs/belinostat/": [
@@ -244,12 +244,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notícias sobre Bimatoprost",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/biperiden/": [
@@ -268,12 +268,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Notícias sobre Bosentan",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/brodalumab/": [
@@ -292,7 +292,7 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Notícias sobre Cabazitaxel",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -301,8 +301,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/cabergolina/": [
@@ -321,12 +321,24 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Notícias sobre Cabotegravir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Notícias sobre CALCIPOTRIOL",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
     }
   ],
   "/drugs/carbamazepine/": [
@@ -345,12 +357,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -381,16 +393,16 @@
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "Notícias sobre Espondilite anquilosante (ankylosing spondylitis)",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -398,12 +410,24 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Notícias sobre Chlorambucil",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 15
+      "count": 14
+    }
+  ],
+  "/drugs/clindamycin/": [
+    {
+      "url": "/news/clindamycin/",
+      "title": "Notícias sobre Clindamycin",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
     }
   ],
   "/drugs/clobazam/": [
@@ -446,16 +470,16 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -463,29 +487,34 @@
     {
       "url": "/news/clotrimazole/",
       "title": "Notícias sobre Clotrimazole",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/acne/",
       "title": "Notícias sobre espinhas (acne)",
       "count": 10
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
     }
   ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Notícias sobre Clozapine",
+      "count": 9
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
       "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/bipolar-disorder/",
-      "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
-      "count": 1
     }
   ],
   "/drugs/copper/": [
@@ -499,29 +528,29 @@
     {
       "url": "/news/cysteine/",
       "title": "Notícias sobre Cysteine",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre olho seco (dry eye syndrome)",
-      "count": 1
+      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
+      "count": 5
     }
   ],
   "/drugs/darunavir/": [
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/desogestrel/": [
@@ -557,12 +586,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Notícias sobre Diazoxide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/docetaxel/": [
@@ -620,12 +649,12 @@
     {
       "url": "/news/enflurane/",
       "title": "Notícias sobre Enflurane",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/epinephrine/": [
@@ -644,12 +673,12 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Notícias sobre Erdafitinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/etoricoxib/": [
@@ -688,6 +717,18 @@
       "count": 10
     }
   ],
+  "/drugs/fenticonazole/": [
+    {
+      "url": "/news/fenticonazole/",
+      "title": "Notícias sobre Fenticonazole",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
+    }
+  ],
   "/drugs/fludrocortisone/": [
     {
       "url": "/news/fludrocortisone/",
@@ -709,12 +750,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Notícias sobre Flunitrazepam",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 6
+      "count": 15
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -733,24 +774,24 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/hesperidin/": [
@@ -793,16 +834,16 @@
     {
       "url": "/news/iodixanol/",
       "title": "Notícias sobre Iodixanol",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -810,21 +851,21 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 2
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 2
     }
   ],
@@ -842,6 +883,18 @@
     {
       "url": "/news/tuberculosis/",
       "title": "Notícias sobre tuberculose (tuberculosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ivermectin/": [
+    {
+      "url": "/news/ivermectin/",
+      "title": "Notícias sobre Ivermectin",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
       "count": 1
     }
   ],
@@ -938,17 +991,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/lornoxicam/": [
@@ -991,7 +1044,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1001,19 +1054,19 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
       "title": "Notícias sobre Metamizole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/methadone/": [
@@ -1030,6 +1083,18 @@
     {
       "url": "/news/common-cold/",
       "title": "Notícias sobre gripe comum (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/metronidazole/": [
+    {
+      "url": "/news/metronidazole/",
+      "title": "Notícias sobre Metronidazole",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
       "count": 1
     }
   ],
@@ -1061,12 +1126,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Notícias sobre Milrinone",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/headache-disorder/",
@@ -1078,7 +1143,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Notícias sobre Minoxidil",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/modafinil/": [
@@ -1117,16 +1182,28 @@
       "count": 1
     }
   ],
+  "/drugs/nystatin/": [
+    {
+      "url": "/news/nystatin/",
+      "title": "Notícias sobre Nystatin",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
+    }
+  ],
   "/drugs/olmesartan/": [
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -1145,36 +1222,36 @@
     {
       "url": "/news/palbociclibe/",
       "title": "Notícias sobre PALBOCICLIBE",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/phenol/": [
     {
       "url": "/news/phenol/",
       "title": "Notícias sobre Phenol",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre olho seco (dry eye syndrome)",
-      "count": 1
+      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
+      "count": 5
     }
   ],
   "/drugs/piperacillin/": [
     {
       "url": "/news/piperacillin/",
       "title": "Notícias sobre Piperacillin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/plerixafor/": [
@@ -1193,7 +1270,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Notícias sobre Prasugrel",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/leprosy/",
@@ -1202,8 +1279,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/ramipril/": [
@@ -1222,7 +1299,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notícias sobre Rifampicin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/acne/",
@@ -1230,13 +1307,13 @@
       "count": 10
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 2
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
+      "url": "/news/conjunctivitis/",
+      "title": "Notícias sobre Conjuntivite (conjunctivitis)",
       "count": 2
     }
   ],
@@ -1256,12 +1333,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Notícias sobre Rivaroxaban",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite (rheumatoid arthritis)",
-      "count": 2
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
+      "count": 3
     }
   ],
   "/drugs/rivastigmine/": [
@@ -1304,17 +1381,29 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 9
+      "count": 8
+    }
+  ],
+  "/drugs/secnidazole/": [
+    {
+      "url": "/news/secnidazole/",
+      "title": "Notícias sobre Secnidazole",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
     }
   ],
   "/drugs/sorafenib/": [
@@ -1369,12 +1458,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/headache-disorder/",
@@ -1418,16 +1507,50 @@
       "count": 2
     }
   ],
+  "/drugs/tiabendazol/": [
+    {
+      "url": "/news/tiabendazol/",
+      "title": "Notícias sobre TIABENDAZOL",
+      "count": 1
+    },
+    {
+      "url": "/news/toxoplasmosis/",
+      "title": "Notícias sobre toxoplasmose (toxoplasmosis)",
+      "count": 1
+    }
+  ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 9
+      "count": 8
+    },
+    {
+      "url": "/news/congenital-human-immunodeficiency-virus/",
+      "title": "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)",
+      "count": 2
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tioconazole/": [
+    {
+      "url": "/news/tioconazole/",
+      "title": "Notícias sobre Tioconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/postmenopausal-atrophic-vaginitis/",
+      "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
     }
   ],
   "/drugs/trabectedin/": [

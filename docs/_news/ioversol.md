@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>8 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>10 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
 
 ### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
 
@@ -50,6 +50,26 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
+
+---
+
+### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
+
+---
+
+### [Cientistas chineses criam pente elétrico que supera minoxidil em testes contra a calvície](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Exame](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5)
 
 ---
 

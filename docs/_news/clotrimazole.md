@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clotrimazole. 2 indicações previstas."
 permalink: /news/clotrimazole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Clotrimazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clotrimazole?">
-<strong>Clotrimazole</strong> tem atualmente <strong>10 notícias</strong> e 2 indicações previstas.
+<strong>Clotrimazole</strong> tem atualmente <strong>11 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Clotrimazole com as n
 <p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Estudo compara opções na síndrome geniturinária da menopausa - Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">síndrome geniturinária da menopausa</span>
+
+<span class="news-basis">Relação: “síndrome geniturinária da menopausa” → indicação prevista «Vaginite atrófica pós-menopausa (postmenopausal atrophic vaginitis)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
+
+---
 
 ### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
 

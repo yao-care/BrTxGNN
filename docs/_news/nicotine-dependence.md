@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 2 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 5 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (5)
+
+### [Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
+
+2026-12-04
+
+Fonte: [Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
+
+---
+
+### [Tabagismo aumenta risco de câncer de bexiga - Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
+
+2026-12-04
+
+Fonte: [Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
+
+---
+
+### [Sesau promove encontro sobre Controle do Tabagismo em Alagoas - Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
+
+2026-12-03
+
+Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
+
+---
 
 ### [Alagoas avalia ações de combate ao tabagismo e planeja estratégias para 2027 - Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <li>AIDS</li>
 <li>apocrine adenosis of breast</li>
 <li>blunt duct adenosis of breast</li>
-<li>congenital human immunodeficiency virus</li>
+<li class="indication-matched">congenital human immunodeficiency virus<span class="indication-tag">📰 transmissão vertical do HIV</span></li>
 <li>AIDS related complex</li>
 <li>benign mammary dysplasia</li>
 </ul></li>
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (11)
+
+### [Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV - Prefeitura de Novo Hamburgo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Prefeitura de Novo Hamburgo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5)
+
+---
+
+### [Juazeiro conquista pela primeira vez dois selos prata por avanços na prevenção da transmissão vertical do HIV e da hepatite B - Jornal Ação Popular](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS2g2NU4ybEU3WE85TUlLSzBXaUZkODJmV1ZRTWx0b0xKa05IZUxyZk9yNksxQlBFOEViUDJ6am1kcklrYjY5bzQ1ZlNSSGFRTDFsV1pZYnBOSTVHamllMXVCbWNFaFhJWDVvYVBVbFNNcTlSSmh2SGVrQ044UkV6M2ZJMlM2YXRuckI4YkZmZDUzcW5xODFBZ1pWeFNpM3I3LWo1b0JmNmFVbk5jdDhhUzZnTkhoZ0pkWjhuU01WaHFGYldTZUIzNWoycnY4XzdBZXVDeTZWWHd3YzIxUy1MSFZmNjFESy10VEVVOTVR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Jornal Ação Popular](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS2g2NU4ybEU3WE85TUlLSzBXaUZkODJmV1ZRTWx0b0xKa05IZUxyZk9yNksxQlBFOEViUDJ6am1kcklrYjY5bzQ1ZlNSSGFRTDFsV1pZYnBOSTVHamllMXVCbWNFaFhJWDVvYVBVbFNNcTlSSmh2SGVrQ044UkV6M2ZJMlM2YXRuckI4YkZmZDUzcW5xODFBZ1pWeFNpM3I3LWo1b0JmNmFVbk5jdDhhUzZnTkhoZ0pkWjhuU01WaHFGYldTZUIzNWoycnY4XzdBZXVDeTZWWHd3YzIxUy1MSFZmNjFESy10VEVVOTVR?oc=5)
+
+---
 
 ### [Cientista que descobriu o HIV alerta para desafios na cura da Aids - Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBlZGo1Q2xNWkNvVHI2MGZOTEVlc29jcDNlb0pINEdHQkhMdGpTMTJRTkxFQUt5YlNRZXJzeG40bWRNMFdhSUNWcEZOdk1jOHg5cjdyaTdBdmkwTDBYa0xNQW9hS0hRdU12YUxncHdGa2RxTUtYajdUUmRYT0N1eVBqSTdwQnY0U2pDVmRSejh6VzFabnpBdEFzVXpjLVpMdnlMeDB0LWVBVVFNTjdreUtfU1AzNzVJNVI1OExBc2xnQ2Z2akk0TkR4dUNNdnYzX3BaRVM4U0bSAd4BQVVfeXFMUDNJU1NmV0dueFBELWJUUUk5Rzc1TEpnZWpESGNrZG5jdUN2eHl6SGM3Z1U1N2JBVDE1dkNkeS1jSGlvRmZwSVhJS2lDbWowOW1hb3l4UGUxNFp5VmFnUFkxNUZsQ0hTaVc3eFRkOExuNUxhdlpIUnc1a3dpUEJRbXdyOWRaTmxPYnNYOWZiNkNUTWNLb2c3Z1k0QnZUdGFvOG5GdXBhU25fN0pIbzZQV3kyUk1TY1J5NzlKdnR2bUp4bVJxbmpUTFM4WlNBMW9mRXZqeFdMUFd3Q1VnSHV3?oc=5)
 
@@ -54,13 +74,13 @@ Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cU
 
 ---
 
-### [Vacina do HPV tem público ampliado; veja quem deve tomar](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5)
+### [Estudo compara opções na síndrome geniturinária da menopausa - Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
 
-2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+2026-12-03 <span class="news-indication-tag">síndrome geniturinária da menopausa</span>
 
-<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+<span class="news-basis">Relação: “síndrome geniturinária da menopausa” → indicação prevista «vaginite atrófica pós-menopausa (postmenopausal atrophic vaginitis)» (L5)</span>
 
-Fonte: [Estadão](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5)
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
 
 ---
 

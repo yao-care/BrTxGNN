@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 6 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 15 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>6 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>15 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,79 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (15)
+
+### [Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
+
+2026-12-05
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
+
+---
+
+### [Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
+
+2026-12-04
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
+
+---
+
+### [Ansiedade é o tema mais buscado do ano em aplicativo da Bíblia](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5)
+
+2026-12-04
+
+Fonte: [Pleno.News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5)
+
+---
+
+### [Ansiedade social nas festas de fim de ano: veja como enfrentar esse desafio](https://news.google.com/rss/articles/CBMitAFBVV95cUxORk5nMzgzeEpUbUpBX0NUcE1sYkRkTThzaHl2X2lySzFUSVRNNzAtV280cG15OE5zbkp0QVl4RW4xOHViUFBFc0ljZmpEVDlqLW1WcEF1dlVjb21POXgwNUFPT2xjWERQal9RbGVKRERHMzZzSWwxQWI0ZUZkcnRGSXEtS2dwYXRwdVhBZjN1QmQweWJHUDBSNHRTaVBhNTZjcER3c2QybnRURE9DYzZPUnRlRzU?oc=5)
+
+2026-12-03
+
+Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxORk5nMzgzeEpUbUpBX0NUcE1sYkRkTThzaHl2X2lySzFUSVRNNzAtV280cG15OE5zbkp0QVl4RW4xOHViUFBFc0ljZmpEVDlqLW1WcEF1dlVjb21POXgwNUFPT2xjWERQal9RbGVKRERHMzZzSWwxQWI0ZUZkcnRGSXEtS2dwYXRwdVhBZjN1QmQweWJHUDBSNHRTaVBhNTZjcER3c2QybnRURE9DYzZPUnRlRzU?oc=5)
+
+---
+
+### [Pesquisa revela que 17% evitam encontros sociais devido à ansiedade](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5)
+
+2026-12-03
+
+Fonte: [boca.com.br](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5)
+
+---
+
+### [Perimenopausa pode aumentar sintomas de ansiedade em até 59%, aponta estudo - Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
+
+2026-12-02
+
+Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
+
+---
+
+### [Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
+
+2026-12-02
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
+
+---
+
+### [A ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
+
+2026-12-02
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
+
+---
+
+### [Estudo aponta chances 59% maiores de sintomas de ansiedade durante a transição para a menopausa - Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
+
+2026-11-30
+
+Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
+
+---
 
 ### [Respirar devagar pode acalmar o cérebro? Estudo revela conexão entre nariz e ansiedade - O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2NhQk5rZ0szYTVqdTBrNUJQRWlTNmZ0Uk9Qa1d6UlNhblN0b1pEU1Y4b2NIM0tNdi0wd0lIQlp5eG4tSEJvWWJaWjVtTGZLczdIcko4U3gxMHF4MGhhS3Bpb1UtVHg1Ym1iQ2M3bUlOM2IwVnFMT2F1enpTUXFXSkh5ckdkeHBDOXdEOGUxSS1JUnRuRm1RV3pocGI0T3dLSkFtb3Q5ZkhFblBsclIycDdydkpWNll1LTdoUHctOXF6QzBQUmFZdFJGemtLTlpXdljSAecBQVVfeXFMTzN3elhIdS1vWDFfRUJTSG1Cblp2VHdxMGNGUUhlb3FVa2M5cUJvZ29Ra2RsZFJXd0dIZVNEOFMwWmNva2Z2Z2VJclFLTEJKcUFSdDE0cXZWVm1tbHM5MzlseGVwNmw0WDBiQzQ3V1NBM0ZFS0ExYzFNVG82U25vRWhZeXBReDR3LUpONDA4c3hzX05WZjlwX1VOek80S0VwanBvZEZJcjB3RVBJN2JMTTFiNlR0YnAxSDZkNkNUckxJTWY2enZfSzNBcFdNWnFiZlpuR25OamtXRmt5WUV2MnEzSlM2R3ow?oc=5)
 
