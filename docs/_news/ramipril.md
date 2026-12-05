@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/ramipril/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre RAMIPRIL"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com RAMIPRIL. 9 indicações previstas."
+permalink: /news/ramipril/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ramipril/">
-<meta http-equiv="refresh" content="0; url=/drugs/ramipril/">
-<script>location="/drugs/ramipril/"</script>
-<a href="/drugs/ramipril/">/drugs/ramipril/</a>
-</html>
+
+# Notícias sobre RAMIPRIL
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
+<strong>RAMIPRIL</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para RAMIPRIL com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>Hipertensão pulmonar de mecanismo multifatorial incerto (pulmonary hypertension with unclear multifactorial mechanism)</li>
+<li>hipertensão pulmonar devida a doença pulmonar e/ou hipóxia (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>Doença Renal Hipertensiva Maligna (malignant hypertensive renal disease)</li>
+<li>Braddock syndrome</li>
+<li>brain stem infarction</li>
+<li>Angina de Prinzmetal (Prinzmetal angina)</li>
+<li>intracerebral hemorrhage</li>
+<li>ABri amyloidosis</li>
+<li>Oclusão de Artéria Cerebral (cerebral artery occlusion)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (1)
+
+### [SBPT leva debate sobre DPOC, tuberculose e hipertensão pulmonar a congresso em Portugal - Sou Enfermagem](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEk2NjA5aDg4ajg2QTQyNkRYVHExT2ZNYndmUF81MU5vc3oxS2JWNTZRTW95Wkxpd0hYU2tPb2dRQ0cwaHRQRW82V0VfRWtsMVVxOVFLNEJkbVl4WUtUWWNHVHNTZXd5MmVzbHdlTWJ5ZUoxN1dqRC13Z1NWUjMyTGpCOElhSXlwVEU3M2RnYk80T0JOemFxNGphVHM3V3ZQUHg4eEpIOFVUUUg2VWtCRG1mRWYyaVl1SEdJbTQxZjV6X0RPSENENA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hipertensão</span> <span class="news-indication-tag">tuberculose</span>
+
+<span class="news-basis">Relação: “hipertensão” → indicação original</span>
+
+Fonte: [Sou Enfermagem](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEk2NjA5aDg4ajg2QTQyNkRYVHExT2ZNYndmUF81MU5vc3oxS2JWNTZRTW95Wkxpd0hYU2tPb2dRQ0cwaHRQRW82V0VfRWtsMVVxOVFLNEJkbVl4WUtUWWNHVHNTZXd5MmVzbHdlTWJ5ZUoxN1dqRC13Z1NWUjMyTGpCOElhSXlwVEU3M2RnYk80T0JOemFxNGphVHM3V3ZQUHg4eEpIOFVUUUg2VWtCRG1mRWYyaVl1SEdJbTQxZjV6X0RPSENENA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

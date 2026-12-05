@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clobutinol. 10 indicações previstas."
 permalink: /news/clobutinol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Clobutinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clobutinol?">
-<strong>Clobutinol</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
+<strong>Clobutinol</strong> tem atualmente <strong>3 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Clobutinol com as not
 <p><a href="{{ '/drugs/clobutinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Pneumonia: começa como uma gripe comum, mas ainda é a doença que mais mata crianças no mundo - Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+---
 
 ### [Vacina contra pneumonia não foi liberada para pessoas acima de 58 anos; veja quem pode tomar - Tribuna do Norte](https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGhPcm1UMHNLNzVMQWNsX1dCNEFNSjVPOEhLNnAyRnBoaFR0QUFXMGgxSG11MkxwckdjUW9TenlNVnlDNUgza182ZjdhWXR4VFZPaFhVNy1LQ1MyeDRrZ3FRUDJubTRhdzFGYzFEY0Y4TVpPalQtVWMtOEFWTld0SEhTVGxCVGJuMjQ1Rm9sOXlFZnVUdUYtNVdKYW1ad1hNS2otckpNX1RrNENkT3phV1M4YXU3NllQZVJ6LTNYWW14TXdGYTA4?oc=5)
 

@@ -1,0 +1,90 @@
+---
+layout: default
+title: "Notícias sobre Hanseníase (leprosy)"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde sobre Hanseníase (leprosy). 6 notícias, 6 medicamentos relacionados."
+permalink: /news/leprosy/
+last_modified_at: 2026-12-05
+---
+
+# Notícias sobre Hanseníase (leprosy)
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>6 notícias</strong> e 6 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne as notícias de saúde mais recentes sobre «Hanseníase» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">BICALUTAMIDA</a></li>
+<li><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Fosaprepitant</a></li>
+<li><a href="{{ '/drugs/lumacaftor/' | relative_url }}">Lumacaftor</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Tezacaftor</a></li>
+</ul>
+</div>
+
+## Notícias relacionadas (6)
+
+### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+2026-12-04
+
+Fonte: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+---
+
+### [Paulista apresenta experiência exitosa no combate à hanseníase em seminário estadual na UPE - Prefeitura do Paulista](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRWT29aM1V6MTUwVmljUVdySWt5YnEzSjY3U21zZExxZlhyRThyNmhIZ1hSdnBoQUVLbVl5YVppQUhEb3RTZ1hzcHRaVHlxN2k3M05vZnZzX1NWdWgwQWxzX3NxRW1wWVJ5MDJrS2NYdVRQVWp2R1dHeng1cU5yQUxWeFpTRG8wUk9LMHZ3SllGVF9TbWdBZnp4Tm1lTXdrSGczWGtwd3RvZ2swZzRnTTgtb2RwQUpicFZv?oc=5)
+
+2026-12-04
+
+Fonte: [Prefeitura do Paulista](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRWT29aM1V6MTUwVmljUVdySWt5YnEzSjY3U21zZExxZlhyRThyNmhIZ1hSdnBoQUVLbVl5YVppQUhEb3RTZ1hzcHRaVHlxN2k3M05vZnZzX1NWdWgwQWxzX3NxRW1wWVJ5MDJrS2NYdVRQVWp2R1dHeng1cU5yQUxWeFpTRG8wUk9LMHZ3SllGVF9TbWdBZnp4Tm1lTXdrSGczWGtwd3RvZ2swZzRnTTgtb2RwQUpicFZv?oc=5)
+
+---
+
+### [O homem contraiu hanseníase após quase dois anos de lesões cutâneas persistentes.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFFOV1hwdi1haUN4elVnOHk4dHhzQXFOdEUtS1lzMFRtQWJxV2pxcEVXRzlUemNyQm1YcHRtMDdJTHctWEw0ejZSMzNkR0VCd1IyckVScnhraDdPWWdBa0lhME5vYUZ4bTJCamY0ck9xRllwLXBYazVfWXczR0lwenFtQmdSQmhMRWYxS3IwWnZxOTRLd3R5TQ?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFFOV1hwdi1haUN4elVnOHk4dHhzQXFOdEUtS1lzMFRtQWJxV2pxcEVXRzlUemNyQm1YcHRtMDdJTHctWEw0ejZSMzNkR0VCd1IyckVScnhraDdPWWdBa0lhME5vYUZ4bTJCamY0ck9xRllwLXBYazVfWXczR0lwenFtQmdSQmhMRWYxS3IwWnZxOTRLd3R5TQ?oc=5)
+
+---
+
+### [Pivetta veta blindagem de verbas para mulheres e barra prioridades de saúde mental, autismo e hanseníase na LDO](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
+
+2026-12-04
+
+Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
+
+---
+
+### [As manchas vermelhas indolores que duraram dois anos revelaram-se ser lepra.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
+
+2026-12-03
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
+
+---
+
+### [MDHC busca melhorias no processo de reparação a vítimas da hanseníase junto ao governo do Acre](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
+
+2026-12-01
+
+Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>

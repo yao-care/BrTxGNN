@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer colorretal (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 12 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 11 notícias, 3 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre câncer colorretal (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
-<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>12 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer colorre
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (11)
 
 ### [Câncer colorretal em adultos mais jovens: Especialista da Mayo Clinic compartilha fatores de risco e dicas de prevenção - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNelA1UVk4U19JZmp0dFFzeUJSanMtNjdiNWFjVmwtNnFqOUpVUFFGeXFrMk12UHJjandiTVd6RGg1TnB6M2YwRGFZVU5URjVId2gxWWpSMmNwNEJpcVN2eG9yVHZUQjJzdFpHOUxyaHdQMS1FRDNXR19NczJid0I5QTlWdG9iUktTYmNVbzVmR1pHVkVkSV8zMHBuS2trRzNUNlN6d2IxUnVNbWg2MHlmNGlkWG5hRzl4bW5kbHFTVmRhN1QtT2ZYYUF4LVgzOWQwMHJDT1NMWWZ3TVprVFR5dktvMWRUNl92VlpPa1pZSFRzUmx5bjI1aG1DYjE?oc=5)
 
@@ -119,14 +119,6 @@ Fonte: [Grafitti News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTJi
 2026-11-05
 
 Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnh1aHhjOVgtS3J4Ukg1UWo3RE92TDQ4ZWVuS2hZbkRHeG43ZVVKWWgtVmpEQlV5bG9Rc3c2T1NQczFFVXFhR3BDMXpwVlJtOG5meDhWYjQ2R1YzX2ROelp3dnNpcS0xZEdhby1ZUGRvVHZ2Z2hodnRHazgyQ1ZLcU4xQy1Sbmlpbm9hcWpzSm5iVHJPalFXT0RGNEdtQU1CeXBDd1R6S0VFSUN4VlF5VnlOOA?oc=5)
-
----
-
-### [Câncer de intestino: Dra. Amanda Meirelles faz alerta urgente sobre a doença - Portal Leo Dias](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHZNZG1Tbk5jZFAwQzYwMDZLNEdQNTNhQkd1MlVVUWhDRXZZa0w4cHJHcnZmQThVOWdBQWNSR1A4cHkwblh6WUV6SHV2MjJhR1g5WlQ4dGxQVGdpNkdfVzVyWFgzUGFrY2lmX3FfLWtLY0ZvN1gtSkRqc21uRkt3WWF5ZzdrOWtBcG9VU0x2U3lMY3JkTy1xaVN4TGFQWEVwWHFfbmNYUWJYUE5r0gGyAUFVX3lxTE5kU2MteURtSXVQMkxyZGs4MS1DdXZFWDIwTEtURVNPOFo2TWRzRk1QTmNIbmZBNmFWOVZpUHl2ZUlTcm1vaVV1c29YNjN5QXJCdWxHZ0FaeHQ2TVRWWGQyNnYwSTAyT0NUSEZ6Y2tqNGZpZGZGX050WldfemhnWW1Rczk4Yl9Yc0NlZk53aS1kSEl3aWctaEoxZE0yS3REUTk2akhYa0swbWF3YTM3VHphOGc?oc=5)
-
-2026-11-04
-
-Fonte: [Portal Leo Dias](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHZNZG1Tbk5jZFAwQzYwMDZLNEdQNTNhQkd1MlVVUWhDRXZZa0w4cHJHcnZmQThVOWdBQWNSR1A4cHkwblh6WUV6SHV2MjJhR1g5WlQ4dGxQVGdpNkdfVzVyWFgzUGFrY2lmX3FfLWtLY0ZvN1gtSkRqc21uRkt3WWF5ZzdrOWtBcG9VU0x2U3lMY3JkTy1xaVN4TGFQWEVwWHFfbmNYUWJYUE5r0gGyAUFVX3lxTE5kU2MteURtSXVQMkxyZGs4MS1DdXZFWDIwTEtURVNPOFo2TWRzRk1QTmNIbmZBNmFWOVZpUHl2ZUlTcm1vaVV1c29YNjN5QXJCdWxHZ0FaeHQ2TVRWWGQyNnYwSTAyT0NUSEZ6Y2tqNGZpZGZGX050WldfemhnWW1Rczk4Yl9Yc0NlZk53aS1kSEl3aWctaEoxZE0yS3REUTk2akhYa0swbWF3YTM3VHphOGc?oc=5)
 
 ---
 

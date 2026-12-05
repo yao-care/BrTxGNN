@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 8 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 9 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre aids
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>8 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>9 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [Cientista que descobriu o HIV alerta para desafios na cura da Aids - Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBlZGo1Q2xNWkNvVHI2MGZOTEVlc29jcDNlb0pINEdHQkhMdGpTMTJRTkxFQUt5YlNRZXJzeG40bWRNMFdhSUNWcEZOdk1jOHg5cjdyaTdBdmkwTDBYa0xNQW9hS0hRdU12YUxncHdGa2RxTUtYajdUUmRYT0N1eVBqSTdwQnY0U2pDVmRSejh6VzFabnpBdEFzVXpjLVpMdnlMeDB0LWVBVVFNTjdreUtfU1AzNzVJNVI1OExBc2xnQ2Z2akk0TkR4dUNNdnYzX3BaRVM4U0bSAd4BQVVfeXFMUDNJU1NmV0dueFBELWJUUUk5Rzc1TEpnZWpESGNrZG5jdUN2eHl6SGM3Z1U1N2JBVDE1dkNkeS1jSGlvRmZwSVhJS2lDbWowOW1hb3l4UGUxNFp5VmFnUFkxNUZsQ0hTaVc3eFRkOExuNUxhdlpIUnc1a3dpUEJRbXdyOWRaTmxPYnNYOWZiNkNUTWNLb2c3Z1k0QnZUdGFvOG5GdXBhU25fN0pIbzZQV3kyUk1TY1J5NzlKdnR2bUp4bVJxbmpUTFM4WlNBMW9mRXZqeFdMUFd3Q1VnSHV3?oc=5)
+
+2026-12-04
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBlZGo1Q2xNWkNvVHI2MGZOTEVlc29jcDNlb0pINEdHQkhMdGpTMTJRTkxFQUt5YlNRZXJzeG40bWRNMFdhSUNWcEZOdk1jOHg5cjdyaTdBdmkwTDBYa0xNQW9hS0hRdU12YUxncHdGa2RxTUtYajdUUmRYT0N1eVBqSTdwQnY0U2pDVmRSejh6VzFabnpBdEFzVXpjLVpMdnlMeDB0LWVBVVFNTjdreUtfU1AzNzVJNVI1OExBc2xnQ2Z2akk0TkR4dUNNdnYzX3BaRVM4U0bSAd4BQVVfeXFMUDNJU1NmV0dueFBELWJUUUk5Rzc1TEpnZWpESGNrZG5jdUN2eHl6SGM3Z1U1N2JBVDE1dkNkeS1jSGlvRmZwSVhJS2lDbWowOW1hb3l4UGUxNFp5VmFnUFkxNUZsQ0hTaVc3eFRkOExuNUxhdlpIUnc1a3dpUEJRbXdyOWRaTmxPYnNYOWZiNkNUTWNLb2c3Z1k0QnZUdGFvOG5GdXBhU25fN0pIbzZQV3kyUk1TY1J5NzlKdnR2bUp4bVJxbmpUTFM4WlNBMW9mRXZqeFdMUFd3Q1VnSHV3?oc=5)
+
+---
 
 ### [Vacina do HPV tem público ampliado; veja quem deve tomar](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5)
 

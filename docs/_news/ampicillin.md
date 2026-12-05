@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/ampicillin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Ampicillin"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Ampicillin. 9 indicações previstas."
+permalink: /news/ampicillin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ampicillin/">
-<meta http-equiv="refresh" content="0; url=/drugs/ampicillin/">
-<script>location="/drugs/ampicillin/"</script>
-<a href="/drugs/ampicillin/">/drugs/ampicillin/</a>
-</html>
+
+# Notícias sobre Ampicillin
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Ampicillin?">
+<strong>Ampicillin</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Ampicillin com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>Laringite (laryngitis)</li>
+<li>Uretrite por Ureaplasma (Ureaplasma urethritis)</li>
+<li>chronic rhinosinusitis</li>
+<li>chronic ethmoidal sinusitis</li>
+<li>gingivitis</li>
+<li>paranasal sinus neoplasm (disease)</li>
+<li>artrite bacteriana (bacterial arthritis)</li>
+<li>Conjuntivite (conjunctivitis)</li>
+<li>pericoronitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (2)
+
+### [Conjuntivite no verão: como saber se é viral, bacteriana ou alérgica e quando procurar o oftalmologista - Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «Conjuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
+
+---
+
+### [Conjuntivite: secretário de Belitardo falta a acareação na CPI, mas apresenta justificativa e atestado médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «Conjuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [rastro101](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

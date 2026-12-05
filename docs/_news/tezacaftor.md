@@ -1,16 +1,144 @@
 ---
-layout: id_redirect
-permalink: /news/tezacaftor/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Tezacaftor"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Tezacaftor. 3 indicações previstas."
+permalink: /news/tezacaftor/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tezacaftor/">
-<meta http-equiv="refresh" content="0; url=/drugs/tezacaftor/">
-<script>location="/drugs/tezacaftor/"</script>
-<a href="/drugs/tezacaftor/">/drugs/tezacaftor/</a>
-</html>
+
+# Notícias sobre Tezacaftor
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Tezacaftor?">
+<strong>Tezacaftor</strong> tem atualmente <strong>6 notícias</strong> e 3 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Tezacaftor com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (3)</strong>:<ul>
+<li>Infecção por HIV (HIV infectious disease)</li>
+<li>Hanseníase (leprosy)</li>
+<li>Neoplasia Endócrina Múltipla (multiple endocrine neoplasia)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (6)
+
+### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+---
+
+### [Paulista apresenta experiência exitosa no combate à hanseníase em seminário estadual na UPE - Prefeitura do Paulista](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRWT29aM1V6MTUwVmljUVdySWt5YnEzSjY3U21zZExxZlhyRThyNmhIZ1hSdnBoQUVLbVl5YVppQUhEb3RTZ1hzcHRaVHlxN2k3M05vZnZzX1NWdWgwQWxzX3NxRW1wWVJ5MDJrS2NYdVRQVWp2R1dHeng1cU5yQUxWeFpTRG8wUk9LMHZ3SllGVF9TbWdBZnp4Tm1lTXdrSGczWGtwd3RvZ2swZzRnTTgtb2RwQUpicFZv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Prefeitura do Paulista](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRWT29aM1V6MTUwVmljUVdySWt5YnEzSjY3U21zZExxZlhyRThyNmhIZ1hSdnBoQUVLbVl5YVppQUhEb3RTZ1hzcHRaVHlxN2k3M05vZnZzX1NWdWgwQWxzX3NxRW1wWVJ5MDJrS2NYdVRQVWp2R1dHeng1cU5yQUxWeFpTRG8wUk9LMHZ3SllGVF9TbWdBZnp4Tm1lTXdrSGczWGtwd3RvZ2swZzRnTTgtb2RwQUpicFZv?oc=5)
+
+---
+
+### [O homem contraiu hanseníase após quase dois anos de lesões cutâneas persistentes.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFFOV1hwdi1haUN4elVnOHk4dHhzQXFOdEUtS1lzMFRtQWJxV2pxcEVXRzlUemNyQm1YcHRtMDdJTHctWEw0ejZSMzNkR0VCd1IyckVScnhraDdPWWdBa0lhME5vYUZ4bTJCamY0ck9xRllwLXBYazVfWXczR0lwenFtQmdSQmhMRWYxS3IwWnZxOTRLd3R5TQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFFOV1hwdi1haUN4elVnOHk4dHhzQXFOdEUtS1lzMFRtQWJxV2pxcEVXRzlUemNyQm1YcHRtMDdJTHctWEw0ejZSMzNkR0VCd1IyckVScnhraDdPWWdBa0lhME5vYUZ4bTJCamY0ck9xRllwLXBYazVfWXczR0lwenFtQmdSQmhMRWYxS3IwWnZxOTRLd3R5TQ?oc=5)
+
+---
+
+### [Pivetta veta blindagem de verbas para mulheres e barra prioridades de saúde mental, autismo e hanseníase na LDO](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
+
+---
+
+### [As manchas vermelhas indolores que duraram dois anos revelaram-se ser lepra.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relação: “lepra” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
+
+---
+
+### [MDHC busca melhorias no processo de reparação a vítimas da hanseníase junto ao governo do Acre](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

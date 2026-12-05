@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 1 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 8 notícias, 2 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>1 notícias</strong> e 2 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (8)
+
+### [Campanha cobra medicamentos para dermatite atópica no SUS - Senado Federal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkppb0xBb2FUblFwRVhIUVNYaTlpWk9SUl9DUW0teW8tY2kwTjJnMUlvV3NSMVJqS1p1d1d6TTRyRl92RldaZnBUaDQyeFF1ZmFDaGYyQ1RkRm1aekRoMlZTN01EdXQzM25HM2pBNENOY3hESWJYRWgwTjg3SDI0RW94RHdUV2g5Y0hjTC14THR6cXIwQ2VfaFVIc0dPUGk1RmxJdmswcGFuM0UxXzFmZW1aWnB2ZWVjWnk4?oc=5)
+
+2026-12-04
+
+Fonte: [Senado Federal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkppb0xBb2FUblFwRVhIUVNYaTlpWk9SUl9DUW0teW8tY2kwTjJnMUlvV3NSMVJqS1p1d1d6TTRyRl92RldaZnBUaDQyeFF1ZmFDaGYyQ1RkRm1aekRoMlZTN01EdXQzM25HM2pBNENOY3hESWJYRWgwTjg3SDI0RW94RHdUV2g5Y0hjTC14THR6cXIwQ2VfaFVIc0dPUGk1RmxJdmswcGFuM0UxXzFmZW1aWnB2ZWVjWnk4?oc=5)
+
+---
+
+### [Porto Ferreira contabiliza 380 notificações de dermatite desconhecida e investiga hipótese de "sarna humana" - Porto Ferreira Hoje](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOVkzOUsyaThZT3NGa0FyMExPYVFLZ0QwaEo1WnJaZDhHcmR0Nzlpa2EzdHFiTWlFcFhpSy1ad3FHNm1keHBOcTBjdlhRcGhCU0RjR2JJdVVWNHZRTFkyMTRLa1B1UFo5WXBKWDJuV09vckdVVnBLYWEzcjY3TXlDT0ZnMUFfbnRJZGN0eTJOd21EQnZlN0JsMG1PNV83X09LRXZtbWdNNTI5b1RMQU80OERTVWE2QUxHZVBaNWFOWjVYTzdsQTRLUmJkVGxzMmVXMW1jRFlyVXlCakRKOEN1NlBDQkdJWkd2aUloeGxGclpBVmJFamc?oc=5)
+
+2026-12-03
+
+Fonte: [Porto Ferreira Hoje](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOVkzOUsyaThZT3NGa0FyMExPYVFLZ0QwaEo1WnJaZDhHcmR0Nzlpa2EzdHFiTWlFcFhpSy1ad3FHNm1keHBOcTBjdlhRcGhCU0RjR2JJdVVWNHZRTFkyMTRLa1B1UFo5WXBKWDJuV09vckdVVnBLYWEzcjY3TXlDT0ZnMUFfbnRJZGN0eTJOd21EQnZlN0JsMG1PNV83X09LRXZtbWdNNTI5b1RMQU80OERTVWE2QUxHZVBaNWFOWjVYTzdsQTRLUmJkVGxzMmVXMW1jRFlyVXlCakRKOEN1NlBDQkdJWkd2aUloeGxGclpBVmJFamc?oc=5)
+
+---
+
+### [Campanha cobra compra de medicamentos para crianças e adolescentes com dermatite atópica pelo SUS - BNews RN](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDVsUjVmQW1IMmttVzA5QVU2d0o0VGYydGhzVnBkOUhzaDBRdGs1czRMOWRoSHR6S3d6alZUM0NEUkIwcjl3U1h5QmpYUHZwNW9oYnZwLTBYa2FHY3ZubTRNR0o3V3h0QmctSWQ4N1BHZzFGMy1aMHBDenV2Mk4zX2dGcC1NeDdtZWFhTnB6dFV2aXN2WGhEd2Z5NXdTVnFXUkJWanZrTklLYnVFU2t5a2ZHOUZkNGFDS0dnNzZDbklXS0NhczVaa0RIVjlFWUM2YXBFTF9uSHdmSHJk0gHiAUFVX3lxTE0zQmNNRExQT0FPYWRRdkYyRG1uWHRaM0dSU0ltOW5XY1hJZEFTN2xFUmpaUmEteUtwMkdXWjdRa2tPalQxOVpoZnJxcmY5OHkyWmx6SjROTmhVdFFFdlZBMVZrVm50MWRVSm16VV96aGVPRVJ4eDdYWE9vSWUyc3k0bUd4blRiR0xNZU1Md1ptcEZ4ekZxYWpMT2Vld3ZvVGFmckp1VmZBZkJoWDc0aU95WlpocHdKRVhrVDZZcVRJQUJ4aldKaHZYSS1vSXprYmpHUlRPMW1KeDk0VXEtSlhRNXc?oc=5)
+
+2026-12-03
+
+Fonte: [BNews RN](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDVsUjVmQW1IMmttVzA5QVU2d0o0VGYydGhzVnBkOUhzaDBRdGs1czRMOWRoSHR6S3d6alZUM0NEUkIwcjl3U1h5QmpYUHZwNW9oYnZwLTBYa2FHY3ZubTRNR0o3V3h0QmctSWQ4N1BHZzFGMy1aMHBDenV2Mk4zX2dGcC1NeDdtZWFhTnB6dFV2aXN2WGhEd2Z5NXdTVnFXUkJWanZrTklLYnVFU2t5a2ZHOUZkNGFDS0dnNzZDbklXS0NhczVaa0RIVjlFWUM2YXBFTF9uSHdmSHJk0gHiAUFVX3lxTE0zQmNNRExQT0FPYWRRdkYyRG1uWHRaM0dSU0ltOW5XY1hJZEFTN2xFUmpaUmEteUtwMkdXWjdRa2tPalQxOVpoZnJxcmY5OHkyWmx6SjROTmhVdFFFdlZBMVZrVm50MWRVSm16VV96aGVPRVJ4eDdYWE9vSWUyc3k0bUd4blRiR0xNZU1Md1ptcEZ4ekZxYWpMT2Vld3ZvVGFmckp1VmZBZkJoWDc0aU95WlpocHdKRVhrVDZZcVRJQUJ4aldKaHZYSS1vSXprYmpHUlRPMW1KeDk0VXEtSlhRNXc?oc=5)
+
+---
+
+### [Campanha cobra remédios de dermatite atópica parados há 1 ano no SUS - TV Sim Brasil](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzY3TjBwdE1Oek9KVEFDTFFGa2dPSGhNZWZ2clFsWmtPXzhzV2lObi1tQlVNOUZIR0NCbHhyVXptWUpjSFJ1LU4zQVlNUmhQa2FyRVVnenBMblppNjlQM1dxMUdaQzl5SjFxYUlmS1FfajNCaTRPdWxkUFlGMng4bzBjZTNpaXBDUjlHTXp6SlAzd2FvRDhBZHBWMVV1WE52bUpQZGJEQTNHUUd2ckJmVEo4NUNiOWJ1bEE?oc=5)
+
+2026-12-03
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzY3TjBwdE1Oek9KVEFDTFFGa2dPSGhNZWZ2clFsWmtPXzhzV2lObi1tQlVNOUZIR0NCbHhyVXptWUpjSFJ1LU4zQVlNUmhQa2FyRVVnenBMblppNjlQM1dxMUdaQzl5SjFxYUlmS1FfajNCaTRPdWxkUFlGMng4bzBjZTNpaXBDUjlHTXp6SlAzd2FvRDhBZHBWMVV1WE52bUpQZGJEQTNHUUd2ckJmVEo4NUNiOWJ1bEE?oc=5)
+
+---
+
+### [Vozes do Advocacy apresenta a campanha sobre Dermatite Atópica e faz apelo para disponibilização da medicação no SUS - Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
+
+2026-12-02
+
+Fonte: [Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
+
+---
+
+### [Coceira em cachorro é normal? Veja quando pode ser sintoma de dermatite atópica - Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
+
+2026-12-02
+
+Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
+
+---
+
+### [Campanha nacional pede ao Ministério da Saúde compra de remédios para dermatite atópica - Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
+
+2026-12-02
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
+
+---
 
 ### [Dermatite é contagiosa? Estresse piora a coceira? Entenda os mitos e verdades](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
 

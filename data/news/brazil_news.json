@@ -1,19 +1,115 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-04T15:13:10.375814+00:00",
-  "total_fetched": 87,
-  "unique_count": 87,
+  "fetched_at": "2026-12-05T01:11:41.488603+00:00",
+  "total_fetched": 95,
+  "unique_count": 94,
   "health_related_count": 34,
   "news": [
     {
-      "id": "eb977ff4e6a8",
+      "id": "20ea89ab138e",
+      "title": "Douglas Ruas anuncia secretários de Saúde, Ciência e Tecnologia e Defesa Civil do Rio - Diário do Rio",
+      "published": "2026-12-04T16:56:00+00:00",
+      "summary": "Douglas Ruas anuncia secretários de Saúde, Ciência e Tecnologia e Defesa Civil do Rio&nbsp;&nbsp;Diário do Rio",
+      "sources": [
+        {
+          "name": "Diário do Rio",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTJRckdtZmVJZEt1QUxVY2pBRzA4VGRodkRIcWVKUDJicWJhLWd0MVZONW1BZmRvRUJVbzF6V1hsNUVpNGFBZUItUndIMkQyQWJLU21tLTgwM3NvSVdTV3BZWTNpVGxBZWlCWDF6MXFGNzBMcnJvZzRLcWtLOUU2RlZhU1dYYjJFRU02cVlpQ25xOGRzTGR4eWZyeUFXUHB4RWk0eS1iN3Zvc29zbDJNajdPTzMxV0p5bGY4QTYzMmNCaGpNbk82b0t1VnhtUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "87cff93c83e0",
+      "title": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA - G1",
+      "published": "2026-12-04T16:40:23+00:00",
+      "summary": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA&nbsp;&nbsp;G1Modelos de IA descobrem novos coronavirus em amostras de morcegos&nbsp;&nbsp;ExameMorcegos preservados em museu revelam coronavírus relacionado ao grupo do vírus causador da Covid-19&nbsp;&nbsp;Âncora 1Identificados coronavírus em morcegos preservados em colecção museológica de Chicago&nbsp;&nbsp;Público",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJsemNleUMxc3J0X0U0bnNXanlTM0R6cUpBSHJjU2RCczJLaWhoNlcxRUZvWDg0Ri1vSU1QZVRCb1pIbjZ0a2UwU1B6UG9IdmJtVEpGcmZzR2E3aEdPRGpiYkFmdXkzeTI5b1lkelpvbzhXdGl1amloSmNuN1hwN1Vadld6Ny1YWFHSAZgBQVVfeXFMUHRDTVpjSHdGc0VsMkktS3JuWTJYR1ZsWnI4ejc4NlNOMTJHdUJRNGNvRURVVEFHS0xMbmtFVHdJblh2bkFIRmZDaW4wTlh5RE8tUFVQWTE0bXNHUXlqX3k4c0RuUWEyVWhmS1VFaUtjSjl5OHpDU1ZhenJxTDk5c2s0WXlWaEtjanlGb3N5cFM2YkJJcTBudWs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e889f072ad0f",
+      "title": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02 - GOV.BR",
+      "published": "2026-12-04T14:33:56+00:00",
+      "summary": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02&nbsp;&nbsp;GOV.BR",
+      "sources": [
+        {
+          "name": "GOV.BR",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSGJMMmR5bFlQa1N1ZnhFc2loZ205Ty1qM1NUb3c1YlBvU2lRUmx4Q2tIWENpNVdpVjZFblpMcVNmaTM5X3RnNnFzR2xZWkR2el9UN2kzY0hrSGxpLUlTX2I1VG56WGkxMEp0UGpFcWdLcE9qeWY1SHoxeXN3dmYzQUswYlh2VEFIUjNnWXQ3dy1EOXRnZGwtM3JhTGVfSXUxc0xwLWtDYUxjR0NqVUVMbHVnS3lkRHpOLU5OSzI3UGRrdl80ZDRfdXhZZmJGWGZvUGlEdkJDVkdveUlBeUhBcG1aZXBzRHhWZmEwTHpLU0FvZXBtQkZpS2JURVZ3dU1WbmJVOEpuSWUxRFF6QUlWNEZaWE5TOFRRQTNZdzhNVEJPc1EtcGZ1NQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "437cae1a4dae",
+      "title": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira - Extra online",
+      "published": "2026-12-04T14:30:03+00:00",
+      "summary": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira&nbsp;&nbsp;Extra onlineRio inicia segunda dose contra Mpox, mas ainda não tem vacina para novos pacientes&nbsp;&nbsp;Jornal O FluminenseRegional de Montes Claros repassa vacinas contra a mpox para serviços especializados de Montes Claros e Janaúba&nbsp;&nbsp;Secretaria de Estado de Saúde de Minas GeraisCom três casos confirmados de Mpox em Montes Claros, infectologista explica como prevenir o vírus&nbsp;&nbsp;Gerais New",
+      "sources": [
+        {
+          "name": "Extra online",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdENmLXJvalFWcG8xSGFtaDE3djlpNXV0YWlfRHBIVHhkUU15OXlGU3hpVGswZWZCYkhFcVlHNm5XTlZMck0zVHppZ1F5NkVJTWVYWWR2a1V3aUxRYzhpc2dfUHByWkQzSlNWLUlEbWdiX1FlOWJvOF9OckR4UmpBWWwwN19sREgzMzhqSHRlNjN2ZC1DQ0lsSklnM2xEX0swNENWeGtlUW1kc2lGSXBDXzNtVzNCemtfMzhxX29HSHR5Zk3SAdIBQVVfeXFMTUhEOC1kZDZGdEktQnY5N3l6S3ZVMzFjUzJNbzJJakV4Ny1rSWxaOHBUa1ZBWWxPeUVhMFZNQV9Fd28yNjJKUlJlU2hYLXpaSG50bkdNVTVpX0tRU0pONVpFV0llTS1POGlSTGJZWGZCQkc3cF9fT2VIWkJkcmtuY2NDbW8tblJyTWVReE5pZGlHbHFFTm9XWXVxb01lSmhWOHZ1MGxaUUV4MW5yNVlpRGt4NldwTUxkV3JRNEQ1QmZqUmw3aGNBVzJ6RGMwdGlmLXRn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b55baf02dcbb",
+      "title": "Rio terá atendimento dermatológico gratuito para diagnóstico de câncer de pele neste sábado; veja os locais - G1",
+      "published": "2026-12-04T14:03:47+00:00",
+      "summary": "Rio terá atendimento dermatológico gratuito para diagnóstico de câncer de pele neste sábado; veja os locais&nbsp;&nbsp;G1TJSC reforça campanha de prevenção ao câncer de pele com orientações de especialista&nbsp;&nbsp;Tribunal de Justiça de Santa CatarinaCampanha de prevenção ao câncer de pele oferece atendimento gratuito neste sábado&nbsp;&nbsp;G1Hospital das Clínicas da USP realiza mutirão gratuito de prevenção ao câncer de pele&nbsp;&nbsp;Jornal da USPMelanoma é responsável por 33,7% das morte",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHFsTHVzZkhJaERycy14RUZDS2FDSWszVnBCTm9FSHE4VHFHNy1qZ2NaeWticjJyVllIQVNSX2d6S3p1dGgwYkFiTTJ1aUxFRjZYcWdnZklnQXF1N1ZWb0tXZ0sxa3R3RG5qMlItb0R5OFNJQ2d6X1RNYnI2NUFCRmRHdW5VblFpanlfaU5NV2JHN0JuUkhYN3VPWUdNT2FGRk80V2V2cXd2OHPSAboBQVVfeXFMUDNid04wcFVCbnVDZEw1ZVRmdjhydlVGVDJaaGYtRUpIWEJuVzFERTFtdHV4MkxTbTVCWEN4Z050NFZ3NURMMU5fMGFadjJHakY4MnZQcnhjdkhBYmhqZGFRVlZMemlHcmtZcGdTTEVNZXdxeElmYWZ1RXFNWjRxdDVjWWhHa3p0QmJzRXhvQVBqZlpHRHZjXzlEQUFMenlWNDJ2NFVQV3B5dHFqWGg5SE9ZeGFHT2RVVHd3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dd5fd3e5b2c5",
+      "title": "Lúcia Helena: Como funciona o remédio 'feroz' para câncer de mama que pode chegar ao SUS - UOL",
+      "published": "2026-12-04T14:02:44+00:00",
+      "summary": "Lúcia Helena: Como funciona o remédio 'feroz' para câncer de mama que pode chegar ao SUS&nbsp;&nbsp;UOLNovos remédios ampliam o controle de metástases no cérebro em câncer de mama&nbsp;&nbsp;O CafezinhoAnvisa aprova novo medicamento para câncer de mama e aumenta tratamento contra câncer de bexiga&nbsp;&nbsp;Brasil Fora da CavernaAnvisa aprova registro do Hertuzo para tratamento do câncer de mama HER2-positivo&nbsp;&nbsp;Radio Tropical – Três CoraçõesGiro Saúde destaca novo medicamento para cânce",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlZIYWdHZGJwTWF5RjhTSFllX2txUUpFckFBd0cza21hSHAySE1xQTlpOFZhRGdfYUpDdGNsMWJfZ25vNTRkNXNlcC1JcUtjUGEtQWdCcDFKSjNQenY5YkNnNU5GUnJtNm5kMjBQd2x5R1EwU3BUd3I2cEN5OFRXVGd4ZVhHUVJQNFRadzd6TXpvX0RSRkdRdmgxWmN4d21WVmxKLTlrOGozbEJjbFZudUFTMi1ldVdvclNDNVhxQThhUjhqTjg2TDY5VjVzb0M4MTg2N1ZB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "af5a680c1e08",
       "title": "Professora da UFPI é premiada por pesquisa inédita sobre plantas do Piauí - CidadeVerde.com",
       "published": "2026-12-04T12:25:00+00:00",
       "summary": "Professora da UFPI é premiada por pesquisa inédita sobre plantas do Piauí&nbsp;&nbsp;CidadeVerde.com",
       "sources": [
         {
           "name": "CidadeVerde.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3M1ZWZOalN6RlBFN1BnNW5VSC1LczFGMVY1LWpiMHE4NzAyZmQzb1FyanpSWkdOZlhTZUw5eHVCNWwtV3kzWUlmcWR3TURBcUowVmJrdmZ5MGJ2T2ZUSnltc0lOYlZyR2VzQU11RE1rV19iMjZWaGlMcGdIdTJ3aU1tNW5fQkota1FiaVlRWFFMemxMS1FWX29jekFkNXhTRldlNXJYWFdLZHdjVzBzTFpn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZWRqaHFlc2hYZEJDZEZnRHV3X25HRmg5SGFCbERWeDh3SnAtYzBhMXJ6aENkT3hpa2RTUTVIU2lfcEFPb0dJdzFyWU5EX09ZOUFBU0M3X3FHbUpvMXVYVGt0cmlsR210WU1rMmZjMHRZSXI5SnJJck1TbEtGUUZCaUxlcm9Xdks3alF4S2dBekVnTUVlNE1oWXlhQnJjQXFjWWRVenFBNWlISmxHeUZv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "247f37e48381",
+      "title": "Projeto Orion: conheça o laboratório brasileiro que estudará microrganismos letais - Estadão",
+      "published": "2026-12-04T12:00:00+00:00",
+      "summary": "Projeto Orion: conheça o laboratório brasileiro que estudará microrganismos letais&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWF6elNSTHBvTi0zaGE5b1RSeVRvOGZXTFR6a1NOYWRjZ0hkM2ctY2cxa1A2cXNMeW1ZRG5WN2NMTVZMb2QwS3Z3dDZQNkpIN3dLS3czdkhHbEJ3U3ZLcVlvX01FVldxRjdwUTc4dzdtRlRCSzlXMGxSV0o0N0xtdFNUOVdmZ3ppUmE1WXFhS3hMQVZmQURLVXdKUlBhTXVYWlR1Z2dRS1RtT0tEc2xPWDVfZ29odDJPMGhjd1lPQ0rSAcYBQVVfeXFMTnZTQmpGSklnbEFsWjdQc2RkM1hEQ0EtMXBsQkZXanF4ak81VkFSc0lHYkZXMmRBRXB2ZG10RDluVTVkMzVjQzNrQW1FSHhVMmgyaFh1d0tTVHljRm54MEZoUkpyTkRCcEZPajdNM25kbnFsLTFtWjFnTkc3anJ6NE1kQjNiajV3eVFkQWtEVTE5aEZvVl9qNjZyVUVMVHpIdk1VOUhtZ3dtZFVhQVhVSG93akhQaEJ1bFE3T0FSa3dtUktSY0V3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d5fef21a61ab",
+      "title": "Rio de Janeiro tem segunda morte por mpox confirmada neste ano - UOL Notícias",
+      "published": "2026-12-04T11:54:12+00:00",
+      "summary": "Rio de Janeiro tem segunda morte por mpox confirmada neste ano&nbsp;&nbsp;UOL NotíciasEstado do Rio de Janeiro confirma quatro casos de mpox em crianças&nbsp;&nbsp;Folha de S.PauloBrasil registra segunda morte por Mpox no Rio de Janeiro&nbsp;&nbsp;Agência BrasilSegunda morte por mpox é registrada no Rio. Vacina está indisponível&nbsp;&nbsp;VEJA RIORio confirma segunda morte por Mpox em 2026; veja o que se sabe sobre os casos&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWpiTE5XaVpjeC1hNnJkcUxwREhndHFfSDJyM2NiWHkxMWN6cnM5ZWlOM2J0dGswLWpZQ0lDX1dHMF91NE5NYXZvbVBKOVA4T1ZicWo0a3BrRFlyajhwV1puZUV5Zy1QbWgyZkc3MDBHM2tvajd2dDdMWUdyTnk0M0RDbjVLaEpCWU16VktZMHZrOUJLYWN1eWZQVVBFRXBkSmJUYUE0RQ?oc=5"
         }
       ]
     },
@@ -21,7 +117,7 @@
       "id": "b6c273dc1a48",
       "title": "11 pesquisas que são apostas da medicina para 2027 - 04/12/2026 - Equilíbrio e Saúde - Folha de S.Paulo",
       "published": "2026-12-04T09:00:00+00:00",
-      "summary": "11 pesquisas que são apostas da medicina para 2027 - 04/12/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloInjeção mensal para tratar obesidade está entre 11 pesquisas que podem transformar a medicina em 2027&nbsp;&nbsp;G1Revista lista 11 estudos que podem trazer avanços à medicina em 2027&nbsp;&nbsp;Poder36011 pesquisas médicas que podem transformar a medicina em 2027&nbsp;&nbsp;Correio do Povo PenedoMensais, orais ou de RNA: o que se sabe de medicamentos antiobesidade em desenvolvimento&n",
+      "summary": "11 pesquisas que são apostas da medicina para 2027 - 04/12/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloInjeção mensal para tratar obesidade está entre 11 pesquisas que podem transformar a medicina em 2027&nbsp;&nbsp;G1Revista lista 11 estudos que podem trazer avanços à medicina em 2027&nbsp;&nbsp;Poder360Apostas da medicina para 2027 vão de canetas emagrecedoras a ‘pílulas de exercício’&nbsp;&nbsp;Brasil 247Nature Medicine reúne 11 pesquisas mais promissoras até 2027&nbsp;&nbsp;CNN Bras",
       "sources": [
         {
           "name": "Folha de S.Paulo",
@@ -30,14 +126,14 @@
       ]
     },
     {
-      "id": "b7a0ef9c9488",
-      "title": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas - O GLOBO",
-      "published": "2026-12-04T07:30:01+00:00",
-      "summary": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas&nbsp;&nbsp;O GLOBO",
+      "id": "fe89c72f9c2b",
+      "title": "Filhote nasce com duas condições congênitas, conquista coração de veterinária e ganha homenagem ao completar um ano de vida - Amo Meu Pet",
+      "published": "2026-12-03T23:36:00+00:00",
+      "summary": "Filhote nasce com duas condições congênitas, conquista coração de veterinária e ganha homenagem ao completar um ano de vida&nbsp;&nbsp;Amo Meu Pet",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSVpXaGVZMm5Xa2NWSEdoVVRrdXRVaGNGX1ZVWjNvbkh3UTNJLXJCWklJSllOUDBPVTdHNjFOdTNSd04xUHVySEppUGwwVXNQQ1I5RkpwTGcyaExaTHEyMzBrNVdUZUZhdVZwTE8td3dIRU9iMlYzRWRzb3l2VWJ3OFJTNHp3R0hQUWZxS2FiS2ZaQTJBeEtCVXI5THFqU2NMVG5zUVliNUNvcS1veUQwUFlKVlBQUVJyemF6aVFveVMwNnYtRWZDR0RWV3RhUlpqcmpWZUx0M2E4NG5iTk0teTRzaEk3RjQ5Q0Iyb2NmQU1HQ1Z2cUVzcHFVZlU0bjhQZlJkZWZxMC1EeWloemJzdjkwSlNoSmPSAaYCQVVfeXFMUFFnUjExYVBNa3FmNUsyZzhiNTVCYzRQeW9BMUtzWTFLMXFWQU4ySDA0V3hzSzlxOTItdWpHcWQ5S2Z4djNWVEVWa2dDQ0dmN0FZR2NkTUw3eXF3SWxRNzkxaGlfck9ZUk4wVVJhMEgyTGtoOWlpc2VRcURFanB2Skt3cWhlNWxIN3BwN1BMbjF6NzFyYk9yNklOY2tlQ0hxd3VScm92V0dwT1F4bEcxTlNxd25HdEhvdUpxdXd5VmhRTmJzVEpCUzl1Q05sRUIwSGVfMlpDS2xHTXlZc1JwNElKNXJHcnktNWFZQzdLUWVkbnhNcTc3U015Rmx3UFFxS0laODU2eldrZ2wzdUYxWUEwbnpJZFV4VHl4Q29RamRoSDB5T2h3?oc=5"
+          "name": "Amo Meu Pet",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaWY4WG1WY0tPNXdJeFBqLXhtU1NjWVBnd1pYYnQzdU1LN2ZPZmY3VkxSd2F5QmpxMXlsUzZIdHRxanh4MTFUazRqTnF6V0Z1S1RBRTRwaFczclBrbnBDdkliTFRCNTAxcHluN3VleGFMRnJTaWZ0QWR6MUVfYmprTU16NWZtaWlwcG1NellhdTJ2dGo4cnk4Q1plWXdtUWRQZUw1ZjJRcnI4dGFqLUQxbUdhQklQSzUtUzhyRkFQTjZYNWkxRmFza0dTWWkwY3JMY3FMaVRTU25HWDNQMkZ6d25ucHRUUdIB6wFBVV95cUxNN0wtVjZLRXJ3a0JMMGtUNmJPZXNFbjFQV2ljR05uQTNTeTl1c3h2dXd2Sks5OW42UTFXMzNxTktnZ0N3bnIwd05tRlZSOE41ZV9vczFWbnNGQ2tkRks4TFI3SEEwZ2RpZEI1d28wRWx6WG5FY0J0Z0gwY25FWGxodlRxc2RxWTJrV1NscFFaeUdGZUFhQ20xU1V2NVhCWUxiRi10cjhqVWpOeWZqSER2WTVvNDJ0Ni1GdXpELWdFbzJoU0huUjh6azAycXlQWnNVTk10RUhYOWFCTnYzcDZlRkgxYlBVMGJhMzBn?oc=5"
         }
       ]
     },
@@ -69,7 +165,7 @@
       "id": "477dec6d8f64",
       "title": "Aluna de 9 anos do Colégio Salesiano é diagnosticada com mpox em Niterói - A Tribuna RJ",
       "published": "2026-12-03T20:50:00+00:00",
-      "summary": "Aluna de 9 anos do Colégio Salesiano é diagnosticada com mpox em Niterói&nbsp;&nbsp;A Tribuna RJCasos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca&nbsp;&nbsp;G1Colégio de Niterói avisa pais sobre aluna com Mpox&nbsp;&nbsp;O AntagonistaNiterói investiga suspeita de mpox em criança de 9 anos&nbsp;&nbsp;EnfocoMpox em Niterói: escola particular comunica diagnóstico de aluna&nbsp;&nbsp;Agenda do Poder",
+      "summary": "Aluna de 9 anos do Colégio Salesiano é diagnosticada com mpox em Niterói&nbsp;&nbsp;A Tribuna RJEscola particular de Niterói tem possível caso de Mpox; prefeitura diz que aguarda resultado de segundo exame para confirmar diagnóstico&nbsp;&nbsp;O GLOBONiterói tem 32 casos de mpox em 2026 e apura suspeita em aluna de escola&nbsp;&nbsp;Jornal O FluminenseMpox em Niterói: escola particular comunica diagnóstico de aluna&nbsp;&nbsp;Agenda do PoderNiterói investiga suspeita de mpox em criança de 9 anos",
       "sources": [
         {
           "name": "A Tribuna RJ",
@@ -81,7 +177,7 @@
       "id": "f035113c2f0e",
       "title": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade - G1",
       "published": "2026-12-03T19:55:45+00:00",
-      "summary": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade&nbsp;&nbsp;G1Saúde confirma primeiro caso de Mpox em Alagoinhas&nbsp;&nbsp;Prefeitura de AlagoinhasLaboratório Central da Bahia confirma segundo caso de Mpox em Conquista&nbsp;&nbsp;REDE BRASIL DE TELEVISÃOSecretário de Saúde alerta para sintomas da mpox e recomenda cuidados com lesões na pele&nbsp;&nbsp;De Olho na CidadeFeira de Santana registra caso de Mpox em homem de 36 anos&nbsp;&nbsp;Rádio Metrópole",
+      "summary": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade&nbsp;&nbsp;G1Saúde confirma primeiro caso de Mpox em Alagoinhas&nbsp;&nbsp;Prefeitura de AlagoinhasLaboratório Central da Bahia confirma segundo caso de Mpox em Conquista&nbsp;&nbsp;Prefeitura Municipal de Vitória da Conquista - PMVCFeira de Santana registra caso de Mpox em homem de 36 anos&nbsp;&nbsp;Rádio MetrópoleBahia confirma novos casos de Mpox em Feira de Santana e Alagoinhas&nbsp;&nbsp;Se Ligue Bahia",
       "sources": [
         {
           "name": "G1",
@@ -90,50 +186,14 @@
       ]
     },
     {
-      "id": "1986c06628e8",
-      "title": "Animal 'mais resistente do mundo' poderia viver até 1000 anos em Marte, estima estudo - Globo",
-      "published": "2026-12-03T19:44:57+00:00",
-      "summary": "Animal 'mais resistente do mundo' poderia viver até 1000 anos em Marte, estima estudo&nbsp;&nbsp;Globo",
+      "id": "ee7527919889",
+      "title": "\"Depressão sorridente\" esconde sofrimento atrás da rotina ativa - Jornal Correio",
+      "published": "2026-12-03T16:42:14+00:00",
+      "summary": "\"Depressão sorridente\" esconde sofrimento atrás da rotina ativa&nbsp;&nbsp;Jornal Correio",
       "sources": [
         {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2dXUkhnb0czdDJNNmU1NWtkR3dMRTJWTzRqTzZqZTN1OEgyazlWR0ozT0VHZzI3QjNtV3JCN2ZuY0dOWWpDcG94X3pKYlhUVXQ0alBvSmhlb1hNaTJ2a1ZxRFV1Q1FiZUxqb3RYZTRiVWNaeFRjS2lTUTNJZWVaTGU4ZkZlcU9UY0ExalR4R2dvcmlzYTBDQ0RlVGhWNEFJZGZVNDJzT1FrMWJRd3hTRG1jVVp0RDZaZ2NmY3VYYkNsekVqY0xZcFJYV2JDZjN3N0xXdWtpSlNoQlprdmfSAewBQVVfeXFMTWtjR2lTMzdiVFJDRmkyemgwakNDMWZJZG4tcXpxRTdvR0tkS2NhdXlyNFB3NXZsdW5pWVBkVHFVYWpEano1MUd3LVNLRjdfSzBzcDhFMHhfbkJRb01XbXFHRk16bEFFRGM5bHdXR1gzUmgzZks0eTA1emxCaTQzTnJFZlFkeXI1OUI0Yzd2LURzeGx1Q3h0cDBCZC11MXR5RnZ6QmFJTjZpaU9iVHJzMWJhQlROSDM2ZkhmajJnQU1sYVJMMDJBcXl1cWt4NW5DaTduWlZPdGxiZkZENkpKaTJ6ZE53OEJqUDc0bV8?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fe25f0f8352a",
-      "title": "Aumento de casos de mpox no Brasil: veja sintomas, transmissão e quem deve se vacinar - Portal Drauzio Varella",
-      "published": "2026-12-03T19:07:56+00:00",
-      "summary": "Aumento de casos de mpox no Brasil: veja sintomas, transmissão e quem deve se vacinar&nbsp;&nbsp;Portal Drauzio VarellaCeará registra 300 casos de mpox em 2026; saiba quais os sintomas, prevenção e tratamento da doença&nbsp;&nbsp;G1Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano&nbsp;&nbsp;CNN BrasilRegião do Cariri tem dez casos suspeitos de Mpox; Juazeiro é única cidade com casos confirmados&nbsp;&nbsp;O POVOMpox: Jundiaí reforça vigilância e orienta população sobre si",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3JXNjhkUFE2dkJMdHdrc2NDV2hZQ3BCUXNUdGE5clg4YkhMWXI1eE9sUktpYmdlOF9McXBHUlNSYkNoSGU3NW93RmxhT1BlZFZiWFJPOTc2T2ctdDVzM0M3OTZYN3pfemo1RlRnd0tWenVrRFVSN2NBd005TkdYOGRQWnBlMjMtbEJwUzV2UndLalY0cXJYcFlWbzNyTkZJTzJ0UTVOTTNGcjFuLUxmcU90WW15eGlWWE4wVFhfRG5lZFp3akdKWFJZZkQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e0c3a198db3a",
-      "title": "Planta frutífera usada há mais de 80 anos por comunidade brasileira é descoberta pela ciência - www.abcmais.com",
-      "published": "2026-12-03T17:02:59+00:00",
-      "summary": "Planta frutífera usada há mais de 80 anos por comunidade brasileira é descoberta pela ciência&nbsp;&nbsp;www.abcmais.com",
-      "sources": [
-        {
-          "name": "www.abcmais.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjlENVFUc3daUEhYLXZabndRMm9fZHgyWGJUaU5ESks4bGxVdGtOYnZZRXB0Nm1yWjVYYXp3aFZFa1NLXzh0VU1rUWFQejBsWUk1aXJhR096UlNReXYxOENfOHdJazVRcTZaNWdBQWlYZmI3aElqLU42U1RFd3BOWE9GMmprRFBWcDBfbFBSUHpwN3dxbXA2bTc5ZnV3QURzNEw4RWNyQnhveXkwd0Q0Q1Q0c1dieUpIcERULTNzNkk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6f2b36c3dd13",
-      "title": "Estudo descobre como o 'olho da África' se formou há 131 milhões de anos - Globo",
-      "published": "2026-12-03T16:24:26+00:00",
-      "summary": "Estudo descobre como o 'olho da África' se formou há 131 milhões de anos&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2kxY05jeFRPTl9WNnB1c3NqUHlJREdiSnhaM2Izbm5oUkVlVFdhcWRobjBubmx5SzJNUUZKcVlqcWs3dm1PUEtHZ3dlbk9nWEJ4Rmc3c1ZyOHo1WnJLQkpVMlExT3lRRjNkMU9SSE9MT3F4VkJRQzZaelBhREt5Yy10VEwza21VbVE3OG1NLVV6NnREc2RNTW84Z19RMENfaXNQeVprb1hOZHhCYjlVd0RZNlJRaUF6eU1sTnRvV01XTEwtVm56NTMyY2NNd9IB3AFBVV95cUxOeWF2WDBqUEpYV1MyeGszeWJKX1p1V19vS1pxM3RHWDlqTWxKd3d6X1RHU3BuWFgxeXVZUFhvNldGSFAzektvN3FoNndzdEFHbjhhYWdLUFhEc2ZLRW5wY0pXcnctZVVMN1o4aWdFc2xtbEU5VVd3MENndmUwNk55b0NxMWF4WnVyblpGZjFrZ292TUpZYjNqZGVVUjdJV2V6M3BXaG9IU1JRRUR2OFFCSWpqTEtwdUplTWNVVU40dkdrRElDdTVMVVZpYzI1dTU1VjZtV3hoZUxBWjhQ?oc=5"
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXY5bmU2dExRM183UHY3S1FLcER2WmwwQzEzTnFjR19oeDhiemZlcEVjNW1TTjkyd3plTDc1RE9VaTlkMnVpMWo1MWVEX0gyM1U0ZnhaUWpkdmVpaVE2d1NLS3JQT3YzcWtheEFtYUdYRWJuWF82UllaazB0NGVkUUlhQS1uOGUtc2VldzJMcTgxd3gxdTFhVF9wRzBPamxXeUpsTmc4aXZpUQ?oc=5"
         }
       ]
     },
@@ -141,7 +201,7 @@
       "id": "0b4b9b32c725",
       "title": "Campo Grande confirma 12 casos de mpox; 8 suspeitos aguardam exame - G1",
       "published": "2026-12-03T16:13:54+00:00",
-      "summary": "Campo Grande confirma 12 casos de mpox; 8 suspeitos aguardam exame&nbsp;&nbsp;G1Sesau orienta população sobre sintomas, prevenção e atendimento para Mpox – CGNotícias&nbsp;&nbsp;Prefeitura de Campo GrandeEm MS, casos de mpox sobem para 15 e se concentram em Campo Grande&nbsp;&nbsp;Campo Grande NewsMato Grosso do Sul confirma cinco novos casos de mpox e chega a nove em 2026&nbsp;&nbsp;Capital NewsCampo Grande chega a 10 casos confirmados de mpox e Sesau reforça orientações&nbsp;&nbsp;RCN 67",
+      "summary": "Campo Grande confirma 12 casos de mpox; 8 suspeitos aguardam exame&nbsp;&nbsp;G1Sesau orienta população sobre sintomas, prevenção e atendimento para Mpox – CGNotícias&nbsp;&nbsp;Prefeitura de Campo GrandeEm MS, casos de mpox sobem para 15 e se concentram em Campo Grande&nbsp;&nbsp;Campo Grande NewsCampo Grande chega a 13 casos de mpox em 2026 e Sesau emite alerta epidemiológico&nbsp;&nbsp;MidiamaxMato Grosso do Sul confirma cinco novos casos de mpox e chega a nove em 2026&nbsp;&nbsp;Capital News",
       "sources": [
         {
           "name": "G1",
@@ -153,35 +213,11 @@
       "id": "532176c99631",
       "title": "Gordura no fígado: novo estudo mostra potencial da vitamina B3 para evitar esteatose; veja os alimentos ricos no composto - O GLOBO",
       "published": "2026-12-03T15:02:28+00:00",
-      "summary": "Gordura no fígado: novo estudo mostra potencial da vitamina B3 para evitar esteatose; veja os alimentos ricos no composto&nbsp;&nbsp;O GLOBOVitamina B3 ataca a origem do fígado gorduroso em camundongos&nbsp;&nbsp;O CafezinhoCansaço e dor abdominal: sinais da gordura no fígado e o que novo estudo diz sobre a vitamina B3&nbsp;&nbsp;TerraUma vitamina comum pode ajudar a combater a doença hepática gordurosa na sua origem&nbsp;&nbsp;Rádio ItatiaiaEstudos avaliam como a vitamina B3 pode influenciar a ",
+      "summary": "Gordura no fígado: novo estudo mostra potencial da vitamina B3 para evitar esteatose; veja os alimentos ricos no composto&nbsp;&nbsp;O GLOBOCansaço e dor abdominal: sinais da gordura no fígado e o que novo estudo diz sobre a vitamina B3&nbsp;&nbsp;TerraUma vitamina comum pode ajudar a combater a doença hepática gordurosa na sua origem&nbsp;&nbsp;Rádio ItatiaiaVitamina B3 ataca a origem do fígado gorduroso em camundongos&nbsp;&nbsp;O CafezinhoVitamina B3 pode ajudar a combater gordura no fígado, ",
       "sources": [
         {
           "name": "O GLOBO",
           "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRU1veVdPRk8tcEcxUzRJdDhreFZ1VVlJemNiaGw5dkhGaTNEdWJzbUl5LUN4emo1c2IzZXIzY01McFdPUUlXaEhITmt1ckZaRDFlRzhQcEVqTldEaFpHRF9NZ1dwZVpxNzZOTUVaUFptODk2dVYyMzh4Mmh2Q29yQ2JCcXVKd09FZFViblVRNXdIMGZPYmdpN0hOdkZSbmFCTUZ3SFRESkc2azRVbERsam1aOElmb3d2aFMxVl9NR2dkRlYwbVQza0xZWEMwZTRTdy1LUk5vOEFmaGRYOFRqdTdoZUZRNW5PYTZQbkJsTDMxbEQtWG1LV2IxYThUcV9qcFNyNERB0gGUAkFVX3lxTE9IeFBGRFA0VWR4dWdwUVZmZjJzS25DcjZKTWExanV2azhzQnhBZ3hNWE5GOXF0cDhYWlJ2YWdPalJFVmdSdTcteGF5ZFk1SzF6QXZSUHdMa3FfMXJTenUzR2szajJ1Mk4tOExhaWNEWXUyZl85NlhBZElhWEl3SzhlSWFNcGxzS01yRlVrb2ZjTFJBc08zN0h6UlBkLXFGdF9HXzBsd0RoMV9NX0dWbGRpeXhzaTY1U2VzUUdwckdvZVBmcU9iTkc2M2thNjNwbjZOTm1kNWJhNHN3bUNnQWM0TDlCc3pJUlFsZDlPQUFJYTJzdlZXQzF4VndJY0pzQXNQSFI4aHd1MXUtdGU5Q0ZEUFNpcg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5fff2a4df210",
-      "title": "Mutirão gratuito vai identificar sinais de câncer de pele neste sábado - Agência Brasil",
-      "published": "2026-12-03T14:58:00+00:00",
-      "summary": "Mutirão gratuito vai identificar sinais de câncer de pele neste sábado&nbsp;&nbsp;Agência BrasilSábado terá mobilizações contra o câncer de pele em 21 estados e no Distrito Federal&nbsp;&nbsp;G1Porto Alegre terá mutirão de atendimentos dermatológicos no sábado&nbsp;&nbsp;Jornal do ComércioMutirão oferece prevenção e diagnóstico do câncer de pele&nbsp;&nbsp;G1HMUT realiza atendimento gratuito para prevenção do câncer de pele no sábado (5)&nbsp;&nbsp;Band",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdW8xdmZJSDJ5NmlJTS05YlNGU2dzM0VOYnJUWmFxOHdTRmF0eFJ4RWQwd1RicTUtdDN2ZUNxLUVCNjV3T0ZucTVyR2FLUXZjU2Zmd3FYYkVGM0c5NC1zNEU2YTZtb0k3LU1iN0NSdUJQdm54cEpKeVFHb0dZU2xETmFpVXBrUWI5Tm1salZrNjhrb2p5SnNoNFY0dm1Sa25jUzRlN3d5eng3bElKRk84Rm5iOGdMYklBdi1NZWFycWE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "148dade79225",
-      "title": "Mpox na Paraíba: Número de casos confirmados chega a 42; João Pessoa tem aumento de 20% em quatro dias - G1",
-      "published": "2026-12-03T14:32:00+00:00",
-      "summary": "Mpox na Paraíba: Número de casos confirmados chega a 42; João Pessoa tem aumento de 20% em quatro dias&nbsp;&nbsp;G1VÍDEO: Após casos de Mpox em Cajazeiras e Conceição, Dr. Pablo orienta sobre prevenção, vacina e atendimento&nbsp;&nbsp;Diário do SertãoMpox na Paraíba: casos aumentam 68% em cinco dias e chegam a 37, Conceição é a primeira cidade do Vale a registrar caso&nbsp;&nbsp;Blog do Jordan BezerraParaíba tem 22 casos de Mpox em 2026 um deles registrado no Vale do Piancó&nbsp;&nbsp;Diamante ",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaEZET3h6cWVzM01jUVkyVE9OSkRMV1lVbzBsRnlKTDNVTk9ZQWtrXzF2Y0ZiSFBTWlBMMkMzVV83U1hGWHZqQVNLYnNXU2wxRnRUSE84aExEMU5hZlZlT1hxSktFRUQtbzFNOG9OTkN4dGhpc2RJQloxWVdaMTh0WGJnZXlIZDBiWVhCRHlQS2hlM2szTk12bVEwcWo2M01Td0t5c1hna19SaVpDYy1paWJtM2xLWU1JcGxEb1lNM0tSUDhoTzVnWmhfZ1VOUUhrVUlhSUtsOUpWMjNJR2JfdmRPa0VIeFhGNGhlRk1XdlZlTlBoSkHSAYQCQVVfeXFMUFRzVUpPTHRfbmdUNVBmd3ZMNkdWNmhXUTBpTWUzSnZSR3BTNmlfNXVwbnYyajRSRWUxb19HSDVITC1DWXMtRFRlNkZRWGdicE1NXzg5TGpBdlF1YXVtSWF5SURRSHp6dl9USUxKV2t4UTZsUDhBRUR2ZVhMRzJwUW1seTU3alMySlNScUZSQlBhdzEwSzQ2U2I2TXlOQmdmcW9kT2dRT08yYzFQRlUwV01kWmdoaGVuTG1VMUxrbTZmMVFJRWcxU053RU5kZ3Mya0o2WUk2TDI4d0ZTeWRkb2xTc2dnMVdwVnh0bkRST29WYUVNc3FHNW5ETnZQWFVGZ0xJUS0?oc=5"
         }
       ]
     },
@@ -201,11 +237,23 @@
       "id": "dfe44cf167cd",
       "title": "Vacina do HPV tem público ampliado; veja quem deve tomar - Estadão",
       "published": "2026-12-03T12:14:00+00:00",
-      "summary": "Vacina do HPV tem público ampliado; veja quem deve tomar&nbsp;&nbsp;EstadãoPrefeitura amplia vacinação contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP&nbsp;&nbsp;Prefeitura de ManausCampinas amplia vacina contra HPV para pessoas com mais de 45 anos&nbsp;&nbsp;G1Limite de idade para vacina contra HPV para quem tem aids é retirado&nbsp;&nbsp;Agência BrasilCampinas amplia vacinação contra HPV para maiores de 45 anos com HIV&nbsp;&nbsp;Band",
+      "summary": "Vacina do HPV tem público ampliado; veja quem deve tomar&nbsp;&nbsp;EstadãoPessoas com mais de 45 anos passam a ter acesso à vacina contra HPV&nbsp;&nbsp;G1Prefeitura amplia vacinação contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP&nbsp;&nbsp;Prefeitura de ManausCampinas amplia vacinação contra HPV para maiores de 45 anos com HIV&nbsp;&nbsp;BandVacina contra HPV tem público ampliado: saiba onde tomar e como funciona o novo esquema&nbsp;&nbsp;VEJA",
       "sources": [
         {
           "name": "Estadão",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDg5THlsRmFMR1J2dndSRG1uMGVmSGpVdElsWVV5dk9Ed0xmRHdWTVZ4MFU0aUxad3RUQVluRlVfM2ZwNkdTcUtXZF9KaHhmRzNUbFBkM3BrdTNxTGRWYkJEWmdMVWFJME5GYl95QXFzNTNSZE1MTkpkM1dxZFJESWpLeTVONW11dHEtdnp2cmpaajlqNVJ5eGpn0gGfAUFVX3lxTFAtQl9IaHNucXc2VjNwWlNVVEEtTDBfdUx3SmpQU01qRzVPQjFMZWF5VEZaTXgzZ2w4cXBVc3JXei1vTm4zMUU5LWFJQ1NGMFhVWF85d2hVVEFKMlZmOGR1SFQwNE84NDZOX3d0X2VJa0REby1MVnV0Rm5XWEZJT1U5QWFDb1o5VUpGRUVSRjljUUJrTGZWMEVXLUwzY3czQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "afa7a920d488",
+      "title": "Invisibilidade e discriminação: a experiência de idosos LGBT+ em instituições de longa permanência - Jornal da USP",
+      "published": "2026-12-03T11:48:00+00:00",
+      "summary": "Invisibilidade e discriminação: a experiência de idosos LGBT+ em instituições de longa permanência&nbsp;&nbsp;Jornal da USP",
+      "sources": [
+        {
+          "name": "Jornal da USP",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMXN4dVRqbHBLanNqUXNTMEFpWjlCenFaYlMxZTRzcEZJSkNuWDVIWHhRYXIxWlVKY2NHZWxrLWlYekNIMnhsWVhVNGZNaGx3a3NUTDZTRlNaRS1JcnZsRHFXYVNLLXFQR3g1T1FOdzVsbzg2YVlBb29uUkxnaDVOZEdHeWdaM0ppc0Z1TlRVdk1VSk1sX3czSERMMzMxSzNqVW5raU11dFdzdUFGY0pYdHd6VWpfdXNTM29LUmJJLTM3c09UWkRJ?oc=5"
         }
       ]
     },
@@ -218,6 +266,18 @@
         {
           "name": "Superinteressante",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXY3Qnh4b1V1UDFxemNxVHdLc0M3NFZtVl96ai1hWm9NWjROanc1QTVIYmlRYUx4d3ZYb2gyY1ctMlFwVXp5M1RsRkdJV093ZnEtWGJReVVJTk9tZlg1VURBcVVlMlVnSTR3MGlCMnoyUm5mcmdobFRSY3B6WTZtX0xwdkhZaExVU2U1QUxlTlZmQk5FZk51NE1GQ0JnTUpLcGU0YXNHcENRbDRV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4a4e75a62e09",
+      "title": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer - UOL",
+      "published": "2026-12-03T08:30:00+00:00",
+      "summary": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer&nbsp;&nbsp;UOLComo a IA tem ajudado médicos no diagnóstico de câncer&nbsp;&nbsp;Diário do Centro do Mundo",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5"
         }
       ]
     },
@@ -258,22 +318,10 @@
       ]
     },
     {
-      "id": "d35a23a22f0d",
-      "title": "Benefícios do vinho para o coração podem não estar ligados ao álcool, sugere estudo - DW.com",
-      "published": "2026-12-02T20:36:47+00:00",
-      "summary": "Benefícios do vinho para o coração podem não estar ligados ao álcool, sugere estudo&nbsp;&nbsp;DW.com",
-      "sources": [
-        {
-          "name": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM21xajhsaHhPVGVObG80THdpdWVOR1hJX19wVS1TWHpmajVzV09ZSGJGbXVpNmcxTjFQZjlONnpLam5LUTB6MmN5UGt6V2ZwQnV4dW01UHpLbXZIX3MyVjZCRVp4N2JJWTR6akc2aF9uOFdac3hCdkRNVUhlYndTMXo4ODlBeVlOOWt1cnJvd2xPVjlxUUlYLWZqa0hlNUpmUjU1TEtONnFKTnZ5MUVUOHJ0dEVaLTV5Q3pBMGpxX3I1NkwxTDduelBzRWRnR1ZKMDcxSkJuNXlVeWvSAdsBQVVfeXFMT1ZjbVV5ZFRFN29Za0VrZ3VRVThtb3cwdGVVUDEyTWRTazU0alhGeEoyWnUxaUVTLVY4Y0ptcUprb2pNbVE1SXdTdWFSZDRYNXNkZGNQZW9jbjZsSV9IUkpuNTk0cU5mSWtuZzdzQXlfbE95M2NycGR5WTRVOFRIeFhQQkxDeE1qV0ZfRkpuTkl6TEVPQ2dZN0ZVYUhxOVJBQkFGQjlsQ2tUVV8teGxIRmJGd2hGMnJpR2FXZFBqQks5dEg0MW93dFNvX2ltX3llRjBxVktIQ1c3UGxV?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c7ba308d4f4e",
       "title": "Salgadinhos na adolescência podem favorecer doenças intestinais, diz estudo - UOL Notícias",
       "published": "2026-12-02T19:37:27+00:00",
-      "summary": "Salgadinhos na adolescência podem favorecer doenças intestinais, diz estudo&nbsp;&nbsp;UOL NotíciasConsumo de salgadinhos na adolescência é associado a maior risco de inflamação no intestino&nbsp;&nbsp;VEJAConsumo de salgadinhos na adolescência pode aumentar risco de doenças intestinais; entenda&nbsp;&nbsp;G1Estudo liga consumo de salgadinhos na adolescência a doenças intestinais&nbsp;&nbsp;MetrópolesEstudo associa alimentação na infância à saúde intestinal&nbsp;&nbsp;Portal Viu",
+      "summary": "Salgadinhos na adolescência podem favorecer doenças intestinais, diz estudo&nbsp;&nbsp;UOL NotíciasConsumo de salgadinhos na adolescência é associado a maior risco de inflamação no intestino&nbsp;&nbsp;VEJAConsumo de salgadinhos na adolescência pode aumentar risco de doenças intestinais; entenda&nbsp;&nbsp;G1Salgadinhos e doenças intestinais em adolescentes, diz estudo&nbsp;&nbsp;Agora RNEstudo com quase 112 mil participantes investiga a relação entre alimentação na infância, doença de Crohn e r",
       "sources": [
         {
           "name": "UOL Notícias",
@@ -285,7 +333,7 @@
       "id": "cbee7ca54c8c",
       "title": "Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella",
       "published": "2026-12-02T18:23:53+00:00",
-      "summary": "Café: o que acontece no organismo quando você toma uma xícara?&nbsp;&nbsp;Portal Drauzio VarellaPor que o mundo não vive sem café? O que a ciência já sabe e o que é dúvida no impacto da bebida&nbsp;&nbsp;G1Café sem açúcar: o que a bebida faz no cérebro e no corpo, segundo estudo&nbsp;&nbsp;TerraCafezinho vicia?&nbsp;&nbsp;Diário da RegiãoExiste uma quantidade ideal de consumo de café por dia para pessoas 50+?&nbsp;&nbsp;niddedigital.com",
+      "summary": "Café: o que acontece no organismo quando você toma uma xícara?&nbsp;&nbsp;Portal Drauzio VarellaCafé solúvel mantém as propriedades benéficas do café coado?&nbsp;&nbsp;EstadãoPor que o mundo não vive sem café? O que a ciência já sabe e o que é dúvida no impacto da bebida&nbsp;&nbsp;G1O que o café sem açúcar faz com o cérebro e o corpo? Veja o que acontece&nbsp;&nbsp;Jornal O SulEstudo revela a bebida que diminui (bastante) o risco de demência&nbsp;&nbsp;Notícias ao Minuto",
       "sources": [
         {
           "name": "Portal Drauzio Varella",
@@ -294,34 +342,10 @@
       ]
     },
     {
-      "id": "e5b737009c71",
-      "title": "Nova caneta emagrecedora brasileira recebe aval da Anvisa; conheça - Terra",
-      "published": "2026-12-02T18:09:00+00:00",
-      "summary": "Nova caneta emagrecedora brasileira recebe aval da Anvisa; conheça&nbsp;&nbsp;TerraO ex-CEO da Medley que entrou na guerra das canetas emagrecedoras&nbsp;&nbsp;NeoFeedAnvisa aprova primeira semaglutida sintética para perda de peso&nbsp;&nbsp;GOV.BRAnvisa aprova primeira caneta emagrecedora brasileira com foco em obesidade; conheça&nbsp;&nbsp;InfoMoneyGordura no fígado: Brasil tem agora três canetas emagrecedoras que podem evitar o caminho até a cirrose&nbsp;&nbsp;VEJA",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVDhkX1N4S1dxYWpxc0tIY2xuOW9XTk9BcDVBRWhiWUlLUHRXNDB4YnhNX0hIWXJMV2cwb2ZjTnRWXzh4Y2UxZTFESzUxSl9GaDNmQWJuUkxENU5ZNGhGcTVDV0gwV3RROGppdm9ZMFB3MmhvRnhmNmthS3M5MzNPdDliQVFiMHlWZzJyck1CUGJaT005dkpjREttb1lkbWhrMGpWTndHU1JyNUdZWk5SOV92Q0dhaEZ6QmdsX0tPdGZLSk1nWl9iRjlLVHNTX0hoM1VJQ3VRaG1tZzlBUEJkWlUtZ1hZU2sxTVkxdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c40ab40c45a0",
-      "title": "Dois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais - Exame",
-      "published": "2026-12-02T15:03:41+00:00",
-      "summary": "Dois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais&nbsp;&nbsp;Exame",
-      "sources": [
-        {
-          "name": "Exame",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "f21fed3716d9",
       "title": "Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são - O GLOBO",
       "published": "2026-12-02T13:54:46+00:00",
-      "summary": "Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são&nbsp;&nbsp;O GLOBODois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais&nbsp;&nbsp;ExameTabagismo e álcool concentram quase metade dos cânceres evitáveis, diz OMS&nbsp;&nbsp;Diário do Centro do MundoO câncer não é inevitável: 4 em cada 10 casos são evitáveis.&nbsp;&nbsp;Vietnam.vnQuase 40% dos casos de câncer no mundo poderiam ser evitados, aponta OMS&nbsp;&nb",
+      "summary": "Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são&nbsp;&nbsp;O GLOBOTabagismo e álcool concentram quase metade dos cânceres evitáveis, diz OMS&nbsp;&nbsp;Diário do Centro do MundoO câncer não é inevitável: 4 em cada 10 casos são evitáveis.&nbsp;&nbsp;Vietnam.vnQuase 40% dos casos de câncer no mundo poderiam ser evitados, aponta OMS&nbsp;&nbsp;UOL NotíciasCerca de 4 em cada 10 casos de câncer no mundo poderiam ter sido evitados&nbsp;&nbsp;bra1.com.",
       "sources": [
         {
           "name": "O GLOBO",
@@ -338,18 +362,6 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DeUpsUC1vc2RRVW9ZLUktTlpWUEZBd1hNemp1YTFPNzM3R2t2SmszalNFeTV4UkNWSzVGWFlpNEpId2hCVUF2SUlBc2FzdkhTUHlCSndnVjYxdWx2cnJOdlp5QdIBaEFVX3lxTE4tcENic2d3eHh1TVlhQ0lKRmhGSkRGaVRMdHV4Wm9qRkxWMHk1UVNXVldRTmN5dEd1bGZwdURXVUp2VEpSbHZNMzZBV0prcTVEQ05NN3J3d1VDVVVzYUplYkNhX1dVU253?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "761d4a84109c",
-      "title": "Gases e barriga estufada: estudo aponta que sintomas afetam 65,6% das mulheres ao longo da menopausa - G1",
-      "published": "2026-12-02T07:00:00+00:00",
-      "summary": "Gases e barriga estufada: estudo aponta que sintomas afetam 65,6% das mulheres ao longo da menopausa&nbsp;&nbsp;G1Barriga inchada na menopausa: médicos explicam como a queda dos hormônios muda a microbiota do intestino&nbsp;&nbsp;Tua SaúdeGases e inchaço abdominal atingem 65% das mulheres durante a menopausa, aponta estudo&nbsp;&nbsp;TerraO que a digestóloga Silvia Gómez revela sobre microbiota na menopausa e os gases&nbsp;&nbsp;Rádio ItatiaiaGases e barriga inchada afetam 65,6% das mulheres dur",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWm9JWG5pZWNhME9PWDE5V3d2ZUdtRlpoMnExS0tHb19YNzFTOTJkMlNDT3gtS2I0VGFNc2kwbkFBN0oyUHVYbDZHNEstUmhOYTc2eW5kaFFuT0p6ZjNqZDdiU2FoUm5HS19GTmhWZGtjTDJfdmFUdWhlcC1XZGktaXhfRFhlZWFOVkVwSWFUY3N0NmRNZld3elBoTThGNFpVaHVqRGtDZ1dhdnNnNi1HT3FZNnk3a2VXZ215LWRZMHpfWVlaRDhvVnlzd0lFMHZwdmx6MXIzUTIxVERfeWYyRlBfRURyYk1GcDc2ZNIB-wFBVV95cUxNOVBELUZKV3V3NWVha3d3cEo2MG94SFFzaUM4SDh4LTVxZHhLeGVHcXktRkwtSFdURGpVd3Rya0duNUd6ZVY5QXFfTGlsbjh2cUpQdVk3N1BxZE1fRTB0aEpXUHlkX2tidDltR09oSS1jYVYybkU5WmdsSnpEaVZ1Y0NtblV2TTVmQktjVkc3WFB4RG9fcElWTVc5YTRkeWZrc0dhQTM2M3AwWEdCMkpBOXlxSWhOQjJNYkMxNzU4RFR1UEdmcWNKeXQtSDJBSjFXdldvX2U1cmlIQ29TLV91WTFGX3FNSEZtRDNvM3JhME0xcHk4Y29PUktQMA?oc=5"
         }
       ]
     },
@@ -378,18 +390,6 @@
       ]
     },
     {
-      "id": "d816d3ef7f76",
-      "title": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade - GOV.BR",
-      "published": "2026-12-01T16:32:00+00:00",
-      "summary": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade&nbsp;&nbsp;GOV.BRElas também estão na mira do HIV – e pouco se fala disso&nbsp;&nbsp;VEJABrasil registra queda nos indicadores de HIV e Aids: país reduz novas infecções&nbsp;&nbsp;G1Governo estuda criar benefício para incentivar o tratamento de HIV e aids&nbsp;&nbsp;MetrópolesTaxa de aids cai na maioria dos estados brasileiros&nbsp;&nbsp;Sul 21",
-      "sources": [
-        {
-          "name": "GOV.BR",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "41acc7ca570e",
       "title": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio",
       "published": "2026-12-01T08:10:00+00:00",
@@ -405,7 +405,7 @@
       "id": "3b67dc69894a",
       "title": "O que ocorre no intestino de quem toma café regularmente - G1",
       "published": "2026-11-30T05:00:00+00:00",
-      "summary": "O que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;G1Café pode mudar o funcionamento do intestino? Estudo avalia&nbsp;&nbsp;EstadãoComo o café age no intestino? Estudo revela efeitos na acidez e microbiota&nbsp;&nbsp;O POVOBebe café todos os dias? Eis o que acontece ao seu estômago&nbsp;&nbsp;Notícias ao MinutoConsumo frequente de café está associado a alterações na microbiota e no funcionamento intestinal&nbsp;&nbsp;News.med.br",
+      "summary": "O que ocorre no intestino de quem toma café regularmente&nbsp;&nbsp;G1Café em jejum faz mal? Entenda o que acontece no organismo&nbsp;&nbsp;CartaCapitalConfira os resultados das loterias desta quarta-feira&nbsp;&nbsp;GZHCafé pode mudar o funcionamento do intestino? Estudo avalia&nbsp;&nbsp;EstadãoBebe café todos os dias? Eis o que acontece ao seu estômago&nbsp;&nbsp;Notícias ao Minuto",
       "sources": [
         {
           "name": "G1",

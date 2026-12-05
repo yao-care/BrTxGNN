@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com MIDAZOLAM. 1 indicações previstas."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre MIDAZOLAM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre MIDAZOLAM?">
-<strong>MIDAZOLAM</strong> tem atualmente <strong>1 notícias</strong> e 1 indicações previstas.
+<strong>MIDAZOLAM</strong> tem atualmente <strong>2 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina as indicações previstas por IA para MIDAZOLAM com as not�
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insônia</span> <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L3)</span>
+
+Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+---
 
 ### [Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia](https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5)
 

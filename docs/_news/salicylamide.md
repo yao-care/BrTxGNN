@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/salicylamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Salicylamide"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
+permalink: /news/salicylamide/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/salicylamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/salicylamide/">
-<script>location="/drugs/salicylamide/"</script>
-<a href="/drugs/salicylamide/">/drugs/salicylamide/</a>
-</html>
+
+# Notícias sobre Salicylamide
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
+<strong>Salicylamide</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Salicylamide com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>faringite (pharyngitis)</li>
+<li>Doença da Cavidade Nasal (nasal cavity disease)</li>
+<li>acute laryngopharyngitis</li>
+<li>trigeminal autonomic cephalalgia</li>
+<li>Urticária alérgica (allergic urticaria)</li>
+<li>lung disease</li>
+<li>massive neonatal aspiration syndrome</li>
+<li>respiratory syncytial virus bronchiolitis</li>
+<li>hantavirus infectious disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (1)
+
+### [Pneumonia: começa como uma gripe comum, mas ainda é a doença que mais mata crianças no mundo - Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

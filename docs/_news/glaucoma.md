@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 2 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 4 notícias, 2 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>2 notícias</strong> e 2 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>4 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (4)
+
+### [Pesquisadores da UnP conquistam patente inovadora voltada ao tratamento do glaucoma - Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
+
+2026-12-04
+
+Fonte: [Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
+
+---
+
+### [Remédio contra glaucoma vira produto para crescer cílios e abre novo mercado à Allergan - Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
+
+2026-12-03
+
+Fonte: [Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
+
+---
 
 ### [Pomada após cirurgia de glaucoma pode reduzir ou eliminar uso de colírios](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tenoxicam. 8 indicações previstas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>4 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>5 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insônia</span> <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+---
 
 ### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
 

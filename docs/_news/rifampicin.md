@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>14 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (14)
 
 ### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
 
@@ -114,6 +114,16 @@ Fonte: [Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4
 
 ---
 
+### [Conjuntivite no verão: como saber se é viral, bacteriana ou alérgica e quando procurar o oftalmologista - Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
+
+---
+
 ### [Governo estimula pesquisa pioneira para criação de pacu sem espinhas em cativeiro](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
 
 2026-12-01 <span class="news-indication-tag">espinhas</span>
@@ -141,6 +151,16 @@ Fonte: [Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cU
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
+
+---
+
+### [Conjuntivite: secretário de Belitardo falta a acareação na CPI, mas apresenta justificativa e atestado médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [rastro101](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
 
 ---
 

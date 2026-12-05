@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com RIVASTIGMINE. 1 indicações previstas."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre RIVASTIGMINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RIVASTIGMINE?">
-<strong>RIVASTIGMINE</strong> tem atualmente <strong>2 notícias</strong> e 1 indicações previstas.
+<strong>RIVASTIGMINE</strong> tem atualmente <strong>4 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Esta página combina as indicações previstas por IA para RIVASTIGMINE com as n
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (4)
+
+### [Pesquisadores da UnP conquistam patente inovadora voltada ao tratamento do glaucoma - Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
+
+---
+
+### [Remédio contra glaucoma vira produto para crescer cílios e abre novo mercado à Allergan - Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
+
+---
 
 ### [Pomada após cirurgia de glaucoma pode reduzir ou eliminar uso de colírios](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5)
 

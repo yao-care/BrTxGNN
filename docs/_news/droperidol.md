@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>6 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (6)
+
+### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insônia</span> <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
+
+---
+
+### [Pneumonia: começa como uma gripe comum, mas ainda é a doença que mais mata crianças no mundo - Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
+
+---
 
 ### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
 
