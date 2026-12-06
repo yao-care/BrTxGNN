@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>13 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (13)
+
+### [Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos - Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
+
+---
+
+### [A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
+
+---
 
 ### [Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV - Prefeitura de Novo Hamburgo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5)
 

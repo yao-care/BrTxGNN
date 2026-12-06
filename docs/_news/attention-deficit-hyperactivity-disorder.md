@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 4 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 5 notícias, 7 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>4 notícias</strong> e 7 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>5 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
+
+2026-12-04
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
+
+---
 
 ### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
 

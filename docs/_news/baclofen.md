@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>9 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>10 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
+
+### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
+
+---
 
 ### [Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
 

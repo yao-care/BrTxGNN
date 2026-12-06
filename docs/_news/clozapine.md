@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>10 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
 
 ### [Creatina pode desencadear mania em pessoas com transtorno bipolar? Psiquiatra explica riscos e orienta sobre suplementação - Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
 
 Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
+
+---
+
+### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
 
 ---
 

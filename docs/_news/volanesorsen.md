@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Volanesorsen
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 </div>
 
 ## Notícias relacionadas (12)
+
+### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">doença falciforme</span>
+
+<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
+
+---
 
 ### [Ca Mau: menino de 10 anos diagnosticado com doença meningocócica; mais de 300 pessoas receberam antibióticos profiláticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5)
 
@@ -151,16 +161,6 @@ Fonte: [Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhU
 <span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
 
 Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5) · [ba.gov.br](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHlvNDAxNzBWZXpnNnNfbVB6TVN5V1RMQkk3MUFhbi1leDVwdzM4T0VRMVRkeGNnLUZWRVkwczRIVk1vVHBCUTZLZDBHN3ZLczRuNDhLZ2FpX2ZJcWxPQ2ZDNWxiWUthQXVGNUdpb3VrQkt2TmFRTHItam9ITm40UEp3QXRWUnJoYXEzVUI1VG1ZTEw1UFM5RmxlZHFFSmZCYkhKb0ZfYlAzQWdlTmdzd1lZWnRnTEVPUG1zWmF3?oc=5)
-
----
-
-### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
-
-2026-11-27 <span class="news-indication-tag">doença falciforme</span>
-
-<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
-
-Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
 
 ---
 

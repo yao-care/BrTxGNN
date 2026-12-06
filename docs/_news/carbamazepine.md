@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CARBAMAZEPINE. 3 indicações previstas."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre CARBAMAZEPINE
@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para CARBAMAZEPINE com as 
 
 ## Notícias relacionadas (50)
 
+### [Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda - O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
+
+---
+
 ### [Fumar maconha pode causar câncer de testículo, anuncia Organização Mundial de Saúde - O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGZGRDFaQWw1cFJmVU9rRGtPazczcFA0ODRScjZpeDd3MUhNcGJXVVd6ZngzdTByX1Nua2FxcnBPSzNzSzBOMVhDTGFvZF9nRDdZZXRqVVJ4ODlaVDBtLUxwS1lMcm9tUlM0dnVxNy1jNmp6ZEtSTExzWDRoNXpYNUhzb3FHN0dhRmZjeFRFYWo2RTdCU2FwR0RVdHhzQzZuUWlDSmZfcWJoQmhyZnpIWnpMRWZhSnc4bVVvcEROaFh3aVVnajRRMHFGVkRtWUlINmhNMdIB4wFBVV95cUxPM3dmZG05cHNMbEF1bHBWSlFMTG96WWIzQ09HQl9HZkZWQU1fZ2xZcnJHSnFwdVYtUWZnZzR6d3A0M05xb09TU0U3NGlVSVNiS1JwMXBNcmpvMmdmend6YVRkdmZYT1Y4MXE1bUlkTVJTS1FSY1NsMno1ZkkzX1JBWFVybVdKbzVjZXJDRXhnUTBHMjhzRU5pbGVyeXpLNkJ1aml2TE12OUZtenV0X0Y2MWMxdGVURWpTZXRUdTIxbHFCbnJ6WVhXSUFRcmR2ZDFMZm1OLXVSVF9peDJWSEQ5N1RoOA?oc=5)
 
 2026-12-05 <span class="news-indication-tag">câncer</span>
@@ -44,6 +54,26 @@ Esta página combina as indicações previstas por IA para CARBAMAZEPINE com as 
 <span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGZGRDFaQWw1cFJmVU9rRGtPazczcFA0ODRScjZpeDd3MUhNcGJXVVd6ZngzdTByX1Nua2FxcnBPSzNzSzBOMVhDTGFvZF9nRDdZZXRqVVJ4ODlaVDBtLUxwS1lMcm9tUlM0dnVxNy1jNmp6ZEtSTExzWDRoNXpYNUhzb3FHN0dhRmZjeFRFYWo2RTdCU2FwR0RVdHhzQzZuUWlDSmZfcWJoQmhyZnpIWnpMRWZhSnc4bVVvcEROaFh3aVVnajRRMHFGVkRtWUlINmhNMdIB4wFBVV95cUxPM3dmZG05cHNMbEF1bHBWSlFMTG96WWIzQ09HQl9HZkZWQU1fZ2xZcnJHSnFwdVYtUWZnZzR6d3A0M05xb09TU0U3NGlVSVNiS1JwMXBNcmpvMmdmend6YVRkdmZYT1Y4MXE1bUlkTVJTS1FSY1NsMno1ZkkzX1JBWFVybVdKbzVjZXJDRXhnUTBHMjhzRU5pbGVyeXpLNkJ1aml2TE12OUZtenV0X0Y2MWMxdGVURWpTZXRUdTIxbHFCbnJ6WVhXSUFRcmR2ZDFMZm1OLXVSVF9peDJWSEQ5N1RoOA?oc=5)
+
+---
+
+### [Mamografia: quando começar e com que frequência fazer o exame - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+---
+
+### [Mulher morre de câncer aos 56 anos após confundir sintomas com gripe](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeV9kNFRkOVJiOW8ydWhRZkF3NmxIRlc2QVBkMmgxRFNHSmRvZTRER2x4QWQ3bXE3OEJoaVNRczl3cmZpNG9haHFNWTJrQlFnekVpb3VxdFVxcmVtOFF4c3RfOGlxRUZ5V0tTajdWZFZsczh0ejJyamJ5XzZTY0piMXdZSk5lREh3UDVqWXBVc3B0cEpxQU1BU3BUTlJiRmpFX21n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeV9kNFRkOVJiOW8ydWhRZkF3NmxIRlc2QVBkMmgxRFNHSmRvZTRER2x4QWQ3bXE3OEJoaVNRczl3cmZpNG9haHFNWTJrQlFnekVpb3VxdFVxcmVtOFF4c3RfOGlxRUZ5V0tTajdWZFZsczh0ejJyamJ5XzZTY0piMXdZSk5lREh3UDVqWXBVc3B0cEpxQU1BU3BUTlJiRmpFX21n?oc=5)
 
 ---
 
@@ -194,6 +224,16 @@ Fonte: [BPMoney](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcDRVS0J3T2
 <span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
 
 Fonte: [InfoMoney](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5)
+
+---
+
+### [Anvisa aprova novo remédio para câncer de pulmão avançado; entenda - O GLOBO](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5)
 
 ---
 
@@ -494,46 +534,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05
 <span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
-
----
-
-### [Após linfoma, ele vai pedalar 300 km para apoiar pesquisa contra câncer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5)
-
-2026-11-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">linfoma</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYVNEUFVJaER2V2k3VldvNndVUVFqU3dLQjNsZ0txa1BRamNkRHh4eWtROTZNSlNsN0FqbElBUTdWOEVBSjR5UnEwVWhSZnVCWVRKT3RrR0dQeGJ1QmxoS0Uta0Y4dnRlaEp4dmh2UkhZYVY4Tnd1cXRnamdjdUluajdQcE1FYjRVTWxva2FmdFNTV2dsbzNPVmlacjlFUGpQM2ZUNFpYV0UtZFJqenJIY0N5N25aT21nLVdKRnh4ZkdQVEptbm1hUG96QlhhRWxW?oc=5)
-
----
-
-### [Em camundongos, dieta gordurosa ativa via que espalha câncer de cólon - O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
-2026-11-28 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de cólon</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
----
-
-### [Advogada e professora de Rondônia luta contra câncer metastático e faz campanha para custear tratamento… - Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
-
-2026-11-28 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer metastático</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
-
----
-
-### [Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5)
 
 ---
 

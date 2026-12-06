@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com AZATHIOPRINE. 7 indicações previstas."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre AZATHIOPRINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AZATHIOPRINE?">
-<strong>AZATHIOPRINE</strong> tem atualmente <strong>2 notícias</strong> e 7 indicações previstas.
+<strong>AZATHIOPRINE</strong> tem atualmente <strong>3 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para AZATHIOPRINE com as n
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
+
+---
 
 ### ['É a reta?' Como caneta emagrecedora virou 'queridinha' se ainda nem existe](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com BICALUTAMIDA. 10 indicações previstas."
 permalink: /news/bicalutamida/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre BICALUTAMIDA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre BICALUTAMIDA?">
-<strong>BICALUTAMIDA</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>BICALUTAMIDA</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para BICALUTAMIDA com as n
 <p><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
 
 ### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para BICALUTAMIDA com as n
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «leprosy» (L5)</span>
 
 Fonte: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+---
+
+### [Mamografia: quando começar e com que frequência fazer o exame - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «female breast carcinoma» (L5)</span>
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
 
 ---
 

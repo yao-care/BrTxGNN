@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tenoxicam. 8 indicações previstas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>6 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>9 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (9)
+
+### [Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5)
+
+2026-12-05 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5)
+
+---
+
+### [Gabriela Cavalari, médica que trata queda de cabelo: "O maior veneno pro seu cabelo não é a tintura, não é a chapinha, nem o secador" - Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5)
+
+2026-12-05 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5)
+
+---
+
+### [Efeito ‘Ozempic Hair’: 1 em cada 12 brasileiras relata queda de cabelo com uso das canetas para obesidade](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
+
+---
 
 ### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
 

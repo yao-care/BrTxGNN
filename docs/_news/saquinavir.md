@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com SAQUINAVIR. 4 indicações previstas."
 permalink: /news/saquinavir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre SAQUINAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>8 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>10 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos - Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
+
+---
+
+### [A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
+
+---
 
 ### [Cientista que descobriu o HIV alerta para desafios na cura da Aids - Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBlZGo1Q2xNWkNvVHI2MGZOTEVlc29jcDNlb0pINEdHQkhMdGpTMTJRTkxFQUt5YlNRZXJzeG40bWRNMFdhSUNWcEZOdk1jOHg5cjdyaTdBdmkwTDBYa0xNQW9hS0hRdU12YUxncHdGa2RxTUtYajdUUmRYT0N1eVBqSTdwQnY0U2pDVmRSejh6VzFabnpBdEFzVXpjLVpMdnlMeDB0LWVBVVFNTjdreUtfU1AzNzVJNVI1OExBc2xnQ2Z2akk0TkR4dUNNdnYzX3BaRVM4U0bSAd4BQVVfeXFMUDNJU1NmV0dueFBELWJUUUk5Rzc1TEpnZWpESGNrZG5jdUN2eHl6SGM3Z1U1N2JBVDE1dkNkeS1jSGlvRmZwSVhJS2lDbWowOW1hb3l4UGUxNFp5VmFnUFkxNUZsQ0hTaVc3eFRkOExuNUxhdlpIUnc1a3dpUEJRbXdyOWRaTmxPYnNYOWZiNkNUTWNLb2c3Z1k0QnZUdGFvOG5GdXBhU25fN0pIbzZQV3kyUk1TY1J5NzlKdnR2bUp4bVJxbmpUTFM4WlNBMW9mRXZqeFdMUFd3Q1VnSHV3?oc=5)
 

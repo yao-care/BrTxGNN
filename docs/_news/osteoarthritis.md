@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre osteoartrite (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre osteoartrite (osteoarthritis). 2 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre osteoartrite (osteoarthritis). 3 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre osteoartrite (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre osteoartrite (osteoarthritis)?">
-<strong>osteoartrite (osteoarthritis)</strong> tem atualmente <strong>2 notícias</strong> e 5 medicamentos relacionados.
+<strong>osteoartrite (osteoarthritis)</strong> tem atualmente <strong>3 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «osteoartrite» 
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
+
+2026-12-04
+
+Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
+
+---
 
 ### ['É a reta?' Como caneta emagrecedora virou 'queridinha' se ainda nem existe](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
 

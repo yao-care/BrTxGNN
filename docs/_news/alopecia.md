@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre calvície (alopecia)"
+title: "Notícias sobre queda de cabelo (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre calvície (alopecia). 5 notícias, 8 medicamentos relacionados."
+description: "Notícias de saúde sobre queda de cabelo (alopecia). 8 notícias, 8 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# Notícias sobre calvície (alopecia)
+# Notícias sobre queda de cabelo (alopecia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre calvície (alopecia)?">
-<strong>calvície (alopecia)</strong> tem atualmente <strong>5 notícias</strong> e 8 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre queda de cabelo (alopecia)?">
+<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>8 notícias</strong> e 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «calvície» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «queda de cabelo» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -37,7 +37,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «calvície» e l
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (8)
+
+### [Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5)
+
+2026-12-05
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5)
+
+---
+
+### [Gabriela Cavalari, médica que trata queda de cabelo: "O maior veneno pro seu cabelo não é a tintura, não é a chapinha, nem o secador" - Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5)
+
+2026-12-05
+
+Fonte: [Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5)
+
+---
+
+### [Efeito ‘Ozempic Hair’: 1 em cada 12 brasileiras relata queda de cabelo com uso das canetas para obesidade](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
+
+2026-12-05
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
+
+---
 
 ### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
 
