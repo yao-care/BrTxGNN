@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (20)
 
 ### [Caxias é recebe em Brasília/DF selos prata e bronze por avanços na prevenção da transmissão vertical do HIV e da Sífilis - Prefeitura Municipal de Caxias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [Não Perde Não](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcX
 <span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcUxEVUM0ZFpzOWR0SHJzVXNoNVI1MmNydDdOd0tmdnRIbHUxYjBhaHJaVWktMWw5aTFKbTFBek5zSDZSV0htbGV3dDVzLXZkZ190OVhwYXFZeG0zaUlkcjJ4S3prYnZfUTk4QUo1alhXRkdoUnIybHhLaU5XYnVlTlR3d1JIekhLTURrVDZPYi04RFlucllNTERkaS1faThnU1dIZXdnaUxCSFJpaDNrb3E2eUpzVHowbGR4OXRKR2lRVy1XNkxIdlY4UHlVSDg2b3VkX1Rtc0NYOVUwWGV6dHBVQlhleDd6VmpqWlh4SU0xUXhGbW9xcnJxSmN4NXltdWlqc3U3QdIBlgJBVV95cUxOWTBNa0NGVnpYNnpFNmhzbEdwRDZMdFVDQ1RqZzRBN1Y0RndSOWx2Skszak4zVXJKUDFPQ0hqQTFGSUhzQVdxVURLSjA1Yy02R2VVcnE5TktYUnpxQ1dkOUJfYmNtaUtOTnRmRzRsMmREdzlpdmM4Yk4wQTRuNjVrUDg4MDdGeURYRzRtT1VadWg3WEM1RlN6eDV1T3pkblozSlFOM0prMlBPel9wbnJfUDUxTUg5cHlFdEpmOTRoRWVVS1oxZWRXQVEyZTlHNUR1TkN4Xy1xNkxlZmY1ZVlsbnV3RHVZQlFSM3dyN1BhVlU1SU9yWW5HS3JwMGh0RnF0MllaZUlXNllUR0trbjZtWmRQZ01ZQQ?oc=5)
+
+---
+
+### [Quem vive com HIV ainda luta por abraços - Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
 
 ---
 

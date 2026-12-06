@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (16)
 
 ### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
 
 Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
+
+---
+
+### [Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
 
 ---
 
@@ -64,6 +74,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmN
 
 ---
 
+### [Após a detecção de um caso de meningite meningocócica, a província de Ca Mau rastreou com urgência 307 pessoas que tiveram contato com o paciente.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzcyYzRoWFdad2lNcVdtdFM3R09MM2ZwTkpBTzVOTWh5bGxNX3pOazJCRGp2c2RsenE2ejFJQmlPc2lIN29CUnJ1RGYxYUhiazctT1h0bHNlQzc3NGtCZzJ2eG1YLWZiSXR3QTNlSWZaaGt4bUxVYzhtRk1RSjFVM01tRC0yNXZtdkFmQkNkVkhCbEUzcVA0OHk2N1hKM0t2cWFGYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzcyYzRoWFdad2lNcVdtdFM3R09MM2ZwTkpBTzVOTWh5bGxNX3pOazJCRGp2c2RsenE2ejFJQmlPc2lIN29CUnJ1RGYxYUhiazctT1h0bHNlQzc3NGtCZzJ2eG1YLWZiSXR3QTNlSWZaaGt4bUxVYzhtRk1RSjFVM01tRC0yNXZtdkFmQkNkVkhCbEUzcVA0OHk2N1hKM0t2cWFGYw?oc=5)
+
+---
+
 ### [Uma criança está com meningite meningocócica; as autoridades de Ca Mau estão rastreando os contatos.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
 
 2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
@@ -71,6 +91,26 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmN
 <span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
+
+---
+
+### [Contenção e tratamento de casos de meningite meningocócica na comuna de Luong The Tran.](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk1fMXZ1MXFxcWhTSWtYOVV2WWZ3VDRHNWlPb2FKRkZhZ3duaEdfV1Z0bnEtdlVUdXE4M25fNTczMzM3VTNKUkNXRThqNENxQU5ZVnNCdVpfNXBGa2lGTXpGSlhQTU5lQWlnUmRqNXhNdWlVOXNiOW9OTFFzcUVkNnlpbjVQNmJBVlpYN19OcjU4MmV4?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk1fMXZ1MXFxcWhTSWtYOVV2WWZ3VDRHNWlPb2FKRkZhZ3duaEdfV1Z0bnEtdlVUdXE4M25fNTczMzM3VTNKUkNXRThqNENxQU5ZVnNCdVpfNXBGa2lGTXpGSlhQTU5lQWlnUmRqNXhNdWlVOXNiOW9OTFFzcUVkNnlpbjVQNmJBVlpYN19OcjU4MmV4?oc=5)
+
+---
+
+### [Menino com suspeita de meningite meningocócica; mais de 300 pessoas precisaram de antibióticos.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE05cERBTGcyWC00OEFDa1VEYjZOcERWcnExNjlGRHBEM2ZmTDZ2M3Bnel9aWTNpQTFTRlFSZmZVQk14Ql8taWFibjFma1RuUXRwMjBNOF96SXhZUk1ORmhzN2VPUUpjdmFaMVVwdG5TLS1vQ1Y2ZnBsX0RfMmFzdko1RWRpSUVkaElkRzB4N1I1d2gxbDJ6MA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE05cERBTGcyWC00OEFDa1VEYjZOcERWcnExNjlGRHBEM2ZmTDZ2M3Bnel9aWTNpQTFTRlFSZmZVQk14Ql8taWFibjFma1RuUXRwMjBNOF96SXhZUk1ORmhzN2VPUUpjdmFaMVVwdG5TLS1vQ1Y2ZnBsX0RfMmFzdko1RWRpSUVkaElkRzB4N1I1d2gxbDJ6MA?oc=5)
 
 ---
 

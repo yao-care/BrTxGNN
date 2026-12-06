@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Anastrozole. 5 indicações previstas."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Anastrozole?">
-<strong>Anastrozole</strong> tem atualmente <strong>5 notícias</strong> e 5 indicações previstas.
+<strong>Anastrozole</strong> tem atualmente <strong>7 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina as indicações previstas por IA para Anastrozole com as no
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [Aline Fanju revela diagnóstico de câncer no sangue](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5)
+
+---
+
+### [Mieloma múltiplo: entenda o tipo raro de câncer no sangue diagnosticado na atriz Aline Fanju - Tribuna do Sertão](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYlNhNjNpOWhtZWRKazdINjNwSE5zNnFlZW1ZZHU2UXk2azdKUzBfQjJnZEE0S0QtcE16VVJfQVpLWGJWWkxPMlAtTnhPOGZGVDNQMDZlc2duWGtVQ2dGa0NoZGE2Q050OHR6ZVluanJSNXZZYnMxdm5tc3A2VDYzZUJteDNYSlNJMVp5RWNLRV8wZ19iaVZ2RGI5TDd5cDZYdS05OC1VR3FUZG1CUGY2cGE3aUtRWDlGaDIxdGo4eFA0QV9ESmNKSkRSS2xVNTZJQzNFU2I4Ri1KenlYS050R3pPZ3F4Um1nVDBfcmN0Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span> <span class="news-indication-tag">mieloma múltiplo</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Tribuna do Sertão](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYlNhNjNpOWhtZWRKazdINjNwSE5zNnFlZW1ZZHU2UXk2azdKUzBfQjJnZEE0S0QtcE16VVJfQVpLWGJWWkxPMlAtTnhPOGZGVDNQMDZlc2duWGtVQ2dGa0NoZGE2Q050OHR6ZVluanJSNXZZYnMxdm5tc3A2VDYzZUJteDNYSlNJMVp5RWNLRV8wZ19iaVZ2RGI5TDd5cDZYdS05OC1VR3FUZG1CUGY2cGE3aUtRWDlGaDIxdGo4eFA0QV9ESmNKSkRSS2xVNTZJQzNFU2I4Ri1KenlYS050R3pPZ3F4Um1nVDBfcmN0Zw?oc=5) · [Meio News](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTloZ05pbHc1WERhNnZNdWJYbmNnWmhidm9FOVJEMlk5YnU0Y3hicnVtWVZ2aG80SVowRmtTajBtV3RfZFBsRkROZVZUM3ZzTW40clhjTnhBVGlnbjdFU1dBTmJ2aW5uaW9MakpndEtGQVZITE04YXF3T3VvbFAyN0RmU1VUSXc2b3NyeWJWcUc0WmdoTHpfei1YNng3bklfN0J0cXpHckxDekVUdEJnYlJZS3EwUXpMaVHSAboBQVVfeXFMUFk5aGdOaWx3NVhEYTZ2TXViWG5jZ1poYnZvRTlSRDJZOWJ1NGN4YnJ1bVlWdmhvNElaMEZrU2owbVd0X2RQbEZETmVWVDN2c01uNHJYY054QVRpZ243RVNXQU5idmlubmlvTGpKZ3RLRkFWSExNOGFxd091b2xQMjdEZlNVVEl3Nm9zcnliVnFHNFpnaEx6X3otWDZ4N25JXzdCdHF6R3JMQ3pFVHRCZ2JSWUtxMFF6TGlR?oc=5) · [O GLOBO](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ZtamdXSC1JTkRfTHctSW5Ra0hFNmJsNkFhWHZpem5idGMwdVByWlYxNDhYTzBuenFpdC1pU1hiaF9rSW1aeXh5VlgyRzNGNFl0eEZMTk1MNlAwWS1qRWNhTGpBLWxSNmxRakRSQW9obWd2QWU4M3dWU1lpZGVVX3AxZjRIZFk2ZHZvdFBqWTRNWlFycFdTbGhlY0RBOFpSVFNuQWctMlpJdFlBbHVSeTRkUW1LcTJjZnZvaVFGdHA2blk0M3E5WG9yR3pVSnp0ZV9INHl2a21ieGhvQVgxetIB7wFBVV95cUxQZDg3b2d4aDEtOHpNYzNMTWZEUVFYb3FqM1l1cDRjSVR4ekdMa19MdnVzeUJJMXVkc2poVmxyRjB3bzlvSXR1WFZsaHd6cnk0SVRiVUQtbkMwUGZaLWFzR2t6U1lLc3lkdnNhOWFqTnZzZnZ6WlRidUNwaEhBclg4dVN4RlZDTVR6a0VjMmhmOWZ5SWdudXFzZVk1ZHRmV0NzRGJrMnNva1JXVjh1SnM1dHZ1X092M0twOW1rMUpvSlllcVFpNC1haFhaYmFSVV9HNHVobHZQQU96YWNPMTVwenRyQzNudTJGam4zLWZMOA?oc=5)
+
+---
 
 ### [Após vencer leucemia, Bella comemora conquista com buzinaço](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGpKQjBaWXo3enkwbWFJVWQ0ZktIR1R1Q2tvVEI3Q3FPRjZlTmtFWDk1YzFDc1VKa3BneWtSUVBPZXNBNGktOGxvSndGOUkyZXJpN0ozSG9mVXQzN3NTU29wZS1kMldmV204U1JNQTFzNEpfVTJNQjV2OVRCZGpwVHJsSFpZRTdqWUhSOGYtb2I0TnVY?oc=5)
 

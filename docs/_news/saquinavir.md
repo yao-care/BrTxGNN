@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>10 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>11 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Quem vive com HIV ainda luta por abraços - Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
+
+---
 
 ### [Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos - Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
 

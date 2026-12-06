@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre BICALUTAMIDA?">
-<strong>BICALUTAMIDA</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
+<strong>BICALUTAMIDA</strong> tem atualmente <strong>25 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para BICALUTAMIDA com as n
 <p><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (25)
 
 ### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para BICALUTAMIDA com as n
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «leprosy» (L5)</span>
 
 Fonte: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
+
+---
+
+### [Como o PET-CT e o ortopedista tratam câncer de mama - Araraquara News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «female breast carcinoma» (L5)</span>
+
+Fonte: [Araraquara News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5)
 
 ---
 
@@ -71,6 +81,16 @@ Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV9
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «leprosy» (L5)</span>
 
 Fonte: [Prefeitura do Paulista](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRWT29aM1V6MTUwVmljUVdySWt5YnEzSjY3U21zZExxZlhyRThyNmhIZ1hSdnBoQUVLbVl5YVppQUhEb3RTZ1hzcHRaVHlxN2k3M05vZnZzX1NWdWgwQWxzX3NxRW1wWVJ5MDJrS2NYdVRQVWp2R1dHeng1cU5yQUxWeFpTRG8wUk9LMHZ3SllGVF9TbWdBZnp4Tm1lTXdrSGczWGtwd3RvZ2swZzRnTTgtb2RwQUpicFZv?oc=5)
+
+---
+
+### [Proteína do sangue ajuda câncer de mama agressivo a se espalhar pelo corpo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «female breast carcinoma» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
 
 ---
 

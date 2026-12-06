@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>4 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>9 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (9)
+
+### [Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
+
+---
+
+### [Um dia após completar um Ironman, Cesar Aarão descobriu um câncer com metástase; sua travessia até a Maratona de Nova York vira livro - Jornal O candeeiro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Jornal O candeeiro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5)
+
+---
+
+### [Tratamento contra um câncer mamário em metástase](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1JfSGswVk1XY19Qb1NtZlFvcURPNURvVjRGV0w0NjhiTTlNblZWTGV3UTZZbEdQTHJYb1RZVzladURUSUlXcENLX2ptSHBFbVFMMnpObTR6NERudmhNbHBhQm1kT2ptM0cwTmo5cExXZ0V0WGp3clZuNmN3QUJ6cVh0a3h3ekdCM3BPTTRzUkpYdzlUeDkxR3JXazI3RlY3dXpQcDRPdU51bFBVTEpSa3pfMXItMFRLMzkteQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Vakinha](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1JfSGswVk1XY19Qb1NtZlFvcURPNURvVjRGV0w0NjhiTTlNblZWTGV3UTZZbEdQTHJYb1RZVzladURUSUlXcENLX2ptSHBFbVFMMnpObTR6NERudmhNbHBhQm1kT2ptM0cwTmo5cExXZ0V0WGp3clZuNmN3QUJ6cVh0a3h3ekdCM3BPTTRzUkpYdzlUeDkxR3JXazI3RlY3dXpQcDRPdU51bFBVTEpSa3pfMXItMFRLMzkteQ?oc=5)
+
+---
+
+### [Marilynn, 75 anos: "Tive câncer com metástase e virei fisiculturista; após 16 semanas de treino, conquistei o 1º lugar"](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXhmd2p6bWJrU3Jvc0tGamFCdnJJTGRjRGxkcGtiaC1RV0FQT3dnRHRMOWRyb1h3OHVGcVVMc1lZTWdLM2RlcHZWVjVidjRtLWFMLUVwMTRWejZra3RxY1pWY3JxYnlRMDREa2NyZHZhOVl1a2Y0QjNPeGp1U3BDTTRCdlkyOUlUeWV4UkV3SVhHSTlRVjdUa2VsaWNPdFNRelNPcTVfbXZmZFNCa3JtYVpYd3VEeXlEbnlyR1hjVUl3NzVveFhHdEkyZHRmcndDSzNQVWZRRHZLSWt3dXQycno2dTBwY2Zjdkd5N0g0ei0zUXhKZnZ4YWk2SzR4cVAtSFlsZ2ZCNGJONGpRSGdJWEZOR1cyRTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXhmd2p6bWJrU3Jvc0tGamFCdnJJTGRjRGxkcGtiaC1RV0FQT3dnRHRMOWRyb1h3OHVGcVVMc1lZTWdLM2RlcHZWVjVidjRtLWFMLUVwMTRWejZra3RxY1pWY3JxYnlRMDREa2NyZHZhOVl1a2Y0QjNPeGp1U3BDTTRCdlkyOUlUeWV4UkV3SVhHSTlRVjdUa2VsaWNPdFNRelNPcTVfbXZmZFNCa3JtYVpYd3VEeXlEbnlyR1hjVUl3NzVveFhHdEkyZHRmcndDSzNQVWZRRHZLSWt3dXQycno2dTBwY2Zjdkd5N0g0ei0zUXhKZnZ4YWk2SzR4cVAtSFlsZ2ZCNGJONGpRSGdJWEZOR1cyRTQ?oc=5) · [Xataka Brasil](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMlVBb2VuOWZHU2FvMWU5d28zekltNVMySjdWbkJZcnZWWkhvd1pQNmhTQUdJWmo3NnhiRGhkaUdfZHBuNGpTNGR1T1BMUEFzamd0WWdKYkZnVXZhdkc4RDNzMWJyQ3BxVnlKNElzMHBpUDVNMVVIdF9QblB0SGJpTjBmQzhZRC1XNXE0LWVJa09HVDIydzR2R1MxQ3pXSUpYY28zNHkyZTdxbFk2QTl5UFN0MTBuemQtOWlVcWpMRFhnSWJTQ3JuOTkxTWxPODhYeFo0NHJ4Um54M2M?oc=5)
+
+---
+
+### [Viagra pode cortar o colesterol que alimenta a metástase do câncer - O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
+
+---
 
 ### [Mãe com câncer metastático tenta custear remédio de até R$ 10 mil por mês](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
 

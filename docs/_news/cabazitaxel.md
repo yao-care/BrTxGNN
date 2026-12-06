@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cabazitaxel?">
-<strong>Cabazitaxel</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Cabazitaxel</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Cabazitaxel com as no
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (22)
+
+### [Como o PET-CT e o ortopedista tratam câncer de mama - Araraquara News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Araraquara News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5)
+
+---
 
 ### [Mamografia: quando começar e com que frequência fazer o exame - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina as indicações previstas por IA para Cabazitaxel com as no
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+---
+
+### [Proteína do sangue ajuda câncer de mama agressivo a se espalhar pelo corpo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
 
 ---
 

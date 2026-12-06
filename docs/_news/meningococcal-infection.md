@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre doença meningocócica (meningococcal infection)"
+title: "Notícias sobre meningite meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 9 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 13 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
-# Notícias sobre doença meningocócica (meningococcal infection)
+# Notícias sobre meningite meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
-<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
+<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «meningite meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «doença meningo
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (13)
+
+### [Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
+
+---
 
 ### [Ca Mau: menino de 10 anos diagnosticado com doença meningocócica; mais de 300 pessoas receberam antibióticos profiláticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5)
 
@@ -40,11 +48,35 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmN
 
 ---
 
+### [Após a detecção de um caso de meningite meningocócica, a província de Ca Mau rastreou com urgência 307 pessoas que tiveram contato com o paciente.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzcyYzRoWFdad2lNcVdtdFM3R09MM2ZwTkpBTzVOTWh5bGxNX3pOazJCRGp2c2RsenE2ejFJQmlPc2lIN29CUnJ1RGYxYUhiazctT1h0bHNlQzc3NGtCZzJ2eG1YLWZiSXR3QTNlSWZaaGt4bUxVYzhtRk1RSjFVM01tRC0yNXZtdkFmQkNkVkhCbEUzcVA0OHk2N1hKM0t2cWFGYw?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzcyYzRoWFdad2lNcVdtdFM3R09MM2ZwTkpBTzVOTWh5bGxNX3pOazJCRGp2c2RsenE2ejFJQmlPc2lIN29CUnJ1RGYxYUhiazctT1h0bHNlQzc3NGtCZzJ2eG1YLWZiSXR3QTNlSWZaaGt4bUxVYzhtRk1RSjFVM01tRC0yNXZtdkFmQkNkVkhCbEUzcVA0OHk2N1hKM0t2cWFGYw?oc=5)
+
+---
+
 ### [Uma criança está com meningite meningocócica; as autoridades de Ca Mau estão rastreando os contatos.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
 
 2026-12-04
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5)
+
+---
+
+### [Contenção e tratamento de casos de meningite meningocócica na comuna de Luong The Tran.](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk1fMXZ1MXFxcWhTSWtYOVV2WWZ3VDRHNWlPb2FKRkZhZ3duaEdfV1Z0bnEtdlVUdXE4M25fNTczMzM3VTNKUkNXRThqNENxQU5ZVnNCdVpfNXBGa2lGTXpGSlhQTU5lQWlnUmRqNXhNdWlVOXNiOW9OTFFzcUVkNnlpbjVQNmJBVlpYN19OcjU4MmV4?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk1fMXZ1MXFxcWhTSWtYOVV2WWZ3VDRHNWlPb2FKRkZhZ3duaEdfV1Z0bnEtdlVUdXE4M25fNTczMzM3VTNKUkNXRThqNENxQU5ZVnNCdVpfNXBGa2lGTXpGSlhQTU5lQWlnUmRqNXhNdWlVOXNiOW9OTFFzcUVkNnlpbjVQNmJBVlpYN19OcjU4MmV4?oc=5)
+
+---
+
+### [Menino com suspeita de meningite meningocócica; mais de 300 pessoas precisaram de antibióticos.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE05cERBTGcyWC00OEFDa1VEYjZOcERWcnExNjlGRHBEM2ZmTDZ2M3Bnel9aWTNpQTFTRlFSZmZVQk14Ql8taWFibjFma1RuUXRwMjBNOF96SXhZUk1ORmhzN2VPUUpjdmFaMVVwdG5TLS1vQ1Y2ZnBsX0RfMmFzdko1RWRpSUVkaElkRzB4N1I1d2gxbDJ6MA?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE05cERBTGcyWC00OEFDa1VEYjZOcERWcnExNjlGRHBEM2ZmTDZ2M3Bnel9aWTNpQTFTRlFSZmZVQk14Ql8taWFibjFma1RuUXRwMjBNOF96SXhZUk1ORmhzN2VPUUpjdmFaMVVwdG5TLS1vQ1Y2ZnBsX0RfMmFzdko1RWRpSUVkaElkRzB4N1I1d2gxbDJ6MA?oc=5)
 
 ---
 

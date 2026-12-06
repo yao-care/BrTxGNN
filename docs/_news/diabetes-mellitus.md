@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 4 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 5 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>4 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
 
 ### [Canetas emagrecedoras: por que pegar mais pesado na academia pode ser um erro - O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVpWVDZEdkh4WUdmOTM5UUY0Mi1qTmdZbkE1WnJXZVAyX3pEVU0tWE4weF9XTzNUUEtDbWgzc1JMVm9aREZIRlI2TThUblFIRGpLVnRodzJYeWNlb2d1VjBWMUtfQnkwQmF0Sm91Rng5MU5aRDRwa2t6aHFKdkRPUkVQRW5SSkx2TVoyTGtrOTBJQ0RKMnd3QlNocmdPaXM4OGNwV0xyby1RLXQ2ZFpxRzNhZXhlQ0VENEJ5MmJUOTRqRWh6NU5uOUV30gHYAUFVX3lxTE5XRFJMa0J2Qmp6Rm9EdmFTc1loaHJiY1J0UFZ5aFJqT2NJenlTbGVCbGc3TXFfWVJCeU5iSVlNZlBUeDNxYUhJV2kwaDMtRk1id3h6N1d0MlRWSVZMVW1vOTVmeUt4V043N1k2UjA3R3JRUHJ1WGRHN2hsWVJXY0t6aDVkdWZhNWRaOHY3MXdpS0l5cFh5YXcyLUlnelhjU1p0V1dyUi1mam85cE5YQXByaEU4X3RnT1JraXNKbVhHZFc1d1hRVXlIaU9OZGVSWU90cmJiZmNmNg?oc=5)
 
@@ -53,6 +53,14 @@ Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxP
 2026-12-02
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
+
+---
+
+### [Menopausa antes dos 40: o que isso tem a ver com o risco de diabetes - Folha de Curitiba](https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5)
+
+2026-11-30
+
+Fonte: [Folha de Curitiba](https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5)
 
 ---
 

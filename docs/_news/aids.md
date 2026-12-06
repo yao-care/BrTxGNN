@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 10 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 11 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>10 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>11 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Quem vive com HIV ainda luta por abraços - Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
+
+2026-12-05
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
+
+---
 
 ### [Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos - Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
 
