@@ -39,6 +39,16 @@ Esta página combina as indicações previstas por IA para Sunitinib com as not�
 
 ## Notícias relacionadas (50)
 
+### [OMS confirma que fumar maconha provavelmente causa câncer em humanos](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlFRmZ3QkR3akpCWVNwaG0yQXJRN25HWDQyTjFMNmtsNExhMWZfOWp4Q1p3VFpaS01zd0k2OFJQSHlMWnlpMjFQaWZJTGdmM0FPMVFTa1BjeVFqZXUtYW1rQlZ3NFBkYXprREdjaU8wRTExdXdkcEcwWnNoM2N2ZVNDaW9mYjdZX1dTVjQyb3RvMHdTNGhlT1paLXdhNlRiMlRrWUNZdGdMbWNs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlFRmZ3QkR3akpCWVNwaG0yQXJRN25HWDQyTjFMNmtsNExhMWZfOWp4Q1p3VFpaS01zd0k2OFJQSHlMWnlpMjFQaWZJTGdmM0FPMVFTa1BjeVFqZXUtYW1rQlZ3NFBkYXprREdjaU8wRTExdXdkcEcwWnNoM2N2ZVNDaW9mYjdZX1dTVjQyb3RvMHdTNGhlT1paLXdhNlRiMlRrWUNZdGdMbWNs?oc=5)
+
+---
+
 ### [Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda - O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
 
 2026-12-05 <span class="news-indication-tag">câncer</span>
@@ -66,6 +76,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGZGRDFaQW
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+---
+
+### [Santa Casa oferece exames gratuitos para detectar câncer de pele - O Dia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [O Dia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Fonte: [aRede](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk1PS1U2NVMx
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZ9IBkgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZw?oc=5)
-
----
-
-### [Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMimwJBVV95cUxPNVpyNzlnVDFsT05mLXhDOHNmRjVXcWtveDZHSWJUZXRtejk1OTlKM1AxOGQyU1dtZDQyRk9Oc1JGOGtTc19yV2Ffa2pHVDAzOHpOLUlaTHNwTlIwSFF4YUdxWnRNSGZaTkI1ejctekxIRWhDREdQM2M4MHhQOU00aUlkM2VTcXNDTUVSVjRiYjV3eXpsYzEwbTBIWXdWSXVmci05Q1V1M1AyWksyODdyaE5wRDNjbXZtQnB6YlB4ZVJNR1hFb0l5eUJJU0tDUlU3Q3NlY3ptUTB5dUJjbG9OYUhvQlB3VjI0M2ZEM2tzRXNRbmNQbEM2U0JreldCVHA5T0swNEdHaEplRXBuR1dIcXpERzZDVkF3SVJn0gGqAkFVX3lxTFBoSG1MOGoxTEd3TEdiWkl0N2dabXBkM18wRmJXeG45QTBrbEs0eEJHSDZ3UTZicDROUjJVNUM2NjNSNV9UZ25TdVBRMGpkeEdOMGEwN1lpZHdpUUN3SHlnNVBQb1ZJZlNkOHFWSF9MNkpIa3pFTGtVems3TmVFbFNpSkRTYU5qSnR3Z1BFNGNBR0tGZ2Q2Nlh4aFpSMF9KaFlrcWx5d0syMG9vZkhKRXBGS1NWNzFOS3FOWUVlR3pVVkhsSGx0dnJ4ZHVlTmdEdEF5a0ladDdmWHBmTXJwTDFfUnM3XzFySFZVQS1FR0RYMi02YTFzRkhvVXM3QmwweEl3R1IxdWZtU0had0lMNlVjQzh3dEZQX2Fsc3o0YWt0QklzbVduQXh6TVE?oc=5)
-
----
-
-### [Câncer no sangue: fatores de risco e sinais aos quais você deve estar atento.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
 
 ---
 

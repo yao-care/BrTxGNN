@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 
 ## Notícias relacionadas (50)
 
+### [OMS confirma que fumar maconha provavelmente causa câncer em humanos](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlFRmZ3QkR3akpCWVNwaG0yQXJRN25HWDQyTjFMNmtsNExhMWZfOWp4Q1p3VFpaS01zd0k2OFJQSHlMWnlpMjFQaWZJTGdmM0FPMVFTa1BjeVFqZXUtYW1rQlZ3NFBkYXprREdjaU8wRTExdXdkcEcwWnNoM2N2ZVNDaW9mYjdZX1dTVjQyb3RvMHdTNGhlT1paLXdhNlRiMlRrWUNZdGdMbWNs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlFRmZ3QkR3akpCWVNwaG0yQXJRN25HWDQyTjFMNmtsNExhMWZfOWp4Q1p3VFpaS01zd0k2OFJQSHlMWnlpMjFQaWZJTGdmM0FPMVFTa1BjeVFqZXUtYW1rQlZ3NFBkYXprREdjaU8wRTExdXdkcEcwWnNoM2N2ZVNDaW9mYjdZX1dTVjQyb3RvMHdTNGhlT1paLXdhNlRiMlRrWUNZdGdMbWNs?oc=5)
+
+---
+
 ### [Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda - O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
 
 2026-12-05 <span class="news-indication-tag">câncer</span>
@@ -64,6 +74,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGZGRDFaQW
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjlkbGotZHBJdlVCU1dNVXpEcUhTVW5oUUo4OGNqRmgyeE9td0RvZ0FpS09meDk3Q2tjem9qN2M2NVVya1lpZVVmYUVpczNWeGdXa1ZnQllZaFNZQmxYTTU3ZDlJb0JhbkhCem9wRy1hVERRQmtIY3gzWnJLUHQycTVmTlkwYlRLN29RRmJLQVVlM0RKY211N1Y3cGN2QnlVQngxdw?oc=5)
+
+---
+
+### [Santa Casa oferece exames gratuitos para detectar câncer de pele - O Dia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [O Dia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fonte: [jornaldebarueri.com.br](https://news.google.com/rss/articles/CBMiqgFBVV9
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZE9fWHdmbzJ4cERhMlRCTU15QUtyb2R2OTczU0FGdXRsemxVUFdGS0dRVDNfeDByVE9qSmdCQ1l6bnB5Z3JwRzRYLTJ3TF9BandpcFNqVW5GNFZ1RE1sUjlET0FPVV9EaVkxZ005V0NwSmZ3RmhrU1pNWGJQQ3hRQkZxMnB4cm5GRE9abV9EQ016SUJQQm0tR29UeHV6QUhub0RhQllBSWtVU3I4b0p6eUVpdGZKMGd0S1djVzZueDFqNW5IdmxXRzhQTWJ3cU9OcUJiZ2ktelo?oc=5)
-
----
-
-### [Horóscopo da semana para Câncer](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNakl5NWRPclZEVmx0a1F0UmNyNFFZNkpQZXZsekpWVlFJRndVdHpubjg0SEhkb2IwRXQzZ0l3dktSbFRqemFsNVJsU0pRenBuXzFxS1ZVc3VzVC1YSTNOQlhacTUyX0M3R1QyVXJDeFVSRjRiNTNiem8yS0FORlZUUVlKNTc0Z0dmeXRyRndfeU8yTXQ2TFVUSUVaX1g3Vk9zLVRrcWpSbU1wWThqZXBLR2N6MldkX2h6a0ZrWUMza3hkQmJjWTRrNGpaMkN4Sm14LUR6bkpNLW9HMjFMOXgteC1R?oc=5)
-
-2026-11-30 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNakl5NWRPclZEVmx0a1F0UmNyNFFZNkpQZXZsekpWVlFJRndVdHpubjg0SEhkb2IwRXQzZ0l3dktSbFRqemFsNVJsU0pRenBuXzFxS1ZVc3VzVC1YSTNOQlhacTUyX0M3R1QyVXJDeFVSRjRiNTNiem8yS0FORlZUUVlKNTc0Z0dmeXRyRndfeU8yTXQ2TFVUSUVaX1g3Vk9zLVRrcWpSbU1wWThqZXBLR2N6MldkX2h6a0ZrWUMza3hkQmJjWTRrNGpaMkN4Sm14LUR6bkpNLW9HMjFMOXgteC1R?oc=5)
-
----
-
-### [Eunício Oliveira morreu no DF após enfrentar dois tipos de câncer - aRede](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk1PS1U2NVMxVE0wVVp0RzFXTjlvRXY2dlRsa3BfbG0zRHNOa0pOUG9aeW03ZU9HMDJwSnZWbFNQZTlrRzdCVHF2dU9sOFowcTZFa3RRWl91ZlljVk9DNHBHX1czWHI2UU1WOE1jbC1ZcDhzeDJxS0xSOGhmMHhiWnMyWUZIRzYwOTlkMzEwMnZWWURCNDd4NTJmNVhqbWhCdGxF0gGrAUFVX3lxTE9ZSS1sWGJuNHJUSUpGXzlTLWtjaFgwdE03RUZLdTBsaUhsbzFJWlR6NHRlZElvcG9PcEtVNTdYcDZvSGViVmlRUHVabjRIbFpWb1lNYWVvc1lJbTZRYnBhUEpjVzZPV2lSSXJPS2lWeHRIczc1WVhrUWV6bzQ5d1ZzRWwzak0tamh2U0JNWnd5YUpBb0YzYVBmLUpwMmlPamYxMXBUV1M1bTRPQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [aRede](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk1PS1U2NVMxVE0wVVp0RzFXTjlvRXY2dlRsa3BfbG0zRHNOa0pOUG9aeW03ZU9HMDJwSnZWbFNQZTlrRzdCVHF2dU9sOFowcTZFa3RRWl91ZlljVk9DNHBHX1czWHI2UU1WOE1jbC1ZcDhzeDJxS0xSOGhmMHhiWnMyWUZIRzYwOTlkMzEwMnZWWURCNDd4NTJmNVhqbWhCdGxF0gGrAUFVX3lxTE9ZSS1sWGJuNHJUSUpGXzlTLWtjaFgwdE03RUZLdTBsaUhsbzFJWlR6NHRlZElvcG9PcEtVNTdYcDZvSGViVmlRUHVabjRIbFpWb1lNYWVvc1lJbTZRYnBhUEpjVzZPV2lSSXJPS2lWeHRIczc1WVhrUWV6bzQ5d1ZzRWwzak0tamh2U0JNWnd5YUpBb0YzYVBmLUpwMmlPamYxMXBUV1M1bTRPQQ?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUdyVU5JaHV0YnNOZHFmWFZhelFRVGdJbWpaa0VCY09WeFZObjBZVXZrMk52SGlCQWF0RzJvSEFraGFJZGdVdXFPcG51Vjl5cWRwYzE4T1UzeG9qajQtclBhNG13MlNRQTZLOTZJRFVRVEZSOGRfVlJ6MWNXY2x0a3BjX0FRWmRoQldyWWFpQzdBUG9GMTZNWDRBLVl2Njdx?oc=5)
 
 ---
 

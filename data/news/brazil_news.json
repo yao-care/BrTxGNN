@@ -1,9 +1,9 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-06T00:25:17.719912+00:00",
-  "total_fetched": 100,
-  "unique_count": 99,
-  "health_related_count": 41,
+  "fetched_at": "2026-12-06T07:58:20.547720+00:00",
+  "total_fetched": 107,
+  "unique_count": 105,
+  "health_related_count": 45,
   "news": [
     {
       "id": "6e59b40a930b",
@@ -30,10 +30,34 @@
       ]
     },
     {
+      "id": "0a8beb2213fb",
+      "title": "O experimento que tentou criar um 'supercão' — e por que fracassou - G1",
+      "published": "2026-12-05T20:42:18+00:00",
+      "summary": "O experimento que tentou criar um 'supercão' — e por que fracassou&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZLeEwyZTZTOFVzQWdRUGNJUDNhZlJOTGdZcURmamtOdkJkYW9VczQxQ1pCWGs2Z2EzR1NqaTg4UlRHajh4b0pKSTVsdFBXbExRd3dSQ1Zkb3M4c3RLd3g4M0dYWHpXNzVjMERuNEM4RDNOb3FBeU1UOGtoeGlPXzU3cHlUeVdEUTlUbXFndzRFYlkzWk10NzJkQ1laNlRFQ004bWhYbFNNMnNqWXY1emllTXVqYXfSAcYBQVVfeXFMUExfV1lsUnRNemJIeUU3S1VjTV94VC1lVE1XSm9Kdkh0UHBLNGl0SkhLbzU5OHk5U0pDLXZwMUliNWlyQ2FIdXRQTEJwV3lRRnBmdTF3WWZFOTc0eHdZeHYtamhXb0d2cXlnMGtqMVNrRFlzbzE2NDdkcktXNXp4LU1QUEljNEpjRk93R2tPVXFjUHN2d2hPcjJ4NkZfTHJRTkZLREtXYnpjLWs3VFNGelFKdTBVZWJYVi16VVBtemtXRmtvbkRR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f758bb3cdafb",
+      "title": "Quem vive com HIV ainda luta por abraços - Jornal Correio",
+      "published": "2026-12-05T19:23:32+00:00",
+      "summary": "Quem vive com HIV ainda luta por abraços&nbsp;&nbsp;Jornal Correio52,9% das pessoas com HIV no Brasil já sofreram discriminação&nbsp;&nbsp;Poder360Dezembro Vermelho: conheça os direitos na saúde garantidos a pessoas com HIV&nbsp;&nbsp;G1Dezembro Vermelho: Bahia registra 2,6 mil casos de HIV em 2026&nbsp;&nbsp;Revista Let's Go BahiaLivro aborda acolhimento psicológico e combate ao preconceito contra pessoas que vivem com HIV&nbsp;&nbsp;ANF - Agência de Notícias das Favelas",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5"
+        }
+      ]
+    },
+    {
       "id": "5099461adc75",
       "title": "Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos - Campo Grande News",
       "published": "2026-12-05T18:31:00+00:00",
-      "summary": "Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos&nbsp;&nbsp;Campo Grande NewsDezembro Vermelho: homem conta como foi receber diagnóstico de HIV&nbsp;&nbsp;G1“A pessoa pode ficar anos sem sintomas”, alerta gerente de saúde sobre HIV em MS&nbsp;&nbsp;RCN 67MS tem quase 15 mil pessoas vivendo com HIV, aponta Secretaria de Saúde&nbsp;&nbsp;Portal Água Clara MSDia Municipal de Combate ao HIV/AIDS é tema de debate na Câmara Municipal&nbsp;&nbsp;Câmara Municipal de Campo Grande",
+      "summary": "Colegas marcaram consulta e Rodrigo descobriu o HIV aos 22 anos&nbsp;&nbsp;Campo Grande NewsDezembro Vermelho: homem conta como foi receber diagnóstico de HIV&nbsp;&nbsp;G1“A pessoa pode ficar anos sem sintomas”, alerta gerente de saúde sobre HIV em MS&nbsp;&nbsp;RCN 67O que a aids ensinou à medicina – por David Uip&nbsp;&nbsp;Agência AidsAIDS: O tempo não para&nbsp;&nbsp;Jornal da Orla",
       "sources": [
         {
           "name": "Campo Grande News",
@@ -42,14 +66,14 @@
       ]
     },
     {
-      "id": "3c075e695ea9",
-      "title": "O experimento que tentou criar um 'supercão' — e por que fracassou - BBC",
-      "published": "2026-12-05T18:21:05+00:00",
-      "summary": "O experimento que tentou criar um 'supercão' — e por que fracassou&nbsp;&nbsp;BBC",
+      "id": "ca3b93de5150",
+      "title": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026 - G1",
+      "published": "2026-12-05T16:54:02+00:00",
+      "summary": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026&nbsp;&nbsp;G1DF confirma 96 casos de mpox em 2026, alta de 35% em relação ao boletim anterior&nbsp;&nbsp;R7Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação&nbsp;&nbsp;Correio BrazilienseSaúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%&nbsp;&nbsp;MetrópolesDistrito Federal tem 88 casos confirmados de Mpox&nbsp;&nbsp;www.correiodamanha.com.b",
       "sources": [
         {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SdzZULTI3SnNKWFFrOHFBNkJGbTF5VE15dEpCUTdVNnpTNmVBMlVYczViZ0RJdWExVExPMExUZkRqY0VsLWJxRXpnV09QanViQUlJczlQSS1tX2c0RFRzUDU4QdIBaEFVX3lxTFBjaGJVNWhRaE1GdlRkcElsNDhDYTdTQnVsa0V0UmhJN1lBMGZYeU1yT1ZVWFJvbWluQmo0d3R4VVNpVEt3bmRWNHFyOHJfb1QtY0MwdVB3b2hhcmpkNFdQQW9UTGZ6MUx1?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5"
         }
       ]
     },
@@ -69,7 +93,7 @@
       "id": "d360bb552e0f",
       "title": "Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda - O GLOBO",
       "published": "2026-12-05T13:56:42+00:00",
-      "summary": "Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda&nbsp;&nbsp;O GLOBOFumar maconha pode causar câncer de testículo, anuncia Organização Mundial de Saúde&nbsp;&nbsp;O GLOBOFumar maconha é 'provavelmente cancerígeno', diz nova classificação da OMS&nbsp;&nbsp;CNN BrasilAgência da OMS classifica fumar maconha como \"provavelmente cancerígeno\"&nbsp;&nbsp;MetrópolesAgência de pesquisa da OMS diz que fumar maconha provavelmente causa câncer&nbsp;&nbsp;UOL Notícias",
+      "summary": "Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda&nbsp;&nbsp;O GLOBOFumar maconha pode causar câncer de testículo, anuncia Organização Mundial de Saúde&nbsp;&nbsp;O GLOBOFumar maconha é 'provavelmente cancerígeno', diz nova classificação da OMS&nbsp;&nbsp;CNN BrasilEstudo da OMS associa o hábito de fumar maconha a risco provável de câncer&nbsp;&nbsp;Gazeta do PovoAgência da OMS classifica fumar maconha como \"provavelmente cancerígeno\"&nbsp;&nbsp;Metrópoles",
       "sources": [
         {
           "name": "O GLOBO",
@@ -90,6 +114,18 @@
       ]
     },
     {
+      "id": "d5e3dba6e9ee",
+      "title": "Fiocruz alerta para aumento de casos graves de Covid-19 em SC e Estado mantém monitoramento semanal - NSC Total",
+      "published": "2026-12-05T13:00:00+00:00",
+      "summary": "Fiocruz alerta para aumento de casos graves de Covid-19 em SC e Estado mantém monitoramento semanal&nbsp;&nbsp;NSC TotalMS registra aumento de casos graves de covid-19, aponta boletim da Fiocruz&nbsp;&nbsp;Campo Grande NewsCovid-19: casos graves aumentam em dez estados e no DF, alerta Fiocruz&nbsp;&nbsp;O GLOBOCovid volta a avançar e já responde por 50,4% das mortes por vírus respiratórios no país&nbsp;&nbsp;R7Fiocruz alerta para aumento de casos de covid-19 no DF e 10 estados&nbsp;&nbsp;Agência",
+      "sources": [
+        {
+          "name": "NSC Total",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnFZWHc1dVhNdElCUjBXNDFTdFBReWFIYnE3WENiR2VqaEpmY0wzZ1lOb242bnRfcDhsUFFlSXZNTTlTMFNzM3pzalhwWENwTlRkMHJRZDVFa2lWYUFhNUVJTVpkZ3gwLWJxREcwcUkzbnQ5Mm9QMzJVTEtuTHVEZVBVSl83U2xHVW9XbmdWcTFzeGRPRWZ2TmpTNVBnbWdILU0zZzJweUlTR2Nad0ltTWNyWHFDaTJZeHhCcVdfSGZRdS04bTNuUHBrM0dEQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "df99697cf2d0",
       "title": "Colesterol alto: conheça alimento que reduz LDL e hábito que protege o coração - ICL Notícias",
       "published": "2026-12-05T10:43:48+00:00",
@@ -105,11 +141,23 @@
       "id": "433501e16f74",
       "title": "Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil",
       "published": "2026-12-05T09:00:34+00:00",
-      "summary": "Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro&nbsp;&nbsp;CNN BrasilSociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil&nbsp;&nbsp;www.noveen.com.brAnsiedade é o papo de Amanda Françozo em seu programa…&nbsp;&nbsp;Portal A12Quando a ansiedade aperta o peito&nbsp;&nbsp;Diário do IguaçuA ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro&nbsp;&nbsp;CNN BrasilSociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil&nbsp;&nbsp;noveen.com.brAnsiedade é o papo de Amanda Françozo em seu programa…&nbsp;&nbsp;Portal A12Quando a ansiedade aperta o peito&nbsp;&nbsp;Diário do IguaçuA ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "CNN Brasil",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1c45924a0f64",
+      "title": "Mpox: Rio chega a 634 casos, e variação do vírus predomina em exames recentes - O GLOBO",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "Mpox: Rio chega a 634 casos, e variação do vírus predomina em exames recentes&nbsp;&nbsp;O GLOBORio de Janeiro registra segunda morte por mpox&nbsp;&nbsp;Agência BrasilMpox chega a 634 casos no Rio, e variante mais recente já predomina em exames&nbsp;&nbsp;VEJANova variante da mpox chega ao Brasil e acende alerta&nbsp;&nbsp;Poder360Estado do Rio de Janeiro confirma quatro casos de mpox em crianças&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjI2d1V4YWgzTjdDbWJ4X2pmOXVVZXNqSXoyVmVsTXlfVms4LWhmY19MSnV6YnFuVkpodmM0X2g0VUhQS1c5Njc2RU9ESjdiN1NicG55SFVBREtFbnpIdHQxZ1N2S3E1T0xmTkJJSGJ4X0Jsc0syaHItN3NTd1lOUW0xM3lLWkZ5TWo4UnlfZ3ZmMnJyLS1mWkZ2eUc2QUdSU2Vaa3JRTkt2RUktd0NVWXhEM2ZpQ0hNc2JCYm5jdEl4ZVFFbVg3UtIB1wFBVV95cUxNdm9mNXJudnYzdjdmVWVHWVMzLThRa0lKRjlZUHExN0ZwS29wU3FQeDNIZGR0bFRydkR3YXhNYWswNkpPdlNnN1hUdnZjcUpZU3Y3T2lieEN0cHgzT3k1a2Iwdjd1RHBJYkV3eU15MzNTazZGRTRGaVYxdEpLanM3OTdPSzJEYW1HVFFRUFFkaW13c3pxdDRZby1fR3F0RDV3dG5SY3U4TWFRMzRFUzFkdVowUENySENFaE1VSDRmNU5rUlV3MU5vbjlIUklLZjliSUlPY3hZQQ?oc=5"
         }
       ]
     },
@@ -122,18 +170,6 @@
         {
           "name": "Folha de S.Paulo",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkduQk0wb00tVGwxdnZPSlJFck82ckRReTNLaG9CVVRKSEx6VDdYQXVRd2JKeE51N3dPaUdTUjBwTzk0YzF0U0dRWWNIZUhWMmR6dl9kTG83YmpBb1BnNDdKZFZGNVZPblhaek1HOTJJcTVFUlJJRDZfQTZVZXJqX1dwSUhCT1Q5M0V1VEVDM29taXpJcjgxdGdIUUF3U2ZWLVkySlN0NUNJVmI5N2pqc3E1cWo?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "14c8671ab13e",
-      "title": "Mpox: Rio chega a 634 casos; quatro crianças já foram diagnosticadas com a doença - Extra online",
-      "published": "2026-12-05T07:00:01+00:00",
-      "summary": "Mpox: Rio chega a 634 casos; quatro crianças já foram diagnosticadas com a doença&nbsp;&nbsp;Extra onlineEstado do Rio de Janeiro confirma quatro casos de mpox em crianças&nbsp;&nbsp;Folha de S.PauloMpox: Rio chega a 634 casos, e variação do vírus predomina em exames recentes&nbsp;&nbsp;O GLOBORio de Janeiro registra segunda morte por mpox&nbsp;&nbsp;Agência BrasilMpox chega a 634 casos no Rio, e variante mais recente já predomina em exames&nbsp;&nbsp;VEJA",
-      "sources": [
-        {
-          "name": "Extra online",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkdYNDB5dGFCbTRRNjVnX2VyTi02ZjlMd3doLTd0Sk9BMTlONWpCenNVSjdBM1EtZUtpTVh5QjBUc0dSdE9Jb2hmUURPc3dnTzZVV3ZZUndGdmJyWldTbW9ELTZqVGRHOEJNejI4R1JZUGhaaDdzQnktQTFETHJsWVBvT2pQX21zWXZpLWxZOUd3VXdCS3c5RTB2b2FFRlNIa0RUYVVMRGF0eW04OFpiZDZLVUpKcnBiTEFuS0tjdkwyaEJsay1nSNIB1wFBVV95cUxQRTQ3TXBXbW8ydDFPSmtFX0dkVnA5cS1qTzFNZldsczBqTEJkWVNHdkNhb3kyNTY4MmZyV0dXUzMwR29KbERVWDJveWZ2S0RkV2ZGTnRES1hRZm1uYllxUEJtZkVydkxpS0RrYjFpaHVOUDg1TGhaVVE4bjl4OHlSQ0xUalBLZEMxZ1RfTzIzM28yeE1XMHBKX0xFSWM0Z2hYX1FPQ3hXYVJPbTJoNEF2SDRlVko4cnFBOXNLQXNpeHhaem9ORGpNeVNKNmRDYnlQMTJUbmhNNA?oc=5"
         }
       ]
     },
@@ -153,7 +189,7 @@
       "id": "17d0e7f291cf",
       "title": "DF terá mais de 30 pontos de vacinação neste sábado (5/12). Confira - Metrópoles",
       "published": "2026-12-05T02:55:00+00:00",
-      "summary": "DF terá mais de 30 pontos de vacinação neste sábado (5/12). Confira&nbsp;&nbsp;MetrópolesCasos de covid-19 caem 58,3% no DF, mas vacinação segue abaixo da meta&nbsp;&nbsp;Jornal de BrasíliaVacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)&nbsp;&nbsp;Correio BrazilienseEventos com multidões acendem alerta para vacinação contra doenças infecciosas&nbsp;&nbsp;EG NEWSPosses em Brasília acendem alerta para sarampo e outras doenças infecciosas&nbsp;&nbsp;www.correiodamanha.com.b",
+      "summary": "DF terá mais de 30 pontos de vacinação neste sábado (5/12). Confira&nbsp;&nbsp;MetrópolesCasos de covid-19 caem 58,3% no DF, mas vacinação segue abaixo da meta&nbsp;&nbsp;Jornal de BrasíliaEventos com multidões acendem alerta para vacinação contra doenças infecciosas&nbsp;&nbsp;EG NEWSPosses em Brasília acendem alerta para sarampo e outras doenças infecciosas&nbsp;&nbsp;www.correiodamanha.com.brMinistério da Saúde reforça vacinação contra covid-19&nbsp;&nbsp;O Alto Uruguai",
       "sources": [
         {
           "name": "Metrópoles",
@@ -174,6 +210,30 @@
       ]
     },
     {
+      "id": "16843bcd8d60",
+      "title": "Prêmio apoia pesquisa sobre hipertensão e doença coronariana - O GLOBO",
+      "published": "2026-12-04T20:49:54+00:00",
+      "summary": "Prêmio apoia pesquisa sobre hipertensão e doença coronariana&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRV9OZzZnd2FyREI3QjEzUGVrc3ZFd0twcGpESHdwellSdmM3UEMwVHFVRFA2WTJxVUdrcXZMZnQ1NjFlT0haS3d4VmwzQ2NYeWJpZnNGNG9wdTFhbEJYVkhQNmdxN19KZUZ0bE01Q1N6Vkkya0tYdmYtM2xsbHdWbU1TVi1mODJRQXk1Nk1aYTdEakZ2Nm1pUGxSc1MxM2d5UFlXNHpLNlFvNktyb0JXRnBpS3hrYkZ3NWFOYnlGWlpJSFhsMm9DMtIB1wFBVV95cUxNMlZXUVZoRnR2dXVQM2hPUjNNZlFHeFN6UHNHOERFZmZUWFhaenBfUXotbnBrem5DTnBIT3ZmVVM0WFFuTUtsVjFPTHB3aElBdzV2bkFJZ3UwQXRacHgwV0NucUt5R1o2UTcwdzFsMTJpdWlHVkFickJ4dzVRUUJSeEw2V1RJeFd3N19GdUpZTDlsQ0NQUTgwOGlpOGdweTBrTVBXNWVsUGtjdzUwYWtWbjdSZ3cyVXJKdV9DenlmdFMyYl9LZkhrUkZ0eTJZS0V2WEhOalRJWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "645afea3ac79",
+      "title": "Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo",
+      "published": "2026-12-04T20:07:00+00:00",
+      "summary": "Ronco ao envelhecer é inevitável? As causas do problema e como evitar&nbsp;&nbsp;Folha de S.PauloRonco ao envelhecer é inevitável? As causas do problema - e como evitar&nbsp;&nbsp;G1Insônia e apneia: a combinação que pode ampliar os riscos à saúde&nbsp;&nbsp;R7Ronco depois dos 50 anos pode esconder apneia ligada a pressão alta&nbsp;&nbsp;O CafezinhoVocê sabia que roncar NÃO é normal? Entenda a importância do sono reparador&nbsp;&nbsp;Portal A12",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5"
+        }
+      ]
+    },
+    {
       "id": "e4bae0ab3895",
       "title": "Mamografia: quando começar e com que frequência fazer o exame - Portal Drauzio Varella",
       "published": "2026-12-04T19:06:44+00:00",
@@ -186,14 +246,14 @@
       ]
     },
     {
-      "id": "1949ac8ba9d8",
-      "title": "Gestante dá à luz em veículo em frente a posto de saúde na zona norte de Porto Alegre - GZH",
-      "published": "2026-12-04T18:42:33+00:00",
-      "summary": "Gestante dá à luz em veículo em frente a posto de saúde na zona norte de Porto Alegre&nbsp;&nbsp;GZH",
+      "id": "fdeadb7e8d9b",
+      "title": "Santa Casa oferece exames gratuitos para detectar câncer de pele - O Dia",
+      "published": "2026-12-04T18:26:45+00:00",
+      "summary": "Santa Casa oferece exames gratuitos para detectar câncer de pele&nbsp;&nbsp;O DiaDezembro Laranja oferece consultas e exames gratuitos para prevenção do câncer de pele&nbsp;&nbsp;G1Hospital das Clínicas da USP realiza mutirão gratuito de prevenção ao câncer de pele&nbsp;&nbsp;Jornal da USPManchas na pele levam pacientes cedo ao mutirão gratuito no Hospital do Pênfigo&nbsp;&nbsp;Campo Grande NewsDezembro Laranja: mutirão gratuito em Porto Alegre atende mais de 600 pessoas para identificar sinais ",
       "sources": [
         {
-          "name": "GZH",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOT1I2RHc0MWs1VXpDQ2ZkMktnR3Z0cXhyS2hCTmJXZFRWZ1F0cVJoQ2ZlM0w2LWRUSDlQS1FOcV83U1c4Sk95c3YyQlFuLWJXQTFxczR2ODZ4WE5qNlV3MFYwNzFXRFZKWktWakE5MTcxS25KWjVQNGFZc2U2REYzZHdNYTJxN1VycGpmaFFTc0lkdG5HdWRqMEl0OVlGeGdBQVFiVU10WTZzaVFXU0pZTW9FRzUxcUM4SUdONG5ZdFFRVlZUUUZLRGIza3JDcTQ1TnhmOWNUNUZ6eTVXNjdsZVJsQnRUZjhZY3JKNXpDQ0xRUW8tREU1S1dMbG1UTmpyVm9WWWpscGZadGV0TXdYbmRMdGVoa251?oc=5"
+          "name": "O Dia",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5"
         }
       ]
     },
@@ -213,7 +273,7 @@
       "id": "4a00450a0cb6",
       "title": "Saiba onde realizar teste para mpox em Fortaleza; 11 postos de saúde funcionam no fim de semana - G1",
       "published": "2026-12-04T17:18:47+00:00",
-      "summary": "Saiba onde realizar teste para mpox em Fortaleza; 11 postos de saúde funcionam no fim de semana&nbsp;&nbsp;G1Fortaleza terá 11 postos de saúde abertos neste fim de semana; veja os serviços&nbsp;&nbsp;O POVOPostos de saúde funcionam neste sábado e domingo (5 e 6/12) com multivacinação, entrega de medicamentos e testagem para Mpox&nbsp;&nbsp;Prefeitura de FortalezaFortaleza terá 11 postos de saúde abertos neste fim de semana; veja os serviços disponíveis&nbsp;&nbsp;A Notícia do CearáFortaleza mant",
+      "summary": "Saiba onde realizar teste para mpox em Fortaleza; 11 postos de saúde funcionam no fim de semana&nbsp;&nbsp;G1Fortaleza terá 11 postos de saúde abertos neste fim de semana; veja os serviços&nbsp;&nbsp;O POVOFortaleza terá 11 postos de saúde abertos neste fim de semana; veja os serviços disponíveis&nbsp;&nbsp;A Notícia do CearáFortaleza mantém 11 postos de saúde abertos neste fim de semana&nbsp;&nbsp;A Notícia do Ceará",
       "sources": [
         {
           "name": "G1",
@@ -225,7 +285,7 @@
       "id": "87cff93c83e0",
       "title": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA - G1",
       "published": "2026-12-04T16:40:23+00:00",
-      "summary": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA&nbsp;&nbsp;G1Modelos de IA descobrem novos coronavírus em amostras de morcegos&nbsp;&nbsp;ExameEstudo encontra coronavírus em amostras de morcegos de museu nos EUA&nbsp;&nbsp;TerraIdentificados coronavírus em morcegos preservados em colecção museológica de Chicago&nbsp;&nbsp;PúblicoMorcegos preservados em museu revelam coronavírus relacionado ao grupo do vírus causador da Covid-19&nbsp;&nbsp;Âncora 1",
+      "summary": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA&nbsp;&nbsp;G1Modelos de IA descobrem novos coronavírus em amostras de morcegos&nbsp;&nbsp;ExameMorcegos preservados em museu revelam coronavírus relacionado ao grupo do vírus causador da Covid-19&nbsp;&nbsp;Âncora 1Identificados coronavírus em morcegos preservados em colecção museológica de Chicago&nbsp;&nbsp;PúblicoEstudo encontra coronavírus em amostras de morcegos de museu nos EUA&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "G1",
@@ -246,18 +306,6 @@
       ]
     },
     {
-      "id": "ede8ae55b379",
-      "title": "Ronco ao envelhecer é inevitável? As causas do problema - e como evitar - G1",
-      "published": "2026-12-04T16:17:37+00:00",
-      "summary": "Ronco ao envelhecer é inevitável? As causas do problema - e como evitar&nbsp;&nbsp;G1Insônia e apneia: a combinação que pode ampliar os riscos à saúde&nbsp;&nbsp;R7Ronco depois dos 50 anos pode esconder apneia ligada a pressão alta&nbsp;&nbsp;O CafezinhoVocê sabia que roncar NÃO é normal? Entenda a importância do sono reparador&nbsp;&nbsp;Portal A12Álcool dá sono, mas pode fazer você descansar menos durante a noite&nbsp;&nbsp;Tua Saúde",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUU2NnVrcnNDOURtNkVvMmNxQXl0c010RGhncHc4MlBxUTZGZ3c2VEw2ZmkyYnZaZnUxMGpSQTg5QmNHdlpMbGthMGlucWs3dnNOdEY1WDNkaUVBZllhYVFidkxRbEtHS2JzMS1TUnFvRDNvb3M4VWNITks0NV9yNnQtQ3FhWmkzRlVBMjlwQkx1dUEtZlZZYTQ3bXllZHlLNDdLZ2VvOHJkbkpnc2dnd3NuZTlwYUZGRkpPd9IBywFBVV95cUxONUhoMHJLd3JKZmtfTDV4MGZNSmhqU0x3WWlMZVM3VVNlSjc3b0VhRVJEcE5fcm9SU3hWeGNGMUw2SThiM0xkUTdRdDN2Skp4cmNDX0hqc1FzazNtS2JCTjRMX214OEsxdk9KX2JjMTFfNHdOb2tsanZVR1E1WGc1S1B2MXBMZnpyU1ZaV1oxSmstaWFVcURHbWprTU1TcU9hWkQ3RGpLSjdPTGRrUU9yUWdDZ1hRZFF1TjR6RDBoTlk2cU5GREdoYWl2VQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e889f072ad0f",
       "title": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02 - GOV.BR",
       "published": "2026-12-04T14:33:56+00:00",
@@ -273,7 +321,7 @@
       "id": "437cae1a4dae",
       "title": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira - Extra online",
       "published": "2026-12-04T14:30:03+00:00",
-      "summary": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira&nbsp;&nbsp;Extra onlineRio começa a aplicar segunda dose da vacina contra a Mpox nesta sexta-feira&nbsp;&nbsp;O GLOBORio libera segunda dose da vacina contra Mpox após segunda morte&nbsp;&nbsp;CNN BrasilCom três casos confirmados de Mpox em Montes Claros, infectologista explica como prevenir o vírus&nbsp;&nbsp;Gerais NewsRegional de Montes Claros repassa vacinas contra a mpox para serviços especializados de Montes Claro",
+      "summary": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira&nbsp;&nbsp;Extra onlineRio começa a aplicar segunda dose da vacina contra a Mpox nesta sexta-feira&nbsp;&nbsp;O GLOBORio libera segunda dose da vacina contra Mpox após segunda morte&nbsp;&nbsp;CNN BrasilCom três casos confirmados de Mpox em Montes Claros, infectologista explica como prevenir o vírus&nbsp;&nbsp;Gerais NewsRio inicia segunda dose contra Mpox, mas ainda não tem vacina para novos pacientes&nbsp;&nbsp;Jornal",
       "sources": [
         {
           "name": "Extra online",
@@ -282,14 +330,14 @@
       ]
     },
     {
-      "id": "b55baf02dcbb",
-      "title": "Rio terá atendimento dermatológico gratuito para diagnóstico de câncer de pele neste sábado; veja os locais - G1",
-      "published": "2026-12-04T14:03:47+00:00",
-      "summary": "Rio terá atendimento dermatológico gratuito para diagnóstico de câncer de pele neste sábado; veja os locais&nbsp;&nbsp;G1TJSC reforça campanha de prevenção ao câncer de pele com orientações de especialista&nbsp;&nbsp;Tribunal de Justiça de Santa CatarinaDezembro Laranja acende alerta para câncer de pele&nbsp;&nbsp;G1Hospital das Clínicas da USP realiza mutirão gratuito de prevenção ao câncer de pele&nbsp;&nbsp;Jornal da USPManchas na pele levam pacientes cedo ao mutirão gratuito no Hospital do P",
+      "id": "b9cc4737d3bb",
+      "title": "Ex-secretário de Zema, médico da Rede D’Or, pesquisadora da Uerj e coronel dos Bombeiros formam secretariado de Ruas - Extra online",
+      "published": "2026-12-04T13:17:30+00:00",
+      "summary": "Ex-secretário de Zema, médico da Rede D’Or, pesquisadora da Uerj e coronel dos Bombeiros formam secretariado de Ruas&nbsp;&nbsp;Extra online",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHFsTHVzZkhJaERycy14RUZDS2FDSWszVnBCTm9FSHE4VHFHNy1qZ2NaeWticjJyVllIQVNSX2d6S3p1dGgwYkFiTTJ1aUxFRjZYcWdnZklnQXF1N1ZWb0tXZ0sxa3R3RG5qMlItb0R5OFNJQ2d6X1RNYnI2NUFCRmRHdW5VblFpanlfaU5NV2JHN0JuUkhYN3VPWUdNT2FGRk80V2V2cXd2OHPSAboBQVVfeXFMUDNid04wcFVCbnVDZEw1ZVRmdjhydlVGVDJaaGYtRUpIWEJuVzFERTFtdHV4MkxTbTVCWEN4Z050NFZ3NURMMU5fMGFadjJHakY4MnZQcnhjdkhBYmhqZGFRVlZMemlHcmtZcGdTTEVNZXdxeElmYWZ1RXFNWjRxdDVjWWhHa3p0QmJzRXhvQVBqZlpHRHZjXzlEQUFMenlWNDJ2NFVQV3B5dHFqWGg5SE9ZeGFHT2RVVHd3?oc=5"
+          "name": "Extra online",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanJOVVRic3pUX2IyeTNtYmFWU1o5ZlQ2Z0ozQ2wyY2dLNmJTSlFzSEZtYW1wV0JQYzNNaEVicWx3X3Y0VV9FbFRWeHh1czR1LWRHbWN0S19sLXlfVU9uX2FtMTlXQjJxYWJlRElkOUlUcUhpUWxwSE9Gc2llaDluV1RsOWVYaFAyU0t1MV9FS2M3RTNpMHdmZExnV2xYVVYtVnk0Q0VER3JoR3ZjU2dLZnUtb3E3ZEpEQWV1UGdLTmxWNlpBM0xVd0VlcTk0Mnd1Wm9oYW5KblY5M2piWVlGbjJRMWZEWnNfd0RfSUdjdlN0QjVx0gGDAkFVX3lxTE5vRGY4SGF0X3hJMWpaa2xZWHhPdUJ3T0t4V0tDZnAwU25JdjFLNDl2SmJWWmRRU3kxTFI0NFBSN1ZwMW1nT1c2Y2dPaWsxM2NBSW82NWd4WHdoWTBOeDhuNjdHTFZkOXZOeUpxaF8ySXVBVjlDNVhyMkRoc3BFSTcwcjhtbGdLb2hldm1QeDRSRHdKbkduTnFTY2RBUjBlb2xjMndZdXJqa1drN0FIdmJNc1NyeDMycTBPT3pGcGdWNERoNS1FZUpsRE1lbWV5Sm54ZE94ak9tV1BvRjJhLUdHY3VDNzRDRzE5YWxkbUV0WnNTLVp3S2VMSFhpMTdLcFFHZ0E?oc=5"
         }
       ]
     },
@@ -309,7 +357,7 @@
       "id": "b7a0ef9c9488",
       "title": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas - O GLOBO",
       "published": "2026-12-04T07:30:01+00:00",
-      "summary": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas&nbsp;&nbsp;O GLOBOIdosos com alguns quilos a mais podem viver mais, sugere estudo dos EUA&nbsp;&nbsp;UOLPor que os idosos não devem ser magros? Estudo diz que sobrepeso pode elevar a longevidade&nbsp;&nbsp;ExameIdosos com sobrepeso têm menor risco de morte, diz estudo&nbsp;&nbsp;SBT NewsEstudos mostram que estar acima do peso pode aumentar a longevidade das pessoa",
+      "summary": "Por que o idoso não deve ser muito magro? Estudos mostram que estar acima do peso pode aumentar a longevidade das pessoas mais velhas&nbsp;&nbsp;O GLOBOPor que idosos não devem ser muito magros? Ciência explica como quilos a mais aumentam longevidade&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "O GLOBO",
@@ -357,7 +405,7 @@
       "id": "dfe44cf167cd",
       "title": "Vacina do HPV tem público ampliado; veja quem deve tomar - Estadão",
       "published": "2026-12-03T12:14:00+00:00",
-      "summary": "Vacina do HPV tem público ampliado; veja quem deve tomar&nbsp;&nbsp;EstadãoMinistério da Saúde amplia vacinação contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP&nbsp;&nbsp;GOV.BRVacinação contra HPV: pessoas com mais de 45 anos com HIV ou usam PrEP podem se vacinar&nbsp;&nbsp;G1Vacina contra HPV tem público ampliado: saiba onde tomar e como funciona o novo esquema&nbsp;&nbsp;VEJACampinas amplia vacinação contra HPV para maiores de 45 anos com HIV&nbsp;&nbsp;Band",
+      "summary": "Vacina do HPV tem público ampliado; veja quem deve tomar&nbsp;&nbsp;EstadãoVacinação contra HPV: pessoas com mais de 45 anos com HIV ou usam PrEP podem se vacinar&nbsp;&nbsp;G1Vacina contra HPV tem público ampliado: saiba onde tomar e como funciona o novo esquema&nbsp;&nbsp;VEJACampinas amplia vacinação contra HPV para maiores de 45 anos com HIV&nbsp;&nbsp;BandPrefeitura amplia vacinação contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP&nbsp;&nbsp;Prefeitura de Manaus",
       "sources": [
         {
           "name": "Estadão",
@@ -369,7 +417,7 @@
       "id": "4a4e75a62e09",
       "title": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer - UOL",
       "published": "2026-12-03T08:30:00+00:00",
-      "summary": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer&nbsp;&nbsp;UOLOnde a IA já é segura e eficaz no diagnóstico de câncer, em 5 pontos&nbsp;&nbsp;UOLProcempa vence prêmio nacional de inovação com projetos de inteligência artificial na saúde&nbsp;&nbsp;Prefeitura de Porto AlegreAplicações de IA para detetar cancro da pele falham em estudo&nbsp;&nbsp;Euronews.comCâncer de mama: IA guia ressonância e corta casos tardios em 80%&nbsp;&nbsp;Portal iG",
+      "summary": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer&nbsp;&nbsp;UOLOnde a IA já é segura e eficaz no diagnóstico de câncer, em 5 pontos&nbsp;&nbsp;UOLAplicações de IA para detetar cancro da pele falham em estudo&nbsp;&nbsp;Euronews.comCâncer de mama: IA guia ressonância e corta casos tardios em 80%&nbsp;&nbsp;Portal iGComo a IA tem ajudado médicos no diagnóstico de câncer&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
           "name": "UOL",
@@ -477,7 +525,7 @@
       "id": "e58ad9fba3ba",
       "title": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata - Portal Drauzio Varella",
       "published": "2026-12-01T20:01:24+00:00",
-      "summary": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata&nbsp;&nbsp;Portal Drauzio Varella#OHospitalResponde - Câncer de próstata | #DomingoEspetacular #shorts&nbsp;&nbsp;R7Câncer de próstata: Edgard Scopacasa aborda medos e avanços no tratamento&nbsp;&nbsp;BandHospital de MT faz 43 cirurgias robóticas urológicas; especialista explica uso contra câncer de próstata&nbsp;&nbsp;G1Avanços no tratamento de câncer de próstata, bexiga e rim são discutidos em Salv",
+      "summary": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata&nbsp;&nbsp;Portal Drauzio Varella#OHospitalResponde - Câncer de próstata | #DomingoEspetacular #shorts&nbsp;&nbsp;R7Hospital de MT faz 43 cirurgias robóticas urológicas; especialista explica uso contra câncer de próstata&nbsp;&nbsp;G1Avanços no tratamento de câncer de próstata, bexiga e rim são discutidos em Salvador&nbsp;&nbsp;Jornal CorreioDr. Alexandre Ziomkowski fala sobre prevenção, diagnóstico ",
       "sources": [
         {
           "name": "Portal Drauzio Varella",

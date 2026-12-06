@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre síndrome do olho seco (dry eye syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre síndrome do olho seco (dry eye syndrome). 5 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre síndrome do olho seco (dry eye syndrome). 6 notícias, 7 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre síndrome do olho seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre síndrome do olho seco (dry eye syndrome)?">
-<strong>síndrome do olho seco (dry eye syndrome)</strong> tem atualmente <strong>5 notícias</strong> e 7 medicamentos relacionados.
+<strong>síndrome do olho seco (dry eye syndrome)</strong> tem atualmente <strong>6 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «síndrome do ol
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sancionada - Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
+
+2026-12-05
+
+Fonte: [Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
+
+---
 
 ### [MS passa a ter campanha "Julho Turquesa" sobre a Síndrome do Olho Seco - Enfoque MS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEdPOEpXOWRYa1UzRmVjZlBMeFlHS21rRzJxZ1Y4M3YtTXV5RUpoSEF4ZmZDU1BKZERZVXg5QjhUZjkyMGRGWmdVWHhyYmJ2QTJuZzBvc2YzakM5TkxHYXFDQ2ljRWh5TVVxMWI2WmVmczdLU2FYRm5IRXhkN2cwdWYtZUFHaU1CMVpMcFI0cEtjZXVDNURoNERmejRuVFE?oc=5)
 

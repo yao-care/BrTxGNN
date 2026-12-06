@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
-<strong>RAMIPRIL</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
+<strong>RAMIPRIL</strong> tem atualmente <strong>3 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">pressão alta</span>
+
+<span class="news-basis">Relação: “pressão alta” → indicação original</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
+
+---
 
 ### [Ronco ao envelhecer é inevitável? As causas do problema - e como evitar](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUU2NnVrcnNDOURtNkVvMmNxQXl0c010RGhncHc4MlBxUTZGZ3c2VEw2ZmkyYnZaZnUxMGpSQTg5QmNHdlpMbGthMGlucWs3dnNOdEY1WDNkaUVBZllhYVFidkxRbEtHS2JzMS1TUnFvRDNvb3M4VWNITks0NV9yNnQtQ3FhWmkzRlVBMjlwQkx1dUEtZlZZYTQ3bXllZHlLNDdLZ2VvOHJkbkpnc2dnd3NuZTlwYUZGRkpPd9IBywFBVV95cUxONUhoMHJLd3JKZmtfTDV4MGZNSmhqU0x3WWlMZVM3VVNlSjc3b0VhRVJEcE5fcm9SU3hWeGNGMUw2SThiM0xkUTdRdDN2Skp4cmNDX0hqc1FzazNtS2JCTjRMX214OEsxdk9KX2JjMTFfNHdOb2tsanZVR1E1WGc1S1B2MXBMZnpyU1ZaV1oxSmstaWFVcURHbWprTU1TcU9hWkQ3RGpLSjdPTGRrUU9yUWdDZ1hRZFF1TjR6RDBoTlk2cU5GREdoYWl2VQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Cysteine. 7 indicações previstas."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre Cysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cysteine?">
-<strong>Cysteine</strong> tem atualmente <strong>5 notícias</strong> e 7 indicações previstas.
+<strong>Cysteine</strong> tem atualmente <strong>6 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Cysteine com as notí
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sancionada - Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">síndrome do olho seco</span>
+
+<span class="news-basis">Relação: “síndrome do olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L4)</span>
+
+Fonte: [Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
+
+---
 
 ### [MS passa a ter campanha "Julho Turquesa" sobre a Síndrome do Olho Seco - Enfoque MS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEdPOEpXOWRYa1UzRmVjZlBMeFlHS21rRzJxZ1Y4M3YtTXV5RUpoSEF4ZmZDU1BKZERZVXg5QjhUZjkyMGRGWmdVWHhyYmJ2QTJuZzBvc2YzakM5TkxHYXFDQ2ljRWh5TVVxMWI2WmVmczdLU2FYRm5IRXhkN2cwdWYtZUFHaU1CMVpMcFI0cEtjZXVDNURoNERmejRuVFE?oc=5)
 

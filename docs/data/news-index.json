@@ -1,62 +1,251 @@
 {
-  "generated": "2026-12-06T00:27:39.668483+00:00",
-  "count": 278,
+  "generated": "2026-12-06T08:00:11.896090+00:00",
+  "count": 290,
   "news": [
     {
-      "id": "1c901d9ebe06",
-      "title": "Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde",
-      "published": "2026-12-05T20:38:19+00:00",
+      "id": "b7c61ae06e8e",
+      "title": "Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara",
+      "published": "2026-12-06T04:30:43+00:00",
       "sources": [
         {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5"
+          "name": "Diário da Guanabara",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia",
-          "keyword": "queda de cabelo",
+          "name": "bipolar disorder",
+          "keyword": "transtorno bipolar",
           "related_drugs": [
             {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
             },
             {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffb18a45955f",
+      "title": "Caxias é recebe em Brasília/DF selos prata e bronze por avanços na prevenção da transmissão vertical do HIV e da Sífilis - Prefeitura Municipal de Caxias",
+      "published": "2026-12-05T23:44:29+00:00",
+      "sources": [
+        {
+          "name": "Prefeitura Municipal de Caxias",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76e71f6b9c8f",
+      "title": "Uberlândia recebe certificação pela eliminação da transmissão vertical do HIV - Não Perde Não",
+      "published": "2026-12-05T21:21:28+00:00",
+      "sources": [
+        {
+          "name": "Não Perde Não",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXBOMFNETmh1djhCa1QyeXdrVjJMVFhtLUVGVkhyUi05M2dSYmZoZldRcTdHeFZEQm1sNEtjUWxmb0toQUVWWFN3S3BtMmFvZGVNQ1dXa1ljckhkZ2M0VUxaMTF5MTBwZFBDVEZyRVh5UEJfRk5UZlJNNDlxeVBINlp3UWZ4dzlOVjJsVFl6VkI2dVRyM0hrRXVhSS1oM1NPczZLeWo5TFQyZVFQaVd4aHB6RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f164843cd8b4",
+      "title": "Presidente Prudente e Bauru são certificadas por eliminação da transmissão vertical do HIV; entenda",
+      "published": "2026-12-05T21:01:47+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcUxEVUM0ZFpzOWR0SHJzVXNoNVI1MmNydDdOd0tmdnRIbHUxYjBhaHJaVWktMWw5aTFKbTFBek5zSDZSV0htbGV3dDVzLXZkZ190OVhwYXFZeG0zaUlkcjJ4S3prYnZfUTk4QUo1alhXRkdoUnIybHhLaU5XYnVlTlR3d1JIekhLTURrVDZPYi04RFlucllNTERkaS1faThnU1dIZXdnaUxCSFJpaDNrb3E2eUpzVHowbGR4OXRKR2lRVy1XNkxIdlY4UHlVSDg2b3VkX1Rtc0NYOVUwWGV6dHBVQlhleDd6VmpqWlh4SU0xUXhGbW9xcnJxSmN4NXltdWlqc3U3QdIBlgJBVV95cUxOWTBNa0NGVnpYNnpFNmhzbEdwRDZMdFVDQ1RqZzRBN1Y0RndSOWx2Skszak4zVXJKUDFPQ0hqQTFGSUhzQVdxVURLSjA1Yy02R2VVcnE5TktYUnpxQ1dkOUJfYmNtaUtOTnRmRzRsMmREdzlpdmM4Yk4wQTRuNjVrUDg4MDdGeURYRzRtT1VadWg3WEM1RlN6eDV1T3pkblozSlFOM0prMlBPel9wbnJfUDUxTUg5cHlFdEpmOTRoRWVVS1oxZWRXQVEyZTlHNUR1TkN4Xy1xNkxlZmY1ZVlsbnV3RHVZQlFSM3dyN1BhVlU1SU9yWW5HS3JwMGh0RnF0MllaZUlXNllUR0trbjZtWmRQZ01ZQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50ee681df6f2",
+      "title": "OMS confirma que fumar maconha provavelmente causa câncer em humanos",
+      "published": "2026-12-05T20:50:00+00:00",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlFRmZ3QkR3akpCWVNwaG0yQXJRN25HWDQyTjFMNmtsNExhMWZfOWp4Q1p3VFpaS01zd0k2OFJQSHlMWnlpMjFQaWZJTGdmM0FPMVFTa1BjeVFqZXUtYW1rQlZ3NFBkYXprREdjaU8wRTExdXdkcEcwWnNoM2N2ZVNDaW9mYjdZX1dTVjQyb3RvMHdTNGhlT1paLXdhNlRiMlRrWUNZdGdMbWNs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
             },
             {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
             },
             {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
             },
             {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
             },
             {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abf0ba395cc5",
+      "title": "Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sancionada - Enfoque MS",
+      "published": "2026-12-05T19:29:14+00:00",
+      "sources": [
+        {
+          "name": "Enfoque MS",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "síndrome do olho seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98d6a3a0af1f",
+      "title": "Lafaiete recebe selos por ações contra transmissão vertical do HIV e sífilis - Correio da Cidade",
+      "published": "2026-12-05T19:14:00+00:00",
+      "sources": [
+        {
+          "name": "Correio da Cidade",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzJNMFVxekZnOTlJRGYteU8wbEY4MkU4VXlYSDlZUlYza0wtR3ZjSmlib1hrc2t0WDdpcTJRYTlwVHotb1dMNzBMU1lsd1czeXdFR2FOUU5lcDl6Sk0zYmlYeGJxc1Q3RlNMUTZ0MmNhaVRKNTl6Q0RCM3pzQ0dIdzFKUDcyd0xIQkxfSUNVeE0tb3cxTjdPUW9BUUNnSlRwNjEzRjNkd3JRcjFNMUJNZnpfWWJsREt6VVNnUFdSNjVDbGE3dTNJOHJSQWI?oc=5"
+        },
+        {
+          "name": "Correio da Cidade",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHNTOFd2dUowN0FZVmdDSnNVVDFoVDB4WXhSWVJBQzRVRUdRZEZaWjFhOFljN1M3QXFLMW5idXVWbEtPOTBiV0pWTkYzT2t0WVl4d1A1WDBpcXU3R1ZGQmNCNGl5VXVzNVplTC1yX1JXT1ZwbVVmRGFIaWZiV0FLYlpjUGZtUElxUEdKNFQ0NXlYTEhoSjUwekJocTFFZ2FoUUotc3BpOFljQjAyQkJpaHNqS3lNVWF6dXlmTS1IV3hTV2Z6Rm1LdTN4bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -119,6 +308,81 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc2355c0a65b",
+      "title": "Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias - Prefeitura de Santarém",
+      "published": "2026-12-05T17:44:00+00:00",
+      "sources": [
+        {
+          "name": "Prefeitura de Santarém",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbVkyeG4tb3M5M3lWUXFueVFKRk5SeW52WlhVUmtCSXJvSGdPQUV5a3I5TG81ajJvN0xrYjNaOU5NQ21fSWhXNk41Z3ZwR3o4dzVzakE0cGhsaHBmUFQwWmFCRkNXbi16bEtsc2wtTGVpNXJYX3BnZWFNbFlCMENJYlU4MHM4VmVabUxhUmVacmJrZGpzZGhnTDd3di0wQU1udXVVbEZfMUtRb1JJTG1iWlpoMVhQUmpKMnFJcll0R2FXTUpjQm1rYzNDZnlPb2NhN2JqSGliTVNjOGJJZVFRRGNYSEc3dUZLaEV6RnY1V1VoR1NGdkZYZE42cFR4UnZIRWVEMmdnVEpkSHNEX2l4Ylk5MnJqeU9ZNDAtOFBtWjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c8cbdc69636",
+      "title": "Juazeiro conquista pela primeira vez dois selos prata por avanços na prevenção da transmissão vertical do HIV e da hepatite B - Preto no Branco | Com Sibelle Fonseca",
+      "published": "2026-12-05T15:00:52+00:00",
+      "sources": [
+        {
+          "name": "Preto no Branco | Com Sibelle Fonseca",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1RZDZKWlpwTWhmR1NobUNjZ2FlUTItNVRhVDBzWEhrRXA2clZmVEpYeFZLa1pqSXk5QTFublNCSDlWaVByMDhvbnRmTFlmUjZwZFZldnhWeVlmb3ZIM25VeXhrNkRIdnpkaXVoWDJzUDZKUGpfTmpJRDk5UGU5N3ZpTkFXbC14V29OTEJ1ZWdDZ2dDcHBnVWFUV3k1SS11VEh3eGJNV0E0QWU1bFp2MVJxSnVVNVhaT0htcjAyY05zdGpaWXhYemw1XzVaMlpuT0c1ekdnZGZsSHRTcHhPUmJVTDE1MU1Fb0VlWjVtUl94Q29KZHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8253c0be2aa6",
+      "title": "#OHospitalResponde - Toxoplasmose | #DomingoEspetacular #shorts",
+      "published": "2026-12-05T15:00:01+00:00",
+      "sources": [
+        {
+          "name": "R7",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckZDVUlUOGN1MEpwQ25xcTJ0aHlXRkE4U1hIeDZqeU0xQnVqRll2OUZDTFdfbmRNa1B4SGx0dE5qSUh5bFdwaGlDOXJ1bThiT29XOVdPZEMyWFlXWFA4SEotd2RKMm9ycHdubFlSQ2p5S1RYMGE2aTN4ekttY1FBVk9MeGw2bVd5RDdER29haHF1dGZya3VDaU5SR2JKd3NvYVFkMHdUbFROTTRG?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
+            {
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
             }
           ]
         }
@@ -205,91 +469,6 @@
       ]
     },
     {
-      "id": "d8d4abc870ca",
-      "title": "Gabriela Cavalari, médica que trata queda de cabelo: \"O maior veneno pro seu cabelo não é a tintura, não é a chapinha, nem o secador\" - Portal 6",
-      "published": "2026-12-05T13:00:16+00:00",
-      "sources": [
-        {
-          "name": "Portal 6",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "queda de cabelo",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cf520216c746",
-      "title": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST",
-      "published": "2026-12-05T10:23:16+00:00",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "doença falciforme",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "433501e16f74",
       "title": "Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil",
       "published": "2026-12-05T09:00:34+00:00",
@@ -315,66 +494,6 @@
       ]
     },
     {
-      "id": "a59df7f08879",
-      "title": "Efeito ‘Ozempic Hair’: 1 em cada 12 brasileiras relata queda de cabelo com uso das canetas para obesidade",
-      "published": "2026-12-05T09:00:01+00:00",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "queda de cabelo",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cdc952a98e1e",
       "title": "Gripe ou Covid? Saiba identificar sintomas e quando fazer o teste",
       "published": "2026-12-05T05:00:01+00:00",
@@ -394,92 +513,51 @@
       ]
     },
     {
-      "id": "d580c18ea49e",
-      "title": "STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS",
-      "published": "2026-12-04T22:52:00+00:00",
+      "id": "7d0c5364714b",
+      "title": "Creatina pode desencadear mania em pessoas com transtorno bipolar? Psiquiatra explica riscos e orienta sobre suplementação - Jornal Opção",
+      "published": "2026-12-04T22:55:00+00:00",
       "sources": [
         {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5"
+          "name": "Jornal Opção",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
+          "name": "bipolar disorder",
+          "keyword": "transtorno bipolar",
           "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
             {
               "slug": "clozapine",
               "name": "Clozapine",
               "url": "/drugs/clozapine/"
             },
             {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
             }
           ]
         }
       ]
     },
     {
-      "id": "2b414461eeec",
-      "title": "Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite",
-      "published": "2026-12-04T20:27:16+00:00",
+      "id": "645afea3ac79",
+      "title": "Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo",
+      "published": "2026-12-04T20:07:00+00:00",
       "sources": [
         {
-          "name": "News.med.br",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5"
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoartrite",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "AZATHIOPRINE",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            }
-          ]
+          "name": "hypertension",
+          "keyword": "pressão alta",
+          "related_drugs": []
         }
       ]
     },
@@ -596,6 +674,116 @@
       ]
     },
     {
+      "id": "fdeadb7e8d9b",
+      "title": "Santa Casa oferece exames gratuitos para detectar câncer de pele - O Dia",
+      "published": "2026-12-04T18:26:45+00:00",
+      "sources": [
+        {
+          "name": "O Dia",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "227d9b810341",
+      "title": "Pesquisa identifica possível papel da creatina nos mecanismos associados à mania no transtorno bipolar - BH 24 Horas",
+      "published": "2026-12-04T18:00:06+00:00",
+      "sources": [
+        {
+          "name": "BH 24 Horas",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM09VT0lDS1Y1RW13WDVOeWpNZV9SaHVTb0NPaFJwc2VNQVAyZk1mcGY4b3VidlVtdDRQeWgwNHBVcXotNHpRWFlHckRoSFJqX3N1aGFaa0c0d1RhOXFDdTU3N0cxUlkyNVN0NF9rb1p0UUV4aDlaT0NKYzdneUxtQmpjZkkwcDh3T214VXBNZXVkU2o1YV9UVVpXbjBDS1lOZWNCYzNTVWRaRlppWGFVdWFLb3VVMzhSalJWMWlRMzd1SVp1aHNZem9YX3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "transtorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "a61599d6e489",
       "title": "Mulher morre de câncer aos 56 anos após confundir sintomas com gripe",
       "published": "2026-12-04T16:26:00+00:00",
@@ -678,6 +866,1484 @@
           "name": "influenza",
           "keyword": "gripe",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b430cfd1d272",
+      "title": "Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil",
+      "published": "2026-12-04T16:18:34+00:00",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4268fcca1ae0",
+      "title": "Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas",
+      "published": "2026-12-04T15:43:31+00:00",
+      "sources": [
+        {
+          "name": "Agência Minas",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "280410efce53",
+      "title": "Tabagismo aumenta risco de câncer de bexiga - Imagem da Ilha",
+      "published": "2026-12-04T11:01:51+00:00",
+      "sources": [
+        {
+          "name": "Imagem da Ilha",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e0aef3da654",
+      "title": "Ansiedade é o tema mais buscado do ano em aplicativo da Bíblia",
+      "published": "2026-12-04T01:07:00+00:00",
+      "sources": [
+        {
+          "name": "Pleno.News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6eee119141c3",
+      "title": "Quase metade dos casos evitáveis de câncer no mundo está ligada a dois hábitos; saiba quais - Seleções Reader's Digest",
+      "published": "2026-12-03T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "Seleções Reader's Digest",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVZ1YkUxb0xoek9EN0ExTXJQQUs2NlBoMHdfMDNMdlRQbTdDMDFQUnFURjJVS2h2a0xrWHluNlg1aUVGc1J4ZmxMOV9fTkJraXkyUkhZWXpzRU0zTkpsQjBKZVRTR3JNdHFXbUhGZnZnTzYyY1g5Z29zQkUwc2JXbXg4a190TWF5S2kzUTRUZ202NkxFdE5aSnVHZTlENm9KRjJLRUVIQ0Y3amlyTXU1T192RkZTSGc5WVlaR3VmdTk1QdIBxwFBVV95cUxPOUZaaFVJc2FGSV9nVk9qZlJQbFVzRFZ4YUZMTGFiT01UQVpESk94OHFsQlJ3TUIwR3ExcTVWTFRjMHJxWUhYeGlUc05BTVZKNDNkUEhTbkJ4d0hIVkFtRU1mYWZzb2RVdXE1M3J3UmxEck9KdXN5LWpoYmhvZ3pKanJvdWlUb0g0QnVRQXMtR2Y4SF9oc0VEZjVBdDZwWDBmUGtwUFRSbHNBOG9NcDF6Nmc1TGY5M3IyRzRxQ3hHX0twSHFCaWM4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee9fa25baaad",
+      "title": "Sesau promove encontro sobre Controle do Tabagismo em Alagoas - Correio dos Municípios",
+      "published": "2026-12-03T14:52:02+00:00",
+      "sources": [
+        {
+          "name": "Correio dos Municípios",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41a01b36b6b7",
+      "title": "Estudo compara opções na síndrome geniturinária da menopausa - Afya | Home",
+      "published": "2026-12-03T12:49:46+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postmenopausal atrophic vaginitis",
+          "keyword": "síndrome geniturinária da menopausa",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "CALCIPOTRIOL",
+              "url": "/drugs/calcipotriol/"
+            },
+            {
+              "slug": "clindamycin",
+              "name": "Clindamycin",
+              "url": "/drugs/clindamycin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "fenticonazole",
+              "name": "Fenticonazole",
+              "url": "/drugs/fenticonazole/"
+            },
+            {
+              "slug": "ivermectin",
+              "name": "Ivermectin",
+              "url": "/drugs/ivermectin/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "nystatin",
+              "name": "Nystatin",
+              "url": "/drugs/nystatin/"
+            },
+            {
+              "slug": "secnidazole",
+              "name": "Secnidazole",
+              "url": "/drugs/secnidazole/"
+            },
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            },
+            {
+              "slug": "tioconazole",
+              "name": "Tioconazole",
+              "url": "/drugs/tioconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d50d676584f0",
+      "title": "Pesquisa revela que 17% evitam encontros sociais devido à ansiedade",
+      "published": "2026-12-03T10:58:01+00:00",
+      "sources": [
+        {
+          "name": "boca.com.br",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2a16387936",
+      "title": "Ansiedade social nas festas de fim de ano: veja como enfrentar esse desafio",
+      "published": "2026-12-03T10:02:00+00:00",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDh6Y3hQb1VMS1QxZHdsTWxDbzBRR1owdEE2ejZGWXFjM0lTWjRYclpEN09WZS00Y1oyZGYwcHAtYlZyNHNoYkpfRjFSQ1hQZXdkanFFLTd5ZGhLZGswaVZiQk1PVmNWMmJNdGdnZnRzSTN5U2JNYnpPNXdSanYyZnFxNXdIdjdiSThGWkJNdkd3UGdMc3pFLWJERVd4VHlINFdEek9VbnBKRXJGSHlNT3d1bWFkdXhZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a4e75a62e09",
+      "title": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer",
+      "published": "2026-12-03T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab6eb3378fde",
+      "title": "Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.",
+      "published": "2026-12-03T02:35:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "câncer de pulmão",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f1f53feca7d",
+      "title": "Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far",
+      "published": "2026-12-02T19:33:41+00:00",
+      "sources": [
+        {
+          "name": "CRF-CE",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "artrite reumatoide",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cabotegravir",
+              "name": "Cabotegravir",
+              "url": "/drugs/cabotegravir/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "palbociclibe",
+              "name": "PALBOCICLIBE",
+              "url": "/drugs/palbociclibe/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a7fd323306e",
+      "title": "Perimenopausa pode aumentar sintomas de ansiedade em até 59%, aponta estudo - Aqui Notícias",
+      "published": "2026-12-02T18:51:21+00:00",
+      "sources": [
+        {
+          "name": "Aqui Notícias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGxoVEJqTlE4blpHbEQ5MlBnRlRqeVdBdVdZN3I4RVk1LW9jNklDNm5yd1c1azQ1eUdEdkt3c0JNc3cxWEFnb3NEM2NJSEZGclk0VWhGUERkc0NwYVIwNnF0eUtBRlRnZU4zY3Ffbml4WlVtWm11TmV1SHpMblZnUlVLZGNMb2kzS01CbS1nbG5La21zWk5qMzZGck1NQ1FURmZTbng3Wm51Q0tmRVpyQTc5ME9Bbmt2akRSalgxclpyS1NjdFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbee7ca54c8c",
+      "title": "Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella",
+      "published": "2026-12-02T18:23:53+00:00",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f21fed3716d9",
+      "title": "Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são - O GLOBO",
+      "published": "2026-12-02T13:54:46+00:00",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEhzUmtrWUgzS0tKMkR1OFUyU0V4am5xT0xNdUVpMWk4bDJELURjQ0hwUHNoR1FaV1BYSC1GVmpzalRZT01PQTh6R2JVVE1LenI2X3pndEdIMUcwTXlSaTRqSENrbkVFYm1uZWg3VHZEWkVWVTRZTjZCN0d3azc4YUVPN0tfczAwZ2pONDhyalJQN2tNb3dva2xhaVZSMlpZSzZXV3BVS1hsSGxRdzdvQmhzYUctUXphU0RjU3BvS1NQTERQU2VfOGtIUzYzbUhMYi1SeFlsQi1CZmY3bGlUdDZKbllHZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98fb93ed942c",
+      "title": "MS institui campanha Julho Turquesa para conscientizar sobre olho seco e doenças oculares",
+      "published": "2026-12-02T13:11:00+00:00",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0k3N1Z4OUlVaVdDdEo1Wmw5ZkJOUkFHdUJ4bDNhZV80MWVuckVDMUM4NS1hRmlUOXEtQXliamlBV2ZGQjFvTnNaZnF5QkZhZGhkV0ZtU3I1eTRLVUk1Y0NKUFVFYVVtRzZqNzVFcmFydG5qM2E4YjhqZVBKMFZ6Qk82VFFhcEhtZWZCTTB2eUN2YjhmSGtQTFJQMU1sZmJPbDFtalpzV1VwUUhjdXhBRVBmM0hITkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "olho seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "709f796108b8",
+      "title": "Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sanciona... - Assembleia Legislativa de Mato Grosso do Sul",
+      "published": "2026-12-02T12:27:00+00:00",
+      "sources": [
+        {
+          "name": "Assembleia Legislativa de Mato Grosso do Sul",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORjl3ZHU1Nl9GVVk2eXdKS09WSVlMM3pkRnFPMWVfNUdDY1A5NlFRd1B2SXh2Qk5UNXFnSmhZNHdKTVh0SjhGcGpYY255eFNQNFdjOWwxYnhvZ0dpY1A3LUt4ZEJKRlIyYmJadmkyU2xnaVVEQkJ4ZmVmTUYtMk1ZemZVZ194bFpMTkNMQ01kdFlhbkxRZXoxUnJINFNCUW1Xcl94RDl1RmhCZkVHeW1J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "síndrome do olho seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0722826f6f4",
+      "title": "A ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.",
+      "published": "2026-12-02T11:36:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afed3966b194",
+      "title": "Combate ao câncer no Brasil tem gargalo: 'Não adianta diagnosticar se você não tiver como tratar'",
+      "published": "2026-12-02T08:28:41+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DeUpsUC1vc2RRVW9ZLUktTlpWUEZBd1hNemp1YTFPNzM3R2t2SmszalNFeTV4UkNWSzVGWFlpNEpId2hCVUF2SUlBc2FzdkhTUHlCSndnVjYxdWx2cnJOdlp5QdIBaEFVX3lxTE4tcENic2d3eHh1TVlhQ0lKRmhGSkRGaVRMdHV4Wm9qRkxWMHk1UVNXVldRTmN5dEd1bGZwdURXVUp2VEpSbHZNMzZBV0prcTVEQ05NN3J3d1VDVVVzYUplYkNhX1dVU253?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e58ad9fba3ba",
+      "title": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata - Portal Drauzio Varella",
+      "published": "2026-12-01T20:01:24+00:00",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGNteXBnOTJmT2JVYnJVWnVuWlVoc2hjWU1taVJJU2w0dENacXp1SG50aUxvN0YzLWFxeHJtakdUTDB4YzZPTUFwSmxtdS1nQ3doeG5rblZxXzQtSHZ3SXluY0p4LXRSZDNiODgwa1hfR2d0ZkYwcGZLT1JQQ0Z3eGRTOFdGVkZVclRjcnl1Z3AwcW0zNnJqTFV4ZGpRYVRUQlpMVmxoLWFiX0QwQXBOWTFEM09nQ3dNT2N5RnNkOXNRMzlsTUFTdlNHeWNzZWtqWXcwcE0wRTM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6232e07c004b",
+      "title": "Uso prolongado de telas pode causar olho seco e afetar a concentração - Estado de Minas",
+      "published": "2026-12-01T16:55:00+00:00",
+      "sources": [
+        {
+          "name": "Estado de Minas",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWVPN2JCVHRoREdjUFZEYjl6RXAyWnhzbkUxVVV0dXNkNzRQQXFnTlVmdThXMjNVSDRqUDhGWmVoLWxIVEpDOF9NYnpDZFhxODlCUWVYYjFWYWxTNlpaaENBSnYyRm5xUmQtRW9NeDdnOTJuQ3lBMkN2Z2V4WUloS3k4bjFWc0l3Qk40U3FXN1pBV205eHpBajloczl2YnROZENXcGZTY3VVMUxjTmRhaHY5ZkJDV3pLVlZaZ2c5QdIBxAFBVV95cUxPQmxqMWlUaXZlcG82eGRUOVJPUnFQdi1JSEcyVlZFZjRMQ240ZEhwQlRzeE5rQW82VW16dERIU0FDYWJQa2EzLUJreEZyS2lSSUdZc1EwWXRLSFJHLVJxTjdoTlVzb0R6YWRFcXJLZ1AtU1hEcl91M21aZ01odldpZXJlaHhVaFlsV3NSTFFlLW5xbUFaMkpsRnB0bVQ1dE1vN2dyVGZVeXhmVUdIRjF0cjl6S2dad1Nad2hoOVJucVlaeFVW?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "olho seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deab3f962b2a",
+      "title": "Cientistas chineses criam pente elétrico que supera minoxidil em testes contra a calvície",
+      "published": "2026-11-30T21:07:45+00:00",
+      "sources": [
+        {
+          "name": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e5106712152",
+      "title": "Estudo aponta chances 59% maiores de sintomas de ansiedade durante a transição para a menopausa - Gazeta da Semana",
+      "published": "2026-11-30T20:26:54+00:00",
+      "sources": [
+        {
+          "name": "Gazeta da Semana",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c901d9ebe06",
+      "title": "Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde",
+      "published": "2026-12-05T20:38:19+00:00",
+      "sources": [
+        {
+          "name": "Tua Saúde",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8d4abc870ca",
+      "title": "Gabriela Cavalari, médica que trata queda de cabelo: \"O maior veneno pro seu cabelo não é a tintura, não é a chapinha, nem o secador\" - Portal 6",
+      "published": "2026-12-05T13:00:16+00:00",
+      "sources": [
+        {
+          "name": "Portal 6",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwdllkdlhVWU56eDdwNEdsVVNfY1F2Z1ZETllKYUUtMnpmNUFUVVdDT1o5cmVmT21BWDJ3eDBRc1J6bzJpZFNaem5xMXRXRGJtRXlTLVJYNU9mM0Q2UmxkeUoyMGYzWkRrV25CXzg1TklwbnpIU3Z6UDRCc3IxZDVtakl5dy1GYm01dmlrM2o4S1VWVzkwdnVrb0NOeWJwQUxMdXhWa0FndndmcHdHWVZweGJkd2Fic3lfQ3FDTm5xQjZPSTBlYWRicmVZRVhGRXVFM1UwdFR6akZMaTQxc2xEQnF4NHVhNzV0NnRQQVly?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf520216c746",
+      "title": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST",
+      "published": "2026-12-05T10:23:16+00:00",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "doença falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a59df7f08879",
+      "title": "Efeito ‘Ozempic Hair’: 1 em cada 12 brasileiras relata queda de cabelo com uso das canetas para obesidade",
+      "published": "2026-12-05T09:00:01+00:00",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d580c18ea49e",
+      "title": "STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS",
+      "published": "2026-12-04T22:52:00+00:00",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b414461eeec",
+      "title": "Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite",
+      "published": "2026-12-04T20:27:16+00:00",
+      "sources": [
+        {
+          "name": "News.med.br",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoartrite",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
         }
       ]
     },
@@ -1053,86 +2719,6 @@
       ]
     },
     {
-      "id": "4a4e75a62e09",
-      "title": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer",
-      "published": "2026-12-03T08:30:00+00:00",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "451c254460d0",
       "title": "SC registra 50 casos de doença meningocócica até outubro - ND Mais",
       "published": "2026-12-02T19:40:34+00:00",
@@ -1177,31 +2763,6 @@
               "slug": "volanesorsen",
               "name": "Volanesorsen",
               "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbee7ca54c8c",
-      "title": "Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella",
-      "published": "2026-12-02T18:23:53+00:00",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
             }
           ]
         }
@@ -1300,86 +2861,6 @@
       ]
     },
     {
-      "id": "f21fed3716d9",
-      "title": "Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são - O GLOBO",
-      "published": "2026-12-02T13:54:46+00:00",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEhzUmtrWUgzS0tKMkR1OFUyU0V4am5xT0xNdUVpMWk4bDJELURjQ0hwUHNoR1FaV1BYSC1GVmpzalRZT01PQTh6R2JVVE1LenI2X3pndEdIMUcwTXlSaTRqSENrbkVFYm1uZWg3VHZEWkVWVTRZTjZCN0d3azc4YUVPN0tfczAwZ2pONDhyalJQN2tNb3dva2xhaVZSMlpZSzZXV3BVS1hsSGxRdzdvQmhzYUctUXphU0RjU3BvS1NQTERQU2VfOGtIUzYzbUhMYi1SeFlsQi1CZmY3bGlUdDZKbllHZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e0b2bead8005",
       "title": "Santa Catarina registrou 50 casos de doença meningocócica entre janeiro e outubro de 2026",
       "published": "2026-12-02T12:56:18+00:00",
@@ -1455,166 +2936,6 @@
       ]
     },
     {
-      "id": "afed3966b194",
-      "title": "Combate ao câncer no Brasil tem gargalo: 'Não adianta diagnosticar se você não tiver como tratar'",
-      "published": "2026-12-02T08:28:41+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DeUpsUC1vc2RRVW9ZLUktTlpWUEZBd1hNemp1YTFPNzM3R2t2SmszalNFeTV4UkNWSzVGWFlpNEpId2hCVUF2SUlBc2FzdkhTUHlCSndnVjYxdWx2cnJOdlp5QdIBaEFVX3lxTE4tcENic2d3eHh1TVlhQ0lKRmhGSkRGaVRMdHV4Wm9qRkxWMHk1UVNXVldRTmN5dEd1bGZwdURXVUp2VEpSbHZNMzZBV0prcTVEQ05NN3J3d1VDVVVzYUplYkNhX1dVU253?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e58ad9fba3ba",
-      "title": "Ultrassom focalizado amplia as opções de tratamento para parte dos homens com câncer de próstata - Portal Drauzio Varella",
-      "published": "2026-12-01T20:01:24+00:00",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGNteXBnOTJmT2JVYnJVWnVuWlVoc2hjWU1taVJJU2w0dENacXp1SG50aUxvN0YzLWFxeHJtakdUTDB4YzZPTUFwSmxtdS1nQ3doeG5rblZxXzQtSHZ3SXluY0p4LXRSZDNiODgwa1hfR2d0ZkYwcGZLT1JQQ0Z3eGRTOFdGVkZVclRjcnl1Z3AwcW0zNnJqTFV4ZGpRYVRUQlpMVmxoLWFiX0QwQXBOWTFEM09nQ3dNT2N5RnNkOXNRMzlsTUFTdlNHeWNzZWtqWXcwcE0wRTM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6c9760d2eddf",
       "title": "TDAH em 2026: o que a ciência nos convida a repensar? - Diário de Balsas",
       "published": "2026-12-01T12:49:00+00:00",
@@ -1659,98 +2980,6 @@
               "slug": "trihexyphenidyl",
               "name": "Trihexyphenidyl",
               "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "deab3f962b2a",
-      "title": "Cientistas chineses criam pente elétrico que supera minoxidil em testes contra a calvície",
-      "published": "2026-11-30T21:07:45+00:00",
-      "sources": [
-        {
-          "name": "Exame",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        },
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvície",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8253c0be2aa6",
-      "title": "#OHospitalResponde - Toxoplasmose | #DomingoEspetacular #shorts",
-      "published": "2026-12-05T15:00:01+00:00",
-      "sources": [
-        {
-          "name": "R7",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckZDVUlUOGN1MEpwQ25xcTJ0aHlXRkE4U1hIeDZqeU0xQnVqRll2OUZDTFdfbmRNa1B4SGx0dE5qSUh5bFdwaGlDOXJ1bThiT29XOVdPZEMyWFlXWFA4SEotd2RKMm9ycHdubFlSQ2p5S1RYMGE2aTN4ekttY1FBVk9MeGw2bVd5RDdER29haHF1dGZya3VDaU5SR2JKd3NvYVFkMHdUbFROTTRG?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "toxoplasmosis",
-          "keyword": "toxoplasmose",
-          "related_drugs": [
-            {
-              "slug": "tiabendazol",
-              "name": "TIABENDAZOL",
-              "url": "/drugs/tiabendazol/"
             }
           ]
         }
@@ -1887,238 +3116,6 @@
       ]
     },
     {
-      "id": "7d0c5364714b",
-      "title": "Creatina pode desencadear mania em pessoas com transtorno bipolar? Psiquiatra explica riscos e orienta sobre suplementação - Jornal Opção",
-      "published": "2026-12-04T22:55:00+00:00",
-      "sources": [
-        {
-          "name": "Jornal Opção",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "transtorno bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b7c61ae06e8e",
-      "title": "Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara",
-      "published": "2026-12-04T20:40:30+00:00",
-      "sources": [
-        {
-          "name": "Diário da Guanabara",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "transtorno bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "227d9b810341",
-      "title": "Pesquisa identifica possível papel da creatina nos mecanismos associados à mania no transtorno bipolar - BH 24 Horas",
-      "published": "2026-12-04T18:00:06+00:00",
-      "sources": [
-        {
-          "name": "BH 24 Horas",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM09VT0lDS1Y1RW13WDVOeWpNZV9SaHVTb0NPaFJwc2VNQVAyZk1mcGY4b3VidlVtdDRQeWgwNHBVcXotNHpRWFlHckRoSFJqX3N1aGFaa0c0d1RhOXFDdTU3N0cxUlkyNVN0NF9rb1p0UUV4aDlaT0NKYzdneUxtQmpjZkkwcDh3T214VXBNZXVkU2o1YV9UVVpXbjBDS1lOZWNCYzNTVWRaRlppWGFVdWFLb3VVMzhSalJWMWlRMzd1SVp1aHNZem9YX3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "transtorno bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b430cfd1d272",
-      "title": "Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil",
-      "published": "2026-12-04T16:18:34+00:00",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4268fcca1ae0",
-      "title": "Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas",
-      "published": "2026-12-04T15:43:31+00:00",
-      "sources": [
-        {
-          "name": "Agência Minas",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "280410efce53",
-      "title": "Tabagismo aumenta risco de câncer de bexiga - Imagem da Ilha",
-      "published": "2026-12-04T11:01:51+00:00",
-      "sources": [
-        {
-          "name": "Imagem da Ilha",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e793d4094636",
       "title": "Cientista que descobriu o HIV alerta para desafios na cura da Aids - Correio Braziliense",
       "published": "2026-12-04T08:00:00+00:00",
@@ -2249,206 +3246,6 @@
       ]
     },
     {
-      "id": "0e0aef3da654",
-      "title": "Ansiedade é o tema mais buscado do ano em aplicativo da Bíblia",
-      "published": "2026-12-04T01:07:00+00:00",
-      "sources": [
-        {
-          "name": "Pleno.News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0dlVlp6bG1wMUQ2ZkRaNWNtVUtPWU41N0ZEU3MwWTZyT0RlYmVMT0xvNVpla0xNS3NlNWdaNUU4UU5YbWRGZWhZYnA1U3Z0b1JkSlJxSXY1VW53QTB6bDJ4Vjgxbm16QlRwM2s5VGUxcmtzcnR2UTIydnZYNFo0clAtLW1Rald1MFZ5MFN0eF8xWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6eee119141c3",
-      "title": "Quase metade dos casos evitáveis de câncer no mundo está ligada a dois hábitos; saiba quais - Seleções Reader's Digest",
-      "published": "2026-12-03T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "Seleções Reader's Digest",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVZ1YkUxb0xoek9EN0ExTXJQQUs2NlBoMHdfMDNMdlRQbTdDMDFQUnFURjJVS2h2a0xrWHluNlg1aUVGc1J4ZmxMOV9fTkJraXkyUkhZWXpzRU0zTkpsQjBKZVRTR3JNdHFXbUhGZnZnTzYyY1g5Z29zQkUwc2JXbXg4a190TWF5S2kzUTRUZ202NkxFdE5aSnVHZTlENm9KRjJLRUVIQ0Y3amlyTXU1T192RkZTSGc5WVlaR3VmdTk1QdIBxwFBVV95cUxPOUZaaFVJc2FGSV9nVk9qZlJQbFVzRFZ4YUZMTGFiT01UQVpESk94OHFsQlJ3TUIwR3ExcTVWTFRjMHJxWUhYeGlUc05BTVZKNDNkUEhTbkJ4d0hIVkFtRU1mYWZzb2RVdXE1M3J3UmxEck9KdXN5LWpoYmhvZ3pKanJvdWlUb0g0QnVRQXMtR2Y4SF9oc0VEZjVBdDZwWDBmUGtwUFRSbHNBOG9NcDF6Nmc1TGY5M3IyRzRxQ3hHX0twSHFCaWM4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee9fa25baaad",
-      "title": "Sesau promove encontro sobre Controle do Tabagismo em Alagoas - Correio dos Municípios",
-      "published": "2026-12-03T14:52:02+00:00",
-      "sources": [
-        {
-          "name": "Correio dos Municípios",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41a01b36b6b7",
-      "title": "Estudo compara opções na síndrome geniturinária da menopausa - Afya | Home",
-      "published": "2026-12-03T12:49:46+00:00",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postmenopausal atrophic vaginitis",
-          "keyword": "síndrome geniturinária da menopausa",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "CALCIPOTRIOL",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "clindamycin",
-              "name": "Clindamycin",
-              "url": "/drugs/clindamycin/"
-            },
-            {
-              "slug": "clotrimazole",
-              "name": "Clotrimazole",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "fenticonazole",
-              "name": "Fenticonazole",
-              "url": "/drugs/fenticonazole/"
-            },
-            {
-              "slug": "ivermectin",
-              "name": "Ivermectin",
-              "url": "/drugs/ivermectin/"
-            },
-            {
-              "slug": "metronidazole",
-              "name": "Metronidazole",
-              "url": "/drugs/metronidazole/"
-            },
-            {
-              "slug": "nystatin",
-              "name": "Nystatin",
-              "url": "/drugs/nystatin/"
-            },
-            {
-              "slug": "secnidazole",
-              "name": "Secnidazole",
-              "url": "/drugs/secnidazole/"
-            },
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            },
-            {
-              "slug": "tioconazole",
-              "name": "Tioconazole",
-              "url": "/drugs/tioconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "12aa82884138",
       "title": "Ansiedade social nas festas de fim de ano: veja como enfrentar esse desafio",
       "published": "2026-12-03T12:48:00+00:00",
@@ -2468,230 +3265,6 @@
               "slug": "flunitrazepam",
               "name": "Flunitrazepam",
               "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d50d676584f0",
-      "title": "Pesquisa revela que 17% evitam encontros sociais devido à ansiedade",
-      "published": "2026-12-03T10:58:01+00:00",
-      "sources": [
-        {
-          "name": "boca.com.br",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNlBsOE15TnVZM2trUEhEdXQ2VjFWRWNVbmJDTGpVQ19icU94RmtsU09ac1V2TUJFZllNaGVsWnNoeWtGbVAzM0gzenZjWFFLQ0pmZi1EbTFSdFBsdkFUQW93NF9XOUVXOHNSczZHZGI4TjZqVEZvWnB4WEZlTDVZTGo0YnpnanBDck1BbXJ2RDVTeklN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ab6eb3378fde",
-      "title": "Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.",
-      "published": "2026-12-03T02:35:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "câncer de pulmão",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2f1f53feca7d",
-      "title": "Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far",
-      "published": "2026-12-02T19:33:41+00:00",
-      "sources": [
-        {
-          "name": "CRF-CE",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "artrite reumatoide",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "cabotegravir",
-              "name": "Cabotegravir",
-              "url": "/drugs/cabotegravir/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "palbociclibe",
-              "name": "PALBOCICLIBE",
-              "url": "/drugs/palbociclibe/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
             }
           ]
         }
@@ -2752,161 +3325,6 @@
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "98fb93ed942c",
-      "title": "MS institui campanha Julho Turquesa para conscientizar sobre olho seco e doenças oculares",
-      "published": "2026-12-02T13:11:00+00:00",
-      "sources": [
-        {
-          "name": "Midiamax",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0k3N1Z4OUlVaVdDdEo1Wmw5ZkJOUkFHdUJ4bDNhZV80MWVuckVDMUM4NS1hRmlUOXEtQXliamlBV2ZGQjFvTnNaZnF5QkZhZGhkV0ZtU3I1eTRLVUk1Y0NKUFVFYVVtRzZqNzVFcmFydG5qM2E4YjhqZVBKMFZ6Qk82VFFhcEhtZWZCTTB2eUN2YjhmSGtQTFJQMU1sZmJPbDFtalpzV1VwUUhjdXhBRVBmM0hITkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "olho seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "709f796108b8",
-      "title": "Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sanciona... - Assembleia Legislativa de Mato Grosso do Sul",
-      "published": "2026-12-02T12:27:00+00:00",
-      "sources": [
-        {
-          "name": "Assembleia Legislativa de Mato Grosso do Sul",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORjl3ZHU1Nl9GVVk2eXdKS09WSVlMM3pkRnFPMWVfNUdDY1A5NlFRd1B2SXh2Qk5UNXFnSmhZNHdKTVh0SjhGcGpYY255eFNQNFdjOWwxYnhvZ0dpY1A3LUt4ZEJKRlIyYmJadmkyU2xnaVVEQkJ4ZmVmTUYtMk1ZemZVZ194bFpMTkNMQ01kdFlhbkxRZXoxUnJINFNCUW1Xcl94RDl1RmhCZkVHeW1J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "síndrome do olho seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c0722826f6f4",
-      "title": "A ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.",
-      "published": "2026-12-02T11:36:31+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6232e07c004b",
-      "title": "Uso prolongado de telas pode causar olho seco e afetar a concentração - Estado de Minas",
-      "published": "2026-12-01T16:55:00+00:00",
-      "sources": [
-        {
-          "name": "Estado de Minas",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWVPN2JCVHRoREdjUFZEYjl6RXAyWnhzbkUxVVV0dXNkNzRQQXFnTlVmdThXMjNVSDRqUDhGWmVoLWxIVEpDOF9NYnpDZFhxODlCUWVYYjFWYWxTNlpaaENBSnYyRm5xUmQtRW9NeDdnOTJuQ3lBMkN2Z2V4WUloS3k4bjFWc0l3Qk40U3FXN1pBV205eHpBajloczl2YnROZENXcGZTY3VVMUxjTmRhaHY5ZkJDV3pLVlZaZ2c5QdIBxAFBVV95cUxPQmxqMWlUaXZlcG82eGRUOVJPUnFQdi1JSEcyVlZFZjRMQ240ZEhwQlRzeE5rQW82VW16dERIU0FDYWJQa2EzLUJreEZyS2lSSUdZc1EwWXRLSFJHLVJxTjdoTlVzb0R6YWRFcXJLZ1AtU1hEcl91M21aZ01odldpZXJlaHhVaFlsV3NSTFFlLW5xbUFaMkpsRnB0bVQ1dE1vN2dyVGZVeXhmVUdIRjF0cjl6S2dad1Nad2hoOVJucVlaeFVW?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "olho seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e5106712152",
-      "title": "Estudo aponta chances 59% maiores de sintomas de ansiedade durante a transição para a menopausa - Gazeta da Semana",
-      "published": "2026-11-30T20:26:54+00:00",
-      "sources": [
-        {
-          "name": "Gazeta da Semana",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 5 notícias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre transtorno bipolar (bipolar disorder)
@@ -33,19 +33,19 @@ Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipo
 
 ## Notícias relacionadas (5)
 
+### [Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
+
+2026-12-06
+
+Fonte: [Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
+
+---
+
 ### [Creatina pode desencadear mania em pessoas com transtorno bipolar? Psiquiatra explica riscos e orienta sobre suplementação - Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
 
 2026-12-04
 
 Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWndZZVQwN0s1MzdMMVZZUmtmdzFST3d3RXlqNG1xcndiU0p4d3NyUWZYcVJYMmNBYXFSbC1mZU1JdU11WHdaSGJXdVFmNnNNOVFFc0d0bWZnWlczbUFWWTNITHRMc181WDh3cVJzd1VEMzg5cDF5LXkxcld0UjVuaVJMTE8tM21lbno5TGdzUGE3Y05NcEpualRFc3pvc1hDdXdzSWItWEctU25vY1VrNl80RmVwaGc2MWhZTEpRclV1Z3BrWXFPV0xRTEFrNERid2NYemJwU3dJZE5udDNMWkRoR1Zsblg1N0s4U1p4djQtc2dsSWNmNVR4QnpvTHo3UzlxN2NyMWo?oc=5)
-
----
-
-### [Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
-
-2026-12-04
-
-Fonte: [Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre pressão alta (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pressão alta (hypertension). 2 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre pressão alta (hypertension). 3 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
-<strong>pressão alta (hypertension)</strong> tem atualmente <strong>2 notícias</strong> e 2 medicamentos relacionados.
+<strong>pressão alta (hypertension)</strong> tem atualmente <strong>3 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «pressão alta»
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
+
+2026-12-04
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
+
+---
 
 ### [Ronco ao envelhecer é inevitável? As causas do problema - e como evitar](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUU2NnVrcnNDOURtNkVvMmNxQXl0c010RGhncHc4MlBxUTZGZ3c2VEw2ZmkyYnZaZnUxMGpSQTg5QmNHdlpMbGthMGlucWs3dnNOdEY1WDNkaUVBZllhYVFidkxRbEtHS2JzMS1TUnFvRDNvb3M4VWNITks0NV9yNnQtQ3FhWmkzRlVBMjlwQkx1dUEtZlZZYTQ3bXllZHlLNDdLZ2VvOHJkbkpnc2dnd3NuZTlwYUZGRkpPd9IBywFBVV95cUxONUhoMHJLd3JKZmtfTDV4MGZNSmhqU0x3WWlMZVM3VVNlSjc3b0VhRVJEcE5fcm9SU3hWeGNGMUw2SThiM0xkUTdRdDN2Skp4cmNDX0hqc1FzazNtS2JCTjRMX214OEsxdk9KX2JjMTFfNHdOb2tsanZVR1E1WGc1S1B2MXBMZnpyU1ZaV1oxSmstaWFVcURHbWprTU1TcU9hWkQ3RGpLSjdPTGRrUU9yUWdDZ1hRZFF1TjR6RDBoTlk2cU5GREdoYWl2VQ?oc=5)
 

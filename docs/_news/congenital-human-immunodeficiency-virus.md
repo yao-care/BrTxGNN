@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 2 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 8 notícias, 1 medicamentos relacionados."
 permalink: /news/congenital-human-immunodeficiency-virus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transmissão vertical do HIV (congenital human immunodeficiency virus)?">
-<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
+<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Esta página reúne as notícias de saúde mais recentes sobre «transmissão ve
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (8)
+
+### [Caxias é recebe em Brasília/DF selos prata e bronze por avanços na prevenção da transmissão vertical do HIV e da Sífilis - Prefeitura Municipal de Caxias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5)
+
+2026-12-05
+
+Fonte: [Prefeitura Municipal de Caxias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5)
+
+---
+
+### [Uberlândia recebe certificação pela eliminação da transmissão vertical do HIV - Não Perde Não](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXBOMFNETmh1djhCa1QyeXdrVjJMVFhtLUVGVkhyUi05M2dSYmZoZldRcTdHeFZEQm1sNEtjUWxmb0toQUVWWFN3S3BtMmFvZGVNQ1dXa1ljckhkZ2M0VUxaMTF5MTBwZFBDVEZyRVh5UEJfRk5UZlJNNDlxeVBINlp3UWZ4dzlOVjJsVFl6VkI2dVRyM0hrRXVhSS1oM1NPczZLeWo5TFQyZVFQaVd4aHB6RQ?oc=5)
+
+2026-12-05
+
+Fonte: [Não Perde Não](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXBOMFNETmh1djhCa1QyeXdrVjJMVFhtLUVGVkhyUi05M2dSYmZoZldRcTdHeFZEQm1sNEtjUWxmb0toQUVWWFN3S3BtMmFvZGVNQ1dXa1ljckhkZ2M0VUxaMTF5MTBwZFBDVEZyRVh5UEJfRk5UZlJNNDlxeVBINlp3UWZ4dzlOVjJsVFl6VkI2dVRyM0hrRXVhSS1oM1NPczZLeWo5TFQyZVFQaVd4aHB6RQ?oc=5)
+
+---
+
+### [Presidente Prudente e Bauru são certificadas por eliminação da transmissão vertical do HIV; entenda](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcUxEVUM0ZFpzOWR0SHJzVXNoNVI1MmNydDdOd0tmdnRIbHUxYjBhaHJaVWktMWw5aTFKbTFBek5zSDZSV0htbGV3dDVzLXZkZ190OVhwYXFZeG0zaUlkcjJ4S3prYnZfUTk4QUo1alhXRkdoUnIybHhLaU5XYnVlTlR3d1JIekhLTURrVDZPYi04RFlucllNTERkaS1faThnU1dIZXdnaUxCSFJpaDNrb3E2eUpzVHowbGR4OXRKR2lRVy1XNkxIdlY4UHlVSDg2b3VkX1Rtc0NYOVUwWGV6dHBVQlhleDd6VmpqWlh4SU0xUXhGbW9xcnJxSmN4NXltdWlqc3U3QdIBlgJBVV95cUxOWTBNa0NGVnpYNnpFNmhzbEdwRDZMdFVDQ1RqZzRBN1Y0RndSOWx2Skszak4zVXJKUDFPQ0hqQTFGSUhzQVdxVURLSjA1Yy02R2VVcnE5TktYUnpxQ1dkOUJfYmNtaUtOTnRmRzRsMmREdzlpdmM4Yk4wQTRuNjVrUDg4MDdGeURYRzRtT1VadWg3WEM1RlN6eDV1T3pkblozSlFOM0prMlBPel9wbnJfUDUxTUg5cHlFdEpmOTRoRWVVS1oxZWRXQVEyZTlHNUR1TkN4Xy1xNkxlZmY1ZVlsbnV3RHVZQlFSM3dyN1BhVlU1SU9yWW5HS3JwMGh0RnF0MllaZUlXNllUR0trbjZtWmRQZ01ZQQ?oc=5)
+
+2026-12-05
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcUxEVUM0ZFpzOWR0SHJzVXNoNVI1MmNydDdOd0tmdnRIbHUxYjBhaHJaVWktMWw5aTFKbTFBek5zSDZSV0htbGV3dDVzLXZkZ190OVhwYXFZeG0zaUlkcjJ4S3prYnZfUTk4QUo1alhXRkdoUnIybHhLaU5XYnVlTlR3d1JIekhLTURrVDZPYi04RFlucllNTERkaS1faThnU1dIZXdnaUxCSFJpaDNrb3E2eUpzVHowbGR4OXRKR2lRVy1XNkxIdlY4UHlVSDg2b3VkX1Rtc0NYOVUwWGV6dHBVQlhleDd6VmpqWlh4SU0xUXhGbW9xcnJxSmN4NXltdWlqc3U3QdIBlgJBVV95cUxOWTBNa0NGVnpYNnpFNmhzbEdwRDZMdFVDQ1RqZzRBN1Y0RndSOWx2Skszak4zVXJKUDFPQ0hqQTFGSUhzQVdxVURLSjA1Yy02R2VVcnE5TktYUnpxQ1dkOUJfYmNtaUtOTnRmRzRsMmREdzlpdmM4Yk4wQTRuNjVrUDg4MDdGeURYRzRtT1VadWg3WEM1RlN6eDV1T3pkblozSlFOM0prMlBPel9wbnJfUDUxTUg5cHlFdEpmOTRoRWVVS1oxZWRXQVEyZTlHNUR1TkN4Xy1xNkxlZmY1ZVlsbnV3RHVZQlFSM3dyN1BhVlU1SU9yWW5HS3JwMGh0RnF0MllaZUlXNllUR0trbjZtWmRQZ01ZQQ?oc=5)
+
+---
+
+### [Lafaiete recebe selos por ações contra transmissão vertical do HIV e sífilis - Correio da Cidade](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzJNMFVxekZnOTlJRGYteU8wbEY4MkU4VXlYSDlZUlYza0wtR3ZjSmlib1hrc2t0WDdpcTJRYTlwVHotb1dMNzBMU1lsd1czeXdFR2FOUU5lcDl6Sk0zYmlYeGJxc1Q3RlNMUTZ0MmNhaVRKNTl6Q0RCM3pzQ0dIdzFKUDcyd0xIQkxfSUNVeE0tb3cxTjdPUW9BUUNnSlRwNjEzRjNkd3JRcjFNMUJNZnpfWWJsREt6VVNnUFdSNjVDbGE3dTNJOHJSQWI?oc=5)
+
+2026-12-05
+
+Fonte: [Correio da Cidade](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzJNMFVxekZnOTlJRGYteU8wbEY4MkU4VXlYSDlZUlYza0wtR3ZjSmlib1hrc2t0WDdpcTJRYTlwVHotb1dMNzBMU1lsd1czeXdFR2FOUU5lcDl6Sk0zYmlYeGJxc1Q3RlNMUTZ0MmNhaVRKNTl6Q0RCM3pzQ0dIdzFKUDcyd0xIQkxfSUNVeE0tb3cxTjdPUW9BUUNnSlRwNjEzRjNkd3JRcjFNMUJNZnpfWWJsREt6VVNnUFdSNjVDbGE3dTNJOHJSQWI?oc=5) · [Correio da Cidade](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHNTOFd2dUowN0FZVmdDSnNVVDFoVDB4WXhSWVJBQzRVRUdRZEZaWjFhOFljN1M3QXFLMW5idXVWbEtPOTBiV0pWTkYzT2t0WVl4d1A1WDBpcXU3R1ZGQmNCNGl5VXVzNVplTC1yX1JXT1ZwbVVmRGFIaWZiV0FLYlpjUGZtUElxUEdKNFQ0NXlYTEhoSjUwekJocTFFZ2FoUUotc3BpOFljQjAyQkJpaHNqS3lNVWF6dXlmTS1IV3hTV2Z6Rm1LdTN4bw?oc=5)
+
+---
+
+### [Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias - Prefeitura de Santarém](https://news.google.com/rss/articles/CBMioAJBVV95cUxNbVkyeG4tb3M5M3lWUXFueVFKRk5SeW52WlhVUmtCSXJvSGdPQUV5a3I5TG81ajJvN0xrYjNaOU5NQ21fSWhXNk41Z3ZwR3o4dzVzakE0cGhsaHBmUFQwWmFCRkNXbi16bEtsc2wtTGVpNXJYX3BnZWFNbFlCMENJYlU4MHM4VmVabUxhUmVacmJrZGpzZGhnTDd3di0wQU1udXVVbEZfMUtRb1JJTG1iWlpoMVhQUmpKMnFJcll0R2FXTUpjQm1rYzNDZnlPb2NhN2JqSGliTVNjOGJJZVFRRGNYSEc3dUZLaEV6RnY1V1VoR1NGdkZYZE42cFR4UnZIRWVEMmdnVEpkSHNEX2l4Ylk5MnJqeU9ZNDAtOFBtWjA?oc=5)
+
+2026-12-05
+
+Fonte: [Prefeitura de Santarém](https://news.google.com/rss/articles/CBMioAJBVV95cUxNbVkyeG4tb3M5M3lWUXFueVFKRk5SeW52WlhVUmtCSXJvSGdPQUV5a3I5TG81ajJvN0xrYjNaOU5NQ21fSWhXNk41Z3ZwR3o4dzVzakE0cGhsaHBmUFQwWmFCRkNXbi16bEtsc2wtTGVpNXJYX3BnZWFNbFlCMENJYlU4MHM4VmVabUxhUmVacmJrZGpzZGhnTDd3di0wQU1udXVVbEZfMUtRb1JJTG1iWlpoMVhQUmpKMnFJcll0R2FXTUpjQm1rYzNDZnlPb2NhN2JqSGliTVNjOGJJZVFRRGNYSEc3dUZLaEV6RnY1V1VoR1NGdkZYZE42cFR4UnZIRWVEMmdnVEpkSHNEX2l4Ylk5MnJqeU9ZNDAtOFBtWjA?oc=5)
+
+---
+
+### [Juazeiro conquista pela primeira vez dois selos prata por avanços na prevenção da transmissão vertical do HIV e da hepatite B - Preto no Branco | Com Sibelle Fonseca](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1RZDZKWlpwTWhmR1NobUNjZ2FlUTItNVRhVDBzWEhrRXA2clZmVEpYeFZLa1pqSXk5QTFublNCSDlWaVByMDhvbnRmTFlmUjZwZFZldnhWeVlmb3ZIM25VeXhrNkRIdnpkaXVoWDJzUDZKUGpfTmpJRDk5UGU5N3ZpTkFXbC14V29OTEJ1ZWdDZ2dDcHBnVWFUV3k1SS11VEh3eGJNV0E0QWU1bFp2MVJxSnVVNVhaT0htcjAyY05zdGpaWXhYemw1XzVaMlpuT0c1ekdnZGZsSHRTcHhPUmJVTDE1MU1Fb0VlWjVtUl94Q29KZHc?oc=5)
+
+2026-12-05
+
+Fonte: [Preto no Branco | Com Sibelle Fonseca](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1RZDZKWlpwTWhmR1NobUNjZ2FlUTItNVRhVDBzWEhrRXA2clZmVEpYeFZLa1pqSXk5QTFublNCSDlWaVByMDhvbnRmTFlmUjZwZFZldnhWeVlmb3ZIM25VeXhrNkRIdnpkaXVoWDJzUDZKUGpfTmpJRDk5UGU5N3ZpTkFXbC14V29OTEJ1ZWdDZ2dDcHBnVWFUV3k1SS11VEh3eGJNV0E0QWU1bFp2MVJxSnVVNVhaT0htcjAyY05zdGpaWXhYemw1XzVaMlpuT0c1ekdnZGZsSHRTcHhPUmJVTDE1MU1Fb0VlWjVtUl94Q29KZHc?oc=5)
+
+---
 
 ### [Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV - Prefeitura de Novo Hamburgo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5)
 
