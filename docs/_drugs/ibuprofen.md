@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Ibuprofen: nova indicação prevista, displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nível de evidência L5). Indicação original: Não consta nos dados loc…"
 ---
 
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) |
 | Pontuação de Previsão TxGNN | 0,9974 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 101 de 218) |
-| Número de Registros | 218 (ativos: 101) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 102 de 219) |
+| Número de Registros | 219 (ativos: 102) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -101,13 +101,13 @@ Atualmente não há literatura relacionada.
 | 104810152 | IBUPROFENO | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 104971570 | IBUPROFENO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 104971574 | ALIZ | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
+| 104971583 | IBUFOR | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105350220 | IBUPROFENO | LABORATÓRIO GLOBO SA | Ativo |
 | 105350230 | IBUPROFENO | LABORATÓRIO GLOBO SA | Ativo |
 | 105350231 | IBUGLOBO | LABORATÓRIO GLOBO SA | Ativo |
 | 105730370 | DORALIV | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
-| 105730579 | IBUPROFENO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 218 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 219 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

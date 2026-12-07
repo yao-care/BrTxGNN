@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Thiamine"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Thiamine: nova indicação prevista, Resistência ao hormônio tireoidiano por mutação no receptor beta do hormônio tireoidiano (nível de evidência L5). Indicação original: Vitaminas e suplementos minerais"
 ---
 
@@ -52,8 +52,8 @@ Duas outras previsões do modelo foram avaliadas de forma complementar: glaucoma
 | Nova Indicação Prevista | Resistência ao hormônio tireoidiano por mutação no receptor beta do hormônio tireoidiano |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 58 de 436) |
-| Número de Registros | 436 (ativos: 58) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 48 de 436) |
+| Número de Registros | 436 (ativos: 48) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -112,7 +112,6 @@ Para a indicação principal (resistência ao hormônio tireoidiano) não há li
 | 102350328 | APEVITIN BC | EMS S/A | Ativo |
 | 102351340 | COMPLEXO B | EMS S/A | Ativo |
 | 102351341 | COMPLEXO B 12 XPE | EMS S/A | Ativo |
-| 103700261 | BENEUM | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700811 | TIPICI | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103720302 | RENOVI B | SUPERA FARMA LABORATÓRIOS S.A | Ativo |
 | 103720306 | RENOVI B PLUS | SUPERA FARMA LABORATÓRIOS S.A | Ativo |
@@ -128,6 +127,7 @@ Para a indicação principal (resistência ao hormônio tireoidiano) não há li
 | 105730173 | LYVABE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730367 | COMBIRON FÓLICO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106890207 | NEOPLEXUS | KLEY HERTZ FARMACEUTICA S.A | Ativo |
+| 107150062 | NEURIVIT | CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTD | Ativo |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 436 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

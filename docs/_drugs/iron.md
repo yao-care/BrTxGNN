@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "IRON"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "non-syndromic esophageal malformation", "biotin metabolic disease", "vitamin deficiency disorder", "esophageal disease"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Iron: nova indicação prevista, Anemia megaloblástica constitucional independente de vitamina B12 e folato (vitamin B12- and folate-independent constit… (nível de evidência L5). Indicação original: Nã…"
 ---
 
@@ -48,8 +48,8 @@ O ferro é um suplemento mineral utilizado para repor as reservas do organismo. 
 | Nova Indicação Prevista | Anemia megaloblástica constitucional independente de vitamina B12 e folato (vitamin B12- and folate-independent constitutional megaloblastic anemia) |
 | Pontuação de Previsão TxGNN | 0,9989 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 54) |
-| Número de Registros | 54 (ativos: 5) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 54) |
+| Número de Registros | 54 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -67,8 +67,6 @@ Portanto, a plausibilidade biológica é baixa e a previsão deve ser tratada co
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
 | 103850051 | VI - FERRIN | LABORATÓRIO FARMACÊUTICO ELOFAR LTDA | Ativo |
-| 115600194 | GERILON | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
-| 115600280 | MATURE | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 135690626 | NEUTROFER | EMS SIGMA PHARMA LTDA | Ativo |
 | 144930034 | FORTEVIT | AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | Ativo |
 | 100020091 | POLIVITAMINAS COM MINERAIS | LABORATORIO SEDABEL LTDA | Cancelado |
@@ -96,6 +94,8 @@ Portanto, a plausibilidade biológica é baixa e a previsão deve ser tratada co
 | 105830191 | NEUTROFER | GERMED FARMACEUTICA LTDA | Cancelado |
 | 105830192 | VIDYN | GERMED FARMACEUTICA LTDA | Cancelado |
 | 105830224 | NEUTROFER FÓLICO | GERMED FARMACEUTICA LTDA | Cancelado |
+| 106140022 | ENDOREM | GUERBET PRODUTOS RADIOLÓGICOS LTDA | Cancelado |
+| 109740016 | REVITAM PRÉ-NATAL COM FLÚOR | BIOLAB SANUS FARMACÊUTICA LTDA | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 54 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

@@ -5,7 +5,7 @@ parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 469
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Nicotinamide: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Todos os candidatos que o modelo TxGNN gerou para Nicotinamide, e que podem ser 
 | Novas indicações previstas | Nenhuma (todos os candidatos do modelo rastreáveis são usos conhecidos) |
 | Usos conhecidos entre os candidatos do modelo | 1 |
 | Nível de evidência | Não se aplica |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 23 de 326) |
-| Número de Registros | 326 (ativos: 23) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 326) |
+| Número de Registros | 326 (ativos: 19) |
 
 ## Usos conhecidos entre os candidatos do modelo
 
@@ -91,14 +91,10 @@ Todos os candidatos que o modelo TxGNN gerou para Nicotinamide, e que podem ser 
 | 104971153 | NEO CEBETIL COMPLEXO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105730367 | COMBIRON FÓLICO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106830093 | CERNE-12 | BAXTER HOSPITALAR LTDA | Ativo |
-| 115600194 | GERILON | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 115600259 | APETIVITON BC | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
-| 115600280 | MATURE | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 117170011 | APETIVAN BC | PHARMASCIENCE INDUSTRIA FARMACEUTICA S.A | Ativo |
-| 138410051 | COMPLE B | NATULAB LABORATORIO S.A | Ativo |
 | 144930034 | FORTEVIT | AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | Ativo |
 | 167730285 | NATUS GERIN | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
-| 170560017 | BENEROC | BAYER S.A. | Ativo |
 | 100020016 | COMPLEXO B | LABORATORIO SEDABEL LTDA | Cancelado |
 | 100020089 | TIAMINA + ASSOCIAÇÕES | LABORATORIO SEDABEL LTDA | Cancelado |
 | 100020091 | POLIVITAMINAS COM MINERAIS | LABORATORIO SEDABEL LTDA | Cancelado |
@@ -106,6 +102,10 @@ Todos os candidatos que o modelo TxGNN gerou para Nicotinamide, e que podem ser 
 | 100330006 | CGT | LIBBS FARMACÊUTICA LTDA | Cancelado |
 | 100380017 | BIOLIP | BRASTERAPICA PHARMACEUTICA LTDA. | Cancelado |
 | 100380027 | FLUORVITA | BRASTERAPICA PHARMACEUTICA LTDA. | Cancelado |
+| 100430117 | VITAMINAS DO COMPLEXO B | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100430714 | BEMINAL | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100430888 | BEMINAL COM VITAMINA C | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100470123 | BABY FORT | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 326 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

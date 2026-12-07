@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ascorbic acid"
 predicted_indications: ["non-syndromic esophageal malformation", "esophageal disease", "congenital prothrombin deficiency", "injury", "biotin metabolic disease", "perinatal disease", "segmental odontomaxillary dysplasia", "florid cemento-osseous dysplasia", "disease by subcellular system affected"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Ascorbic Acid: nova indicação prevista, Malformação esofágica não sindrômica (non-syndromic esophageal malformation) (nível de evidência L5). Indicação original: MONOVITAMINAS EXCETO VITAMINA K"
 ---
 
@@ -49,7 +49,7 @@ O modelo TxGNN prevê que ele possa ser eficaz para **malformação esofágica n
 | Nova Indicação Prevista | Malformação esofágica não sindrômica (non-syndromic esophageal malformation) |
 | Pontuação de Previsão TxGNN | 0.9996 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 15) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
@@ -94,14 +94,14 @@ A lista abaixo pode ser parcial (situação e números atualizados no resumo rá
 | 103920229 | BONPETI | Ativo |
 | 104971153 | NEO CEBETIL COMPLEXO | Ativo |
 | 110850028 | VITAMINA C INJETÁVEL | Ativo |
-| 115600171 | ASPARGIL C | Ativo |
-| 115600178 | VITERGYL ZINCO | Ativo |
-| 115600192 | VITERGYL C | Ativo |
 | 116370082 | VITARISTON C | Ativo |
-| 144930031 | VITAXON C | Ativo |
 | 170560016 | REDOXON | Ativo |
 | 170560105 | ASPIRINA C EFERVESCENTE | Ativo |
 | 178170774 | APRACUR | Ativo |
+| 115600171 | ASPARGIL C | Cancelado |
+| 115600178 | VITERGYL ZINCO | Cancelado |
+| 115600192 | VITERGYL C | Cancelado |
+| 144930031 | VITAXON C | Cancelado |
 | 183260309 | DACTIL OB | Cancelado |
 
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.

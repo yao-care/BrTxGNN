@@ -7,7 +7,7 @@ title: LIRAGLUTIDE
 drugbank_id: DB06655
 permalink: /drugs/liraglutide/
 search_exclude: true
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 11) |
-| Número de Registros | 11 (ativos: 11) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 12 de 12) |
+| Número de Registros | 12 (ativos: 12) |
 | DrugBank ID | [DB06655](https://go.drugbank.com/drugs/DB06655) |
 | Novas indicações previstas | Nenhuma |
 

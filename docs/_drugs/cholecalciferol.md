@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "CHOLECALCIFEROL"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Cholecalciferol: nova indicação prevista, Displasia acromesomélica tipo Campailla-Martinelli (nível de evidência L5). Indicação original: Vitamina D e análogos"
 ---
 
@@ -50,8 +50,8 @@ Atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta dire�
 | Nova Indicação Prevista | Displasia acromesomélica tipo Campailla-Martinelli |
 | Pontuação de Previsão TxGNN | 0,9978 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 74 de 298) |
-| Número de Registros | 298 (ativos: 74) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 72 de 298) |
+| Número de Registros | 298 (ativos: 72) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

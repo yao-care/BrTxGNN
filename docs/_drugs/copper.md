@@ -3,7 +3,7 @@ layout: default
 title: Copper
 parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 242
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Copper: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0
@@ -45,8 +45,8 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 | Item | Conteúdo |
 |------|------|
 | Usos conhecidos registrados para este medicamento | 1 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
-| Número de Registros | 1 (ativos: 1) |
+| Situação no Mercado Brasileiro | Não comercializado (registros cancelados: 1 de 1) |
+| Número de Registros | 1 (ativos: 0) |
 
 ## Usos conhecidos registrados para este medicamento
 
@@ -74,7 +74,7 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 
 | Registro | Produto | Situação |
 |------|------|------|
-| 101550091 | VITERGAN ZINCO | Ativo |
+| 101550091 | VITERGAN ZINCO | Cancelado |
 
 <!-- licenses:end -->
 

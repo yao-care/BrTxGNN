@@ -13,12 +13,12 @@
  "licence_snapshot": "br_licenses.json.gz",
  "licence": {
   "drugs_with_data": 552,
-  "drugs_with_current": 547,
-  "drugs_none_current": 5,
+  "drugs_with_current": 546,
+  "drugs_none_current": 6,
   "drugs_without_data": 13,
   "drugs_partial": 0,
-  "items_total": 18675,
-  "items_current": 6544
+  "items_total": 18681,
+  "items_current": 6510
  },
  "reviews": {
   "records": 1480,
@@ -75,8 +75,8 @@
    "t": "Ibuprofen",
    "u": "/drugs/ibuprofen/",
    "l": "L5",
-   "lt": 218,
-   "lv": 101,
+   "lt": 219,
+   "lv": 102,
    "r": 3,
    "i": "displasia acromesomélica tipo Hunter-Thompson"
   },
@@ -109,6 +109,15 @@
   }
  ],
  "no_current": [
+  {
+   "t": "Copper",
+   "u": "/drugs/copper/",
+   "l": "N/A",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": ""
+  },
   {
    "t": "Gemifloxacin",
    "u": "/drugs/gemifloxacin/",
@@ -216,8 +225,8 @@
   "t": "Ketorolac",
   "u": "/drugs/ketorolac/",
   "l": "L1",
-  "lt": 76,
-  "lv": 51,
+  "lt": 77,
+  "lv": 52,
   "r": 2,
   "i": "Transtorno de cefaleia"
  },

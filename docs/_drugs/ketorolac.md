@@ -7,8 +7,8 @@ evidence_level: L1
 indication_count: 3
 monitor_inn: "Ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-11-24
-description: "Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 76 (ativos: 51)"
+last_modified_at: 2026-12-07
+description: "Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)"
 ---
 
 # Ketorolac
@@ -50,8 +50,8 @@ atualmente com **16 ensaios clínicos** e **18 publicações** apoiando esta dir
 | Nova Indicação Prevista | Transtorno de cefaleia (headache disorder) |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L1 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 51 de 76) |
-| Número de Registros | 76 (ativos: 51) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 52 de 77) |
+| Número de Registros | 77 (ativos: 52) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -131,7 +131,7 @@ Dos 16 ensaios compilados, os 10 mais relevantes são:
 | 114620050 | TROMETAMOL CETOROLACO | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 115600252 | TOROFAST | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 76 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 77 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

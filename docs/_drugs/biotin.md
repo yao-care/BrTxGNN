@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Biotin"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
-last_modified_at: 2026-11-24
-description: "Biotin: nova indicação prevista, dispepsia (dyspepsia) (nível de evidência L5). No Brasil, registros na ANVISA: 78 (ativos: 8)"
+last_modified_at: 2026-12-07
+description: "Biotin: nova indicação prevista, dispepsia (dyspepsia) (nível de evidência L5). No Brasil, registros na ANVISA: 78 (ativos: 6)"
 ---
 
 # Biotin
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **dispepsia (dyspepsia)**, mas at
 | Nova Indicação Prevista | dispepsia (dyspepsia) |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 78) |
-| Número de Registros | 78 (ativos: 8) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 78) |
+| Número de Registros | 78 (ativos: 6) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -87,8 +87,6 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 104971547 | KERABIO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105730483 | UNTRAL | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106830093 | CERNE-12 | BAXTER HOSPITALAR LTDA | Ativo |
-| 115600194 | GERILON | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
-| 115600280 | MATURE | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 167730285 | NATUS GERIN | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 100020089 | TIAMINA + ASSOCIAÇÕES | LABORATORIO SEDABEL LTDA | Cancelado |
 | 100470251 | UM AO DIA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
@@ -112,6 +110,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 104650405 | GERIVIX | LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRIA LTDA | Cancelado |
 | 105350100 | MALTENS | LABORATÓRIO GLOBO SA | Cancelado |
 | 105730072 | GERIATON | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |
+| 105730246 | FEMME | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |
+| 105730249 | FEMME COM FLÚOR | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 78 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

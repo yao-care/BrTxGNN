@@ -152,9 +152,9 @@
       "date": "2026-11-19"
     },
     "biotin": {
-      "tail": "No Brasil, registros na ANVISA: 78 (ativos: 8)",
+      "tail": "No Brasil, registros na ANVISA: 78 (ativos: 6)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "biperiden": {
       "tail": "No Brasil, registros na ANVISA: 10 (ativos: 5)",
@@ -457,9 +457,9 @@
       "date": "2026-11-19"
     },
     "ketorolac": {
-      "tail": "No Brasil, registros na ANVISA: 76 (ativos: 51)",
+      "tail": "No Brasil, registros na ANVISA: 77 (ativos: 52)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "lactulose": {
       "tail": "No Brasil, registros na ANVISA: 18 (ativos: 7)",
@@ -502,9 +502,9 @@
       "date": "2026-11-19"
     },
     "levetiracetam": {
-      "tail": "No Brasil, registros na ANVISA: 55 (ativos: 50)",
+      "tail": "No Brasil, registros na ANVISA: 56 (ativos: 51)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-30"
+      "date": "2026-12-07"
     },
     "levodopa": {
       "tail": "No Brasil, registros na ANVISA: 27 (ativos: 13)",
@@ -2246,6 +2246,27 @@
       "date": "2026-12-01",
       "from": "\"Zinc Chloride: nova indicação prevista, Retinopatia Diabética Não Proliferativa Grave (severe nonproliferativ… (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
       "to": "\"Zinc Chloride: nova indicação prevista, Retinopatia Diabética Não Proliferativa Grave (severe nonproliferativ… (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/biotin.md",
+      "date": "2026-12-07",
+      "from": "\"Biotin: nova indicação prevista, dispepsia (dyspepsia) (nível de evidência L5). No Brasil, registros na ANVISA: 78 (ativos: 8)\"",
+      "to": "\"Biotin: nova indicação prevista, dispepsia (dyspepsia) (nível de evidência L5). No Brasil, registros na ANVISA: 78 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac.md",
+      "date": "2026-12-07",
+      "from": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 76 (ativos: 51)\"",
+      "to": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levetiracetam.md",
+      "date": "2026-12-07",
+      "from": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 55 (ativos: 50)\"",
+      "to": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 56 (ativos: 51)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

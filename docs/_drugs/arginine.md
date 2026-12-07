@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 73
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 description: "Arginine: nova indicação prevista, Gastroparesia (Gastroparesis) (nível de evidência L4). Indicação original: Vitaminas e suplementos minerais"
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que ela pode ser eficaz para **gastroparesia (Gastroparesi
 | Nova Indicação Prevista | Gastroparesia (Gastroparesis) |
 | Pontuação de Previsão TxGNN | 0,9942 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 27 de 94) |
-| Número de Registros | 94 (ativos: 27) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 26 de 94) |
+| Número de Registros | 94 (ativos: 26) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -127,12 +127,12 @@ Há registros válidos e cancelados na ANVISA (números atualizados no resumo r�
 | 112780075 | ACERTANLO | LABORATÓRIOS SERVIER DO BRASIL LTDA | Ativo |
 | 112780077 | ACERTALIX | LABORATÓRIOS SERVIER DO BRASIL LTDA | Ativo |
 | 112780084 | TRIPLIXAM | LABORATÓRIOS SERVIER DO BRASIL LTDA | Ativo |
-| 115600171 | ASPARGIL C | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 121100504 | VELSIPITY | PFIZER BRASIL LTDA | Ativo |
 | 156510039 | REFORGAN | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
 | 100140076 | REFORGAN | QUIMICA FARMACEUTICA NIKKHO DO BRASIL LTDA | Cancelado |
 | 100330010 | ENERGOPLEX | LIBBS FARMACÊUTICA LTDA | Cancelado |
 | 100410003 | AMINOSTERIL HEPA | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410020 | SOLUÇÃO DE AMINOÁCIDOS COM ELETRÓLITOS E SEM CARBOIDRATOS AM | FRESENIUS KABI BRASIL LTDA | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 94 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 682
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Zinc Oxide: nova indicação prevista, Acne (acne (disease)) (nível de evidência L4). Indicação original: Emolientes e protetores da pele e mucosas"
 monitor_inn: "Zinc oxide"
 predicted_indications: ["acne (disease)", "anorectal stricture", "anal polyp", "papillary conjunctivitis", "postinfectious vasculitis"]
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Acne (acne (disease))**, mas at
 | Nova Indicação Prevista | Acne (acne (disease)) |
 | Pontuação de Previsão TxGNN | 0,9986 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 35 de 187) |
-| Número de Registros | 187 (ativos: 35) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 34 de 187) |
+| Número de Registros | 187 (ativos: 34) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -97,7 +97,6 @@ Principais registros:
 
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
-| 101550091 | VITERGAN ZINCO | MARJAN INDÚSTRIA E COMÉRCIO LTDA | Ativo |
 | 102351284 | NISTATINA + ÓXIDO DE ZINCO | EMS S/A | Ativo |
 | 102351356 | POMAGLÓS TRATAMENTO | EMS S/A | Ativo |
 | 102980600 | CUTISANOL | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
@@ -127,6 +126,7 @@ Principais registros:
 | 154230098 | BEBEX ADE | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 155840113 | NISTATINA + ÓXIDO DE ZINCO | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 155840174 | BABYNEO | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
+| 167730347 | POMADERME | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 187 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

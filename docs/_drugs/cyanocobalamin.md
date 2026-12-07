@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 243
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Cyanocobalamin: nova indicação prevista, Doença metabólica da biotina (biotin metabolic disease) (nível de evidência L5). Indicação original: Vitamina B12 (cianocobalamina e análogos)"
 monitor_inn: "CYANOCOBALAMIN"
 predicted_indications: ["biotin metabolic disease"]
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que ela pode ser eficaz para **doença metabólica da biot
 | Nova Indicação Prevista | Doença metabólica da biotina (biotin metabolic disease) |
 | Pontuação de Previsão TxGNN | 0,9960 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 35 de 358) |
-| Número de Registros | 358 (ativos: 35) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 31 de 358) |
+| Número de Registros | 358 (ativos: 31) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -97,16 +97,16 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 105730367 | COMBIRON FÓLICO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106830093 | CERNE-12 | BAXTER HOSPITALAR LTDA | Ativo |
 | 106890207 | NEOPLEXUS | KLEY HERTZ FARMACEUTICA S.A | Ativo |
-| 109740354 | CRONOBE COMPLEX | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
 | 109740357 | CRONOBE COMPLEX IM | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
 | 114620021 | BETRAT | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 114620049 | VITAMINAS B1 + B6 + B12 | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
-| 115600194 | GERILON | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
-| 115600280 | MATURE | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 121420663 | ALGINAC | PROCTER & GAMBLE DO BRASIL LTDA. | Ativo |
 | 121420669 | CITONEURIN | PROCTER & GAMBLE DO BRASIL LTDA. | Ativo |
 | 121420670 | DEXA-CITONEURIN NFF | PROCTER & GAMBLE DO BRASIL LTDA. | Ativo |
 | 154230370 | CIONYN | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
+| 158190002 | NEVRIX IM | ARESE PHARMA LTDA. | Ativo |
+| 158190015 | DEXADOR | ARESE PHARMA LTDA. | Ativo |
+| 164000007 | AMICORED | VASCONCELOS INDUSTRIA FARMACEUTICA E COMERCIO LTDA | Ativo |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 358 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

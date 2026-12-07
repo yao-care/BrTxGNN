@@ -49,8 +49,8 @@
     "u": "/drugs/ketorolac/",
     "l": "L1",
     "i": "Transtorno de cefaleia",
-    "lt": 76,
-    "lv": 51,
+    "lt": 77,
+    "lv": 52,
     "r": 2,
     "rs": "Removido: “: os do indicam apenas um registro cancelado, embora existam”",
     "x": 0
@@ -72,7 +72,7 @@
     "l": "L1",
     "i": "Transtorno hipertensivo",
     "lt": 8,
-    "lv": 5,
+    "lv": 3,
     "r": 5,
     "rs": "Removido: “(Há um sexto registro cancelado, MATURE, nº 177940035, com a indicação de vitaminas ou minerais…",
     "x": 0
@@ -649,7 +649,7 @@
     "l": "L4",
     "i": "gastroparesis (disease)",
     "lt": 94,
-    "lv": 27,
+    "lv": 26,
     "r": 5,
     "rs": "“Principais registros (5 de 18):” → “Principais registros:”",
     "x": 0
@@ -737,7 +737,7 @@
     "l": "L4",
     "i": "Doença metabólica da biotina",
     "lt": 213,
-    "lv": 22,
+    "lv": 18,
     "r": 4,
     "rs": "Removido: “pois não há registro válido no Brasil”",
     "x": 0
@@ -957,7 +957,7 @@
     "l": "L4",
     "i": "Acne",
     "lt": 187,
-    "lv": 35,
+    "lv": 34,
     "r": 4,
     "rs": "„Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a…",
     "x": 0
@@ -1026,8 +1026,8 @@
     "u": "/drugs/ibuprofen/",
     "l": "L5",
     "i": "displasia acromesomélica tipo Hunter-Thompson",
-    "lt": 218,
-    "lv": 101,
+    "lt": 219,
+    "lv": 102,
     "r": 3,
     "rs": "Removido: “Os dados de registro são parciais, e a lista detalhada de registros não está disponível neste…",
     "x": 0
@@ -1060,7 +1060,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 298,
-    "lv": 74,
+    "lv": 72,
     "r": 2,
     "rs": "“Foram identificados pelo menos 20 registros válidos de produtos com colecalciferol isolado, e a lista pode…”…",
     "x": 0
@@ -1110,17 +1110,6 @@
     "x": 0
    },
    {
-    "t": "Thiamine",
-    "u": "/drugs/thiamine/",
-    "l": "L5",
-    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-    "lt": 436,
-    "lv": 58,
-    "r": 1,
-    "rs": "Removido: “A lista abaixo mostra 5 dos pelo menos 20 registros; a lista completa pode estar incompleta.”",
-    "x": 0
-   },
-   {
     "t": "Desloratadine",
     "u": "/drugs/desloratadine/",
     "l": "L5",
@@ -1165,6 +1154,17 @@
     "x": 0
    },
    {
+    "t": "Levetiracetam",
+    "u": "/drugs/levetiracetam/",
+    "l": "L5",
+    "i": "beta-ketothiolase deficiency",
+    "lt": 56,
+    "lv": 51,
+    "r": 1,
+    "rs": "“Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser…",
+    "x": 0
+   },
+   {
     "t": "Donepezil",
     "u": "/drugs/donepezil/",
     "l": "L5",
@@ -1173,17 +1173,6 @@
     "lv": 50,
     "r": 3,
     "rs": "Removido: “A lista de registros pode estar incompleta (registros parciais), e o detalhamento por registro não…",
-    "x": 0
-   },
-   {
-    "t": "Levetiracetam",
-    "u": "/drugs/levetiracetam/",
-    "l": "L5",
-    "i": "beta-ketothiolase deficiency",
-    "lt": 55,
-    "lv": 50,
-    "r": 1,
-    "rs": "“Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser…",
     "x": 0
    },
    {
@@ -1198,6 +1187,17 @@
     "x": 0
    },
    {
+    "t": "Ketoprofen",
+    "u": "/drugs/ketoprofen/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 95,
+    "lv": 48,
+    "r": 4,
+    "rs": "“O medicamento está comercializado, com 20 registros válidos. Principais registros (5 de 20):” → “Principais…",
+    "x": 0
+   },
+   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1209,6 +1209,17 @@
     "x": 0
    },
    {
+    "t": "Thiamine",
+    "u": "/drugs/thiamine/",
+    "l": "L5",
+    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+    "lt": 436,
+    "lv": 48,
+    "r": 1,
+    "rs": "Removido: “A lista abaixo mostra 5 dos pelo menos 20 registros; a lista completa pode estar incompleta.”",
+    "x": 0
+   },
+   {
     "t": "Valsartan",
     "u": "/drugs/valsartan/",
     "l": "L5",
@@ -1217,17 +1228,6 @@
     "lv": 48,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": 0
-   },
-   {
-    "t": "Ketoprofen",
-    "u": "/drugs/ketoprofen/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 94,
-    "lv": 47,
-    "r": 4,
-    "rs": "“O medicamento está comercializado, com 20 registros válidos. Principais registros (5 de 20):” → “Principais…",
     "x": 0
    },
    {
@@ -1374,17 +1374,6 @@
     "x": 0
    },
    {
-    "t": "Cyanocobalamin",
-    "u": "/drugs/cyanocobalamin/",
-    "l": "L5",
-    "i": "Doença metabólica da biotina",
-    "lt": 358,
-    "lv": 35,
-    "r": 3,
-    "rs": "Removido: “Foram encontrados 20 registros válidos no Brasil. Os cinco principais estão listados abaixo.”",
-    "x": 0
-   },
-   {
     "t": "Hesperidin",
     "u": "/drugs/hesperidin/",
     "l": "L5",
@@ -1418,6 +1407,17 @@
     "x": 0
    },
    {
+    "t": "Mirtazapine",
+    "u": "/drugs/mirtazapine/",
+    "l": "L5",
+    "i": "Síndrome de Ohdo e variantes",
+    "lt": 38,
+    "lv": 32,
+    "r": 6,
+    "rs": "Removido: “Exibem-se os 5 primeiros.”",
+    "x": 0
+   },
+   {
     "t": "Aripiprazole",
     "u": "/drugs/aripiprazole/",
     "l": "L5",
@@ -1429,6 +1429,17 @@
     "x": 0
    },
    {
+    "t": "Cyanocobalamin",
+    "u": "/drugs/cyanocobalamin/",
+    "l": "L5",
+    "i": "Doença metabólica da biotina",
+    "lt": 358,
+    "lv": 31,
+    "r": 3,
+    "rs": "Removido: “Foram encontrados 20 registros válidos no Brasil. Os cinco principais estão listados abaixo.”",
+    "x": 0
+   },
+   {
     "t": "Fluconazole",
     "u": "/drugs/fluconazole/",
     "l": "L5",
@@ -1437,17 +1448,6 @@
     "lv": 31,
     "r": 4,
     "rs": "“O medicamento é comercializado, com 20 registros válidos. Principais registros (5 de 20):” → “Principais…",
-    "x": 0
-   },
-   {
-    "t": "Mirtazapine",
-    "u": "/drugs/mirtazapine/",
-    "l": "L5",
-    "i": "Síndrome de Ohdo e variantes",
-    "lt": 37,
-    "lv": 31,
-    "r": 6,
-    "rs": "Removido: “Exibem-se os 5 primeiros.”",
     "x": 0
    },
    {
@@ -1913,17 +1913,6 @@
     "x": 0
    },
    {
-    "t": "Ascorbic Acid",
-    "u": "/drugs/ascorbic-acid/",
-    "l": "L5",
-    "i": "Malformação esofágica não sindrômica",
-    "lt": 0,
-    "lv": 19,
-    "r": 3,
-    "rs": "„20 registros, dos quais 19 válidos e 1 cancelado“ → lista pode ser parcial; situação e números no resumo…",
-    "x": 0
-   },
-   {
     "t": "Budesonide",
     "u": "/drugs/budesonide/",
     "l": "L5",
@@ -2174,6 +2163,17 @@
     "lv": 15,
     "r": 1,
     "rs": "Removido: “Os cinco registros acima são exemplos entre os válidos; os demais seguem o mesmo padrão de dados…",
+    "x": 0
+   },
+   {
+    "t": "Ascorbic Acid",
+    "u": "/drugs/ascorbic-acid/",
+    "l": "L5",
+    "i": "Malformação esofágica não sindrômica",
+    "lt": 0,
+    "lv": 15,
+    "r": 3,
+    "rs": "„20 registros, dos quais 19 válidos e 1 cancelado“ → lista pode ser parcial; situação e números no resumo…",
     "x": 0
    },
    {
@@ -2782,17 +2782,6 @@
     "x": 0
    },
    {
-    "t": "Biotin",
-    "u": "/drugs/biotin/",
-    "l": "L5",
-    "i": "dispepsia",
-    "lt": 78,
-    "lv": 8,
-    "r": 2,
-    "rs": "Removido: “Os detalhes dos registros serão adicionados pelo programa do site.”",
-    "x": 0
-   },
-   {
     "t": "Carboplatin",
     "u": "/drugs/carboplatin/",
     "l": "L5",
@@ -3032,6 +3021,17 @@
     "lv": 6,
     "r": 2,
     "rs": "Removido: “; os 5 acima são os principais registros válidos”",
+    "x": 0
+   },
+   {
+    "t": "Biotin",
+    "u": "/drugs/biotin/",
+    "l": "L5",
+    "i": "dispepsia",
+    "lt": 78,
+    "lv": 6,
+    "r": 2,
+    "rs": "Removido: “Os detalhes dos registros serão adicionados pelo programa do site.”",
     "x": 0
    },
    {
@@ -3343,17 +3343,6 @@
     "x": 0
    },
    {
-    "t": "Iron",
-    "u": "/drugs/iron/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 54,
-    "lv": 5,
-    "r": 2,
-    "rs": "Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.”",
-    "x": 0
-   },
-   {
     "t": "Lisinopril",
     "u": "/drugs/lisinopril/",
     "l": "L5",
@@ -3530,6 +3519,17 @@
     "x": 0
    },
    {
+    "t": "Dexlansoprazole",
+    "u": "/drugs/dexlansoprazole/",
+    "l": "L5",
+    "i": "gastroduodenite",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "x": 0
+   },
+   {
     "t": "Doxycycline",
     "u": "/drugs/doxycycline/",
     "l": "L5",
@@ -3695,17 +3695,6 @@
     "x": 0
    },
    {
-    "t": "Dexlansoprazole",
-    "u": "/drugs/dexlansoprazole/",
-    "l": "L5",
-    "i": "gastroduodenite",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": 0
-   },
-   {
     "t": "Efavirenz",
     "u": "/drugs/efavirenz/",
     "l": "L5",
@@ -3813,6 +3802,17 @@
     "lv": 3,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "x": 0
+   },
+   {
+    "t": "Iron",
+    "u": "/drugs/iron/",
+    "l": "L5",
+    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+    "lt": 54,
+    "lv": 3,
+    "r": 2,
+    "rs": "Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.”",
     "x": 0
    },
    {

@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 404
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-07
 monitor_inn: "LEVETIRACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-description: "Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 55 (ativos: 50)"
+description: "Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 56 (ativos: 51)"
 ---
 
 # Levetiracetam
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **epilepsia visual (visual epilep
 | Nova Indicação Prevista | Beta-ketothiolase deficiency |
 | Pontuação de Previsão TxGNN | 0.9990 |
 | Nível de Evidência | L5 (para a indicação principal); L1 para o estado de mal epiléptico |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 50 de 55) |
-| Número de Registros | 55 (ativos: 50) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 51 de 56) |
+| Número de Registros | 56 (ativos: 51) |
 | Decisão Recomendada | Hold (indicação principal); Proceed with Guardrails (estado de mal epiléptico) |
 
 ---
@@ -142,7 +142,7 @@ Para a epilepsia visual, a literatura recuperada é apenas indireta (crises neon
 | 105730060 | ETIRA INJETÁVEL | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730064 | FRONTLEV | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 55 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 56 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
