@@ -1,96 +1,356 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-06T20:48:28.882913+00:00",
-  "count": 75,
+  "fetched_at": "2026-12-07T08:45:32.402537+00:00",
+  "count": 37,
   "queries": [
-    "maníaco-depressivo",
-    "mastocitose sistêmica agressiva",
-    "mastocitose sistêmica indolente latente",
-    "mastocitose sistêmica smoldering",
-    "mastopatia fibrocística",
-    "meningite criptocócica",
-    "meningite meningocócica",
-    "menopausa precoce",
-    "mesotelioma",
-    "mesotelioma epitelioide",
-    "mesotelioma peritoneal",
-    "mesotelioma sarcomatoide",
-    "metemoglobinemia",
-    "metástase",
-    "micose fungoide",
-    "microdeleção 16p11.2",
-    "mielite",
-    "mielodisplasia",
-    "mieloma",
-    "mieloma indolente",
-    "mieloma múltiplo",
-    "mieloma múltiplo indolente",
-    "migrânea",
-    "miocardiopatia",
-    "miocardiopatia chagásica",
-    "miocardiopatia hipertrófica",
-    "miopatia central core",
-    "miopatia centronuclear",
-    "miopatia miotubular",
-    "miopatia necrosante imunomediada",
-    "miosite",
-    "miosite por corpos de inclusão",
-    "miíase",
-    "miíase cutânea",
-    "miíase furunculoide",
-    "monossomia do X",
-    "mucopolissacaridose tipo I",
-    "mucopolissacaridose tipo III",
-    "mula",
-    "má digestão",
-    "necrose gordurosa da mama",
-    "nefroesclerose maligna",
-    "nefrolitíase",
-    "nefropatia aguda por ácido úrico",
-    "nefropatia diabética",
-    "neoplasia",
-    "neoplasia da epiglote",
-    "neoplasia fibroblástica",
-    "neoplasia mieloproliferativa",
-    "neoplasia trofoblástica gestacional",
-    "neoplasias mieloproliferativas",
-    "neuralgia trigeminal",
-    "neuropatia do nervo ciático",
-    "neuropatia óptica inflamatória crônica recorrente",
-    "neurose",
-    "neutropenia congênita grave",
-    "neutropenia cíclica",
-    "nevralgia",
-    "nocardiose",
-    "nodulose reumatoide"
+    "disgenesia gonadal mista",
+    "disgenesia reticular",
+    "disgerminoma",
+    "dispepsia funcional",
+    "displasia acromesomélica tipo Campailla-Martinelli",
+    "displasia cemento-óssea florida",
+    "displasia conodisplásica craniofacial",
+    "displasia diafisária progressiva",
+    "displasia geleofísica",
+    "displasia mamária benigna",
+    "displasia neuronal intestinal",
+    "dissecção espontânea da artéria coronária",
+    "distimia",
+    "distrofia de cones",
+    "distrofia neuroaxonal infantil",
+    "distúrbio do ciclo da ureia",
+    "distúrbio do sono",
+    "distúrbio primário de liberação plaquetária",
+    "distúrbios do ciclo da ureia",
+    "distúrbios do movimento psicogênicos",
+    "doença SC",
+    "doença da floresta de Kyasanur",
+    "doença de Camurati-Engelmann",
+    "doença de Dupuytren",
+    "doença de Hirayama",
+    "doença de Krabbe",
+    "doença de Kümmell",
+    "doença de Ledderhose",
+    "doença de Lyme",
+    "doença de Ofuji",
+    "doença de Paget",
+    "doença de Paget óssea",
+    "doença de Pompe",
+    "doença de Pompe de início tardio",
+    "doença de Raynaud",
+    "doença de Willis-Ekbom",
+    "doença de corpos de Lewy",
+    "doença de depósito de glicogênio",
+    "doença de von Gierke",
+    "doença de von Willebrand",
+    "doença do corpo poliglucosano do adulto",
+    "doença do núcleo central",
+    "doença falciforme",
+    "doença fibrocística da mama",
+    "doença granulomatosa crônica autossômica recessiva",
+    "doença gástrica",
+    "doença meningocócica",
+    "doença metabólica da biotina",
+    "doença pulmonar intersticial da criança",
+    "doença renal diabética",
+    "doença renal hipertensiva maligna",
+    "doença trofoblástica gestacional",
+    "doença trombótica",
+    "doença ulcerosa péptica",
+    "doença veno-oclusiva hepática",
+    "doenças do esôfago",
+    "dor de cabeça crônica",
+    "dor de garganta",
+    "dor miofascial",
+    "dor nas juntas"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "a2c4410d208b",
-      "title": "Warren Buffett em 20 frases: o que “Oráculo de Omaha” ensinou sobre dinheiro e a vida - InfoMoney",
-      "published": "2026-12-02T00:10:25+00:00",
-      "summary": "Warren Buffett em 20 frases: o que “Oráculo de Omaha” ensinou sobre dinheiro e a vida&nbsp;&nbsp;InfoMoney",
+      "id": "3f4744c05dc4",
+      "title": "Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia - Terra",
+      "published": "2026-12-03T14:16:00+00:00",
+      "summary": "Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "InfoMoney",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmN2Y0JyRFl6dzR4cWZjSHpnTzJMSDhQV3JweGRzZGF4MTloRFN0Ukl0eC1MMDNNX3JDUWZ1M3c4RjV6dHhxUEpxaUVWRTNGLW5vNVd2c19iMTl0RjRhZ0R4UXo4QzB0MlpiYUUxSnFUbzRSWE12Y3czUmJfbElDRlpMU2ZFbWFmY1FvWVNqSWlvYUlqTm9paU8wTkVtcGpIUUVZV2dNNjQ4RkVhQU12eUItMDZHczJrMGpRcnJB0gHDAUFVX3lxTFA3UmtsaUlTXzlTVW9oM1BqWVpGSTRYWTVGREl4R0Vzb2xmRTdrLVFCYlBqRmVhUWwtQ3ZINzFHN0hTcmlIOFpsdnNfVzR0RFJVaENtbzhVY3NKMzFMYndZYUpVbVRVWEVuc1Uxb3NsMmcybzZSd3A2aWNnbE9xU2FkMl90b08zYkJVTXFlNjNnSzhiQjRGajhKcWVPMG9NUlVwU2RCSTROMVpCLTVhd2w3Y2stVDhJYXJSSk5rTXVXX0pKVQ?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5"
         }
       ],
-      "query": "maníaco-depressivo"
+      "query": "distúrbio do sono"
     },
     {
-      "id": "2487bd74d42d",
-      "title": "Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles. - Vietnam.vn",
-      "published": "2026-12-04T10:33:29+00:00",
-      "summary": "Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ef658d691843",
+      "title": "Psicólogos explicam por que tantas pessoas adiam a hora de dormir mesmo sentindo cansaço - Brasil 247",
+      "published": "2026-12-01T19:45:00+00:00",
+      "summary": "Psicólogos explicam por que tantas pessoas adiam a hora de dormir mesmo sentindo cansaço&nbsp;&nbsp;Brasil 247",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5"
+          "name": "Brasil 247",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUxldWlhdDNidzdrWmF1eTY3aGthdktwbWNmZ09PeG51SF9mZEp3dTZ6TUpZSmFIdmN1dFRDcUxMNTFHSVNIdjJZM01uc2g5c0dPcHBFSzU3NmJhOVJ2ZTdOMFdhU1B3OVhmem1IZHFOSzlmcEdfVVVDeHFac3JPT2lXU09sTy13cms0cUlncW5rYlVHZE9Ra2J0a25hMm42LXI2NndXbjJuRXJTZE9FcE1RazlJdndnblh5SWZDVjI3Y1J4bXNKVVFFZHNMakVmanRN?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "40fdc57d38b2",
+      "title": "Emocionado, Gustavo Carona assume depressão profunda e revela que procurou países com eutanásia - Flash.pt",
+      "published": "2026-12-05T14:46:00+00:00",
+      "summary": "Emocionado, Gustavo Carona assume depressão profunda e revela que procurou países com eutanásia&nbsp;&nbsp;Flash.pt",
+      "sources": [
+        {
+          "name": "Flash.pt",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUDhvSGVTVFAyVTl0YmZBNEtLZjVfRmlfXzVvc3NsVUVJUlg4TlQ4cHo1SUlpSl9NN21ZV0hfTS1zY2p1Snk0b3RBWERsOC1zbV9zc2Rtd3V5ZWxyazNUR3FVMmRvb0RMdFI4ckVSSnIzbXQ3YlhZckJtQnlTdl85d2pWRzlLQWRNXzdaWGJOQnNUV1NFSDFfYVkwcWJnLU5KWktkeW00QVo5YmFPdDBkREtZRVI5ZVpiRmU3Q2F6d1JqRC1wODEtc1Y2VXJxNWVGNVprdFY5blrSAdgBQVVfeXFMT1A4b0hlU1RQMlU5dGJmQTRLS2Y1X0ZpX181b3NzbFVFSVJYOE5UOHB6NUlJaUpfTTdtWVdIX00tc2NqdUp5NG90QVhEbDgtc21fc3NkbXd1eWVscmszVEdxVTJkb29ETHRSOHJFUkpyM210N2JYWXJCbUJ5U3ZfOXdqVkc5S0FkTV83WlhiTkJzVFdTRUgxX2FZMHFiZy1OSlpLZHltNEFaOWJhT3QwZERLWUVSOWVaYkZlN0NhendSakQtcDgxLXNWNlVycTVlRjVaa3RWOW5a?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "b06053badc06",
+      "title": "Como Gustavo Carona enfrenta a depressão causada pela dor crônica, dia após dia - Rádio Itatiaia",
+      "published": "2026-12-03T14:30:09+00:00",
+      "summary": "Como Gustavo Carona enfrenta a depressão causada pela dor crônica, dia após dia&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGY0NzQycEFYNDYtZEh5NV9veDE1WEh3Z1VIVXlMbDUydVR5OHp3c1pYeHVCdV9NcHN4b04zaUpvcXdRcFRYQ3BmR05MVjVzRXhGNDJ2QUZ2cnczTnh0UG9oT1hTN2RHdkU0MEJsd3lKOE0tRjZpM1VIZjBheDFPNVRPT0ZPeVc1T2dDS3JXZEZVdVp2bldBR0xPR0d6VExXWG9Ba0htcThvQ2E4TG9JQV9lVnQ?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "14a4b0880293",
+      "title": "O médico Gustavo Carona e a depressão que lhe mudou a vida: \"Eu tento estar bem, tento sorrir, tento conviver. E depois todo o resto do meu dia é numa solidão e numa tristeza muito profunda\" - CNN Portugal",
+      "published": "2026-12-03T08:40:58+00:00",
+      "summary": "O médico Gustavo Carona e a depressão que lhe mudou a vida: \"Eu tento estar bem, tento sorrir, tento conviver. E depois todo o resto do meu dia é numa solidão e numa tristeza muito profunda\"&nbsp;&nbsp;CNN Portugal",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNWTFCMDRsY3VZVXQxUDkybk5FU2ZjRHQxRS1iM295Q1ZjYXZGclJvUDBybFhsZ2M0clVRTnJhYUloTmhNUHZpWS05Z0ZQSVVQYW83ZXp6UENHUE5ZMWNJQVNCNTBhcllUeWJ2bEZsX3dIV3V5UXpIaEY3VE9MYUhhRUs5ZEJjYjNfeFJCMC0zLXg5ekZEdHJzSXNsY3VEdHlfUkdVU3BHY25VRVNEaXFCLUVIQVc0aThMRGZIMGdJWUZ6Vklfd19qOVBsSFVyYXFyVnV3TUgxOGZ0YkJabmNJSGZLeVJjaTVJWVRZTXJBNWZHVVk5TUlXcW1xQjBrY1gtcUVDT2tndUZ0dDlZNGtLQzhja3lpbTNNaEtIUDZsdzhyNzhnR0dfMDBSdjl2bUE5SXpnM3ZFLWlNZC13bEpueURuWDRpOWtrUllET20xQTVaY3g3bUh0UkwzNHFZbEk1QVptRw?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "4ff24638dd43",
+      "title": "Anvisa aprova novo remédio para câncer de pulmão avançado; entenda - O GLOBO",
+      "published": "2026-12-02T15:31:15+00:00",
+      "summary": "Anvisa aprova novo remédio para câncer de pulmão avançado; entenda&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "69f110a0728c",
+      "title": "Comissão de Saúde aprova projetos sobre prevenção de doenças, conscientização e inclusão - Folha do Litoral News",
+      "published": "2026-12-01T16:35:43+00:00",
+      "summary": "Comissão de Saúde aprova projetos sobre prevenção de doenças, conscientização e inclusão&nbsp;&nbsp;Folha do Litoral News",
+      "sources": [
+        {
+          "name": "Folha do Litoral News",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMU5GenhvRlIyQ3JieGhGWi03Tkc4aG5yVlJtTTNnVUtjbkRQQURuaEhXdF9lTl9lWC1HZWNmZWVpWHItbExHM2lWRURhX1JlQ3htSExZTGxFYk9EZ2ZBUDVpbjJuV18zbFkzOWlkYmZkYnVOU2VFUVo0WFppOWRxbmppUHM1bGhyakZDNEZWTGl1alBXSElfY2EyMHBXTHZnMy1hT3M3amtLQ18xN2tfd2VLMVc0ekFxMklDM0M2THdvNXlEdHBCYlJuazF3YVVUdDBKcGM4aw?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "7438e5e851ab",
+      "title": "Doença de Lyme: a segunda geração de vacinas está a caminho - O GLOBO",
+      "published": "2026-12-01T16:18:25+00:00",
+      "summary": "Doença de Lyme: a segunda geração de vacinas está a caminho&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemtqVnhxcThLMWhRZFVKMlNnZW1SbE9vMmFpTlZJZWZ4blQwenpTSlo2UWp6cnRBRWh5dXNEM2FEeXdwcFlndHl3bTJYWk9BMzJ0RGdDOWdXaVF2VWtscTVIUHppcG80UFd0M0VvOFpYcm9EV0tZV0tNRFlBeXFWY0p3ekZUclFtZnVjMzBQbWNjWTFfMTAxMDdhdDRqNkpMRml4Zm9rMGs4dklmTVJENnpqQnLSAcMBQVVfeXFMUDJYSjhjUHV4WFJFZjlyZ3hwYlloMzhxR0c3T3dxTlZBT1hWakZ1UzVPT2VLRWw0Vm1hNXcwdXVwWVQ0WXBBZWtGWTVud1ZTb2lCdVNqS1hINE9NSzBJMzRRdnJ5Z0xNaFhaUXkwYXpPZXZKaUh1c0RPRWFtUWI2MGxtUVVKQk56UHhpZGtpMjIyem11OTRYMU9NVVlaa2N3V0tVSndTb29VN09rUE1Ldl82Y1Q4R2ZONnNoZXlxTjlRM29F?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "dd36d55958f9",
+      "title": "Câncer de mama silencioso: entenda como a doença pode evoluir sem apresentar sintomas | SEGS Portal... - SEGS Portal Nacional",
+      "published": "2026-12-03T21:01:39+00:00",
+      "summary": "Câncer de mama silencioso: entenda como a doença pode evoluir sem apresentar sintomas | SEGS Portal...&nbsp;&nbsp;SEGS Portal Nacional",
+      "sources": [
+        {
+          "name": "SEGS Portal Nacional",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenBUQjhhZk00UnRWWUhXb1pOVUstVUctU3podC1qai1QWGlJUFFKXzNQNllMOXdYaUNKa0Y1NjNmczNoSXhodUtFSmF2ZW9zeTVfdjNrV0NiYzJ5Q2lLVVgtRjdleDFscmJjaDd0MHpIc0ItckJUaHZlbkpVNWpiWXNHRG0tSGs0X1F4R3d5MVVnRy04TkJxQjFLN2lnUlhLbzQzWlFHSWZsOEhLWjM0eTUtWjlmWFVvZ0I0THh30gHDAUFVX3lxTE0ya29sREw1MFBrbHE0dC1OSF9mcnFyRmtZZ3RrUFdfZDBVMHRzZmRXNWdBcmpkQ3QtMnFsZHhHM3hUdFNMNkV5S3VZZ2F1bnZBejVOS3J1VXJsUENZZTVfUzUtaGNpanFGRExRM3VaNnBST0c2M1g2RThhNHRtMGI5T29aUmNTZEx1b1RlSFNPd2VHeFdzemNUaU41SFJERi1YclVNWDVhZGhJQ1M0a0pYN2N2ZC05dl9xcU96YmdXMFgzbw?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "ca4e5ea20136",
+      "title": "Aposentadoria por invalidez 2025: Doenças, Requisitos - HPG",
+      "published": "2026-12-02T21:59:40+00:00",
+      "summary": "Aposentadoria por invalidez 2025: Doenças, Requisitos&nbsp;&nbsp;HPG",
+      "sources": [
+        {
+          "name": "HPG",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdkWlk3WUlyM0VaQXFBU2J4LS1YbGc3VFBPNjhRcVN0RmJKejRONksyUUI0Y0NnOU1zckk4QzJwU0dfUWNCUVAyTUUwMkloWUhwY3dkSnIyNm9mbkU3bnZaX0duVjAyQmZtS0FsWXlZd0R5bTVhdF9rX3NOOGNUag?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "36b8d39c6163",
+      "title": "Mãe dos irmãos Pedro e Thiago se reúne com pesquisador de terapia gênica nos EUA: \"Coração acelerado\" - A Gazeta do Acre",
+      "published": "2026-12-04T13:04:39+00:00",
+      "summary": "Mãe dos irmãos Pedro e Thiago se reúne com pesquisador de terapia gênica nos EUA: \"Coração acelerado\"&nbsp;&nbsp;A Gazeta do Acre",
+      "sources": [
+        {
+          "name": "A Gazeta do Acre",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONElKWjI5WnFPUmdTSWM3VlhheHhiZlRudi1Ndmhlby1PN1hFcUp1aFlhU3hxc2Z2eGVraTVJd0huRV81cHlLR2RSRDRXaDQ3a0x5ckxVblVnckFNZTIyWHpYSnZNb3dyMS1JdjYzc3JHcUpMQzRLZmF2SHk2ajA2VVNSc1JjazQ5d2MxR2h4Mm41cXFRR19uUm5fdmlDUHpyN3B6VVMyZTYtNW5pOW5IMkdXZ0JhVGxwZmRuekd4em5MTEU2MDlzUUJna3JlUHRaVU95WldtTDlxQmwtQTZCag?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    },
+    {
+      "id": "03bbe09ff149",
+      "title": "Hemopa reúne especialistas em jornada sobre inovação e segurança transfusional na Amazônia - Agência Pará de Notícias",
+      "published": "2026-12-05T11:58:00+00:00",
+      "summary": "Hemopa reúne especialistas em jornada sobre inovação e segurança transfusional na Amazônia&nbsp;&nbsp;Agência Pará de Notícias",
+      "sources": [
+        {
+          "name": "Agência Pará de Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTdQSGx4dVB0aEd3ZVhhOTE2QVdGX3BTeGNYaEVDdldKRXRQRWIwZ0RrNTIwaWpfU0xqT0g4WWJwNGl3Z0RwNHhYSGVwUGpiM2tTQmJGaWZBOTZtZGdHbHVKVk04SW9aZDBPUnA3TndKZkV3NGdHczRWY0Ytb0hsYTZYUnhrUjNRanRSeVJfeF9DSmZibGJlR0JtdEZyalJZZEw5R2l1TGVIc1BxRFV3a3JoNkRTWlU2dGFPR1VjbFNGdUdERXdPR3AzZVJNem9P?oc=5"
+        }
+      ],
+      "query": "doença de von Willebrand"
+    },
+    {
+      "id": "9e22d69ac352",
+      "title": "Alnylam na conferência global de saúde da Citi 2026: o impacto do programa 340B - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "published": "2026-12-03T16:12:00+00:00",
+      "summary": "Alnylam na conferência global de saúde da Citi 2026: o impacto do programa 340B&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sources": [
+        {
+          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcV9salp2NlRjSU9tZms0QWxuM3RzNk44U2VsNS0wZkZtYl9MVUZQR2Z4TWJHYnl6QmNpeWNQTzF1WnJJQ2Zic011dS1PT3BBM0hZUFpueGs0QWQtTUJkNDBJa044eXo4eW1ZTFExdjJlcnpPRlBPZUY0QmdLLUJibmZNT1FfNjh6VWJzQ3AzQVRBWVRfWHVGelBRRXUtSEN2ZERadlJyd0p1cXd3RnJaVzM2bWlDN05lNm9BT2kwcS1xTlFjMXVyWlV1WVA0QQ?oc=5"
+        }
+      ],
+      "query": "doença de von Willebrand"
+    },
+    {
+      "id": "cf520216c746",
+      "title": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST - ba.gov.br",
+      "published": "2026-12-05T10:23:16+00:00",
+      "summary": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST&nbsp;&nbsp;ba.gov.br",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "d715ef6d7f72",
+      "title": "Bahia ocupa a 11ª posição no país em casos de mpox em 2026 - ba.gov.br",
+      "published": "2026-12-04T18:49:39+00:00",
+      "summary": "Bahia ocupa a 11ª posição no país em casos de mpox em 2026&nbsp;&nbsp;ba.gov.br",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEdGWmdpYmRIR09SblhZQkFJWGt2QUhQRVBrb2ZDN3Z5WnZ3dVJWdXlXSFdYM2lYMFc4cVR2OEZCUTExSF9URkdXRVU5bjhKejZ0WEYtSEVFRUstRDdDYTBZM0NZRDhlU1ZBR1ZmSlJza3dPaTJaZk1jSkhuVFRyQ3l4THJtWEFHa2Q3Z1k3UFRDWVRSQ0FZN0doUWpPbHl0eDQ5YlprYmFSalU?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "ddd1c2169cbb",
+      "title": "Brotas de Macaúbas terá novo hospital municipal com investimento de R$ 22,6 milhões - ba.gov.br",
+      "published": "2026-12-04T17:51:21+00:00",
+      "summary": "Brotas de Macaúbas terá novo hospital municipal com investimento de R$ 22,6 milhões&nbsp;&nbsp;ba.gov.br",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaVpTdVAySl9oVXByVHRERXJPSFByVEZwYS1LZGk3MWYwZWxvOGl4UURXbGFyVzJkWVRSX1BHWm91NjdfeGxkSzNSenoycnlJLUFxOEZNbDB1a3UweFA3bndqaTczcW50UzZiUk1BWWJ0VEh1OUFaZjBlUmF2QjEwVnNPdHlIM252c0JpbWQwUDBDX1VmaGRoTkRaM2ZTZlBsM2YzRVM2Z0U1dUFweVNEbXIweWU3VGwyMHBkVDFvdldraDg?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "1be36d8ea5c9",
+      "title": "O Diário Interativo Online - O Diário Interativo",
+      "published": "2026-12-03T20:15:55+00:00",
+      "summary": "O Diário Interativo Online&nbsp;&nbsp;O Diário Interativo",
+      "sources": [
+        {
+          "name": "O Diário Interativo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNEekNGRjJQaTFtVldzeEdObzBVV2YyUFFzdVZ5REUwSWRNbDBEU1lmRXhEX0lkZF9IMTgtd09uZDJ0X3h2NEdPNWRJMF9fUGl2WGN0ZW9OdDEza1dUanBRY3EwbUpfclBBbXB5dU1UeFVTQktGbW5hUC1UQzZ1UGtZM2pPd1kzWThSNW1mbkQ2WHdIb18zbzBVU1h3bkU?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "fc37369e900e",
+      "title": "Bahia investe mais de R$ 144 milhões para ampliar e qualificar atendimento às pessoas com deficiência - ba.gov.br",
+      "published": "2026-12-03T18:20:56+00:00",
+      "summary": "Bahia investe mais de R$ 144 milhões para ampliar e qualificar atendimento às pessoas com deficiência&nbsp;&nbsp;ba.gov.br",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWVmd3p3aEF4TGNySEpFQ24za0l2NW96SlFJc2h5RzFYVHdnSnlrdWI1c2VJb2tYMXNDTlpoUlZISVU4T0wwa0R4RkFpejZxNFlSUkd2c01XNmduV0l4UUNNd3NvbmtfWUUydk14V21yQTJWSFk0UjU0QzBkMl9JNGZRUmhMb3p3aW5FdmVxWmZidlBENkVRcXZjM294NDhDRzlYa2VzbE12NHlLSVphTXd2VFJSQkpjMDk2MnphSUE5LXc?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "d0479781269d",
+      "title": "Orientações sobre a Covid-19 - IFMG",
+      "published": "2026-12-03T15:48:00+00:00",
+      "summary": "Orientações sobre a Covid-19&nbsp;&nbsp;IFMG",
+      "sources": [
+        {
+          "name": "IFMG",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6aXZIR3lkbjF6a3E2M3RUd002QXJvOU9tTmppclZGNUhRNkNoUEVoekdEWXg0V1VVTW1yaE1LNmZaVVVuUDhzVmI4V0dnVEtBNFo3d3M0RG9qazBXLVhpekpvdExkd2ZkLUs4Mmd2U1ROSWdlSHF3?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "e62a156bcf9e",
+      "title": "Secretaria da Saúde alerta para os cuidados e a importância do diagnóstico precoce da doença falciforme - Prefeitura de Capivari",
+      "published": "2026-12-03T13:47:02+00:00",
+      "summary": "Secretaria da Saúde alerta para os cuidados e a importância do diagnóstico precoce da doença falciforme&nbsp;&nbsp;Prefeitura de Capivari",
+      "sources": [
+        {
+          "name": "Prefeitura de Capivari",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelhRQWVBaTdGU015aWF4Z0N3ZGxlNTc5UWpDcllTT3F5QWRMdkNvd2VCamdza2ZIOFdVVUk2NGp3TGlMRUZXZkNjbFhvMUxBcl9qbzFOOE40UjFwclEtVXRuX3V1MUpBQnQyWDNRRjJvOGFVNjVjM1dvcGRTRHlIamN4UTBReDRleEVxamp6MnA1TUlJNkxPM09zNDhNeng3X0lfeTNGNk9ydUZsbFAtWlU4b0ZESEhEMGZJcGtiVnI3dXh6MHhVSTh1ZWp6RDloLVVlRg?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "9ed11ab38ce5",
+      "title": "Secretaria da Saúde destaca a importância do acompanhamento pré-natal durante a gestação - Prefeitura de Capivari",
+      "published": "2026-12-03T13:47:02+00:00",
+      "summary": "Secretaria da Saúde destaca a importância do acompanhamento pré-natal durante a gestação&nbsp;&nbsp;Prefeitura de Capivari",
+      "sources": [
+        {
+          "name": "Prefeitura de Capivari",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemJVVlRTbHJKLU9DSkwxWXRoSmZYMXZIMXhfQm84ejl6Z3pDMVdJTjdhSFU5Q2hWeXlRZmZ4ZnF3Q3JiZWFsSXlvRU5hb2tKa1FNUF9FeDlHRk5pdjVHRDQwT29DNFVnUXBLdENIWmVRMUVOYjZoYTBXUXNsejFEeEJ6Q2ZDX0tjc3VuR1BYNklraVhKR2NRenNueFRibWoxOEdkWUlMZ2JiLVdFM3VNRndSYUczMTRfUjJIdWFoSWw?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
+    },
+    {
+      "id": "68c0d91c3b08",
+      "title": "Suvisa lança agenda estratégica e projeta ações da vigilância em saúde na Bahia até 2031 - ba.gov.br",
+      "published": "2026-12-02T19:57:15+00:00",
+      "summary": "Suvisa lança agenda estratégica e projeta ações da vigilância em saúde na Bahia até 2031&nbsp;&nbsp;ba.gov.br",
+      "sources": [
+        {
+          "name": "ba.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVZjaUdhRm01MkwxMC03akF5MmpjZF9FTmp5elAzbVNKa0h1S1ZjSHAyTXZFLXBIamlvM1B4Yy1WRHN3MTNnVDFUSGtqR2pSaHhiN2VpWGJ5UXFfYjdYWWZSRkZkdEZDS1pQcVhxLTdPMkFLdmdYWEtpcEcyNDlDZV9rQ0RaWGEzM3RLeDhRRGZtdmVpTXN4LVdHWWlEdFlqNmM5VWVaQlZUMS1QYjI4dDhwa0U1b2cxajNmWEgxM2dibTg?oc=5"
+        }
+      ],
+      "query": "doença falciforme"
     },
     {
       "id": "e7b0b638fe34",
@@ -103,20 +363,7 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
-    },
-    {
-      "id": "89a6ee1d00fd",
-      "title": "Após a detecção de um caso de meningite meningocócica, a província de Ca Mau rastreou com urgência 307 pessoas que tiveram contato com o paciente. - Vietnam.vn",
-      "published": "2026-12-04T08:46:30+00:00",
-      "summary": "Após a detecção de um caso de meningite meningocócica, a província de Ca Mau rastreou com urgência 307 pessoas que tiveram contato com o paciente.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzcyYzRoWFdad2lNcVdtdFM3R09MM2ZwTkpBTzVOTWh5bGxNX3pOazJCRGp2c2RsenE2ejFJQmlPc2lIN29CUnJ1RGYxYUhiazctT1h0bHNlQzc3NGtCZzJ2eG1YLWZiSXR3QTNlSWZaaGt4bUxVYzhtRk1RSjFVM01tRC0yNXZtdkFmQkNkVkhCbEUzcVA0OHk2N1hKM0t2cWFGYw?oc=5"
-        }
-      ],
-      "query": "meningite meningocócica"
+      "query": "doença meningocócica"
     },
     {
       "id": "49c469521141",
@@ -129,33 +376,7 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
-    },
-    {
-      "id": "3e677f257133",
-      "title": "Contenção e tratamento de casos de meningite meningocócica na comuna de Luong The Tran. - Vietnam.vn",
-      "published": "2026-12-04T06:46:35+00:00",
-      "summary": "Contenção e tratamento de casos de meningite meningocócica na comuna de Luong The Tran.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk1fMXZ1MXFxcWhTSWtYOVV2WWZ3VDRHNWlPb2FKRkZhZ3duaEdfV1Z0bnEtdlVUdXE4M25fNTczMzM3VTNKUkNXRThqNENxQU5ZVnNCdVpfNXBGa2lGTXpGSlhQTU5lQWlnUmRqNXhNdWlVOXNiOW9OTFFzcUVkNnlpbjVQNmJBVlpYN19OcjU4MmV4?oc=5"
-        }
-      ],
-      "query": "meningite meningocócica"
-    },
-    {
-      "id": "ed6037b818e4",
-      "title": "Menino com suspeita de meningite meningocócica; mais de 300 pessoas precisaram de antibióticos. - Vietnam.vn",
-      "published": "2026-12-04T03:43:46+00:00",
-      "summary": "Menino com suspeita de meningite meningocócica; mais de 300 pessoas precisaram de antibióticos.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE05cERBTGcyWC00OEFDa1VEYjZOcERWcnExNjlGRHBEM2ZmTDZ2M3Bnel9aWTNpQTFTRlFSZmZVQk14Ql8taWFibjFma1RuUXRwMjBNOF96SXhZUk1ORmhzN2VPUUpjdmFaMVVwdG5TLS1vQ1Y2ZnBsX0RfMmFzdko1RWRpSUVkaElkRzB4N1I1d2gxbDJ6MA?oc=5"
-        }
-      ],
-      "query": "meningite meningocócica"
+      "query": "doença meningocócica"
     },
     {
       "id": "e33206c2fe08",
@@ -168,7 +389,46 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMC05dXdlNmtsd3QwYzljMEgwMk5CM2g0Y3dxSkxqNFhDN2hCTXUtZU9IRTJ0WDU0Q0JIQnZZZUlPZkJQUjF6YVdJOGc5ZWo5YXBTTENNVHAwNVdZRmp4ZGlDTUxGSEp3ZEVBY01nVV9nZGJzWE5SdTJFWTFxZTBLOUNQOElaZnJ3NXJoZzIybkpSbUxValJEbURkcm5yUQ?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
+      "query": "doença meningocócica"
+    },
+    {
+      "id": "d87aeec23273",
+      "title": "Sesau abre consulta pública sobre Plano Estadual de Enfrentamento à Doença Meningocócica - Sertão na Hora",
+      "published": "2026-12-03T11:44:00+00:00",
+      "summary": "Sesau abre consulta pública sobre Plano Estadual de Enfrentamento à Doença Meningocócica&nbsp;&nbsp;Sertão na Hora",
+      "sources": [
+        {
+          "name": "Sertão na Hora",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVp1anFxaUtpblhjOWN0c2J4N25OUHBDZU5BUVJiMGlMdkZTd3BGLVNocFVlYl9DdUdxeVNvbFl2UnpYdW5iTEFpZE5JUHhpcWx2RXBDNFQ2VnJyT1NQYkM5M0dqTGRCRVI2djkzeTBLQkZUVThfTkQ1ZmpwaUVGejZQRDBkbm9rNDZTc0RhNXY5MENiRGRieHBMOUVRd2dUaW8yQ0c1cTJQTi1oY24zdDZZel9aeXRP0gG-AUFVX3lxTE4xVG44Vld4eUR4RFNLby1qNmRuTDFlYmpnc0Z4VGM4MXVHVmJxNzAtdXNwNWRYU1JzS19VWjJGUi1zaHNLWGpKbk5ETXE1ektsRi1JNll6cWpzSmRDSzA4Y0RBZzRWczRfZ0FvX3gtTm1fbjNabkdabVI1RjJVZEJfZE1jMml2a0luUnBVMTlybWdhNzBTU0o1NjdzRXhPZHNCbzNlVjROdkR3aVItOHhuQ0tyQVF0MzVJVVhPR0E?oc=5"
+        }
+      ],
+      "query": "doença meningocócica"
+    },
+    {
+      "id": "2090deed880b",
+      "title": "Alagoas tem 3ª maior incidência de meningite e abre consulta pública - TV Sim Brasil",
+      "published": "2026-12-03T10:06:03+00:00",
+      "summary": "Alagoas tem 3ª maior incidência de meningite e abre consulta pública&nbsp;&nbsp;TV Sim Brasil",
+      "sources": [
+        {
+          "name": "TV Sim Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXRybDU0N2M0RmJfLVdUM3pQSm4wNTZULU9yMW1XR2xOSTNQSVBpVjhCdzdvbms4WTJ1OW11dmU1anZxcW94M2h4Y285ZnBjZUlqdGxfa3J6YjJnQmNta0NvRm1HV3VUbm8yNEVWRndQbmhSQ2F1dXZOUm5FZjBTa0xaX0NtWU1yN0VRSjhnX1EyWmRnMXM5TXpSZHluYXhNZndxdkV2LTVvUjRmdjBSbTBrMGVOMUtKaFd6Umdn?oc=5"
+        }
+      ],
+      "query": "doença meningocócica"
+    },
+    {
+      "id": "451c254460d0",
+      "title": "SC registra 50 casos de doença meningocócica até outubro - ND Mais",
+      "published": "2026-12-02T19:40:34+00:00",
+      "summary": "SC registra 50 casos de doença meningocócica até outubro&nbsp;&nbsp;ND Mais",
+      "sources": [
+        {
+          "name": "ND Mais",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5"
+        }
+      ],
+      "query": "doença meningocócica"
     },
     {
       "id": "e0b2bead8005",
@@ -181,865 +441,111 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
+      "query": "doença meningocócica"
     },
     {
-      "id": "3d01c21b700c",
-      "title": "Saúde emite alerta após mudança no perfil da meningite em SC - Rádio Centro Oeste",
-      "published": "2026-12-02T09:48:01+00:00",
-      "summary": "Saúde emite alerta após mudança no perfil da meningite em SC&nbsp;&nbsp;Rádio Centro Oeste",
+      "id": "6841af5158a4",
+      "title": "Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce - Rádio Clube de Canoinhas",
+      "published": "2026-12-02T12:20:53+00:00",
+      "summary": "Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce&nbsp;&nbsp;Rádio Clube de Canoinhas",
       "sources": [
         {
-          "name": "Rádio Centro Oeste",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0FJaGRES3R4Wi1lbzI2MG8wbm8zSDJhZWk5TktQcEFncEh4bk5FWUJvcGxaZmZUTFZTX3ljTEg1QWJ0VC1GVFExQ3dicGdKODlRd3RlSnAwU3M4YmRKY192bUpTWDNiWVZOOFZaY19FaWpGem8yeVFJZ2tlWXNvOVdYQ3F5RDhNcGVtX0ZrbHE4aThKc0RyNFFR?oc=5"
+          "name": "Rádio Clube de Canoinhas",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5"
         }
       ],
-      "query": "meningite meningocócica"
+      "query": "doença meningocócica"
     },
     {
-      "id": "350e4b732211",
-      "title": "Menopausa antes dos 45? Dr. Stemberg Oliveira explica os sinais que podem aparecer anos antes da última menstruação - Jornal de Brasília",
-      "published": "2026-12-04T20:00:00+00:00",
-      "summary": "Menopausa antes dos 45? Dr. Stemberg Oliveira explica os sinais que podem aparecer anos antes da última menstruação&nbsp;&nbsp;Jornal de Brasília",
+      "id": "4d1a7780c33a",
+      "title": "Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido - Jornal Conexão",
+      "published": "2026-12-02T11:53:34+00:00",
+      "summary": "Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido&nbsp;&nbsp;Jornal Conexão",
       "sources": [
         {
-          "name": "Jornal de Brasília",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM1RzcDNhOHpwb3YwRkRfRkY5cFVxR1h3eW5kTTMzOUkzTHJHSlh4WmlXZHV2aWZaRkJfLU9GbVNWYXlOblFZZzA0VFRMMUJ1dkwtZnFfYnkzb1Budk94SDk4eWxfWHdwZFNkZWY4bjJMLTd5UElwZVo5MlgtX2w4eHNxU3QzbEVPeWEyMlVnTVRmR1RKOGdudGpwTTNBTEV0OFJZZ0Y0bUdmTkxUTHUyWmk2d1JrM2w3TThMd1ZIeS1idjlwVlRDaU13UVZpbS05U242U1B4QXd6a2RXYTdqeEIzakFDMzdvd3V0S1ZvS2RBSkVxcnJfa1BCNUZQZWwya1c2OQ?oc=5"
+          "name": "Jornal Conexão",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5"
         }
       ],
-      "query": "menopausa precoce"
+      "query": "doença meningocócica"
     },
     {
-      "id": "10749ccd7352",
-      "title": "Fratura de Gisele Bündchen acende alerta: por que nem mesmo uma rotina fitness protege totalmente os ossos? - Correio Braziliense",
-      "published": "2026-12-03T10:16:00+00:00",
-      "summary": "Fratura de Gisele Bündchen acende alerta: por que nem mesmo uma rotina fitness protege totalmente os ossos?&nbsp;&nbsp;Correio Braziliense",
+      "id": "cc570277fcac",
+      "title": "ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce - Real News",
+      "published": "2026-12-02T11:38:24+00:00",
+      "summary": "ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce&nbsp;&nbsp;Real News",
       "sources": [
         {
-          "name": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRy1EdE9pYjJtTHhVYXVMU2dXa2tTR3RESFA3WVFuMmtPUzA1b2pzVUFaRmRkRE5WbFBsbzhWeUVlUEpPT3ZhZnNKekppNldsVlZudHRUY1MwMkFkbWdRR0VHQ0tMeUxjdnp5TXJwR3lRRGVDd1RrdUhWME1faEVDalBCZHQ3MDUxVkNZZXl5NmhQWVVQREl2R2hSbF93dEpvdHUwRHZ3S0xlTmt6MWd2b0hrQmt1R0JlNVZlV2ptd19SeC1ONUFVVVBJRjRZU1hXaHdPN2xpXzBQT3dnRGlNQjVTTjY5TTFHdlcwS0RLZ2RMNEx5X0hmN3RvZVFkemdSYkFWOFhtaGhMMHh6ODRnRDd0eEsxSVp0OWfSAZ8CQVVfeXFMTnpmX2s3T1NiTEg4OW1kRE5LQlo3NkRLNGhNSmItdTdKaTJJTlBqTV9QWnRqT21mSS1leGpVdjJmZlJlcmh1dE9feE45MVdEak9rMmx2dlBueERRNGNVRjdEUUxFbXBQalZNRURjNkpKaTIwbXRnZXkxTjVJSFVEMElTa1h2R09ETVk3TXh0UWVqaDZSVHB6WTNGbkgxdmpPYmM4eDFLWW9lTGlENlhGV1NXdE4xOWpNLTBsc2JCVnhZcTd3dWVYYlFOb2ZlRTkzQWozSVhzazg4dDVMbEczaHhXSS1OcnNsclM1b3NWcnBxYXIwTDFOX3Y1UTl3Wl9RSFh1ZU5SeDlyelNTSHdCblhldDBCMGhPS2RNVjVUNVE?oc=5"
+          "name": "Real News",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5"
         }
       ],
-      "query": "menopausa precoce"
+      "query": "doença meningocócica"
     },
     {
-      "id": "46725b44bf91",
-      "title": "ALMG aprova terapia de reposição hormonal no SUS para mulheres na menopausa - BHAZ",
-      "published": "2026-12-02T19:58:00+00:00",
-      "summary": "ALMG aprova terapia de reposição hormonal no SUS para mulheres na menopausa&nbsp;&nbsp;BHAZ",
-      "sources": [
-        {
-          "name": "BHAZ",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdngxSGMyX2tIUzEyZXVyWUlFSG1DT2xQNlM3QU02bE5zc2sya0QwWG1sR3hoeVF5bDNoVWJ1M3loNFVuQTlYRFViVEV0R3VIWUR5aDV1UkNuSGRmejBiWUg1aXdoSTR4MDdIbzV2ZE1nWnFESlpzV0RzU09rSVJ0dm9CMXJGSlF6TDJkby1iVnRxZ3kxMU8wcFNVQ3gwaGZRN0dJMHV6YmRyRVpsV1ZBd01Td3RzUTA?oc=5"
-        }
-      ],
-      "query": "menopausa precoce"
-    },
-    {
-      "id": "dd895cc85a17",
-      "title": "O skincare diário de Angélica, aos 53 anos, prioriza o cuidado com a pele do rosto: ‘Eu adoro comprar creme para a área do olho’ - Purepeople",
-      "published": "2026-12-02T14:03:00+00:00",
-      "summary": "O skincare diário de Angélica, aos 53 anos, prioriza o cuidado com a pele do rosto: ‘Eu adoro comprar creme para a área do olho’&nbsp;&nbsp;Purepeople",
-      "sources": [
-        {
-          "name": "Purepeople",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaW1BOE9JcnhKNHZLNW9GOHlXUElpM3R6MG9sU25HRjlZSFN2X3ozWjZ5OWowdXVfYThfcUZYeUpyMWFRYkNmOUhLQjFzYzAwOXFpd2NEWDFYSm9lUEZWNVBJejVMdnhSREtpdjVseXQwaWRFb2ZoeDRNbDMtdWF1dW5oTnNxWG9PUjgtNnY1OU01Tmxfa19IdzJfbWdYU0V1Wnc2SEtZNnpsYlQ4UnhZcEtEcFF5bWlOWndUbzFNcVJuQ3E3cXo1SER2ZFlrSklXNUxxLWpqMFhPSFBRS0xjZHVWN2JydlFVMTk3TUU3ZG1UNWVqckNqdWZ1MU5aZjM3VTJFQm5acVlxSGM2UUl6bUFR0gGXAkFVX3lxTE94Z1FHRk11NFZvRnBLalIwRUtOSGQyQ0FWR3BOODFZemlUdkJUQ3Q2T1Z2dHNiX3BqcGh3cGpUNW8yb3N6cHRJRENhc3YtSFNIenUza3g5dWpEYlRXWVY3WlVBemNKQTlSaU5tVFBXMFUxZjdKNEJNYnVON1FRRlhrTEJFcThuZURBVmJ4c3c0YzFxM1JNa0QxRzZqTjFwUk9ZR2RlWUd1aFhHNVphUVlJN05ZZjVpcVNFSmhwZlhmTGVWY2F4MHBJYm8zQ1BkVFVvZmY0cVFqRXVadnd3SjBBNklBLWRlZGlfNGR4MWFaSE1uc1JOeUloS05YUWQ3TENyXzN2RzBaN2FHdHFZT29vd1ZzLTVkMA?oc=5"
-        }
-      ],
-      "query": "menopausa precoce"
-    },
-    {
-      "id": "0659e74e4c21",
-      "title": "Colesterol: o que seus exames atuais não mostram sobre o coração - Folha Vitória",
-      "published": "2026-12-01T12:00:00+00:00",
-      "summary": "Colesterol: o que seus exames atuais não mostram sobre o coração&nbsp;&nbsp;Folha Vitória",
-      "sources": [
-        {
-          "name": "Folha Vitória",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ2hVeTJXX3Zsck9ZSUY5ZDk0N1g4ZWtQb0JOdmFNOV9Od0Nlck5Wc0dTVENQaTFHbGgwVWw5TDF1Slc0M1JhZ1RON2tlck8wWkVfb3V2TGMwaVpUcGh5YmlUX29vd3U0b3lGTDdQQnFmcEJOUGVic1BjcjJBdTV0eEZ5Nm9CQ2hQN3dnWnRxWFFYSXFKTmtyWnZDdk4xZFJVUFd3Zg?oc=5"
-        }
-      ],
-      "query": "menopausa precoce"
-    },
-    {
-      "id": "c139940d99c0",
-      "title": "HIV: mulheres representam 53% dos infectados no mundo e enfrentam novos desafios na menopausa - Febrasgo",
-      "published": "2026-12-01T00:43:03+00:00",
-      "summary": "HIV: mulheres representam 53% dos infectados no mundo e enfrentam novos desafios na menopausa&nbsp;&nbsp;Febrasgo",
-      "sources": [
-        {
-          "name": "Febrasgo",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRWRKcDZHQUUySDdMazlBcFZZQ1c1azI2cW5wa2JsNjJhUW9QR2JrOWFYWXJ4eUFITjlaSUFkbmlUSHFXQ3RldE1ubEFyNjg2bk5IYkxDTXRkdDJubXh6U3U4RjlocnpKMDBRblU2cEFYaXQzbDNOUDZId1BJZ1RxbDVlRHotblpCbHZfd0hmNjJ2al93a0c3Y1hXQWY2T3Y1VEotZ09ENlUwWmJXWGR6dkhkVTFkaHZPVmI0WXNHN1IzZTlsUDdv?oc=5"
-        }
-      ],
-      "query": "menopausa precoce"
-    },
-    {
-      "id": "2f2f5289f483",
-      "title": "Menopausa antes dos 40: o que isso tem a ver com o risco de diabetes - Folha de Curitiba",
-      "published": "2026-11-30T17:12:00+00:00",
-      "summary": "Menopausa antes dos 40: o que isso tem a ver com o risco de diabetes&nbsp;&nbsp;Folha de Curitiba",
-      "sources": [
-        {
-          "name": "Folha de Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5"
-        }
-      ],
-      "query": "menopausa precoce"
-    },
-    {
-      "id": "cb4d8d40351a",
-      "title": "Ataques russos espalham amianto e ampliam risco à saúde na Ucrânia - UOL Notícias",
-      "published": "2026-12-02T01:10:52+00:00",
-      "summary": "Ataques russos espalham amianto e ampliam risco à saúde na Ucrânia&nbsp;&nbsp;UOL Notícias",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORlIxVFk1MmRCVlpRQ0JjSTN1ZjVzTkhYRnVQUWlvck5Na05YYlR5aDlKX1IxU3UwWnhhV3FWRUx1Wm1NS3JtWGZVZHJYX0Z3eDJqeXFCWXd0NHhnc2dNNWlOelozOTJvU1RLYUZMbjVRNFpUNHJ4a1V1ekYtQUZfYkhGUkx0dENzMWQxU2dFYUpHZ0Z6NVRWdGVuMTN1T0FZaGdRRkdPZEtRNkJxU29PMkItWUpqTHdHa3lUc25uQ2VCczQ3dVFaM210WE9TZFk5YnE1Rk9fcEc?oc=5"
-        }
-      ],
-      "query": "mesotelioma"
-    },
-    {
-      "id": "ff5662b67987",
-      "title": "Cientistas criam chip multi-órgãos que revela como o câncer se espalha pelo corpo humano - Exame",
-      "published": "2026-12-05T14:07:35+00:00",
-      "summary": "Cientistas criam chip multi-órgãos que revela como o câncer se espalha pelo corpo humano&nbsp;&nbsp;Exame",
-      "sources": [
-        {
-          "name": "Exame",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDhtSWdiczNSQ1dIdDJlRlV5ZFo1TUR1SUtJaEp3SmpHdHlyQ016clAtcmNkUmUwX1IzLU5hMUlDN200S0k2WW9tSHRYMERfYlowWUl1QkFBS0stektOX0FKU1hkRlk5cE1yYVR2NUpvb1dVMzh2bXZwYldBUDBQaUhJM0cxd05GdHdSNGhQZV9CYWNMd3hHZndUMkNnUjJzWFZiZ2lUUUJsbkVaTVRsOUNudnFuQQ?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "0a0f82d76c59",
-      "title": "Proteína do sangue ajuda câncer de mama agressivo a se espalhar pelo corpo - Tribuna do Paraná",
-      "published": "2026-12-04T16:07:00+00:00",
-      "summary": "Proteína do sangue ajuda câncer de mama agressivo a se espalhar pelo corpo&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "7e58367fbbd1",
-      "title": "Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada - bra1.com.br",
-      "published": "2026-12-04T15:42:00+00:00",
-      "summary": "Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada&nbsp;&nbsp;bra1.com.br",
-      "sources": [
-        {
-          "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "eb97b277b1b5",
-      "title": "Um dia após completar um Ironman, Cesar Aarão descobriu um câncer com metástase; sua travessia até a Maratona de Nova York vira livro - Jornal O candeeiro",
-      "published": "2026-12-04T15:13:59+00:00",
-      "summary": "Um dia após completar um Ironman, Cesar Aarão descobriu um câncer com metástase; sua travessia até a Maratona de Nova York vira livro&nbsp;&nbsp;Jornal O candeeiro",
-      "sources": [
-        {
-          "name": "Jornal O candeeiro",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "fd2be7fab6ee",
-      "title": "Tratamento contra um câncer mamário em metástase - Vakinha",
-      "published": "2026-12-04T12:03:25+00:00",
-      "summary": "Tratamento contra um câncer mamário em metástase&nbsp;&nbsp;Vakinha",
-      "sources": [
-        {
-          "name": "Vakinha",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1JfSGswVk1XY19Qb1NtZlFvcURPNURvVjRGV0w0NjhiTTlNblZWTGV3UTZZbEdQTHJYb1RZVzladURUSUlXcENLX2ptSHBFbVFMMnpObTR6NERudmhNbHBhQm1kT2ptM0cwTmo5cExXZ0V0WGp3clZuNmN3QUJ6cVh0a3h3ekdCM3BPTTRzUkpYdzlUeDkxR3JXazI3RlY3dXpQcDRPdU51bFBVTEpSa3pfMXItMFRLMzkteQ?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "399e4a0ae9b1",
-      "title": "Marilynn, 75 anos: \"Tive câncer com metástase e virei fisiculturista; após 16 semanas de treino, conquistei o 1º lugar\" - Terra",
-      "published": "2026-12-03T14:39:44+00:00",
-      "summary": "Marilynn, 75 anos: \"Tive câncer com metástase e virei fisiculturista; após 16 semanas de treino, conquistei o 1º lugar\"&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXhmd2p6bWJrU3Jvc0tGamFCdnJJTGRjRGxkcGtiaC1RV0FQT3dnRHRMOWRyb1h3OHVGcVVMc1lZTWdLM2RlcHZWVjVidjRtLWFMLUVwMTRWejZra3RxY1pWY3JxYnlRMDREa2NyZHZhOVl1a2Y0QjNPeGp1U3BDTTRCdlkyOUlUeWV4UkV3SVhHSTlRVjdUa2VsaWNPdFNRelNPcTVfbXZmZFNCa3JtYVpYd3VEeXlEbnlyR1hjVUl3NzVveFhHdEkyZHRmcndDSzNQVWZRRHZLSWt3dXQycno2dTBwY2Zjdkd5N0g0ei0zUXhKZnZ4YWk2SzR4cVAtSFlsZ2ZCNGJONGpRSGdJWEZOR1cyRTQ?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "8106f8f8b5c0",
-      "title": "Marilynn, 75 anos: “Tive câncer com metástase e virei fisiculturista; após 16 semanas de treino, conquistei o 1º lugar” - Xataka Brasil",
-      "published": "2026-12-03T14:30:24+00:00",
-      "summary": "Marilynn, 75 anos: “Tive câncer com metástase e virei fisiculturista; após 16 semanas de treino, conquistei o 1º lugar”&nbsp;&nbsp;Xataka Brasil",
-      "sources": [
-        {
-          "name": "Xataka Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMlVBb2VuOWZHU2FvMWU5d28zekltNVMySjdWbkJZcnZWWkhvd1pQNmhTQUdJWmo3NnhiRGhkaUdfZHBuNGpTNGR1T1BMUEFzamd0WWdKYkZnVXZhdkc4RDNzMWJyQ3BxVnlKNElzMHBpUDVNMVVIdF9QblB0SGJpTjBmQzhZRC1XNXE0LWVJa09HVDIydzR2R1MxQ3pXSUpYY28zNHkyZTdxbFk2QTl5UFN0MTBuemQtOWlVcWpMRFhnSWJTQ3JuOTkxTWxPODhYeFo0NHJ4Um54M2M?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "cfd47f2a2ba4",
-      "title": "Com câncer avançado, Tio Delso precisa de oxigênio quase o dia todo - Terra",
-      "published": "2026-12-03T13:01:00+00:00",
-      "summary": "Com câncer avançado, Tio Delso precisa de oxigênio quase o dia todo&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdlRNWUVEaEJJYm0xMFFwdWlwR2NZM0pLV1paUWJfRHNrQ0JSVXBIZVFEdE10QzZrcFZSLU1CMVFnMW40N2VfdmI4Q1NfU1BWM0lRWC1MWWZXM2hSRGw2N2ZjTkN1WklRV1VaRmJlSVVUQ1ZMVFF6aGRPSlpERGI0QVI5dFJ1el9kYmtvQWJIMEIzNmlaVHU3bkdvQ25iV3NNOFFRcTdsM1ZZN25YelVRX0hUWTRFUXN2MG9IMTZ5S2pFbTUyR201MjQwYlFKdjU1Y2U3dGJuOWl2Z2Z4RUM0?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "c347d1eea77d",
-      "title": "Hospital é condenado a pagar R$ 150 mil por não informar diagnóstico de câncer a paciente em Marília - G1",
-      "published": "2026-12-03T10:40:48+00:00",
-      "summary": "Hospital é condenado a pagar R$ 150 mil por não informar diagnóstico de câncer a paciente em Marília&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVdySHpFYU44U1h2NnhndHhOR2E3TE55WFdTYzVZZXY1Q2tjbklrVHdhWGl2Zm05WExMYk41c2tOOGxLN2YwNk5mOEozalU0QXhvN3lJZkRJV1hwbnNCeXpPcDA5YWh1c1NjdzFObEoxekVMYXh6WHdWZWZuejBnNk81bElJNTV4NG9La2ZtbkpleUZzZk9CdFVkSzY5YVZlYnJzeHJXbkdMZGJSTktEbk5oUnRFV21iWHpEOFAzQU5lWHhSbEpXVmpqQWNudTlvblAxQlJwdXJtelotX1QzMTMyOThtLW1KdmswN19xSXc3S2Rf0gGDAkFVX3lxTFBGei1mYXViWFM5MDdNN1RFejNCWW5sWHJVVlJxOU0xVXJPRFZIQ2hXRHBfc1JLNGZmUzJWbk5NbEJfRWpSay1LU1NZaVVzV3hWaDZBZUs2bXUtc245ZTFJRzA2SkFDVE5FSE5hUGlOQk51Tk1YT3ViblhjYVZ3aXNZS1hUSWkzRjZoWHloSXhyektUMGV1OW8tc1FCd2Rsdk51NTJpMTBSUjRUS3VvUnY4YldpYVI0ZE43cWJudlJRcUtTZFpwWno5YlRNZjBUQlB4RzRPQXVWWGhPZFNfYUFWU0MtY1RnQlNObFNYRTJybUhHcUVIcVF6dUFlZmI3R3RnaHM?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "63baeea046b4",
-      "title": "Viagra pode cortar o colesterol que alimenta a metástase do câncer - O Cafezinho",
-      "published": "2026-12-03T08:15:00+00:00",
-      "summary": "Viagra pode cortar o colesterol que alimenta a metástase do câncer&nbsp;&nbsp;O Cafezinho",
-      "sources": [
-        {
-          "name": "O Cafezinho",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5"
-        }
-      ],
-      "query": "metástase"
-    },
-    {
-      "id": "7f3b4cf2ec1f",
-      "title": "Cosmópolis recebe cabine de fototerapia para tratar doenças de pele pelo SUS - TODODIA",
-      "published": "2026-12-01T19:01:12+00:00",
-      "summary": "Cosmópolis recebe cabine de fototerapia para tratar doenças de pele pelo SUS&nbsp;&nbsp;TODODIA",
-      "sources": [
-        {
-          "name": "TODODIA",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2JjMHNsRjhlZFFoelYtN2llbzZlR1ZsR01jZUlXQlMwbDJObTJia1liS0ZHb1ZiYWVDUm1XcjlUYUdDZG5yQ2xyMDdtUU4tUGwyeHN3d3ZTejV3VjRjMjVsNmctd20zaWUwdTdRWWtWVkFoek9xRDNwSHB1aHNmNjhZV1hxUF9RWTc2dE9yeUM3M3p1SndBdlBrTm1DVkZtZ3hYTnhjRmtKeWtrck9uaGhrOGRjVjVIMGln?oc=5"
-        }
-      ],
-      "query": "micose fungoide"
-    },
-    {
-      "id": "ad5379e9e70f",
-      "title": "Herdeiros de Eunício Oliveira devem receber R$ 1,58 mi da Câmara dos Deputados - A Voz de Santa Quitéria",
-      "published": "2026-12-03T19:28:06+00:00",
-      "summary": "Herdeiros de Eunício Oliveira devem receber R$ 1,58 mi da Câmara dos Deputados&nbsp;&nbsp;A Voz de Santa Quitéria",
-      "sources": [
-        {
-          "name": "A Voz de Santa Quitéria",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmQxQVZIWUZpM1J2RlZLamJ4alI4THk4Qjh2X29mOW9lNF9yZWk1eDdtdEpHRDd4N1FnckItaFZzM1VzM2lBazQzb1p4eXBqalFGd3l3bzcxMXBmNGtVX21ZdTJld2M1NjJldGFBX2lST3ZZYmVVcVNhV09CeFhYZU9tYUQ5X1ltNGs5TUpoYkRxNW9xSkM5TEo1d3NIS0ZTelQ4NDc2anFvMElLNWFiWXAzZ3lhQXNuc3l5V01OaW5naXlq?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "dcaf2989b912",
-      "title": "Eunício foi sepultado em Brasília ao lado do sogro, Paes de Andrade - O POVO",
-      "published": "2026-12-02T15:18:00+00:00",
-      "summary": "Eunício foi sepultado em Brasília ao lado do sogro, Paes de Andrade&nbsp;&nbsp;O POVO",
-      "sources": [
-        {
-          "name": "O POVO",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblB4czV4OFk0ZWxkTWIwaDUxREFFeHZ4UTlBdjVyWnB5RXo4VVpXZHdiN3ctNU1ERV9sQ1B3RXNYdGo4cTlEeFdpVkM5NUFoczZDTmJsX3lLdFBGeWNiOUtmY0NZYXdjLWxYdDdnblV0bFhIcWxDYjFLVFBJTDVKZEVrVy03TlNMOHMzbjVLdXQ5NHd6MDMtbFg5dFJGLWNKVFBlc09rRUNmMWYzaWIzTktVcw?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "046a491cc0b3",
-      "title": "Eunício Oliveira é velado no Congresso Nacional com presença de Lula e autoridades - REDE BRASIL DE TELEVISÃO",
-      "published": "2026-12-01T19:28:15+00:00",
-      "summary": "Eunício Oliveira é velado no Congresso Nacional com presença de Lula e autoridades&nbsp;&nbsp;REDE BRASIL DE TELEVISÃO",
-      "sources": [
-        {
-          "name": "REDE BRASIL DE TELEVISÃO",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTC1zdUZBaFlaTzNHV1A5ZThPc1B0X09oRHhqSHNEM1ZvaG9uQVVnUjl5c2pHSGtkYnBlVzllbk5tTm1KZ0YzLTVWZ3pPS1MxUkprVFpPdTBySUVDRldsckJGM19rcWtENy1obHFieVhlYXFiN1RTMlIxTnY1VlN5OVZIWFV0ZG54WGU0Y3ZmdHVMNW5zNlFkcjA1Rk1zTk9SQUlhUmlyMnpyUVI3VlU0MXVBQVNMTmM?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "34bb89538c98",
-      "title": "Lula e lideranças nacionais choram a morte de Eunício Oliveira - MT HOJE",
-      "published": "2026-12-01T18:31:00+00:00",
-      "summary": "Lula e lideranças nacionais choram a morte de Eunício Oliveira&nbsp;&nbsp;MT HOJE",
-      "sources": [
-        {
-          "name": "MT HOJE",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFJ4T2VBYU11N1pwczVUUTNjczMtaEpEYUVIYkdkckEzVDZZcEFxVWRzSndmdEdCQy1PWFVjZTd2WXFjUDV6bVphblJQU2ZBNTBib3NocUwyRUdfamhPeUQzM2VTbzFqY2VnWGM1TFdWY0duSkhLZUoxM3R2MTdPZXl3Q21ZS0doUUYzVFJSdkJBNEszSDZhZzJBR2pIQzBPREJTejAteFg3Ymc?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "a411876b8e5f",
-      "title": "Lula, parlamentares e ministros participam do velório de Eunício Oliveira - Terra",
-      "published": "2026-12-01T17:44:00+00:00",
-      "summary": "Lula, parlamentares e ministros participam do velório de Eunício Oliveira&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTTAycVMwR2FKSnVtWW1zcVI3bU53X1dnYnBsNmdyVXZhU0RqZzlaRzJtbXlnU3lqS1ZZcVpVWTZLeDI2allsNjVIQmNzVU5xaWRQMjhBQVk2RFY1NmxrN0lSV0Z3N1BOeUwtRWlvYm1jZTJzSWl4NXh1UXNkWS1vcTNIc0JGMEZ2V04yZHNDdDVJM3dha3VYSnpBZ2Zha3d6SW9ubVpLUFNBU1JYdWF3U1dYSE5nQVdvNjNmZkJfaEttMWNTNURyY0xoYTVSdU1xSU13dkpvdWI4ZDNXMXRLRVNhd0lCcGVuOUI0cHN0a1BjSjNzU1lBaDdCdXo?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "46063a2b0e86",
-      "title": "Lula comparece ao velório de Eunício Oliveira no Congresso Nacional, em Brasília - Sinal News",
-      "published": "2026-12-01T15:22:50+00:00",
-      "summary": "Lula comparece ao velório de Eunício Oliveira no Congresso Nacional, em Brasília&nbsp;&nbsp;Sinal News",
-      "sources": [
-        {
-          "name": "Sinal News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnBkR0x2R0dmd21JYUl4ZDJlcDJZQnI1YWhUcVlWaFlUck1qNThXTXg0VXNSNFBUQThBaGNTdmp6MDdJbEk0UFVhdzZpRFIwX3JMYjdjX0txN3dKcnlYWjhHcDFmZzlyeFY1eGk3UlhMODNkUUR5czVsN0VYbWJuLVRISzNDX0xiT1B1SU1HNXpzZE0wTkdGZ002LUo0cmR6MWY3R2Mxa3M?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "ac590660179b",
-      "title": "Eunício Oliveira é velado no Congresso Nacional - Claudio Dantas",
-      "published": "2026-12-01T13:50:00+00:00",
-      "summary": "Eunício Oliveira é velado no Congresso Nacional&nbsp;&nbsp;Claudio Dantas",
-      "sources": [
-        {
-          "name": "Claudio Dantas",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDQzl6aFRHOHozZ05Pa1FHSnlYek8tSXdjOC1kcmFVc2I0WDZfbDhTU1dsVG9xVjU4d1lKdkNiaThpRWVBVXJvM3BhOWNjM1lod1pBMU4yenYtNUNSTHh3UkVLWWlodll3cFNhWUY4N3g?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "75c77e830dc5",
-      "title": "Eunício Oliveira é velado no Congresso - Valor Econômico",
-      "published": "2026-12-01T13:32:36+00:00",
-      "summary": "Eunício Oliveira é velado no Congresso&nbsp;&nbsp;Valor Econômico",
-      "sources": [
-        {
-          "name": "Valor Econômico",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWpocF85SG9rOThqaF9QNDU5eWQ5SF9tMmplUDdteWZ1b3E3RmVUUkIxODNWZGFvOWhINXprUHluaXhZRDRlOHdhNGhSQTlzUkxtR3BnZVctSkJlV095SnNiNGZzcEZfazNHeWJzNi1VdGdDNUlkOG03eGg5Z01DcmdHNzI0NnVsMi1rYzdhYnpvYy1MSkl2QtIBpwFBVV95cUxONUdlejhOVUFnVzh0WWs5MWZuczlxT3BUNDZJSW0xX3ZRVzE2a0k4eFd6YjBNLVZzb0dlWnpqZnNEYjYwOWJfajE2UlM3YTBuOWhIclkwNFpYUVhTV2Vid3o5YVFIeEtTU3VsX0hRUU51U3ktenFuOUFWbUgyd2YwNnAzV2pIMXN6SE1OZ0pIOTZQbl9hTHhNdGxnQlZlWUVWa2lOd0h6dw?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "74c4a5d3dd59",
-      "title": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado - REDE BRASIL DE TELEVISÃO",
-      "published": "2026-11-30T19:44:26+00:00",
-      "summary": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado&nbsp;&nbsp;REDE BRASIL DE TELEVISÃO",
-      "sources": [
-        {
-          "name": "REDE BRASIL DE TELEVISÃO",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXVNVUhOQktyWWp6NkNVNm9IU0pCbldXLThkTTlXOXFEQzhOdzE1TkhPanJlSDRWZEhoZ25fdVVHWlJ2dWJVVjQ1YlE1YkNncUZkMzNSZml0QVlhVGN2MDZpOVhCeTFhLW01NEVRaUlLTEU2MF9Ob1ozN09memVBeGNtdlpQMUZjMndPSHluVzJHSklPYXpsc01KVzhtemdi?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "03bf6380375c",
-      "title": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos - Portal Márcia Piovesan",
-      "published": "2026-11-30T17:10:48+00:00",
-      "summary": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos&nbsp;&nbsp;Portal Márcia Piovesan",
-      "sources": [
-        {
-          "name": "Portal Márcia Piovesan",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2hOcWRpSDBCV0RyRlVnTjRRVVhoaXZKUzJpYkF5NWJMQ2tTNk4wMThzTWFZX1owM1VqMHFxclFrYWFXNmNhRGFENlJvN2dfU1IxM2JuVEtpQ0NhTmFXbTdiOVBtWkFHVV9lY2pucHhWNWdza05KcFNuNF82U2J2TG4wU2pDVE1oN0FFZVdUNFhxdW1KcUJhOWZ3OGJPQ2pVOG1Nb2xyRllIb2F0VG0tUEFrOG02dkJjdm1VNTB0VQ?oc=5"
-        }
-      ],
-      "query": "mielodisplasia"
-    },
-    {
-      "id": "272cc8656dc4",
-      "title": "Atriz de Três Graças, Aline Fanju revela diagnóstico de câncer raro no sangue - Imirante.com",
-      "published": "2026-12-06T15:58:00+00:00",
-      "summary": "Atriz de Três Graças, Aline Fanju revela diagnóstico de câncer raro no sangue&nbsp;&nbsp;Imirante.com",
-      "sources": [
-        {
-          "name": "Imirante.com",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRzlvS2xja2hVdFo1OWhacU1xalVkVGs0SW5KTmhubnM5UnlaWl9FNlg3Vk13a1NIVEl1dkdvUkxjSW9NMjRqTmZXUHc0bG5kOTh6Tks1M1N1Z1k3c1ZVdnFCQTRfellqWGVVZ0lTWE9tVjVLaEhjVkdUVjBjYk12SnZCdHh6ZmpfQzVLeWpVOF9vUWJxX0ZfTXBkbThFUVFkZkdUWmtmZVptS2RjdFYxaWFSd0tSdTladkc3Ynh30gHDAUFVX3lxTE4wREhhdENvdW5YMHVBNWFYTkFtYk9GVDdsN0ZQampOVVk0NDJmVFRDVmRZYXVESUdXT3FkM0RqS3hfbjBSVk5zWGNPWEdHTW5kRlZhUUlMT2tuRUF4RWxfSGFrbkdRSHZQMWNuQ2lDQU9oR0Vqb3Y4VjdabnBaY3ZocTVhdUVDeUg5LXFyOEkwNTJPN1lTWWgxSWdJSngwcDdLQ294WFliME5YTTNxbVJHQTN5S1k5cXBsT1NuU0p1cXA5VQ?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "194e8fbafe8a",
-      "title": "‘Estou com câncer’, diz atriz Aline Fanju sobre diagnóstico de mieloma múltiplo - Diário do Centro do Mundo",
-      "published": "2026-12-06T02:06:24+00:00",
-      "summary": "‘Estou com câncer’, diz atriz Aline Fanju sobre diagnóstico de mieloma múltiplo&nbsp;&nbsp;Diário do Centro do Mundo",
-      "sources": [
-        {
-          "name": "Diário do Centro do Mundo",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2ctZGV1UXVwYkIzQjA0SHI3azV4bzdUWGlxU2tpY2paLUltQ1UxME9FbWhyM1VqcVNMQzZ0RjFIbHExVFpVcW1CTFlnR2hEUmRMOFNhM0hDZlQ4UURnMHpRVEdyb0lWQ2ZVWExhUlRlT1RuSkVfSllCbWpGdnJsTkdmWGU0b29sdnFjRXQ5dWxMbUtQeTZlVVF0MXlqRmxIWUpGR3ZR?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "80644eab43f3",
-      "title": "Mieloma múltiplo: entenda o câncer que afeta a medula óssea - ncnews.com.br",
-      "published": "2026-12-06T01:00:20+00:00",
-      "summary": "Mieloma múltiplo: entenda o câncer que afeta a medula óssea&nbsp;&nbsp;ncnews.com.br",
-      "sources": [
-        {
-          "name": "ncnews.com.br",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55YXo2d2lZaGk1VWZIRHlYMWlBLUVPSjVWUThmYmp1TUl1TjNubDBRRUlTTEdQSzJuVm4yekFIcVpVNTRkTzA0SkJsX3Znb0pWRWE3Vlc3a09lN0Vkck91bkE5VkpvR3gtQ3J0em5qT0d5NWtSV2c?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "4332556ee2e0",
-      "title": "Aline Fanju revela diagnóstico de mieloma múltiplo e compartilha batalha contra câncer raro em emocionante postagem nas redes sociais. - Repórter Maceió",
-      "published": "2026-12-05T23:45:00+00:00",
-      "summary": "Aline Fanju revela diagnóstico de mieloma múltiplo e compartilha batalha contra câncer raro em emocionante postagem nas redes sociais.&nbsp;&nbsp;Repórter Maceió",
-      "sources": [
-        {
-          "name": "Repórter Maceió",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSnNmSjVtdHQ5WC1IY0E1Ri1vYUwtQUNRLWphOVBsZklkandsekY3RTZ2b250U1lINXRMVkhqdzhPX0xEaWtiN3dQSFZSeDlFbEVXelR5Nm9YWkdnV291OUxET2ZCbl9CQ0FnWkcyTkR1d1J3VTVDVkxXdzBVbDB2NVNKYlJFNjA0NnlfTmFrNkczUFF4T3M1Z1JnS1ViUUxtUDlQQWpvZmhlaHpfcDhxbEdldjlmY0dzaWJPSl9JUnk5V20ySVB0cDltcTR1SXpJd28ySXNtRlpCWTByNmNKY0dxMUd1cFlya0pOTWVkYms4VGljV3V3?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "61d8f703d1b8",
-      "title": "Mieloma múltiplo: entenda o tipo raro de câncer no sangue diagnosticado na atriz Aline Fanju - Tribuna do Sertão",
-      "published": "2026-12-05T23:34:00+00:00",
-      "summary": "Mieloma múltiplo: entenda o tipo raro de câncer no sangue diagnosticado na atriz Aline Fanju&nbsp;&nbsp;Tribuna do Sertão",
-      "sources": [
-        {
-          "name": "Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYlNhNjNpOWhtZWRKazdINjNwSE5zNnFlZW1ZZHU2UXk2azdKUzBfQjJnZEE0S0QtcE16VVJfQVpLWGJWWkxPMlAtTnhPOGZGVDNQMDZlc2duWGtVQ2dGa0NoZGE2Q050OHR6ZVluanJSNXZZYnMxdm5tc3A2VDYzZUJteDNYSlNJMVp5RWNLRV8wZ19iaVZ2RGI5TDd5cDZYdS05OC1VR3FUZG1CUGY2cGE3aUtRWDlGaDIxdGo4eFA0QV9ESmNKSkRSS2xVNTZJQzNFU2I4Ri1KenlYS050R3pPZ3F4Um1nVDBfcmN0Zw?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "65ed3724fe11",
-      "title": "Mieloma múltiplo: entenda o tipo de câncer diagnosticado na atriz Aline Fanju - Meio News",
-      "published": "2026-12-05T22:54:30+00:00",
-      "summary": "Mieloma múltiplo: entenda o tipo de câncer diagnosticado na atriz Aline Fanju&nbsp;&nbsp;Meio News",
-      "sources": [
-        {
-          "name": "Meio News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTloZ05pbHc1WERhNnZNdWJYbmNnWmhidm9FOVJEMlk5YnU0Y3hicnVtWVZ2aG80SVowRmtTajBtV3RfZFBsRkROZVZUM3ZzTW40clhjTnhBVGlnbjdFU1dBTmJ2aW5uaW9MakpndEtGQVZITE04YXF3T3VvbFAyN0RmU1VUSXc2b3NyeWJWcUc0WmdoTHpfei1YNng3bklfN0J0cXpHckxDekVUdEJnYlJZS3EwUXpMaVHSAboBQVVfeXFMUFk5aGdOaWx3NVhEYTZ2TXViWG5jZ1poYnZvRTlSRDJZOWJ1NGN4YnJ1bVlWdmhvNElaMEZrU2owbVd0X2RQbEZETmVWVDN2c01uNHJYY054QVRpZ243RVNXQU5idmlubmlvTGpKZ3RLRkFWSExNOGFxd091b2xQMjdEZlNVVEl3Nm9zcnliVnFHNFpnaEx6X3otWDZ4N25JXzdCdHF6R3JMQ3pFVHRCZ2JSWUtxMFF6TGlR?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "bb144ccaeb71",
-      "title": "Mieloma múltiplo: por que o Brasil não sabe quantos casos tem - TV Sim Brasil",
-      "published": "2026-12-05T21:36:18+00:00",
-      "summary": "Mieloma múltiplo: por que o Brasil não sabe quantos casos tem&nbsp;&nbsp;TV Sim Brasil",
-      "sources": [
-        {
-          "name": "TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFhmeTJtaE1wdGdxdTcwSjVHX25OeDlWd0tILUg5NHh4emQxRzNhMEhjaFhZR2FXUktZcS1PWUx4SHpiRTdILTE1dGh1bjdGclNvSGpTb0JydDBIOHB3eWhGU0ppUUttTElRMDdKb3JGZFZyN1JxMjY5QjluTUxLNWwzUTNIYkJRTEU4TTZ2ZHpKWVFOaG1SeW51YjdzNzBPemJPTVQyWi0?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "6a4ce7d88567",
-      "title": "'Estou com câncer', diz atriz Aline Fanju sobre diagnóstico de mieloma múltiplo - redeutv.com.br",
-      "published": "2026-12-05T21:30:00+00:00",
-      "summary": "'Estou com câncer', diz atriz Aline Fanju sobre diagnóstico de mieloma múltiplo&nbsp;&nbsp;redeutv.com.br",
-      "sources": [
-        {
-          "name": "redeutv.com.br",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDBtTFF6em5pWjIxX3dxR0hMZmcwaEt6U080V3RoVHlqQ25OTmJaR3RneExTc3J1WWFVbFZIZW5zMHhfTG9oYXpqTkNwMjhRenJiLUp5LWZBR1ZNUlFaQ05sUTlWQ093b1JmT1hhSUdPSUN5aEpTRDlkMnU4SkJIQzhKYnNzLVNBQVNVN0hkQ3JkY21qbllyREhuR0FIV3NF?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "38106a13df2b",
-      "title": "Aline Fanju revela diagnóstico de câncer no sangue - bra1.com.br",
-      "published": "2026-12-05T21:05:00+00:00",
-      "summary": "Aline Fanju revela diagnóstico de câncer no sangue&nbsp;&nbsp;bra1.com.br",
-      "sources": [
-        {
-          "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "a862cbf805b7",
-      "title": "Mieloma múltiplo: Entenda o tipo raro de câncer no sangue diagnosticado na atriz Aline Fanju - O GLOBO",
-      "published": "2026-12-05T20:34:57+00:00",
-      "summary": "Mieloma múltiplo: Entenda o tipo raro de câncer no sangue diagnosticado na atriz Aline Fanju&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ZtamdXSC1JTkRfTHctSW5Ra0hFNmJsNkFhWHZpem5idGMwdVByWlYxNDhYTzBuenFpdC1pU1hiaF9rSW1aeXh5VlgyRzNGNFl0eEZMTk1MNlAwWS1qRWNhTGpBLWxSNmxRakRSQW9obWd2QWU4M3dWU1lpZGVVX3AxZjRIZFk2ZHZvdFBqWTRNWlFycFdTbGhlY0RBOFpSVFNuQWctMlpJdFlBbHVSeTRkUW1LcTJjZnZvaVFGdHA2blk0M3E5WG9yR3pVSnp0ZV9INHl2a21ieGhvQVgxetIB7wFBVV95cUxQZDg3b2d4aDEtOHpNYzNMTWZEUVFYb3FqM1l1cDRjSVR4ekdMa19MdnVzeUJJMXVkc2poVmxyRjB3bzlvSXR1WFZsaHd6cnk0SVRiVUQtbkMwUGZaLWFzR2t6U1lLc3lkdnNhOWFqTnZzZnZ6WlRidUNwaEhBclg4dVN4RlZDTVR6a0VjMmhmOWZ5SWdudXFzZVk1ZHRmV0NzRGJrMnNva1JXVjh1SnM1dHZ1X092M0twOW1rMUpvSlllcVFpNC1haFhaYmFSVV9HNHVobHZQQU96YWNPMTVwenRyQzNudTJGam4zLWZMOA?oc=5"
-        }
-      ],
-      "query": "mieloma"
-    },
-    {
-      "id": "df7b18885a0c",
-      "title": "Professor da Unipar integra programação do maior congresso de otorrinolaringologia do Brasil - UNIPAR",
-      "published": "2026-12-03T20:29:04+00:00",
-      "summary": "Professor da Unipar integra programação do maior congresso de otorrinolaringologia do Brasil&nbsp;&nbsp;UNIPAR",
-      "sources": [
-        {
-          "name": "UNIPAR",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTXBXZGxwVGlmRmdkZllyOW1YYXBlbE5jNzE1elh0TTl0OW4tNkJQLTRuWjRWd2huUkx0OEs0QzM5cFdtUE4zMF8zYk5pX2ZvNFB4TUtWb19yZkktMFZ2b3pxVXFwS2pJbzBUc0hBVndHZzRJVy1lZ0hNTlk3aFg1MXVCempWVGc3ZGh0TFRnU0M5TlV2QXgxeFhLcFEzRFVVeWtiTldDcDgwRmJwUHI4UGxldTRzeUU3OWg1bHpOMnQ0Zw?oc=5"
-        }
-      ],
-      "query": "migrânea"
-    },
-    {
-      "id": "c7dac6d5353a",
-      "title": "Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS - InfoMoney",
-      "published": "2026-12-02T11:39:05+00:00",
-      "summary": "Mendonça mantém prisão preventiva de dois alvos das investigações sobre INSS&nbsp;&nbsp;InfoMoney",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQODQ1dGpIR1F0MzY1c3BzOWJteHE5emFWQlBZN1I3SHNRSl9rS3NSRW9XdDNLYkVtQ1ZXRThBcGF6cVYzWFJ5MVdQTDkxVUo2NVh2eXRrU1YtYTFpLTY0bmVmcGNQQmdJY2pXbWk1VURtTU5xd0NJNUdFLTAweThhN2RkRzFiVDdjMTZUZnZ5V1lfa0ZGenZRdDZwOURnQU14RXRqR2ZsZVpUd1U2WFNYTXI5TdIBuAFBVV95cUxNdHVSSGtYRkNwdkdkcVdWZUZOQ2tZN2xQZFd3RnZHeDRZU3BnN0FHbkRzdENXRy0zSlYyUUFpc0laX2kyMXBnOEVxMlRwU1EwSGdHS0ZpdTl5SjFpSjFHN1BoeVFjdmRyUlU3eUtKNHVBU1luNTZxUjFYZWdMX1gyUjVGZnpWbF9ST2cxSWJoWkI4VGg4RXR6ZkVCUXZndk8zQ1A2NXA5UTVIckE3TlFSTEF3Z0N0Y3RS?oc=5"
-        }
-      ],
-      "query": "miocardiopatia"
-    },
-    {
-      "id": "0c13cb5e6de0",
-      "title": "STF vê abuso em recursos e mantém pena de \"mula\" do tráfico em MT - Folha 5",
-      "published": "2026-12-06T13:00:00+00:00",
-      "summary": "STF vê abuso em recursos e mantém pena de \"mula\" do tráfico em MT&nbsp;&nbsp;Folha 5",
-      "sources": [
-        {
-          "name": "Folha 5",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkMzVFllLXNzZTRON252RWl5S0hHSGNmQml1bWZtRElYbnpPN0lEWUlrZGhDd3c3N2E2YWsxcTM0ZkQ2ZVhCVVNhQjBheFBfbUI5YUNOMmNXMEZSbnRwQ2o0RWFIOEZnWXk3LVMwbjVZQmZSR0Rfb044bHYxQWg5bmh0RVhrd01mYlhwaVZvUWN3SHZMbkUxY0ZUaGRzcFdNMTRjczVB?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "7bcbb1b24b1b",
-      "title": "Desde os anos 1930, mulas descem uma trilha do Grand Canyon levando cartas e encomendas a uma aldeia no fundo do desfiladeiro - Canal Rural",
-      "published": "2026-12-06T00:17:00+00:00",
-      "summary": "Desde os anos 1930, mulas descem uma trilha do Grand Canyon levando cartas e encomendas a uma aldeia no fundo do desfiladeiro&nbsp;&nbsp;Canal Rural",
-      "sources": [
-        {
-          "name": "Canal Rural",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWkNoelltMkxuSmdnVlV3aHhWbGtWeVdMSXFkOVJpaXlHLUUzRzh1ZzhLaXpCdzI4ckdJZ3k1OEJkeGx1V25NT3VkUWhfUjEzdE1LU24tUUJUTTFjVFdDRWUzMTMzaFNjd242VVNpRkQ5eUthdnExbldfci1TVHE5SGU2OHFVQW1tNTdabU03OHctY3A5a3VubmFlZ3Y1Y2NvYy12STExLS1qM19XbTd6V0hIaGFxeE5OT2pNbzZsTngxbEF1NG9vU1l2dGduM0tPa3F2VGxPYklWWTlOcFhtVldYVVVMMExQUXRZcjNUWGpaWWJseDZDLXZlc3ZkQVlnQ0tDTnI3TS1Xb3c?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "2ed03000c62c",
-      "title": "MultiArte leva espetáculo circense a estudantes durante culminância de projeto de leitura em Rio Branco - REDE BRASIL DE TELEVISÃO",
-      "published": "2026-12-04T02:13:00+00:00",
-      "summary": "MultiArte leva espetáculo circense a estudantes durante culminância de projeto de leitura em Rio Branco&nbsp;&nbsp;REDE BRASIL DE TELEVISÃO",
-      "sources": [
-        {
-          "name": "REDE BRASIL DE TELEVISÃO",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDlTQkJwTl83dnJTVlhMajI5X3JkaEltWl9vWnFHRkNfYmlpdFJHQ0k4dXJncGZFaWJzZUhoUkwzQjAzZ1JSMW5femtadW9OcHJvbEhITXdFRWdLN2pDS2ExaVVfRjJzcHBPcXdYVk5uRXpkRjBrcldUd2pjMlZLaFduYmZpSlhxLXNHSnJuelNpNm9XSl9jWHZydzVWc1RMMXB6YkxYcDZGUEJibVBZamRoNlpjMjBqNnFpQTlkVFRDUS1EdldHRjJBWWFvVlB3c0R1UXFYaXA?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "ffeeecc601d0",
-      "title": "Justiça condena estado do RN a pagar R$ 50 mil por prisão errada de paraibano confundido com criminoso - G1",
-      "published": "2026-12-03T23:36:14+00:00",
-      "summary": "Justiça condena estado do RN a pagar R$ 50 mil por prisão errada de paraibano confundido com criminoso&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZDZNemxoZUhpLTRfdXdkQlBCZzhDX1FjSHlNcnFBVElZQ2FZVW54WnBMLWpVNmxZeW1FblF0c0lPdkUtV1FCV0NPNTk0Zy1zSDJCRVJjTjhoY21LZ0dRaWt3MFZUSjVqa0hMcVVhOFpHVHZvS1FaTE5Idk1hTDZjOHVDWm9DeF9ZV1VreVlKU2tFT2J2SEQwMkNnZmVRbnd1S1JfNU00bjFSYVkwTEJtRGM2UjNSdHltblpkMVlTcjEzbzYzeDdFWmlnUk9mTWkwempGRVJ1Q1gyMEdnd2x1MkhHajUwdVRpZkJRenVB0gH8AUFVX3lxTFA5QU9KRWREX0JSRG5mZVdYR3pKRHlrRzlIb3FJcWRlQjdTcDJFc25SMm5sRl9ZMDJHSWFZTnF1aDFNbUZ5aURwNDl2TUpfRDRFOHdBLXA2dkllMUxTR1FTU1pZODVSVE9CYjZRSGxTUFZVbnZLV0o2ajNxMEtNZ1ZKMVJ5WXdXbS1PUVgyZUJLM25vNjl5a3E0a085TWM3ZHE1VVJtclFYSEIxWG45amgzWjAydnZpSW9vODdmbDl1d3ZtLVZHQ2NQT0g3MmN2WXdWTi1QU3JpdDMyTmh3WURwRWdaX0xEVDJPSnNxTTN2YTN0b1ZQcUMweW1Ycw?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "1d8604445441",
-      "title": "Espetáculo circense reúne mais de 200 estudantes em projeto de leitura de escola em Rio Branco - A Gazeta do Acre",
-      "published": "2026-12-03T22:18:55+00:00",
-      "summary": "Espetáculo circense reúne mais de 200 estudantes em projeto de leitura de escola em Rio Branco&nbsp;&nbsp;A Gazeta do Acre",
-      "sources": [
-        {
-          "name": "A Gazeta do Acre",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZWM1Wkx2eGpJUXdIUFdiQnhwd3VuMzg4bkNhclJBUWVLMnNYZXBLaFQxa1g5eFFjMUFJVDhaNzdmRTB5TmZQOEFxSXQtRHFXNW5ybFo2RTNCdkZseWozZDBPSDAtWjVvTWV4RVFadEVxNnVXMTVqcllfOEt3MjA1ZDZZU0tzeURFRjVNdjNlazlCblVXWC1VTVdTTVFvNHdsV3l6V1ZqZGhjRHNuTXhMTndQZDFETi1jMUhIVEU0VXM3WmdDZDJvWDRzWk1XeDlFRTAybTJGbmZSRExB?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "d12287232f54",
-      "title": "Ferra Mula alerta sobre publicação falsa que anuncia costela à vontade por R$ 49,90 em Apucarana - Canal 38",
-      "published": "2026-12-02T18:43:53+00:00",
-      "summary": "Ferra Mula alerta sobre publicação falsa que anuncia costela à vontade por R$ 49,90 em Apucarana&nbsp;&nbsp;Canal 38",
-      "sources": [
-        {
-          "name": "Canal 38",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2hBRm1IV08xenM3ZkZmdFk1aWt1MmlSVU9RUFFUMnpySGNSbVFxRi05cE80VDZQR0NXMDNLSUI2SVVzUHh6MGlYYXQ1MS1ZOVMxWG5FR2lfWGl0YW9aeE9NbVJSVTAxVnJMR3FINHkwNFhZUWpjRnNXb2pXY0Z1M0MtOUVCY3Npa1BLa1pTVy1DcVVXUE82UFZsWUFCeTQyUDVWbS1tSExOU0tOYXhDb05qTFVVVFZwY3c?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "cc56d1a7908c",
-      "title": "\"Acho que ele gosta de estar em casa\": Filha de Clint Eastwood atualiza notícias sobre o pai, atualmente com 96 anos - AdoroCinema",
-      "published": "2026-12-01T21:14:50+00:00",
-      "summary": "\"Acho que ele gosta de estar em casa\": Filha de Clint Eastwood atualiza notícias sobre o pai, atualmente com 96 anos&nbsp;&nbsp;AdoroCinema",
-      "sources": [
-        {
-          "name": "AdoroCinema",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50WjhFLS1oUDlPSks0REJyUmUtSFJROWVuQ2pRby1OeXM4QXc1QXdLc3dfSFdVZ1FOemdzTnpsVDZXZFc0M1FsNTNmcloyZ3lKZHlUV29vZ2tKa1BDQ015bXdpc09FMjRZUzBBRkl2ZkLSAXZBVV95cUxNbW9PRF8wdWpFUl9xTzhWTXU4V25LVG1nQk02cGhDdG02ZUhkb0Q3eVhTN1VjT21LYnVzdXVGdzM5LWxBYjdJN1N6RnRqUVd0SGNtLUZyTlh2eVJuMEE4VDZpT3NHeFhUeGFMSjhDZ0pYRnlnZzBn?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "c249d6e5a568",
-      "title": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita - São Paulo para crianças",
-      "published": "2026-11-30T14:21:00+00:00",
-      "summary": "Expo Atlântica – Além das Lendas leva personagens do folclore brasileiro ao Parque Jardim da Luz; entrada é gratuita&nbsp;&nbsp;São Paulo para crianças",
-      "sources": [
-        {
-          "name": "São Paulo para crianças",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lZnEtYjVONWFLXzZJbUlsM3pEbWtsVWJQSHNmTVZyYllMRnFiQmtPdWQ5WjJIbWVmVi1KbUN0eW9DYUxRdWtsd09BRVBvVmVVcUEzOV9GSHU1WUJpR3FfTEtKU0FlYVVTbW9vX3ZEanZuZw?oc=5"
-        }
-      ],
-      "query": "mula"
-    },
-    {
-      "id": "657e23e8962b",
-      "title": "Capeba: a folha usada contra o fígado na Amazônia que a ciência testa contra o câncer de pele - Portal do Holanda",
-      "published": "2026-12-05T04:47:00+00:00",
-      "summary": "Capeba: a folha usada contra o fígado na Amazônia que a ciência testa contra o câncer de pele&nbsp;&nbsp;Portal do Holanda",
-      "sources": [
-        {
-          "name": "Portal do Holanda",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMENFelhfTExpYVdLQjU1ZmwxdDZjdVhxTE9FR09YZ1NudHV6SFpXUkRsQVlYYmJSdXBfbTFUbTZMVGZuVzMxLVZhREl3ZU8xRFVjN2RUeWlfNXJvMnRuUTdkT0c5d1gwaE5ySjdxTlZjMlNsOHRQZ0xyaFVUSW9hVVBCaTBnM2VzMmhScmJKUHBOYjBKMzdVOUF3QXBEaHlNRDV3ZWwzSzNLd3FreFdneUJlaWN0TTlKZmNCMVVQem1aNDJIT1ltOXBJYmJnakFERVdaUkdUMzlGVXdONkFmbWJSVjhrQQ?oc=5"
-        }
-      ],
-      "query": "má digestão"
-    },
-    {
-      "id": "fb02e97de1a4",
-      "title": "Exageros nas festas de fim de ano podem prejudicar a saúde; saiba como aproveitar as ceias sem culpa - Globo",
-      "published": "2026-12-03T19:11:04+00:00",
-      "summary": "Exageros nas festas de fim de ano podem prejudicar a saúde; saiba como aproveitar as ceias sem culpa&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWFMRW5JWFlUMGNlTklLOWxKM1I3NnVLY3Ixa3dFYmtNbXZZc1BuandqVXlnMkNUX0tLT0EteDd6ZldaVTExNEJHRnQ1a2Zqb0Q2QWNNaE4wQlhvUDIyaGgwS3BSREJtdWU2d05yZUxpa1VMc1R0MndzUVhyQ3Q2blVUVWtoVnFEemtFUG40Z0hVUnl6a3VUSk52dWVKbHRXNFQ3aGo5NXZvMXJKcDJCVjZrbGZfLVBuR19UblJ0VW13YlBIS2hVQzlqZktLQlR5TExtYmNVWDB5SW03cWlFT0RFTndmOGduRlo3eWhn0gH8AUFVX3lxTFBnUHpQbHlKSllERDRtdUtlTTJscXNOZ3JPN3duUHl3b1ltQXd2Wm1BQXVSdEl6MEhvaFRZa04zVUJIb0lxZVh4WGdQVVQ4c21BVkxyU0NwMl9sMF9SYk5GUzdTeGc2cXB2S1h4OHUzTFMtZWczRV9uV3hvV3d6ZnI1VkkwR1NHTDZyVVB6b2tOdjFmcTFnVTN1QjFIWEZzWEpjZjhTeWNPN2thUENXTE1uaWlKdjlIUHQ1bFNHc2VRRGZGMHkteTM2X3pfUnhCQjQ4dldRcWhNRE1NWjNwR1NrV3NfeDc5N3lmNTFHblJGWjBsU2NPemhTNnJQQw?oc=5"
-        }
-      ],
-      "query": "má digestão"
-    },
-    {
-      "id": "96c6e39c9e4c",
-      "title": "Um homem de 66 anos descobriu que tinha câncer pancreático metastático com base em dois sintomas que muitos vietnamitas ignoram. - Vietnam.vn",
-      "published": "2026-12-02T05:57:19+00:00",
-      "summary": "Um homem de 66 anos descobriu que tinha câncer pancreático metastático com base em dois sintomas que muitos vietnamitas ignoram.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e2ceb13b5ce1",
+      "title": "As pessoas devem prevenir e combater proativamente os efeitos nocivos do álcool para proteger sua saúde. - Vietnam.vn",
+      "published": "2026-12-05T06:29:28+00:00",
+      "summary": "As pessoas devem prevenir e combater proativamente os efeitos nocivos do álcool para proteger sua saúde.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3dwamVwNjFwY0hVbU5BWnBpUEtMV3p4cDJHY1JMOWhmZTU2Vi1LNDdNb2lkR3M5clBUN0xaOXJiekF6YTVfcm9ua2tqd3dRRUVidFoyenZiNExzcXpxNi05TmIxMW1SVjZyWWdfeDd3aUVadGdKcFhXWHVqdFdnaUFmYU9VcktNejZSemhBbV95M3dCbHNZbDhfZFJqZlZGbVY3Sjd3UFIzVGps?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZi13blowby1kWW5QeGxYeEFFYk10QlZvWFllZllxd0JIMk5IWFVQUFZBQXFISXZGS0ZhTWRUZG9Qb196VkMyQTlEX1BKZzc5YzdOeWs0c2M0c0lZTDVyQzNVbWplN2FTOTNncVpFZk9Qd0JKZ3M0ZkV4NFdjdklxdW9qWDR2Z3dacEZMQ2pLbkhaRW1xSE5Wc0pZN00?oc=5"
         }
       ],
-      "query": "má digestão"
+      "query": "doenças do esôfago"
     },
     {
-      "id": "86412a51124e",
-      "title": "Dia do Cachorro: 5 mudanças no comportamento do seu pet que exigem atenção - Terra",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Dia do Cachorro: 5 mudanças no comportamento do seu pet que exigem atenção&nbsp;&nbsp;Terra",
+      "id": "35a3a22a8d7f",
+      "title": "Dor de cabeça: sinais que exigem pronto-socorro e quando procurar a UBS no DF - soubrasilia.com",
+      "published": "2026-12-06T23:39:32+00:00",
+      "summary": "Dor de cabeça: sinais que exigem pronto-socorro e quando procurar a UBS no DF&nbsp;&nbsp;soubrasilia.com",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU0lVbXpLbjM3TjhzeHN5V2JrLXllWmxrV3RDUlJxcEhEQzR1S0kwMkVSZkp0WS05SEFoUWpQeF92TEFSTkZ1bkNxWU41R3o2WXk5TjNPNW5vbWlpM1plcmhLRGJweGZWeVBXd3lvNlVFRzBpM256TXdsSFM2VksxMmxfSFo1d1prR2o5WGNMY1VxTC1NRnZVZDNzbjlGNDRrT004Skt2bFNjVDRIVlV6RlVhbGJGSEprMUFweGppLTJuakhacXBteUJxRl9ldk9rT0VfbTd4T2EzVXE2emxUWHRGUTh6Z1ZlSm9ONTA5UQ?oc=5"
+          "name": "soubrasilia.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRG1pSGF6ZnBQUHE2YWhIaUlqMlVycVZ5Y1dkTWx4S3c0Ni03dEVUaHVIRTJLZmtlN21uclZuN3I1MnZ1c3RfVGNpVjdQajNxb2U5aUFFeVpJSlVYTEFITVJKb29VTE5venB0LXhzWGFicTM2R1NLVC1XbGVJNjhQUXA2QjlwZExwM1Nn?oc=5"
         }
       ],
-      "query": "má digestão"
+      "query": "dor de cabeça crônica"
     },
     {
-      "id": "708759297be5",
-      "title": "Luis Roberto revela neoplasia cervical: sintomas e riscos - Campo Grande News",
-      "published": "2026-12-04T23:58:00+00:00",
-      "summary": "Luis Roberto revela neoplasia cervical: sintomas e riscos&nbsp;&nbsp;Campo Grande News",
+      "id": "17d14d1d7ca4",
+      "title": "Quando a dor de cabeça é um sinal de alerta - Agência Brasília",
+      "published": "2026-12-05T14:01:00+00:00",
+      "summary": "Quando a dor de cabeça é um sinal de alerta&nbsp;&nbsp;Agência Brasília",
       "sources": [
         {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmRyWE95OU9KMlgybG9XZF9oSXpETXJCaFlaa2RMN2FEeW9pR2dmY3lLOVdCcW0wTGxjajIxMVVsNEF3U2RhakZzN09MVW5pdDlRcjYwSk5tOFdRdENURnpDZ3k5TFFoYkhJMmdMWktLVDlzZ1l6ZTJWeFdwemNzWHBDZWVSOXhsTV82OVNXUE9RTTZOUUpJS0tOd25uNnF3NnVZRlpabEVzdnfSAasBQVVfeXFMUGRRVE51bnFRVGVyaF9SV3l1RmlmTjlVcTJnc2dTR2FjRkhxM1NDbW9GbG5HU1VwelEzdWI1SldtblRlNTBEbk1QT2F5MDZFSVFqam9IVW0yTm8yVV9QMWxkN1pMUndxRzRkSlktN09SWndwYldNMlpJU0VTemI3TW5zeXlmTnl0eTYzTzBnbTcwTnVBNHo4a25UX1BTOGxiY3dTZ21QUllNR3Rj?oc=5"
+          "name": "Agência Brasília",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG1ELTB5NnllUWlkMUNpa0xFV0M1RGNvUHRhWDJqQzZqMTZGbTh0UFlQQnZOV1FtblRjbDZCNlZVLVZBbGQxSUFFLVo4YjBQRXh0Uk4tMGlnTmpSM0ZVUVhhX3dzelZNQlVFSnRfeVRMNkFXRF9sbmx4MC13R0hVUE5tcEFENWVqTTdR?oc=5"
         }
       ],
-      "query": "neoplasia"
+      "query": "dor de cabeça crônica"
     },
     {
-      "id": "493bf4db27e2",
-      "title": "Como o PET-CT e o ortopedista tratam câncer de mama - Araraquara News",
-      "published": "2026-12-04T19:19:00+00:00",
-      "summary": "Como o PET-CT e o ortopedista tratam câncer de mama&nbsp;&nbsp;Araraquara News",
+      "id": "fbbdb0380574",
+      "title": "Pesquisa busca entender o que faz um corredor com dor persistente continuar a praticar o esporte - niddedigital.com",
+      "published": "2026-11-30T12:12:07+00:00",
+      "summary": "Pesquisa busca entender o que faz um corredor com dor persistente continuar a praticar o esporte&nbsp;&nbsp;niddedigital.com",
       "sources": [
         {
-          "name": "Araraquara News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5"
+          "name": "niddedigital.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeS1RZnJFZTJLMjFZOVZjOFU5MTl2SUppbnFrR0hXVE0zZ1RHbFhSUEVDN0F6MDJxeHpGUXNZdUVrdnVWcXBTTGpXWmpfYVVWTFRZMTJlRDRlX2ZxNWM3SXlzZXJMem5LVTgwRi1uRHVTc2dJOUxtWjQ4MTFTUzJ4RS1JNl9RZzd2eEgxZUw2OFFoWlVVdzJieEpWUkRuUDlTMDRYV1ZPR050SlhSak9JWHJHZGZLZWpmU2JYQ0Ztbw?oc=5"
         }
       ],
-      "query": "neoplasia"
+      "query": "dor de cabeça crônica"
     },
     {
-      "id": "f8a55156ae28",
-      "title": "Tutor responsável por atropelar cão idoso é multado em R$ 50 mil - diariodigital.com.br",
-      "published": "2026-12-03T20:02:00+00:00",
-      "summary": "Tutor responsável por atropelar cão idoso é multado em R$ 50 mil&nbsp;&nbsp;diariodigital.com.br",
+      "id": "16e79822692d",
+      "title": "Goiás vive epidemia de chikungunya? Veja o que os dados dizem - Mais Goiás",
+      "published": "2026-12-02T14:09:56+00:00",
+      "summary": "Goiás vive epidemia de chikungunya? Veja o que os dados dizem&nbsp;&nbsp;Mais Goiás",
       "sources": [
         {
-          "name": "diariodigital.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSm0zcEh5aE5qTGRBOUJ1bGlXRUIySFpTUzJIbHF6ZVpWUjYwQ0VGdVY0VzRMSVYyZ0x1ZGtMcXd5cUZnN0tuOUo4RldXdlI5ZjBka0pRSkhnV2Q5TFZUTlhkdkJVLWZuMzR6aUNod0RLa2pZYjVmRHlLQzNSVlBROVNVUnRsWVlKWEVvcWJ3UHZzdVBQbE9qUDBSTGMwamlzeXYxY282aUVnQdIBqgFBVV95cUxOSm0zcEh5aE5qTGRBOUJ1bGlXRUIySFpTUzJIbHF6ZVpWUjYwQ0VGdVY0VzRMSVYyZ0x1ZGtMcXd5cUZnN0tuOUo4RldXdlI5ZjBka0pRSkhnV2Q5TFZUTlhkdkJVLWZuMzR6aUNod0RLa2pZYjVmRHlLQzNSVlBROVNVUnRsWVlKWEVvcWJ3UHZzdVBQbE9qUDBSTGMwamlzeXYxY282aUVnQQ?oc=5"
+          "name": "Mais Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT252MnhlSGNodVBaU3ktbXJCcE1UeXhaRU96WVo3NkI5RTlvYlpTUzU0aEdHZFZKQVFRQmZSZkJPM01USHN1Z3BIU2hRNlQ0bnY2WXVBdUFVRkVDTFNZUU9oUWdnRDNGd3l0anNxVHF4YXItZE94amQ5MlBZV2RqMTR3cm5JMHFzOVcwR056SnlfWFR1eU9jR3lYQ0dpNUpXRnlDdHptck51VGUyT2RpUTF3SDc3eVhp?oc=5"
         }
       ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "237a8773aeb2",
-      "title": "Cachorrinha é resgatada vivendo em um espaço apertado e com tumor de grandes proporções na cabeça - ANDA - Agência de Notícias de Direitos Animais",
-      "published": "2026-12-03T18:27:12+00:00",
-      "summary": "Cachorrinha é resgatada vivendo em um espaço apertado e com tumor de grandes proporções na cabeça&nbsp;&nbsp;ANDA - Agência de Notícias de Direitos Animais",
-      "sources": [
-        {
-          "name": "ANDA - Agência de Notícias de Direitos Animais",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1JaODI2UndKSlpIUk9YMTF0cDM4N2dtV1FuY0FQUFQzcEpZUGVsajUxRnFTdEgtc25BT0RraHpXMFd1WmE5QWpGS21iWl9hNUk1RFp2Ry1mcGx5R1VCTHFqUl8wX2FmSGh2UDl2aC1uLWZjZlBQZXBHWUJ6eFpwV0pHSzFXdUtZOUJyZ3BTeEh3Rmo2QkR5TDJ6RTU5M0syc21IeDQ0UFprdDh5dUpwamRENUtqckdS?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "f0b2ddb0a585",
-      "title": "Cadela com tumor gigante na cabeça ainda consegue comer e se movimentar, surpreende oncologista veterinário e aguarda cirurgia - Diário do Litoral",
-      "published": "2026-12-03T14:25:00+00:00",
-      "summary": "Cadela com tumor gigante na cabeça ainda consegue comer e se movimentar, surpreende oncologista veterinário e aguarda cirurgia&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWTVUa2xzMjBfMEtQZlhTYWY5dTh3azd1SXVXQkNsQkFiTEtPRGpTQW5uNlpyV0Z4RTVVSWhpbC1aYVEzd052SjZqRXVwTk1lQ0tKUElGMV9feVJzSG5nN0g1aEhHRGRucnJrT0pzR3BHYmVCWFRnSWpEODhrM0JUUnh0amp4QWpnY1ZxMklyRGpvWVFfcEZGc0tQcGx1NllOc2t0S2JXTnFXWWVNaU9TTWV2Zmc0T3MxaDRqLXE4dFBzRnVEeVFETVJJdk9tTjVlWmRtdmhfZXE5NE1wYVBkLUtzckRxanZXelpIdU1ralhEZ1FIelVxdXNEYVY?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "40c8afc82e39",
-      "title": "Cadela é resgatada em situação grave com tumor na cabeça no litoral de São Paulo - Portal do Zacarias",
-      "published": "2026-12-02T05:00:55+00:00",
-      "summary": "Cadela é resgatada em situação grave com tumor na cabeça no litoral de São Paulo&nbsp;&nbsp;Portal do Zacarias",
-      "sources": [
-        {
-          "name": "Portal do Zacarias",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkZJOVdCemxvSS00WG0yQlRjMlNyNkJhbkRad3cyU3BZQ0c0WXBSTDE4S2Z6Mk9KcjRNRG55ZG1sU0R2Nkpoa19SQWlWNEpUR1NjbGZER2k0U3BHVTkzU09EN2NITENYbE5QVHliYjlTaHktOHQ4ZWhPNm9mOUdWYmc4Z3lEQUtWUEhLM05YNjEzWmZ5cVMzQTBFYmpWYk9XbS1EYUNrMzVuZG5EMFV0MVZlenZQRzJjaW9LYTU0QVhvZXhW?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "34b173f090e6",
-      "title": "Vídeo: Cachorrinha é resgatada com tumor gigante na cabeça e aguarda cirurgia em SP - Estadão",
-      "published": "2026-12-01T16:08:06+00:00",
-      "summary": "Vídeo: Cachorrinha é resgatada com tumor gigante na cabeça e aguarda cirurgia em SP&nbsp;&nbsp;Estadão",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWlNOUpvbmlnRnFlaklhSFNvdXo2SUgyVXduVDVCcUg1Rm1hSW9VaERHOUdHMGk3T0NWRE43dHhMU3BtbFlhT0dZaFFFdWM1VEFXQ0NFQU9xLXoyVFBQYW1aeU9TX1paSUNwcFNCTi05Tk11WnhDOHQ1M0dma0ZGN1ZpUUN6eHA5b3NxbFVmRDEtOUQzbWlSTFhoWDRJMGExa1E5MTZFanUyd2UtbXJwRW44TdIBuAFBVV95cUxNU2FwSjVHVlNEcjVmQ1Jyc0JYSTYwMGpnUk9ta2JEaWtKbGVCSG1YNUUtVU9xYzZnRHFNdEZYaXNRTW5raVJmeWVwZmpQRFZWZE0zZHM4MEQ4V1VTc0EyQ3VwQ1FBbEFtNkw5SzFJMHo3WVNJZGc2MzVuaXNPOTVEX0RYMWdlM1dkQVEtb09tYUVKb0p2MTZDMUdZMmI4UWZ6a19yVFNnb1Q5aUFoWUZRNGRUSXhuUjI1?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "47a36b39f973",
-      "title": "Como tumores ficam gigantes? Veterinário explica após resgate de cadela no litoral de SP - G1",
-      "published": "2026-12-01T08:15:03+00:00",
-      "summary": "Como tumores ficam gigantes? Veterinário explica após resgate de cadela no litoral de SP&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcHd0RW5FNllzUk1QeHBEcHF1YTJzbFdHRHNvdGYzdEplVzlpYVV5MW5RamFYMlMwM3l5dF9QamlPZURlY2wyMUE2TVlQRnlTcFZuUGpUUUFkM0lPenNBSllPcUJiRktZODE3LTNVNXU0cWlLTzUyRzlXVGxoYmNQWVJobEZuemFJckszZThsc1B1Z04wU2FQVG55TG5fbDhvNmg3NTRkdEVUMHF2d2ZoSGcybm02NnNSY3RiRHBiQW9pNHNjeS1jREVWNS1KZ00tWnRtcGtkMTFzM2R1eVJBS2dDX1_SAfMBQVVfeXFMTTBaUFM0LWZ2bEZJTXE2QU1ZS3NqVVNvRTZITjEzdUxISlJEUmFNYnpGOG9XVGFnSC1lR056aVFTZkIyRENPaE50LV9oa2xLZFZPb0tMR19FSG8weXRxbDZLSjdpQWd3RnZJa0xnc05ORmU1TFRfM2ppMG5NTlBNRnhYOGdWR1RmTVR0cW1TR2ZGT3d2SUFjcmp4b21jR1hqM1NMQ1psXzVfdDFWUENLVUpUa2JxeUpsa2tlOXhKTnFMSDZuTm56WEJxTWZ2WW81ZUFjWVNhbDNacVhBTENKNEhoNjBJUEZWVUwxendKYzhNSE1B?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "7dd080532a8f",
-      "title": "Cadela é resgatada com tumor enorme na cabeça em local precário em SP - Metrópoles",
-      "published": "2026-11-30T21:24:00+00:00",
-      "summary": "Cadela é resgatada com tumor enorme na cabeça em local precário em SP&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1JZa3hqZnRGVlI5S19iSjV0ckd4WURRa0UyRXNFdEd5Z0xjX0QySTljWUlaNzNSUEUwQ0NJWXhZVHctOFViWG4tUlhrREtxV0J4UHF5ZDNoY2syQTBVcEJJVUQ5d1pCdWNSQW15TGxIYUZwbTFONmtVd0NvVmkwbEhRenNjSk42ekNBWVpuMUdLMWtjeW00R0hTcmZ4c3V4QUZvZVFDNFhKZw?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "e857b97e1089",
-      "title": "Cadela Sol é resgatada com tumor gigante em SP e aguarda cirurgia - Rádio Itatiaia",
-      "published": "2026-11-30T21:07:03+00:00",
-      "summary": "Cadela Sol é resgatada com tumor gigante em SP e aguarda cirurgia&nbsp;&nbsp;Rádio Itatiaia",
-      "sources": [
-        {
-          "name": "Rádio Itatiaia",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXVRTUotTEdWZ2R4STZnc0tfcnFEZDFtbHZrdGhCbEtoS2MwTUxmRk13amd2NUhwbktIVXZXNjlJZnBOLV9WWGNsV1ZtY21ZZVdzQlZZUFZjV0swd3RXdnVUdlJqRUd2c004M19aOFp5R2MwcVVWVFR0SkxTaExrRmk4VGlmbWdlQ3dkTkhrWlVrR1ZBRzdsNWY3UXphd3pVaFZIbnRoM2hlNGVVQ3NKcUdn?oc=5"
-        }
-      ],
-      "query": "neoplasia"
-    },
-    {
-      "id": "fbbc7d75bbb8",
-      "title": "Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola - Folha de S.Paulo",
-      "published": "2026-12-02T22:12:00+00:00",
-      "summary": "Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWHlIWUJvYzRWNnRiaV8zekdycXNleXk4elVvZDZ2WWdTS3RJZ0ZkUXJpOFhQdmltVWJKX2lDa2dVbXdBOEJNQ1BDYk1OWVV4MzBrTjZ5Y01wcV9JOW5ieFBVd1ZtOVphNV84UzE2QzJ5eG0yZzloU0xCNW9xVWdmdzhCbDc4LUpqUFppakU5eGpCQXI4cHFLdFh3eUkyYW0yN3JuZFV2NUlGRkVzekZEYUg5eWxfWC1sSWhYT041RG9jbWJzRkJ2aE5vOVVTYXpQdHJDbkk3SHBnRUR1UFNFZTNZQ2h6dXdhcEI1Nzk0UzUyb0Fm?oc=5"
-        }
-      ],
-      "query": "neurose"
-    },
-    {
-      "id": "fd11b4fd7672",
-      "title": "Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola - Repórter PB",
-      "published": "2026-12-02T22:12:00+00:00",
-      "summary": "Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola&nbsp;&nbsp;Repórter PB",
-      "sources": [
-        {
-          "name": "Repórter PB",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWXFJZld4WW5UeGZieHFjZnVGeGRnUlFycklXeGxqSUFnRVZDSVRrS181TmRfbEpRQVhUa3V6U1FUZTlYc0lwUUs5Z3ZWUmltSHVHS29razRvMVl0SmVRdlZnVVJSYXJGNjFDVzZoQ1FXRkM3WGhyb3o3VVQzYy11ME1oMUZ4dnQtWEJTaHg1V1BmcGVva0w3dENkalRuNjBYb0dfNXhyWjVpenBvNkNHNzhhSDBkLThwVVg1QzdvNFRnU3NGSjdjR1NKVU5vaXRoaHdLaTgzdEhtSjV5SDBpNGZaakxkYW54dlFz?oc=5"
-        }
-      ],
-      "query": "neurose"
+      "query": "dor nas juntas"
     }
   ]
 }

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
 
 ### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
 
@@ -181,6 +181,16 @@ Fonte: [ecxonline.com.br](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM
 <span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
 
 Fonte: [Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
+
+---
+
+### [Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido - Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
 
 ---
 

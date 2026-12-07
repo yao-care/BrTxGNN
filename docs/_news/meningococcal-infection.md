@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre meningite meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 14 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notícias sobre meningite meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
-<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «meningite menin
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
 
 ### [Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
 
@@ -125,6 +125,14 @@ Fonte: [ecxonline.com.br](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM
 2026-12-02
 
 Fonte: [Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
+
+---
+
+### [Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido - Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
+
+2026-12-02
+
+Fonte: [Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
 
 ---
 

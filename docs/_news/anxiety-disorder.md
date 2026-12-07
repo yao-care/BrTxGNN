@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 17 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 18 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>17 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>18 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Ansiedade vira problema quando afeta concentração, diz psiquiatra a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTkzRFV1eXpqSlY0VnlXemFEcEZiUlRieXZFTFVWV0xUVWRiemFUMndULVluR0gzSXpLbWlLaXotRnlPYmExMjRvdEh0U0tvVnFLcHZfdmphcTZ3WTQxeEhnUE1mY0dUQWNqdnNPNi10OW5lUGNxUUQ4ZW5qN205MXFmNlNRNjRDU2FzY3FfUElIb1pUUE9FWVcyQmxwb3ZndGhJNXFRZGhr?oc=5)
+
+2026-12-06
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTkzRFV1eXpqSlY0VnlXemFEcEZiUlRieXZFTFVWV0xUVWRiemFUMndULVluR0gzSXpLbWlLaXotRnlPYmExMjRvdEh0U0tvVnFLcHZfdmphcTZ3WTQxeEhnUE1mY0dUQWNqdnNPNi10OW5lUGNxUUQ4ZW5qN205MXFmNlNRNjRDU2FzY3FfUElIb1pUUE9FWVcyQmxwb3ZndGhJNXFRZGhr?oc=5)
+
+---
 
 ### [Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
 

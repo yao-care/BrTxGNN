@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>17 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Ansiedade vira problema quando afeta concentração, diz psiquiatra a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTkzRFV1eXpqSlY0VnlXemFEcEZiUlRieXZFTFVWV0xUVWRiemFUMndULVluR0gzSXpLbWlLaXotRnlPYmExMjRvdEh0U0tvVnFLcHZfdmphcTZ3WTQxeEhnUE1mY0dUQWNqdnNPNi10OW5lUGNxUUQ4ZW5qN205MXFmNlNRNjRDU2FzY3FfUElIb1pUUE9FWVcyQmxwb3ZndGhJNXFRZGhr?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTkzRFV1eXpqSlY0VnlXemFEcEZiUlRieXZFTFVWV0xUVWRiemFUMndULVluR0gzSXpLbWlLaXotRnlPYmExMjRvdEh0U0tvVnFLcHZfdmphcTZ3WTQxeEhnUE1mY0dUQWNqdnNPNi10OW5lUGNxUUQ4ZW5qN205MXFmNlNRNjRDU2FzY3FfUElIb1pUUE9FWVcyQmxwb3ZndGhJNXFRZGhr?oc=5)
+
+---
 
 ### [Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro - CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
 
