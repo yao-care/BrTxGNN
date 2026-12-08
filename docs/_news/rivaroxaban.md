@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rivaroxaban. 4 indicações previstas."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Notícias sobre Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rivaroxaban?">
-<strong>Rivaroxaban</strong> tem atualmente <strong>3 notícias</strong> e 4 indicações previstas.
+<strong>Rivaroxaban</strong> tem atualmente <strong>9 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ Esta página combina as indicações previstas por IA para Rivaroxaban com as no
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (9)
+
+### [Nem uma única gota: como o acordo entre Trump e Putin sobre o gasóleo se desmoronou](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkxEOElLZW1tQmZnU084NExVc21ZMVlsNnFlVldyUUg2WThiMGRXVEwzSk1QRlhCU08xUXVPODk3czZVNmE5VDY0MEdaLWdZREdzZzZCSG9pY3NGemdNZ21zNWFDS3BNRjFZYVhUT1ZzcERuMi1YNEQtZ2MwQ2lEVW43c3RHa0RTVUotbDBRdG1pT3FOX2pYYVhZLUN0RWlhZ0xpdms5RTJFWnVKTXlKa2ZtRjdFYng1?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkxEOElLZW1tQmZnU084NExVc21ZMVlsNnFlVldyUUg2WThiMGRXVEwzSk1QRlhCU08xUXVPODk3czZVNmE5VDY0MEdaLWdZREdzZzZCSG9pY3NGemdNZ21zNWFDS3BNRjFZYVhUT1ZzcERuMi1YNEQtZ2MwQ2lEVW43c3RHa0RTVUotbDBRdG1pT3FOX2pYYVhZLUN0RWlhZ0xpdms5RTJFWnVKTXlKa2ZtRjdFYng1?oc=5)
+
+---
+
+### [Elvas: Gota d’Arte recorda Luís Pires em gala solidária - Linhas de Elvas](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktKdmZkQmE2aHVVVlpKWHhFZUVrb0hoUWdLMkktY29vNFRYZDlzRHc2b2FqeEtTQUMtOG0zMmdYU3QzaGRZdzJ5RlgxQllPbU9aalpINTdIZGtoaTNTTHRnWU13c2UxOEp2Zk45RzJOc0ZTczI0ZU1VZWdBNDkyLVVZQU1ra0YzRjdFajVGQ2RxcGxu?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Linhas de Elvas](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktKdmZkQmE2aHVVVlpKWHhFZUVrb0hoUWdLMkktY29vNFRYZDlzRHc2b2FqeEtTQUMtOG0zMmdYU3QzaGRZdzJ5RlgxQllPbU9aalpINTdIZGtoaTNTTHRnWU13c2UxOEp2Zk45RzJOc0ZTczI0ZU1VZWdBNDkyLVVZQU1ra0YzRjdFajVGQ2RxcGxu?oc=5)
+
+---
+
+### [H.C. Wainwright mantém recomendação de compra para Monte Rosa Therapeutics com avanço em estudo de gota - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGZZaDZJZHBNMmlSRHljSl9vRVpaelNFeG16M2hIcTc1cDh4eG9zVElvQkJCZVg3RDgwRlJtUjJMMk9STXNjbEljMHJzSU0wcC1EeTEwSkFqT09QRG51a3VFUFR0UUZONWZQMzF0Zm5TN0NJNzl1bDZPakk0Ri12U0ptT3lCUHJEYWNZbG14VFpITEF6T3FlQ3U2Wkx6OEJlaDlIeXllQzg5YWcyM2JsZV9ZY2NZMnJQRVhwV056YURxV2lnLWZSY25SMkg1M0ZhOW0wZl9ROEM5em9oSVZuSWU1ejAzVlFrQUsyZlBMaDdaUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGZZaDZJZHBNMmlSRHljSl9vRVpaelNFeG16M2hIcTc1cDh4eG9zVElvQkJCZVg3RDgwRlJtUjJMMk9STXNjbEljMHJzSU0wcC1EeTEwSkFqT09QRG51a3VFUFR0UUZONWZQMzF0Zm5TN0NJNzl1bDZPakk0Ri12U0ptT3lCUHJEYWNZbG14VFpITEF6T3FlQ3U2Wkx6OEJlaDlIeXllQzg5YWcyM2JsZV9ZY2NZMnJQRVhwV056YURxV2lnLWZSY25SMkg1M0ZhOW0wZl9ROEM5em9oSVZuSWU1ejAzVlFrQUsyZlBMaDdaUQ?oc=5)
+
+---
+
+### [Exames com só uma gota de sangue: por que proposta de Elizabeth Holmes não fazia o menor sentido](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUZETDZ0SXhpMWYxWVVvRnRRbzFGWFhudXpWZnFTbm1XZDAwMkNET0o1b2Z5ZW5tS19UcE1sTXVwOW9ueDVkSHZNdVFweTJ3MlM3NWVXV2JLWFFFNlpfWlRlVGhpYnlIa2lzWWVlOHBycUY3WTd0bWxwUENBb1drbEVpR2JTbkxrWWpCd1ltN0VfVWlaVXpiM3ZqdzIzTWpCMjBYOU5vcGxRcWJnMDd2Zi0yQVA4dzlYRWlvNWpaQ09yZkZmSW5LUnpkQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUZETDZ0SXhpMWYxWVVvRnRRbzFGWFhudXpWZnFTbm1XZDAwMkNET0o1b2Z5ZW5tS19UcE1sTXVwOW9ueDVkSHZNdVFweTJ3MlM3NWVXV2JLWFFFNlpfWlRlVGhpYnlIa2lzWWVlOHBycUY3WTd0bWxwUENBb1drbEVpR2JTbkxrWWpCd1ltN0VfVWlaVXpiM3ZqdzIzTWpCMjBYOU5vcGxRcWJnMDd2Zi0yQVA4dzlYRWlvNWpaQ09yZkZmSW5LUnpkQQ?oc=5)
+
+---
+
+### [Moradores de Jardim Camburi estão há três dias sem água: ‘nem uma gota na torneira’ - ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF9YdkFrUDdRMHUyZXo4SFNZRHNzX01QR0NEekJuNVBhajdQWGdtVEZnalVfMU9hcmhkVF9mVDV4R0Y5eS1HRkJoVVUwcDZrMTlTRDRiTlNXa016MGtFTGhNdHo5SDdJR0tEMW9wV21UNElEVUxqeE1UU2E4MnNRNHU4aUFWVDNIX2JYejBCVWZjNHRucWQ3cVN3YkZSWmpkYnU1NFFPOUt5cDBIa05FYy1fZG1WM0JwS2hqbmJj?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF9YdkFrUDdRMHUyZXo4SFNZRHNzX01QR0NEekJuNVBhajdQWGdtVEZnalVfMU9hcmhkVF9mVDV4R0Y5eS1HRkJoVVUwcDZrMTlTRDRiTlNXa016MGtFTGhNdHo5SDdJR0tEMW9wV21UNElEVUxqeE1UU2E4MnNRNHU4aUFWVDNIX2JYejBCVWZjNHRucWQ3cVN3YkZSWmpkYnU1NFFPOUt5cDBIa05FYy1fZG1WM0JwS2hqbmJj?oc=5)
+
+---
+
+### [Cada gota conta: Por que o mundo está reunido em Abu Dhabi para falar sobre água? - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
+
+---
 
 ### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 

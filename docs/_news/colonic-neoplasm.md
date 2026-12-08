@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre câncer colorretal (colonic neoplasm)"
+title: "Notícias sobre câncer de intestino (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 10 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 11 notícias, 3 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
-# Notícias sobre câncer colorretal (colonic neoplasm)
+# Notícias sobre câncer de intestino (colonic neoplasm)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
-<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 3 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
+<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «câncer colorretal» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «câncer de intestino» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer colorre
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### ['Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
+
+2026-12-07
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
+
+---
 
 ### [Câncer colorretal em adultos mais jovens: Especialista da Mayo Clinic compartilha fatores de risco e dicas de prevenção - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNelA1UVk4U19JZmp0dFFzeUJSanMtNjdiNWFjVmwtNnFqOUpVUFFGeXFrMk12UHJjandiTVd6RGg1TnB6M2YwRGFZVU5URjVId2gxWWpSMmNwNEJpcVN2eG9yVHZUQjJzdFpHOUxyaHdQMS1FRDNXR19NczJid0I5QTlWdG9iUktTYmNVbzVmR1pHVkVkSV8zMHBuS2trRzNUNlN6d2IxUnVNbWg2MHlmNGlkWG5hRzl4bW5kbHFTVmRhN1QtT2ZYYUF4LVgzOWQwMHJDT1NMWWZ3TVprVFR5dktvMWRUNl92VlpPa1pZSFRzUmx5bjI1aG1DYjE?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre pressão alta (hypertension)"
+title: "Notícias sobre hipertensão (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pressão alta (hypertension). 3 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hipertensão (hypertension). 4 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# Notícias sobre pressão alta (hypertension)
+# Notícias sobre hipertensão (hypertension)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
-<strong>pressão alta (hypertension)</strong> tem atualmente <strong>3 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
+<strong>hipertensão (hypertension)</strong> tem atualmente <strong>4 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «pressão alta» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «pressão alta»
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Hipertensão pode dar sinais nos olhos antes do diagnóstico; veja 3 indícios](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVJ0R1BkZVd1T3hlTHpOSERkVmwxcGEtM1VQVGd2cURKYk8xMnhXUENQMDNhVDJHUlVZbzNSYVZkb1plU3Rmd1BWN1hWYWwxT2R4TTNHRk5yUzl4eGNZdnlHOGtKQ1V6T2tZc1I0M3ZBQ3hubFB2QXlOU2VnZEp2NUxwRzZFYkd4Vk1ybXM3bi1jazE5S2wydFo2LTdBQWxzdmpLeFhjTndmeXQzT1FRd2pZVmpjdGdDeGx1OU1QNWhxbmVXckxrb0VJVHBsQVptdHNXRg?oc=5)
+
+2026-12-07
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVJ0R1BkZVd1T3hlTHpOSERkVmwxcGEtM1VQVGd2cURKYk8xMnhXUENQMDNhVDJHUlVZbzNSYVZkb1plU3Rmd1BWN1hWYWwxT2R4TTNHRk5yUzl4eGNZdnlHOGtKQ1V6T2tZc1I0M3ZBQ3hubFB2QXlOU2VnZEp2NUxwRzZFYkd4Vk1ybXM3bi1jazE5S2wydFo2LTdBQWxzdmpLeFhjTndmeXQzT1FRd2pZVmpjdGdDeGx1OU1QNWhxbmVXckxrb0VJVHBsQVptdHNXRg?oc=5)
+
+---
 
 ### [Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
 

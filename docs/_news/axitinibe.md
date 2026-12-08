@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com AXITINIBE. 4 indicações previstas."
 permalink: /news/axitinibe/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notícias sobre AXITINIBE
@@ -37,6 +37,36 @@ Esta página combina as indicações previstas por IA para AXITINIBE com as not�
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Sobrevida do câncer sobe nos EUA, mas Brasil ainda tem gargalos no SUS](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZW9pWWluMEJSdWpWcUhqYVVzSG91Q01nS3FTWVl6ekVPSHc3YUdFSWdtUEVFME5PNGRMT0J6NGVMZTNBUGpzNFVkbmQwNnlrQkMwbl9mQ0VEa0pYWk1jX3Y1cjhMVTgtRjdvdzJIRVNPb0JCUkJtdEtYTjZQNjhmV0hRV1JfRGZEdEhDZkVvRTA0emdQLV8yU3JycV81cExWQkxMSHl5eGN6aTQzdmt1N2NWLXNpeU5jWXcteFRqdVl0YjJaT3hZaUx6RWpHdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZW9pWWluMEJSdWpWcUhqYVVzSG91Q01nS3FTWVl6ekVPSHc3YUdFSWdtUEVFME5PNGRMT0J6NGVMZTNBUGpzNFVkbmQwNnlrQkMwbl9mQ0VEa0pYWk1jX3Y1cjhMVTgtRjdvdzJIRVNPb0JCUkJtdEtYTjZQNjhmV0hRV1JfRGZEdEhDZkVvRTA0emdQLV8yU3JycV81cExWQkxMSHl5eGN6aTQzdmt1N2NWLXNpeU5jWXcteFRqdVl0YjJaT3hZaUx6RWpHdw?oc=5)
+
+---
+
+### [Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lsN0Iwenk0V2NvMjJSRWdOUTBKM3Fpc2JpSlNVYVNMcElVOWM0b2s2bkZmZ2dqSG9MZHpSbXhOMjNHdlVyN0g4TEdvS211emczRnA4MzN2OEQtMUlFU0NIemxvSXN5NFNpYU5KNG9CNENVaFJpWDd6TnBGVjh5eTBJeTEwWU5RWmJTWDdOZUtwdUdMU0RQNk9VVlIzU3hiemJ4d1htcDFwdUFDM0NJcEpxc20tQjIyRHh1d09WNlhtQdIB0AFBVV95cUxNN3E5LXcwcVFvQ1NrZDMwczJZb3k0Z0h0TGQxcFhGbkJkcEppT2RrNDNCS3pUcE45NExmcHpPUjRkOGh5bUNTTThGN21iOFNfUWh3SXJyaENIOVdieFJHQjRFcjlkUHpIUks5OTVfUDNvc0puMXBrX2MydmVaUmstRVVUMnJpcXF1WnlPaTN3RkZTUmt5M3EycENQUjhLNFE2VXd5VWlxdGQxa2c3VGVyNGhFWVU4TmlTejFPYk5lSHFpMmZKdTNpNTI2S2RwVW1x?oc=5)
+
+2026-12-07 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lsN0Iwenk0V2NvMjJSRWdOUTBKM3Fpc2JpSlNVYVNMcElVOWM0b2s2bkZmZ2dqSG9MZHpSbXhOMjNHdlVyN0g4TEdvS211emczRnA4MzN2OEQtMUlFU0NIemxvSXN5NFNpYU5KNG9CNENVaFJpWDd6TnBGVjh5eTBJeTEwWU5RWmJTWDdOZUtwdUdMU0RQNk9VVlIzU3hiemJ4d1htcDFwdUFDM0NJcEpxc20tQjIyRHh1d09WNlhtQdIB0AFBVV95cUxNN3E5LXcwcVFvQ1NrZDMwczJZb3k0Z0h0TGQxcFhGbkJkcEppT2RrNDNCS3pUcE45NExmcHpPUjRkOGh5bUNTTThGN21iOFNfUWh3SXJyaENIOVdieFJHQjRFcjlkUHpIUks5OTVfUDNvc0puMXBrX2MydmVaUmstRVVUMnJpcXF1WnlPaTN3RkZTUmt5M3EycENQUjhLNFE2VXd5VWlxdGQxa2c3VGVyNGhFWVU4TmlTejFPYk5lSHFpMmZKdTNpNTI2S2RwVW1x?oc=5)
+
+---
+
+### ['Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
+
+2026-12-07 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
+
+---
 
 ### [Fumar maconha pode causar câncer, diz agência da OMS - Folha de S.Paulo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGExOEtmeEFBVEVic0Fua1c0NnIyX1ZIZlVsMTZ3ZXphM1RKSktHckhRalBKb0VaVXEycmRoWEM2c3VBZDdmcDNHbmVldHRQdzd0eXowT1VZVWI5c0NTQzQwSGE3SnlvazVJR2NOb2N4X2ZWOWhhZTJLMHJpVmNJVE9EZDRMbXM3cUhIUGx4U21iZ0tWb2hJczhJVTR2YzZzVy1yNGM0S1M2TVRPakxlQWN3?oc=5)
 
@@ -398,6 +428,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVdySHpFYU44U1h
 
 ---
 
+### [Câncer de boca: Rotina corrida e demora em cuidar de lesões desafiam saúde bucal em Maceió](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMG1SeHRLOEhWdUJYRFVYZGVBVER6dEI3YnlBWk9uYU9xYWlld1U3NWc3UlJqTVQ2SmUwWXgyM2Z0c1dNMVZCMFd1YmFFbkg2ZXZVNW1zeWlVYk43WDNvQjdJUk9LZDhfOXJNSHdiRHlfU2pzcENxbHpBRE5wd09TMF85RDJ6UEFNRjU0RGl2eFBRVWRvcXhWa082RmhxdEktUDJ1bHIxVUM0ZUZFMkxsSmhCU1E1THY0NkE3cEg3S1JLSW9jbzh3d1daeUpjd0dfODYxZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
+
+Fonte: [Cadaminuto](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMG1SeHRLOEhWdUJYRFVYZGVBVER6dEI3YnlBWk9uYU9xYWlld1U3NWc3UlJqTVQ2SmUwWXgyM2Z0c1dNMVZCMFd1YmFFbkg2ZXZVNW1zeWlVYk43WDNvQjdJUk9LZDhfOXJNSHdiRHlfU2pzcENxbHpBRE5wd09TMF85RDJ6UEFNRjU0RGl2eFBRVWRvcXhWa082RmhxdEktUDJ1bHIxVUM0ZUZFMkxsSmhCU1E1THY0NkE3cEg3S1JLSW9jbzh3d1daeUpjd0dfODYxZw?oc=5)
+
+---
+
 ### [Sem sentenças: IA e a ciência estão mudando o combate ao câncer](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">câncer</span>
@@ -495,46 +535,6 @@ Fonte: [InfoMoney](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4
 <span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5)
-
----
-
-### [Anvisa aprova novo remédio para câncer de pulmão; entenda - O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
-
----
-
-### [Dois hábitos estão ligados a quase metade dos casos evitáveis de câncer no mundo; veja quais](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
-
-Fonte: [Exame](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjMtaFNuTjVjWl9JUTd6andNTU5hdkZZem9leDhPLTVqQ0YwZU1idzY4eW1TYURmS2xGUklUMzRqdnFVcTBKRVRteEV4VTBLWUU3R3lsQUxlYm1vdWRxZGM0X2hCSTJiX24xalFUVUFNMVRhQ2l4OU5jaEFScmZYYXJscVVBTTVKdzg1NXg4b3BRdVlJVTg5U0ZaZ0JCRHBobFFfRWJCMThDZG8xMkNhcVFZSUY0bWxFZUE?oc=5)
-
----
-
-### [Anvisa aprova novo medicamento contra câncer de pulmão avançado](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
-
-Fonte: [sampi.net.br](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
-
----
-
-### [Quase metade dos cânceres evitáveis ​​estão ligados a apenas dois hábitos de vida; saiba quais são - O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEhzUmtrWUgzS0tKMkR1OFUyU0V4am5xT0xNdUVpMWk4bDJELURjQ0hwUHNoR1FaV1BYSC1GVmpzalRZT01PQTh6R2JVVE1LenI2X3pndEdIMUcwTXlSaTRqSENrbkVFYm1uZWg3VHZEWkVWVTRZTjZCN0d3azc4YUVPN0tfczAwZ2pONDhyalJQN2tNb3dva2xhaVZSMlpZSzZXV3BVS1hsSGxRdzdvQmhzYUctUXphU0RjU3BvS1NQTERQU2VfOGtIUzYzbUhMYi1SeFlsQi1CZmY3bGlUdDZKbllHZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L4)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEhzUmtrWUgzS0tKMkR1OFUyU0V4am5xT0xNdUVpMWk4bDJELURjQ0hwUHNoR1FaV1BYSC1GVmpzalRZT01PQTh6R2JVVE1LenI2X3pndEdIMUcwTXlSaTRqSENrbkVFYm1uZWg3VHZEWkVWVTRZTjZCN0d3azc4YUVPN0tfczAwZ2pONDhyalJQN2tNb3dva2xhaVZSMlpZSzZXV3BVS1hsSGxRdzdvQmhzYUctUXphU0RjU3BvS1NQTERQU2VfOGtIUzYzbUhMYi1SeFlsQi1CZmY3bGlUdDZKbllHZw?oc=5)
 
 ---
 

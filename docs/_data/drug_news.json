@@ -15,17 +15,17 @@
     {
       "url": "/news/acarbose/",
       "title": "Notícias sobre ACARBOSE",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notícias sobre diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -76,6 +76,18 @@
       "count": 1
     }
   ],
+  "/drugs/allopurinol/": [
+    {
+      "url": "/news/allopurinol/",
+      "title": "Notícias sobre Allopurinol",
+      "count": 6
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
+    }
+  ],
   "/drugs/alprazolam/": [
     {
       "url": "/news/alprazolam/",
@@ -97,7 +109,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Notícias sobre Amiodarone",
-      "count": 3
+      "count": 9
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -181,12 +198,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Notícias sobre AZATHIOPRINE",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
-      "count": 3
+      "title": "Notícias sobre artrose (osteoarthritis)",
+      "count": 4
     }
   ],
   "/drugs/baclofen/": [
@@ -285,7 +302,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Notícias sobre Bosentan",
-      "count": 3
+      "count": 9
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -326,12 +348,12 @@
     {
       "url": "/news/cabergolina/",
       "title": "Notícias sobre CABERGOLINA",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notícias sobre glaucoma",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/cabotegravir/": [
@@ -370,16 +392,28 @@
       "count": 50
     }
   ],
+  "/drugs/carbocisteine/": [
+    {
+      "url": "/news/carbocisteine/",
+      "title": "Notícias sobre Carbocisteine",
+      "count": 6
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
+    }
+  ],
   "/drugs/carboplatin/": [
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 10
+      "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
+      "count": 11
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -410,7 +444,7 @@
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -427,12 +461,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Notícias sobre Chlorambucil",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/clindamycin/": [
@@ -487,16 +521,16 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Notícias sobre artrose (osteoarthritis)",
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
-      "count": 3
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
       "count": 3
     }
   ],
@@ -803,12 +837,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 10
+      "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
+      "count": 11
     }
   ],
   "/drugs/glycerin/": [
@@ -875,16 +909,16 @@
     {
       "url": "/news/iodixanol/",
       "title": "Notícias sobre Iodixanol",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Notícias sobre artrose (osteoarthritis)",
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
-      "count": 3
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
       "count": 3
     }
   ],
@@ -892,7 +926,7 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
@@ -900,13 +934,13 @@
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
-      "count": 3
+      "url": "/news/osteoarthritis/",
+      "title": "Notícias sobre artrose (osteoarthritis)",
+      "count": 4
     },
     {
-      "url": "/news/osteoarthritis/",
-      "title": "Notícias sobre osteoartrite (osteoarthritis)",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
       "count": 3
     }
   ],
@@ -1097,7 +1131,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1106,15 +1140,20 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 10
+      "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
+      "count": 11
     }
   ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
       "title": "Notícias sobre Metamizole",
-      "count": 3
+      "count": 9
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1336,16 +1375,28 @@
       "count": 3
     }
   ],
+  "/drugs/procaine/": [
+    {
+      "url": "/news/procaine/",
+      "title": "Notícias sobre Procaine",
+      "count": 8
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Notícias sobre fibromialgia (fibromyalgia)",
+      "count": 8
+    }
+  ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
       "title": "Notícias sobre RAMIPRIL",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Notícias sobre pressão alta (hypertension)",
-      "count": 3
+      "title": "Notícias sobre hipertensão (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/rifampicin/": [
@@ -1386,7 +1437,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Notícias sobre Rivaroxaban",
-      "count": 3
+      "count": 9
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Notícias sobre gota (gout)",
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1398,12 +1454,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Notícias sobre RIVASTIGMINE",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notícias sobre glaucoma",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/salbutamol/": [
@@ -1422,12 +1478,17 @@
     {
       "url": "/news/salicylamide/",
       "title": "Notícias sobre Salicylamide",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/hantavirus-infectious-disease/",
+      "title": "Notícias sobre hantavirose (hantavirus infectious disease)",
+      "count": 2
     }
   ],
   "/drugs/saquinavir/": [
@@ -1475,12 +1536,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Notícias sobre Sotatercept",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Notícias sobre pressão alta (hypertension)",
-      "count": 3
+      "title": "Notícias sobre hipertensão (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/sunitinib/": [
@@ -1745,12 +1806,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Notícias sobre Zanamivir",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/zanubrutinib/": [

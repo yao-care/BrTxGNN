@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Sotatercept. 10 indicações previstas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Notícias sobre Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sotatercept?">
-<strong>Sotatercept</strong> tem atualmente <strong>3 notícias</strong> e 10 indicações previstas.
+<strong>Sotatercept</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Sotatercept com as no
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Hipertensão pode dar sinais nos olhos antes do diagnóstico; veja 3 indícios](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVJ0R1BkZVd1T3hlTHpOSERkVmwxcGEtM1VQVGd2cURKYk8xMnhXUENQMDNhVDJHUlVZbzNSYVZkb1plU3Rmd1BWN1hWYWwxT2R4TTNHRk5yUzl4eGNZdnlHOGtKQ1V6T2tZc1I0M3ZBQ3hubFB2QXlOU2VnZEp2NUxwRzZFYkd4Vk1ybXM3bi1jazE5S2wydFo2LTdBQWxzdmpLeFhjTndmeXQzT1FRd2pZVmpjdGdDeGx1OU1QNWhxbmVXckxrb0VJVHBsQVptdHNXRg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hipertensão</span>
+
+<span class="news-basis">Relação: “hipertensão” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVJ0R1BkZVd1T3hlTHpOSERkVmwxcGEtM1VQVGd2cURKYk8xMnhXUENQMDNhVDJHUlVZbzNSYVZkb1plU3Rmd1BWN1hWYWwxT2R4TTNHRk5yUzl4eGNZdnlHOGtKQ1V6T2tZc1I0M3ZBQ3hubFB2QXlOU2VnZEp2NUxwRzZFYkd4Vk1ybXM3bi1jazE5S2wydFo2LTdBQWxzdmpLeFhjTndmeXQzT1FRd2pZVmpjdGdDeGx1OU1QNWhxbmVXckxrb0VJVHBsQVptdHNXRg?oc=5)
+
+---
 
 ### [Ronco ao envelhecer é inevitável? As causas do problema e como evitar - Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEs5bkFJWDBSdGVEanVkMFhhbXVtcVRSSVNCcjdIUm03RnZOVjJUcXUyNU1ldnJEVUNsMGwxSWhlc1BvNEtKanE2SkpZM3JobG0zVzJHYWJvQzQ1eTQxb192MkoybkE0ZWhGU1RYMEZsWkxRazRROXJfWGNmcFZCR0tUd00xQ2Q1TEJJbHZzN3NXd2RoM2l2eVJkTC12UWhSQ0V0T0xPWWNSNF9JbUlJbTNYUHh6bVJzYmM4UTVhb2M?oc=5)
 
