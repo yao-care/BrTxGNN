@@ -1,551 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T08:45:32.402537+00:00",
-  "count": 37,
+  "fetched_at": "2026-12-08T02:29:29.141995+00:00",
+  "count": 0,
   "queries": [
-    "disgenesia gonadal mista",
-    "disgenesia reticular",
-    "disgerminoma",
-    "dispepsia funcional",
-    "displasia acromesomélica tipo Campailla-Martinelli",
-    "displasia cemento-óssea florida",
-    "displasia conodisplásica craniofacial",
-    "displasia diafisária progressiva",
-    "displasia geleofísica",
-    "displasia mamária benigna",
-    "displasia neuronal intestinal",
-    "dissecção espontânea da artéria coronária",
-    "distimia",
-    "distrofia de cones",
-    "distrofia neuroaxonal infantil",
-    "distúrbio do ciclo da ureia",
-    "distúrbio do sono",
-    "distúrbio primário de liberação plaquetária",
-    "distúrbios do ciclo da ureia",
-    "distúrbios do movimento psicogênicos",
-    "doença SC",
-    "doença da floresta de Kyasanur",
-    "doença de Camurati-Engelmann",
-    "doença de Dupuytren",
-    "doença de Hirayama",
-    "doença de Krabbe",
-    "doença de Kümmell",
-    "doença de Ledderhose",
-    "doença de Lyme",
-    "doença de Ofuji",
-    "doença de Paget",
-    "doença de Paget óssea",
-    "doença de Pompe",
-    "doença de Pompe de início tardio",
-    "doença de Raynaud",
-    "doença de Willis-Ekbom",
-    "doença de corpos de Lewy",
-    "doença de depósito de glicogênio",
-    "doença de von Gierke",
-    "doença de von Willebrand",
-    "doença do corpo poliglucosano do adulto",
-    "doença do núcleo central",
-    "doença falciforme",
-    "doença fibrocística da mama",
-    "doença granulomatosa crônica autossômica recessiva",
-    "doença gástrica",
-    "doença meningocócica",
-    "doença metabólica da biotina",
-    "doença pulmonar intersticial da criança",
-    "doença renal diabética",
-    "doença renal hipertensiva maligna",
-    "doença trofoblástica gestacional",
-    "doença trombótica",
-    "doença ulcerosa péptica",
-    "doença veno-oclusiva hepática",
-    "doenças do esôfago",
-    "dor de cabeça crônica",
-    "dor de garganta",
-    "dor miofascial",
-    "dor nas juntas"
+    "estômago em cascata",
+    "exostose",
+    "falta de vitamina D",
+    "falência ovariana precoce",
+    "faringite",
+    "fasciolose",
+    "febre catarral maligna",
+    "febre familiar do Mediterrâneo",
+    "febre familiar do Mediterrâneo autossômica recessiva",
+    "febre hemorrágica de Omsk",
+    "febre mediterrânea familiar",
+    "febre paratifoide",
+    "febre tifoide",
+    "febre tifóide",
+    "fenômeno de Raynaud",
+    "fibroma condromixoide",
+    "fibromatose digital infantil",
+    "fibromatose plantar",
+    "fibromialgia",
+    "fitofotodermatite",
+    "foliculite decalvante",
+    "foliculite pustulosa eosinofílica",
+    "foliculose conjuntival",
+    "fístula arteriovenosa pulmonar",
+    "gastroduodenite",
+    "gastroparesia",
+    "gengivite",
+    "gengivite crônica",
+    "gengivite ulcerativa necrosante",
+    "gestação ectópica abdominal",
+    "glaucoma",
+    "glaucoma crônico simples",
+    "glaucoma maligno",
+    "glaucoma neovascular",
+    "glaucoma primário de ângulo aberto",
+    "glaucoma traumático",
+    "glicogenose",
+    "glicogenose tipo 1",
+    "glossodínia",
+    "gota",
+    "gravidez ectópica abdominal",
+    "gripe comum",
+    "hamartoma condroide",
+    "hamartoma pulmonar",
+    "hantavirose",
+    "hantavírus",
+    "hemangioendotelioma",
+    "hemofilia",
+    "hemoglobinopatia SC",
+    "hemoglobinopatias",
+    "hemoglobinúria paroxística noturna",
+    "hemorragia cerebral",
+    "hemorragia digestiva varicosa",
+    "hemorragia intracerebral",
+    "hepatite A",
+    "hepatite B crônica",
+    "hepatite C crônica",
+    "hepatite E",
+    "herpes genital feminino",
+    "hiperamilasemia"
   ],
-  "failed": 1,
-  "news": [
-    {
-      "id": "3f4744c05dc4",
-      "title": "Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia - Terra",
-      "published": "2026-12-03T14:16:00+00:00",
-      "summary": "Combinação de remédios para colesterol e triglicérides pode estar ligada à melhora da insônia&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVVRrWTNBSktWVTFuSWdDcElITk9acFk3Znpnbk5Qcm82N1I1ZkxQYXJDdkFIUDJiY1RPMGNfbmhUSkRyQ3RsYThUUUREOFlmZ2ozT1ZmWUNyaTBxV21OY1FUZ3kwa0lDRFRTOWt3V0NHUHBzVDlMWnVaYUpBSkkydVhtVFhZSkpjcmw2cDJ1Wm9JTEhqZk5lNW9sbWdRNGpGZGR1VnoxQVA5ckpvTXZJWHBRQUpaM1lXckZ0dE9BUk1Xd0dfck5lNEQxVUdaT3Q0LTQ2NUJyaGNST3JxOXRieFJzNmstYWJ5SGtPd2dwYzItbW5TMkE3dTZhSUtQaHE2MFEyU2dRNGtoRURqNV84ODFB?oc=5"
-        }
-      ],
-      "query": "distúrbio do sono"
-    },
-    {
-      "id": "ef658d691843",
-      "title": "Psicólogos explicam por que tantas pessoas adiam a hora de dormir mesmo sentindo cansaço - Brasil 247",
-      "published": "2026-12-01T19:45:00+00:00",
-      "summary": "Psicólogos explicam por que tantas pessoas adiam a hora de dormir mesmo sentindo cansaço&nbsp;&nbsp;Brasil 247",
-      "sources": [
-        {
-          "name": "Brasil 247",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUxldWlhdDNidzdrWmF1eTY3aGthdktwbWNmZ09PeG51SF9mZEp3dTZ6TUpZSmFIdmN1dFRDcUxMNTFHSVNIdjJZM01uc2g5c0dPcHBFSzU3NmJhOVJ2ZTdOMFdhU1B3OVhmem1IZHFOSzlmcEdfVVVDeHFac3JPT2lXU09sTy13cms0cUlncW5rYlVHZE9Ra2J0a25hMm42LXI2NndXbjJuRXJTZE9FcE1RazlJdndnblh5SWZDVjI3Y1J4bXNKVVFFZHNMakVmanRN?oc=5"
-        }
-      ],
-      "query": "distúrbio do sono"
-    },
-    {
-      "id": "40fdc57d38b2",
-      "title": "Emocionado, Gustavo Carona assume depressão profunda e revela que procurou países com eutanásia - Flash.pt",
-      "published": "2026-12-05T14:46:00+00:00",
-      "summary": "Emocionado, Gustavo Carona assume depressão profunda e revela que procurou países com eutanásia&nbsp;&nbsp;Flash.pt",
-      "sources": [
-        {
-          "name": "Flash.pt",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUDhvSGVTVFAyVTl0YmZBNEtLZjVfRmlfXzVvc3NsVUVJUlg4TlQ4cHo1SUlpSl9NN21ZV0hfTS1zY2p1Snk0b3RBWERsOC1zbV9zc2Rtd3V5ZWxyazNUR3FVMmRvb0RMdFI4ckVSSnIzbXQ3YlhZckJtQnlTdl85d2pWRzlLQWRNXzdaWGJOQnNUV1NFSDFfYVkwcWJnLU5KWktkeW00QVo5YmFPdDBkREtZRVI5ZVpiRmU3Q2F6d1JqRC1wODEtc1Y2VXJxNWVGNVprdFY5blrSAdgBQVVfeXFMT1A4b0hlU1RQMlU5dGJmQTRLS2Y1X0ZpX181b3NzbFVFSVJYOE5UOHB6NUlJaUpfTTdtWVdIX00tc2NqdUp5NG90QVhEbDgtc21fc3NkbXd1eWVscmszVEdxVTJkb29ETHRSOHJFUkpyM210N2JYWXJCbUJ5U3ZfOXdqVkc5S0FkTV83WlhiTkJzVFdTRUgxX2FZMHFiZy1OSlpLZHltNEFaOWJhT3QwZERLWUVSOWVaYkZlN0NhendSakQtcDgxLXNWNlVycTVlRjVaa3RWOW5a?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "b06053badc06",
-      "title": "Como Gustavo Carona enfrenta a depressão causada pela dor crônica, dia após dia - Rádio Itatiaia",
-      "published": "2026-12-03T14:30:09+00:00",
-      "summary": "Como Gustavo Carona enfrenta a depressão causada pela dor crônica, dia após dia&nbsp;&nbsp;Rádio Itatiaia",
-      "sources": [
-        {
-          "name": "Rádio Itatiaia",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGY0NzQycEFYNDYtZEh5NV9veDE1WEh3Z1VIVXlMbDUydVR5OHp3c1pYeHVCdV9NcHN4b04zaUpvcXdRcFRYQ3BmR05MVjVzRXhGNDJ2QUZ2cnczTnh0UG9oT1hTN2RHdkU0MEJsd3lKOE0tRjZpM1VIZjBheDFPNVRPT0ZPeVc1T2dDS3JXZEZVdVp2bldBR0xPR0d6VExXWG9Ba0htcThvQ2E4TG9JQV9lVnQ?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "14a4b0880293",
-      "title": "O médico Gustavo Carona e a depressão que lhe mudou a vida: \"Eu tento estar bem, tento sorrir, tento conviver. E depois todo o resto do meu dia é numa solidão e numa tristeza muito profunda\" - CNN Portugal",
-      "published": "2026-12-03T08:40:58+00:00",
-      "summary": "O médico Gustavo Carona e a depressão que lhe mudou a vida: \"Eu tento estar bem, tento sorrir, tento conviver. E depois todo o resto do meu dia é numa solidão e numa tristeza muito profunda\"&nbsp;&nbsp;CNN Portugal",
-      "sources": [
-        {
-          "name": "CNN Portugal",
-          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNWTFCMDRsY3VZVXQxUDkybk5FU2ZjRHQxRS1iM295Q1ZjYXZGclJvUDBybFhsZ2M0clVRTnJhYUloTmhNUHZpWS05Z0ZQSVVQYW83ZXp6UENHUE5ZMWNJQVNCNTBhcllUeWJ2bEZsX3dIV3V5UXpIaEY3VE9MYUhhRUs5ZEJjYjNfeFJCMC0zLXg5ekZEdHJzSXNsY3VEdHlfUkdVU3BHY25VRVNEaXFCLUVIQVc0aThMRGZIMGdJWUZ6Vklfd19qOVBsSFVyYXFyVnV3TUgxOGZ0YkJabmNJSGZLeVJjaTVJWVRZTXJBNWZHVVk5TUlXcW1xQjBrY1gtcUVDT2tndUZ0dDlZNGtLQzhja3lpbTNNaEtIUDZsdzhyNzhnR0dfMDBSdjl2bUE5SXpnM3ZFLWlNZC13bEpueURuWDRpOWtrUllET20xQTVaY3g3bUh0UkwzNHFZbEk1QVptRw?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "4ff24638dd43",
-      "title": "Anvisa aprova novo remédio para câncer de pulmão avançado; entenda - O GLOBO",
-      "published": "2026-12-02T15:31:15+00:00",
-      "summary": "Anvisa aprova novo remédio para câncer de pulmão avançado; entenda&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "69f110a0728c",
-      "title": "Comissão de Saúde aprova projetos sobre prevenção de doenças, conscientização e inclusão - Folha do Litoral News",
-      "published": "2026-12-01T16:35:43+00:00",
-      "summary": "Comissão de Saúde aprova projetos sobre prevenção de doenças, conscientização e inclusão&nbsp;&nbsp;Folha do Litoral News",
-      "sources": [
-        {
-          "name": "Folha do Litoral News",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMU5GenhvRlIyQ3JieGhGWi03Tkc4aG5yVlJtTTNnVUtjbkRQQURuaEhXdF9lTl9lWC1HZWNmZWVpWHItbExHM2lWRURhX1JlQ3htSExZTGxFYk9EZ2ZBUDVpbjJuV18zbFkzOWlkYmZkYnVOU2VFUVo0WFppOWRxbmppUHM1bGhyakZDNEZWTGl1alBXSElfY2EyMHBXTHZnMy1hT3M3amtLQ18xN2tfd2VLMVc0ekFxMklDM0M2THdvNXlEdHBCYlJuazF3YVVUdDBKcGM4aw?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "7438e5e851ab",
-      "title": "Doença de Lyme: a segunda geração de vacinas está a caminho - O GLOBO",
-      "published": "2026-12-01T16:18:25+00:00",
-      "summary": "Doença de Lyme: a segunda geração de vacinas está a caminho&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemtqVnhxcThLMWhRZFVKMlNnZW1SbE9vMmFpTlZJZWZ4blQwenpTSlo2UWp6cnRBRWh5dXNEM2FEeXdwcFlndHl3bTJYWk9BMzJ0RGdDOWdXaVF2VWtscTVIUHppcG80UFd0M0VvOFpYcm9EV0tZV0tNRFlBeXFWY0p3ekZUclFtZnVjMzBQbWNjWTFfMTAxMDdhdDRqNkpMRml4Zm9rMGs4dklmTVJENnpqQnLSAcMBQVVfeXFMUDJYSjhjUHV4WFJFZjlyZ3hwYlloMzhxR0c3T3dxTlZBT1hWakZ1UzVPT2VLRWw0Vm1hNXcwdXVwWVQ0WXBBZWtGWTVud1ZTb2lCdVNqS1hINE9NSzBJMzRRdnJ5Z0xNaFhaUXkwYXpPZXZKaUh1c0RPRWFtUWI2MGxtUVVKQk56UHhpZGtpMjIyem11OTRYMU9NVVlaa2N3V0tVSndTb29VN09rUE1Ldl82Y1Q4R2ZONnNoZXlxTjlRM29F?oc=5"
-        }
-      ],
-      "query": "doença de Lyme"
-    },
-    {
-      "id": "dd36d55958f9",
-      "title": "Câncer de mama silencioso: entenda como a doença pode evoluir sem apresentar sintomas | SEGS Portal... - SEGS Portal Nacional",
-      "published": "2026-12-03T21:01:39+00:00",
-      "summary": "Câncer de mama silencioso: entenda como a doença pode evoluir sem apresentar sintomas | SEGS Portal...&nbsp;&nbsp;SEGS Portal Nacional",
-      "sources": [
-        {
-          "name": "SEGS Portal Nacional",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenBUQjhhZk00UnRWWUhXb1pOVUstVUctU3podC1qai1QWGlJUFFKXzNQNllMOXdYaUNKa0Y1NjNmczNoSXhodUtFSmF2ZW9zeTVfdjNrV0NiYzJ5Q2lLVVgtRjdleDFscmJjaDd0MHpIc0ItckJUaHZlbkpVNWpiWXNHRG0tSGs0X1F4R3d5MVVnRy04TkJxQjFLN2lnUlhLbzQzWlFHSWZsOEhLWjM0eTUtWjlmWFVvZ0I0THh30gHDAUFVX3lxTE0ya29sREw1MFBrbHE0dC1OSF9mcnFyRmtZZ3RrUFdfZDBVMHRzZmRXNWdBcmpkQ3QtMnFsZHhHM3hUdFNMNkV5S3VZZ2F1bnZBejVOS3J1VXJsUENZZTVfUzUtaGNpanFGRExRM3VaNnBST0c2M1g2RThhNHRtMGI5T29aUmNTZEx1b1RlSFNPd2VHeFdzemNUaU41SFJERi1YclVNWDVhZGhJQ1M0a0pYN2N2ZC05dl9xcU96YmdXMFgzbw?oc=5"
-        }
-      ],
-      "query": "doença de Paget"
-    },
-    {
-      "id": "ca4e5ea20136",
-      "title": "Aposentadoria por invalidez 2025: Doenças, Requisitos - HPG",
-      "published": "2026-12-02T21:59:40+00:00",
-      "summary": "Aposentadoria por invalidez 2025: Doenças, Requisitos&nbsp;&nbsp;HPG",
-      "sources": [
-        {
-          "name": "HPG",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdkWlk3WUlyM0VaQXFBU2J4LS1YbGc3VFBPNjhRcVN0RmJKejRONksyUUI0Y0NnOU1zckk4QzJwU0dfUWNCUVAyTUUwMkloWUhwY3dkSnIyNm9mbkU3bnZaX0duVjAyQmZtS0FsWXlZd0R5bTVhdF9rX3NOOGNUag?oc=5"
-        }
-      ],
-      "query": "doença de Paget"
-    },
-    {
-      "id": "36b8d39c6163",
-      "title": "Mãe dos irmãos Pedro e Thiago se reúne com pesquisador de terapia gênica nos EUA: \"Coração acelerado\" - A Gazeta do Acre",
-      "published": "2026-12-04T13:04:39+00:00",
-      "summary": "Mãe dos irmãos Pedro e Thiago se reúne com pesquisador de terapia gênica nos EUA: \"Coração acelerado\"&nbsp;&nbsp;A Gazeta do Acre",
-      "sources": [
-        {
-          "name": "A Gazeta do Acre",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONElKWjI5WnFPUmdTSWM3VlhheHhiZlRudi1Ndmhlby1PN1hFcUp1aFlhU3hxc2Z2eGVraTVJd0huRV81cHlLR2RSRDRXaDQ3a0x5ckxVblVnckFNZTIyWHpYSnZNb3dyMS1JdjYzc3JHcUpMQzRLZmF2SHk2ajA2VVNSc1JjazQ5d2MxR2h4Mm41cXFRR19uUm5fdmlDUHpyN3B6VVMyZTYtNW5pOW5IMkdXZ0JhVGxwZmRuekd4em5MTEU2MDlzUUJna3JlUHRaVU95WldtTDlxQmwtQTZCag?oc=5"
-        }
-      ],
-      "query": "doença de Pompe"
-    },
-    {
-      "id": "03bbe09ff149",
-      "title": "Hemopa reúne especialistas em jornada sobre inovação e segurança transfusional na Amazônia - Agência Pará de Notícias",
-      "published": "2026-12-05T11:58:00+00:00",
-      "summary": "Hemopa reúne especialistas em jornada sobre inovação e segurança transfusional na Amazônia&nbsp;&nbsp;Agência Pará de Notícias",
-      "sources": [
-        {
-          "name": "Agência Pará de Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTdQSGx4dVB0aEd3ZVhhOTE2QVdGX3BTeGNYaEVDdldKRXRQRWIwZ0RrNTIwaWpfU0xqT0g4WWJwNGl3Z0RwNHhYSGVwUGpiM2tTQmJGaWZBOTZtZGdHbHVKVk04SW9aZDBPUnA3TndKZkV3NGdHczRWY0Ytb0hsYTZYUnhrUjNRanRSeVJfeF9DSmZibGJlR0JtdEZyalJZZEw5R2l1TGVIc1BxRFV3a3JoNkRTWlU2dGFPR1VjbFNGdUdERXdPR3AzZVJNem9P?oc=5"
-        }
-      ],
-      "query": "doença de von Willebrand"
-    },
-    {
-      "id": "9e22d69ac352",
-      "title": "Alnylam na conferência global de saúde da Citi 2026: o impacto do programa 340B - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "2026-12-03T16:12:00+00:00",
-      "summary": "Alnylam na conferência global de saúde da Citi 2026: o impacto do programa 340B&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sources": [
-        {
-          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcV9salp2NlRjSU9tZms0QWxuM3RzNk44U2VsNS0wZkZtYl9MVUZQR2Z4TWJHYnl6QmNpeWNQTzF1WnJJQ2Zic011dS1PT3BBM0hZUFpueGs0QWQtTUJkNDBJa044eXo4eW1ZTFExdjJlcnpPRlBPZUY0QmdLLUJibmZNT1FfNjh6VWJzQ3AzQVRBWVRfWHVGelBRRXUtSEN2ZERadlJyd0p1cXd3RnJaVzM2bWlDN05lNm9BT2kwcS1xTlFjMXVyWlV1WVA0QQ?oc=5"
-        }
-      ],
-      "query": "doença de von Willebrand"
-    },
-    {
-      "id": "cf520216c746",
-      "title": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST - ba.gov.br",
-      "published": "2026-12-05T10:23:16+00:00",
-      "summary": "EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST&nbsp;&nbsp;ba.gov.br",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "d715ef6d7f72",
-      "title": "Bahia ocupa a 11ª posição no país em casos de mpox em 2026 - ba.gov.br",
-      "published": "2026-12-04T18:49:39+00:00",
-      "summary": "Bahia ocupa a 11ª posição no país em casos de mpox em 2026&nbsp;&nbsp;ba.gov.br",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEdGWmdpYmRIR09SblhZQkFJWGt2QUhQRVBrb2ZDN3Z5WnZ3dVJWdXlXSFdYM2lYMFc4cVR2OEZCUTExSF9URkdXRVU5bjhKejZ0WEYtSEVFRUstRDdDYTBZM0NZRDhlU1ZBR1ZmSlJza3dPaTJaZk1jSkhuVFRyQ3l4THJtWEFHa2Q3Z1k3UFRDWVRSQ0FZN0doUWpPbHl0eDQ5YlprYmFSalU?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "ddd1c2169cbb",
-      "title": "Brotas de Macaúbas terá novo hospital municipal com investimento de R$ 22,6 milhões - ba.gov.br",
-      "published": "2026-12-04T17:51:21+00:00",
-      "summary": "Brotas de Macaúbas terá novo hospital municipal com investimento de R$ 22,6 milhões&nbsp;&nbsp;ba.gov.br",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaVpTdVAySl9oVXByVHRERXJPSFByVEZwYS1LZGk3MWYwZWxvOGl4UURXbGFyVzJkWVRSX1BHWm91NjdfeGxkSzNSenoycnlJLUFxOEZNbDB1a3UweFA3bndqaTczcW50UzZiUk1BWWJ0VEh1OUFaZjBlUmF2QjEwVnNPdHlIM252c0JpbWQwUDBDX1VmaGRoTkRaM2ZTZlBsM2YzRVM2Z0U1dUFweVNEbXIweWU3VGwyMHBkVDFvdldraDg?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "1be36d8ea5c9",
-      "title": "O Diário Interativo Online - O Diário Interativo",
-      "published": "2026-12-03T20:15:55+00:00",
-      "summary": "O Diário Interativo Online&nbsp;&nbsp;O Diário Interativo",
-      "sources": [
-        {
-          "name": "O Diário Interativo",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNEekNGRjJQaTFtVldzeEdObzBVV2YyUFFzdVZ5REUwSWRNbDBEU1lmRXhEX0lkZF9IMTgtd09uZDJ0X3h2NEdPNWRJMF9fUGl2WGN0ZW9OdDEza1dUanBRY3EwbUpfclBBbXB5dU1UeFVTQktGbW5hUC1UQzZ1UGtZM2pPd1kzWThSNW1mbkQ2WHdIb18zbzBVU1h3bkU?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "fc37369e900e",
-      "title": "Bahia investe mais de R$ 144 milhões para ampliar e qualificar atendimento às pessoas com deficiência - ba.gov.br",
-      "published": "2026-12-03T18:20:56+00:00",
-      "summary": "Bahia investe mais de R$ 144 milhões para ampliar e qualificar atendimento às pessoas com deficiência&nbsp;&nbsp;ba.gov.br",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWVmd3p3aEF4TGNySEpFQ24za0l2NW96SlFJc2h5RzFYVHdnSnlrdWI1c2VJb2tYMXNDTlpoUlZISVU4T0wwa0R4RkFpejZxNFlSUkd2c01XNmduV0l4UUNNd3NvbmtfWUUydk14V21yQTJWSFk0UjU0QzBkMl9JNGZRUmhMb3p3aW5FdmVxWmZidlBENkVRcXZjM294NDhDRzlYa2VzbE12NHlLSVphTXd2VFJSQkpjMDk2MnphSUE5LXc?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "d0479781269d",
-      "title": "Orientações sobre a Covid-19 - IFMG",
-      "published": "2026-12-03T15:48:00+00:00",
-      "summary": "Orientações sobre a Covid-19&nbsp;&nbsp;IFMG",
-      "sources": [
-        {
-          "name": "IFMG",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6aXZIR3lkbjF6a3E2M3RUd002QXJvOU9tTmppclZGNUhRNkNoUEVoekdEWXg0V1VVTW1yaE1LNmZaVVVuUDhzVmI4V0dnVEtBNFo3d3M0RG9qazBXLVhpekpvdExkd2ZkLUs4Mmd2U1ROSWdlSHF3?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "e62a156bcf9e",
-      "title": "Secretaria da Saúde alerta para os cuidados e a importância do diagnóstico precoce da doença falciforme - Prefeitura de Capivari",
-      "published": "2026-12-03T13:47:02+00:00",
-      "summary": "Secretaria da Saúde alerta para os cuidados e a importância do diagnóstico precoce da doença falciforme&nbsp;&nbsp;Prefeitura de Capivari",
-      "sources": [
-        {
-          "name": "Prefeitura de Capivari",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelhRQWVBaTdGU015aWF4Z0N3ZGxlNTc5UWpDcllTT3F5QWRMdkNvd2VCamdza2ZIOFdVVUk2NGp3TGlMRUZXZkNjbFhvMUxBcl9qbzFOOE40UjFwclEtVXRuX3V1MUpBQnQyWDNRRjJvOGFVNjVjM1dvcGRTRHlIamN4UTBReDRleEVxamp6MnA1TUlJNkxPM09zNDhNeng3X0lfeTNGNk9ydUZsbFAtWlU4b0ZESEhEMGZJcGtiVnI3dXh6MHhVSTh1ZWp6RDloLVVlRg?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "9ed11ab38ce5",
-      "title": "Secretaria da Saúde destaca a importância do acompanhamento pré-natal durante a gestação - Prefeitura de Capivari",
-      "published": "2026-12-03T13:47:02+00:00",
-      "summary": "Secretaria da Saúde destaca a importância do acompanhamento pré-natal durante a gestação&nbsp;&nbsp;Prefeitura de Capivari",
-      "sources": [
-        {
-          "name": "Prefeitura de Capivari",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemJVVlRTbHJKLU9DSkwxWXRoSmZYMXZIMXhfQm84ejl6Z3pDMVdJTjdhSFU5Q2hWeXlRZmZ4ZnF3Q3JiZWFsSXlvRU5hb2tKa1FNUF9FeDlHRk5pdjVHRDQwT29DNFVnUXBLdENIWmVRMUVOYjZoYTBXUXNsejFEeEJ6Q2ZDX0tjc3VuR1BYNklraVhKR2NRenNueFRibWoxOEdkWUlMZ2JiLVdFM3VNRndSYUczMTRfUjJIdWFoSWw?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "68c0d91c3b08",
-      "title": "Suvisa lança agenda estratégica e projeta ações da vigilância em saúde na Bahia até 2031 - ba.gov.br",
-      "published": "2026-12-02T19:57:15+00:00",
-      "summary": "Suvisa lança agenda estratégica e projeta ações da vigilância em saúde na Bahia até 2031&nbsp;&nbsp;ba.gov.br",
-      "sources": [
-        {
-          "name": "ba.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVZjaUdhRm01MkwxMC03akF5MmpjZF9FTmp5elAzbVNKa0h1S1ZjSHAyTXZFLXBIamlvM1B4Yy1WRHN3MTNnVDFUSGtqR2pSaHhiN2VpWGJ5UXFfYjdYWWZSRkZkdEZDS1pQcVhxLTdPMkFLdmdYWEtpcEcyNDlDZV9rQ0RaWGEzM3RLeDhRRGZtdmVpTXN4LVdHWWlEdFlqNmM5VWVaQlZUMS1QYjI4dDhwa0U1b2cxajNmWEgxM2dibTg?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "e7b0b638fe34",
-      "title": "Ca Mau: menino de 10 anos diagnosticado com doença meningocócica; mais de 300 pessoas receberam antibióticos profiláticos. - Vietnam.vn",
-      "published": "2026-12-04T09:51:13+00:00",
-      "summary": "Ca Mau: menino de 10 anos diagnosticado com doença meningocócica; mais de 300 pessoas receberam antibióticos profiláticos.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFczSmNpRzNiVmNlSGpNaWtnUlQ3NTlpUmpPV0NiWjJ6ZmdLRmlWeDR5R2s4bjR6R3VCZE43cG9mY0hQTDRkYUtLTFZ3M0pzcUxpUDVqTDFqckNvMDIwbGkzUVREMm0yQ01LeTRVTzJYLURmRXR2ZEczYzhNaExOSHFPNi1qZnV2WXdqdjFGLXk2eDB3bEdyX2g0Ynd2NzhYdkJ4OUlSU2M5MWx4SThrTXFTQQ?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "49c469521141",
-      "title": "Uma criança está com meningite meningocócica; as autoridades de Ca Mau estão rastreando os contatos. - Vietnam.vn",
-      "published": "2026-12-04T08:30:51+00:00",
-      "summary": "Uma criança está com meningite meningocócica; as autoridades de Ca Mau estão rastreando os contatos.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak1helotR0hVS0tpUjZNR3BjTEZhQ1NNU29VQWpYOENya28zRldEangtOExFYzU5dmtYMFEzNmM0NGNDWWV6VkZmV293OC1DOGlaRXo0V3BjbGl5Ql9KMjFqNk9wZkNXY0lCNE41LXV4OHgtZkJMSjJvRlhMeUpEX2pyUm0?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "e33206c2fe08",
-      "title": "Um estudante contraiu doença meningocócica e mais de 300 outros receberam antibióticos profiláticos. - Vietnam.vn",
-      "published": "2026-12-04T02:45:27+00:00",
-      "summary": "Um estudante contraiu doença meningocócica e mais de 300 outros receberam antibióticos profiláticos.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMC05dXdlNmtsd3QwYzljMEgwMk5CM2g0Y3dxSkxqNFhDN2hCTXUtZU9IRTJ0WDU0Q0JIQnZZZUlPZkJQUjF6YVdJOGc5ZWo5YXBTTENNVHAwNVdZRmp4ZGlDTUxGSEp3ZEVBY01nVV9nZGJzWE5SdTJFWTFxZTBLOUNQOElaZnJ3NXJoZzIybkpSbUxValJEbURkcm5yUQ?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "d87aeec23273",
-      "title": "Sesau abre consulta pública sobre Plano Estadual de Enfrentamento à Doença Meningocócica - Sertão na Hora",
-      "published": "2026-12-03T11:44:00+00:00",
-      "summary": "Sesau abre consulta pública sobre Plano Estadual de Enfrentamento à Doença Meningocócica&nbsp;&nbsp;Sertão na Hora",
-      "sources": [
-        {
-          "name": "Sertão na Hora",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVp1anFxaUtpblhjOWN0c2J4N25OUHBDZU5BUVJiMGlMdkZTd3BGLVNocFVlYl9DdUdxeVNvbFl2UnpYdW5iTEFpZE5JUHhpcWx2RXBDNFQ2VnJyT1NQYkM5M0dqTGRCRVI2djkzeTBLQkZUVThfTkQ1ZmpwaUVGejZQRDBkbm9rNDZTc0RhNXY5MENiRGRieHBMOUVRd2dUaW8yQ0c1cTJQTi1oY24zdDZZel9aeXRP0gG-AUFVX3lxTE4xVG44Vld4eUR4RFNLby1qNmRuTDFlYmpnc0Z4VGM4MXVHVmJxNzAtdXNwNWRYU1JzS19VWjJGUi1zaHNLWGpKbk5ETXE1ektsRi1JNll6cWpzSmRDSzA4Y0RBZzRWczRfZ0FvX3gtTm1fbjNabkdabVI1RjJVZEJfZE1jMml2a0luUnBVMTlybWdhNzBTU0o1NjdzRXhPZHNCbzNlVjROdkR3aVItOHhuQ0tyQVF0MzVJVVhPR0E?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "2090deed880b",
-      "title": "Alagoas tem 3ª maior incidência de meningite e abre consulta pública - TV Sim Brasil",
-      "published": "2026-12-03T10:06:03+00:00",
-      "summary": "Alagoas tem 3ª maior incidência de meningite e abre consulta pública&nbsp;&nbsp;TV Sim Brasil",
-      "sources": [
-        {
-          "name": "TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXRybDU0N2M0RmJfLVdUM3pQSm4wNTZULU9yMW1XR2xOSTNQSVBpVjhCdzdvbms4WTJ1OW11dmU1anZxcW94M2h4Y285ZnBjZUlqdGxfa3J6YjJnQmNta0NvRm1HV3VUbm8yNEVWRndQbmhSQ2F1dXZOUm5FZjBTa0xaX0NtWU1yN0VRSjhnX1EyWmRnMXM5TXpSZHluYXhNZndxdkV2LTVvUjRmdjBSbTBrMGVOMUtKaFd6Umdn?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "451c254460d0",
-      "title": "SC registra 50 casos de doença meningocócica até outubro - ND Mais",
-      "published": "2026-12-02T19:40:34+00:00",
-      "summary": "SC registra 50 casos de doença meningocócica até outubro&nbsp;&nbsp;ND Mais",
-      "sources": [
-        {
-          "name": "ND Mais",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "e0b2bead8005",
-      "title": "Santa Catarina registrou 50 casos de doença meningocócica entre janeiro e outubro de 2026 - ecxonline.com.br",
-      "published": "2026-12-02T12:56:18+00:00",
-      "summary": "Santa Catarina registrou 50 casos de doença meningocócica entre janeiro e outubro de 2026&nbsp;&nbsp;ecxonline.com.br",
-      "sources": [
-        {
-          "name": "ecxonline.com.br",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "6841af5158a4",
-      "title": "Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce - Rádio Clube de Canoinhas",
-      "published": "2026-12-02T12:20:53+00:00",
-      "summary": "Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce&nbsp;&nbsp;Rádio Clube de Canoinhas",
-      "sources": [
-        {
-          "name": "Rádio Clube de Canoinhas",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "4d1a7780c33a",
-      "title": "Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido - Jornal Conexão",
-      "published": "2026-12-02T11:53:34+00:00",
-      "summary": "Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido&nbsp;&nbsp;Jornal Conexão",
-      "sources": [
-        {
-          "name": "Jornal Conexão",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "cc570277fcac",
-      "title": "ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce - Real News",
-      "published": "2026-12-02T11:38:24+00:00",
-      "summary": "ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce&nbsp;&nbsp;Real News",
-      "sources": [
-        {
-          "name": "Real News",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5"
-        }
-      ],
-      "query": "doença meningocócica"
-    },
-    {
-      "id": "e2ceb13b5ce1",
-      "title": "As pessoas devem prevenir e combater proativamente os efeitos nocivos do álcool para proteger sua saúde. - Vietnam.vn",
-      "published": "2026-12-05T06:29:28+00:00",
-      "summary": "As pessoas devem prevenir e combater proativamente os efeitos nocivos do álcool para proteger sua saúde.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZi13blowby1kWW5QeGxYeEFFYk10QlZvWFllZllxd0JIMk5IWFVQUFZBQXFISXZGS0ZhTWRUZG9Qb196VkMyQTlEX1BKZzc5YzdOeWs0c2M0c0lZTDVyQzNVbWplN2FTOTNncVpFZk9Qd0JKZ3M0ZkV4NFdjdklxdW9qWDR2Z3dacEZMQ2pLbkhaRW1xSE5Wc0pZN00?oc=5"
-        }
-      ],
-      "query": "doenças do esôfago"
-    },
-    {
-      "id": "35a3a22a8d7f",
-      "title": "Dor de cabeça: sinais que exigem pronto-socorro e quando procurar a UBS no DF - soubrasilia.com",
-      "published": "2026-12-06T23:39:32+00:00",
-      "summary": "Dor de cabeça: sinais que exigem pronto-socorro e quando procurar a UBS no DF&nbsp;&nbsp;soubrasilia.com",
-      "sources": [
-        {
-          "name": "soubrasilia.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRG1pSGF6ZnBQUHE2YWhIaUlqMlVycVZ5Y1dkTWx4S3c0Ni03dEVUaHVIRTJLZmtlN21uclZuN3I1MnZ1c3RfVGNpVjdQajNxb2U5aUFFeVpJSlVYTEFITVJKb29VTE5venB0LXhzWGFicTM2R1NLVC1XbGVJNjhQUXA2QjlwZExwM1Nn?oc=5"
-        }
-      ],
-      "query": "dor de cabeça crônica"
-    },
-    {
-      "id": "17d14d1d7ca4",
-      "title": "Quando a dor de cabeça é um sinal de alerta - Agência Brasília",
-      "published": "2026-12-05T14:01:00+00:00",
-      "summary": "Quando a dor de cabeça é um sinal de alerta&nbsp;&nbsp;Agência Brasília",
-      "sources": [
-        {
-          "name": "Agência Brasília",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG1ELTB5NnllUWlkMUNpa0xFV0M1RGNvUHRhWDJqQzZqMTZGbTh0UFlQQnZOV1FtblRjbDZCNlZVLVZBbGQxSUFFLVo4YjBQRXh0Uk4tMGlnTmpSM0ZVUVhhX3dzelZNQlVFSnRfeVRMNkFXRF9sbmx4MC13R0hVUE5tcEFENWVqTTdR?oc=5"
-        }
-      ],
-      "query": "dor de cabeça crônica"
-    },
-    {
-      "id": "fbbdb0380574",
-      "title": "Pesquisa busca entender o que faz um corredor com dor persistente continuar a praticar o esporte - niddedigital.com",
-      "published": "2026-11-30T12:12:07+00:00",
-      "summary": "Pesquisa busca entender o que faz um corredor com dor persistente continuar a praticar o esporte&nbsp;&nbsp;niddedigital.com",
-      "sources": [
-        {
-          "name": "niddedigital.com",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeS1RZnJFZTJLMjFZOVZjOFU5MTl2SUppbnFrR0hXVE0zZ1RHbFhSUEVDN0F6MDJxeHpGUXNZdUVrdnVWcXBTTGpXWmpfYVVWTFRZMTJlRDRlX2ZxNWM3SXlzZXJMem5LVTgwRi1uRHVTc2dJOUxtWjQ4MTFTUzJ4RS1JNl9RZzd2eEgxZUw2OFFoWlVVdzJieEpWUkRuUDlTMDRYV1ZPR050SlhSak9JWHJHZGZLZWpmU2JYQ0Ztbw?oc=5"
-        }
-      ],
-      "query": "dor de cabeça crônica"
-    },
-    {
-      "id": "16e79822692d",
-      "title": "Goiás vive epidemia de chikungunya? Veja o que os dados dizem - Mais Goiás",
-      "published": "2026-12-02T14:09:56+00:00",
-      "summary": "Goiás vive epidemia de chikungunya? Veja o que os dados dizem&nbsp;&nbsp;Mais Goiás",
-      "sources": [
-        {
-          "name": "Mais Goiás",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT252MnhlSGNodVBaU3ktbXJCcE1UeXhaRU96WVo3NkI5RTlvYlpTUzU0aEdHZFZKQVFRQmZSZkJPM01USHN1Z3BIU2hRNlQ0bnY2WXVBdUFVRkVDTFNZUU9oUWdnRDNGd3l0anNxVHF4YXItZE94amQ5MlBZV2RqMTR3cm5JMHFzOVcwR056SnlfWFR1eU9jR3lYQ0dpNUpXRnlDdHptck51VGUyT2RpUTF3SDc3eVhp?oc=5"
-        }
-      ],
-      "query": "dor nas juntas"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
