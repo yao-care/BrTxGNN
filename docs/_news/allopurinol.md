@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Allopurinol. 10 indicações previstas."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre Allopurinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Allopurinol?">
-<strong>Allopurinol</strong> tem atualmente <strong>6 notícias</strong> e 10 indicações previstas.
+<strong>Allopurinol</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Allopurinol com as no
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### ["Isto, para mim, é a gota de água": Daniela Santos responde a Cláudio Alegre e fala em "telhados de vidro" - Hiper Fm](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExBSkh0Slk4VVJuZWVJSFI2QVQtclVoQWViOVphZXFaS0hwWjczczJpNVlMM3BHc0ZhNnYyNlJTTGJxWF8wc3labmhYMXJnN2tfR1lMaUZPTDg0VHNwcE43Mmc0cE5HM2RLM3pFVklpTTFTRXpOS3NPNTJ1M3F0dXRHbFloSFVhRUNRbTIyblpidVpiYUtOVzNDSEo2Wno0QUhnR09JWU1SZ05ZdHp4X3ZabVBkMWxsUkJFLTd3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação original</span>
+
+Fonte: [Hiper Fm](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExBSkh0Slk4VVJuZWVJSFI2QVQtclVoQWViOVphZXFaS0hwWjczczJpNVlMM3BHc0ZhNnYyNlJTTGJxWF8wc3labmhYMXJnN2tfR1lMaUZPTDg0VHNwcE43Mmc0cE5HM2RLM3pFVklpTTFTRXpOS3NPNTJ1M3F0dXRHbFloSFVhRUNRbTIyblpidVpiYUtOVzNDSEo2Wno0QUhnR09JWU1SZ05ZdHp4X3ZabVBkMWxsUkJFLTd3?oc=5)
+
+---
 
 ### [Nem uma única gota: como o acordo entre Trump e Putin sobre o gasóleo se desmoronou](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkxEOElLZW1tQmZnU084NExVc21ZMVlsNnFlVldyUUg2WThiMGRXVEwzSk1QRlhCU08xUXVPODk3czZVNmE5VDY0MEdaLWdZREdzZzZCSG9pY3NGemdNZ21zNWFDS3BNRjFZYVhUT1ZzcERuMi1YNEQtZ2MwQ2lEVW43c3RHa0RTVUotbDBRdG1pT3FOX2pYYVhZLUN0RWlhZ0xpdms5RTJFWnVKTXlKa2ZtRjdFYng1?oc=5)
 

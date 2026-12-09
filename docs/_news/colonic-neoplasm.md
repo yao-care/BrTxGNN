@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de intestino (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 11 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 12 notícias, 3 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre câncer de intestino (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
-<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>12 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de inte
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (12)
+
+### ['Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNllBSGFWZzQxYUZpTUM2S1llbXNVVVFMTE9xaHVuQUlxTWJyRzhmNUJCcEdKUFBQZzQ3MmV5S0dfai1Pc213YzdKSHR2OWdyTVJ4ZzAxMjJUc1Z3UTRNSVN1OEtGekU0YTd5dU0wQlRCc1FJU2hFRkVTTnpyMVNNd0JpaTR1UERHQUxxUHZGendnWEszV2NwMmZQSmQxVFM5V0QxdGVGTEozUmpEZ3AtUGpaaDBBUUpteUJtVzdhYkctT2PSAdIBQVVfeXFMTkxQbmpHYlBRQWJhQ21hWnR6Y3czaHBzMHpVTWJsUG9WU1VDa0VXRU1lZlhTY2NWbEQtT1g1aVVRb1hTczNXRnlEV3IybFlDV1Z5bjNpRDhzZFBQVVo4NFRubktid0d5M1I0NGx6OTNrUHcxVERjQXJGRWJFRlVwbWdVVy1XLXJvbkxGOHE3VUFKamwwWGxwWW9oZlRxSm1TcnhHV3JGUFU1cW5tZXFsY3hjY2wtZ3ZvalRMZTRxRjdFVXVlaUpnMnJqU25seWthQzdR?oc=5)
+
+2026-12-07
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNllBSGFWZzQxYUZpTUM2S1llbXNVVVFMTE9xaHVuQUlxTWJyRzhmNUJCcEdKUFBQZzQ3MmV5S0dfai1Pc213YzdKSHR2OWdyTVJ4ZzAxMjJUc1Z3UTRNSVN1OEtGekU0YTd5dU0wQlRCc1FJU2hFRkVTTnpyMVNNd0JpaTR1UERHQUxxUHZGendnWEszV2NwMmZQSmQxVFM5V0QxdGVGTEozUmpEZ3AtUGpaaDBBUUpteUJtVzdhYkctT2PSAdIBQVVfeXFMTkxQbmpHYlBRQWJhQ21hWnR6Y3czaHBzMHpVTWJsUG9WU1VDa0VXRU1lZlhTY2NWbEQtT1g1aVVRb1hTczNXRnlEV3IybFlDV1Z5bjNpRDhzZFBQVVo4NFRubktid0d5M1I0NGx6OTNrUHcxVERjQXJGRWJFRlVwbWdVVy1XLXJvbkxGOHE3VUFKamwwWGxwWW9oZlRxSm1TcnhHV3JGUFU1cW5tZXFsY3hjY2wtZ3ZvalRMZTRxRjdFVXVlaUpnMnJqU25seWthQzdR?oc=5)
+
+---
 
 ### ['Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
 

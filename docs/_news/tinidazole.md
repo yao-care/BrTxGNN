@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>25 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (25)
+
+### ["Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital - Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
+
+2026-12-08 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
+
+---
+
+### [Brasil registra queda histórica nos indicadores de HIV e aids; farmacêuticos são aliados](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEpaLTJNQ0M5amZQc1drVkdrRF8xSzVNRHBsV2NpdWhaanJ4VEpudUpLUkFlVm41aEpYNXpjZmtVcEsyTjk2clRmUnJTbWVUbXNKUzJMVFI3czRDMUtVLVNEQlc1dTZ6dEtESXB3RlFtaVo1STlrZmFzM1lmay1IejFmT2xtVG96QzV4Q283TFF3MGN3aDVoTS1lUUN2SEp3Q1gyRkk5dEsta3Z6RWJtb3IwZWtveXJlOW1nOUF1MzdpNGZ2YWxaRWZIS2M0ZkhWOHpDOWZaS2N4WHhSY0hF?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [cff.org.br](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEpaLTJNQ0M5amZQc1drVkdrRF8xSzVNRHBsV2NpdWhaanJ4VEpudUpLUkFlVm41aEpYNXpjZmtVcEsyTjk2clRmUnJTbWVUbXNKUzJMVFI3czRDMUtVLVNEQlc1dTZ6dEtESXB3RlFtaVo1STlrZmFzM1lmay1IejFmT2xtVG96QzV4Q283TFF3MGN3aDVoTS1lUUN2SEp3Q1gyRkk5dEsta3Z6RWJtb3IwZWtveXJlOW1nOUF1MzdpNGZ2YWxaRWZIS2M0ZkhWOHpDOWZaS2N4WHhSY0hF?oc=5)
+
+---
+
+### [Brasil registra queda histórica nos casos de HIV e aids - TV Jaguari](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXhab25UWF9aZWtDTlN2R0hDdFFDVmk1Mk93Q0xnWFUtVXNOcUFlZnY4aGtuXzdSWGtSa19ac3B6MVF3QVpFaTh0cmhQVVczc2VCd1FZX1FKcngtMTlKdnlZTmlld0Y5ZU55TGdWTnlBWVJmY21JM3FvdE9aS1IxX0lHbEhscFBEM3RtSTQ1bU9QSXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [TV Jaguari](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXhab25UWF9aZWtDTlN2R0hDdFFDVmk1Mk93Q0xnWFUtVXNOcUFlZnY4aGtuXzdSWGtSa19ac3B6MVF3QVpFaTh0cmhQVVczc2VCd1FZX1FKcngtMTlKdnlZTmlld0Y5ZU55TGdWTnlBWVJmY21JM3FvdE9aS1IxX0lHbEhscFBEM3RtSTQ1bU9QSXc?oc=5)
+
+---
+
+### [Dados do próprio governo contradizem Padilha sobre queda inédita de HIV e aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE9yQmtNYjBjamNjTHFGcjlUZFVlZFF1NVBoVW9pNVRHbm1kcmVJNHFsOUNFcURYb1hPMHdKZlFkaDNYOHQxYUpIbTU4NW44SHh0R2RQaGJPYVF1SkFTZXR4UGMwUkRfZ05QbkxqN1piSWtOQWM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [40graus.com.br](https://news.google.com/rss/articles/CBMic0FVX3lxTE9yQmtNYjBjamNjTHFGcjlUZFVlZFF1NVBoVW9pNVRHbm1kcmVJNHFsOUNFcURYb1hPMHdKZlFkaDNYOHQxYUpIbTU4NW44SHh0R2RQaGJPYVF1SkFTZXR4UGMwUkRfZ05QbkxqN1piSWtOQWM?oc=5)
+
+---
 
 ### [Caxias é recebe em Brasília/DF selos prata e bronze por avanços na prevenção da transmissão vertical do HIV e da Sífilis - Prefeitura Municipal de Caxias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5)
 
@@ -71,6 +111,16 @@ Fonte: [Não Perde Não](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcX
 <span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcUxEVUM0ZFpzOWR0SHJzVXNoNVI1MmNydDdOd0tmdnRIbHUxYjBhaHJaVWktMWw5aTFKbTFBek5zSDZSV0htbGV3dDVzLXZkZ190OVhwYXFZeG0zaUlkcjJ4S3prYnZfUTk4QUo1alhXRkdoUnIybHhLaU5XYnVlTlR3d1JIekhLTURrVDZPYi04RFlucllNTERkaS1faThnU1dIZXdnaUxCSFJpaDNrb3E2eUpzVHowbGR4OXRKR2lRVy1XNkxIdlY4UHlVSDg2b3VkX1Rtc0NYOVUwWGV6dHBVQlhleDd6VmpqWlh4SU0xUXhGbW9xcnJxSmN4NXltdWlqc3U3QdIBlgJBVV95cUxOWTBNa0NGVnpYNnpFNmhzbEdwRDZMdFVDQ1RqZzRBN1Y0RndSOWx2Skszak4zVXJKUDFPQ0hqQTFGSUhzQVdxVURLSjA1Yy02R2VVcnE5TktYUnpxQ1dkOUJfYmNtaUtOTnRmRzRsMmREdzlpdmM4Yk4wQTRuNjVrUDg4MDdGeURYRzRtT1VadWg3WEM1RlN6eDV1T3pkblozSlFOM0prMlBPel9wbnJfUDUxTUg5cHlFdEpmOTRoRWVVS1oxZWRXQVEyZTlHNUR1TkN4Xy1xNkxlZmY1ZVlsbnV3RHVZQlFSM3dyN1BhVlU1SU9yWW5HS3JwMGh0RnF0MllaZUlXNllUR0trbjZtWmRQZ01ZQQ?oc=5)
+
+---
+
+### [Acre registra aumento de 65% na detecção de Aids em dez anos, alerta infectologista](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEp1VG1LcWJSTWlaTHZ0OXlZRFNvdjV3ZGdBamxoQ0ZnMXktZ01oWVVIeXVpWFZFamxyUzE0WGJLcXpHOVBpN2UweWdQaTFXb0ZLUVJxYTBvbjNCdDZSOXVqam43dm1BaHhQRzRYMEM2ZlFGN3Bpb3dNdUNUZlZFRGVVZHFQYi1sNTlvUTF5ZmZCQl9kQVQwNVZTb3VqVU5SMHRWbA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Agazeta.net](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEp1VG1LcWJSTWlaTHZ0OXlZRFNvdjV3ZGdBamxoQ0ZnMXktZ01oWVVIeXVpWFZFamxyUzE0WGJLcXpHOVBpN2UweWdQaTFXb0ZLUVJxYTBvbjNCdDZSOXVqam43dm1BaHhQRzRYMEM2ZlFGN3Bpb3dNdUNUZlZFRGVVZHFQYi1sNTlvUTF5ZmZCQl9kQVQwNVZTb3VqVU5SMHRWbA?oc=5)
 
 ---
 

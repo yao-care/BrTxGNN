@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/telmisartan/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Telmisartan"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Telmisartan. 9 indicações previstas."
+permalink: /news/telmisartan/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/telmisartan/">
-<meta http-equiv="refresh" content="0; url=/drugs/telmisartan/">
-<script>location="/drugs/telmisartan/"</script>
-<a href="/drugs/telmisartan/">/drugs/telmisartan/</a>
-</html>
+
+# Notícias sobre Telmisartan
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Telmisartan?">
+<strong>Telmisartan</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Telmisartan com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>Angina de Prinzmetal (Prinzmetal angina)</li>
+<li>brain stem infarction</li>
+<li>ABri amyloidosis</li>
+<li>Oclusão de Artéria Cerebral (cerebral artery occlusion)</li>
+<li>Hipertensão pulmonar de mecanismo multifatorial incerto (pulmonary hypertension with unclear multifactorial mechanism)</li>
+<li>hipertensão pulmonar devida a doença pulmonar e/ou hipóxia (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>Doença Renal Hipertensiva Maligna (malignant hypertensive renal disease)</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 hemorragia cerebral</span></li>
+<li>Braddock syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (1)
+
+### [Lutador de MMA morre aos 33 anos após sofrer hemorragia cerebral durante luta no Japão - Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relação: “hemorragia cerebral” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5) · [Alô Alô Bahia](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXVXRkZIYk93MlZIZllib0xDSnJHNl9wWmtZNWhudXc1TE5vYkxYdzlXc2FfZ3lUcHl3NjNURlJ3Q3pqc29YdDVRSFAzclVocEpGN01ZQlB6bWtmWEVHNVprS1dKQlJfSGJrUHBxM1hKV1JxRlppelVHdzdYcGFVMjFXWDg3b1hLR3FzeENsdWFsSXZhTjlISkxINTk1NWNYQ1Z1S1lodlZMTDh2dW9EYXNIUElVbEVJT3BLMXlNRHNmUmlGall3M2xNSEduQWM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

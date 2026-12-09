@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 1 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 2 notícias, 1 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre câncer de fígado (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>1 notícias</strong> e 1 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Atualização de notícias sobre saúde, 9 de dezembro: Alerta sobre o risco de câncer de fígado em pessoas com hepatite B crônica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
+
+2026-12-09
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
+
+---
 
 ### [Negligenciar a hepatite B pode levar ao desenvolvimento silencioso de câncer de fígado.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDN6bl9BRm82Y2VhVUlteWJGMTlNdlRxOFUxNkw2dFluMVc2cjRQQk1OVURNaFdEa1BidzFKd0cyU2dMblRHV1NKZXhqUkVIbkJBcDFmZVNOOE9uMS0wV1NYSnNPSVZOMndwM0N4ZExUeDhJY2JNNzRCclFFOVVGN0ZNcVh4UVU?oc=5)
 

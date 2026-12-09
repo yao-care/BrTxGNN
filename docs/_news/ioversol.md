@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (17)
 
 ### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
 
@@ -50,6 +50,26 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
+
+---
+
+### [CCJ aprova projeto que assegura atendimento especializado a gestantes com hemoglobinopatias - Vanity Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzhsemhudG9oX1VNQmpCOEh4dXotVlV2NXRLOThzX1p3VklTZ0dwYUFISzhGZmg3VnpoZWg4QVU1OS1EbTh6aG5iNGtndEp2VmM0SWN5VUJGYjBIejVFd3lCU3RBQmVUaWZ3M09aUHFpMU9kRjdqZVoxYjNEQkhsOGtJZV9NUTVKcWwyZEJpV3UxSTJrOGZzUENlcHNZWlFROWtSRHZKbjlHRVBqbGFvMVBrbldWMUpVN1U0dw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hemoglobinopatias</span>
+
+<span class="news-basis">Relação: “hemoglobinopatias” → indicação prevista «Hemoglobinopatia (hemoglobinopathy)» (L5)</span>
+
+Fonte: [Vanity Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzhsemhudG9oX1VNQmpCOEh4dXotVlV2NXRLOThzX1p3VklTZ0dwYUFISzhGZmg3VnpoZWg4QVU1OS1EbTh6aG5iNGtndEp2VmM0SWN5VUJGYjBIejVFd3lCU3RBQmVUaWZ3M09aUHFpMU9kRjdqZVoxYjNEQkhsOGtJZV9NUTVKcWwyZEJpV3UxSTJrOGZzUENlcHNZWlFROWtSRHZKbjlHRVBqbGFvMVBrbldWMUpVN1U0dw?oc=5)
+
+---
+
+### [Comissão aprova garantia de acompanhamento especializado a grávidas com hemoglobinopatias - Portal da Câmara dos Deputados](https://news.google.com/rss/articles/CBMizAFBVV95cUxObTJUSXpITHBVXzVKN3pXSXhiLUo0aWtSS1JuUmYyWk0yWHlxXzNIVG94aUVQaTNfamJGeHVMbF80OURJNW5QTGRzTndkZld0UFZRSjVnZWR2VjJib2g5R0hOZmFRaHpjREQ3cURiMVo1YnF0Q3h3eXNXZWFEN2pta2RZNjRmM0JaVnJ4dFkwRWNlTEpoWG0wWFhDRDlubEZicTVUUER3M29qbTdja2tMME9kU3lPRjl4ZFNVOGFzczc5TVhGdjd6TTQ2Rk4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hemoglobinopatias</span>
+
+<span class="news-basis">Relação: “hemoglobinopatias” → indicação prevista «Hemoglobinopatia (hemoglobinopathy)» (L5)</span>
+
+Fonte: [Portal da Câmara dos Deputados](https://news.google.com/rss/articles/CBMizAFBVV95cUxObTJUSXpITHBVXzVKN3pXSXhiLUo0aWtSS1JuUmYyWk0yWHlxXzNIVG94aUVQaTNfamJGeHVMbF80OURJNW5QTGRzTndkZld0UFZRSjVnZWR2VjJib2g5R0hOZmFRaHpjREQ3cURiMVo1YnF0Q3h3eXNXZWFEN2pta2RZNjRmM0JaVnJ4dFkwRWNlTEpoWG0wWFhDRDlubEZicTVUUER3M29qbTdja2tMME9kU3lPRjl4ZFNVOGFzczc5TVhGdjd6TTQ2Rk4?oc=5)
 
 ---
 

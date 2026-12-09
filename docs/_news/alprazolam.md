@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ALPRAZOLAM. 2 indicações previstas."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre ALPRAZOLAM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>20 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>22 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (22)
+
+### [Ansiedade pode ser boa? Tem cura? Só atinge adultos? Veja mitos e verdades](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2dLYW5DanVBMHl1NkhZY3VjUHU1V2x0QjRpQld0dXlzVmQ3ZVplUFBIQXFIS3ZubjNwR0FFX1VtZzRaUi1odnpqX3YwMEllZUpmc1RKWVFZbVpLd1M5MFFnNGpfLVhBcXBVOTc1NmZtUW9UblMtRFNYZHhMSF9xSGEyMG5vMlp5VXU0b1NCdm80Rlh5X3NzNGxSYXgwZDlVem1jeXF0TGFJT1JtNEFmbmRzWVpEWFhjMlV4cTNEcnZtQUhwZFE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2dLYW5DanVBMHl1NkhZY3VjUHU1V2x0QjRpQld0dXlzVmQ3ZVplUFBIQXFIS3ZubjNwR0FFX1VtZzRaUi1odnpqX3YwMEllZUpmc1RKWVFZbVpLd1M5MFFnNGpfLVhBcXBVOTc1NmZtUW9UblMtRFNYZHhMSF9xSGEyMG5vMlp5VXU0b1NCdm80Rlh5X3NzNGxSYXgwZDlVem1jeXF0TGFJT1JtNEFmbmRzWVpEWFhjMlV4cTNEcnZtQUhwZFE?oc=5)
+
+---
+
+### [Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdTk4Wk9zaWxVMkU5UTM3b3hDVUtJSk1IYTVOWVJVUW02NzJ1OEVMSXVCTlUwQV8tUWRuMEhEQnE0OWdXQnR2WE9idndKYm1QbTlSVkhhZ2ZMZjdnUG53VDZYb9IBaEFVX3lxTE42cUp4d0dSaXdmTkZEblk0cm96T1dlTlk5cEtLUGVGeGxpV1BnU3BKaENMMDF6RmdDeUhIM2RDWmxNbWlJRENnYzJYa1daOWt2cHNyelJWTFBDYWN0czhFMENPU3pNZ2NE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdTk4Wk9zaWxVMkU5UTM3b3hDVUtJSk1IYTVOWVJVUW02NzJ1OEVMSXVCTlUwQV8tUWRuMEhEQnE0OWdXQnR2WE9idndKYm1QbTlSVkhhZ2ZMZjdnUG53VDZYb9IBaEFVX3lxTE42cUp4d0dSaXdmTkZEblk0cm96T1dlTlk5cEtLUGVGeGxpV1BnU3BKaENMMDF6RmdDeUhIM2RDWmxNbWlJRENnYzJYa1daOWt2cHNyelJWTFBDYWN0czhFMENPU3pNZ2NE?oc=5)
+
+---
 
 ### [Ansiedade vira problema quando afeta concentração, diz psiquiatra a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTkzRFV1eXpqSlY0VnlXemFEcEZiUlRieXZFTFVWV0xUVWRiemFUMndULVluR0gzSXpLbWlLaXotRnlPYmExMjRvdEh0U0tvVnFLcHZfdmphcTZ3WTQxeEhnUE1mY0dUQWNqdnNPNi10OW5lUGNxUUQ4ZW5qN205MXFmNlNRNjRDU2FzY3FfUElIb1pUUE9FWVcyQmxwb3ZndGhJNXFRZGhr?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5)
+
+---
 
 ### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
 

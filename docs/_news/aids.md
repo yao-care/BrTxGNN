@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 11 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 16 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre aids
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>11 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>16 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (16)
+
+### ["Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital - Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
+
+2026-12-08
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
+
+---
+
+### [Brasil registra queda histórica nos indicadores de HIV e aids; farmacêuticos são aliados](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEpaLTJNQ0M5amZQc1drVkdrRF8xSzVNRHBsV2NpdWhaanJ4VEpudUpLUkFlVm41aEpYNXpjZmtVcEsyTjk2clRmUnJTbWVUbXNKUzJMVFI3czRDMUtVLVNEQlc1dTZ6dEtESXB3RlFtaVo1STlrZmFzM1lmay1IejFmT2xtVG96QzV4Q283TFF3MGN3aDVoTS1lUUN2SEp3Q1gyRkk5dEsta3Z6RWJtb3IwZWtveXJlOW1nOUF1MzdpNGZ2YWxaRWZIS2M0ZkhWOHpDOWZaS2N4WHhSY0hF?oc=5)
+
+2026-12-07
+
+Fonte: [cff.org.br](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEpaLTJNQ0M5amZQc1drVkdrRF8xSzVNRHBsV2NpdWhaanJ4VEpudUpLUkFlVm41aEpYNXpjZmtVcEsyTjk2clRmUnJTbWVUbXNKUzJMVFI3czRDMUtVLVNEQlc1dTZ6dEtESXB3RlFtaVo1STlrZmFzM1lmay1IejFmT2xtVG96QzV4Q283TFF3MGN3aDVoTS1lUUN2SEp3Q1gyRkk5dEsta3Z6RWJtb3IwZWtveXJlOW1nOUF1MzdpNGZ2YWxaRWZIS2M0ZkhWOHpDOWZaS2N4WHhSY0hF?oc=5)
+
+---
+
+### [Brasil registra queda histórica nos casos de HIV e aids - TV Jaguari](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXhab25UWF9aZWtDTlN2R0hDdFFDVmk1Mk93Q0xnWFUtVXNOcUFlZnY4aGtuXzdSWGtSa19ac3B6MVF3QVpFaTh0cmhQVVczc2VCd1FZX1FKcngtMTlKdnlZTmlld0Y5ZU55TGdWTnlBWVJmY21JM3FvdE9aS1IxX0lHbEhscFBEM3RtSTQ1bU9QSXc?oc=5)
+
+2026-12-07
+
+Fonte: [TV Jaguari](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXhab25UWF9aZWtDTlN2R0hDdFFDVmk1Mk93Q0xnWFUtVXNOcUFlZnY4aGtuXzdSWGtSa19ac3B6MVF3QVpFaTh0cmhQVVczc2VCd1FZX1FKcngtMTlKdnlZTmlld0Y5ZU55TGdWTnlBWVJmY21JM3FvdE9aS1IxX0lHbEhscFBEM3RtSTQ1bU9QSXc?oc=5)
+
+---
+
+### [Dados do próprio governo contradizem Padilha sobre queda inédita de HIV e aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE9yQmtNYjBjamNjTHFGcjlUZFVlZFF1NVBoVW9pNVRHbm1kcmVJNHFsOUNFcURYb1hPMHdKZlFkaDNYOHQxYUpIbTU4NW44SHh0R2RQaGJPYVF1SkFTZXR4UGMwUkRfZ05QbkxqN1piSWtOQWM?oc=5)
+
+2026-12-07
+
+Fonte: [40graus.com.br](https://news.google.com/rss/articles/CBMic0FVX3lxTE9yQmtNYjBjamNjTHFGcjlUZFVlZFF1NVBoVW9pNVRHbm1kcmVJNHFsOUNFcURYb1hPMHdKZlFkaDNYOHQxYUpIbTU4NW44SHh0R2RQaGJPYVF1SkFTZXR4UGMwUkRfZ05QbkxqN1piSWtOQWM?oc=5)
+
+---
+
+### [Acre registra aumento de 65% na detecção de Aids em dez anos, alerta infectologista](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEp1VG1LcWJSTWlaTHZ0OXlZRFNvdjV3ZGdBamxoQ0ZnMXktZ01oWVVIeXVpWFZFamxyUzE0WGJLcXpHOVBpN2UweWdQaTFXb0ZLUVJxYTBvbjNCdDZSOXVqam43dm1BaHhQRzRYMEM2ZlFGN3Bpb3dNdUNUZlZFRGVVZHFQYi1sNTlvUTF5ZmZCQl9kQVQwNVZTb3VqVU5SMHRWbA?oc=5)
+
+2026-12-05
+
+Fonte: [Agazeta.net](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEp1VG1LcWJSTWlaTHZ0OXlZRFNvdjV3ZGdBamxoQ0ZnMXktZ01oWVVIeXVpWFZFamxyUzE0WGJLcXpHOVBpN2UweWdQaTFXb0ZLUVJxYTBvbjNCdDZSOXVqam43dm1BaHhQRzRYMEM2ZlFGN3Bpb3dNdUNUZlZFRGVVZHFQYi1sNTlvUTF5ZmZCQl9kQVQwNVZTb3VqVU5SMHRWbA?oc=5)
+
+---
 
 ### [Quem vive com HIV ainda luta por abraços - Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVGYjQ3X1h6enBST1dpVVpqdHM2YVNMWVBnX3JVZzJvN2N6SzZmcFNwTTF3WGUyM1ZSM2t6STJKUlI1Nkk4TEp4N19iLVUxTjRmUlhrQnk0Q2xtWTZmeXVscS1KQUlGYUFzVENCN2tSRnl2QUxnc1o1RjJXV1liQ3E5NUhkbl9hdkNMd3V4LWlaby1S?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 6 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 7 notícias, 2 medicamentos relacionados."
 permalink: /news/influenza/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notícias sobre gripe (influenza)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>6 notícias</strong> e 2 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
 
 ### ["Surto de gripe aviária é o maior da história", diz biomédica virologista](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjlYZnZKWEhyb0pRNE5HcHF5SmcxV1lkS05WSnJ6UVY2alEya2dUS0tUVTNCUTFFWXItOE5tZGFJZ3RVTzUyMl90WENhdFpKZTRjbmlXVXJIWHJucGtHMnVRVjJQYXFJbGRZVWJxYkYtcUFtNWpxR0kwUUZGLXY2YnlGWlVyRWVJUGtZRmM1c3FOTFZZZTJMM0VoRWxySUtrTnRKOGpn?oc=5)
 
@@ -46,6 +46,14 @@ Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjlYZn
 2026-12-05
 
 Fonte: [R7](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGdTUEpjaWlVX2tmb2dsT1V6UUFlSWhiMjlpMENvRUJZZ0xfZmUxWVpKTmo2M1FBV2RBY0FQZ0xCYzFlbFFzLWpITzA4d095Ml9aT2xQWDJKU3JCSGNvWlBvUWFiSkt1aEM3S3Y0SkpwV1R2MGNqRXJVX3JYTTFaNkg3VkVrQUhtU2VQM25MN2VWSXZnR2xDWjZlYTk5MU5ROEI0cWkwQ0ZtbmNSN2J1dEdTbw?oc=5)
+
+---
+
+### [Mulher morre de câncer aos 56 anos após confundir sintomas com gripe](https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1dHMG0xTGJheFZ5d3IyT0VaVXdMTHI3aGFiVklmeUY3LTFZRFVEUmxXM2xrS1MtWjBZSDduanFCb3BRM0I1S1E1VkZDX3B2QldzMjdYLW45Uzc2Sk00X2ppM056QklMM1pPSHZGcVFNYmVXb0hyNlBJay1fWlBjLUppSWIwTmNMRzQ1SXYxMkJoUldQeFVDMkplSnNRTGZTbEZV?oc=5)
+
+2026-12-04
+
+Fonte: [180graus](https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1dHMG0xTGJheFZ5d3IyT0VaVXdMTHI3aGFiVklmeUY3LTFZRFVEUmxXM2xrS1MtWjBZSDduanFCb3BRM0I1S1E1VkZDX3B2QldzMjdYLW45Uzc2Sk00X2ppM056QklMM1pPSHZGcVFNYmVXb0hyNlBJay1fWlBjLUppSWIwTmNMRzQ1SXYxMkJoUldQeFVDMkplSnNRTGZTbEZV?oc=5)
 
 ---
 
