@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com VOXILAPREVIR. 10 indicações previstas."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre VOXILAPREVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre VOXILAPREVIR?">
-<strong>VOXILAPREVIR</strong> tem atualmente <strong>1 notícias</strong> e 10 indicações previstas.
+<strong>VOXILAPREVIR</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para VOXILAPREVIR com as n
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [HBsAg quantitativo orienta a seleção de pacientes para tratar a hepatite B crônica - Revista Newslab](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fdVUzMVhIN3pyeFlsZnFYR3ZZcWd2Ukx1d2ZFTS02dkx4dHYzR0h2cVZPUGFvZ1dzYWZlbjNiTlZoVXNVY2VtOF9IVjhORjN0QjNVakd4Zmp3Z200VmZCMXJrSkdIaXhFUEZnOG9B?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatite B crônica</span>
+
+<span class="news-basis">Relação: “hepatite B crônica” → indicação prevista «chronic hepatitis B virus infection» (L5)</span>
+
+Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fdVUzMVhIN3pyeFlsZnFYR3ZZcWd2Ukx1d2ZFTS02dkx4dHYzR0h2cVZPUGFvZ1dzYWZlbjNiTlZoVXNVY2VtOF9IVjhORjN0QjNVakd4Zmp3Z200VmZCMXJrSkdIaXhFUEZnOG9B?oc=5)
+
+---
 
 ### [Atualização de notícias sobre saúde, 9 de dezembro: Alerta sobre o risco de câncer de fígado em pessoas com hepatite B crônica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
 

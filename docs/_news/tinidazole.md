@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>25 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (27)
+
+### [Montes Claros conquista certificação pela eliminação da transmissão vertical do HIV e selos ouro e bronze para hepatite e sífilis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
+
+---
+
+### [O que a Folha pensa: Mais prevenção para conter o avanço do HIV - Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
+
+---
 
 ### ["Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital - Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
 

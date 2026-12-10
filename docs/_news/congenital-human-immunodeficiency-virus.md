@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 8 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 9 notícias, 1 medicamentos relacionados."
 permalink: /news/congenital-human-immunodeficiency-virus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transmissão vertical do HIV (congenital human immunodeficiency virus)?">
-<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
+<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «transmissão ve
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [Montes Claros conquista certificação pela eliminação da transmissão vertical do HIV e selos ouro e bronze para hepatite e sífilis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
+
+2026-12-09
+
+Fonte: [Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
+
+---
 
 ### [Caxias é recebe em Brasília/DF selos prata e bronze por avanços na prevenção da transmissão vertical do HIV e da Sífilis - Prefeitura Municipal de Caxias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGZ6SmFXWGFQeXQ5d0VLWThfQmgxNVdVWjZ6OUpDbHlFck9ZWnlKTkpwWDFoNHhucndxOWh1dER3bXgwUkl4VjJGQVZlQnZSV2oxYWVoUGxYbXFRdlVhNjFWMTh5dWtxWk0xR3pMb2U5alEzNWY3a2R0MVprYlFVbDExcjF3ZExpbzJGMTVoSkNJd2s4X285SWdoZmRGM2hGdTVlb3dsMFlkbFNjV2tRaTdJZjJwUWppNUpCaFczb3JwcVVsZ2hyWG9HWFpNbWJFU2llc1YzcklwZmJzMkJ4YnBQdzRYYk1IOUZ3NHpR?oc=5)
 

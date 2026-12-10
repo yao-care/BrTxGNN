@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Everolimus. 8 indicações previstas."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Everolimus
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para Everolimus com as not
 
 ## Notícias relacionadas (50)
 
+### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
+
+---
+
 ### [Atualização de notícias sobre saúde, 9 de dezembro: Alerta sobre o risco de câncer de fígado em pessoas com hepatite B crônica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
 
 2026-12-09 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span> <span class="news-indication-tag">hepatite B crônica</span>
@@ -49,6 +59,16 @@ Esta página combina as indicações previstas por IA para Everolimus com as not
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
+
+---
+
+### [Fumar maconha passa a ser considerado 'provavelmente cancerígeno' pela OMS - Diário do Nordeste](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakV1cjc5ZlFiWHhpZHZhV2ZIS1BEZFgxZ1BmYnBXMmI2emIzZ3NDQWU4Zk9SUFJfOXQtcl9aQ0EyRnFLbnIwM1hsQXEydkxBZ3hYZU5LQUdSR3FqTlVtbUIyRW4xYUZnMm9OT0RtV3FHYi1MOFI5NlNMWGlYREpzdk5VQkN0Vk92X1FqRmdCVS1wNDU2dU9Ub0VXRDR0VDI1Y0J5cVV6MndvMUcyRFFCQ04zMVI4Yzk2RVlJQkdrWG9lZUN1QWRzVTV6N2NUWGI1VGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Diário do Nordeste](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakV1cjc5ZlFiWHhpZHZhV2ZIS1BEZFgxZ1BmYnBXMmI2emIzZ3NDQWU4Zk9SUFJfOXQtcl9aQ0EyRnFLbnIwM1hsQXEydkxBZ3hYZU5LQUdSR3FqTlVtbUIyRW4xYUZnMm9OT0RtV3FHYi1MOFI5NlNMWGlYREpzdk5VQkN0Vk92X1FqRmdCVS1wNDU2dU9Ub0VXRDR0VDI1Y0J5cVV6MndvMUcyRFFCQ04zMVI4Yzk2RVlJQkdrWG9lZUN1QWRzVTV6N2NUWGI1VGc?oc=5)
 
 ---
 
@@ -92,9 +112,9 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNllBSGFWZzQxYUZ
 
 ---
 
-### ['Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
+### ['Tenho 21 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5)
 
-2026-12-07 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+2026-12-07 <span class="news-indication-tag">câncer</span>
 
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
@@ -462,16 +482,6 @@ Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 
 ---
 
-### [Sem sentenças: IA e a ciência estão mudando o combate ao câncer](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5)
-
----
-
 ### [Com câncer avançado, Tio Delso precisa de oxigênio quase o dia todo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdlRNWUVEaEJJYm0xMFFwdWlwR2NZM0pLV1paUWJfRHNrQ0JSVXBIZVFEdE10QzZrcFZSLU1CMVFnMW40N2VfdmI4Q1NfU1BWM0lRWC1MWWZXM2hSRGw2N2ZjTkN1WklRV1VaRmJlSVVUQ1ZMVFF6aGRPSlpERGI0QVI5dFJ1el9kYmtvQWJIMEIzNmlaVHU3bkdvQ25iV3NNOFFRcTdsM1ZZN25YelVRX0hUWTRFUXN2MG9IMTZ5S2pFbTUyR201MjQwYlFKdjU1Y2U3dGJuOWl2Z2Z4RUM0?oc=5)
 
 2026-12-03 <span class="news-indication-tag">câncer</span>
@@ -502,6 +512,16 @@ Fonte: [Cadaminuto](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMG1SeHR
 
 ---
 
+### [Sem sentenças: IA e a ciência estão mudando o combate ao câncer](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2Z3QzBNYmloZXQwcGtrMzhmVDNFS2trb01qa3ppQ3ZXQjFzM2tIZjllelY2Wk1iNTA3UXExTWtVZEhXZVFBbzdmZFNPQXlNbUticTNrUC1vdEozSF9qT2FnazdkeUlTUWk5TklCYm1DRm9ibHpHc3BPTnhUQXBYcU41SXpqaHU5S1UtOVBuSmxqYVA0VkJ4VUZTdjg1U1oyYjY4aWc?oc=5)
+
+---
+
 ### [Viagra pode cortar o colesterol que alimenta a metástase do câncer - O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
 
 2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
@@ -519,26 +539,6 @@ Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZz
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
-
----
-
-### [Procempa é premiada por IA para detectar câncer - Real News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGdaSkR0MTdLNUdjT3hlTC1UZjdVa25XWEUyT3BpdDJiZHRZZkhNT0RlX0J0Q2VNaDlRMWdMRkR6bVdpSXM3dUJSOWZ4SDNvbnRvOHRFM3NJdzdHV25mX0xjeFRYUzQxb0drbEtZenVwN3BCQndLTERQWHpSTk92SE9ycmdGN1hKSlNZS28tUUNoU3VBc2V1cEQxbGYzd3RKdE1mZXJiaWxhd3pEdmwxRER4UnYxYms?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Real News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGdaSkR0MTdLNUdjT3hlTC1UZjdVa25XWEUyT3BpdDJiZHRZZkhNT0RlX0J0Q2VNaDlRMWdMRkR6bVdpSXM3dUJSOWZ4SDNvbnRvOHRFM3NJdzdHV25mX0xjeFRYUzQxb0drbEtZenVwN3BCQndLTERQWHpSTk92SE9ycmdGN1hKSlNZS28tUUNoU3VBc2V1cEQxbGYzd3RKdE1mZXJiaWxhd3pEdmwxRER4UnYxYms?oc=5)
-
----
-
-### [Anvisa aprova o Hyrnuo, da Bayer, para câncer de pulmão com mutação no gene HER2 - Agora RN](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Agora RN](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5)
 
 ---
 

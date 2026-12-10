@@ -1,10 +1,274 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-09T11:51:03.636707+00:00",
-  "total_fetched": 86,
-  "unique_count": 86,
-  "health_related_count": 39,
+  "fetched_at": "2026-12-10T03:28:17.802766+00:00",
+  "total_fetched": 102,
+  "unique_count": 102,
+  "health_related_count": 50,
   "news": [
+    {
+      "id": "fe0ea031c95e",
+      "title": "Pesquisador brasileiro na Antártica relata que região está com 'febre' e divulga imagens do local; subida da temperatura impulsiona avanço do degelo - CNN Brasil",
+      "published": "2026-12-10T01:15:51+00:00",
+      "summary": "Pesquisador brasileiro na Antártica relata que região está com 'febre' e divulga imagens do local; subida da temperatura impulsiona avanço do degelo&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNU9INzVzM1JvRXV2QkxUMlpuWVZlYXNHNnFNTWR6Nk8wNjk5TmlxMV94enVVZnVHeHVUSkx4aXZGMlFXclpnc2xpTnAyWnRkSEx5b3BrOHVKVUNmUUJ2d0E3cTdOWDYyS3VaNkdBQWl3WGYxMm12b3hGQ0V3UHJmVF8xY1ViSnRTV0tnVVBUckJNZlpscFM3TkwxWXUxRDFwWUdZNVIyVkRXVnp6LXZ5SW9RcnBKUmk4enVkdV84OTRJSXZfSTJFMnZFZUx1bUxPRnFvRWttYjVJV2lKaDFTdnllXzdubXlBWV9jb3psR2ZhRUhSUEo0Y283TVpkUWpOSzVDWFNrbWNmN2RWNFhISA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5d7496a55ad2",
+      "title": "Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações - O GLOBO",
+      "published": "2026-12-09T22:08:36+00:00",
+      "summary": "Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7017852024f8",
+      "title": "Cigarro eletrônico: entenda os riscos do vape para a saúde - G1",
+      "published": "2026-12-09T21:28:57+00:00",
+      "summary": "Cigarro eletrônico: entenda os riscos do vape para a saúde&nbsp;&nbsp;G1Veja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFVlYk9CWDlLeXRtWGtaaU5aNG1EVW5BVG8yMEJnelFFMHJESG1wNXVLR2VVNkpXMmFkLWxHQmk0RXNzMFc3MVM5dVR1WXFWUWJNZFF3UnpUUzhNdDNGLW5LdTYydnY2MDFzWlRsLXEwUU8yTmJiS203bDd3YV9mbzVjLVlyemVZ0gGXAUFVX3lxTE90VXlOaDRRNkFyZ0M3MU1vS050TmkwSWwwcnExcFF6c01UelZ6MFU5OXJHTVNDdTFqbFNqQTJwRkxxVzNpOGdfOHRIcjdPNEE2SGxaeGRnU1BiajJRMnBkVGFYcGR3NnZ1LW5lTVBaWmlMTDJGWEZnT21CMlhUVHBKZEpoWkhkVUR2bm1CclRTQlFwZnMxdnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b28dec478721",
+      "title": "Estudo investiga caracóis marinhos que escolhem itens específicos para colar em conchas - CNN Brasil",
+      "published": "2026-12-09T21:17:39+00:00",
+      "summary": "Estudo investiga caracóis marinhos que escolhem itens específicos para colar em conchas&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTQ4MlRiQkFBUHo5TXM5NnhxNC1zc3FlZ1R6bHRDbUI0T2t2NkVVaG90WjQ4TkdUc3M5bDhtWW9ZRXdmc21kYkR3TUp3MHJES1N0cWlqUjhKbjltQzE1RTJFX1hacjZCUlBHM1lHTk1YUGJGOHBFZk5oVTNGaVhGWEg2Qjg0SkhyQUtwdlhEb1Vsb3RkY2NUcmN5d3dDWUFUS1RtYm45YVM5V29iZlRsRGpFNXo3eldTQlpvQ1B3Q3hyeTA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6757529998a0",
+      "title": "Prêmio para mulheres apoiará oito pesquisadoras com bolsas de R$ 50 mil - Folha de S.Paulo",
+      "published": "2026-12-09T21:15:00+00:00",
+      "summary": "Prêmio para mulheres apoiará oito pesquisadoras com bolsas de R$ 50 mil&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3plOFZpaEx4UER6ZVAzSU1GTkIwWmlpTnMzckhQYkpIb1pGaHhXVkNxTzBMSWg0cHhhbzRPV01WRVhzZXFxeWdZMWJoVG5QVDByaVpFSjQ4VkdOR3BqZkNkekx1OGpoYVJQSWRQM2ItVFQ0QS1GQV9zSk5naEliWEFhQjNORnBHcXIyTUlza2FvbVNoWkRFUGdkNWlQUnRjNXMyMlZtZG9nTFE4S1czMExoTWxNU1dqN2M0dkM1RQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9d4271f16953",
+      "title": "Motoristas da Bahia voltam a pagar por exame médico para renovar a CNH - Jornal Correio",
+      "published": "2026-12-09T21:13:59+00:00",
+      "summary": "Motoristas da Bahia voltam a pagar por exame médico para renovar a CNH&nbsp;&nbsp;Jornal Correio",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2NJUXF4Wm9Nb3dnTmNBckpDZXZBU2FLWGRiRGs1Q3pLdlVjNE5tc3B3UG1reTFzU0g5aFdtS3NTOU92NXl1U0p6Y2NYZ0x1TXV2T2FJcXNHNnc5Yzh4bERCT1ZCVG1FeDdsdTJqRUtEMmxZb3VLQzUyWWw3WEFpMFdxU0FiNmRpM25XUmxzZXNETllRUEdFSWdNNGNFU1RmNVRRZE4ycnZRZnRHN2ZBMHhuWWRCQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9c6524772fe7",
+      "title": "Alta nos casos de raiva em morcegos sobrecarrega CCZ e gera queixas na Capital - Campo Grande News",
+      "published": "2026-12-09T18:32:00+00:00",
+      "summary": "Alta nos casos de raiva em morcegos sobrecarrega CCZ e gera queixas na Capital&nbsp;&nbsp;Campo Grande NewsSaúde alerta população sobre os riscos do contato com morcegos&nbsp;&nbsp;Prefeitura Municipal de TibagiFamília encontra um morcego voando dentro de casa à noite, pensa em matar o animal e descobre que a orientação é abrir as janelas e chamar o centro de zoonoses&nbsp;&nbsp;O AntagonistaCCZ orienta moradores a não tocar em morcegos encontrados no chão&nbsp;&nbsp;RCN 67",
+      "sources": [
+        {
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMC1JaEo2U1ZjUjFOaXozZmZCV0xsUnYtS0JsdDJLUDRxSHNRdGYwNWdqTGFyLUVCX3lxa2pfRXc4Z2JRbGRBVU11WWJKNHdBcGZGQUM1NzZ2UU95eDdJS2N6ZUlKeXI2VTlDdjV1cUJ6dGhVTHR4bkRIRGxYUklfa19PNXBLc2tDOFBTcTZuS3EzYzhxc05GNUNmbDE3NWVJUWdobWJWYi1DSldjVl9XTklLRzNWbWF2Nld1SDZ3elh5NGFpYko2dg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e47c6b75886e",
+      "title": "Um novo estudo sugere que o colapso das correntes oceânicas não mergulhará partes do planeta em um congelamento profundo. Pelo menos, não ainda - CNN Brasil",
+      "published": "2026-12-09T18:02:07+00:00",
+      "summary": "Um novo estudo sugere que o colapso das correntes oceânicas não mergulhará partes do planeta em um congelamento profundo. Pelo menos, não ainda&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTTIzaVhQOEZXWHRhZjgzR29xUDBnUmk1R01NYjZRTVVENmN0MkttQ3pvdk5OS3dGX2hQeVJKMlpEc1FCV2hXbXlDalVsdWxrS2QtUmpEbk03M3hvUFJfenQycFFiTnNLQWd6SWtKcndRcUpxdlJDZ2ZfaXJOTFVWbTM2WHU5TWo4eFhIU1E2TjdnU2p4LVh6Y0k0NVNzNXpwVEdMVTIzajNIbkc0MGNkYTY0RmZxbTk4UTRKTHdVNkt3M2ZRcWZ4dXZGVm1PdlZmUEhMOVhMWm5paXpvYnI4blVMc09pdEI0a1ZGYlRyQXRHUXVDeG9mUE1xMVZhc3ZySmJWZ3ZWeHdPZXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8ec55d9c44e4",
+      "title": "Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo",
+      "published": "2026-12-09T18:00:00+00:00",
+      "summary": "Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos&nbsp;&nbsp;Folha de S.PauloVeja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dd215b28a493",
+      "title": "SC tem alta de casos de meningite e predomínio de bactéria cuja vacina não é oferecida pelo SUS - G1",
+      "published": "2026-12-09T17:41:38+00:00",
+      "summary": "SC tem alta de casos de meningite e predomínio de bactéria cuja vacina não é oferecida pelo SUS&nbsp;&nbsp;G1Aumentam os casos de meningite em Santa Catarina&nbsp;&nbsp;G1Meningite bacteriana pode ter letalidade de até 30%; diagnóstico rápido é essencial&nbsp;&nbsp;33 GigaMeningite pode evoluir rapidamente e exige atenção aos sintomas&nbsp;&nbsp;Rádio Centro OesteSanta Catarina confirma 682 casos e 63 óbitos de meningite durante 2026&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFN6UWhTUElDZ2tYaDlHTENqUFJINXBCZnpNc2g0cDZMeHM0NXBqaFZjdHAxTEVnQlFGMDljVjRQTGJFNEZTdXlRLXRaR0tfQVB3VjYwSkF0d09zS1RiUmtrblluMk5XbzIzNVdxd1dZamdQcURaSm9kR0pOa2tDOTMtR1loV2ctZFRSbE42TTNQSmx0cVFiNWtRMTBvZzZDaldvRzhFdER3WlBMU3dOdE8tNFRhZEN2ZDFtUFBxMzJIUzBpcUItODQxYnFFMWVDVlHSAeABQVVfeXFMT2VERndkbWtzekp5dDVQVWxkOUlDdlFMb2Ixc1k0SDNESzhKdlNXRFMzMm1FTlRnVXloT2ZaeFJWUVpVMS1TdGZrV0pzRUViZUFXRkhqVkxCR1EwZkhwOFBXcEV6TUgtYWlIQU5XdU5IY3pyZ1RBcjRpU0RpbUhCMng2Uk1EWHZFMndma0F0Ykg0SjZnblJtUDFuR0JVUUxjSkdTeVp6SVcwQVdEbkVldGVER09kYnNmc2FNMzFsLW5JX25reE1kQTdDY1p1MGRINzk1WThYLVNsTGNFVUVCZ0s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "eeca13100374",
+      "title": "Apenas 2 minutos de atividade física já podem reduzir risco de demência, diz estudo - Globo",
+      "published": "2026-12-09T17:30:17+00:00",
+      "summary": "Apenas 2 minutos de atividade física já podem reduzir risco de demência, diz estudo&nbsp;&nbsp;Globo",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzFGM2lnbWw1elphRkNva3A2YnlMNnZEYkNPUlVYQ25hUl9VdVdnVm1GaHZxR2VzdklMVTVQWWtEMzJ2LXNVQUphNWZpNktDLUswSGt6RnQtTWVMU3F5Q3BjbnZ5X2J3cW5ZdU5ZcmpIdXNRWnR5NGNJcTduODduUVJ6azlmM2JQemlROFRCVkNRejl5NUQ5VWV6OVJvbDZUUm1qQms2aC00OXVmdDV6YUxURE5rNzlEOWhqSGtQQ0twNWI2WDJsTi05emVPSWt2RERncmlOdkhqQmfSAeoBQVVfeXFMTlRzVktGOVI0bHpxbW1CbXVWak4zc3dqS1o3Sks1MmowZlZ3ODVCV3R5ZWR5T1NFSW9mbHFvYmtGZjlXUV9Fc3JnMm0ycS01a3R5SlAxVWhlSHNJUnVTNXNuWG9uRWJ5YURobzN4QzU4dldtTVBZUFFJWEtlYXB0ako2SGpfV1dMY2d3bGZLWXE3ZVd5cVM1WXNvS19oeVJKdFVzWTlmQnIwMkR4VDJtdEoxZTNzZklrdFRqQ1JENkEwQUppV0F6Nzd4c2ZDMXk4TmMwUkExYmhmRmJCWEYxeUhHQkQxaDlkTEFR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1771139b9dd6",
+      "title": "Após 189 dias no espaço, dois astronautas chineses voltam à Terra ao lado do primeiro paquistanês a visitar a estação Tiangong, levando amostras de 26 projetos científicos - Jornal Correio",
+      "published": "2026-12-09T17:04:56+00:00",
+      "summary": "Após 189 dias no espaço, dois astronautas chineses voltam à Terra ao lado do primeiro paquistanês a visitar a estação Tiangong, levando amostras de 26 projetos científicos&nbsp;&nbsp;Jornal Correio",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOcjVEZk90SmVVOE13djJjX3BucExMZXlJUVJTbkIxb3NYWGI0N0I3Vng0RVBjdWJqSlVsUHFaS1F0NjdtUFlJSE01WEhfVXUwSDkyNmNmVmlhTmtqSTAzYlZZUFFtOVcweVNaRTlHSEFrTUtJVV9CRjdxZWttQzIwLVF0c3lDQjZpdDZIODZIeWNBUHdycGFWMnNCMWpsMnZoamY2a19lSlladjlDZG5FYS14MGptS1FMZldFRGE0SEVpcnlseWlxWUZKaGdYZ083V19OX0pTU2RCRmxkalpEd1JPX2ozOTQ5RVJnVlJOV3pyeXhMSkJTMThLZUZKSmVCTzRwMFpEVmxCT0otbU55ampydGsyQVpKdUJBTjZnZWl1R29YSHV3Q3ljUTM2eFVQR1czd0ZQbjBjRHdV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b277ab142fb3",
+      "title": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua - G1",
+      "published": "2026-12-09T16:44:32+00:00",
+      "summary": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNWxFUEFoanNZTmJzMV80X1lkQkJCSmtuYTlKYVRCdmpUNXlBdldjMEMxSXc4X29DNGtDbUl1b05ZaGRqYm92WWZaWXZ5OG5qYWNIeTdkU29vSng2ZC1BN3BER2J2TGZWdGRObWdSTU5ldGlLVGZDQ2tVRS3SAYsBQVVfeXFMT1J3V2xUUmoxSlZ3cFp2UTZrZW9rZjVZVndwdWVYNU5HZ1F1ZDNKX3ZfcjRHUFE3UkI2VTgzY3BjdW9nTDFDZ0MwSTVOQy1ENHEzQm5OX0d1X2Y3a1ZKdUxxMFRzWm51SndWVnpSaGJnWDJRNWtYUVFGbXRxVTB5cHFuOWtMVVRUUkNFUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "373583f61511",
+      "title": "Google vai instalar supercomputador quântico pela primeira vez no MIT - CNN Brasil",
+      "published": "2026-12-09T16:33:30+00:00",
+      "summary": "Google vai instalar supercomputador quântico pela primeira vez no MIT&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVTlBN1BBLU9SdXl2ZjN0ek9TVXR1WFVTZXI5T3k1VUlCcUpkZERYTnRnRV9CMHpVX1ZaUVJQZG5MWk05SDh0UjBvWlpWb0doN3dtMFh6NTNaaEYwNlRrRHl5NWt4ZVdjTXktalFIb1RMdkNpN3pUYnAwanNBM0Q3TnBjWFpBUGc2V0F5Y0lPV1IySlJCMWg4bTRqdkNXY2lpTjBMVmRuNFgwMEhKNnlRZ1RvQkU2YkkzSV9ST1RZOHFnZGdUMW9ueUc5Yk1TaTlRR2tjbDZB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0ae8032d9369",
+      "title": "\"Vírus misterioso\"? Entenda sintomas gripais com teste negativo de Covid - CNN Brasil",
+      "published": "2026-12-09T16:22:54+00:00",
+      "summary": "\"Vírus misterioso\"? Entenda sintomas gripais com teste negativo de Covid&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXplLWZSbEUzbjVGMVdUV0VHRVZVZkRSbENhRGhaZXFWYTBMOVZCUUZQYTNHcHpHV3AzSlozZEJwanRaRWJnSTlrcV9BbHBsQldLRlFRRE1WRC1PZVUtUWRpalJEc2pya0Y2RHlkcmJUbjI0eEMzTGdfYW5tWUxwWjJrcHA0YmNmbkVJazdwVnJXcExVRjhvSHFZNHlyQWd4azd2RllCdlQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d954589b1c21",
+      "title": "Creatina e colesterol: o que a ciência já sabe e o que ainda investiga? - InfoMoney",
+      "published": "2026-12-09T15:00:00+00:00",
+      "summary": "Creatina e colesterol: o que a ciência já sabe e o que ainda investiga?&nbsp;&nbsp;InfoMoneyEstudo indica que creatina não altera níveis de gordura no sangue&nbsp;&nbsp;Agência BrasilEstudo contesta uso da creatina para controlar gorduras no sangue&nbsp;&nbsp;Agência FAPESPCreatina ajuda a reduzir colesterol e triglicérides? Veja o que diz nova pesquisa brasileira&nbsp;&nbsp;G1Creatina ajuda a baixar o colesterol? Veja o que diz a ciência&nbsp;&nbsp;Assine Abril",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0NWRW9uYVhNRVJMRVNvV2UwYnZBUzA3d1Z6S3d1OUg0ODBOVmNmZGpXWENKcGFDWXJSSDY3WHFJZk11RHZMU2RuZXg1X0lfZ0p5VFByZlE3aXM2bkxkdXNRcVhKenZjc1M0bXpYUmxvWHM3RTZndktjaVNSU3dzNnpRelpiM2FGeW9xSWw1RHRzUUZlcTRCVzhCU29MOVY1NVRDX1B6NmvSAa4BQVVfeXFMT2RBQmdhV205ZDBUNlk3dTZOcE9lV0xWTFotbVNnQTFERHVIamxFUmdIWjJveUJFYV9mdVhtNzZxM0hLSHY2emtQajhibldWXzRKa2NZMVo1NlVGU1R2XzhuOS1TcXlnUEEtWGxHWDVUa2hwdFJYZE1PT0dENDE3bVlscGRIemVKRHJSZldyR0lMN3FBMFBCVHlMNjhTUGlQT3hhdmxGcDFmeWxwMnVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "89cd9794386f",
+      "title": "Saiba quais foram os 10 prompts de IA mais pesquisados no Google em 2026 - O Tempo",
+      "published": "2026-12-09T14:49:28+00:00",
+      "summary": "Saiba quais foram os 10 prompts de IA mais pesquisados no Google em 2026&nbsp;&nbsp;O Tempo",
+      "sources": [
+        {
+          "name": "O Tempo",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb3FtdTFCUU0xTTJJdkxqVVMta2lKSTFqQmxiQjZNZUdKeUY2alY4cWRsa0FFdXF4RXZ6TUFvSTlKV2RwQkw3bWR6ZDZJRFU5QWxxUU03cXY4d0Nsd0NCc08zSU5vdUM2cENOcVJZeEc3RWJtUFlUSmZRVGIzb2tVd2paeGZNbXNfOUNLVUE4ZWIwaGVtZDUtaVpJdHltTVhMdjJUbVJ1MDlvR0gxQm93WXZsNmpGWURLWXJ2MVVLVkp3bWdTY3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "550f688d1a8e",
+      "title": "Novo Nordisk pede à Anvisa aprovação de novo remédio contra obesidade - UOL Notícias",
+      "published": "2026-12-09T14:45:27+00:00",
+      "summary": "Novo Nordisk pede à Anvisa aprovação de novo remédio contra obesidade&nbsp;&nbsp;UOL Notícias",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQmgwbXdFSDh1bnhLVTluWXdUQ2owaTZEYjRLU0RtMFNfVmE3emdMYzBHclFWNDdaMFF0U2EzMWsxSmdBMFhpcmlBX1J4MXJLTE5sSXdEWG9aZGtpZkozczRhUmRHb1J2X0xPRzdrMzhxTktNdk1sZXFyTFdBdW05X0Uwd1lKRFlsSjdSQXoxbXZoRXNfV0U1S2h6enJIYkVNeVIzREp3d3Q0ZkNSQ0c5NVpxaWdWZVhickJjdmwtSU11ZnM1ZFAyOE9jYVJfVEhMTkNaYThfZGhsVlRf?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0443d16332e4",
+      "title": "A maioria das pessoas não percebe os sinais de alerta antes de uma parada cardíaca súbita; veja os 3 principais sintomas - O GLOBO",
+      "published": "2026-12-09T14:02:01+00:00",
+      "summary": "A maioria das pessoas não percebe os sinais de alerta antes de uma parada cardíaca súbita; veja os 3 principais sintomas&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSFdVYmpBQUhGRjZVQ1M1dHp6djEwY0xvS1h3VDQwQjZ2eWV0Q25fSWl3X3p4MHAzNFZFaDVJOEl1bF9fS1YyNXdVdGtfUnNyNTItdWVBeS1nTTJaR0xHU0VEazUyZ0hMSzd3T0pOSWk5cUl2Q205Wlh3WklWaF9wNmsyeEdWdk12TGlYR1R1WWVRQzZSUUZYM19JYmVfOHd1QVBlNmxUY0tzWXBHdTNISWJKSWU0MHRHMDRzbHQtdEVSdTN5RlVqc2ZPbmp1ODJUUXcyeWZpMVBfcjBCSnpJN1hWTzNGaU5Ub0ZZZjhMVHk2amhzUmhYYVZmc2Qta21KMnlrZXln0gGUAkFVX3lxTE1uYy1KUHJDZWpSMzJnZF9mSkoycG9MSWNtUzlWZGhiM3Y2bERzcTFvS3ljVHV4bWR4UkNkYTViRENISElILUVrSHFmenVmOGhTS0NLU1FtbE1OX1hQS1Z5VWxHVFFTOHpYOGc1U2hwOHlmSE5vVExEcUNPZkl4X0FVV2tpZmoxcGJPUlRuMVdCUGJUS21QeWdFZnpkZUdHcXJSTXlrVjNFZmhHT1dqVmlRYk5xeGlOczVnanpQVzY3c20ybWppVjZDTlVQNXJvUVo1SFdSRWdtVzNGRjZZRnlMMDV3U3pFaTgwVEl6eXpiTUdxZ1ZRRGpWZDNyajl0MVlZMVp2a3loQWFROG1PdDl2eWFYMQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3eabb754a124",
+      "title": "Cientistas defendem cultivo de embriões humanos por 30 dias para pesquisa; entenda - O GLOBO",
+      "published": "2026-12-09T12:19:22+00:00",
+      "summary": "Cientistas defendem cultivo de embriões humanos por 30 dias para pesquisa; entenda&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbVZ0bjFtSGt3UlpKckRsTl9fck5IY3prN0Y3N2Q0VC1laUgxbk9VRC1JNXJtNS1XYzNfb3FPQmtTWUV3R2JEak4zQ2p3RTNQLUtWN1pROEJvRlZOQ1BOZkpxa3BPeDlUa1pXRTlMNnZDcWlrdkMtZjhsUm1MQU9IWXZDcUd3MER4QUduYmpFNGVick5GTTBiUEoxeTg0TmdVVnk2Z2tvbzdsWjB6Vkp3TXVVNE1BeTRmMHZRYWowUzBQUVczTTdxUzdSZVFxN3RhaWU40gHiAUFVX3lxTFBJVWloSS1qZ1BxblJBcXlmX3Q2X3dzOU0tbjJteW4xWTN0THFnb29ZaDdndXFoaWZkMWxNSHZFajI2WkFiRlkzazE5aXpIRF9FUVAydU1zeXQtdlhGcUh6andIcHg3ajJCT01iSDBOeVF1OU9nbHpUdUpnQ0ttbVlVVGFZaTA1bEdzT25nZGdzZHZ3eWVHanpYd293MDFnbGRsOVpOdnRlclF4LU02R05BRUJnYnMzWFBiMEtOREZnWXRNREdSYWtMSDJBWTAxeUJob0xzaTJySUFZWjN6emRJbXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f8e2f9c46ec0",
+      "title": "Maior floresta marinha tropical do mundo é descoberta entre o ES e a BA - A Gazeta",
+      "published": "2026-12-09T11:41:00+00:00",
+      "summary": "Maior floresta marinha tropical do mundo é descoberta entre o ES e a BA&nbsp;&nbsp;A Gazeta",
+      "sources": [
+        {
+          "name": "A Gazeta",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSndPNnZKZ2Vjak9ycDJMQ3dFM3VVYnhDWExEWC1LUXFCdzJNbU4zQ3ZiZ3NWY0RPNUV5Q19WOFMwcjNQLVVoejdxLTlDaTRRLWlTVFUwbU4teTRzNE9qamtxbFBTbFRjbDZqV3VPOXdkWlBBc3k4dGZ6dFZtWnNoRWt5OTUzS2VGcDdGemtXTS00M2xjcmJYUVQ5eVd1TVFhTEhSMXJmY0h5MVE5eXNzUVhjSG5CVy1n?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6da9257a40c0",
+      "title": "Coração de feriado: excesso de álcool pode provocar arritmia - Campo Grande News",
+      "published": "2026-12-09T11:30:00+00:00",
+      "summary": "Coração de feriado: excesso de álcool pode provocar arritmia&nbsp;&nbsp;Campo Grande NewsBrasil registra, em média, 258 mortes por infarto por dia; festas de fim de ano acendem alerta&nbsp;&nbsp;DeFato.comHipertensão atinge 26,1% da população adulta do DF; excessos nas festas de fim de ano acendem alerta para o coração&nbsp;&nbsp;RADAR DIGITAL BRASÍLIAAgência de Comunicação - Ceia, bebidas e calor: combinação de fim de ano exige atenção à pressão arterial&nbsp;&nbsp;Estadão Blue StudioExcessos d",
+      "sources": [
+        {
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlNrSnVHanUxcHpGTFQ5V2lFX3ZYbi1hSk1kMUxLcTQ4SXlwTE5rTnR4dXdoNFNUXzJZdmlFMXZaNlJkbVI2RTNxcjVRVGFQTm9BU3MtMzNIOXl0MWM0Qnd2S3lRZGZOcWtCbENpbFdYVnhfZDVodnJYWlVFeFlUMktPa1BzZWFkd01ZN1JOZklkazNjZTB1UF9zbDRWZS1SVC10VGh3dw?oc=5"
+        }
+      ]
+    },
     {
       "id": "5c655c541df7",
       "title": "Ansiedade pode ser boa? Tem cura? Só atinge adultos? Veja mitos e verdades - UOL",
@@ -14,18 +278,6 @@
         {
           "name": "UOL",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2dLYW5DanVBMHl1NkhZY3VjUHU1V2x0QjRpQld0dXlzVmQ3ZVplUFBIQXFIS3ZubjNwR0FFX1VtZzRaUi1odnpqX3YwMEllZUpmc1RKWVFZbVpLd1M5MFFnNGpfLVhBcXBVOTc1NmZtUW9UblMtRFNYZHhMSF9xSGEyMG5vMlp5VXU0b1NCdm80Rlh5X3NzNGxSYXgwZDlVem1jeXF0TGFJT1JtNEFmbmRzWVpEWFhjMlV4cTNEcnZtQUhwZFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a8a3ef8dbbd9",
-      "title": "Estudo aponta que minutos de exercício podem reduzir risco de demência - Correio Braziliense",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Estudo aponta que minutos de exercício podem reduzir risco de demência&nbsp;&nbsp;Correio Braziliense",
-      "sources": [
-        {
-          "name": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa2dvc05GR1BuTmdZb1dHYXBDdE1YSmtVcjdvMy01dVR0SlZVaTUxSzZqUXhhQXI5VjVpVlhJeG1YZnNLUzdEb2N3bkg4c0h4bEgtUmNpWTVYOVMySTBsSVFJbXp3VkxfcUdZeUJMNzk3SU5IMHVyNUoyNmF6WDExd05jQTZlOG9tbk5aakxvYlI0aFRPTnZzUzdiRjQ1OFFqMExzM3NVdEpUOHE0eXJOenFzN3Itb0pPRjJHdUFpRUdsZnNaRFBCQUg4clpJZ2R6ZDB4azRkTHBDRmg0MXfSAeMBQVVfeXFMTTEyTWV3dW1jNXBUVnJJQVo4LWxTQk5aVTFFTVluM1RRWGR6YlExYy14d3EwLUtTM05ycXh3UEtlbW9NbEtLSmNLU2YyRHAzb1doWDdFdmNDbjZjVHdCTFFZNzN2aXZZQnkyWW9MNmUySmRFamRrdmdmSGtwV2s5V0EtaFVCWW9VV3pEM3I0Mk1zekF6MGl6Q3pqZXN5U1RlVTlzbmRBRFdFRk9JOWxxLXFyUE1BUk1Dck12M25mRTF0T1A2Z3p0VG1MVndQeU01NHZEQnJJV1hkbXptc1U3U3Rjd2M?oc=5"
         }
       ]
     },
@@ -42,14 +294,38 @@
       ]
     },
     {
+      "id": "8210e6f369bd",
+      "title": "Estudo de pesquisadoras brasileiras identifica uma das formas pelas quais exercício físico beneficia memória - Folha de S.Paulo",
+      "published": "2026-12-09T07:00:00+00:00",
+      "summary": "Estudo de pesquisadoras brasileiras identifica uma das formas pelas quais exercício físico beneficia memória&nbsp;&nbsp;Folha de S.PauloApenas 2 minutos de atividade física já podem reduzir risco de demência, diz estudo&nbsp;&nbsp;GloboEstudo liga atividade vigorosa diária curta a menor risco de demência&nbsp;&nbsp;Euronews.comBolhas do exercício devolvem memória a camundongos com Alzheimer&nbsp;&nbsp;O CafezinhoNem todo esforço físico protege o cérebro e estudo aponta diferença de até 20% no ri",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWHExZF96eVkyc2hQRG5NV2dmM0NYM0VaakpkUlBTS1l4Tko4TjZYQUpzTThXVUxSbUd5Y3FYTWNnaGJNVDlpYWxpeHM0clNrV1Y2Y1lFQnowZnpYejFpMm5yXzJHUXVzWVBHOW9DSVFlNVZTLXJhaTREOVNZLWNZTTB5V05Hd0pQc1BhdDNhRnJCWER5TWNkZ0MyeHdUUmhNVWZnMXFOdi05Q0kyOUdHb0FOX0Mtd252R1RMR3NKR2N3LUZ4NzY3ankzdS1FbDhGT2RWSk9Kd2g4Z0d6RE5KNGxQV1FXU0RaRzNDV2I1bTVPV0hWYU1lWUsyMGNSVmlrU2g0?oc=5"
+        }
+      ]
+    },
+    {
       "id": "611f12b532f1",
       "title": "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde - G1",
       "published": "2026-12-09T05:01:06+00:00",
-      "summary": "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde&nbsp;&nbsp;G1USP cria IA capaz de identificar tipo mais grave de infarto com rapidez&nbsp;&nbsp;Valor Econômico",
+      "summary": "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde&nbsp;&nbsp;G1IA pode identificar risco de infarto anos antes de sintomas&nbsp;&nbsp;Tribuna do SertãoIA pode identificar risco de infarto anos antes em tomografias cardíacas; entenda&nbsp;&nbsp;Diário do Centro do MundoUSP cria IA capaz de identificar tipo mais grave de infarto com rapidez&nbsp;&nbsp;Valor Econômico",
       "sources": [
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYkVCVDVpYmJCc29uZS1NdGRYM3ZzTTV0M1V1VjZDNnBXNjNUM0dvdE9JQl8wUHJUNVA5eHdZZmhWQjgtMzhsbDVybGN1ZWtQVlVUaGc0SUh6eFNJR3ZtMXMtUkd2ckxYVmlNV0FNVkNDeUZkVmN5c2dDRmpRNWJQRG1ZM1BPb2l0ZGUxSDdybF9hSTBxcmpyRUYxSnRoVWozOERJUTB5NHZJQUZReDFtVmlpaVkzTlhRempoUThEOXljZ2VrbDI2YlM5bU9zSTNzV3ZkNTgwa0pIR3pEMGVQUDNQaUw5eHNsNUtFWVZ5VzFURG9ueG5vWHBsTXBHTlAtNnfSAZACQVVfeXFMTTFSTGNHMDJJaW1oZ2tpZXRSeXc1NDA5V1NTby02Q3R2OHBkVlZaaTAyRHFMSG9td0plRUhyWmg3S1BGb0hiQzRrNDdxaXVxbnJ3bEx3dnI0SFpaejFiWHdUZkpDSXlaRi1BQ3lnaDg4NzFFNUF1NGM3MGE0YXh5bXVxSWx2Yk5SMHRaR0VNX1VlYnZBOVM1UFVTVFZmUFRKbXA3QTZwUnVpT0ZGc1NRVlNzVWV2X3BKWGt6dS1VbUZ6U21JRkVNSGdTdFJtbF9IOFo4N2hQVUhMOENfU01NdjB1dXhUZk1udDhCUi0xWFpmN3dWNFpqR3dyM3JHRkRHX2FBWlJnRVJkb1lIWlpYV3o?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8aeb9dd7082f",
+      "title": "O que a Folha pensa: Mais prevenção para conter o avanço do HIV - Folha de S.Paulo",
+      "published": "2026-12-09T01:00:00+00:00",
+      "summary": "O que a Folha pensa: Mais prevenção para conter o avanço do HIV&nbsp;&nbsp;Folha de S.PauloGravataí certifica 15 unidades de saúde por metas de testagem rápida de HIV e ISTs&nbsp;&nbsp;Blog do Chico PereiraA nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'&nbsp;&nbsp;BBCGiroSaúde destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos&nbsp;&nbsp;Fundação Oswaldo Cruz (Fiocruz)Em editorial, Folha de ",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5"
         }
       ]
     },
@@ -69,7 +345,7 @@
       "id": "172f675916f7",
       "title": "Ceará soma mais de 5 mil casos de Covid-19 neste ano; Secretaria da Saúde faz recomendações - G1",
       "published": "2026-12-08T23:48:19+00:00",
-      "summary": "Ceará soma mais de 5 mil casos de Covid-19 neste ano; Secretaria da Saúde faz recomendações&nbsp;&nbsp;G1Com chegada da quadra chuvosa, Ceará reforça prevenção contra a Covid-19&nbsp;&nbsp;A Notícia do CearáSesa orienta sobre medidas de prevenção contra a covid-19 no Ceará&nbsp;&nbsp;Governo do Estado do CearáCeará tem 5.039 casos de covid em 2026 e detecta variante PJ.2.1&nbsp;&nbsp;iBand CESesau reforça orientação para prevenção e testagem contra a COVID-19&nbsp;&nbsp;Prefeitura de Alagoinhas",
+      "summary": "Ceará soma mais de 5 mil casos de Covid-19 neste ano; Secretaria da Saúde faz recomendações&nbsp;&nbsp;G1Veja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
           "name": "G1",
@@ -78,26 +354,62 @@
       ]
     },
     {
-      "id": "a7b2eff2d4c1",
-      "title": "Covid-19 volta a subir no país e representa 27% dos casos graves - iG Saúde",
-      "published": "2026-12-08T17:35:00+00:00",
-      "summary": "Covid-19 volta a subir no país e representa 27% dos casos graves&nbsp;&nbsp;iG SaúdeO avanço da covid-19 em 25 estados e a situação dos leitos hospitalares hoje&nbsp;&nbsp;VEJACasos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz&nbsp;&nbsp;CartaCapitalDoenças respiratórias no Rio crescem com frente fria&nbsp;&nbsp;Portal ABC do ABCNovos casos de COVID-19 no Brasil: entenda as medidas de prevenção&nbsp;&nbsp;Estado de Minas",
+      "id": "92334dd4d953",
+      "title": "Gestão Tarcísio desiste de leiloar 33 imóveis de institutos de pesquisas - Folha de S.Paulo",
+      "published": "2026-12-08T21:52:00+00:00",
+      "summary": "Gestão Tarcísio desiste de leiloar 33 imóveis de institutos de pesquisas&nbsp;&nbsp;Folha de S.Paulo",
       "sources": [
         {
-          "name": "iG Saúde",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcGdWZllJSE1OaGoyR2xkWkJqZ1RmVzdySk1HWjN0RkFuTmk5V1NvaFNzM2l6UVQ1bTZpXzM3UVFjX3ZoT2pFX1JVaGVRcjktZE1DeUpnZDZkZmk0ZWdodElXYVhxeGt0bVhIMVVBT1JVNS1TS0RtVGh3c19NbnNKei1WMGQzNHl4cHVrTzctU2xvVVhmT0lwZHItOXhVSmpNWkxLM25JOVhFcENKVnBJ0gG0AUFVX3lxTE5WdmZrcDZGd3c5dGZXSDNhS0RVSm5DLTctX2hhUXFSckdPaVdVdFRXRkRKNXBPT2ZzNFJwWHZLTHRTUjJsQUVGVlVfRlIxSXR0M0FYNVpiOFNMZzZmOHYwRW9jMlViRVY4MWVlMHUxS1JabDMzWjNid004T2tINk9mMkJfa0J2Snc3N2hwM3E5WmRlVWJqNXZIRWIyZ0IxTENOQWlZaml1VzZ0cmFtMi1BU1JMTw?oc=5"
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTJEYjVyM0ZLMk0zak9iMkNicUVkeDJkZmRPOUVPVDdoQXhaLVFQWmU3V1p5cUs5dGF2bExuWTB4TnFvWjBybW85blJ3aVdpMkJfaUYweW9MQ1A3aFF5S0h0dEVHOGxuTThOb1FQa09OZ0loSWNadXl1b3FBMGpvUGR0VEttUUlFY0l1N2I5ZE9RaVRlU3c1aFlYVHZLOEZxYUJlYmU3bldlRDN1RjZoUHhURl9MUmRDRUMtdXFqZWNXUzNw?oc=5"
         }
       ]
     },
     {
-      "id": "0ca00181c4d2",
-      "title": "Creatina ajuda a baixar o colesterol? Pesquisa brasileira revela o que acontece no organismo - Terra",
-      "published": "2026-12-08T14:12:00+00:00",
-      "summary": "Creatina ajuda a baixar o colesterol? Pesquisa brasileira revela o que acontece no organismo&nbsp;&nbsp;TerraCreatina ajuda a reduzir colesterol e triglicérides? Veja o que diz nova pesquisa brasileira&nbsp;&nbsp;G1Estudo contesta uso da creatina para controlar gorduras no sangue&nbsp;&nbsp;Agência FAPESPEstudo indica que creatina não altera níveis de gordura no sangue&nbsp;&nbsp;Agência BrasilCreatina baixa o colesterol? Pesquisa brasileira põe à prova a promessa das redes sociais&nbsp;&nbsp;GZ",
+      "id": "1993ae41c310",
+      "title": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença - G1",
+      "published": "2026-12-08T21:48:00+00:00",
+      "summary": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença&nbsp;&nbsp;G1RN registra 21 casos confirmados de mpox em quatro cidades; 37 ainda são investigados&nbsp;&nbsp;Tribuna do NortePrefeitura de Mossoró reforça orientações sobre Mpox e indica serviços de atendimento&nbsp;&nbsp;Prefeitura de MossoróMossoró confirma segundo caso de mpox; RN chega a 22 registros da doença&nbsp;&nbsp;Costa Branca NewsNatal registra 16 casos confirmados de mpox em 2026&nbsp;&nbsp;Portal",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOVEzRHNkNDNnTXFPa3pEdWtacVlsLWVKTU5uaXMyY0RkVzRPemp2em10UW1kMzlvSkpUWFVjMkRCeGttV3NoTFNXN0F3cWo2ZW9oLWpmVm9Udy1mWVdlR0ZwVVVMYW9IT2gwUnJlWHBhX19vWVpING9TdFJkeEdqQjUxd1RSd0ZYTDVvX09MbzBram4ySU8zQ2ZMeHZlR2w1WG1abjlJbjluTjlYUGxyUzNJMzJOM19UX1BPQm90WEM2OVNjZTdDYjB4TVRicHc0YUt3dERkZ0YydEpHdlVtQ1U0akhabHJZaktRMzhUeTgyc2tjcmNEYkQtNm1EMUFJNm02WlhEVHlGWEVoZnE0?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "97f1081a1f7b",
+      "title": "Covid soma 206 mil casos em 2026; veja o que dizem especialistas sobre o cenário - Assine Abril",
+      "published": "2026-12-08T20:32:00+00:00",
+      "summary": "Covid soma 206 mil casos em 2026; veja o que dizem especialistas sobre o cenário&nbsp;&nbsp;Assine AbrilCovid-19 acelera no Brasil e eleva casos graves antes de novo boletim&nbsp;&nbsp;Valor EconômicoCasos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz&nbsp;&nbsp;CartaCapitalDoenças respiratórias no Rio crescem com frente fria&nbsp;&nbsp;Portal ABC do ABCCovid-19 tem cerca de 200 mil casos no País e reforça a necessidade de vacinação para grupos de risco&nbsp;&nbsp;Jornal da US",
+      "sources": [
+        {
+          "name": "Assine Abril",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkFnUW5VUGRnQ3VLNlZiRlhLdGk1OWJKZUl1ZVhkOGJYNl9OazM0U0lnb2xyeExCbVpKLVo2OHlpNFNHMnN6N3JRbENLd0dyMm5LTlhSQU9VRVRlaW5fNWhoMUJRUHlDelliM1dMdnRvYVlNYnZ0bHp2dTRsNmpsaGJ2eGk3MFk0N2c1cTRRX0tMUTUwQjMzc19BTkNCeGRvRkVzOEFYTVhERXJaNmN1VzM5MUE4aGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "11da584b4658",
+      "title": "Fumar maconha passa a ser considerado 'provavelmente cancerígeno' pela OMS - Diário do Nordeste",
+      "published": "2026-12-08T20:11:00+00:00",
+      "summary": "Fumar maconha passa a ser considerado 'provavelmente cancerígeno' pela OMS&nbsp;&nbsp;Diário do NordesteFumar maconha passa a ser considerado provavelmente cancerígeno pela OMS&nbsp;&nbsp;G1Fumar maconha pode causar câncer, diz agência da OMS&nbsp;&nbsp;Folha de S.PauloEm tempos de hype em torno da maconha, um alerta sério da ciência&nbsp;&nbsp;R7Fumar maconha é ‘provavelmente cancerígeno’: o que significa essa classificação?&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "Diário do Nordeste",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakV1cjc5ZlFiWHhpZHZhV2ZIS1BEZFgxZ1BmYnBXMmI2emIzZ3NDQWU4Zk9SUFJfOXQtcl9aQ0EyRnFLbnIwM1hsQXEydkxBZ3hYZU5LQUdSR3FqTlVtbUIyRW4xYUZnMm9OT0RtV3FHYi1MOFI5NlNMWGlYREpzdk5VQkN0Vk92X1FqRmdCVS1wNDU2dU9Ub0VXRDR0VDI1Y0J5cVV6MndvMUcyRFFCQ04zMVI4Yzk2RVlJQkdrWG9lZUN1QWRzVTV6N2NUWGI1VGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e258647671b0",
+      "title": "Estudo investiga efeitos do vinho tinto no coração - Revista ADEGA ·",
+      "published": "2026-12-08T17:55:51+00:00",
+      "summary": "Estudo investiga efeitos do vinho tinto no coração&nbsp;&nbsp;Revista ADEGA ·Vinho tinto sem álcool age no coração em testes, diz estudo&nbsp;&nbsp;Agora RN'O efeito não depende do álcool': estudo revela o que acontece no coração após contato com vinho&nbsp;&nbsp;Rádio ItatiaiaVinho tinto dilata artérias pulmonares humanas em testes laboratoriais, mesmo sem álcool&nbsp;&nbsp;VineturVinho faz bem ao coração? Estudo revela que benefício pode não vir do álcool&nbsp;&nbsp;O Hoje",
+      "sources": [
+        {
+          "name": "Revista ADEGA ·",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVhDVlFlakdaSkFkSnA4dVVDWVFkMWJwaWFNLTF3VDdId0FLSXZOTExEMFpvMnBKQmdBUmlhTG5rbVh6aE5sNU1YaUhZc1lrUWNwclBIUkNPMG8ta0hGTkRvblZHVzJ4NDB2azIyRDlRM0Q0ZEs4ejN5cHl0amlCV3ZlbEF1Q1NYYkJmOHl5bnBFZnI3bW1UR2Zn0gGfAUFVX3lxTE5EQU00WTVYcXNKcDlRc1NvWl9DYmFxYVFwaFctbFM0NmxXbmNqYkNhcXhvZngzdHlha0prWWR4MDFyeWduQ1NXZDI3SnhHLS15TExFdm5jTVNMUVdVdGozXzcyR3dBVW9TMWt2bWU0QWEwZDJsRU43R1pMQXRxQWlSc0J3VlNVbDN3WENwbDFraHpZM0xIS2stUy1WcUZ2bw?oc=5"
         }
       ]
     },
@@ -126,22 +438,10 @@
       ]
     },
     {
-      "id": "56acfe71d8fd",
-      "title": "Covid-19: Maringá tem aumento expressivo de casos em meio à circulação de nova variante; veja orientações - GMC Online",
-      "published": "2026-12-08T13:52:00+00:00",
-      "summary": "Covid-19: Maringá tem aumento expressivo de casos em meio à circulação de nova variante; veja orientações&nbsp;&nbsp;GMC OnlineCasos de Covid voltam a crescer em Maringá&nbsp;&nbsp;G1Covid-19: vacinação indispensável&nbsp;&nbsp;Angelo RigonCasos de Covid-19 disparam em Maringá e chegam a 654 em novembro&nbsp;&nbsp;Maringá PostSaúde reforça importância da vacinação contra a Covid-19 para grupos prioritários&nbsp;&nbsp;Maringá Mais",
-      "sources": [
-        {
-          "name": "GMC Online",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY1Z3WUdBZmhlRXYxVkhLcDZkMjFpclJ1NG1DRzI0cWs4dzZDcHMwZGdocE1hLXpiVUhWaTJNN19tZmhiUkphWm9UNGswZDZzQUhsYzdEN1ZLNmtIcmZPdkYyeEpQM3pBT2oxMFhRRkJheDlOYWh6R3RobmtXN2U0LXF5Q19BZ0tscW5HTHV4c2dlcHpSY3RrRUsxd1RnVm5JQTVQT2Y5ZWVhaFRaSFhIWU9sVy1CMHlUSWl4aEpLTGNwU1JUZWRLTWFKdmpwaEF0YTk2Zll4UVE5QVIyVkHSAeMBQVVfeXFMTU12enduNmdheW5GQXJlOHM2NkNMTm1teGtqb3BXTVhyeXdwTURibGk2c2lBYUJ6c1JjSGFPNThtZnF3Q1RHdGtVeFBJSFRYbmloM0pIUTA2c0RGR1NBWUJMeEMwNWpZVDlzaWZLUGVCVl9Cb3k0aC04ZzdjdXBoTTNZVUZmRjNaQWxtTVl3UEdodk5JRG9MckdVZHBvUXQzNDJNNG4zTVF0SlN4UFVBamY3ZTVVa0k4ZDk1WGZEVGNVMlh5eWNTdVBES1FsVmxxdC04UFA4R1ltalhJN2RqT3F4emc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2b1c91f69f38",
       "title": "Não jogue fora as folhas de morango, elas podem ser 'ouro' para seu cérebro - O GLOBO",
       "published": "2026-12-08T13:11:25+00:00",
-      "summary": "Não jogue fora as folhas de morango, elas podem ser 'ouro' para seu cérebro&nbsp;&nbsp;O GLOBOEstudo revela que extrato de folha de morango protege neurônios contra o Parkinson&nbsp;&nbsp;CNN BrasilEstudo aponta potencial das folhas de morango no combate a danos causados pelo Parkinson&nbsp;&nbsp;www.vgnoticias.com.brFolhas de morango podem proteger células nervosas contra danos associados ao Parkinson, diz estudo&nbsp;&nbsp;A Notícia do CearáTodas as postagens marcadas \"folhas de morango\"&nbsp;",
+      "summary": "Não jogue fora as folhas de morango, elas podem ser 'ouro' para seu cérebro&nbsp;&nbsp;O GLOBOFolha de morango protege contra Alzheimer e Parkinson? Entenda por que não é bem assim&nbsp;&nbsp;Assine AbrilEstudo revela que extrato de folha de morango protege neurônios contra o Parkinson&nbsp;&nbsp;CNN BrasilNão é a fruta, são as folhas: estudo japonês revela descoberta sobre o morango e a proteção contra o Parkinson&nbsp;&nbsp;TudoGostosoFolhas de morango agem sobre mecanismos do Parkinson em est",
       "sources": [
         {
           "name": "O GLOBO",
@@ -150,38 +450,14 @@
       ]
     },
     {
-      "id": "af55daedaa40",
-      "title": "Rio vê cenário de surto de mpox; comitê recomenda ampliar vacinação - UOL Notícias",
-      "published": "2026-12-08T13:04:25+00:00",
-      "summary": "Rio vê cenário de surto de mpox; comitê recomenda ampliar vacinação&nbsp;&nbsp;UOL NotíciasPrefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto&nbsp;&nbsp;CBNMpox: Prefeitura de Praia Grande orienta população sobre sintomas, atendimento e prevenção&nbsp;&nbsp;Município de Praia GrandeNova variante da mpox chega ao Brasil e acende alerta para casos graves&nbsp;&nbsp;Medicina S/AEstado do Rio confirma a segunda morte por Mpox&nbsp;&nbsp;Jornal A Voz da Serra",
+      "id": "673ce96bf7f3",
+      "title": "INSS dá nova chance a quem teve auxílio-doença negado, mas trabalhador tem apenas dez dias para pedir revisão pelo celular - Jornal Correio",
+      "published": "2026-12-08T13:00:28+00:00",
+      "summary": "INSS dá nova chance a quem teve auxílio-doença negado, mas trabalhador tem apenas dez dias para pedir revisão pelo celular&nbsp;&nbsp;Jornal Correio",
       "sources": [
         {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXBFcGFZRHEyYV9tQnAwemh2U01JYngxTzZuWWZNSG4yRWx6b2xud2ctM0I4OUdrak5hVGY1b0NNSWw0NW9IaU9VY1JvMXZQYlFmX1h4QTlqSi1zdVRubWpJVXJmTUNzQkYxNHFGWk9yRm9FTVZNbXhlZ05FV0tEYTAtdTlHOWxQNmR5WFd6b3ZjZFR6VWtveFRSVDJrbzlCRk1kQTEyMVJ2c1Z5cGU5Y0J0MWhFUEp1NVJsaTRweWlwRl9RT2paa1FhY3A2dkREeGNqQl9WY08?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b88ebe218451",
-      "title": "92% dos baianos dizem que poluição plástica é grave, segundo pesquisa - Folha de S.Paulo",
-      "published": "2026-12-08T13:00:00+00:00",
-      "summary": "92% dos baianos dizem que poluição plástica é grave, segundo pesquisa&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnpLX0dwSmN5Y05QUVhzOHIwZ1l4YURUZnZlYXNmN0t5ZE5haWxMSXhlOURwaTd6d3djajBhRmFLU2E0Y1Q5X1pubFpVNzlDaWwxZGFmZlZ5TTZKVmJ6VXFGdWxxemE0aVlMWFpQc0R0RnVSdEc2RmcyU1JaLUl6T05FbExRZ3c1OG1ZYjh1TTM3SnJPU0Y5em90QS1XSHRXT0tjWG83NXFSQ0xFR21TZE1NendKQWpZYzhDbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9a3b4637c94a",
-      "title": "Pesquisadoras da UnB são reconhecidas em prêmio para mulheres na ciência - Metrópoles",
-      "published": "2026-12-08T12:43:00+00:00",
-      "summary": "Pesquisadoras da UnB são reconhecidas em prêmio para mulheres na ciência&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWUNNY2FMLS1qQ0NXTHFtQXdHWnFMMERJd2ZrLUxwQmU0Wkl2alowcV9pUkNmUkEyeVdHSGdtYndkN3hHS1lqWjJrVTN5R0xpQzFEMzBZblNRVjgxS042NHVZUk1rZ0RocFM5cHFGcGM3Rjdvdm1SaHlrVHRSZEdQUUNOSm9zaXM1VnhiemZmWXVtbGI2SUhzdFpMYnJPVm44TDZ4SDVsQXFJYTJVZXRLaHJKb1FDZjg?oc=5"
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTlxYjItbTFpZmVrbElMRzR2eTJhdU8zUUoxcEdseUJBdTNVU2JFZHk0LTVFY1Q2bHAwMHVlMHR5OWZ3UFpfMHJUTVBGUFFReEg4cEJwdGRPRVNQdENtbnZhXzQ4VFdTT3d6SnY2b0FqaW9Wb3hYZW5UeE1HZEJYNzh3dkoybXRuV1hrbFlGQ2FHVW15TlBHUXU1R1RjOHpfalc4Z3A1VWwzaHNWX2c4cTc5OXNtc2tsNW1zcS1mTDkyT21zR0NQbTUwaTU4SFVsMjdodVdLcHFSZjRPVUM1RWdzV3VMWkVCd0hZQkNWc21GbnRwSzNNOC11SmV5Zw?oc=5"
         }
       ]
     },
@@ -213,7 +489,7 @@
       "id": "4b1c96d2ff69",
       "title": "\"Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital - Campo Grande News",
       "published": "2026-12-08T10:42:00+00:00",
-      "summary": "\"Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital&nbsp;&nbsp;Campo Grande NewsPessoas com HIV/Aids e contatos de infectados por Mpox devem ser imunizados na capital&nbsp;&nbsp;G1Estoque limitado de vacinas põe em xeque ampliação da imunização contra mpox&nbsp;&nbsp;Campo Grande NewsCom 22 casos confirmados, Campo Grande adota bloqueio vacinal contra Mpox&nbsp;&nbsp;MidiamaxPortaria define público prioritário para vacinação contra mpox em Campo Grande&nbsp;&nbsp;O Estado",
+      "summary": "\"Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital&nbsp;&nbsp;Campo Grande NewsEste ano, Mato Grosso do Sul registrou 23 casos de MPOX&nbsp;&nbsp;G1Estoque limitado de vacinas põe em xeque ampliação da imunização contra mpox&nbsp;&nbsp;Campo Grande NewsCom 22 casos confirmados, Campo Grande adota bloqueio vacinal contra Mpox&nbsp;&nbsp;MidiamaxPessoas com HIV/Aids e contatos de infectados por Mpox devem ser imunizados na capital&nbsp;&nbsp;G1",
       "sources": [
         {
           "name": "Campo Grande News",
@@ -222,69 +498,9 @@
       ]
     },
     {
-      "id": "c184e527c6e6",
-      "title": "Sobrevida do câncer sobe nos EUA, mas Brasil ainda tem gargalos no SUS - UOL",
-      "published": "2026-12-08T08:30:00+00:00",
-      "summary": "Sobrevida do câncer sobe nos EUA, mas Brasil ainda tem gargalos no SUS&nbsp;&nbsp;UOLOncologia avança, mas acesso às novas terapias ainda é desigual&nbsp;&nbsp;Jornal Impresso BrasilO gargalo do combate ao câncer no Brasil: 'Não adianta diagnosticar se você não tiver como tratar'&nbsp;&nbsp;redeutv.com.brOpinião: avanço no tratamento do câncer esbarra nas desigualdades de classe e raça&nbsp;&nbsp;TV Cultura",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZW9pWWluMEJSdWpWcUhqYVVzSG91Q01nS3FTWVl6ekVPSHc3YUdFSWdtUEVFME5PNGRMT0J6NGVMZTNBUGpzNFVkbmQwNnlrQkMwbl9mQ0VEa0pYWk1jX3Y1cjhMVTgtRjdvdzJIRVNPb0JCUkJtdEtYTjZQNjhmV0hRV1JfRGZEdEhDZkVvRTA0emdQLV8yU3JycV81cExWQkxMSHl5eGN6aTQzdmt1N2NWLXNpeU5jWXcteFRqdVl0YjJaT3hZaUx6RWpHdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c3986e6ecf04",
-      "title": "Café e refrigerantes: existe quantidade segura de cafeína para crianças? Veja o que revela novo estudo - G1",
-      "published": "2026-12-08T08:00:01+00:00",
-      "summary": "Café e refrigerantes: existe quantidade segura de cafeína para crianças? Veja o que revela novo estudo&nbsp;&nbsp;G1Cansaço constante? Como a cafeína pode piorar o sono&nbsp;&nbsp;tmc.com.brQuanto e quando tomar café? Entenda a relação da bebida com a saúde do coração&nbsp;&nbsp;Primeira PáginaUm hábito simples ao tomar café pode fazer diferença para a memória e a saúde cardiovascular&nbsp;&nbsp;Diario de PernambucoNão vive sem beber café? Estudo associa consumo moderado a um risco de AVC até 14",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZ2NIVHlUSzctMGlWTUMwSEJuOHBaVmdKczRXMDJqZkVCdHZCSzRRZmxIODNlQ2Rkd3dxRncwcDdmdVFTelJsX05vRW0tb2M2aFFCOVVCd3J1TlhoOThWOFZ1TU5MUkNBQWgwZk4wdzh4UU9vOG5FdVNBVHhtdGVfX2tQX3lTV3lsNEM3Vk9yUVozQW9nMERFQ0RWUm5yajBPdlZLY2wwOWU5cEpOY0VmYnphMVg5am1xVE5sbFFnNURSc3FNNlptUF9mSWs0UmpuT2F2ZGh3Qjc4cUFiZThGNGF4LTRpM3FUVlFrWU9JY25raFXSAYICQVVfeXFMUFpJTGRhZG9ZQjFxNG14cVQ0b0NxbFl2NFViTjBSQ0luMFdqZ1hLcFAwak9GclRhd0lvRWxuQjFId285bFBKdElncHVKQUNBSWV0SHFfaUFsY2FhR1FLTEUzTERlUzEyMmc0a05yeVZ4SW1Nb2NCaXR2Rl83R25lTWZtd2ZrMXVfaktVZjl3Vm1zSkdOWWYyWER0VGNVelhYUUM4RjlrMVYtcE9JaVFCMVlDSTJUTmVKS1VSbEpxNFFiZjR2MFYzQVpyb1BMclUxUDNYcDlMZWd5bUFhVkZBNVZ3SEw3TE16b3hydl90aDA5WWJUX0hSWGR4NFZMNjJCTVNB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3aa879cea461",
-      "title": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos - G1",
-      "published": "2026-12-08T08:00:01+00:00",
-      "summary": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7b0bb1d07717",
-      "title": "\"Quem disse que vai parar?\": pesquisadora relata mudança no Atacama e preocupação com plano de Elon Musk para instalar um milhão de satélites - CNN Brasil",
-      "published": "2026-12-08T06:37:08+00:00",
-      "summary": "\"Quem disse que vai parar?\": pesquisadora relata mudança no Atacama e preocupação com plano de Elon Musk para instalar um milhão de satélites&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRnZsZUo3d2FrSVUzQlV3djlOcllLRDFpcGhqSllPSXROelJ5NzFqMXJHRm1nNmV2dWZITzJkWXRWV18wZW5wblhkQ1ZsOXlqN0NDX1FWZmpJNGVYSUhVbk9yM2tNanRKUEdUcnRjS3JESjV0VmFEZ281b01KVWNRZ3poNGpPcHFOVTllSjI5WVV4a25VdUFxQmpTMTVha0s5eTdPMnVMcmVqNFFxTXY0ZzBEcDZyMWsyclhYWXJSU2Q4YmZJYnRsV3ItSmg0bmdyYUhzQnotNVJGZ1ItSzkyV05TWnEySzh3TEFIWFJQNzltRmhORTlzaWw3Mkw2QnliUGNCV2VR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c72729986edf",
-      "title": "Academias ao ar livre ajudam a ganhar força muscular? O que diz a ciência sobre a eficácia desses aparelhos - G1",
-      "published": "2026-12-08T06:00:00+00:00",
-      "summary": "Academias ao ar livre ajudam a ganhar força muscular? O que diz a ciência sobre a eficácia desses aparelhos&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUk0NW9aNmpRRG44aDFNaVh5d3NBZjVzdTc5UzFjZFJQOFJvMVFKQjluVFNLRHdxdHV4cnFNbjlWVzFKVGM2OTg0aV9YTl9oMHp4QkF3R1pFaWgxQUJEZTh0Z1JBQUx4djdENVVTU25LMjdOQzVfaFUwZl9EVVhEZjVHVFp5RHV6SEx2TlBnSEY3YU1POFlKM1EwbE9hOWlQSFdpWU9HOEFHN3FkZWJlMEpoRVNNcHV3SEdXQW4xM1Y5UGV3dS1CYUJZcFg0dDJoLVlUWnBsTWRHRWFkazhFenpqM2hGejNKRF8tcmZPNA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "bba54f119fb5",
       "title": "Diagnóstico de demência avança mais entre idosos vulneráveis no Brasil - UOL Notícias",
-      "published": "2026-12-08T05:00:00+00:00",
+      "published": "2026-12-08T10:00:00+00:00",
       "summary": "Diagnóstico de demência avança mais entre idosos vulneráveis no Brasil&nbsp;&nbsp;UOL NotíciasMaioria dos casos de demência no Brasil não possui diagnóstico&nbsp;&nbsp;Jornal da USPHá Caminhos Que Não São Fáceis de Percorrer&nbsp;&nbsp;Correio BrazilienseBiomarcadores ampliam diagnóstico do Alzheimer, mas acesso ainda é restrito no Brasil&nbsp;&nbsp;O TempoAlzheimer: o que toda família precisa saber sobre a doença.&nbsp;&nbsp;Tv Gru Web",
       "sources": [
         {
@@ -294,134 +510,38 @@
       ]
     },
     {
-      "id": "c38ac2c0ea68",
-      "title": "Nipah: Índia investiga novas infecções por vírus com letalidade de até 75% - Portal Mie",
-      "published": "2026-12-08T04:34:35+00:00",
-      "summary": "Nipah: Índia investiga novas infecções por vírus com letalidade de até 75%&nbsp;&nbsp;Portal MieVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "Portal Mie",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVBSRzRjUy1YLTRtaW5hb2NrRVBHeU13STF6aXNKVDJERkFoWjNiQWgtWXE0VzVKdExaRDQ3aml2Z1Bjd3A2MEZmZl9wdUV0Y3BrVXY4Nzh6a3lwVC1QUE95SU9nREpPaHJfZ3BDVVRmVm5VQ0RCM0RrQ1M1ZEZlemtERjRGeXVLUVJtWDdCR1Y2OTZfaklXRVFjS0FHQ2d1Q2lZN3h3MUxGRURjbk1tT0x5WjA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "215fdd042c42",
-      "title": "Estudo revela que extrato de folha de morango protege neurônios contra o Parkinson - CNN Brasil",
-      "published": "2026-12-07T23:42:17+00:00",
-      "summary": "Estudo revela que extrato de folha de morango protege neurônios contra o Parkinson&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmppcEZYOURRSDJnVlZzVWJZSTk2NWN0M29qWkJaUm1ONkJDamhhODhGdjB0SEdmaFJQRWJlT2Nicmo1bi1PVmIyR0xBTEg3dWxLaHZ1RVNuYlRaVXZTZVN2UXd5YnNvNF9xd0ZkRFpnSllhS205MFhqUDE4OWdFaHY0cVdwTklkMlRlR2dWU3NsXzIzSnQ5a3FKNmtBLVNPbXd5Vmd6N3FQcHQ2UlVmTWtETGhGWFFaWXZMTg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5b3cc484ad41",
-      "title": "Mpox na Paraíba: casos confirmados chegam a 50; índice cresce quase 20% em quatro dias - G1",
-      "published": "2026-12-07T22:04:05+00:00",
-      "summary": "Mpox na Paraíba: casos confirmados chegam a 50; índice cresce quase 20% em quatro dias&nbsp;&nbsp;G1Casos confirmados de Mpox na Paraíba chegam a 50; aumento foi de 19% em quatro dias&nbsp;&nbsp;ParaibaOnlineVÍDEO: Após casos de Mpox em Cajazeiras e Conceição, Dr. Pablo orienta sobre prevenção, vacina e atendimento&nbsp;&nbsp;Diário do SertãoSobe para 50 o número de casos de Mpox na Paraíba, em 2026&nbsp;&nbsp;Portal CorreioCasos de mpox na Paraíba chegam a 50 e crescem 19% em apenas quatro dias",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRnpjVGR1ZDlaQjBicFJmQURfbEFYTHJzWTgyS1BXQnVveGs1TlltZF9fR0tRVlVyZjhtMHYtRVo5N0dUQzZWWUR0V0pQLU85U1laVkFOemZqMEhpaDZyM2h2NDRVUjNiOXdSTVMtQnpBZnBlUUNTWWpfdG00clpYVlF1eWtZNXlnSzdzX0EzUVZSS3Q4T2Q4Tk1OTEFMckxyMHFGaFAwMzA4S0psV28wbXRRN0p1bUlSV0VBaHhuMkVtM0dqNGRiQUxRc9IB2gFBVV95cUxOcllWRGJFZzJscEUtV2paTmpRRllFYTlfZGN6T1M1N1RfSnRpelhHWVc4Sk16QUFoTUtsRWpTVjN5T2l4a21sZU1OS1Y1Y0Q3TklSUDZBSHl6Z0t4Y1ZNUlQxZ0N1cGNuWTNKUnZsTlIzM3g5TGxVNWZMQnY3LThxYzBnMU5MUkVBWmlGalFic2g1MzE5eVJrcmdnQlh5X2R4aG4wdy1CWHFJYkZ6VmdUaWRFNHFwblpWTEZ4OTRoODJKODRGS2pLVno0eGQtdE0wUEZqX0VBWTRJQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4bd3ddb04990",
-      "title": "NASA divulga as primeiras imagens do telescópio Roman; veja! - Olhar Digital",
-      "published": "2026-12-07T21:17:00+00:00",
-      "summary": "NASA divulga as primeiras imagens do telescópio Roman; veja!&nbsp;&nbsp;Olhar Digital",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTdVa0VxXzJocWFaVFZvOVdKN09mRWh3UXdDV0dqbFlmTjlNUUVXclpuSTJwT2pRZWZfWDRSeXMxb0xIQ3Q4Z3oxNWx1N2xnQzROeDF5MktZTW02cGFQaFc2Y3g2Ny1qamJjNVUtd1FqUE1KSkE2OW0zYWY0cE1KS3RWQzR0WWl5VF9rTE9RV2tSMEVodWhrZXEtRFg4amhteTJLTHk1bzJSRU1FUW1EeHZsemV2Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c6efdc63e018",
-      "title": "Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca - BBC",
-      "published": "2026-12-07T20:52:04+00:00",
-      "summary": "Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca&nbsp;&nbsp;BBCControle do peso: veja como aproveitar as festas de fim de ano sem prejudicar o tratamento&nbsp;&nbsp;GZHFestas de fim de ano: 5 dicas para evitar desconfortos digestivos&nbsp;&nbsp;Assine AbrilConfraternizações e ceias de fim de ano podem alimentar ciclo de ansiedade e culpa com a comida&nbsp;&nbsp;TerraFestas de FIM DE ANO: como COMER sem culpa e medo de ENGORDAR&nbsp;&nbsp;R7",
+      "id": "0b055cc6877f",
+      "title": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado? - BBC",
+      "published": "2026-12-08T09:33:26+00:00",
+      "summary": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado?&nbsp;&nbsp;BBC",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdTk4Wk9zaWxVMkU5UTM3b3hDVUtJSk1IYTVOWVJVUW02NzJ1OEVMSXVCTlUwQV8tUWRuMEhEQnE0OWdXQnR2WE9idndKYm1QbTlSVkhhZ2ZMZjdnUG53VDZYb9IBaEFVX3lxTE42cUp4d0dSaXdmTkZEblk0cm96T1dlTlk5cEtLUGVGeGxpV1BnU3BKaENMMDF6RmdDeUhIM2RDWmxNbWlJRENnYzJYa1daOWt2cHNyelJWTFBDYWN0czhFMENPU3pNZ2NE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDTU1rVnRVS2gtYXNWSm9iZDRyZWVSbDJpTXFVRnQzRThVdEVzSUhhWVQ1YUcyRmtiR0VHM0hPdXRMVFBFb3A1MGkzbkxVTnpEM2w5dG1UU0hrMEVtTVZrMjJxUdIBaEFVX3lxTFBBMk1UWUZoLWljRXNZN1NnSDJCRDVuUDNBNDN4RDRyd09SemZtajdnNlVSUFlrYTZHbXgyaWl6VG5IcGhEY1dReUh4Y2lHYm53Ni1EYXVwM3lJQTV1dTBtUDYyc3paTi00?oc=5"
         }
       ]
     },
     {
-      "id": "9b9004358b57",
-      "title": "Hipertensão pode dar sinais nos olhos antes do diagnóstico; veja 3 indícios - UOL",
-      "published": "2026-12-07T20:09:58+00:00",
-      "summary": "Hipertensão pode dar sinais nos olhos antes do diagnóstico; veja 3 indícios&nbsp;&nbsp;UOL",
+      "id": "71b3020d0d53",
+      "title": "'Tenho 21 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença' - BBC",
+      "published": "2026-12-07T11:19:16+00:00",
+      "summary": "'Tenho 21 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença'&nbsp;&nbsp;BBCVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVJ0R1BkZVd1T3hlTHpOSERkVmwxcGEtM1VQVGd2cURKYk8xMnhXUENQMDNhVDJHUlVZbzNSYVZkb1plU3Rmd1BWN1hWYWwxT2R4TTNHRk5yUzl4eGNZdnlHOGtKQ1V6T2tZc1I0M3ZBQ3hubFB2QXlOU2VnZEp2NUxwRzZFYkd4Vk1ybXM3bi1jazE5S2wydFo2LTdBQWxzdmpLeFhjTndmeXQzT1FRd2pZVmpjdGdDeGx1OU1QNWhxbmVXckxrb0VJVHBsQVptdHNXRg?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5"
         }
       ]
     },
     {
-      "id": "c5dc3abd6487",
-      "title": "NASA divulga primeiras imagens do telescópio Roman hoje; veja como assistir - Olhar Digital",
-      "published": "2026-12-07T15:21:00+00:00",
-      "summary": "NASA divulga primeiras imagens do telescópio Roman hoje; veja como assistir&nbsp;&nbsp;Olhar Digital",
+      "id": "b37f4182038d",
+      "title": "Índia emite alerta para vírus Nipah após pessoas passarem mal com bebida - CNN Brasil",
+      "published": "2026-12-07T05:02:15+00:00",
+      "summary": "Índia emite alerta para vírus Nipah após pessoas passarem mal com bebida&nbsp;&nbsp;CNN Brasil'Toddy de palma' pode ter provocado surto de vírus Nipah na Índia, que já deixou 5 mortos&nbsp;&nbsp;UOL NotíciasÍndia alerta para vírus Nipah após consumo de vinho de palma contaminado&nbsp;&nbsp;Valor EconômicoDuas pessoas morrem de Nipah na Índia; outras duas mortes podem estar relacionadas ao vírus Por Reuters&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e InvestimentosNipah: Índia investiga n",
       "sources": [
         {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNck9kNG1MQ3RzaWh5ZGQyNUc1TUFCWVZxbFlxY1R1T1U1NmdlR3FCdElNcXBpNGZNaHJmTFZoN0JScEZBYlJEbTBlVmc0VUItelNLSUlHM0UzMzdtanRjTUhzcU5oZWc5UlFfZld6ZElCVExpeWZEQktmeXhGbnAzak00ZUlSQUgzbHlGOW9FQ3A5QkNrQmdzU25kc2lQTExzbEJRLWozcm9pZzhWN1N0Wi1LOThqVmtqcDVnZ2pWaFZCRVVkUVBVSVo5WQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c0b841c52c5e",
-      "title": "Treinos de força mais curtos são associados a menos sintomas de depressão - UOL",
-      "published": "2026-12-07T13:32:08+00:00",
-      "summary": "Treinos de força mais curtos são associados a menos sintomas de depressão&nbsp;&nbsp;UOLIoga, musculação, alongamento: qual o exercício mais eficaz para aliviar sintomas de depressão? Novo estudo responde&nbsp;&nbsp;O GLOBOFazer musculação pode ajudar no combate à depressão; entenda&nbsp;&nbsp;BandQual esporte é o melhor remédio para a saúde mental? Novo estudo tem a resposta&nbsp;&nbsp;ExameAtividade física reduz risco de depressão em idosos&nbsp;&nbsp;ES Brasil",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNclc0TjkzbGlZXzRIVkVmU21FdURsWHJ3V05UX1FSUXpxVXhIZzg3d3FWOHZ0SElteWJKVXR6RWo0ckJ4SkFMTlJtcjYwdG0teTZaazJ5d0pmbEtUOGt6NElTMXlMNExaZlFqRk9IZTFjaE9XSGt2RUJ2Z1N0b2xzNE45RUdUMkRaLWUwY1ZJLVFiSGhzNmo4MHh0QkxCQm9PYlpFSlhZSjNIdUVyYlpBVkZ1Zk1kQmZFM3MybzNfN2hia094MklTc0lQUjVxZWpxaUVN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "474404d4da48",
-      "title": "Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS - G1",
-      "published": "2026-12-07T13:11:11+00:00",
-      "summary": "Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS&nbsp;&nbsp;G1Fumar maconha pode causar câncer, diz agência da OMS&nbsp;&nbsp;Folha de S.PauloEm tempos de hype em torno da maconha, um alerta sério da ciência&nbsp;&nbsp;R7Fumar maconha é ‘provavelmente cancerígeno’: o que significa essa classificação?&nbsp;&nbsp;VEJAFumar maconha pode ser cancerígeno, diz agência da OMS&nbsp;&nbsp;Poder360",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lsN0Iwenk0V2NvMjJSRWdOUTBKM3Fpc2JpSlNVYVNMcElVOWM0b2s2bkZmZ2dqSG9MZHpSbXhOMjNHdlVyN0g4TEdvS211emczRnA4MzN2OEQtMUlFU0NIemxvSXN5NFNpYU5KNG9CNENVaFJpWDd6TnBGVjh5eTBJeTEwWU5RWmJTWDdOZUtwdUdMU0RQNk9VVlIzU3hiemJ4d1htcDFwdUFDM0NJcEpxc20tQjIyRHh1d09WNlhtQdIB0AFBVV95cUxNN3E5LXcwcVFvQ1NrZDMwczJZb3k0Z0h0TGQxcFhGbkJkcEppT2RrNDNCS3pUcE45NExmcHpPUjRkOGh5bUNTTThGN21iOFNfUWh3SXJyaENIOVdieFJHQjRFcjlkUHpIUks5OTVfUDNvc0puMXBrX2MydmVaUmstRVVUMnJpcXF1WnlPaTN3RkZTUmt5M3EycENQUjhLNFE2VXd5VWlxdGQxa2c3VGVyNGhFWVU4TmlTejFPYk5lSHFpMmZKdTNpNTI2S2RwVW1x?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "57d4573a2743",
-      "title": "'Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais' - G1",
-      "published": "2026-12-07T12:46:30+00:00",
-      "summary": "'Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'&nbsp;&nbsp;G1Veja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNllBSGFWZzQxYUZpTUM2S1llbXNVVVFMTE9xaHVuQUlxTWJyRzhmNUJCcEdKUFBQZzQ3MmV5S0dfai1Pc213YzdKSHR2OWdyTVJ4ZzAxMjJUc1Z3UTRNSVN1OEtGekU0YTd5dU0wQlRCc1FJU2hFRkVTTnpyMVNNd0JpaTR1UERHQUxxUHZGendnWEszV2NwMmZQSmQxVFM5V0QxdGVGTEozUmpEZ3AtUGpaaDBBUUpteUJtVzdhYkctT2PSAdIBQVVfeXFMTkxQbmpHYlBRQWJhQ21hWnR6Y3czaHBzMHpVTWJsUG9WU1VDa0VXRU1lZlhTY2NWbEQtT1g1aVVRb1hTczNXRnlEV3IybFlDV1Z5bjNpRDhzZFBQVVo4NFRubktid0d5M1I0NGx6OTNrUHcxVERjQXJGRWJFRlVwbWdVVy1XLXJvbkxGOHE3VUFKamwwWGxwWW9oZlRxSm1TcnhHV3JGUFU1cW5tZXFsY3hjY2wtZ3ZvalRMZTRxRjdFVXVlaUpnMnJqU25seWthQzdR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "47aa995cdfe9",
-      "title": "Violência no Congo torna 'quase impossível' o combate ao ebola, diz OMS - UOL Notícias",
-      "published": "2026-12-06T14:58:43+00:00",
-      "summary": "Violência no Congo torna 'quase impossível' o combate ao ebola, diz OMS&nbsp;&nbsp;UOL NotíciasUnicef busca vacinas contra Ebola à medida que surto no Congo se agrava&nbsp;&nbsp;UOL NotíciasUnicef busca vacinas para conter epidemia de Ebola no Congo&nbsp;&nbsp;SBT NewsOMS alerta para aumento dos casos de Ebola na RD Congo após combates&nbsp;&nbsp;CNN BrasilVacina da Moderna contra o Ebola Bundibugyo entra em testes na RDC&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYkRiS19ULXhHR2twNURtUnBKZFJqOHdyWGxMT3N4NmhiZ0liVDNtYTg1ZmtnQkFmbW92ZURNc2NBNGNLV2tqWkdYSlBiNTh4UjNQeWRlZ2ljdXNFLXd2VGpHNlc1TEFjVzJBNlg1Z1d3RUxlZE83XzNJb1ZnbnNLWFhlMHViQTdUcDVfR2FWTklTLTJoT3U1eW9WdVRtNWYzT1I4ZkNQQXZZVHFFbnAzaWkydzJQSjJ2RTBWRDFnd1RCaVMzMVIycnVhSjNHUmxKcE40Z3RFSmdneGJnUWlLOEotQ3F4bDFmdUI3ZTBDeTRZOFNXM1UxVg?oc=5"
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHN4Q19hSjBuWXloUmVlcU8zemc0aEpVUVE2NDhnQzNNZUVlQXpzTnR1ejBsZWZjSm9VREh3eEVoTXpzNnRuakVEVWx3MXVoNmktb19QV1hncng1OWVqM1lqdUFoVTBoczlGajBMc1J0emFTM0FfUWZKVkVVX25pUlNNSGRRWGhILW4wYjUtSGVnUHprWTRCam5IUGVqMlM1X0RsZkVLZ2VXekRvX2pRYjFVTUhZYjg?oc=5"
         }
       ]
     },
@@ -438,14 +558,26 @@
       ]
     },
     {
-      "id": "91cec1559c55",
-      "title": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda' - BBC",
-      "published": "2026-12-05T17:58:11+00:00",
-      "summary": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'&nbsp;&nbsp;BBCO que a Folha pensa: Mais prevenção para conter o avanço do HIV&nbsp;&nbsp;Folha de S.PauloAids: diagnósticos caem, mas país ainda registra 26 mortes por dia&nbsp;&nbsp;Poder360GiroSaúde destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos&nbsp;&nbsp;Fundação Oswaldo Cruz (Fiocruz)Rio Grande melhora índices de HIV/aids com apoio do ",
+      "id": "771f9f1102a2",
+      "title": "Semaglutida ganha nova indicação como remédio contra gordura grave no fígado; veja cenário no SUS e no NHS - G1",
+      "published": "2026-12-06T08:00:02+00:00",
+      "summary": "Semaglutida ganha nova indicação como remédio contra gordura grave no fígado; veja cenário no SUS e no NHS&nbsp;&nbsp;G1Wegovy recebe nova indicação para tratamento de doença no fígado&nbsp;&nbsp;CNN BrasilNICE recomenda Semaglutida para pacientes com esteato-hepatite e fibrose hepática&nbsp;&nbsp;Afya | HomeInglaterra recomenda Wegovy para tratar doença no fígado&nbsp;&nbsp;Diário do Centro do MundoCanetas emagracedoras apresentam resultados no tratamento da gordura no fígado&nbsp;&nbsp;Tua Rád",
       "sources": [
         {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVm5DRlF4ek13MjVxTFdlNHdkN25laFJUZGlkS1ZPOExzVW9OLXZCTnZZZzEzNmlUWS1jNmhBeG9xRnVQaG9pVmdsSmhYZkhsLXNFTzlRalN0MFZYcDZtNDNqUFN6S3lZc1RpSE9vb1EtdENzWXd2d0plZkZMOUNYN2hMTGl5VmlscE1xbFVibWpJR0dWM0h1VDNadFJ1c0xJX3JqWE5tTmxkSGNpcnJuZHlxZktKQ1RUMWUxdTVVbFNfWVZDNEQtTE5kdlVVM1ZzNnFiaElNc2JpNG1CVVJ6cDdQSlJBYXFQSzVkekRR0gH8AUFVX3lxTE1RZlFGdm4xcmpRQ2dvQXY4OEIwdDcxVjg0WWZ4M081XzBYcEZnNjR2eG9JNzNsZGF1MVpxeU8wRFRnaTdxYmlSVDJCOVdJanhkNno3b1N4YXIybFVPVEMyM2J1a1EtZS1vMVdEZ3lsQlc4TDRyaEZDX3ZXelhTUmluQ2d1anBnQ0dranN0ai1Cejh0QmVNRWdtVEo2cDJEeWlCSW83TnJDaE1YVUFVbGZqbjRoNkNVek9ncE5pbF9aMDZRZmxod1MtdWJnM0FPVDktRWxvZEJ0SnFwT1l1LUs5RUNDa0I2czd0ZVFKTnNiSWdzcGp0bHZJenEyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6e59b40a930b",
+      "title": "Novo escorpião é descoberto no deserto do Atacama e chama atenção de pesquisadores; espécie foi encontrada em ambientes vulcânicos - CNN Brasil",
+      "published": "2026-12-05T22:29:40+00:00",
+      "summary": "Novo escorpião é descoberto no deserto do Atacama e chama atenção de pesquisadores; espécie foi encontrada em ambientes vulcânicos&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOE0teHIwV3pMRmJoQmZYdFJBaXZlS0RWR2lNMzJPX2JYVF9maGw3eUlkcFItS3VXVEt3V1JwTUxpalJXQ2g5M2VfZTFfcXU3ZUEyWndlRzlVUS1ScWtiREM0dy1GVjBwc21aNjlwY0pQVnZPQUdyTnZ2VElHTThnRy1wYW5ycDhiZEU4RnhUaW5XQ2RaYlFyZXZXNjVlSjJBUUZmbjg1SnB5UEFJaktXRWNqZ204LXlidHVVUndqdWZrSngyYXo3TEUtWlp1NmRxUC1yUE9MOFU1OTdQb2NMQlg2VHhEQ3JMRlZNUXQxZDFvbWYtUTl5STlrdw?oc=5"
         }
       ]
     },
@@ -464,7 +596,7 @@
     {
       "id": "4a4e75a62e09",
       "title": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer - UOL",
-      "published": "2026-12-03T13:30:00+00:00",
+      "published": "2026-12-03T08:30:00+00:00",
       "summary": "Sem sentenças: IA e a ciência estão mudando o combate ao câncer&nbsp;&nbsp;UOL",
       "sources": [
         {

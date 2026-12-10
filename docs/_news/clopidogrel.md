@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clopidogrel. 7 indicações previstas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
+
+---
 
 ### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com DARUNAVIR. 4 indicações previstas."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre DARUNAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre DARUNAVIR?">
-<strong>DARUNAVIR</strong> tem atualmente <strong>16 notícias</strong> e 4 indicações previstas.
+<strong>DARUNAVIR</strong> tem atualmente <strong>17 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
+
+### [O que a Folha pensa: Mais prevenção para conter o avanço do HIV - Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
+
+---
 
 ### ["Eu quero parar de sentir dor”: a rotina de quem enfrenta a mpox na Capital - Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXUwVUFQbEVXbWFlSXQ3cUN2SmhoajZiMW1WdktpdFZkSGVpeldjeG9WSVZqU1dKUmZJZUJVV1ZFZnYzM0o5NzJ3ZmpJSUdVMnMtNVZGcW1SVlMtZmJNaVdVVGo2UGI0R29OdUkzY3pDX3p1a0VnNmhlQkJTZjZMX3JCX3lLaEpISExibVJtdEluWXVoZ2pSV1hTUnhVclNPdm9BeXVWZ2kzLUVOQ1o5WkVHLUpoV2ZGWnRDQ0ZHSXpKV0k?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hepatite B crônica (chronic hepatitis b virus infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hepatite B crônica (chronic hepatitis b virus infection). 1 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre hepatite B crônica (chronic hepatitis b virus infection). 2 notícias, 4 medicamentos relacionados."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre hepatite B crônica (chronic hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hepatite B crônica (chronic hepatitis b virus infection)?">
-<strong>hepatite B crônica (chronic hepatitis b virus infection)</strong> tem atualmente <strong>1 notícias</strong> e 4 medicamentos relacionados.
+<strong>hepatite B crônica (chronic hepatitis b virus infection)</strong> tem atualmente <strong>2 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hepatite B crô
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [HBsAg quantitativo orienta a seleção de pacientes para tratar a hepatite B crônica - Revista Newslab](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fdVUzMVhIN3pyeFlsZnFYR3ZZcWd2Ukx1d2ZFTS02dkx4dHYzR0h2cVZPUGFvZ1dzYWZlbjNiTlZoVXNVY2VtOF9IVjhORjN0QjNVakd4Zmp3Z200VmZCMXJrSkdIaXhFUEZnOG9B?oc=5)
+
+2026-12-09
+
+Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fdVUzMVhIN3pyeFlsZnFYR3ZZcWd2Ukx1d2ZFTS02dkx4dHYzR0h2cVZPUGFvZ1dzYWZlbjNiTlZoVXNVY2VtOF9IVjhORjN0QjNVakd4Zmp3Z200VmZCMXJrSkdIaXhFUEZnOG9B?oc=5)
+
+---
 
 ### [Atualização de notícias sobre saúde, 9 de dezembro: Alerta sobre o risco de câncer de fígado em pessoas com hepatite B crônica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
 

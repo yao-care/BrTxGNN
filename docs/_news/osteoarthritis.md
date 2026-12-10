@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre artrose (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrose (osteoarthritis). 4 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre artrose (osteoarthritis). 5 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre artrose (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrose (osteoarthritis)?">
-<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>4 notícias</strong> e 5 medicamentos relacionados.
+<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>5 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrose» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
+
+2026-12-09
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
+
+---
 
 ### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
 

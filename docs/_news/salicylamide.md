@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Salicylamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>12 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (12)
+
+### [Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações - O GLOBO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5)
+
+---
+
+### [Hantavírus: doença transmitida por ratos pode começar com sintomas parecidos com os da gripe; saiba como se proteger](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5)
+
+---
+
+### [Quer uma imunidade mais forte? Aposte nesses 13 alimentos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
+
+---
 
 ### ["Surto de gripe aviária é o maior da história", diz biomédica virologista](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjlYZnZKWEhyb0pRNE5HcHF5SmcxV1lkS05WSnJ6UVY2alEya2dUS0tUVTNCUTFFWXItOE5tZGFJZ3RVTzUyMl90WENhdFpKZTRjbmlXVXJIWHJucGtHMnVRVjJQYXFJbGRZVWJxYkYtcUFtNWpxR0kwUUZGLXY2YnlGWlVyRWVJUGtZRmM1c3FOTFZZZTJMM0VoRWxySUtrTnRKOGpn?oc=5)
 

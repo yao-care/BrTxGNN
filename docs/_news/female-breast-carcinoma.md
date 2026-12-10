@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de mama (female breast carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 19 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 20 notícias, 5 medicamentos relacionados."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre câncer de mama (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de mama (female breast carcinoma)?">
-<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>19 notícias</strong> e 5 medicamentos relacionados.
+<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>20 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de mama
 </ul>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (20)
+
+### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
+
+2026-12-09
+
+Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
+
+---
 
 ### [Como o PET-CT e o ortopedista tratam câncer de mama - Araraquara News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1FtZmpfMnk1bTFqdVI0U1l2eEp1UVlJWUlETWh1R1lFNTUybGpyeDlRNy1ha1ZmZDdhMktFNGVhRXZXNmRnTGx3NlBQWGlHVEd5aWppbFVXTzhpLVY0b01vc1UwaFo2Y205UW4xa0pBM2pOUGVfTGl6OEZ4UEFjSkJ3WkphVnNoYWdjdDVpQWp5WkJNN1dJ?oc=5)
 

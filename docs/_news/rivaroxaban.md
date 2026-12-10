@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rivaroxaban. 4 indicações previstas."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rivaroxaban?">
-<strong>Rivaroxaban</strong> tem atualmente <strong>10 notícias</strong> e 4 indicações previstas.
+<strong>Rivaroxaban</strong> tem atualmente <strong>16 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ Esta página combina as indicações previstas por IA para Rivaroxaban com as no
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (16)
+
+### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
+
+---
+
+### [Capitão do Palmeiras, Gómez valoriza superação: "Até a última gota de suor"](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUZBNDZSdkhzbmJyMXgxTGRRbV9qSXctbld6dktBU1pqMGlGWEVuYUlod0prVmJ0alpETnNhdjM5RktPX3RiZDlrNlBGYkZ2TnBCTy1qQTBLd0VjcVVTVERiUlJoM3F6cTJIOVE0X1U1OXNmQjhOdWlzc0dtcVlheGJmTU5lWE9rT0NISXVLemZ5b1Z4R2JtamkyblMtWndocjhnVlpIUktwYUNwelRJVWpfblFCRzdXNUdyWW9LNlkwSHpER1hVdHAyUjRFUFFKNndGSU1TUWxlTXdFVFBCYUM4QXRBeTBQUzl6clEtTFI3ODA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUZBNDZSdkhzbmJyMXgxTGRRbV9qSXctbld6dktBU1pqMGlGWEVuYUlod0prVmJ0alpETnNhdjM5RktPX3RiZDlrNlBGYkZ2TnBCTy1qQTBLd0VjcVVTVERiUlJoM3F6cTJIOVE0X1U1OXNmQjhOdWlzc0dtcVlheGJmTU5lWE9rT0NISXVLemZ5b1Z4R2JtamkyblMtWndocjhnVlpIUktwYUNwelRJVWpfblFCRzdXNUdyWW9LNlkwSHpER1hVdHAyUjRFUFFKNndGSU1TUWxlTXdFVFBCYUM4QXRBeTBQUzl6clEtTFI3ODA?oc=5)
+
+---
+
+### [Gómez relata cansaço do Palmeiras no Catar: ‘Deixamos até a última gota de suor. Foi difícil’](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0NFaHNsMUY0bmpxSW9rejl2NFJHeTg3bEdvRUdhMXFETExfcTkxaE1IczNFUmdZQjFGRmwyUEZPb09qQ0RSbGhMUGdTMlNfUG53OW9mX3cxblJPbmFoejFVajkwTlB5dFJwUnNIdXd3ZlJUZnl4VEdkU0JTcVdHV1lpcHB2U0kyaW9GSkdwSXZWN3g2UUkzZ0RFajZWVTRwRVlxa2k4dExkV2tiX0FJS2NicjZMMXYwZ1VNWGJNeFh5dzhBRnBrWHpyR1Z4R29ScXpGUWlFTUF6dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0NFaHNsMUY0bmpxSW9rejl2NFJHeTg3bEdvRUdhMXFETExfcTkxaE1IczNFUmdZQjFGRmwyUEZPb09qQ0RSbGhMUGdTMlNfUG53OW9mX3cxblJPbmFoejFVajkwTlB5dFJwUnNIdXd3ZlJUZnl4VEdkU0JTcVdHV1lpcHB2U0kyaW9GSkdwSXZWN3g2UUkzZ0RFajZWVTRwRVlxa2k4dExkV2tiX0FJS2NicjZMMXYwZ1VNWGJNeFh5dzhBRnBrWHpyR1Z4R29ScXpGUWlFTUF6dw?oc=5) · [Estadão](https://news.google.com/rss/articles/CBMizwFBVV95cUxNVDlqc2paN0QzOHcyNXE2Zm15Ukd6NW9PSkMtbjc0UkRPRXZONTVjTnN4dzZWaDd1ekNScm5TTHpNNFJubDhFc3lHVEJ2UThBdDR0TUZJa3FncXZoUVgyS2R4WWlCczkwVmo2cjB5M2tsc0UwdUJ2dWU3bTFfVW1fNGpjdnY4VFVDRUFMWWh0ZDhpZDM1VFVwa0RPRUVhVVpZN3VUUm9yV2lieXZfNFRsblVaRnZqU1g2bG5BZFhzZXk2ZjdjbG9IMGQ3d284TknSAdQBQVVfeXFMTzFpYmM5Qi13OHl6TnZXZWV0bEdmaExsMnNyVTAzekQ0U0Y4WWFvMDJOR0RmRERHdlFoSS1qU3UzTXJwQ3FQLWlrSUEtZFpzWktiNzBoUndSVVpwWlJNa2lieTJNQW1fZEhvNzVhcTBHcGI5a1FNNDlLYUxqVExGUERrM2ZZTDBrWElueUxlTWRaSmoxWEtXcHN4V0JGX211NWktRUF3UVhRRzdhVnN2NHN6bDdtM1lvdzNqUE9vY0hmc0pUTzBFTEFQRHltUDVsNkF3X2E?oc=5)
+
+---
+
+### [Ex-Premier League aconselha Liverpool sobre Alisson: ‘Extrair cada gota de talento dele’](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWFIYWRzWWNhVU9FREwtNTg2MUlrYTdNWDVXbXk3QW5fYXNBQWJpUEFKWkI1UXpGLVl0SjZQYUUzU01KOXU3SGZseGluYVJ6RV9FZDRCc2dFQ1lRZEF3M04zQU5FYzJFQkJvYTJFamV3Ty1nQld4YzM4ejRwempWZllJLXlYREdKVjMxY2c5bw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Trivela](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWFIYWRzWWNhVU9FREwtNTg2MUlrYTdNWDVXbXk3QW5fYXNBQWJpUEFKWkI1UXpGLVl0SjZQYUUzU01KOXU3SGZseGluYVJ6RV9FZDRCc2dFQ1lRZEF3M04zQU5FYzJFQkJvYTJFamV3Ty1nQld4YzM4ejRwempWZllJLXlYREdKVjMxY2c5bw?oc=5)
+
+---
+
+### [Gota d'água? Fábio Jr. dá unfollow em Fiuk após conteúdo adulto - Grande Ponto](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHYwNmRlbG5WYXMtdXlCc1V1MXBwSzctTEQwYW8xa0hQWVFNUU1QQkdycHZjZkJ3UXZ5RnNYQmZTNC1JcTRyQXBqMmZyR01TRW9sZ3ZQXzhwME9ndDZSR25xMHNoTkY0V2FLVEs1Z3FCNjRMMmhPZTFvYk5RQWw1bnZHYmVZejBiOVZKSGtHc1h0eVJ2T293dFJUMWd4WG43?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Grande Ponto](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHYwNmRlbG5WYXMtdXlCc1V1MXBwSzctTEQwYW8xa0hQWVFNUU1QQkdycHZjZkJ3UXZ5RnNYQmZTNC1JcTRyQXBqMmZyR01TRW9sZ3ZQXzhwME9ndDZSR25xMHNoTkY0V2FLVEs1Z3FCNjRMMmhPZTFvYk5RQWw1bnZHYmVZejBiOVZKSGtHc1h0eVJ2T293dFJUMWd4WG43?oc=5) · [ContilNet](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWRCaE1DdnZQZXBEQlE4TGhJWGtWeGJUR1RoSWlzd3BOMERBUTh5SmpwNk9BZHdIak41aU1YblVvRWI1MTl2c29uOEU0eU9ibmdjd3VyaXFuLVpudE5QazBxYUlQS0lRc3YzQTBpY2swX2NBVVB6blQ1UzFOOWpoblY1Uy10cFI1cXZqcWNsSGoxLTM0dXVPSUJaYmVqRzJXQnZkUzcyWGN2R2c?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXB4eDZFeU51WFQxZUVrQU5OWE1UczRLNkRsWks0aGNOUHpNZ0FFMm15UDhhZXZ0R041NkVKRXBVT2dtVHpsNkhQT0FidWkxR2hoRFM3ZV9YMzZFZ2wzUVVaM2ZQZ1l4M0Z2ZjRGaGE1bm5Fb0JOclZUc3VXMTB3eVhMTkFVYTI4V3ZwYnpfY0RQTFdUaHNsYWlMejJZbm1qanVfXzRNQy1nZlk?oc=5)
+
+---
+
+### [O deserto mais seco do mundo: em partes do Atacama, no Chile, já passaram anos sem uma gota de chuva - Catraca Livre](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0lPbnBIdFdYVFlCWGVjYzN4ZWxlZlMtaVRBLXJURUZhdmNtbmdRekN5WWFrZkxoOTlVekJtZ2dPMFN6VDFpd3dmejFHVWsta0Y0cWxDUVFQNnNFMHNXQkVoYjdNNFBNc2F4X1ZMNFBvakgxZGlQVnVxRXY3X3I1ZkpMRFRLNjBsTFRrVkVQWWpSRDA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0lPbnBIdFdYVFlCWGVjYzN4ZWxlZlMtaVRBLXJURUZhdmNtbmdRekN5WWFrZkxoOTlVekJtZ2dPMFN6VDFpd3dmejFHVWsta0Y0cWxDUVFQNnNFMHNXQkVoYjdNNFBNc2F4X1ZMNFBvakgxZGlQVnVxRXY3X3I1ZkpMRFRLNjBsTFRrVkVQWWpSRDA?oc=5)
+
+---
 
 ### ["Isto, para mim, é a gota de água": Daniela Santos responde a Cláudio Alegre e fala em "telhados de vidro" - Hiper Fm](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExBSkh0Slk4VVJuZWVJSFI2QVQtclVoQWViOVphZXFaS0hwWjczczJpNVlMM3BHc0ZhNnYyNlJTTGJxWF8wc3labmhYMXJnN2tfR1lMaUZPTDg0VHNwcE43Mmc0cE5HM2RLM3pFVklpTTFTRXpOS3NPNTJ1M3F0dXRHbFloSFVhRUNRbTIyblpidVpiYUtOVzNDSEo2Wno0QUhnR09JWU1SZ05ZdHp4X3ZabVBkMWxsUkJFLTd3?oc=5)
 

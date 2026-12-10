@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CABERGOLINA. 4 indicações previstas."
 permalink: /news/cabergolina/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre CABERGOLINA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CABERGOLINA?">
-<strong>CABERGOLINA</strong> tem atualmente <strong>5 notícias</strong> e 4 indicações previstas.
+<strong>CABERGOLINA</strong> tem atualmente <strong>12 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ Esta página combina as indicações previstas por IA para CABERGOLINA com as no
 <p><a href="{{ '/drugs/cabergolina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (12)
+
+### [#Chapada: Ação de rastreamento do glaucoma atende moradores e reforça cuidados com saúde dos olhos em Marcionílio Souza - Jornal da Chapada](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeHg1M2tBRlYwSUFnYi1jZUJLSVJjcHRyLXlZekphcXJkWVBpcHExSGN2M1dxU1I5dVVvTzVrbXFkYWRiME1aWUc2Qkh1NGpYeHhDSm9wSEl5NVZ1RVdXTG5INm1XdGkwbk41SnJRZ0VaWlpQZlpiQ2Y3TFRXRGl1TUthYnJGbEthd0ExdWxFd0JPNUVwY0RFOW0wTDFMLWhzelg2dTkzN0JlZUFWUmh5aUVsc3d0NERxbVYzYXdSSVRGXzJIUjg2aGd5bTVZaWU0MmtBdHQ0NGpEVHlxZFJna0ttNGRSUzBFT19ndlAwcm82UdIB9wFBVV95cUxONktnVlBHekdIa09IUU1SMzhlSlBfZ2xTMXM4anBNQVUxUk1xVFVjNXltTmpkQm5vbTBUaHR4TzRjSG01c0w1RUhBMGxuRjE2OUdmeG1FNndkS3FmdGVCNmp2aHIyTGxfQXd4NTNSU29vMko5dEhmNTVRN2NsM0lZR1ZFcUVsODhkQm5Dc2Q0QVpwRkdnUlJ6YmtwR3dQTlVPMF9wQmVQUHBESktZWHI1WGFvREI1QjZhYWRFT0s2NHhqRzdBU2FnWkZfSlU2ZzlSZkt4dEFRdFVmNF9vd1JBakQ0cVFfTGFwejhqLVctTmFsTzMxNFpz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Jornal da Chapada](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeHg1M2tBRlYwSUFnYi1jZUJLSVJjcHRyLXlZekphcXJkWVBpcHExSGN2M1dxU1I5dVVvTzVrbXFkYWRiME1aWUc2Qkh1NGpYeHhDSm9wSEl5NVZ1RVdXTG5INm1XdGkwbk41SnJRZ0VaWlpQZlpiQ2Y3TFRXRGl1TUthYnJGbEthd0ExdWxFd0JPNUVwY0RFOW0wTDFMLWhzelg2dTkzN0JlZUFWUmh5aUVsc3d0NERxbVYzYXdSSVRGXzJIUjg2aGd5bTVZaWU0MmtBdHQ0NGpEVHlxZFJna0ttNGRSUzBFT19ndlAwcm82UdIB9wFBVV95cUxONktnVlBHekdIa09IUU1SMzhlSlBfZ2xTMXM4anBNQVUxUk1xVFVjNXltTmpkQm5vbTBUaHR4TzRjSG01c0w1RUhBMGxuRjE2OUdmeG1FNndkS3FmdGVCNmp2aHIyTGxfQXd4NTNSU29vMko5dEhmNTVRN2NsM0lZR1ZFcUVsODhkQm5Dc2Q0QVpwRkdnUlJ6YmtwR3dQTlVPMF9wQmVQUHBESktZWHI1WGFvREI1QjZhYWRFT0s2NHhqRzdBU2FnWkZfSlU2ZzlSZkt4dEFRdFVmNF9vd1JBakQ0cVFfTGFwejhqLVctTmFsTzMxNFpz?oc=5)
+
+---
+
+### [Paulinho Oliveira pede esclarecimentos sobre falta de colírios para glaucoma - Câmara Municipal de Vitória da Conquista](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHNpczhoTU5tWUlPRmlET0JEWDNndHctNEdRLW9LZlE5M0R0Qjc2dG5wdmR3b3VieTdpdTJvSk9IODI5UVEtOVpPYTlmUVh6OGdyanlBMWR0WkloUDYteFJxNS1EVjF0RDhVdmhxRkZ3M19ac1NPZW9uS1F4LTZBeDQ0OXB1dVNXSkR4cHVBbTA1WW8zbHAxRWF4LUJTU3M3cDRDdGJCTkx4ZnlWU3dSZXVDZzM1WjVaRlJqXzh2Yw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Câmara Municipal de Vitória da Conquista](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHNpczhoTU5tWUlPRmlET0JEWDNndHctNEdRLW9LZlE5M0R0Qjc2dG5wdmR3b3VieTdpdTJvSk9IODI5UVEtOVpPYTlmUVh6OGdyanlBMWR0WkloUDYteFJxNS1EVjF0RDhVdmhxRkZ3M19ac1NPZW9uS1F4LTZBeDQ0OXB1dVNXSkR4cHVBbTA1WW8zbHAxRWF4LUJTU3M3cDRDdGJCTkx4ZnlWU3dSZXVDZzM1WjVaRlJqXzh2Yw?oc=5)
+
+---
+
+### [Glaucoma: por que o diagnóstico precoce importa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSi1mcGprLWV6VjU4YWVqSF9DYVpyMW1mQ1hadzFEZzNPY3pnNHQzdUhNYmh1Z1JIS3dBN01EWnZnVHZpM0Uzcnc0OVR2Q1piWEVLa3RKVmk3RnpLZjhVVUVXX29YYVNrUDBpN3dUVzYxcFZ0TVpRdjJaaHV0Y2lsMWYwLXFxanpz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [GuairaNews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSi1mcGprLWV6VjU4YWVqSF9DYVpyMW1mQ1hadzFEZzNPY3pnNHQzdUhNYmh1Z1JIS3dBN01EWnZnVHZpM0Uzcnc0OVR2Q1piWEVLa3RKVmk3RnpLZjhVVUVXX29YYVNrUDBpN3dUVzYxcFZ0TVpRdjJaaHV0Y2lsMWYwLXFxanpz?oc=5)
+
+---
+
+### [Planta brasileira usada no tratamento do glaucoma está ameaçada de extinção - Portal AquiVale](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEFBRFZYbDQ5Njg3bWxPWGtCeG1TaWdNaGVUc3hFTXRkT1Aza3lOa0JvUnN1cENRQmFxVjNZWktEY1lBdXA2eGpSb1FkUEFpOHBGXzBwdU9WTFplV1Q2em1qeE84MjBNV1VnWWVXM0Q1anpiVkxyTkw3VUc2UEwxNTF0SlhGaDVwZ1h3UVFTOFZzRkVVbzhIdnpmVF9xNHBrR1hPcWNIV2E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Portal AquiVale](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEFBRFZYbDQ5Njg3bWxPWGtCeG1TaWdNaGVUc3hFTXRkT1Aza3lOa0JvUnN1cENRQmFxVjNZWktEY1lBdXA2eGpSb1FkUEFpOHBGXzBwdU9WTFplV1Q2em1qeE84MjBNV1VnWWVXM0Q1anpiVkxyTkw3VUc2UEwxNTF0SlhGaDVwZ1h3UVFTOFZzRkVVbzhIdnpmVF9xNHBrR1hPcWNIV2E?oc=5)
+
+---
 
 ### [Pesquisadores da UnP conquistam patente inovadora voltada ao tratamento do glaucoma - Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
 
@@ -45,6 +85,36 @@ Esta página combina as indicações previstas por IA para CABERGOLINA com as no
 <span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
 
 Fonte: [Por dentro do RN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckg4Z05DUWYyNy1CSGNzYlFLUmRUd3dkQUFCQ1FONEpyUWE0WHVPSjZHd3BFV3Y4OGFrUjVxZkhFT2dNRklTU2JlZ1c2X09Ha0FQSFNIb2p6WEp2d3ZnM1dSTF9PNEtFRmlGUlpoOGl6c0o5aDlwQ09TY1hUbDI3TnBJb2hnWDY2SGNjRkJEcGd2S1JFa25NeExyczNEWjdoY0RWSXdZSmRjdk1kSVBWc0wyNkVGTEUzRHJOT1c0dDc2UQ?oc=5)
+
+---
+
+### [Caso de adolescente revela fila de 3 mil pacientes com glaucoma em Campo Grande - Campo Grande News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRU40R3EtTUE5MHJnRmhGRlZoWlh1UURIUUdZMEZtdUlNbjVDck55QnpneXZWYU5aMEEtakJTbzZaVFpmUFZCbUk0SGRYMjA5em9BNExpTU01YXlwTUxrZlRvaWVqSDF0SDZXYzZ4SzR5VU9mb1NaS1NsTl9nWjNNRHQxQ3VrUVJaanZKYnVwX2J4SHNsX3AzUFRSTTZUbVBkWnhOdUs5RnZBeXNBMnpheU9WZUpMSlFIVGlFeFBwNGVrdk9Pa3VqZ2h3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRU40R3EtTUE5MHJnRmhGRlZoWlh1UURIUUdZMEZtdUlNbjVDck55QnpneXZWYU5aMEEtakJTbzZaVFpmUFZCbUk0SGRYMjA5em9BNExpTU01YXlwTUxrZlRvaWVqSDF0SDZXYzZ4SzR5VU9mb1NaS1NsTl9nWjNNRHQxQ3VrUVJaanZKYnVwX2J4SHNsX3AzUFRSTTZUbVBkWnhOdUs5RnZBeXNBMnpheU9WZUpMSlFIVGlFeFBwNGVrdk9Pa3VqZ2h3?oc=5)
+
+---
+
+### [Pessoas com glaucoma e suas famílias exigem compreensão, reconhecimento e ajuda diante desta "cegueira invisível"](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlRpV0VQSEJlUmk2bWdpM1pmYmFXeE5YQzdlaWlVMzZvWkZnclNZaTY4Q2l6NmlmcWxXUUJuVFJPZmRTQUh6WWNhRV9tTkVod2JtaUZNeFZ4TnFBX0ktU3FuS1BUd0ZRRVQtV1pMM2FaT3o2aXh2SF9ieDZRaDVBTmtGb2xRSjNrcy1SSV92dTFmek14LUUxaHlTUUprTzdmZXNOMDVKWW50VDA0cDdOajNORzM0cTBjdm8zcDlzT0ZzV3BtZ3J2VEJJY0lpLTJNRHlISVFsT0dpc1p3TXfSAeMBQVVfeXFMT09zbEF2REh0WU9WTHJjOFpmZTM5Z0JfT3pZNUZjTkpfdms0aXlpaFlhMUxYRGo0Ui1hRGIxN29zWlFzRHp6RGUzOFAxMlk4YmpPZ1VQU3hSTXZtb3BBcFRRcTNNRUtTbGJmVDRhVmhES3NTdXQ5YXRnVlhCNnFsRTdZU2V6NW9jOW5OOFUxZ3BzT2pvZGxpX3lqMFU5TE5mZnBxaWFMdV9GYmMwTHYzdFpyYVN3NnI1enZyTmZXU3N5SzNodlRMdlZMMGI2cGZEVHV6Um1HeGVkRUlnU1AtVGstMVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlRpV0VQSEJlUmk2bWdpM1pmYmFXeE5YQzdlaWlVMzZvWkZnclNZaTY4Q2l6NmlmcWxXUUJuVFJPZmRTQUh6WWNhRV9tTkVod2JtaUZNeFZ4TnFBX0ktU3FuS1BUd0ZRRVQtV1pMM2FaT3o2aXh2SF9ieDZRaDVBTmtGb2xRSjNrcy1SSV92dTFmek14LUUxaHlTUUprTzdmZXNOMDVKWW50VDA0cDdOajNORzM0cTBjdm8zcDlzT0ZzV3BtZ3J2VEJJY0lpLTJNRHlISVFsT0dpc1p3TXfSAeMBQVVfeXFMT09zbEF2REh0WU9WTHJjOFpmZTM5Z0JfT3pZNUZjTkpfdms0aXlpaFlhMUxYRGo0Ui1hRGIxN29zWlFzRHp6RGUzOFAxMlk4YmpPZ1VQU3hSTXZtb3BBcFRRcTNNRUtTbGJmVDRhVmhES3NTdXQ5YXRnVlhCNnFsRTdZU2V6NW9jOW5OOFUxZ3BzT2pvZGxpX3lqMFU5TE5mZnBxaWFMdV9GYmMwTHYzdFpyYVN3NnI1enZyTmZXU3N5SzNodlRMdlZMMGI2cGZEVHV6Um1HeGVkRUlnU1AtVGstMVE?oc=5)
+
+---
+
+### [MPMS investiga fila do glaucoma e acesso a transplante de rim em Campo Grande - A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkotM2F2bF9zLXBKcHVzQlotd2QwQmI0aW42VzdqbEp1UEhFNFBaUWlYaGZ6NG55aWxJLUZOMFJxMV9nc0ZjczZjZm5OZHRDZlpRVjk2UFRBVzZtTDJKbTJGMUxxSnJjT183QkFRTWpLaHhHRnQxV1FOcUpRZ1BYWGRhN1Bsby12Nm82Wl9QX2Q?oc=5)
+
+2026-12-03 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkotM2F2bF9zLXBKcHVzQlotd2QwQmI0aW42VzdqbEp1UEhFNFBaUWlYaGZ6NG55aWxJLUZOMFJxMV9nc0ZjczZjZm5OZHRDZlpRVjk2UFRBVzZtTDJKbTJGMUxxSnJjT183QkFRTWpLaHhHRnQxV1FOcUpRZ1BYWGRhN1Bsby12Nm82Wl9QX2Q?oc=5)
 
 ---
 
