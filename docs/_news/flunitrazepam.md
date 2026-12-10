@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>20 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (18)
 
 ### [Ansiedade pode ser boa? Tem cura? Só atinge adultos? Veja mitos e verdades](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2dLYW5DanVBMHl1NkhZY3VjUHU1V2x0QjRpQld0dXlzVmQ3ZVplUFBIQXFIS3ZubjNwR0FFX1VtZzRaUi1odnpqX3YwMEllZUpmc1RKWVFZbVpLd1M5MFFnNGpfLVhBcXBVOTc1NmZtUW9UblMtRFNYZHhMSF9xSGEyMG5vMlp5VXU0b1NCdm80Rlh5X3NzNGxSYXgwZDlVem1jeXF0TGFJT1JtNEFmbmRzWVpEWFhjMlV4cTNEcnZtQUhwZFE?oc=5)
 
@@ -219,26 +219,6 @@ Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMid0FVX3lxTE1LVkR6
 <span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0dHdXd4bVdDTDRGTm5NTW04Z0VFemViUHZRbzkzZzkyZjBLZzlNbElERkhPcDg2amdWQlRwOUZ1bVRXV19xY296NF9ReVN1bTgtblJDbjYzUkJrQ0dROGVNc1NBaEdoYTNqcTJQMFloR0NsUXlXdmdVQUw3cnlEZi1JTzF2ZWltMDRhYUVTd0tkXzdhZnVQRDFIMHo0VWxoN2s1N2Z2VTZteFFMWkxEekN4OGkzdGFIUXkwUnUtZ2NyZWE0clNiVVlvNXdiWUps0gHfAUFVX3lxTFBUbTk0dkVjcGlnNGpqSzQ4T0ZSdzdxQ0NrSUxVVlV2R1NzS1l4bWRINGtHLWJIbE5paDE0QTVac3JYTVZMMnN2LVd2cW5xUVFzb0VfcXh3SHUtM0dWWFdGT3BGN1phUGFzWHJaTjlQcE9CbG9oWkVJaUhRWXZ4TVBObGwzWXFNZVdfSDVjbWt3NzlHY0VGX182YTQ0V0VKclhRX2VGNDg0cnVZSmtFSlhVVkotT0EyQzFkOGh2N3hSOGV2b0NWeUF3QVpkTk85VldNOVRvVzFDSVVwWGo1UmM?oc=5)
-
----
-
-### [Especialistas em psicologia explicam: “Quem cantarola enquanto faz tarefa de casa pode não estar apenas de bom humor, mas regulando a ansiedade sem perceber” - Portal 6](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0ROT2JEbDN4SUhGeGh4aURHQU9XWlRuU01oYnBGNUdzTS1rNTJOUHYyU2NWUUlvRXFvREVTR010QUROVHRGakVlSHpCZjdsdjh6UVdQOHFkQkU1YmI0X184aURNS0NjdnJaYk9paHotUmNHSzZVYWNKcFhiT2NicWRtdEpxSE50WmxlYWIzTFpyWTJIeXNPUHFKbk9TX0J4ZXE2YWZrMXlUSkhQOUhzaDhwSjBRNW1UNWMzaXhZUHRlUlZmNWRfbDRqV0tuYVZNU2dOdzhhV21MV05UTV9kSTBtd1RuVTRYblZmZE5qcGg2aXJDX0dhOUctNUlqRERHTHl6YUdPT1RNQlR0eEs2a0ViRmpZd2s?oc=5)
-
-2026-11-10 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
-
-Fonte: [Portal 6](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0ROT2JEbDN4SUhGeGh4aURHQU9XWlRuU01oYnBGNUdzTS1rNTJOUHYyU2NWUUlvRXFvREVTR010QUROVHRGakVlSHpCZjdsdjh6UVdQOHFkQkU1YmI0X184aURNS0NjdnJaYk9paHotUmNHSzZVYWNKcFhiT2NicWRtdEpxSE50WmxlYWIzTFpyWTJIeXNPUHFKbk9TX0J4ZXE2YWZrMXlUSkhQOUhzaDhwSjBRNW1UNWMzaXhZUHRlUlZmNWRfbDRqV0tuYVZNU2dOdzhhV21MV05UTV9kSTBtd1RuVTRYblZmZE5qcGg2aXJDX0dhOUctNUlqRERHTHl6YUdPT1RNQlR0eEs2a0ViRmpZd2s?oc=5)
-
----
-
-### [Alba Cardalda, neuropsicóloga: dizer não é difícil porque aprendemos a agradar os outros, e o custo aparece em estresse, ansiedade e queda da autoestima - Portal 6](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZWJxMTMwaDhnOHJTeHd3eE5Tc0VrdExYZDNBUmQtVWdJZTZrOHRfLVBpbjVvOFFKOWs0b09Kd0txdEpCX01xMVhPa3hqUlQtaGV6RWM4aHBFOXJ4NmtIRVNobVlZWWdDaTd1U241dkF6czNmTUIwOEpxV1Y1eEVsQ3hvZUZBSlFDVjRTSnBGZVdnRTN6RUxpYlZJMlFpY0JZMDRNOXhZc3RtMVhJRnQyNjJ6azA2cGlobmxYTkxMNlY5cXZWMHpKOHdxcWpLWGlITGhzMkNIR2NfQWIySC1VQmNYSmxOMmFTcjhnXzNkYVVUMVUzMTVOTjgwbWhCd2VsUGlBQ2hyWkd6MEoxT3ROcQ?oc=5)
-
-2026-11-10 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
-
-Fonte: [Portal 6](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZWJxMTMwaDhnOHJTeHd3eE5Tc0VrdExYZDNBUmQtVWdJZTZrOHRfLVBpbjVvOFFKOWs0b09Kd0txdEpCX01xMVhPa3hqUlQtaGV6RWM4aHBFOXJ4NmtIRVNobVlZWWdDaTd1U241dkF6czNmTUIwOEpxV1Y1eEVsQ3hvZUZBSlFDVjRTSnBGZVdnRTN6RUxpYlZJMlFpY0JZMDRNOXhZc3RtMVhJRnQyNjJ6azA2cGlobmxYTkxMNlY5cXZWMHpKOHdxcWpLWGlITGhzMkNIR2NfQWIySC1VQmNYSmxOMmFTcjhnXzNkYVVUMVUzMTVOTjgwbWhCd2VsUGlBQ2hyWkd6MEoxT3ROcQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Cysteine. 7 indicações previstas."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Cysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cysteine?">
-<strong>Cysteine</strong> tem atualmente <strong>6 notícias</strong> e 7 indicações previstas.
+<strong>Cysteine</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Cysteine com as notí
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+---
 
 ### [Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sancionada - Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
 

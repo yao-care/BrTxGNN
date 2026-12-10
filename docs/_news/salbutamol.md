@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salbutamol. 8 indicações previstas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salbutamol?">
-<strong>Salbutamol</strong> tem atualmente <strong>1 notícias</strong> e 8 indicações previstas.
+<strong>Salbutamol</strong> tem atualmente <strong>3 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (3)
+
+### [Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «Faringite (pharyngitis)» (L5)</span>
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+---
+
+### [Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Gazeta da Semana](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5)
+
+---
 
 ### [Pneumonia: começa como uma gripe comum, mas ainda é a doença que mais mata crianças no mundo - Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
 

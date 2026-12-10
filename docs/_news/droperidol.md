@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (9)
+
+### [Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [CBN Curitiba](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5)
+
+---
+
+### [Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Gazeta da Semana](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5)
+
+---
 
 ### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
 

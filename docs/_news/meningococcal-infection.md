@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre meningite meningocócica (meningococcal infection)"
+title: "Notícias sobre doença meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 14 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 15 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
-# Notícias sobre meningite meningocócica (meningococcal infection)
+# Notícias sobre doença meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
-<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
+<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>15 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «meningite meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «meningite menin
 </ul>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [SC tem alta de casos de meningite e predomínio de bactéria cuja vacina não é oferecida pelo SUS](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFN6UWhTUElDZ2tYaDlHTENqUFJINXBCZnpNc2g0cDZMeHM0NXBqaFZjdHAxTEVnQlFGMDljVjRQTGJFNEZTdXlRLXRaR0tfQVB3VjYwSkF0d09zS1RiUmtrblluMk5XbzIzNVdxd1dZamdQcURaSm9kR0pOa2tDOTMtR1loV2ctZFRSbE42TTNQSmx0cVFiNWtRMTBvZzZDaldvRzhFdER3WlBMU3dOdE8tNFRhZEN2ZDFtUFBxMzJIUzBpcUItODQxYnFFMWVDVlHSAeABQVVfeXFMT2VERndkbWtzekp5dDVQVWxkOUlDdlFMb2Ixc1k0SDNESzhKdlNXRFMzMm1FTlRnVXloT2ZaeFJWUVpVMS1TdGZrV0pzRUViZUFXRkhqVkxCR1EwZkhwOFBXcEV6TUgtYWlIQU5XdU5IY3pyZ1RBcjRpU0RpbUhCMng2Uk1EWHZFMndma0F0Ykg0SjZnblJtUDFuR0JVUUxjSkdTeVp6SVcwQVdEbkVldGVER09kYnNmc2FNMzFsLW5JX25reE1kQTdDY1p1MGRINzk1WThYLVNsTGNFVUVCZ0s?oc=5)
+
+2026-12-09
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFN6UWhTUElDZ2tYaDlHTENqUFJINXBCZnpNc2g0cDZMeHM0NXBqaFZjdHAxTEVnQlFGMDljVjRQTGJFNEZTdXlRLXRaR0tfQVB3VjYwSkF0d09zS1RiUmtrblluMk5XbzIzNVdxd1dZamdQcURaSm9kR0pOa2tDOTMtR1loV2ctZFRSbE42TTNQSmx0cVFiNWtRMTBvZzZDaldvRzhFdER3WlBMU3dOdE8tNFRhZEN2ZDFtUFBxMzJIUzBpcUItODQxYnFFMWVDVlHSAeABQVVfeXFMT2VERndkbWtzekp5dDVQVWxkOUlDdlFMb2Ixc1k0SDNESzhKdlNXRFMzMm1FTlRnVXloT2ZaeFJWUVpVMS1TdGZrV0pzRUViZUFXRkhqVkxCR1EwZkhwOFBXcEV6TUgtYWlIQU5XdU5IY3pyZ1RBcjRpU0RpbUhCMng2Uk1EWHZFMndma0F0Ykg0SjZnblJtUDFuR0JVUUxjSkdTeVp6SVcwQVdEbkVldGVER09kYnNmc2FNMzFsLW5JX25reE1kQTdDY1p1MGRINzk1WThYLVNsTGNFVUVCZ0s?oc=5)
+
+---
 
 ### [Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
 

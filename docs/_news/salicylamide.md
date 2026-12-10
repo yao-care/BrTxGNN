@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>12 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (18)
+
+### [Calor, chuva e ar-condicionado não causam gripe, mas mudam os hábitos que facilitam a transmissão de vírus respiratórios - Grupo Sul News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaE1GLV9ydmF1a21qa3RFTnlnQTN4MEJreXBRTTVQakowcDFNbi1PUFFxOFlad2FaNl9idUpPbVBMZFd6Z0czOC1faWZETHdCVzZucjNXY3RYYl9JV0RyWUxSRjk5aVhiMzhYYXFXOTBxbU9FOUFaMkdCWm1wZWdxZFozcnd1eTBReXFfU1BTZjZsZ0VkSUNJMzM4RF9Ickh5MWtUTlBuTFdnaU1uUWxkYTI5b0VhNC10WmNGNWFkLWFxU1pYTGltOHI1NGpmTXVJYU4xNEhnaUlNTXRoajU3WA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Grupo Sul News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaE1GLV9ydmF1a21qa3RFTnlnQTN4MEJreXBRTTVQakowcDFNbi1PUFFxOFlad2FaNl9idUpPbVBMZFd6Z0czOC1faWZETHdCVzZucjNXY3RYYl9JV0RyWUxSRjk5aVhiMzhYYXFXOTBxbU9FOUFaMkdCWm1wZWdxZFozcnd1eTBReXFfU1BTZjZsZ0VkSUNJMzM4RF9Ickh5MWtUTlBuTFdnaU1uUWxkYTI5b0VhNC10WmNGNWFkLWFxU1pYTGltOHI1NGpmTXVJYU4xNEhnaUlNTXRoajU3WA?oc=5)
+
+---
+
+### [Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
+
+---
 
 ### [Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações - O GLOBO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5)
 
@@ -63,6 +83,26 @@ Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBk
 
 ---
 
+### [Gripe no verão? Por que o vírus continua circulando no calor e os sintomas que diferenciam de um resfriado - Tua Saúde](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnBMOWkxMElvRzBqNmxMM1JIMjRieDdnRndvWTU1NlpfV2lMMW5KT2RVajFmQUpRT1lRWDE1TmxRbkJzajF3cndienh5STZYYWJ6M3N6X3FybHVTei1CUXZQbm0yY1NNOHlOWURUU1ZRUzVYcWhTOEZMR3UxenB0X1dMdHQ3dHBlV1NmUzZWeGpWNjI2bXEtcFltNnJkMU9PRGJyeWxCTDZOdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnBMOWkxMElvRzBqNmxMM1JIMjRieDdnRndvWTU1NlpfV2lMMW5KT2RVajFmQUpRT1lRWDE1TmxRbkJzajF3cndienh5STZYYWJ6M3N6X3FybHVTei1CUXZQbm0yY1NNOHlOWURUU1ZRUzVYcWhTOEZMR3UxenB0X1dMdHQ3dHBlV1NmUzZWeGpWNjI2bXEtcFltNnJkMU9PRGJyeWxCTDZOdw?oc=5)
+
+---
+
+### [Casos de Covid-19 aumentam 265% em uma semana em cidade na Bahia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDZOd2NQbTVwWUtZN21mTlFNSGNIMDF4MEpMeUZuTnludFBzX0JETnFjc0NrbzNmV2dKQ3M5cVAtenY3T3lOWnJQakhySDZBclMxRzdlZURFUV8xaExnM3BLOU1tdmtIWEtNZlQzQUdpc2U2UTlGZ3VwVVB3SzFlcUYyWUM4dnpvRHBmZE1XRnB6R2NqZmljT29rZ0dwazA5ZXd3aXFxTmlyNXBIN0ZXbTJyYlJNekFPMVHSAcgBQVVfeXFMTjA3dW1ONnQxSVc1U1MzcXBPa0dSYWpfcVAzcnNGRzk1bVNVN3ZsVlRnRFlnbmUtODliTTNLTXFqeGxsVmpOUU1SMU44bS1SRzRBcWx0amdMX0VLa0s1aVNIWkhjcHB3UG5xOVNXbExOalZrY28xV3huUGhQcTBqYl9uZHdKWlo4dTVsbExQM1ZRTnNiMHJfVldnNDkzTUNxeUdaS1VmeC1JUkpZSmNORzdNTW1oaWtQd3cxUUFsUFFacDNtMW9wS0Y?oc=5)
+
+2026-12-09 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDZOd2NQbTVwWUtZN21mTlFNSGNIMDF4MEpMeUZuTnludFBzX0JETnFjc0NrbzNmV2dKQ3M5cVAtenY3T3lOWnJQakhySDZBclMxRzdlZURFUV8xaExnM3BLOU1tdmtIWEtNZlQzQUdpc2U2UTlGZ3VwVVB3SzFlcUYyWUM4dnpvRHBmZE1XRnB6R2NqZmljT29rZ0dwazA5ZXd3aXFxTmlyNXBIN0ZXbTJyYlJNekFPMVHSAcgBQVVfeXFMTjA3dW1ONnQxSVc1U1MzcXBPa0dSYWpfcVAzcnNGRzk1bVNVN3ZsVlRnRFlnbmUtODliTTNLTXFqeGxsVmpOUU1SMU44bS1SRzRBcWx0amdMX0VLa0s1aVNIWkhjcHB3UG5xOVNXbExOalZrY28xV3huUGhQcTBqYl9uZHdKWlo4dTVsbExQM1ZRTnNiMHJfVldnNDkzTUNxeUdaS1VmeC1JUkpZSmNORzdNTW1oaWtQd3cxUUFsUFFacDNtMW9wS0Y?oc=5)
+
+---
+
 ### [Quer uma imunidade mais forte? Aposte nesses 13 alimentos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
 
 2026-12-08 <span class="news-indication-tag">gripe</span>
@@ -70,6 +110,26 @@ Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBk
 <span class="news-basis">Relação: “gripe” → indicação original</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
+
+---
+
+### [Gripe, covid-19, sinusite ou alergia? Saiba diferenciar os sintomas - Portal da Cidade - Rio das Pedras / SP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTkwcXRfYnRLcGRFTFFRc0g0NHp6Z0pOYXg4d0thM1VDcG5uM09KNVFodUhSNEp6aC1feVNNaWtDUWt6NFNybjI3R0Nld1VsVWxZeE9jalh1UEdlM0NPcW02S0Y3Ry1KUDZxWENBSFh6bW1SWW1Lc0VRTGo0Y2RrOWtYQWhsa3huWFZFZlVNbm1RU2xoUW80T0p6WlUwMmgzQi05NVNYWVVYandtMU5KSloxSGxNVVR3bU50N2o0UzR6Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Portal da Cidade - Rio das Pedras / SP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTkwcXRfYnRLcGRFTFFRc0g0NHp6Z0pOYXg4d0thM1VDcG5uM09KNVFodUhSNEp6aC1feVNNaWtDUWt6NFNybjI3R0Nld1VsVWxZeE9jalh1UEdlM0NPcW02S0Y3Ry1KUDZxWENBSFh6bW1SWW1Lc0VRTGo0Y2RrOWtYQWhsa3huWFZFZlVNbm1RU2xoUW80T0p6WlUwMmgzQi05NVNYWVVYandtMU5KSloxSGxNVVR3bU50N2o0UzR6Zw?oc=5)
+
+---
+
+### [Covid volta a crescer: como identificar os sintomas que podem ser confundidos com rinite, gripe ou resfriado? - Revista Ana Maria](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzB1akxaY2FuS0dzRWxFSFhLaGJYZGhHUEc3QUpzM0FjU0NmazVaQUpUOUFqa0VaN25RU0IzSUhSYXRfRDJJY3VkSlh2OGhYT2ZsbE5ZV0Z6WXR1T0p3OHVnbS03a2N5cnZoXzc2ZzA1T2MxT3JPLXhZcVA3X25GeHRjbDRpMWs2bXlVY1BxSldpaTNfX0pDTlU2Wm1YeFBBemVKLUdSYWxkNGZDZlVYOURlMk9qVWVvbFFjMmhONWQ1SVJnd0tuZDZtaTRYTnpnUlVzNEZoWjJTV3pwZWdjYV96ZFJvWFJKZVFGbw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">rinite</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzB1akxaY2FuS0dzRWxFSFhLaGJYZGhHUEc3QUpzM0FjU0NmazVaQUpUOUFqa0VaN25RU0IzSUhSYXRfRDJJY3VkSlh2OGhYT2ZsbE5ZV0Z6WXR1T0p3OHVnbS03a2N5cnZoXzc2ZzA1T2MxT3JPLXhZcVA3X25GeHRjbDRpMWs2bXlVY1BxSldpaTNfX0pDTlU2Wm1YeFBBemVKLUdSYWxkNGZDZlVYOURlMk9qVWVvbFFjMmhONWQ1SVJnd0tuZDZtaTRYTnpnUlVzNEZoWjJTV3pwZWdjYV96ZFJvWFJKZVFGbw?oc=5)
 
 ---
 

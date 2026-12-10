@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 12 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 13 notícias, 2 medicamentos relacionados."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>12 notícias</strong> e 2 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>13 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [Conselho Brasileiro de Oftalmologia estima mais de 1,7 milhão de brasileiros com glaucoma, principal causa de cegueira irreversível, e quase metade das pessoas com a doença nem sabe que a tem - Olhar Digital](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOXBiaXVxa3ZGY0poZGIzTUdsWEVZaU9IU2ZSM3o5Y05OSjJIOWdHSnI1YzR5bE5KbFU4blpRbE9zWnEwSnpmLWpJalJBaXk2STJhQjhmUjRxcFZoV19hZXFweTNDUks4V0R2UnJjbjBhVmp3ZVVSajNCd3FZVF9vcWZNbzF4ZURqUmszWHU0dy1NSjE3TTRBOTJrQ0dPd1A3ckp0RmRMY1VKbDJoUXktTzNJUnYzaXVFRGNhdF9lQ2MxQVBCd2twOHFVQ3VndXpXMVlKQ01XYVFCMnF3ZDdYVU9EVHphZjk2akZ3ZWRFT3gwbWJ1eWxnRFNmSE1ITDJWaG9UVXplQ1NzOGd2M25aZ213ZUxqN2NDNW43SkVmTS0zUzBiQWsycGpRbEhKR3JwMVhkSHEtTHpfc3VBenVjZkw2WEd6OG9lUUgtQVlEaUpuajdRaFVYRkxvblN1cVE?oc=5)
+
+2026-12-10
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOXBiaXVxa3ZGY0poZGIzTUdsWEVZaU9IU2ZSM3o5Y05OSjJIOWdHSnI1YzR5bE5KbFU4blpRbE9zWnEwSnpmLWpJalJBaXk2STJhQjhmUjRxcFZoV19hZXFweTNDUks4V0R2UnJjbjBhVmp3ZVVSajNCd3FZVF9vcWZNbzF4ZURqUmszWHU0dy1NSjE3TTRBOTJrQ0dPd1A3ckp0RmRMY1VKbDJoUXktTzNJUnYzaXVFRGNhdF9lQ2MxQVBCd2twOHFVQ3VndXpXMVlKQ01XYVFCMnF3ZDdYVU9EVHphZjk2akZ3ZWRFT3gwbWJ1eWxnRFNmSE1ITDJWaG9UVXplQ1NzOGd2M25aZ213ZUxqN2NDNW43SkVmTS0zUzBiQWsycGpRbEhKR3JwMVhkSHEtTHpfc3VBenVjZkw2WEd6OG9lUUgtQVlEaUpuajdRaFVYRkxvblN1cVE?oc=5)
+
+---
 
 ### [#Chapada: Ação de rastreamento do glaucoma atende moradores e reforça cuidados com saúde dos olhos em Marcionílio Souza - Jornal da Chapada](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeHg1M2tBRlYwSUFnYi1jZUJLSVJjcHRyLXlZekphcXJkWVBpcHExSGN2M1dxU1I5dVVvTzVrbXFkYWRiME1aWUc2Qkh1NGpYeHhDSm9wSEl5NVZ1RVdXTG5INm1XdGkwbk41SnJRZ0VaWlpQZlpiQ2Y3TFRXRGl1TUthYnJGbEthd0ExdWxFd0JPNUVwY0RFOW0wTDFMLWhzelg2dTkzN0JlZUFWUmh5aUVsc3d0NERxbVYzYXdSSVRGXzJIUjg2aGd5bTVZaWU0MmtBdHQ0NGpEVHlxZFJna0ttNGRSUzBFT19ndlAwcm82UdIB9wFBVV95cUxONktnVlBHekdIa09IUU1SMzhlSlBfZ2xTMXM4anBNQVUxUk1xVFVjNXltTmpkQm5vbTBUaHR4TzRjSG01c0w1RUhBMGxuRjE2OUdmeG1FNndkS3FmdGVCNmp2aHIyTGxfQXd4NTNSU29vMko5dEhmNTVRN2NsM0lZR1ZFcUVsODhkQm5Dc2Q0QVpwRkdnUlJ6YmtwR3dQTlVPMF9wQmVQUHBESktZWHI1WGFvREI1QjZhYWRFT0s2NHhqRzdBU2FnWkZfSlU2ZzlSZkt4dEFRdFVmNF9vd1JBakQ0cVFfTGFwejhqLVctTmFsTzMxNFpz?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Bimatoprost. 10 indicações previstas."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notícias sobre Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Bimatoprost?">
-<strong>Bimatoprost</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Bimatoprost</strong> tem atualmente <strong>13 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Bimatoprost com as no
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (13)
+
+### [Quebra ou queda de cabelo? Médica ensina a diferenciar os sinais após as férias - Estado de Minas](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHVkN3RJN3FQYVNlZFBDdVBWR3Y2UF9SaTB0NVBUc0JIX0pBeTFJY29lY3A2bTlNS1dQWnRNaUMzWkZETHFmMHAzNkQ1eG1HdkJsVWdHYVFkX3pWU0JvSUh4OFYxd1QxV1hHUlJRbzlnSmNoT0dxRlJjb0JjX0FjVmtrSFk2MlJRZnFOTE9tYld0R3h0WXp4dW1rRGdYbFprQUFXeDdlVkZMMk5Jem85d3U3ZkpMb0h1c3dyelcwSmpxeDFmZU9RX09jU0RoZmJpRDE2dV80SURYTkXSAeABQVVfeXFMTVA3U2JzUG1ZOFg1akpaX0g1ZlBXV2wzS3hJZjFITE9hNVJXX1NtbEN4LTlQOXcybk5KdmtIdE5ZaFdRZk1lU0JIbF93NDEyX05DVno0TEVldGVIVVFwVTZ1VzJHaUl0bmY2SGpmV3ctM0RqdHI4X25CMDhYTGhEOU1sUWw4Z0dDXzBFT25kLXlYUmxuNjloUnEybzhxYWFha19QdnBmZlZDY1BQTkdkUUs2cm84cDN1UThXUFp1dHY4ZlVtRDYxVnNfamc5QTB4STE3eFJ3TDBTSVFaZ3NSbms?oc=5)
+
+2026-12-09 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHVkN3RJN3FQYVNlZFBDdVBWR3Y2UF9SaTB0NVBUc0JIX0pBeTFJY29lY3A2bTlNS1dQWnRNaUMzWkZETHFmMHAzNkQ1eG1HdkJsVWdHYVFkX3pWU0JvSUh4OFYxd1QxV1hHUlJRbzlnSmNoT0dxRlJjb0JjX0FjVmtrSFk2MlJRZnFOTE9tYld0R3h0WXp4dW1rRGdYbFprQUFXeDdlVkZMMk5Jem85d3U3ZkpMb0h1c3dyelcwSmpxeDFmZU9RX09jU0RoZmJpRDE2dV80SURYTkXSAeABQVVfeXFMTVA3U2JzUG1ZOFg1akpaX0g1ZlBXV2wzS3hJZjFITE9hNVJXX1NtbEN4LTlQOXcybk5KdmtIdE5ZaFdRZk1lU0JIbF93NDEyX05DVno0TEVldGVIVVFwVTZ1VzJHaUl0bmY2SGpmV3ctM0RqdHI4X25CMDhYTGhEOU1sUWw4Z0dDXzBFT25kLXlYUmxuNjloUnEybzhxYWFha19QdnBmZlZDY1BQTkdkUUs2cm84cDN1UThXUFp1dHY4ZlVtRDYxVnNfamc5QTB4STE3eFJ3TDBTSVFaZ3NSbms?oc=5)
+
+---
+
+### [Canetas emagrecedoras: 1 em cada 12 mulheres relata queda de cabelo; entenda](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVkYjJBYzZXQUh4LWN2dlA4Z04wcjRqcUFBTlpnekhnWm92aEwtWnVSX0dKTHp0YjdFUlV2ZXdULUs5WGZvNGs4Um9TWWpZdU43eklYLWtQUHRORFktU3E4SlQtcUpuTHdwQW51WDV3YU9LYnh4ZDNRTEVFd3lTa09xbENkQjgwdkFNcG5kbUtBTFZjZmtudHE3TFF2eldlOWZlT2RIcXZHbkx3V2RYMnBIbkZJVzNxT3U4VWJzQkJwZFZTYlp6dDlNektVWDhHV01uX0w2X0lBUkFGNThfb3NWRllFMk54dDExNGhoNDBQN0FVRzJaeA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVkYjJBYzZXQUh4LWN2dlA4Z04wcjRqcUFBTlpnekhnWm92aEwtWnVSX0dKTHp0YjdFUlV2ZXdULUs5WGZvNGs4Um9TWWpZdU43eklYLWtQUHRORFktU3E4SlQtcUpuTHdwQW51WDV3YU9LYnh4ZDNRTEVFd3lTa09xbENkQjgwdkFNcG5kbUtBTFZjZmtudHE3TFF2eldlOWZlT2RIcXZHbkx3V2RYMnBIbkZJVzNxT3U4VWJzQkJwZFZTYlp6dDlNektVWDhHV01uX0w2X0lBUkFGNThfb3NWRllFMk54dDExNGhoNDBQN0FVRzJaeA?oc=5)
+
+---
+
+### [Queda de cabelo: o erro na alimentação que não deve cometer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdmJlbmVxbWtHU0psenNWYzNYQmQ0SXg5VkF4aDFVYXVtM01EY3BnbGhtWmR5OU1xZ0VNRmZKZ2dMMXh1QVJNRFFnSkJLcElxanFpWl9udXJBakxrZW5ITFo0elNoUklQeW5pbDZFUzJveXhKaUh0ZkZWU3g2VG44WEI0aHZNbnJvd1ZCMjJ6TVVJdEZsT0lZaTg2WTg0ZFRIdXRhSjJ2SC1Mdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [SIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdmJlbmVxbWtHU0psenNWYzNYQmQ0SXg5VkF4aDFVYXVtM01EY3BnbGhtWmR5OU1xZ0VNRmZKZ2dMMXh1QVJNRFFnSkJLcElxanFpWl9udXJBakxrZW5ITFo0elNoUklQeW5pbDZFUzJveXhKaUh0ZkZWU3g2VG44WEI0aHZNbnJvd1ZCMjJ6TVVJdEZsT0lZaTg2WTg0ZFRIdXRhSjJ2SC1Mdw?oc=5)
+
+---
+
+### [ELA testa: Novos aparelhos prometem combater flacidez, dar um glow na pele e impedir queda de cabelo - O GLOBO](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdnN6N1BlTjNyTjhGLVFwa2F6bDIwaU5Yd0hwX25iWFJrekM3UElEWHgxVW5xNkt5OGFUZ2J1SkVaX0Q2VTZLNFVJN3g1QlFzUkdxUkcwb2VUMkpLNnE1ODJlMXp6SGlXRjJVY0NLdW1FdjM1bktTc3ZGTFVCX2ZLSWhpQVhfYnY2aVZxR01yUU44QmZWMVAwcmM2aUwtRDFIMVE2aVhBOXdFRlFyTGdLb3RtT3UxU09BLVMyVzdDU2djanM2RlZqZHNOWUczWTBHZlp4S2FVazhJeVZ4RkRtbzY5RXZBZDMyU0dvSmJmOEXSAf8BQVVfeXFMTTEyN2NVUUs3NkRCdUhuTWZmU09FbURmMmo3V1RtUDNNVGFuQXhXaGdXSE9STWNKbVYtaTB4Y1pBMDhJVXdPWGtaWVkxaFNVc0duOFVzcTJ2MkZCWUthWE5Nd25fYlhQOG5TZHZzMWZFVFZscW5NYTZFMGRBVFkycWt4TFktcGY4QTZNUzlweFROam1kSFY2cHRFeGVCdkpWRzh2dGtvNlNXaW4ybG85bnJIcWFXazAwc1BCMm9FSFdWbk9QT084Njhoby15NjhwazBWMV9hVVJCUEFiXzFSVjZQdzFXZk5yZGhxN2pxeFFHMlNDbm1sSW04eHFiNnNF?oc=5)
+
+2026-12-07 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdnN6N1BlTjNyTjhGLVFwa2F6bDIwaU5Yd0hwX25iWFJrekM3UElEWHgxVW5xNkt5OGFUZ2J1SkVaX0Q2VTZLNFVJN3g1QlFzUkdxUkcwb2VUMkpLNnE1ODJlMXp6SGlXRjJVY0NLdW1FdjM1bktTc3ZGTFVCX2ZLSWhpQVhfYnY2aVZxR01yUU44QmZWMVAwcmM2aUwtRDFIMVE2aVhBOXdFRlFyTGdLb3RtT3UxU09BLVMyVzdDU2djanM2RlZqZHNOWUczWTBHZlp4S2FVazhJeVZ4RkRtbzY5RXZBZDMyU0dvSmJmOEXSAf8BQVVfeXFMTTEyN2NVUUs3NkRCdUhuTWZmU09FbURmMmo3V1RtUDNNVGFuQXhXaGdXSE9STWNKbVYtaTB4Y1pBMDhJVXdPWGtaWVkxaFNVc0duOFVzcTJ2MkZCWUthWE5Nd25fYlhQOG5TZHZzMWZFVFZscW5NYTZFMGRBVFkycWt4TFktcGY4QTZNUzlweFROam1kSFY2cHRFeGVCdkpWRzh2dGtvNlNXaW4ybG85bnJIcWFXazAwc1BCMm9FSFdWbk9QT084Njhoby15NjhwazBWMV9hVVJCUEFiXzFSVjZQdzFXZk5yZGhxN2pxeFFHMlNDbm1sSW04eHFiNnNF?oc=5)
+
+---
+
+### [Pulso com Raquel Rolim traz vídeo viral, orientações sobre queda de cabelo e nova fase musical de Victor Hugo - 83 Agora](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmIzMFJHaVRJSDFVZnpMZWVXODBOdFpJTXFKU0xXNFZiNmRmU2RJNzFiNVRFZ3lBQXJ1elRYRkRQOEdqNTlhVk90Y3ByaGJiVU15ckl1UUFjVEFqcWtMd3U0dEFmTG9sWUJiazZWaGFkMXFqZnhGVFpWVUhhNDViTTk3dS0zZE5PbUotbnpTREZMV1VtbXdxTU5odWZtd0VvQ1A5bWVaT3BuMllRVnlobjV4NFZOLXhXMjlEQTZlQXZ4Rl9haXJmd0ZUbzI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [83 Agora](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmIzMFJHaVRJSDFVZnpMZWVXODBOdFpJTXFKU0xXNFZiNmRmU2RJNzFiNVRFZ3lBQXJ1elRYRkRQOEdqNTlhVk90Y3ByaGJiVU15ckl1UUFjVEFqcWtMd3U0dEFmTG9sWUJiazZWaGFkMXFqZnhGVFpWVUhhNDViTTk3dS0zZE5PbUotbnpTREZMV1VtbXdxTU5odWZtd0VvQ1A5bWVaT3BuMllRVnlobjV4NFZOLXhXMjlEQTZlQXZ4Rl9haXJmd0ZUbzI?oc=5)
+
+---
 
 ### [Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5)
 

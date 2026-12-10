@@ -1,16 +1,140 @@
 ---
-layout: id_redirect
-permalink: /news/cilastatin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Cilastatin"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Cilastatin. 9 indicações previstas."
+permalink: /news/cilastatin/
+last_modified_at: 2026-12-10
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cilastatin/">
-<meta http-equiv="refresh" content="0; url=/drugs/cilastatin/">
-<script>location="/drugs/cilastatin/"</script>
-<a href="/drugs/cilastatin/">/drugs/cilastatin/</a>
-</html>
+
+# Notícias sobre Cilastatin
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Cilastatin?">
+<strong>Cilastatin</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Cilastatin com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L3</li>
+<li><strong>Indicações previstas (9)</strong>:<ul>
+<li>infecção por Staphylococcus aureus (staphylococcus aureus infection)</li>
+<li>chronic rhinosinusitis</li>
+<li>chronic ethmoidal sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusite</span></li>
+<li>paranasal sinus neoplasm (disease)</li>
+<li>febre paratifoide (paratyphoid fever)</li>
+<li>bronquite (bronchitis)</li>
+<li>Esclerodermia difusa (diffuse scleroderma)</li>
+<li>salmonellosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (5)
+
+### [Sinusite - Correio da Manhã](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5)
+
+---
+
+### [Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado? - Paranaíba Mais](https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">sinusite</span> <span class="news-indication-tag">rinite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Paranaíba Mais](https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5)
+
+---
+
+### [Gripe, covid-19, sinusite ou alergia? Saiba diferenciar os sintomas - Portal da Cidade - Rio das Pedras / SP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTkwcXRfYnRLcGRFTFFRc0g0NHp6Z0pOYXg4d0thM1VDcG5uM09KNVFodUhSNEp6aC1feVNNaWtDUWt6NFNybjI3R0Nld1VsVWxZeE9jalh1UEdlM0NPcW02S0Y3Ry1KUDZxWENBSFh6bW1SWW1Lc0VRTGo0Y2RrOWtYQWhsa3huWFZFZlVNbm1RU2xoUW80T0p6WlUwMmgzQi05NVNYWVVYandtMU5KSloxSGxNVVR3bU50N2o0UzR6Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Portal da Cidade - Rio das Pedras / SP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTkwcXRfYnRLcGRFTFFRc0g0NHp6Z0pOYXg4d0thM1VDcG5uM09KNVFodUhSNEp6aC1feVNNaWtDUWt6NFNybjI3R0Nld1VsVWxZeE9jalh1UEdlM0NPcW02S0Y3Ry1KUDZxWENBSFh6bW1SWW1Lc0VRTGo0Y2RrOWtYQWhsa3huWFZFZlVNbm1RU2xoUW80T0p6WlUwMmgzQi05NVNYWVVYandtMU5KSloxSGxNVVR3bU50N2o0UzR6Zw?oc=5)
+
+---
+
+### [Tratamento da rinofaringite e sinusite é discutido em nova live - Sociedade Brasileira de Pediatria](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1BsQ0Itb0IxREU3RWpOUWJkZDhzSHFBdEVFa2tLazBBcGN1aDhUR3pBY1ZReWZHeXpDNnlMWTBZRjJfVEJURDhvOTAwV1RvY3pYamFJa0NGZmxMLWVuT0Y3ZGdQZi1YMlh4b1FmSUttRnFPRzIzT3k5eHhVQUF1b1NvMm5VSkhMUFVNbzBLOVY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Sociedade Brasileira de Pediatria](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1BsQ0Itb0IxREU3RWpOUWJkZDhzSHFBdEVFa2tLazBBcGN1aDhUR3pBY1ZReWZHeXpDNnlMWTBZRjJfVEJURDhvOTAwV1RvY3pYamFJa0NGZmxMLWVuT0Y3ZGdQZi1YMlh4b1FmSUttRnFPRzIzT3k5eHhVQUF1b1NvMm5VSkhMUFVNbzBLOVY?oc=5)
+
+---
+
+### [Pansinusite é mais grave que sinusite? Entenda a diferença - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDVNZWxHOFAxVU1OV1BvY2RXNVBvTGIzVDFJMHEtN0R5cFZuc0VyajZzYlFwdFZncVdMUHpIOW5iYmFZeUxrNWZPcnhsRFBjTGlRbGVZelBLcWVRQlg2YWZzZjdJMzhXV2gyOUw3T2JhYWdZMVVUQTJlN1pDXzl1VjQ5VmNZa2RLWGJoNEVmSkxVMU9yOG5wMzRZVDlHenh1Uk0yZlV3d3g?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDVNZWxHOFAxVU1OV1BvY2RXNVBvTGIzVDFJMHEtN0R5cFZuc0VyajZzYlFwdFZncVdMUHpIOW5iYmFZeUxrNWZPcnhsRFBjTGlRbGVZelBLcWVRQlg2YWZzZjdJMzhXV2gyOUw3T2JhYWdZMVVUQTJlN1pDXzl1VjQ5VmNZa2RLWGJoNEVmSkxVMU9yOG5wMzRZVDlHenh1Uk0yZlV3d3g?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
