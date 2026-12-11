@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notícias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>23 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>25 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (25)
+
+### [Especialistas são categóricos: "Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética"](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
+
+2026-12-11 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
+
+---
 
 ### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
 
@@ -70,6 +80,16 @@ Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRH
 <span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVkYjJBYzZXQUh4LWN2dlA4Z04wcjRqcUFBTlpnekhnWm92aEwtWnVSX0dKTHp0YjdFUlV2ZXdULUs5WGZvNGs4Um9TWWpZdU43eklYLWtQUHRORFktU3E4SlQtcUpuTHdwQW51WDV3YU9LYnh4ZDNRTEVFd3lTa09xbENkQjgwdkFNcG5kbUtBTFZjZmtudHE3TFF2eldlOWZlT2RIcXZHbkx3V2RYMnBIbkZJVzNxT3U4VWJzQkJwZFZTYlp6dDlNektVWDhHV01uX0w2X0lBUkFGNThfb3NWRllFMk54dDExNGhoNDBQN0FVRzJaeA?oc=5)
+
+---
+
+### [O impacto do stress na saúde e na queda de cabelo – E243 (promo) - TV RECORD Europa](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTRoRW5iQWNZdndUM1ZVWUlxb3g3M3V3Y0lBSThqbFRYbURMdlNpYldSak1EYW12MEhIWlFUOEUyY1M0S3ZUSHktblY2SGxndlFrRlRhbzJuUF9JelZIdVVYc190WUFrNjMyMDRIVVRZZkVNZ1FaWTczOU16eC0tRnlQR0tVc0dMbTZ3cUY0aElBTXAyS2VFRlFQNml0MGR3a2UtV0NnYzVoRktaOXYyNHNtWEJoZXV5eWEtdV9jdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [TV RECORD Europa](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTRoRW5iQWNZdndUM1ZVWUlxb3g3M3V3Y0lBSThqbFRYbURMdlNpYldSak1EYW12MEhIWlFUOEUyY1M0S3ZUSHktblY2SGxndlFrRlRhbzJuUF9JelZIdVVYc190WUFrNjMyMDRIVVRZZkVNZ1FaWTczOU16eC0tRnlQR0tVc0dMbTZ3cUY0aElBTXAyS2VFRlFQNml0MGR3a2UtV0NnYzVoRktaOXYyNHNtWEJoZXV5eWEtdV9jdw?oc=5)
 
 ---
 

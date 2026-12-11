@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanamivir. 2 indicações previstas."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notícias sobre Zanamivir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanamivir?">
-<strong>Zanamivir</strong> tem atualmente <strong>15 notícias</strong> e 2 indicações previstas.
+<strong>Zanamivir</strong> tem atualmente <strong>16 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [agenciasp.sp.gov.br](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5)
+
+---
 
 ### [Calor, chuva e ar-condicionado não causam gripe, mas mudam os hábitos que facilitam a transmissão de vírus respiratórios - Grupo Sul News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaE1GLV9ydmF1a21qa3RFTnlnQTN4MEJreXBRTTVQakowcDFNbi1PUFFxOFlad2FaNl9idUpPbVBMZFd6Z0czOC1faWZETHdCVzZucjNXY3RYYl9JV0RyWUxSRjk5aVhiMzhYYXFXOTBxbU9FOUFaMkdCWm1wZWdxZFozcnd1eTBReXFfU1BTZjZsZ0VkSUNJMzM4RF9Ickh5MWtUTlBuTFdnaU1uUWxkYTI5b0VhNC10WmNGNWFkLWFxU1pYTGltOHI1NGpmTXVJYU4xNEhnaUlNTXRoajU3WA?oc=5)
 
@@ -43,6 +53,16 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <span class="news-basis">Relação: “gripe” → indicação original</span>
 
 Fonte: [Grupo Sul News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaE1GLV9ydmF1a21qa3RFTnlnQTN4MEJreXBRTTVQakowcDFNbi1PUFFxOFlad2FaNl9idUpPbVBMZFd6Z0czOC1faWZETHdCVzZucjNXY3RYYl9JV0RyWUxSRjk5aVhiMzhYYXFXOTBxbU9FOUFaMkdCWm1wZWdxZFozcnd1eTBReXFfU1BTZjZsZ0VkSUNJMzM4RF9Ickh5MWtUTlBuTFdnaU1uUWxkYTI5b0VhNC10WmNGNWFkLWFxU1pYTGltOHI1NGpmTXVJYU4xNEhnaUlNTXRoajU3WA?oc=5)
+
+---
+
+### [Vírus da influenza que circula no Japão pode provocar pneumonia até em jovens - Portal Mie](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGtqTFFVUFczV2N4T21OX0tmRFhIb1lERVFYbGFtNHNISEtIQTZfTEV1VEViS0pKd2IzQ0wxY3NFNk9WcEpsNGdtaFZ5MjZBNVhDX29OOV9VT3cyNHlMV0x3Y2JaRUVidElWUDFZekF6NW9QaVNWdW5jd3RpbENoUEJOc09UYmtaRFRYNmNVVTFyNjg2a1k1U2pCeWNzRGR2ekRselh6WEpKU0t6VWdUX05pMDloMzZjTFV3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [Portal Mie](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGtqTFFVUFczV2N4T21OX0tmRFhIb1lERVFYbGFtNHNISEtIQTZfTEV1VEViS0pKd2IzQ0wxY3NFNk9WcEpsNGdtaFZ5MjZBNVhDX29OOV9VT3cyNHlMV0x3Y2JaRUVidElWUDFZekF6NW9QaVNWdW5jd3RpbENoUEJOc09UYmtaRFRYNmNVVTFyNjg2a1k1U2pCeWNzRGR2ekRselh6WEpKU0t6VWdUX05pMDloMzZjTFV3?oc=5)
 
 ---
 
@@ -83,16 +103,6 @@ Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnBMOWk
 <span class="news-basis">Relação: “influenza” → indicação original</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDZOd2NQbTVwWUtZN21mTlFNSGNIMDF4MEpMeUZuTnludFBzX0JETnFjc0NrbzNmV2dKQ3M5cVAtenY3T3lOWnJQakhySDZBclMxRzdlZURFUV8xaExnM3BLOU1tdmtIWEtNZlQzQUdpc2U2UTlGZ3VwVVB3SzFlcUYyWUM4dnpvRHBmZE1XRnB6R2NqZmljT29rZ0dwazA5ZXd3aXFxTmlyNXBIN0ZXbTJyYlJNekFPMVHSAcgBQVVfeXFMTjA3dW1ONnQxSVc1U1MzcXBPa0dSYWpfcVAzcnNGRzk1bVNVN3ZsVlRnRFlnbmUtODliTTNLTXFqeGxsVmpOUU1SMU44bS1SRzRBcWx0amdMX0VLa0s1aVNIWkhjcHB3UG5xOVNXbExOalZrY28xV3huUGhQcTBqYl9uZHdKWlo4dTVsbExQM1ZRTnNiMHJfVldnNDkzTUNxeUdaS1VmeC1JUkpZSmNORzdNTW1oaWtQd3cxUUFsUFFacDNtMW9wS0Y?oc=5)
-
----
-
-### [Quer uma imunidade mais forte? Aposte nesses 13 alimentos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gripe</span>
-
-<span class="news-basis">Relação: “gripe” → indicação original</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5)
 
 ---
 

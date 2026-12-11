@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notícias sobre Tinidazole
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 </div>
 
 ## Notícias relacionadas (27)
+
+### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
+
+---
 
 ### [Montes Claros conquista certificação pela eliminação da transmissão vertical do HIV e selos ouro e bronze para hepatite e sífilis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
 
@@ -171,16 +181,6 @@ Fonte: [Correio da Cidade](https://news.google.com/rss/articles/CBMizAFBVV95cUxP
 <span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
 
 Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
-
----
-
-### [A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
-
-Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
 
 ---
 

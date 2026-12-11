@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
+
+### [Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus](https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Agite Manaus](https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5)
+
+---
 
 ### [Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5)
 

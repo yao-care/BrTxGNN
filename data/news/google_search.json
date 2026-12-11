@@ -1,8 +1,20 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:18:59.855647+00:00",
-  "count": 66,
+  "fetched_at": "2026-12-11T15:34:24.315140+00:00",
+  "count": 64,
   "queries": [
+    "peste septicêmica",
+    "pielonefrite xantogranulomatosa",
+    "piloroespasmo",
+    "piropoiquilocitose hereditária",
+    "pitiríase alba",
+    "pneumonia",
+    "pneumonia pneumocócica",
+    "pneumonia por Pneumocystis",
+    "polimicrogiria parieto-occipital parassagital bilateral",
+    "ponta-onda contínua durante o sono",
+    "porfiria aguda hepática",
+    "porfiria hepática",
     "pressão ocular alta",
     "priapismo",
     "proctite",
@@ -50,22 +62,179 @@
     "sangramento de varizes esofágicas",
     "sarcoma botrioide",
     "sarcoma de Kaposi",
-    "schwannoma do trigêmeo",
-    "schwannoma trigeminal",
-    "seminoma espermatocítico",
-    "septo vaginal longitudinal",
-    "septo vaginal transverso",
-    "sequelas da covid",
-    "sequência de Potter",
-    "serpinopatia com polimerização tóxica de serpina",
-    "sinusite",
-    "sinusite crônica",
-    "sinusite etmoidal crônica",
-    "subtipo normal-símile do carcinoma de mama",
-    "síndrome BPES"
+    "schwannoma do trigêmeo"
   ],
   "failed": 0,
   "news": [
+    {
+      "id": "6bf7c7956816",
+      "title": "Calor e verão: dermatologista dá 7 dicas para cuidar da pele e evitar manchas - Tribuna Online",
+      "published": "2026-12-06T13:01:01+00:00",
+      "summary": "Calor e verão: dermatologista dá 7 dicas para cuidar da pele e evitar manchas&nbsp;&nbsp;Tribuna Online",
+      "sources": [
+        {
+          "name": "Tribuna Online",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWjZLbkQ4TXNvNjFvTUdrWFpXY0NPZEE3ZXFHUUpfbXRwazV4cVFUVF9nTXhPeGVEaUUya2FtaWw1aU1QUEJvRDZJcWZjdkxhcEhlR1RaNTFDU2NCdDBLTzA1aDlVcXE4S0RLUnRBUHRSamhueWREOU9UZzRHeU9vcEdUSkhNRnBSWDlubk9ZSVhINTJsTWpYR2tvSF90VXowdU1TUDJkQ2t5NThXVHBMWl9QeDBiSVFwMWhJbnF6cW9XSVFNOGFvRGE2cEQzUQ?oc=5"
+        }
+      ],
+      "query": "pitiríase alba"
+    },
+    {
+      "id": "2c20b3b552c3",
+      "title": "Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir - agenciasp.sp.gov.br",
+      "published": "2026-12-11T13:53:54+00:00",
+      "summary": "Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir&nbsp;&nbsp;agenciasp.sp.gov.br",
+      "sources": [
+        {
+          "name": "agenciasp.sp.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "37889194cfd2",
+      "title": "O menino respirava com chiado e estava ficando azul devido a uma doença facilmente confundida com pneumonia. - Vietnam.vn",
+      "published": "2026-12-11T09:13:47+00:00",
+      "summary": "O menino respirava com chiado e estava ficando azul devido a uma doença facilmente confundida com pneumonia.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlRzaDVEV3pqUnJwV1hMc3N5YjNXbXpHUzVlOHdPeHVyMXh6U2xrZUdqM054ckI1SEl3cGlZN0pmOXJkSThCYWNhNGFMZl9pSmZsc3lOaUxUeWxMX2ZmTnhhQ2l6d0FaQnNVdGNhd3RZajBUdEFzUEZ2aXpwX2hwZVlUeDN6NVJCY01j?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "30ea64c36f39",
+      "title": "Atenção à bactéria pneumocócica: crianças menores de 2 anos correm alto risco de complicações graves. - Vietnam.vn",
+      "published": "2026-12-10T18:41:01+00:00",
+      "summary": "Atenção à bactéria pneumocócica: crianças menores de 2 anos correm alto risco de complicações graves.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEp4WTIwNk1yd2I5Q25GS093Q2xMR1JxU3NTS1pUV0VQX0dkcmJybmlWcGpsWW13c1k4dDlwemhNT05hdTRZN0FyQzVodUhLcUc1VFZEdnVjTVE2aFJJcHEzVDRPV1Z2OGNHUEFEcDhSdnQ2RGtTeF81dUtSdUx2eWw3NDc3OTBpYkFuR19fcGhpcHdoX3FPT0ZrOWlDUQ?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "25c226bbb39c",
+      "title": "Especialista alerta para sintomas e riscos da pneumonia - Uniube",
+      "published": "2026-12-10T18:14:37+00:00",
+      "summary": "Especialista alerta para sintomas e riscos da pneumonia&nbsp;&nbsp;Uniube",
+      "sources": [
+        {
+          "name": "Uniube",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1U0R3lqMlVjNV9sNkRPcjZjb2JJdXZiTzBKUnpaczBIdEpqWUJLU2xYODVxVG9tQ2c4S3Rfa0FxblJfaTlPRmNNZk9RNjhqNHZ5dXFpLURVRDhKY1JUaVo4ZmhIaFBfZmdxampETGVIRldoWUtXMXZ6VlE3dFVSR1g0dU1ES1Yz?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "fe4718fe3870",
+      "title": "Vacina Pneumo 20 já está disponível para idosos com 85 anos ou mais em Timon - Prefeitura de Timon",
+      "published": "2026-12-10T12:31:27+00:00",
+      "summary": "Vacina Pneumo 20 já está disponível para idosos com 85 anos ou mais em Timon&nbsp;&nbsp;Prefeitura de Timon",
+      "sources": [
+        {
+          "name": "Prefeitura de Timon",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWtSMzNKMDRaOTdTWWxiNjQzNnc1cnMtX25kOUNvYl93Z2tuWDBXNEFpb0N1MFBoSU1GVmFrWlY4WkNoc2RFLUJlQUpuYmI2NndFdzNPNGJKUEhYcjNwOG5jUkNXNUVqOHhmMmIxQ09Ob3VOak9Yc0Q1OHNvZThmTkF1WmdZY2REXzBXZzRIeENEUDN4aGdIcEw1VFNLUUJJRkJr?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "dcecfbc61f2f",
+      "title": "Vírus da influenza que circula no Japão pode provocar pneumonia até em jovens - Portal Mie",
+      "published": "2026-12-10T04:20:29+00:00",
+      "summary": "Vírus da influenza que circula no Japão pode provocar pneumonia até em jovens&nbsp;&nbsp;Portal Mie",
+      "sources": [
+        {
+          "name": "Portal Mie",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGtqTFFVUFczV2N4T21OX0tmRFhIb1lERVFYbGFtNHNISEtIQTZfTEV1VEViS0pKd2IzQ0wxY3NFNk9WcEpsNGdtaFZ5MjZBNVhDX29OOV9VT3cyNHlMV0x3Y2JaRUVidElWUDFZekF6NW9QaVNWdW5jd3RpbENoUEJOc09UYmtaRFRYNmNVVTFyNjg2a1k1U2pCeWNzRGR2ekRselh6WEpKU0t6VWdUX05pMDloMzZjTFV3?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "97115d2466c1",
+      "title": "Santarém confirma primeira morte associada à inalação de fumaça provocada por queimadas - Brasil Fora da Caverna",
+      "published": "2026-12-09T23:00:02+00:00",
+      "summary": "Santarém confirma primeira morte associada à inalação de fumaça provocada por queimadas&nbsp;&nbsp;Brasil Fora da Caverna",
+      "sources": [
+        {
+          "name": "Brasil Fora da Caverna",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkg2S0xsOXZiVUFiZU5DRXpsVjNwbEJCVXNpbG1QNGF0c1U2ZlFuSDFUWjBqWXVOUmYxSVdEanJrOS1SNjdtVEV6U3V1Qzh6N2dkYl84d1BXMTZrTEtoV0RXUVNmdEZyY25yVTZwY3h0WmRvdU9XLXo2M3V5TTUwOXpkVmJQczRaTTFDM2Z5OW94ejVSOEhSajdQbXh1V3AwZ1RxUmZDb0pGVFktb1BmRjFveTVZbEJwcmJEb19xVEI?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "0fa2d7a337f3",
+      "title": "Vacina Pneumo 20 chega ao SUS em Pernambuco para idosos a partir dos 85 anos - Pernambuco Urgente",
+      "published": "2026-12-09T20:28:00+00:00",
+      "summary": "Vacina Pneumo 20 chega ao SUS em Pernambuco para idosos a partir dos 85 anos&nbsp;&nbsp;Pernambuco Urgente",
+      "sources": [
+        {
+          "name": "Pernambuco Urgente",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1lsUFJwUTFXNlRVVFhNU19mR1M5RjlPUVVPdjk3Z3lkLTZRUFp2OGQ1b0VQaVNUaUlDZE54QmpxWVJiM1I3d0JMX1E1eE9SUndLcDF4R0NRa19BbmhlZmxRRW9Ma2pPeUQwNlA3Mlh0WUVFUkIwdko3YUxwa2g0TG1NVV9sWjhiQ0ppMHpVWU5GSENMZmlTbExVZjBHYlFBd01QUXl2YWNiRFBFX3hV?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "db8b9625ad08",
+      "title": "Vacina contra VSR em gestantes derruba em 53% internamentos de bebês no Paraná - Folha de Curitiba",
+      "published": "2026-12-09T18:16:53+00:00",
+      "summary": "Vacina contra VSR em gestantes derruba em 53% internamentos de bebês no Paraná&nbsp;&nbsp;Folha de Curitiba",
+      "sources": [
+        {
+          "name": "Folha de Curitiba",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95cWlKbU5RbVhCNzFDTnpjcy1OdTNkZVN3TUltRGhZNzRVLVRQcWgta2d3Wl9DRDdTX0kyU2RTdmVjZW9aUWJQMDFlVDJCYVdsV0dGVFVaaGUyR2hSY1d3eHo1MFRmVTI4c0dV?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "36274c2fe0f3",
+      "title": "Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre - G1",
+      "published": "2026-12-09T16:53:46+00:00",
+      "summary": "Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUlxU29JWHhpOXJCdkd2VzN2blZhV0FHM0JYVzVWMkJyQTNpVmRWNXpNcmNVcWJMcVQtaXJIUHVzTEt6a2lTMzZYV0FMOXFwSkU1ZnFWOGZRTThaa3M2UFkyQW1ZX2RmOGh2OUpDeG9yMkg5YVVHNEptbG9MOGtYT3llZ3JhZ3ZmWXRzY1hsT3NHYkVaRlhjTzZMOTFLYm15NTAxbVdjNktVNFpDcWlpd1hJbGkzZXFsVXpQTk5JakJKYXZMT0FXd2h6ZnY4ZEVsNjlIcWFIT0ZUalXSAeoBQVVfeXFMUDhoY244UEVUamYxYVJrWE9icW1WQlVSUVFPWjc2Uy1ZMS1oWEthX1piQV9CWVF3RGJUaFRFN09qYThQTTNXVDJBVmZyeTRlcTlCUmZ1UEo4eVlHMzhtaFZhc2V3ckE1Rk53b1RYTG50ZzFWN3lJbFZ1RGRZNnZ2ZGsweGtDd3hocFY1TVZxYU8yelFjSS1Gal9UNlowVDBncTVMS1hVMjE3Mk50Q3duVzlYV0VEVVdTcEdIWUMtZlJldEtSMzJtZlVmTV82bklMTDZzaFpXYUduT0VGRTFhUXVNLVZ0X0dkMG5B?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "290b6700eea2",
+      "title": "UNIMED PATROCÍNIO: Não durma no ponto, compre sua vacina contra a pneumonia - Patrocínio Online",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "UNIMED PATROCÍNIO: Não durma no ponto, compre sua vacina contra a pneumonia&nbsp;&nbsp;Patrocínio Online",
+      "sources": [
+        {
+          "name": "Patrocínio Online",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1BUd1cyT3dFeGtXQ1VUVTZWUnNwaWtOTktiRmx2MWtUWW11Unh3bnJlRXZqYkZLMzNqZ0hMN0xsNnBmOHprLWVmd2hqOThXVVJuNGVjQmw5RmZZYk40WkZHSzZHb1ZWWHR2WGkyWjZWd2locG9XSGZESVFiU2pJazNBUV82SEhqalI0TlBUenhnV2I4WEhsS09zSjN0Y0hNdTFJU2ZoRHZBS1VGOWtVZjROUzBQUGtfSGN2UndjMU9NQQ?oc=5"
+        }
+      ],
+      "query": "pneumonia pneumocócica"
+    },
+    {
+      "id": "a5f7d7992c7e",
+      "title": "Casados, com filhos e sem suspeita: o perfil invisível do HIV no Sul do Brasil - Portal Drauzio Varella",
+      "published": "2026-12-08T19:04:10+00:00",
+      "summary": "Casados, com filhos e sem suspeita: o perfil invisível do HIV no Sul do Brasil&nbsp;&nbsp;Portal Drauzio Varella",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUowaVF1bHdZQkNObGtFdkNEaTVxM3d1Qlp0VVZDSkJNU0t0TUxMM0V0eEllYTRQRHlybGtPdTVqMEJaQjREdkw5Nnd2aEVVMmlLTzJudmhLM0pKTGVySEF3X0FMZFZQWkhFZl9PTlkyZmUwdFFGeEZmaXlpUkU2elhmampVOW9ka0xrQkZRNllkR3E4YTE0QUlFM1k3S2ZuYnFMdHlDdHVsUVRkWWVma0hBdTdQd1ZLa0NlTi1malhjOUsxeGc?oc=5"
+        }
+      ],
+      "query": "pneumonia por Pneumocystis"
+    },
     {
       "id": "8b2032448b8a",
       "title": "Conselho Brasileiro de Oftalmologia estima mais de 1,7 milhão de brasileiros com glaucoma, principal causa de cegueira irreversível, e quase metade das pessoas com a doença nem sabe que a tem - Olhar Digital",
@@ -101,19 +270,6 @@
         {
           "name": "Terra",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZXNaektiVVRNN1lGaHd5ZVkwRVQ5bHFtWU1KVlJEWWlSR0x6UkotWkl0M0RSYnBYVFp3eDUtS3FraEV1dVlSTGZKRVNCaXJLT2h3NzY4dFg4ODljUWhaS0c1anQ0UGFweFdKQ2Y3cFAyOTVzTW5qX2E2d1ViU3JGVTA4WkNVOEdnUF82RW5KQVlLVHFyeXBQdHNXOGtQNzZzZmxaYXRnUHpVUVRaZER5aW5vNXc3ZkVkNjkzamNVTmR6MDFqUFhRQk0wN1gxOVFYckMyUk1YbElORXlldE5NMWdDU0tELTN6M2JGeXByVm9GZVhWNnU2R2tYM1Q?oc=5"
-        }
-      ],
-      "query": "psicose"
-    },
-    {
-      "id": "408f11ff5126",
-      "title": "Imposters - AdoroCinema",
-      "published": "2026-12-08T20:59:26+00:00",
-      "summary": "Imposters&nbsp;&nbsp;AdoroCinema",
-      "sources": [
-        {
-          "name": "AdoroCinema",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJdHZBanJ2Q2ZLdl8tMTFQSnJPeFVhdUtaU2t2XzYyS0JwRjFQRDVyaUhEcllXYTdidkFsY1lSeGdabFRMNW1RaUNsZ1U0bEtyT01Manl1NkdjQlN0dUNlNWdn?oc=5"
         }
       ],
       "query": "psicose"
@@ -197,6 +353,19 @@
       "query": "púrpura trombocitopênica imune"
     },
     {
+      "id": "3ac8bfebbc66",
+      "title": "Especialistas são categóricos: \"Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética\" - Terra",
+      "published": "2026-12-11T13:09:00+00:00",
+      "summary": "Especialistas são categóricos: \"Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética\"&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
       "id": "cfe15d405666",
       "title": "Nova caneta de semaglutida aproxima dermatologia do tratamento das alterações metabólicas - Acionista.com.br",
       "published": "2026-12-10T17:51:23+00:00",
@@ -205,19 +374,6 @@
         {
           "name": "Acionista.com.br",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUJpZkhNcFFPUkRUcEZ5Q2ZMZ2YzeHdaTV9Mb3c5VjZ2ckFVT0I3Z0w0XzVGSjg2MERLWTVjcXg5Ni11dW5tMnlDNHV1TmdoLVRMZHFjZ0pvQXVUSWwxQVhNdW1Ib0dzSzFCakNUZV9ldG50Y1lWZld5SlBXck1yc3VuZUUyNXE1UXgxcWV6ejlESWVheTFWTUVrTURRODdVdWZGY04tQXdrMFhraTVFVHdoVUNRQQ?oc=5"
-        }
-      ],
-      "query": "queda de cabelo"
-    },
-    {
-      "id": "6e1af3b60e2b",
-      "title": "Especialistas concordam: \"O azeite de oliva aplicado antes do xampu ajuda a melhorar o crescimento do cabelo e combate a queda\" - Terra",
-      "published": "2026-12-09T16:43:00+00:00",
-      "summary": "Especialistas concordam: \"O azeite de oliva aplicado antes do xampu ajuda a melhorar o crescimento do cabelo e combate a queda\"&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeFNIeTQwN3MxcFVfZ1RwMDJDVnRsbGhNdjJ6VlczbGY0d0cwRkJqUkcwWmlDX2dGZVFScWlKanJsVXpQbnJwSDBSZVZfNWUtNTBEY2lUWmZQa2l3RDdIZWZTdGRMVEFrM2ktNldTa3c0S1hSdFJmYzVhNlZmcjNIRUR1Smg5R2kwdUFvcHJiSHY5NWVETmlJLTRlajVOV1p2NDFIa2pzN1dUWVNxOVBtODdpblJFSlVqb0sxUV84R1NsZDd0VUtNYUZILU5aRFVSOXRCWjZSWDdNU2ZqRVFHTWN5TGJjSHJvUVB1bjNYb1dTQzVxSFNMSzBYMnp1Tk05VXNUaWtwMGR0SE5rblhBTWhjei1FVEhfekc5Rk9jQlg3SFd5ZVZJ?oc=5"
         }
       ],
       "query": "queda de cabelo"
@@ -236,19 +392,6 @@
       "query": "queda de cabelo"
     },
     {
-      "id": "b54cfb9c0f6c",
-      "title": "Anvisa aprova primeira caneta emagrecedora fabricada no Brasil: dermatologista alerta para impactos na pele e nos cabelos - Blog do Amarildo",
-      "published": "2026-12-09T02:38:36+00:00",
-      "summary": "Anvisa aprova primeira caneta emagrecedora fabricada no Brasil: dermatologista alerta para impactos na pele e nos cabelos&nbsp;&nbsp;Blog do Amarildo",
-      "sources": [
-        {
-          "name": "Blog do Amarildo",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2xqUE9ENWRVQXJHd0VQS2NBZHJsNlFYbmVCZFV3OTdHUkZpNWU3NWdqdW9jeUc5QTVqSFpFOXdSRXRRaFlCejBlZk1pRXM4dF9aRmF2RHFfbkRiVUR2WkVsb0pqeXh1S29SLVlmd0hWdkpvQ2pZUGtPY2dGc1lLdGZmQnlWbk5qN0ZvQmV4ankwV2ZyWGRRMTRuY1N4WHNnY3NkdHM2SUlJQ0NYUXpRUkRSdDQ3MnBrZmVsdGZFWWdGTmE5TXZMVElYR1lXclE3Q0JTS01QODZ2aHktc3M0NzJtSWxidw?oc=5"
-        }
-      ],
-      "query": "queda de cabelo"
-    },
-    {
       "id": "2b30148be507",
       "title": "Canetas emagrecedoras: 1 em cada 12 mulheres relata queda de cabelo; entenda - Terra",
       "published": "2026-12-08T23:48:00+00:00",
@@ -257,6 +400,32 @@
         {
           "name": "Terra",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVkYjJBYzZXQUh4LWN2dlA4Z04wcjRqcUFBTlpnekhnWm92aEwtWnVSX0dKTHp0YjdFUlV2ZXdULUs5WGZvNGs4Um9TWWpZdU43eklYLWtQUHRORFktU3E4SlQtcUpuTHdwQW51WDV3YU9LYnh4ZDNRTEVFd3lTa09xbENkQjgwdkFNcG5kbUtBTFZjZmtudHE3TFF2eldlOWZlT2RIcXZHbkx3V2RYMnBIbkZJVzNxT3U4VWJzQkJwZFZTYlp6dDlNektVWDhHV01uX0w2X0lBUkFGNThfb3NWRllFMk54dDExNGhoNDBQN0FVRzJaeA?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "6e1af3b60e2b",
+      "title": "Especialistas concordam: \"O azeite de oliva aplicado antes do xampu ajuda a melhorar o crescimento do cabelo e combate a queda\" - Terra",
+      "published": "2026-12-08T19:35:00+00:00",
+      "summary": "Especialistas concordam: \"O azeite de oliva aplicado antes do xampu ajuda a melhorar o crescimento do cabelo e combate a queda\"&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeFNIeTQwN3MxcFVfZ1RwMDJDVnRsbGhNdjJ6VlczbGY0d0cwRkJqUkcwWmlDX2dGZVFScWlKanJsVXpQbnJwSDBSZVZfNWUtNTBEY2lUWmZQa2l3RDdIZWZTdGRMVEFrM2ktNldTa3c0S1hSdFJmYzVhNlZmcjNIRUR1Smg5R2kwdUFvcHJiSHY5NWVETmlJLTRlajVOV1p2NDFIa2pzN1dUWVNxOVBtODdpblJFSlVqb0sxUV84R1NsZDd0VUtNYUZILU5aRFVSOXRCWjZSWDdNU2ZqRVFHTWN5TGJjSHJvUVB1bjNYb1dTQzVxSFNMSzBYMnp1Tk05VXNUaWtwMGR0SE5rblhBTWhjei1FVEhfekc5Rk9jQlg3SFd5ZVZJ?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "ed0afd018b2b",
+      "title": "O impacto do stress na saúde e na queda de cabelo – E243 (promo) - TV RECORD Europa",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "O impacto do stress na saúde e na queda de cabelo – E243 (promo)&nbsp;&nbsp;TV RECORD Europa",
+      "sources": [
+        {
+          "name": "TV RECORD Europa",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTRoRW5iQWNZdndUM1ZVWUlxb3g3M3V3Y0lBSThqbFRYbURMdlNpYldSak1EYW12MEhIWlFUOEUyY1M0S3ZUSHktblY2SGxndlFrRlRhbzJuUF9JelZIdVVYc190WUFrNjMyMDRIVVRZZkVNZ1FaWTczOU16eC0tRnlQR0tVc0dMbTZ3cUY0aElBTXAyS2VFRlFQNml0MGR3a2UtV0NnYzVoRktaOXYyNHNtWEJoZXV5eWEtdV9jdw?oc=5"
         }
       ],
       "query": "queda de cabelo"
@@ -314,19 +483,6 @@
       "query": "queda de cabelo"
     },
     {
-      "id": "1c901d9ebe06",
-      "title": "Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás - Tua Saúde",
-      "published": "2026-12-05T20:38:19+00:00",
-      "summary": "Queda de cabelo no verão e no fim do ano: quando é normal e o que pode estar por trás&nbsp;&nbsp;Tua Saúde",
-      "sources": [
-        {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hyaklqS3lfNkh1TWlpWUJyTW1jdU9wTEo4ZlNQUHlRWWl3aGJ6WndLcnJlLW04eGpPUi1PbDdmVjRycDZPa0MzU1RXSzBUanZCalkzdkxtX1l4N3FwWVdUT1NOTFE1Q0dPdnZXQnBqbkViSHphVXd2LVhjeFFCSjhfMVBCZzFGMDZhNlNFdmYxTzJwZmJ5RGpuVG0ybHhyT0l2cElkbkw0b1RldDc5RnpSNWJGTi1yQzFOZ21heE1WNmV1?oc=5"
-        }
-      ],
-      "query": "queda de cabelo"
-    },
-    {
       "id": "6c6a625bda7c",
       "title": "A história de Luísa: esperança e desafios no tratamento oncológico - Terra",
       "published": "2026-12-10T12:06:00+00:00",
@@ -366,6 +522,32 @@
       "query": "reação anafilática"
     },
     {
+      "id": "7c5385f84bf4",
+      "title": "Nova variante da Covid chamada de 'Canadian Covid' se espalha no Reino Unido e causa alerta - bra1.com.br",
+      "published": "2026-12-11T09:51:54+00:00",
+      "summary": "Nova variante da Covid chamada de 'Canadian Covid' se espalha no Reino Unido e causa alerta&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZUw5VTdUWExFeWljbGdpWVBWVmhwUGFDUHg1OEhJeUV1RjBWcm1yejJzdHpYUHVGVmg0RXhDWjBkMy1jVTF6aVNEWXRCYmdoVHBwM256TUVtcUFRX1g2TzBkWXp4aVJVRG9hNk13aWpIRFB3NXU5c3hzQjhsWmIzaTJCV3lNUW1mSlFIS1lGWG5PUzIxS2lYUjVQVmdnaGVTOE53dGRabTRob2dqdFZ0dTJ6Y29EejA5LVZ6ZGtsMkhXTEozU242TE9BQVJpWWczUTRJ?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "d0edfd3c7b74",
+      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus",
+      "published": "2026-12-11T01:28:02+00:00",
+      "summary": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum&nbsp;&nbsp;Agite Manaus",
+      "sources": [
+        {
+          "name": "Agite Manaus",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
       "id": "5a34fc346ce8",
       "title": "Patos de Minas - Saúde reforça etiqueta respiratória, fluxo de atendimento e escala de vacinação contra a Covid-19 - Tribuna Informa",
       "published": "2026-12-10T23:05:57+00:00",
@@ -379,13 +561,13 @@
       "query": "resfriado"
     },
     {
-      "id": "9bdb9e0d48d0",
-      "title": "Alimentos para imunidade: 13 que ajudam as defesas do corpo - osegredo.com.br",
+      "id": "76b6e190da6b",
+      "title": "Alimentos para imunidade: 13 que ajudam as defesas do corpo - O Segredo",
       "published": "2026-12-10T23:01:32+00:00",
-      "summary": "Alimentos para imunidade: 13 que ajudam as defesas do corpo&nbsp;&nbsp;osegredo.com.br",
+      "summary": "Alimentos para imunidade: 13 que ajudam as defesas do corpo&nbsp;&nbsp;O Segredo",
       "sources": [
         {
-          "name": "osegredo.com.br",
+          "name": "O Segredo",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYU1DN2Z3TUctMFMyaTE1ZkJmTGNJcG4tN1hjdkFaa0cxU2laUDNHa1RSbm9wV3dSazk0bFF2dzNQTmwwOVgzSDJqQ3lEWU1Qa0ZibV9sM0FjQ2JsUnF4QzVkNG1ndTZwT3hIOUt6elNOb0ZteU5sak1WbHV1ckJaS2R3Rk1tOVp3Q2h4R1doajFqRFU?oc=5"
         }
       ],
@@ -457,19 +639,6 @@
       "query": "resfriado"
     },
     {
-      "id": "70363f56ab8c",
-      "title": "Corujão da Saúde atende até meia-noite em Porto Velho - Tudo Rondônia",
-      "published": "2026-12-09T13:58:00+00:00",
-      "summary": "Corujão da Saúde atende até meia-noite em Porto Velho&nbsp;&nbsp;Tudo Rondônia",
-      "sources": [
-        {
-          "name": "Tudo Rondônia",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY3R0TFl2NlpQaFlxbEk4UTNueFlmT1FYRVhnNUdQSllELUR0UThFVmZCVzc3cjJhRUtBVGRvTUN6a2I2czN6d3dRUHpkYVFvY0NlOE5kWkdmeGl6ZHVzeUFKZHNTOUU5RnJfS2dGX09yNGZ1SzJRNFR3WWpsVWJWTFVSOUJlY3V6UWFhYjVyV2dkREZTRG9tNldsVEs3RGZMbGxHXzZnOA?oc=5"
-        }
-      ],
-      "query": "resfriado"
-    },
-    {
       "id": "d98411bcb739",
       "title": "Gripe no verão? Por que o vírus continua circulando no calor e os sintomas que diferenciam de um resfriado - Tua Saúde",
       "published": "2026-12-09T05:35:33+00:00",
@@ -483,66 +652,14 @@
       "query": "resfriado"
     },
     {
-      "id": "511763e88964",
-      "title": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado? - Paranaíba Mais",
-      "published": "2026-12-08T22:19:47+00:00",
-      "summary": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado?&nbsp;&nbsp;Paranaíba Mais",
-      "sources": [
-        {
-          "name": "Paranaíba Mais",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5"
-        }
-      ],
-      "query": "resfriado"
-    },
-    {
-      "id": "ee8475a60951",
-      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Gazeta da Semana",
-      "published": "2026-12-07T19:43:40+00:00",
-      "summary": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum&nbsp;&nbsp;Gazeta da Semana",
-      "sources": [
-        {
-          "name": "Gazeta da Semana",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5"
-        }
-      ],
-      "query": "resfriado comum"
-    },
-    {
-      "id": "7141b9054187",
-      "title": "Beneficiários do Bolsa Família devem buscar unidades de saúde até dia 30 - Gazeta da Semana",
+      "id": "a5a96c70a018",
+      "title": "Beneficiários do Bolsa Família devem buscar unidades de saúde até dia 30 - Sala da Notícia",
       "published": "2026-12-07T19:24:36+00:00",
-      "summary": "Beneficiários do Bolsa Família devem buscar unidades de saúde até dia 30&nbsp;&nbsp;Gazeta da Semana",
+      "summary": "Beneficiários do Bolsa Família devem buscar unidades de saúde até dia 30&nbsp;&nbsp;Sala da Notícia",
       "sources": [
         {
-          "name": "Gazeta da Semana",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkY3NUhSRndZWEc5SUJvbUprUEtQV25Rck9kYlotdkpaTXFNVndwOFFXMEFTQmtLelFSdEV2VngzeExyTUo5WjN6bTBITjdMVlpnS0xROEpfdFpyYm1EaVV4YThnQnlqWlZJREZ4Uko1RzdYSy14NndPY0E4S2QtcTN1X0hKVEU2ZHZuM2FWUHBacTZjblNiLUFhMVRfbnVkaUJRQldHZ2JNZWFHVi1WQWR1d0tmZ3RrTWFuN1N3?oc=5"
-        }
-      ],
-      "query": "resfriado comum"
-    },
-    {
-      "id": "7a337960dbe6",
-      "title": "Covid volta a crescer: como identificar os sintomas que podem ser confundidos com rinite, gripe ou resfriado? - Revista Ana Maria",
-      "published": "2026-12-06T15:30:47+00:00",
-      "summary": "Covid volta a crescer: como identificar os sintomas que podem ser confundidos com rinite, gripe ou resfriado?&nbsp;&nbsp;Revista Ana Maria",
-      "sources": [
-        {
-          "name": "Revista Ana Maria",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdzB1akxaY2FuS0dzRWxFSFhLaGJYZGhHUEc3QUpzM0FjU0NmazVaQUpUOUFqa0VaN25RU0IzSUhSYXRfRDJJY3VkSlh2OGhYT2ZsbE5ZV0Z6WXR1T0p3OHVnbS03a2N5cnZoXzc2ZzA1T2MxT3JPLXhZcVA3X25GeHRjbDRpMWs2bXlVY1BxSldpaTNfX0pDTlU2Wm1YeFBBemVKLUdSYWxkNGZDZlVYOURlMk9qVWVvbFFjMmhONWQ1SVJnd0tuZDZtaTRYTnpnUlVzNEZoWjJTV3pwZWdjYV96ZFJvWFJKZVFGbw?oc=5"
-        }
-      ],
-      "query": "resfriado comum"
-    },
-    {
-      "id": "fbd4020a716c",
-      "title": "Dores de cabeça persistentes em jovens: atenção para tumores cerebrais e infecções fúngicas perigosas. - Vietnam.vn",
-      "published": "2026-12-06T03:26:22+00:00",
-      "summary": "Dores de cabeça persistentes em jovens: atenção para tumores cerebrais e infecções fúngicas perigosas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2JlR210TGtqVjlTcFRId2EtU3RNYzloT1NUS2NpOFZYaGJYNUJ4bzhMTkJ0bUNSOGN4VE83S3VicDVvMzhZZk9jbTc0OTh3Ym93TzYzelFwTVZRbWJSRzcwenBZZnFjZ2JSQk90NFA1c2w2NkVfczIzQ2w4Z0Y4R043Y0VmUUFRVUh5MkxoY285QUE?oc=5"
+          "name": "Sala da Notícia",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZEZIZG1saVBybmloVldBY0VHWVl6VEFtakVvNlNtVlRHa3BOZ1BMYV9jUW9vUnl1LXU3YUxCMjVDSEhtWU84dWZHclZXV1RKdlNRVGFGZDRTalV5aTR0bmhhbldEZzI4QjlrYkJMSk5IcG5kdmQyaTlRbF9LbTR0d0VEYnhfbDVjTW5iR283OGF4SnkwTGFDNHE2Q1I3Ykl5WHV2OTJ5N0Zfbm1GWG5WZ2tZcWtJcUxTcUg5MHlfbERZTHAz?oc=5"
         }
       ],
       "query": "resfriado comum"
@@ -561,14 +678,14 @@
       "query": "resfriado comum"
     },
     {
-      "id": "dfbff2603c9a",
-      "title": "Horóscopo Semanal de Capricórnio - Somos Todos UM",
+      "id": "757fa5f9e89b",
+      "title": "Horóscopo Semanal de Gêmeos - Somos Todos UM",
       "published": "2026-12-05T08:00:00+00:00",
-      "summary": "Horóscopo Semanal de Capricórnio&nbsp;&nbsp;Somos Todos UM",
+      "summary": "Horóscopo Semanal de Gêmeos&nbsp;&nbsp;Somos Todos UM",
       "sources": [
         {
           "name": "Somos Todos UM",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LNzBOcEZNY0ZnS0locVNtVVpyMXRPX01zSGdCOTc5LURfY29MSm0xV3NKSGhkT1djVTltRmJSb0Z2eFhfdHVQa3BnMVVkSEpXSGEzMklranNhOWtBUXM2YmpPUUM3eTBEeF9sdkZRRHdTQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MV1VjZEt0Ni1BdG5TdDZLMW9rYzVLUFhPNW5iUnMwRGRrcEpiakE3QmF2YUs0SU5xS0s4bGpuR01fZWFzclVUdTR1Xzh4bHFwY0kxTG56cFlYZHNHYzB6aHhQRFFLWlpFbUt3?oc=5"
         }
       ],
       "query": "reumatismo"
@@ -652,6 +769,19 @@
       "query": "rinite"
     },
     {
+      "id": "511763e88964",
+      "title": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado? - Paranaíba Mais",
+      "published": "2026-12-08T22:19:47+00:00",
+      "summary": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado?&nbsp;&nbsp;Paranaíba Mais",
+      "sources": [
+        {
+          "name": "Paranaíba Mais",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5"
+        }
+      ],
+      "query": "rinite"
+    },
+    {
       "id": "911688229873",
       "title": "El Niño pode piorar alergias e doenças respiratórias no Brasil - bra1.com.br",
       "published": "2026-12-08T17:09:16+00:00",
@@ -704,6 +834,19 @@
       "query": "rinotraqueíte infecciosa bovina"
     },
     {
+      "id": "e505112e40e9",
+      "title": "Entenda os riscos à saúde da coxinha congelada proibida pela Anvisa - Bons Fluidos",
+      "published": "2026-12-11T13:33:19+00:00",
+      "summary": "Entenda os riscos à saúde da coxinha congelada proibida pela Anvisa&nbsp;&nbsp;Bons Fluidos",
+      "sources": [
+        {
+          "name": "Bons Fluidos",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1JGM0ttdXFkZ1NIQTJhazZKUWstU3ZpTjVub0Y0ZG9zS1BCdG5yRU16SFJ3NUozRzdPQmswUjEwNDUtM19pc1ZqQ1gxbkNfZUdtT2RYNnF6TWp4Zk5BaThCVkNqVmtEdHFyZEF4Mm1mWVR4TnBEbGdNczctX1Y5cXlVWkNvWl9yZngtcjJnV3JlaXlWNFZQRGx1TmlTbFV5R1BraQ?oc=5"
+        }
+      ],
+      "query": "salmonelose"
+    },
+    {
       "id": "6994eaa973d3",
       "title": "Os ovos e ovoprodutos causaram 83 surtos de salmonela na UE durante 2025 - Demócrata",
       "published": "2026-12-10T11:48:39+00:00",
@@ -754,175 +897,6 @@
         }
       ],
       "query": "sarcoma de Kaposi"
-    },
-    {
-      "id": "974a9c120f16",
-      "title": "FDA suspende ensaios clínicos da ImageneBio para olevaprubart - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "2026-12-09T22:52:00+00:00",
-      "summary": "FDA suspende ensaios clínicos da ImageneBio para olevaprubart&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sources": [
-        {
-          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEg1RlFQUy1zTUV4QVVpdXJnTkZ2SEhfNDVCMC1ERnVaQ2I3SXhLRTU0MURndlNSZHZibkxnOUwwYk8ydjVGLVJkSFVFWnViZEh2amJ6cV9kakRObFJQOV83ekY2dllhVWlHWkZtdUZmaUIxRWRrYXdlVVVISUMzWGRsUG5Cd0M0ekpfOW1MYVlDU25hVlNGbW8yYWdNTnFneXF3b2ZhWkduR3VjUm1JVTA5aTRZU00?oc=5"
-        }
-      ],
-      "query": "sarcoma de Kaposi"
-    },
-    {
-      "id": "71914762a1dd",
-      "title": "Dra. Bruna de Oliveira: a escuta como ponto de partida - Top Society - Karla Cruz",
-      "published": "2026-12-08T22:12:38+00:00",
-      "summary": "Dra. Bruna de Oliveira: a escuta como ponto de partida&nbsp;&nbsp;Top Society - Karla Cruz",
-      "sources": [
-        {
-          "name": "Top Society - Karla Cruz",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOalhiQlhwUkc3Nks4eU1CZWh4TjdObjR1ZjZYV3lsUFl5SV9wZlBPMy01eTBKMlhnOGI4VlJpUGt3cm1SUXlvYUtlaE14WTFId0plWnNjOHdxcVNWNDlEZnBhMHZ4YUVzd0g3ZVBoMzR2Y0ZzbDZhMEJfNS1IOGVKYUljTXZhdw?oc=5"
-        }
-      ],
-      "query": "sequelas da covid"
-    },
-    {
-      "id": "abbe74815b2f",
-      "title": "Programa +RespirAR ultrapassa 145 mil atendimentos em 2026 e ajuda amazonenses a recuperar qualidade de vida - amazonaspix.com.br",
-      "published": "2026-12-06T22:02:33+00:00",
-      "summary": "Programa +RespirAR ultrapassa 145 mil atendimentos em 2026 e ajuda amazonenses a recuperar qualidade de vida&nbsp;&nbsp;amazonaspix.com.br",
-      "sources": [
-        {
-          "name": "amazonaspix.com.br",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNVNFanBJUEQ2WExyZV96TDZmUlJIUG5rRnNnNDBwMlhXekZjX2pKM3FzZ1U5cGZfbGxOVjd5ck5fNFpuUnItQUNWdW96bm5IVG5IT21lbUdHZWZlZlM1Z3V6cFBVOFBEc1ExbW9rNHQ3ZG40bXRWbXg1dkZId1VmZ0otMGUyT1VoVDRPREQ4LWlGeU1jWmN3MkYzM2tpR1pGb215ZFMyNWw0Tm1rQXI4dUpVcng4TDZjRG9zSzlsZnM5YzlKVjVSTHIxdmF5NktG?oc=5"
-        }
-      ],
-      "query": "sequelas da covid"
-    },
-    {
-      "id": "da9ab191fb30",
-      "title": "Casos positivos de Covid aumentam cerca de 1.500% em Londrina - Portal Verdade",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Casos positivos de Covid aumentam cerca de 1.500% em Londrina&nbsp;&nbsp;Portal Verdade",
-      "sources": [
-        {
-          "name": "Portal Verdade",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN0lqRW5OOGUtZmEtVjU0VGtHZExMZUFycXBGX09LWE9BaGNjTElucXhJbDZxTGo4bkdLZ3ptTXR2d0cyOTNNc0c3NnBVMnZkMDJPMF9KdXF4VVlJR1JUNEVLX3lCaTViWklzd0FoRmxfLTNFVFpTdmljUmhoM3lIbGNOZW02OXQzN05zV2M4amIya1p5YTkxdGNWcEhMeV9aM2dRTVln?oc=5"
-        }
-      ],
-      "query": "sequelas da covid"
-    },
-    {
-      "id": "73b5b3fba25f",
-      "title": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba",
-      "published": "2026-12-10T22:46:43+00:00",
-      "summary": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia&nbsp;&nbsp;CBN Curitiba",
-      "sources": [
-        {
-          "name": "CBN Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "29eda9afa781",
-      "title": "Sinusite - Correio da Manhã",
-      "published": "2026-12-10T15:39:10+00:00",
-      "summary": "Sinusite&nbsp;&nbsp;Correio da Manhã",
-      "sources": [
-        {
-          "name": "Correio da Manhã",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "d96222f0a8ad",
-      "title": "Clima para amanhã em Brasília: manhã aberta dá espaço a tarde de chuva - Portal do Holanda",
-      "published": "2026-12-08T19:20:00+00:00",
-      "summary": "Clima para amanhã em Brasília: manhã aberta dá espaço a tarde de chuva&nbsp;&nbsp;Portal do Holanda",
-      "sources": [
-        {
-          "name": "Portal do Holanda",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXlZeXFHZXFIOTBJTTBRdUpEZEprbDlFUmJDbHlYTm1CSl9XOUZCdTQzSmRoZGl4cWN6ajdOZGxZSlVtMXg4RXF2LXJsZnRBMklzZ2ZMWnE2eFFXdlU2U2FnLUtnSlVSbE45d1NmaklQTkI4TXJBMFhaYVp2R0loMzRMZk9wcGZ0dUpzeE1jVXNDbEFWZkNfM29rb2V4aDJwX25obGlYX05hV3NYaFl5S0U1U1lwRkNqSjdLNC1kWU8?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "8d602ff8d034",
-      "title": "Cariacica - Mais de 600 vagas para consultas odontológicas serão disponibilizadas a partir de quinta-feira (10) - portal jornal do norte",
-      "published": "2026-12-08T14:53:00+00:00",
-      "summary": "Cariacica - Mais de 600 vagas para consultas odontológicas serão disponibilizadas a partir de quinta-feira (10)&nbsp;&nbsp;portal jornal do norte",
-      "sources": [
-        {
-          "name": "portal jornal do norte",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzNWcVEyYzAxd1FrV1lxYW1fYl8tSW8xWlB0UkZHb1F3TWxZTzdUTnpVaUZNUmhxYkpBZ0FueG9mcHJFamtscVNCUlVXdm1pQVFJdy1xNDdhcmZzczVjS25uc0d2cXhkOXZ6azhXNXluNEFPdjIxUTRaVkg1VjVXcG90a3pmYWNKTWdYUTFCTlpnOWxPSnJyQndkQmZjNFM5eEZVSEQ2NEVNZW5HQzd6T3R1aXNpdzZPRVd6ZmwzcVdPS2JLTWY1M1pPazJLZk1OejNxZ21QUHFHdDQ?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "caba4f493e9a",
-      "title": "Saúde no verão: otorrinolaringologista explica cuidados simples com nariz e ouvido - Tua Rádio",
-      "published": "2026-12-08T03:00:00+00:00",
-      "summary": "Saúde no verão: otorrinolaringologista explica cuidados simples com nariz e ouvido&nbsp;&nbsp;Tua Rádio",
-      "sources": [
-        {
-          "name": "Tua Rádio",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSUNYWFFFMnlSbEZjQXhQZ3pUbURHWW1NVlh6TlZHdmVWODgxSjVjVDdRSVE5RFUzejFYNGJtb1p4bXhrRzhGelNPZ19qMVpOQ1hObGZFTXFjOGhENXIxbnE1cHFVSER3WmVubVZTRW51dElHUmg4NTd6LTF2U052ZjZSWHFlM3RFREh0WG0wdnhKR25nVUpKbDJod3BIdDl4QmJxc3JVb3E4ek15VmlRcmQwbF8tYmNaVHl2akRnYUdoS2RMeHd5amZTZGtiWDQxSlZSMW9HNXF6R1lDZS1ad1REMmNuVEZk?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "629dd4ed4629",
-      "title": "Gripe, covid-19, sinusite ou alergia? Saiba diferenciar os sintomas - Portal da Cidade - Rio das Pedras / SP",
-      "published": "2026-12-07T00:30:00+00:00",
-      "summary": "Gripe, covid-19, sinusite ou alergia? Saiba diferenciar os sintomas&nbsp;&nbsp;Portal da Cidade - Rio das Pedras / SP",
-      "sources": [
-        {
-          "name": "Portal da Cidade - Rio das Pedras / SP",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTkwcXRfYnRLcGRFTFFRc0g0NHp6Z0pOYXg4d0thM1VDcG5uM09KNVFodUhSNEp6aC1feVNNaWtDUWt6NFNybjI3R0Nld1VsVWxZeE9jalh1UEdlM0NPcW02S0Y3Ry1KUDZxWENBSFh6bW1SWW1Lc0VRTGo0Y2RrOWtYQWhsa3huWFZFZlVNbm1RU2xoUW80T0p6WlUwMmgzQi05NVNYWVVYandtMU5KSloxSGxNVVR3bU50N2o0UzR6Zw?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "6e084cb9d0be",
-      "title": "Tratamento da rinofaringite e sinusite é discutido em nova live - Sociedade Brasileira de Pediatria",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "Tratamento da rinofaringite e sinusite é discutido em nova live&nbsp;&nbsp;Sociedade Brasileira de Pediatria",
-      "sources": [
-        {
-          "name": "Sociedade Brasileira de Pediatria",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1BsQ0Itb0IxREU3RWpOUWJkZDhzSHFBdEVFa2tLazBBcGN1aDhUR3pBY1ZReWZHeXpDNnlMWTBZRjJfVEJURDhvOTAwV1RvY3pYamFJa0NGZmxMLWVuT0Y3ZGdQZi1YMlh4b1FmSUttRnFPRzIzT3k5eHhVQUF1b1NvMm5VSkhMUFVNbzBLOVY?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "a17aeb157a03",
-      "title": "Pansinusite é mais grave que sinusite? Entenda a diferença - Portal Drauzio Varella",
-      "published": "2026-12-04T18:01:36+00:00",
-      "summary": "Pansinusite é mais grave que sinusite? Entenda a diferença&nbsp;&nbsp;Portal Drauzio Varella",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDVNZWxHOFAxVU1OV1BvY2RXNVBvTGIzVDFJMHEtN0R5cFZuc0VyajZzYlFwdFZncVdMUHpIOW5iYmFZeUxrNWZPcnhsRFBjTGlRbGVZelBLcWVRQlg2YWZzZjdJMzhXV2gyOUw3T2JhYWdZMVVUQTJlN1pDXzl1VjQ5VmNZa2RLWGJoNEVmSkxVMU9yOG5wMzRZVDlHenh1Uk0yZlV3d3g?oc=5"
-        }
-      ],
-      "query": "sinusite"
-    },
-    {
-      "id": "4bcec013e828",
-      "title": "A poluição atmosférica está aumentando a pressão sobre o sistema de saúde. - Vietnam.vn",
-      "published": "2026-12-05T18:18:18+00:00",
-      "summary": "A poluição atmosférica está aumentando a pressão sobre o sistema de saúde.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVdOZDdGcHE4dmFETWpUaHRmQzFMczZRUEc5SW9iVkVSbmt0ZVU2UlRHQTNrN1hIWk0wcEtlVzBVLTkxaDNKYk1ycWRDZS1YQlU0dTVpSEFneUpSNnBtZE9hMEFKXzk2U1dtMlM3c3JSZXJyTVcwSzhzUGczaEV6R0g1RQ?oc=5"
-        }
-      ],
-      "query": "sinusite crônica"
     }
   ]
 }

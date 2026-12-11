@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com DARUNAVIR. 4 indicações previstas."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notícias sobre DARUNAVIR
@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 </div>
 
 ## Notícias relacionadas (17)
+
+### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
+
+---
 
 ### [O que a Folha pensa: Mais prevenção para conter o avanço do HIV - Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
 
@@ -115,16 +125,6 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnV
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnducVp2SUJ5M01ZaEVsV2pERDk3Q0pTc0pyZGl3OVRjT2YtVkxlMk53eXBRNjVUd2IwRzY2WmtXOEdTTHNqRG5FVEt5bGlJaTc5ZzZOVUNhYjBRRU1iTFdrSTg2OGJ5RWhXbkxiN21NZzc2UHQyYmZTekR1SHpsWXBWRnU5RHpLTW1FQzZNdHBrMHhYN0lNY0xJWHAxZlRxbzlsOXhVbS1qazkwZEQxN1d3RWc4U1E?oc=5)
-
----
-
-### [A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5)
 
 ---
 

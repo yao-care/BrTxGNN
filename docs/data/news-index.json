@@ -1,52 +1,78 @@
 {
-  "generated": "2026-12-10T23:20:49.217177+00:00",
-  "count": 406,
+  "generated": "2026-12-11T15:36:59.216208+00:00",
+  "count": 412,
   "news": [
     {
-      "id": "73b5b3fba25f",
-      "title": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba",
-      "published": "2026-12-10T22:46:43+00:00",
+      "id": "2c20b3b552c3",
+      "title": "Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir",
+      "published": "2026-12-11T13:53:54+00:00",
       "sources": [
         {
-          "name": "CBN Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5"
+          "name": "agenciasp.sp.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "headache disorder",
-          "keyword": "Cefaleia",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
           "related_drugs": [
             {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "gripe",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3ac8bfebbc66",
+      "title": "Especialistas são categóricos: \"Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética\"",
+      "published": "2026-12-11T13:09:00+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
             },
             {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
             },
             {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
             },
             {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
             },
             {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
             },
             {
               "slug": "milrinone",
@@ -54,14 +80,105 @@
               "url": "/drugs/milrinone/"
             },
             {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
               "slug": "tenoxicam",
               "name": "Tenoxicam",
               "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37889194cfd2",
+      "title": "O menino respirava com chiado e estava ficando azul devido a uma doença facilmente confundida com pneumonia.",
+      "published": "2026-12-11T09:13:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlRzaDVEV3pqUnJwV1hMc3N5YjNXbXpHUzVlOHdPeHVyMXh6U2xrZUdqM054ckI1SEl3cGlZN0pmOXJkSThCYWNhNGFMZl9pSmZsc3lOaUxUeWxMX2ZmTnhhQ2l6d0FaQnNVdGNhd3RZajBUdEFzUEZ2aXpwX2hwZVlUeDN6NVJCY01j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ec47027cf2e",
+      "title": "'A Aids entrou em casa com o meu marido e mudou a minha vida'",
+      "published": "2026-12-11T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0edfd3c7b74",
+      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus",
+      "published": "2026-12-11T01:28:02+00:00",
+      "sources": [
+        {
+          "name": "Agite Manaus",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado comum",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
             },
             {
-              "slug": "terlipressin",
-              "name": "Terlipressin",
-              "url": "/drugs/terlipressin/"
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -117,6 +234,31 @@
       ]
     },
     {
+      "id": "25c226bbb39c",
+      "title": "Especialista alerta para sintomas e riscos da pneumonia",
+      "published": "2026-12-10T18:14:37+00:00",
+      "sources": [
+        {
+          "name": "Uniube",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1U0R3lqMlVjNV9sNkRPcjZjb2JJdXZiTzBKUnpaczBIdEpqWUJLU2xYODVxVG9tQ2c4S3Rfa0FxblJfaTlPRmNNZk9RNjhqNHZ5dXFpLURVRDhKY1JUaVo4ZmhIaFBfZmdxampETGVIRldoWUtXMXZ6VlE3dFVSR1g0dU1ES1Yz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "13189ed52006",
       "title": "Corantes alimentares \"naturais\" elevam risco de hipertensão em quase 40% - CNN Brasil",
       "published": "2026-12-10T18:08:06+00:00",
@@ -132,36 +274,6 @@
           "name": "hypertension",
           "keyword": "hipertensão",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "29eda9afa781",
-      "title": "Sinusite - Correio da Manhã",
-      "published": "2026-12-10T15:39:10+00:00",
-      "sources": [
-        {
-          "name": "Correio da Manhã",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusite",
-          "related_drugs": [
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
         }
       ]
     },
@@ -236,20 +348,32 @@
       ]
     },
     {
-      "id": "5d7496a55ad2",
-      "title": "Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações - O GLOBO",
-      "published": "2026-12-09T22:08:36+00:00",
+      "id": "dcecfbc61f2f",
+      "title": "Vírus da influenza que circula no Japão pode provocar pneumonia até em jovens - Portal Mie",
+      "published": "2026-12-10T04:20:29+00:00",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5"
+          "name": "Portal Mie",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGtqTFFVUFczV2N4T21OX0tmRFhIb1lERVFYbGFtNHNISEtIQTZfTEV1VEViS0pKd2IzQ0wxY3NFNk9WcEpsNGdtaFZ5MjZBNVhDX29OOV9VT3cyNHlMV0x3Y2JaRUVidElWUDFZekF6NW9QaVNWdW5jd3RpbENoUEJOc09UYmtaRFRYNmNVVTFyNjg2a1k1U2pCeWNzRGR2ekRselh6WEpKU0t6VWdUX05pMDloMzZjTFV3?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
           "name": "influenza",
-          "keyword": "gripe",
+          "keyword": "influenza",
           "related_drugs": []
         }
       ]
@@ -382,6 +506,31 @@
       ]
     },
     {
+      "id": "36274c2fe0f3",
+      "title": "Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre",
+      "published": "2026-12-09T16:53:46+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUlxU29JWHhpOXJCdkd2VzN2blZhV0FHM0JYVzVWMkJyQTNpVmRWNXpNcmNVcWJMcVQtaXJIUHVzTEt6a2lTMzZYV0FMOXFwSkU1ZnFWOGZRTThaa3M2UFkyQW1ZX2RmOGh2OUpDeG9yMkg5YVVHNEptbG9MOGtYT3llZ3JhZ3ZmWXRzY1hsT3NHYkVaRlhjTzZMOTFLYm15NTAxbVdjNktVNFpDcWlpd1hJbGkzZXFsVXpQTk5JakJKYXZMT0FXd2h6ZnY4ZEVsNjlIcWFIT0ZUalXSAeoBQVVfeXFMUDhoY244UEVUamYxYVJrWE9icW1WQlVSUVFPWjc2Uy1ZMS1oWEthX1piQV9CWVF3RGJUaFRFN09qYThQTTNXVDJBVmZyeTRlcTlCUmZ1UEo4eVlHMzhtaFZhc2V3ckE1Rk53b1RYTG50ZzFWN3lJbFZ1RGRZNnZ2ZGsweGtDd3hocFY1TVZxYU8yelFjSS1Gal9UNlowVDBncTVMS1hVMjE3Mk50Q3duVzlYV0VEVVdTcEdIWUMtZlJldEtSMzJtZlVmTV82bklMTDZzaFpXYUduT0VGRTFhUXVNLVZ0X0dkMG5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "8bbf12db5072",
       "title": "Quebra ou queda de cabelo? Médica ensina a diferenciar os sinais após as férias - Estado de Minas",
       "published": "2026-12-09T13:37:00+00:00",
@@ -486,6 +635,51 @@
               "slug": "prilocaine",
               "name": "Prilocaine",
               "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a298d62b9be6",
+      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - O GLOBO",
+      "published": "2026-12-09T07:49:15+00:00",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
             }
           ]
         }
@@ -632,54 +826,85 @@
       ]
     },
     {
-      "id": "7f82cd74dc57",
-      "title": "Quer uma imunidade mais forte? Aposte nesses 13 alimentos",
-      "published": "2026-12-08T15:00:00+00:00",
+      "id": "ed0afd018b2b",
+      "title": "O impacto do stress na saúde e na queda de cabelo – E243 (promo) - TV RECORD Europa",
+      "published": "2026-12-08T16:00:00+00:00",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW1VSFNKRzI4Uk9tOHRTcGFic0tVX1k0RHdSQ0Fpb1JGcmpIMUJBaFJScS0tYWZNNzJPRmw4anotX2tfcXhEZ2h1em1MMndnUDU0TTkxZ3FfRnJ4S3BiTm1yMy1YM2d1YURpR1cydVpmRDYyVjd1T041QjlteWJBdkFWMWhsajRJZmpRVjJhSlJhSGN5VEtmVWpZbTZCejRXRHhjTG5HNTY4bWFWQmxYUHFsbEh6V2MzZEVN?oc=5"
+          "name": "TV RECORD Europa",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTRoRW5iQWNZdndUM1ZVWUlxb3g3M3V3Y0lBSThqbFRYbURMdlNpYldSak1EYW12MEhIWlFUOEUyY1M0S3ZUSHktblY2SGxndlFrRlRhbzJuUF9JelZIdVVYc190WUFrNjMyMDRIVVRZZkVNZ1FaWTczOU16eC0tRnlQR0tVc0dMbTZ3cUY0aElBTXAyS2VFRlFQNml0MGR3a2UtV0NnYzVoRktaOXYyNHNtWEJoZXV5eWEtdV9jdw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "influenza",
-          "keyword": "gripe",
-          "related_drugs": []
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "ee8475a60951",
-      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Gazeta da Semana",
-      "published": "2026-12-07T19:43:40+00:00",
+      "id": "290b6700eea2",
+      "title": "UNIMED PATROCÍNIO: Não durma no ponto, compre sua vacina contra a pneumonia - Patrocínio Online",
+      "published": "2026-12-08T08:00:00+00:00",
       "sources": [
         {
-          "name": "Gazeta da Semana",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5"
+          "name": "Patrocínio Online",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1BUd1cyT3dFeGtXQ1VUVTZWUnNwaWtOTktiRmx2MWtUWW11Unh3bnJlRXZqYkZLMzNqZ0hMN0xsNnBmOHprLWVmd2hqOThXVVJuNGVjQmw5RmZZYk40WkZHSzZHb1ZWWHR2WGkyWjZWd2locG9XSGZESVFiU2pJazNBUV82SEhqalI0TlBUenhnV2I4WEhsS09zSjN0Y0hNdTFJU2ZoRHZBS1VGOWtVZjROUzBQUGtfSGN2UndjMU9NQQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "resfriado comum",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
           "related_drugs": [
             {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
+              "slug": "clobutinol",
+              "name": "Clobutinol",
+              "url": "/drugs/clobutinol/"
             }
           ]
         }
@@ -1026,6 +1251,155 @@
       ]
     },
     {
+      "id": "73b5b3fba25f",
+      "title": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba",
+      "published": "2026-12-10T22:46:43+00:00",
+      "sources": [
+        {
+          "name": "CBN Curitiba",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefaleia",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29eda9afa781",
+      "title": "Sinusite - Correio da Manhã",
+      "published": "2026-12-10T15:39:10+00:00",
+      "sources": [
+        {
+          "name": "Correio da Manhã",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusite",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d7496a55ad2",
+      "title": "Surto de gripe na Califórnia provoca 198 mortes e mais de 9 mil hospitalizações - O GLOBO",
+      "published": "2026-12-09T22:08:36+00:00",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQmQ5YU5mVnBzMG53eWdpSVAtcFZtdGZpa0NRZXFpZHVkaTUzUHNMakQtNFNTVjkzeE8zZjRnZzlEeHFvU2VJUjgxcXk3NGVhVHNMMjdIWl9HYWEtalByc2IzOFVZdTJRMTdwekllVXhJcUNNMnpwU2RvN1hPemdrcFlPZGt0cGtCdmt2RmFuQzg5Y2xvUFpjUHh0b3VKZGNTWnotQXZzNTZCUXJzcFZxLWk1V05SVU9DaGlwZWJydmNUSVpMcWdVbElV0gHfAUFVX3lxTE1fTE95R2IxSVNfdXh5T0ZkYnN6SmNJUUYwU0ROR0kyUU42dzRkdGt1UC1JMDd3Z1RmY0JKNS1QQnpQZlNRQWtINi1OR3EyanVOQVJ4T280VkN4aGFnOGxabUxMWk9aWFJlVGlFYkhyZTVSM29aTmdWU01KYzZVNm1jMDdibi1idnY2RElpWVBMV0RNNmRtdmkxTDNGem1JTWoxcEpxT01hQ3dXUzVQNWd6Q1VnakdlMTFFRExWREpFT2ZYUTRkdld2aDk1MFMzMzV2azVvcWZXT3N5VmwwQjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "gripe",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee8475a60951",
+      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Gazeta da Semana",
+      "published": "2026-12-07T19:43:40+00:00",
+      "sources": [
+        {
+          "name": "Gazeta da Semana",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGQtclA4RUFqaGZycG16ZGNNbU9PSEk5T2VqOEZHV0pLbHNoY2VzbzZFQzZQdVdsX1pXNEVNUnlObVVxT0ZKdGQ4SXpQSnBrZ1NsTU9qS0JDYWRqRjBwNEhUeTFBSUNsU01pS0Q4Nk8yMmR1bTJROE1Da0lYeGVqUVBpMnFkdnZpWmlQM3MyYURoUUdqQ0lhS0g4ZzFZWVI2YXVNYWw0ZnlMTzU0VDRXaHo3dTQwSDZtZFd3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado comum",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "629dd4ed4629",
       "title": "Gripe, covid-19, sinusite ou alergia? Saiba diferenciar os sintomas - Portal da Cidade - Rio das Pedras / SP",
       "published": "2026-12-07T00:30:00+00:00",
@@ -1177,37 +1551,6 @@
               "slug": "tenoxicam",
               "name": "Tenoxicam",
               "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91cec1559c55",
-      "title": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-      "published": "2026-12-05T17:58:11+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OGFCc1A1b2o1OEhaRHZJRFR1djhfSlZ3MTBiZ3ZrbGxnVzYzZGZRR1puWFZoUG1FdGM4d1ljZmJ2Y2RMVmRNU0NjX19HeVlZNGs1UnduWnk0MXRFdW5PaXpNNNIBaEFVX3lxTE9yZzFJSG8xYnFnUXdqNEVRNXJTb0d5UUZUcnE3LWVBSXd6cGFHdWVPZUF4M2dvMjRMU3pMV1pzbkRCZjhUN0dCaEFqY2wtdHNodldHVUx5ZEhPYlF6cmlKSWJOclhwVnBx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -1801,51 +2144,6 @@
               "slug": "flunitrazepam",
               "name": "Flunitrazepam",
               "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a298d62b9be6",
-      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - O GLOBO",
-      "published": "2026-12-09T07:49:15+00:00",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
             }
           ]
         }
@@ -23632,111 +23930,6 @@
         {
           "name": "Estadão",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUi1LR0lmTmlKd1JDRmNVd25nUVNEdWFLeHZnakdVUnY5NTMtWWdyMXR0STUzWFIxazVjOTJ4QUtKRGlfbUZLVldDNExGQkRTUDlWR1JiaHV5NkxSQTJNVW5XVkR3VGd1UFBYeFY2NWVFUWoxZ21IeC14UWNhLWo3Ui1NNzRSdDl1TndlM29rVU5QUTFhS0VoNDkxYmRLTHpZVmtwcEszUW9xTkFZMm9lMTdTdmtraDZ5Q2pLcy1tdXNxSFpWOVdvS9IBzgFBVV95cUxQb0VjbzhnRnZtTjRPeEVQSHdlV0JXdlc0NGFDMFpkaEFHLXZ6alJuYVJBQS1TQ2lhczFySXBaS2pCVEdOclVjYmdPc2prUnlKdWlScUEtR1loMmp6YVg4OHdmZURvV1dnSzlzblNTMzRCTGNBTUZyZlFuMXRHcFlOdEh2c0c2NG1Vb1hCdkR5Y0wydlRzUm1OSzFwbWZZRGhxeFlRMDl0OWdkbFZVUUZrbnlQRHB2ekZXRWVJSzVPUXdmYlB5a3N0ak0wX2l0Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "23f6aa695356",
-      "title": "Vacina contra pneumonia não foi liberada para pessoas acima de 58 anos; veja quem pode tomar - Tribuna do Norte",
-      "published": "2026-11-11T08:58:11+00:00",
-      "sources": [
-        {
-          "name": "Tribuna do Norte",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGhPcm1UMHNLNzVMQWNsX1dCNEFNSjVPOEhLNnAyRnBoaFR0QUFXMGgxSG11MkxwckdjUW9TenlNVnlDNUgza182ZjdhWXR4VFZPaFhVNy1LQ1MyeDRrZ3FRUDJubTRhdzFGYzFEY0Y4TVpPalQtVWMtOEFWTld0SEhTVGxCVGJuMjQ1Rm9sOXlFZnVUdUYtNVdKYW1ad1hNS2otckpNX1RrNENkT3phV1M4YXU3NllQZVJ6LTNYWW14TXdGYTA4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": [
-            {
-              "slug": "clobutinol",
-              "name": "Clobutinol",
-              "url": "/drugs/clobutinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cdf8d68fcf0a",
-      "title": "Estudo: 56% dos brasileiros não sabem se prevenir contra câncer de próstata - CNN Brasil",
-      "published": "2026-11-11T06:33:28+00:00",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXV2WjRwZmxzVjk2WDFfakhMbEp6SGhFWU9DY25UMnVkYWxIWmg4T055cndZWW1zbW5jR090NzJtN1RVX0dWOUhIUG16eDhPZTZpNlNkQVA2WjBNNUdnNi1USk9HQUJ6NG1lRFB4QWJkNnJZc2tGY0tvemw0THZJYUdMNERValFDSTZMakRYekhCejZYWkQtQk9rMmVHRnhYNS1QOXdtSjVJYjctLVE?oc=5"
         }
       ],
       "keywords": [
