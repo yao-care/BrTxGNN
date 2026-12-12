@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com SAQUINAVIR. 4 indicações previstas."
 permalink: /news/saquinavir/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre SAQUINAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>17 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>18 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
 
 ### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
 
@@ -55,6 +55,16 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU2
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0lVN1JZVW00NEYwQS1mWlRhZ29BWW5pSHJBSEtkajV1a1FmUzRiOWtrb2pqaERCR1NuNkNuUXM1aU9ZZ2tKeUlkM3o0SjAxbEJRVGF5S21DNmFvbkFBSDNTZzFybGJVbXlKRnFKZU1aSW5QRWUxcHotRUJxOHdybW1YTVVjdGVyWDZSTU16a3FwLUM0bW9JZFhn?oc=5)
+
+---
+
+### [Quem pode tomar remédio gratuito que previne HIV e Aids — e por que as mulheres desconhecem a PrEP](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2JxR3kyTkdlMU8wbEk0V2xvQmk1T3ctVVZkeWRRakVYYzd2T0RWZk9ERGlIMmYycFBjSGF0UW5hVHFmQVg1Qk1OMFNRU1JFUGFqVjBzSm9DYVdyamx1WVc1NDZqc3JLV2RVQjNYb0R2T3h5b01wTzdMWnhEYmNPRWg5cGNQa2s3ZWlKZEw5U2tHRW9yTWlKcEZRZW12NmpXM20tc05EN2JwU2N6SndBR0ZiYkY4SFFaMmhkQjNBVEJ1YnAzbXNKOXRHaUlpemd3WjJMYWZ3Zzk2NTZZRmcwZDE4MNIB6AFBVV95cUxPMHptS1hCa2pYQllFQ25vMFdkZjBIY0llVlNhTFZhTHU5WjR4VXhINVV0WG03N0FsWU9BMDJpOEs1Vi1sRnZjdFFjak9QbE1VZm9fUWZnZTJrTEVqRkJJUjdmNTB0d0VYSVhTWXJYY1QzQy1wUEdjQTd0MW9DcVVfVGR3VGRvdEhETkZjYlU3R3J6VS0xMnVRRUtJRFkxcldCYXdnNE9lWmVWb3JwbDNXZmRmLU82T0RhZHlTRm5VbUxQYzZHTUdwUjdiVkNVVjR6RTdWeHd4Y3NiaVB3YnRMN3pOaUFxNW1S?oc=5)
+
+2026-12-08 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2JxR3kyTkdlMU8wbEk0V2xvQmk1T3ctVVZkeWRRakVYYzd2T0RWZk9ERGlIMmYycFBjSGF0UW5hVHFmQVg1Qk1OMFNRU1JFUGFqVjBzSm9DYVdyamx1WVc1NDZqc3JLV2RVQjNYb0R2T3h5b01wTzdMWnhEYmNPRWg5cGNQa2s3ZWlKZEw5U2tHRW9yTWlKcEZRZW12NmpXM20tc05EN2JwU2N6SndBR0ZiYkY4SFFaMmhkQjNBVEJ1YnAzbXNKOXRHaUlpemd3WjJMYWZ3Zzk2NTZZRmcwZDE4MNIB6AFBVV95cUxPMHptS1hCa2pYQllFQ25vMFdkZjBIY0llVlNhTFZhTHU5WjR4VXhINVV0WG03N0FsWU9BMDJpOEs1Vi1sRnZjdFFjak9QbE1VZm9fUWZnZTJrTEVqRkJJUjdmNTB0d0VYSVhTWXJYY1QzQy1wUEdjQTd0MW9DcVVfVGR3VGRvdEhETkZjYlU3R3J6VS0xMnVRRUtJRFkxcldCYXdnNE9lWmVWb3JwbDNXZmRmLU82T0RhZHlTRm5VbUxQYzZHTUdwUjdiVkNVVjR6RTdWeHd4Y3NiaVB3YnRMN3pOaUFxNW1S?oc=5)
 
 ---
 

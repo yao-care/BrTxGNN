@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tryptophan. 8 indicações previstas."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre Tryptophan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tryptophan?">
-<strong>Tryptophan</strong> tem atualmente <strong>2 notícias</strong> e 8 indicações previstas.
+<strong>Tryptophan</strong> tem atualmente <strong>3 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Tryptophan com as not
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Ortossonia: por que monitorar o sono com relógios e anéis inteligentes pode atrapalhar o descanso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
+
+---
 
 ### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
 

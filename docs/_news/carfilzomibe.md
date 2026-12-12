@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CARFILZOMIBE. 5 indicações previstas."
 permalink: /news/carfilzomibe/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre CARFILZOMIBE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CARFILZOMIBE?">
-<strong>CARFILZOMIBE</strong> tem atualmente <strong>2 notícias</strong> e 5 indicações previstas.
+<strong>CARFILZOMIBE</strong> tem atualmente <strong>3 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina as indicações previstas por IA para CARFILZOMIBE com as n
 <p><a href="{{ '/drugs/carfilzomibe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Melanoma pode surgir nos pés, mãos e unhas; veja sinais que costumam passar despercebidos - Jornal Correio](https://news.google.com/rss/articles/CBMizAFBVV95cUxQd0pTR2k1ZWo0d1hLSVNxWjRKVDNiclJHdDJxTTFDWEdreFNPTjVLemxSUTVyU2xBRHdJRnhzMDNydFhybXRwdWdEeWkyM1BkNEZkRWpEVHJMZFNaYm53UHIwYUZSUV93T1daZ2RFYVNhVEFFVzJKeHJJbHk0c3diSUxCN0xBZmJDbXczR0pLNXktdGxWLTRnV2ZnVGxSRi1FbTZQMGc2eVpjTkFnNmNJMWxscVNXaW5PNEkxM3VCTmMwUjFRd3h3dS1tTmY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relação: “melanoma” → indicação prevista «melanoma» (L5)</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMizAFBVV95cUxQd0pTR2k1ZWo0d1hLSVNxWjRKVDNiclJHdDJxTTFDWEdreFNPTjVLemxSUTVyU2xBRHdJRnhzMDNydFhybXRwdWdEeWkyM1BkNEZkRWpEVHJMZFNaYm53UHIwYUZSUV93T1daZ2RFYVNhVEFFVzJKeHJJbHk0c3diSUxCN0xBZmJDbXczR0pLNXktdGxWLTRnV2ZnVGxSRi1FbTZQMGc2eVpjTkFnNmNJMWxscVNXaW5PNEkxM3VCTmMwUjFRd3h3dS1tTmY?oc=5)
+
+---
 
 ### [Cinco queimaduras de sol com bolhas na juventude podem quase dobrar o risco de melanoma](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNGpDdGZyS1pmcGZJUHBJYW16bW94djlfZklRWGo4WGFURl9Nb3NLMzNtZUtFWC1Dd19hSzc4UzlRR2lpQUZ4dkN2cEo5bVF4NVY2ckluWmZpWHJUTmhDYmZqRlNzbS1qV2FqSlVLWi1pVWNJLUxxV0I2N1Y2MWI1VkRaVU9qMlY2SFJvLURaRTFoUC1qV1N5Qk94V0dMdkNQRzNSVzBJOERVdmhydmYyNHRrRnNfekJlWlN0RTZzcTRIbDltbEdxc2JBVzJUNktsLWhPVjlB0gHkAUFVX3lxTE02UXNGS2dhSmhoSkdLYmVUdnlmdFhXbW9Tb2dXbVFHTWREaTJvUDN6RXF2Zy1uMGV1TGNJUVFGQzhIMG9qSEVpRS1qeW4yYmNDOFhKYWR2enR2aVFHTnU0c19IVHgwQTlYOTEtenBWRVRPM0xXNTRJZmdVRWc5WGNEeW9jcWRxNlhVMFZiQ0hxMW4tdDJDYXpSOUZ4dy14WXhZVUgwOVdoajdwUHNVVzlmcXc2X3A4bG9GQm15SmRtQ21mM25mdFF2amRBSWVDWFZhXzhrX2lhM2ZqV3owLVg4MUx2Ng?oc=5)
 

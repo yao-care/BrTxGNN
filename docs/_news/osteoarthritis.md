@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre artrose (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrose (osteoarthritis). 5 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre artrose (osteoarthritis). 4 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre artrose (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrose (osteoarthritis)?">
-<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>5 notícias</strong> e 5 medicamentos relacionados.
+<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>4 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrose» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (4)
 
 ### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
 
@@ -64,14 +64,6 @@ Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQU
 2026-11-21
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
-
----
-
-### [Retatrutida reduz dores no joelho em pelo menos 50%, mostra estudo - CNN Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnN5YW5PNm9NNGVaZzhsMG1MWTZiTkhRb2EyOFZXTVhfYTc3V1FtLTF0ZXRHcEVSRzAxc01tTU1oM2ZIWjgyQjZDZERyUS0wdnhrQjZWNTNodXlfSDlmOGdVZVZzS0tsYk5velhMZEpqYzNyV25RZVZpWjhyZmZPYjRUZllkT0xNMFVFOURlV256dktNWFhRQkFBaXNoQWN5X0E?oc=5)
-
-2026-11-11
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnN5YW5PNm9NNGVaZzhsMG1MWTZiTkhRb2EyOFZXTVhfYTc3V1FtLTF0ZXRHcEVSRzAxc01tTU1oM2ZIWjgyQjZDZERyUS0wdnhrQjZWNTNodXlfSDlmOGdVZVZzS0tsYk5velhMZEpqYzNyV25RZVZpWjhyZmZPYjRUZllkT0xNMFVFOURlV256dktNWFhRQkFBaXNoQWN5X0E?oc=5)
 
 ---
 

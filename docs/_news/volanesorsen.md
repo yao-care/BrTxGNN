@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
-
-### [SC tem alta de casos de meningite e predomínio de bactéria cuja vacina não é oferecida pelo SUS](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFN6UWhTUElDZ2tYaDlHTENqUFJINXBCZnpNc2g0cDZMeHM0NXBqaFZjdHAxTEVnQlFGMDljVjRQTGJFNEZTdXlRLXRaR0tfQVB3VjYwSkF0d09zS1RiUmtrblluMk5XbzIzNVdxd1dZamdQcURaSm9kR0pOa2tDOTMtR1loV2ctZFRSbE42TTNQSmx0cVFiNWtRMTBvZzZDaldvRzhFdER3WlBMU3dOdE8tNFRhZEN2ZDFtUFBxMzJIUzBpcUItODQxYnFFMWVDVlHSAeABQVVfeXFMT2VERndkbWtzekp5dDVQVWxkOUlDdlFMb2Ixc1k0SDNESzhKdlNXRFMzMm1FTlRnVXloT2ZaeFJWUVpVMS1TdGZrV0pzRUViZUFXRkhqVkxCR1EwZkhwOFBXcEV6TUgtYWlIQU5XdU5IY3pyZ1RBcjRpU0RpbUhCMng2Uk1EWHZFMndma0F0Ykg0SjZnblJtUDFuR0JVUUxjSkdTeVp6SVcwQVdEbkVldGVER09kYnNmc2FNMzFsLW5JX25reE1kQTdDY1p1MGRINzk1WThYLVNsTGNFVUVCZ0s?oc=5)
-
-2026-12-09 <span class="news-indication-tag">doença meningocócica</span>
-
-<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFN6UWhTUElDZ2tYaDlHTENqUFJINXBCZnpNc2g0cDZMeHM0NXBqaFZjdHAxTEVnQlFGMDljVjRQTGJFNEZTdXlRLXRaR0tfQVB3VjYwSkF0d09zS1RiUmtrblluMk5XbzIzNVdxd1dZamdQcURaSm9kR0pOa2tDOTMtR1loV2ctZFRSbE42TTNQSmx0cVFiNWtRMTBvZzZDaldvRzhFdER3WlBMU3dOdE8tNFRhZEN2ZDFtUFBxMzJIUzBpcUItODQxYnFFMWVDVlHSAeABQVVfeXFMT2VERndkbWtzekp5dDVQVWxkOUlDdlFMb2Ixc1k0SDNESzhKdlNXRFMzMm1FTlRnVXloT2ZaeFJWUVpVMS1TdGZrV0pzRUViZUFXRkhqVkxCR1EwZkhwOFBXcEV6TUgtYWlIQU5XdU5IY3pyZ1RBcjRpU0RpbUhCMng2Uk1EWHZFMndma0F0Ykg0SjZnblJtUDFuR0JVUUxjSkdTeVp6SVcwQVdEbkVldGVER09kYnNmc2FNMzFsLW5JX25reE1kQTdDY1p1MGRINzk1WThYLVNsTGNFVUVCZ0s?oc=5)
-
----
+## Notícias relacionadas (17)
 
 ### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
 

@@ -57,6 +57,18 @@
       "count": 10
     }
   ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Notícias sobre Acyclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Notícias sobre covid longa (sequela of covid-19)",
+      "count": 1
+    }
+  ],
   "/drugs/adapalene/": [
     {
       "url": "/news/adapalene/",
@@ -107,7 +119,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amiodarone/": [
@@ -155,12 +167,12 @@
     {
       "url": "/news/armodafinil/",
       "title": "Notícias sobre Armodafinil",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/artemether/": [
@@ -203,12 +215,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Notícias sobre AZATHIOPRINE",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/baclofen/": [
@@ -437,31 +449,31 @@
     {
       "url": "/news/carfilzomibe/",
       "title": "Notícias sobre CARFILZOMIBE",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Notícias sobre melanoma",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/carisoprodol/": [
     {
       "url": "/news/carisoprodol/",
       "title": "Notícias sobre CARISOPRODOL",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/celecoxib/": [
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -538,24 +550,24 @@
     {
       "url": "/news/clonazepam/",
       "title": "Notícias sobre CLONAZEPAM",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clopidogrel/": [
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -637,17 +649,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/desogestrel/": [
@@ -666,7 +678,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Notícias sobre Diazepam",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -676,7 +688,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/diazoxide/": [
@@ -991,12 +1003,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "Notícias sobre Iodixanol",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1008,7 +1020,7 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/alopecia/",
@@ -1018,7 +1030,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1189,17 +1201,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1329,12 +1341,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Notícias sobre MIDAZOLAM",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/milrinone/": [
@@ -1365,12 +1377,12 @@
     {
       "url": "/news/modafinil/",
       "title": "Notícias sobre Modafinil",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mometasone/": [
@@ -1722,17 +1734,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/secnidazole/": [
@@ -1888,12 +1900,12 @@
     {
       "url": "/news/thiocolchicoside/",
       "title": "Notícias sobre Thiocolchicoside",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tiabendazol/": [
@@ -1912,12 +1924,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/congenital-human-immunodeficiency-virus/",
@@ -1994,12 +2006,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Notícias sobre Tryptophan",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vandetanib/": [
@@ -2052,12 +2064,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Notícias sobre Volanesorsen",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Notícias sobre doença meningocócica (meningococcal infection)",
-      "count": 15
+      "title": "Notícias sobre meningite meningocócica (meningococcal infection)",
+      "count": 14
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",

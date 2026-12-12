@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>9 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [FAVOO realiza colação de grau e celebra trajetória de seus acadêmicos - Folha do Sul](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXlYVjRLOEZuTl9ZWHBVQTdqTjQzZXpPRzFJSlJ3dG85REYxS3RzQjBUcloyazRmcUF2bjNlUFl3OEx6OEFwZjBMVDNrLTNZMjc2RDhYTENkUmZoRkpEeGF4eXpKOXdUS2dDYXRqTjRqSkh5LVBzYkduQmhoYTBWd2pDMG9KbUVGYWJhTDMwLWhWTWl3WmV0Y2JZSEJtY2ttb2Qw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">CELECOXIB</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Folha do Sul](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXlYVjRLOEZuTl9ZWHBVQTdqTjQzZXpPRzFJSlJ3dG85REYxS3RzQjBUcloyazRmcUF2bjNlUFl3OEx6OEFwZjBMVDNrLTNZMjc2RDhYTENkUmZoRkpEeGF4eXpKOXdUS2dDYXRqTjRqSkh5LVBzYkduQmhoYTBWd2pDMG9KbUVGYWJhTDMwLWhWTWl3WmV0Y2JZSEJtY2ttb2Qw?oc=5)
+
+---
 
 ### [Reumatologia do HC-UFU celebra 40 anos com lançamento de livro e reforça atendimento à população - Comunica UFU](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG9TNjhzb19CWTU1WG5tYjlXWTVlTXlwY05XUHh2YnVLVjhHOG5meWY5bUJXNW1yQndsN2NFYjBSc0ZfZEVZcmJ3amI4dnJlcU1CRjhVdUhDT21RT1pqdEgySlB3cnY4b3dQODdiQXM4MHdtQkwtb0tBTUxHakhoM1BMOV8tam9WX0hYLUUwNDV0ZlM4dWFXY0RWQU1ZcVNWODc2MlMtclZxNXFyNU5vX0dkNA?oc=5)
 

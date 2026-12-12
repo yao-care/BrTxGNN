@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre gripe (influenza). 16 notícias, 2 medicamentos relacionados."
 permalink: /news/influenza/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre gripe (influenza)
@@ -69,7 +69,7 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1CblFoQm
 
 2026-12-09
 
-Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5)
+Fonte: [NCNews](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5)
 
 ---
 
