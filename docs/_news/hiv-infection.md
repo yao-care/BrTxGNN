@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre AIDS (HIV infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AIDS (HIV infection). 18 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AIDS (HIV infection). 19 notícias, 3 medicamentos relacionados."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> tem atualmente <strong>18 notícias</strong> e 3 medicamentos relacionados.
+<strong>AIDS (HIV infection)</strong> tem atualmente <strong>19 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «AIDS» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
+
+### [Boa notícia: Cidade de São Paulo registra zero caso de transmissão vertical do HIV pela primeira vez em 41 anos - Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+2026-12-11
+
+Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+---
 
 ### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
 

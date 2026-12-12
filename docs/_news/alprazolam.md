@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>20 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>24 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (24)
 
 ### [Ortossonia: por que monitorar o sono com relógios e anéis inteligentes pode atrapalhar o descanso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
 
@@ -43,6 +43,26 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <span class="news-basis">Relação: “ansiedade” → indicação original; “insônia” → indicação prevista «Insônia (insomnia (disease))» (L4)</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
+
+---
+
+### [Passagem de ano pode intensificar ansiedade e frustração, explica psiquiatra - Portal Diário do Aço](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1oWVlZaGs0eDZBaFEzYVRDQXIyWlg1d2ZJV3JQY2l6WWM1S0I0TG45SjZOdzlIalZUc01DcUtwS3dqQWMxVURRXzZvNm9xMkwxd0FlTFI0N184eTU3S1hQWUNzUjB3UmJfSXdlRDNLZ0tBMUpyc3dVRV9lUmpaeUZDNUdwV0d3VWcycWNrUDZVQ01RcW4tdi1kLXBQQl81RHZleTRiWHFEcVFDb3YyeWhXMzdrQ25sTWNNNzZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Portal Diário do Aço](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1oWVlZaGs0eDZBaFEzYVRDQXIyWlg1d2ZJV3JQY2l6WWM1S0I0TG45SjZOdzlIalZUc01DcUtwS3dqQWMxVURRXzZvNm9xMkwxd0FlTFI0N184eTU3S1hQWUNzUjB3UmJfSXdlRDNLZ0tBMUpyc3dVRV9lUmpaeUZDNUdwV0d3VWcycWNrUDZVQ01RcW4tdi1kLXBQQl81RHZleTRiWHFEcVFDb3YyeWhXMzdrQ25sTWNNNzZR?oc=5)
+
+---
+
+### [El Niño e a ansiedade: crises climáticas também podem afetar a saúde mental - Bem Paraná](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXo0bzdQR0psZ1A3aEhDd3JOOXlkSWVwdGJRSjJHdEt5bDhkXzdXWDNDRjBDZUVCRHIteHIxenJqTlN0VldrVmRXUnFSeXlacjRuUjRHOTlpTEJBa2UtU29xOWNHa2VyODlGSDJXY0ZuYS1YbmhXeVN5M0lZQ3AxYllPNWN4c3NnWVFLQUM3dndIRXR6b0VmUGxmUDR4QnBWSmZsUGdjN1pFV2FTY2lyemhCS3g2VDFFQlhqSElwbzFlV1psdnBEX9IBzgFBVV95cUxNdUdtSDBmVmxDM1JCTUtwWGxQcUdPd1FUcE5hRWtNaElfQldFZGh0a3doblRta1c3NzRuc2x1WExNQWtub0xHc0RqN21HWHRGMFBNMWZWWVQ0RE5nbUpVX0Y4bUY5QlBYVU44Y1dBNm55cmoydFNfSXFDaER3aWJpRnRLN3Nmb19FRjlVc0thaV9wOHRjWjRnczZUMFJvSDNRZEozY2x3VjlHTkhaaXU4eG1WaTlORkhxSWFMVXliRmJOQzNFTXNwWkprcUFlZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXo0bzdQR0psZ1A3aEhDd3JOOXlkSWVwdGJRSjJHdEt5bDhkXzdXWDNDRjBDZUVCRHIteHIxenJqTlN0VldrVmRXUnFSeXlacjRuUjRHOTlpTEJBa2UtU29xOWNHa2VyODlGSDJXY0ZuYS1YbmhXeVN5M0lZQ3AxYllPNWN4c3NnWVFLQUM3dndIRXR6b0VmUGxmUDR4QnBWSmZsUGdjN1pFV2FTY2lyemhCS3g2VDFFQlhqSElwbzFlV1psdnBEX9IBzgFBVV95cUxNdUdtSDBmVmxDM1JCTUtwWGxQcUdPd1FUcE5hRWtNaElfQldFZGh0a3doblRta1c3NzRuc2x1WExNQWtub0xHc0RqN21HWHRGMFBNMWZWWVQ0RE5nbUpVX0Y4bUY5QlBYVU44Y1dBNm55cmoydFNfSXFDaER3aWJpRnRLN3Nmb19FRjlVc0thaV9wOHRjWjRnczZUMFJvSDNRZEozY2x3VjlHTkhaaXU4eG1WaTlORkhxSWFMVXliRmJOQzNFTXNwWkprcUFlZw?oc=5)
 
 ---
 
@@ -56,6 +76,26 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2
 
 ---
 
+### [Quadro Pensando Bem: psicóloga explica sobre os sintomas de transtorno de ansiedade social](https://news.google.com/rss/articles/CBMikAJBVV95cUxOVjF0VTJZV3N2bVJRZXQxREZiMG9BTEM0WGw1eUloamhQdDAwQjB5aWtPY0hpOWt5d2Y2Z2gyaF8yaEVORGgyWXluakptV2hTVGNqeHBKdl80RGNJVF9ycjZDSEFNbjk3dDd1NnIwVnA1cDdwT3FCY3c1cEkzTlBzUzgydEZ2YXo4ZHNXcWFiRVVfdEhhWGRtNWlhUFpwTlFlSzYyZHBGNGVEQVlSb09iM3JxcmFWQnhmQXVMWXBSbnV6Y054dGc1TVJSdnA3OVJUSDRNd2tHLVI1NEVKRkZqSlN0dTFKclA2LUtFcDFOekdGcEhMZ0dUQVBSMVIybFlQdTRQeDBweEV1NVdNTjlWa9IBkAJBVV95cUxOVjF0VTJZV3N2bVJRZXQxREZiMG9BTEM0WGw1eUloamhQdDAwQjB5aWtPY0hpOWt5d2Y2Z2gyaF8yaEVORGgyWXluakptV2hTVGNqeHBKdl80RGNJVF9ycjZDSEFNbjk3dDd1NnIwVnA1cDdwT3FCY3c1cEkzTlBzUzgydEZ2YXo4ZHNXcWFiRVVfdEhhWGRtNWlhUFpwTlFlSzYyZHBGNGVEQVlSb09iM3JxcmFWQnhmQXVMWXBSbnV6Y054dGc1TVJSdnA3OVJUSDRNd2tHLVI1NEVKRkZqSlN0dTFKclA2LUtFcDFOekdGcEhMZ0dUQVBSMVIybFlQdTRQeDBweEV1NVdNTjlWaw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMikAJBVV95cUxOVjF0VTJZV3N2bVJRZXQxREZiMG9BTEM0WGw1eUloamhQdDAwQjB5aWtPY0hpOWt5d2Y2Z2gyaF8yaEVORGgyWXluakptV2hTVGNqeHBKdl80RGNJVF9ycjZDSEFNbjk3dDd1NnIwVnA1cDdwT3FCY3c1cEkzTlBzUzgydEZ2YXo4ZHNXcWFiRVVfdEhhWGRtNWlhUFpwTlFlSzYyZHBGNGVEQVlSb09iM3JxcmFWQnhmQXVMWXBSbnV6Y054dGc1TVJSdnA3OVJUSDRNd2tHLVI1NEVKRkZqSlN0dTFKclA2LUtFcDFOekdGcEhMZ0dUQVBSMVIybFlQdTRQeDBweEV1NVdNTjlWa9IBkAJBVV95cUxOVjF0VTJZV3N2bVJRZXQxREZiMG9BTEM0WGw1eUloamhQdDAwQjB5aWtPY0hpOWt5d2Y2Z2gyaF8yaEVORGgyWXluakptV2hTVGNqeHBKdl80RGNJVF9ycjZDSEFNbjk3dDd1NnIwVnA1cDdwT3FCY3c1cEkzTlBzUzgydEZ2YXo4ZHNXcWFiRVVfdEhhWGRtNWlhUFpwTlFlSzYyZHBGNGVEQVlSb09iM3JxcmFWQnhmQXVMWXBSbnV6Y054dGc1TVJSdnA3OVJUSDRNd2tHLVI1NEVKRkZqSlN0dTFKclA2LUtFcDFOekdGcEhMZ0dUQVBSMVIybFlQdTRQeDBweEV1NVdNTjlWaw?oc=5)
+
+---
+
+### ["O medo vem, não tenho como controlar": documentário de GZH retrata relação entre previsão de chuva e ansiedade climática no RS](https://news.google.com/rss/articles/CBMivAJBVV95cUxQV0dkWXBhYjcwWllvcWRkNW5jQ2tOVHNhaXNfODJ2T2xTRDVrMEVfLXNSalRoU2lMRHNla0lpU19IUHh0SEQ2UFhyQjlPNEtfVkxUZE5IemRNanFYUFJEaS1vS1B0eVBPMWhIVm9BV3c2WjNrcGFEQ3M3SUxaZzJCMXBfRFF6MzFEeHFJZVVVMjRPQkNlWGpUR25FUHQxU2lLWjllYTlVcHJZTHJrUUFXSTBwXzhHcXZ6N3J6Z2dBa2xxWk4wVnppSTBaUVRDM3p1bTJqdXNmNGFjbEctTWpVdlVZTW4tVzlaeTdhRG5QbnBSbjEtS1dSdXJWX3Z4M3ZxUjdQblpnZFNLekZQOF9YX0FENU9ldF9SRkgySDl1RmtWVUlVWC1VTUhUTTIzR2w4Tms1Qk9ZWS1VaGZN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [GZH](https://news.google.com/rss/articles/CBMivAJBVV95cUxQV0dkWXBhYjcwWllvcWRkNW5jQ2tOVHNhaXNfODJ2T2xTRDVrMEVfLXNSalRoU2lMRHNla0lpU19IUHh0SEQ2UFhyQjlPNEtfVkxUZE5IemRNanFYUFJEaS1vS1B0eVBPMWhIVm9BV3c2WjNrcGFEQ3M3SUxaZzJCMXBfRFF6MzFEeHFJZVVVMjRPQkNlWGpUR25FUHQxU2lLWjllYTlVcHJZTHJrUUFXSTBwXzhHcXZ6N3J6Z2dBa2xxWk4wVnppSTBaUVRDM3p1bTJqdXNmNGFjbEctTWpVdlVZTW4tVzlaeTdhRG5QbnBSbjEtS1dSdXJWX3Z4M3ZxUjdQblpnZFNLekZQOF9YX0FENU9ldF9SRkgySDl1RmtWVUlVWC1VTUhUTTIzR2w4Tms1Qk9ZWS1VaGZN?oc=5)
+
+---
+
 ### [Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdTk4Wk9zaWxVMkU5UTM3b3hDVUtJSk1IYTVOWVJVUW02NzJ1OEVMSXVCTlUwQV8tUWRuMEhEQnE0OWdXQnR2WE9idndKYm1QbTlSVkhhZ2ZMZjdnUG53VDZYb9IBaEFVX3lxTE42cUp4d0dSaXdmTkZEblk0cm96T1dlTlk5cEtLUGVGeGxpV1BnU3BKaENMMDF6RmdDeUhIM2RDWmxNbWlJRENnYzJYa1daOWt2cHNyelJWTFBDYWN0czhFMENPU3pNZ2NE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ansiedade</span>
@@ -63,6 +103,16 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3JPQml3d05Md2
 <span class="news-basis">Relação: “ansiedade” → indicação original</span>
 
 Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdTk4Wk9zaWxVMkU5UTM3b3hDVUtJSk1IYTVOWVJVUW02NzJ1OEVMSXVCTlUwQV8tUWRuMEhEQnE0OWdXQnR2WE9idndKYm1QbTlSVkhhZ2ZMZjdnUG53VDZYb9IBaEFVX3lxTE42cUp4d0dSaXdmTkZEblk0cm96T1dlTlk5cEtLUGVGeGxpV1BnU3BKaENMMDF6RmdDeUhIM2RDWmxNbWlJRENnYzJYa1daOWt2cHNyelJWTFBDYWN0czhFMENPU3pNZ2NE?oc=5)
+
+---
+
+### [Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
 
 ---
 
@@ -83,16 +133,6 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb190TTk
 <span class="news-basis">Relação: “ansiedade” → indicação original</span>
 
 Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmZRZU5nY01KWFlaVXJBeXd2eGZTVEhvUFpOY1o1SXFzallac19URTM3cjUyQ0ZwZVBlTWJRXzBwbUxhQTF0NmhqNmdpUkZrNllWd3pCaTl3b2dXRHlVelZOeXRibjBON1ZOWTF5UEFOWXNidmowTEdoVmp0MzgxeU1mQ3lWWXdqd0ZlRWxwVWtzT0VySEh0ekZfN04wZ0ZUUTk2aXkyTUh5Zw?oc=5)
-
----
-
-### [Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação original</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVacDE5T2hscWJjRGFDS0ZqaXYtSVFkSE1Ga3E5NlFmUFE1aEIwem10NXR4QkV3NGZkY2VBQjZ3R1Bfd3BmVjZEVVZhaFloU1plak5uRVVURjdoZXdicWw2aXVtX29WbVRBemN6VlpoNWI2M3l0NktrbXJxN01tSmtQU1kxNU83NWpKOWxEdTBvU2NaMFJqVWR0Vl9YaDFUT1Y1STZQLTZJdHFZSVE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>28 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>30 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (30)
+
+### [Boa notícia: Cidade de São Paulo registra zero caso de transmissão vertical do HIV pela primeira vez em 41 anos - Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span> <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5); “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+---
+
+### [São Paulo zera transmissão vertical do HIV em 2026, feito inédito desde 1985](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
+
+2026-12-11 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
+
+---
 
 ### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
 

@@ -1,16 +1,133 @@
 ---
-layout: id_redirect
-permalink: /news/fentanyl/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre FENTANYL"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com FENTANYL. 2 indicações previstas."
+permalink: /news/fentanyl/
+last_modified_at: 2026-12-12
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fentanyl/">
-<meta http-equiv="refresh" content="0; url=/drugs/fentanyl/">
-<script>location="/drugs/fentanyl/"</script>
-<a href="/drugs/fentanyl/">/drugs/fentanyl/</a>
-</html>
+
+# Notícias sobre FENTANYL
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre FENTANYL?">
+<strong>FENTANYL</strong> tem atualmente <strong>5 notícias</strong> e 2 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para FENTANYL com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (2)</strong>:<ul>
+<li>síndrome nefrogênica de antidiurese inapropriada (nephrogenic syndrome of inappropriate antidiuresis)</li>
+<li>Síndrome de Tourette (Tourette syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fentanyl/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (5)
+
+### [O que é a síndrome de Tourette? Entenda por que Lula vetou o projeto que a reconhecia como deficiência - O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
+
+---
+
+### [Lula veta projeto que previa reconhecimento automático da síndrome de Tourette como deficiência - Ilhéus Eventos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk1oSmE5dDJjRkVHdDk2MTZtdm45ZFI0WFQ5ejFOc0lIZnE4Wk5RQ1VGd0hjZG5wbGFnLWtkRFg3eVdPQkNKTG8xYUZrNHdIRnNBMDF3bWhCSFBUc3I3cEd2ZExUQnpJYnI3TjZCSy02VkJzdlZPNkY1UzYxOTBMSXVwYUhFV2t1UEhPcHhKWkdGcXg0Vk9ERGwyWW9laldvaHBFXzhTWklkTlhiYkt1aWdtakFoTE9LMi1sVjlfNGlXbXdJX2JZaTl4dVpJbVZhYnFWcWFUcFRMdzg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Ilhéus Eventos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk1oSmE5dDJjRkVHdDk2MTZtdm45ZFI0WFQ5ejFOc0lIZnE4Wk5RQ1VGd0hjZG5wbGFnLWtkRFg3eVdPQkNKTG8xYUZrNHdIRnNBMDF3bWhCSFBUc3I3cEd2ZExUQnpJYnI3TjZCSy02VkJzdlZPNkY1UzYxOTBMSXVwYUhFV2t1UEhPcHhKWkdGcXg0Vk9ERGwyWW9laldvaHBFXzhTWklkTlhiYkt1aWdtakFoTE9LMi1sVjlfNGlXbXdJX2JZaTl4dVpJbVZhYnFWcWFUcFRMdzg?oc=5)
+
+---
+
+### [O que provoca a síndrome de Tourette e por que Lula vetou seu reconhecimento como deficiência? - O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
+
+---
+
+### [Lula veta projeto que reconhece síndrome de Tourette como deficiência para todos os fins - Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+---
+
+### [Lula veta reconhecimento automático de Tourette como deficiência - Rede Onda Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQnBsWURQZW5CX2cxRFpGaEhETEJqWjlYaHUzRlFrRk9qajgzOHFZcXV4X0RqaHpaVFgwckpnUkR0M0VnREtQcTVNSjRNTGU4Q0tuU2lGZS1SdDV6UkRHOC15bmFtbXh3TVNCN1ZTaVR3THYteW9PczNkR2YzWWNueTNCdnB6MEY3ZFNIanIwaFMxa0dZM2pHUWtTa3lCMEFLR0FxelljNA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Rede Onda Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQnBsWURQZW5CX2cxRFpGaEhETEJqWjlYaHUzRlFrRk9qajgzOHFZcXV4X0RqaHpaVFgwckpnUkR0M0VnREtQcTVNSjRNTGU4Q0tuU2lGZS1SdDV6UkRHOC15bmFtbXh3TVNCN1ZTaVR3THYteW9PczNkR2YzWWNueTNCdnB6MEY3ZFNIanIwaFMxa0dZM2pHUWtTa3lCMEFLR0FxelljNA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Bursite ou tendinite? Ortopedista de Natal explica como diferenciar as dores no ombro - Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+---
 
 ### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
 

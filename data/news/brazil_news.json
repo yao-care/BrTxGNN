@@ -1,10 +1,22 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-12T08:25:22.109024+00:00",
-  "total_fetched": 95,
-  "unique_count": 93,
-  "health_related_count": 38,
+  "fetched_at": "2026-12-12T09:51:43.554079+00:00",
+  "total_fetched": 102,
+  "unique_count": 100,
+  "health_related_count": 44,
   "news": [
+    {
+      "id": "a5acfd9ec773",
+      "title": "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana - G1",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTVpuRm5iZGtSNjZUT2QycU1aQnY0S3d2RW1vWlg0ZGUyWGF1UU1oVzdzYjc2am41NUlaQ3RJcHIxUm1ENDZMaTNlMzE4OHpQenRaa0lrNHdSVUZ3aGZ0cjM2RTAzNDhXOEZ5a19xTkE4MmtKbmZxQzdtakRZZVdFNGN0VlNXTnBycE04TTVlNWpLWURuZHdMS19rWXFabXRheWllVHRzSlIzZmxKb1FfYi15QS1QMGFDaG5UekJwdmJtcVFJRy1WLWZVWXo3RjJGLWx2bWdOVm14N2hndzZOOGxBdjBIcklleHVUaVZqNWlFYVFkcDY40gGGAkFVX3lxTE1Jb1cyci1KcmFvWnZkdmxqYWJoUVo5RjlHS0plRGxESUpCRHg2VFpwaTJWWkhVNTAzTjFzX3NlREt1dnVEU3Bqb0RNZk9HWXkxNHdPQVZvVXNLa2RQY1NnSllSSTZMUHFORUlHSENSenVJUWx3WFNuSklFeXp6ZnJIR3dtZ2pLMXgtMjhyejhqUXg2clo1cm16bW5OTUl5cXctRzRFTmdtcFE2WEthSDZjMklYQ2xQbnBObEtzM0g5MmdJd2QtUTZOcDhUT25INGRvUklGQ3dzN2xUNjdpemh5WDMzVnAydVdXNW9nWEVvcHphU0xFZmJYaGlXeFN4UzlUSnBLM1E?oc=5"
+        }
+      ]
+    },
     {
       "id": "8632b72f98b2",
       "title": "O que diz a sociologia criminal sobre a psique de Daniel Vorcaro, o 'Homem do Ano' - O GLOBO",
@@ -30,6 +42,18 @@
       ]
     },
     {
+      "id": "d6f1d734fb2b",
+      "title": "12 maneiras de reduzir o risco de Alzheimer - Portal Drauzio Varella",
+      "published": "2026-12-11T20:52:22+00:00",
+      "summary": "12 maneiras de reduzir o risco de Alzheimer&nbsp;&nbsp;Portal Drauzio Varella",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXZqN2RuYlJvY2l1YzRfWGlVai1iMUhweDVzMGIyeDNIZERWa3U4Qk9ORXNDeXA5MGFmTGJYMGZaRmZ0NG9XeFVyTkhSNEVYdlM5Qnhfak9FVWg5a0tBZ1FzRndFRXpIbUQtSnIzNk5fZk1KejZRaTVEMUxZamx6bWpDNnJRWGNKci1QcWFkOXFNY0ZwTlQ3YmRaN18yczM5VHU4c3JSZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a51ca001b03c",
       "title": "Melanoma pode surgir nos pés, mãos e unhas; veja sinais que costumam passar despercebidos - Jornal Correio",
       "published": "2026-12-11T19:52:34+00:00",
@@ -50,6 +74,18 @@
         {
           "name": "UOL Notícias",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0N6clNZTHNRLVJ6Z2NaSERXMXlxRVFJM2NWQ20tcVNjVkNWTTBzSXNlcjQ4b1U0LVNqSGt0OVpPcFNqT1dIWmlORU5WODBDVVZIazVwWVpmci1UOHIwWTE0Tk52M2dST29jMmlBV3EySDVuSjh3NUlDVWxtNUU2Z2pjbUVpcHE2ODM5TzhoTkNhMEpfSmlXVnppR19kZVJ2LXhHd1daSmVIMzRaM0RJeVhnWlZERVZ4UElyVS03enlkeHliVjZWUnVORFFfV3RvMWNZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b82f19c92a0a",
+      "title": "Mulher de 39 anos morre após descobrir que dores na costas frequentes eram sintoma de câncer avançado - O GLOBO",
+      "published": "2026-12-11T19:44:54+00:00",
+      "summary": "Mulher de 39 anos morre após descobrir que dores na costas frequentes eram sintoma de câncer avançado&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aWpBRF9tRW9VZDFDMUl6VWNIRWZ0NzVnYl9NbUF3Nl9mUGYyTXdPNzJvR0dPX25oREJRQ051c2JTX1J3VnY2WDVCQ05PRVFCVk56b1NNYms0d2xfTGMzQkxhZGo2VThaNVUtRzhkUkpCcUpKUDV6eV92N19fb2N6ZTZSeUJacE53VWpqVHBPUW1sUHhVNEY2RFRpUjR3d0J4M3Rhem5YTFpKaXg3Wk9ZTF9Ec3o2SUUwa0lSazVIeERLbWdjTGxjVVRVV0h1d2FES0d6SnVqVFBJZGhNeTE5aXhQYjA5aDl30gH8AUFVX3lxTE1icXhQRm1hdHhJSmVocU9SRVhPRWVvZVBOZVVwS3BDU0laaFk2VkZOeFp1ZW1TQUJYeTNqN212c3lFOVJ5VG1kbTBjUXdXZlJHQ3BwVTFPa0Y1TFkwVzBrMnRkcG5SNzRWYWlSX2ZSWGY0NmFpbDFlS0xoLVN0VkttQ1dPZTdXTzU5dkhRVDJIaGVaSlhVT29Oa3hGR1dXVG52WjlPMlhMVHZPVDlwMjZ5bWRjZVlzWmcySFVqWDFPUmVDdVVDQ1U2QWRRcGhnbWxfalFDYnVsUGR4SDhKdWw3ZlQ4Q0VVcEFkLXdIZ0NTRk05WDlsdnZ5a2JSaw?oc=5"
         }
       ]
     },
@@ -110,6 +146,18 @@
         {
           "name": "Campo Grande News",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFFNaTdYakZqcUZ5WUJTX0VseGtWbEdYV2NjaEJXZzkxX04xdGt3WnBrdURGX3dNcHZaYkZvOFR3WTBqclc4V2RUX3g1LUIyZXJ2d3FkZ1hQTGpwVzNxRU5tQmlIQVJFSWQ0Zk1zQllqNkx3WHpZX0cyOWxFai1jcmdVQzBOUUpIRHE1ampselNhYkk1Z2lCMy1FRlRqX2hvX1Nub3Q2a1lVcGo3VGV6Yy1CcU9pZ1JMUUE1X3ZKcjl1eUNMeXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6a28bc42118c",
+      "title": "Quanto tempo o fígado leva para se recuperar dos danos do álcool? - Metrópoles",
+      "published": "2026-12-11T13:01:00+00:00",
+      "summary": "Quanto tempo o fígado leva para se recuperar dos danos do álcool?&nbsp;&nbsp;MetrópolesExceder 4 doses de álcool em apenas um final de semana já aumenta risco de doença no fígado em 3 vezes; entenda&nbsp;&nbsp;O GLOBOSaiba quais os sinais de que o fígado está sobrecarregado&nbsp;&nbsp;G1Um hábito que silenciosamente 'destrói' o fígado durante o período do Ano Novo Lunar, frequentemente praticado por muitos bebedores inveterados.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEhtWjlmbmNiU203cmJ3OXIzVTV6QjdmaW1JRjd2TGI3TmlRNTJ1d1N6OEJNTXZHV0dfRUJ2My1Xbm83blBUTGFKSHN4Um1fbGxsdjJyTFJIZGE3M3J4ZW1lb0JWdDJDcko4MEllZ0xDQ21XMFBIOGZfeEV5cnMzOUV6aUhHY0QtM1NPalVZb0xqMGNQZTBOQjFLbnZRV3VweERxS3M1ZkdaQjVwdmZTczJpUG9qdGM?oc=5"
         }
       ]
     },
@@ -225,7 +273,7 @@
       "id": "057002440f1c",
       "title": "Cachorro-quente pode fazer você envelhecer mais rápido? Veja o que diz novo estudo - O GLOBO",
       "published": "2026-12-11T07:00:00+00:00",
-      "summary": "Cachorro-quente pode fazer você envelhecer mais rápido? Veja o que diz novo estudo&nbsp;&nbsp;O GLOBOAlimentos ultraprocessados ligados a envelhecimento biológico mais rápido&nbsp;&nbsp;EuronewsEstudo associa salsicha e outras carnes processadas ao envelhecimento acelerado&nbsp;&nbsp;Diário do Centro do MundoEstudo relaciona consumo de cachorro-quente e presunto a sinais de envelhecimento precoce&nbsp;&nbsp;Tribuna Online",
+      "summary": "Cachorro-quente pode fazer você envelhecer mais rápido? Veja o que diz novo estudo&nbsp;&nbsp;O GLOBOAlimentos ultraprocessados ligados a envelhecimento biológico mais rápido&nbsp;&nbsp;EuronewsEstudo relaciona consumo de cachorro-quente e presunto a sinais de envelhecimento precoce&nbsp;&nbsp;Tribuna OnlineEstudo associa salsicha e outras carnes processadas ao envelhecimento acelerado&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
           "name": "O GLOBO",
@@ -254,6 +302,18 @@
         {
           "name": "O GLOBO",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ0doeVpfaGhialdyd2tWUDVEZTczNnJEQ1hNc1VOLU5LOC1tNGVmcTQzVjJ1OFNKaVFKNEhRZ0JpT2Zsdk9QZHhwc19JcEx6S1lhQzRfQzVSWG1FWW5RN29aTVloNVhMRWtrU0JXT25VeFJUVW5qTFZ0UDVYcmowMTA2MzV6WUx4bjVTZ2RjQWdaZWE3Q3N0RlhLRURqaERRZjZjaTV5T1pNMVoyQzVnNzg5UnJ3TEZwWnp4cVBhRHFJUDFrUnfSAdQBQVVfeXFMTU5JVEJNNDFQUXM5NVQ5dElaZ20ybWxQenpPN1M5elYxWmJiUUthX2ZpV1FnT1FXUGxlTl9JTENOTzZPc1dPQlFhczZkSEk3UldLRFJRZllqVTBDQ1Y0LXhfSF9fUDBsMFpSOEtWLUdCZ2Y1NjlFbWI5QUFiQzBYdl9rRVJyR0RxM1lCbGhlMnZSemw0LXZVYTJVSDhXM2FUM0JYOVR6TzA2Sl9zUW9HYVgxWHFNYnV4YnNIUjZ0SmFIMnRtck9wQVRMMmxPVy1SMTBMdTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7085b3ef5503",
+      "title": "GCN: Hepatite A avança e Franca chega a 208 casos em 2026 - sampi.net.br",
+      "published": "2026-12-10T22:30:29+00:00",
+      "summary": "GCN: Hepatite A avança e Franca chega a 208 casos em 2026&nbsp;&nbsp;sampi.net.br",
+      "sources": [
+        {
+          "name": "sampi.net.br",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzNGb1NEdl84OUo3ZzBobGpnRFFXOWZORFJnUFk0d3NReUstRlVoa1JFMWVNOTA2TkhYZDlrQTYwbVduTWdWeGVtZ1NhclNkdlhtc3kzX3l5Njc4R2NrUFBtdXJKOE5WY01nMmNaNmJBeTU4YjhXVm1oYktaQTBmcDR5TEpfSlhFQlB1dHJuU1FWSFc4OF9wcjBjQkR4cEZVTHVQcGJDQnZZLTBVMHhpTFpPS0NrTnJJeVU5RmJB?oc=5"
         }
       ]
     },
@@ -306,6 +366,18 @@
       ]
     },
     {
+      "id": "99954fb3d6eb",
+      "title": "Ciência descobre como bactérias do intestino podem frear inflamações graves - Metrópoles",
+      "published": "2026-12-10T15:47:00+00:00",
+      "summary": "Ciência descobre como bactérias do intestino podem frear inflamações graves&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlVUMzl2WWJveDJ6Q1E5UFJPNG1NcHN2MjVzaU00Z3VjN0xxRk1yLXpzU0ZZUVc1cWRzUGVBcUM4N1BPeUZsT1VxSE5LQ0xyVUZGS0tvSmtjMWwtZVdYa3dlNnZENzVjU3JybEZaRHhGdUVjY3RtREtOeFdhc3FkTXF2bGtmU2FJaklGTlZ3dHM4emNoWl9jVk9fX3Q5bnF4eU14MzcyVG1NNmpx?oc=5"
+        }
+      ]
+    },
+    {
       "id": "89eb1d449506",
       "title": "Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril",
       "published": "2026-12-10T13:54:00+00:00",
@@ -330,6 +402,18 @@
       ]
     },
     {
+      "id": "4fca17bf87bc",
+      "title": "Vênus pode ter sido habitável por só 300 milhões de anos, diz estudo - Diário do Centro do Mundo",
+      "published": "2026-12-10T11:50:16+00:00",
+      "summary": "Vênus pode ter sido habitável por só 300 milhões de anos, diz estudo&nbsp;&nbsp;Diário do Centro do Mundo",
+      "sources": [
+        {
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlgwWllRaWhVcFRfUlcwZ2dIeGt5bWI1VW5NdGNUenBIZ0VuaGk3SEItdnhNUDZRdXdPWGcwbDVnNzhaWWw0WmxucWd2dm9NRmZDaG12U2hTTzk3SzhZMVZKMEFjYjlNU2hMTmFrbHIwajhHeUNEOWFKNms5VXVLZWRfMF9OOWtxdEVieERnU19HSDA4c1NkbzlPWHMzbGpoN1ZUaG01YXA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c65e8ae0589b",
       "title": "Norte Pioneiro tem quinta-feira abafada, com máxima de 31°C em Santo Antônio da Platina e risco de temporal - Tá No Site",
       "published": "2026-12-10T11:32:21+00:00",
@@ -338,18 +422,6 @@
         {
           "name": "Tá No Site",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa1FKbXJTOGVtZjduUmk0SmxkdmQyTG15bno2VVh2UGJkSVkyNUZjLUJfWF8zOUdWWGN5MzV5RWZ1RmR4RkFOZWE0VVlpV0UyRnAwaWJKYkpEV1p4NjRpYjdfNFFFRXFDa19DSFF5djFnbE1vdDdNQ01UVHVjeFNNazBtbWVKZW5XQ0ZNS0pfaTNJdDRVQlBCaDFIYkFscEtxaFVhbDFnWHZKdVQtVk5tUmNtWXN5eG96T3NpMVltclpmTjdwZWVCdVNGWURHekx4U0Eyb05OdnRRT3ZPZlVPdExXbllPVlE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bba48ce9cd4e",
-      "title": "Vênus pode ter sido habitável durante seus primeiros 300 milhões de anos - Folha de S.Paulo",
-      "published": "2026-12-10T09:00:00+00:00",
-      "summary": "Vênus pode ter sido habitável durante seus primeiros 300 milhões de anos&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOel9peTA4aW5wX2pDYkFQWEZaWGhEVk1qS2lPbEh3VFd0RjJjTXdjbmJuaVcxOUdEQlI0N1Z2VXBVbmUxS2U1WnpFOExreHkyWHUwVGxwUTMtZVRKNEdsOS1sNmFVVGZQRVZXb0Fic2dDM3RtOG40OHFuYmFwRG5SY3hRWFVTRWtob1RjdDFhX3J4cFZvQ1VqVExlbWNhWTlyMVdNakYyUXlNVXVCSXBJVGRhZXlSUnlkTTV1WnVqVWZzdw?oc=5"
         }
       ]
     },

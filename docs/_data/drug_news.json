@@ -109,12 +109,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Notícias sobre ALPRAZOLAM",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/insomnia/",
@@ -227,17 +227,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 10
+      "count": 16
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "Notícias sobre tabagismo (nicotine dependence)",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/belinostat/": [
@@ -307,12 +307,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Notícias sobre Biperiden",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/bosentan/": [
@@ -409,6 +409,18 @@
       "count": 1
     }
   ],
+  "/drugs/camphor/": [
+    {
+      "url": "/news/camphor/",
+      "title": "Notícias sobre Camphor",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
+    }
+  ],
   "/drugs/carbamazepine/": [
     {
       "url": "/news/carbamazepine/",
@@ -490,12 +502,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Notícias sobre Chlorambucil",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Notícias sobre câncer de pulmão (small cell lung carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/cilastatin/": [
@@ -562,7 +574,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/osteoarthritis/",
@@ -573,6 +585,11 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
       "count": 3
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Notícias sobre tendinite (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/clotrimazole/": [
@@ -596,16 +613,21 @@
     {
       "url": "/news/clozapine/",
       "title": "Notícias sobre Clozapine",
-      "count": 10
-    },
-    {
-      "url": "/news/bipolar-disorder/",
-      "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
-      "count": 5
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 7
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Notícias sobre transtorno bipolar (bipolar disorder)",
       "count": 5
     }
   ],
@@ -649,17 +671,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/desogestrel/": [
@@ -678,12 +700,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Notícias sobre Diazepam",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
@@ -736,11 +758,16 @@
     {
       "url": "/news/droperidol/",
       "title": "Notícias sobre Droperidol",
-      "count": 10
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 7
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
       "count": 5
     },
     {
@@ -758,6 +785,11 @@
     {
       "url": "/news/enflurane/",
       "title": "Notícias sobre Enflurane",
+      "count": 10
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
       "count": 5
     },
     {
@@ -838,6 +870,18 @@
       "count": 10
     }
   ],
+  "/drugs/fentanyl/": [
+    {
+      "url": "/news/fentanyl/",
+      "title": "Notícias sobre FENTANYL",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
+    }
+  ],
   "/drugs/fenticonazole/": [
     {
       "url": "/news/fenticonazole/",
@@ -871,12 +915,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Notícias sobre Flunitrazepam",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
-      "count": 18
+      "count": 22
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -1201,29 +1245,34 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/lornoxicam/": [
     {
       "url": "/news/lornoxicam/",
       "title": "Notícias sobre Lornoxicam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notícias sobre Cefaleia (headache disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Notícias sobre tendinite (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/lumacaftor/": [
@@ -1271,7 +1320,7 @@
     {
       "url": "/news/metamizole/",
       "title": "Notícias sobre Metamizole",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/gout/",
@@ -1282,12 +1331,22 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
       "count": 3
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Notícias sobre tendinite (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/methadone/": [
     {
       "url": "/news/methadone/",
       "title": "Notícias sobre Methadone",
+      "count": 10
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
       "count": 5
     },
     {
@@ -1558,6 +1617,18 @@
       "count": 3
     }
   ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Notícias sobre PREGABALIN",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Notícias sobre tendinite (tendinitis)",
+      "count": 1
+    }
+  ],
   "/drugs/prilocaine/": [
     {
       "url": "/news/prilocaine/",
@@ -1591,12 +1662,34 @@
     {
       "url": "/news/procaine/",
       "title": "Notícias sobre Procaine",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Notícias sobre fibromialgia (fibromyalgia)",
       "count": 8
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Notícias sobre tendinite (tendinitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/propofol/": [
+    {
+      "url": "/news/propofol/",
+      "title": "Notícias sobre Propofol",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
     }
   ],
   "/drugs/ramipril/": [
@@ -1734,17 +1827,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/secnidazole/": [
@@ -1924,17 +2017,17 @@
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/congenital-human-immunodeficiency-virus/",
       "title": "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/postmenopausal-atrophic-vaginitis/",
@@ -1952,6 +2045,18 @@
       "url": "/news/postmenopausal-atrophic-vaginitis/",
       "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
       "count": 1
+    }
+  ],
+  "/drugs/tizanidine/": [
+    {
+      "url": "/news/tizanidine/",
+      "title": "Notícias sobre Tizanidine",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notícias sobre Tourette (tourette syndrome)",
+      "count": 5
     }
   ],
   "/drugs/trabectedin/": [
@@ -1994,12 +2099,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Notícias sobre Trihexyphenidyl",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/tryptophan/": [

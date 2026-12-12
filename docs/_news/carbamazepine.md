@@ -37,6 +37,26 @@ Esta página combina as indicações previstas por IA para CARBAMAZEPINE com as 
 
 ## Notícias relacionadas (50)
 
+### [Mulher de 39 anos morre após descobrir que dores na costas frequentes eram sintoma de câncer avançado - O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aWpBRF9tRW9VZDFDMUl6VWNIRWZ0NzVnYl9NbUF3Nl9mUGYyTXdPNzJvR0dPX25oREJRQ051c2JTX1J3VnY2WDVCQ05PRVFCVk56b1NNYms0d2xfTGMzQkxhZGo2VThaNVUtRzhkUkpCcUpKUDV6eV92N19fb2N6ZTZSeUJacE53VWpqVHBPUW1sUHhVNEY2RFRpUjR3d0J4M3Rhem5YTFpKaXg3Wk9ZTF9Ec3o2SUUwa0lSazVIeERLbWdjTGxjVVRVV0h1d2FES0d6SnVqVFBJZGhNeTE5aXhQYjA5aDl30gH8AUFVX3lxTE1icXhQRm1hdHhJSmVocU9SRVhPRWVvZVBOZVVwS3BDU0laaFk2VkZOeFp1ZW1TQUJYeTNqN212c3lFOVJ5VG1kbTBjUXdXZlJHQ3BwVTFPa0Y1TFkwVzBrMnRkcG5SNzRWYWlSX2ZSWGY0NmFpbDFlS0xoLVN0VkttQ1dPZTdXTzU5dkhRVDJIaGVaSlhVT29Oa3hGR1dXVG52WjlPMlhMVHZPVDlwMjZ5bWRjZVlzWmcySFVqWDFPUmVDdVVDQ1U2QWRRcGhnbWxfalFDYnVsUGR4SDhKdWw3ZlQ4Q0VVcEFkLXdIZ0NTRk05WDlsdnZ5a2JSaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aWpBRF9tRW9VZDFDMUl6VWNIRWZ0NzVnYl9NbUF3Nl9mUGYyTXdPNzJvR0dPX25oREJRQ051c2JTX1J3VnY2WDVCQ05PRVFCVk56b1NNYms0d2xfTGMzQkxhZGo2VThaNVUtRzhkUkpCcUpKUDV6eV92N19fb2N6ZTZSeUJacE53VWpqVHBPUW1sUHhVNEY2RFRpUjR3d0J4M3Rhem5YTFpKaXg3Wk9ZTF9Ec3o2SUUwa0lSazVIeERLbWdjTGxjVVRVV0h1d2FES0d6SnVqVFBJZGhNeTE5aXhQYjA5aDl30gH8AUFVX3lxTE1icXhQRm1hdHhJSmVocU9SRVhPRWVvZVBOZVVwS3BDU0laaFk2VkZOeFp1ZW1TQUJYeTNqN212c3lFOVJ5VG1kbTBjUXdXZlJHQ3BwVTFPa0Y1TFkwVzBrMnRkcG5SNzRWYWlSX2ZSWGY0NmFpbDFlS0xoLVN0VkttQ1dPZTdXTzU5dkhRVDJIaGVaSlhVT29Oa3hGR1dXVG52WjlPMlhMVHZPVDlwMjZ5bWRjZVlzWmcySFVqWDFPUmVDdVVDQ1U2QWRRcGhnbWxfalFDYnVsUGR4SDhKdWw3ZlQ4Q0VVcEFkLXdIZ0NTRk05WDlsdnZ5a2JSaw?oc=5)
+
+---
+
+### [Câncer de pulmão: exame de sangue pode ajudar no diagnóstico precoce?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
+
+Fonte: [BandNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
+
+---
+
 ### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
@@ -514,26 +534,6 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNMci03UzVEV2
 <span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
 
 Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
-
----
-
-### [Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
-
----
-
-### [Procempa é premiada por IA para detectar câncer - Real News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGdaSkR0MTdLNUdjT3hlTC1UZjdVa25XWEUyT3BpdDJiZHRZZkhNT0RlX0J0Q2VNaDlRMWdMRkR6bVdpSXM3dUJSOWZ4SDNvbnRvOHRFM3NJdzdHV25mX0xjeFRYUzQxb0drbEtZenVwN3BCQndLTERQWHpSTk92SE9ycmdGN1hKSlNZS28tUUNoU3VBc2V1cEQxbGYzd3RKdE1mZXJiaWxhd3pEdmwxRER4UnYxYms?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm)» (L4)</span>
-
-Fonte: [Real News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGdaSkR0MTdLNUdjT3hlTC1UZjdVa25XWEUyT3BpdDJiZHRZZkhNT0RlX0J0Q2VNaDlRMWdMRkR6bVdpSXM3dUJSOWZ4SDNvbnRvOHRFM3NJdzdHV25mX0xjeFRYUzQxb0drbEtZenVwN3BCQndLTERQWHpSTk92SE9ycmdGN1hKSlNZS28tUUNoU3VBc2V1cEQxbGYzd3RKdE1mZXJiaWxhd3pEdmwxRER4UnYxYms?oc=5)
 
 ---
 

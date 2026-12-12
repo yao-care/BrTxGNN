@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 5 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 10 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>10 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (10)
+
+### [Projeto premia estudantes por campanhas contra o tabagismo - O Diário Interativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1V1TWFhQ0t4SFYwN2NLSUpmWmtFTmR2MW1kaGNhdXVRQ1FqdDdLT2xUZmlhLU5SbjlOb2tHYXg5andKWUN0c09qU2tmYnBtYmFtRFJyNHNJSHRBcm1fNXZ6TkhTekdIbUJ4c3o1d3FDS3Z2VG9JWTV0T3BqTUt6eGo4LWhQMl92Z2VVNjBDdWFyWDFUSmJrR2d0aE9HWjBs?oc=5)
+
+2026-12-12
+
+Fonte: [O Diário Interativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1V1TWFhQ0t4SFYwN2NLSUpmWmtFTmR2MW1kaGNhdXVRQ1FqdDdLT2xUZmlhLU5SbjlOb2tHYXg5andKWUN0c09qU2tmYnBtYmFtRFJyNHNJSHRBcm1fNXZ6TkhTekdIbUJ4c3o1d3FDS3Z2VG9JWTV0T3BqTUt6eGo4LWhQMl92Z2VVNjBDdWFyWDFUSmJrR2d0aE9HWjBs?oc=5)
+
+---
+
+### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+2026-12-11
+
+Fonte: [Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+---
+
+### [Itaguaí amplia programa de combate ao tabagismo para a Praia de Quatiquara - Jornal Atual](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1IbV9MUFR0MHJyWTIyMWFlNUUyTUpFd1JWSnlvam4zaXpmemt4RGFyWXpuU21xY1JVN0JCUXc5M01ic3QwUVFXRzd4S1J5eFJWLWMya1JkRWhSVnI3TmxRaGhPdlE5T05JVFJ3RzlWNXc4OWh4bWN5cXpGam1kd3FZb2VBaDA?oc=5)
+
+2026-12-11
+
+Fonte: [Jornal Atual](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1IbV9MUFR0MHJyWTIyMWFlNUUyTUpFd1JWSnlvam4zaXpmemt4RGFyWXpuU21xY1JVN0JCUXc5M01ic3QwUVFXRzd4S1J5eFJWLWMya1JkRWhSVnI3TmxRaGhPdlE5T05JVFJ3RzlWNXc4OWh4bWN5cXpGam1kd3FZb2VBaDA?oc=5)
+
+---
+
+### [Itaguaí amplia atendimento do programa de combate ao tabagismo - Prefeitura de Itaguaí](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdWalNxcklLaDRjcDZ3LUVNci04ZkZEQTdkcDhVT253V0ZvVlFJeXU3SndOcWZMTWVEUHBXVUlTZ2h0NUgtMUl5cDR4dEFad3NFX2hxdGZKVnJCY1hUVHBLR1ZIdDdwX05hMDQ3YV96eTd2VHZGajZPaWFEMDFLNlNaRDdHbmtOUzJ6OGFKbTNQU2FxdmltcVYzT19Qa3BtYzdTWUhPYUJXS2tG?oc=5)
+
+2026-12-11
+
+Fonte: [Prefeitura de Itaguaí](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdWalNxcklLaDRjcDZ3LUVNci04ZkZEQTdkcDhVT253V0ZvVlFJeXU3SndOcWZMTWVEUHBXVUlTZ2h0NUgtMUl5cDR4dEFad3NFX2hxdGZKVnJCY1hUVHBLR1ZIdDdwX05hMDQ3YV96eTd2VHZGajZPaWFEMDFLNlNaRDdHbmtOUzJ6OGFKbTNQU2FxdmltcVYzT19Qa3BtYzdTWUhPYUJXS2tG?oc=5)
+
+---
+
+### [Europa avança contra tabagismo com alternativas restritas no Brasil - Congresso em Foco](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGxzS2s3MjVOQjBuUnFydGJ2dnE5TVdKV1RBWFpkcENocDZzMU1ub3hWLU41UXFqRW16SEdNaGQ0UzI0TlpiRzh3UjdBZE9WcVFmc2dOenBTSnhaZHllZlhSNG5WY25SbzQ1T2JhSlFGN241OXlTOFBtSW5jQnlETmtBR2hfeTktQXZnVTk5RUQ2bHlTdEhuczRUWm1lYjRsYnhWZnZQZjFKbUpMQ0JxVGwzaHpOWW9q?oc=5)
+
+2026-12-11
+
+Fonte: [Congresso em Foco](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGxzS2s3MjVOQjBuUnFydGJ2dnE5TVdKV1RBWFpkcENocDZzMU1ub3hWLU41UXFqRW16SEdNaGQ0UzI0TlpiRzh3UjdBZE9WcVFmc2dOenBTSnhaZHllZlhSNG5WY25SbzQ1T2JhSlFGN241OXlTOFBtSW5jQnlETmtBR2hfeTktQXZnVTk5RUQ2bHlTdEhuczRUWm1lYjRsYnhWZnZQZjFKbUpMQ0JxVGwzaHpOWW9q?oc=5)
+
+---
 
 ### [Adolescentes dizem sim à saúde e abandonam o tabagismo - Agência Minas](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNPcFBmSXdLNFY5UlhXclZmaEMtZ3VydG90VmFXanRxM3k5eUxfV3pOMUhGaWU4SlN1MVBROEFIXy1EOXF1ZVpwUjNHMmJLcTRyUzJMRVNoUmEzRXk4eWpyTzh4RWJzUkRCVV9Ebm1sM1dfM2ZtTjdWV2lMaHoydVpBbHZfelczLWxwS1hlemZlMmJJN0hsLS0wdkVrS1dMM2R2Y3Nn?oc=5)
 

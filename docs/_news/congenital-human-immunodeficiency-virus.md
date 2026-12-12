@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 9 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 11 notícias, 1 medicamentos relacionados."
 permalink: /news/congenital-human-immunodeficiency-virus/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transmissão vertical do HIV (congenital human immunodeficiency virus)?">
-<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
+<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «transmissão ve
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (11)
+
+### [Boa notícia: Cidade de São Paulo registra zero caso de transmissão vertical do HIV pela primeira vez em 41 anos - Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+2026-12-11
+
+Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
+
+---
+
+### [São Paulo zera transmissão vertical do HIV em 2026, feito inédito desde 1985](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
+
+2026-12-11
+
+Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
+
+---
 
 ### [Montes Claros conquista certificação pela eliminação da transmissão vertical do HIV e selos ouro e bronze para hepatite e sífilis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWlNmdlp4NWs5U0drYXN4NHVsMGRla2ZOc3V6VGN4bEZOV2hxemJ5dV9JQ3NabFYxZE9sQTA2bFlCd1VuZlpSZlRVbHhFaGNZSE84OEZYcWhESFlQekdQbHNmWXZ6LTRlRHBoeUt6dWN5b0NaN2s4UkxJbHBQTWpxWElDTDN1V1dnRUVFN0RqdmlJdjY5OUg0U3ZjUlFsS1g1ZUpnUUplU0pyQ1lfYVUwYXVtN0p1ZVU1ZkpMd2pCUkFnVmU4dEd5bmZ4SFpWc2p2cDVCWkxnUjBpNmNTZF9heEVmSkR2ZUVZR0F5V0xzWUJ5SzJwVjl0dFktYw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+---
+
+### [Pessoas com TDAH tem 2 vezes mais chances de ter esses dois hábitos nocivos à saúde](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+---
 
 ### [Ortossonia: por que monitorar o sono com relógios e anéis inteligentes pode atrapalhar o descanso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
 

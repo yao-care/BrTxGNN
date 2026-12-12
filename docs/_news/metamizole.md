@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Metamizole. 9 indicações previstas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Metamizole?">
-<strong>Metamizole</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
+<strong>Metamizole</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Metamizole com as not
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
+
+### [Bursite ou tendinite? Ortopedista de Natal explica como diferenciar as dores no ombro - Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+---
 
 ### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
 

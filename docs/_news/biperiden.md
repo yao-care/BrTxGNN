@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Biperiden. 10 indicações previstas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre Biperiden
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Biperiden?">
-<strong>Biperiden</strong> tem atualmente <strong>5 notícias</strong> e 10 indicações previstas.
+<strong>Biperiden</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Biperiden com as not�
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+---
+
+### [Pessoas com TDAH tem 2 vezes mais chances de ter esses dois hábitos nocivos à saúde](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+---
 
 ### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
 

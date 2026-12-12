@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>10 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>16 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (16)
+
+### [Projeto premia estudantes por campanhas contra o tabagismo - O Diário Interativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1V1TWFhQ0t4SFYwN2NLSUpmWmtFTmR2MW1kaGNhdXVRQ1FqdDdLT2xUZmlhLU5SbjlOb2tHYXg5andKWUN0c09qU2tmYnBtYmFtRFJyNHNJSHRBcm1fNXZ6TkhTekdIbUJ4c3o1d3FDS3Z2VG9JWTV0T3BqTUt6eGo4LWhQMl92Z2VVNjBDdWFyWDFUSmJrR2d0aE9HWjBs?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [O Diário Interativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1V1TWFhQ0t4SFYwN2NLSUpmWmtFTmR2MW1kaGNhdXVRQ1FqdDdLT2xUZmlhLU5SbjlOb2tHYXg5andKWUN0c09qU2tmYnBtYmFtRFJyNHNJSHRBcm1fNXZ6TkhTekdIbUJ4c3o1d3FDS3Z2VG9JWTV0T3BqTUt6eGo4LWhQMl92Z2VVNjBDdWFyWDFUSmJrR2d0aE9HWjBs?oc=5)
+
+---
+
+### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5); “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
+
+---
+
+### [Pessoas com TDAH tem 2 vezes mais chances de ter esses dois hábitos nocivos à saúde](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+---
+
+### [Itaguaí amplia programa de combate ao tabagismo para a Praia de Quatiquara - Jornal Atual](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1IbV9MUFR0MHJyWTIyMWFlNUUyTUpFd1JWSnlvam4zaXpmemt4RGFyWXpuU21xY1JVN0JCUXc5M01ic3QwUVFXRzd4S1J5eFJWLWMya1JkRWhSVnI3TmxRaGhPdlE5T05JVFJ3RzlWNXc4OWh4bWN5cXpGam1kd3FZb2VBaDA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Jornal Atual](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1IbV9MUFR0MHJyWTIyMWFlNUUyTUpFd1JWSnlvam4zaXpmemt4RGFyWXpuU21xY1JVN0JCUXc5M01ic3QwUVFXRzd4S1J5eFJWLWMya1JkRWhSVnI3TmxRaGhPdlE5T05JVFJ3RzlWNXc4OWh4bWN5cXpGam1kd3FZb2VBaDA?oc=5)
+
+---
+
+### [Itaguaí amplia atendimento do programa de combate ao tabagismo - Prefeitura de Itaguaí](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdWalNxcklLaDRjcDZ3LUVNci04ZkZEQTdkcDhVT253V0ZvVlFJeXU3SndOcWZMTWVEUHBXVUlTZ2h0NUgtMUl5cDR4dEFad3NFX2hxdGZKVnJCY1hUVHBLR1ZIdDdwX05hMDQ3YV96eTd2VHZGajZPaWFEMDFLNlNaRDdHbmtOUzJ6OGFKbTNQU2FxdmltcVYzT19Qa3BtYzdTWUhPYUJXS2tG?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Prefeitura de Itaguaí](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdWalNxcklLaDRjcDZ3LUVNci04ZkZEQTdkcDhVT253V0ZvVlFJeXU3SndOcWZMTWVEUHBXVUlTZ2h0NUgtMUl5cDR4dEFad3NFX2hxdGZKVnJCY1hUVHBLR1ZIdDdwX05hMDQ3YV96eTd2VHZGajZPaWFEMDFLNlNaRDdHbmtOUzJ6OGFKbTNQU2FxdmltcVYzT19Qa3BtYzdTWUhPYUJXS2tG?oc=5)
+
+---
+
+### [Europa avança contra tabagismo com alternativas restritas no Brasil - Congresso em Foco](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGxzS2s3MjVOQjBuUnFydGJ2dnE5TVdKV1RBWFpkcENocDZzMU1ub3hWLU41UXFqRW16SEdNaGQ0UzI0TlpiRzh3UjdBZE9WcVFmc2dOenBTSnhaZHllZlhSNG5WY25SbzQ1T2JhSlFGN241OXlTOFBtSW5jQnlETmtBR2hfeTktQXZnVTk5RUQ2bHlTdEhuczRUWm1lYjRsYnhWZnZQZjFKbUpMQ0JxVGwzaHpOWW9q?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Congresso em Foco](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGxzS2s3MjVOQjBuUnFydGJ2dnE5TVdKV1RBWFpkcENocDZzMU1ub3hWLU41UXFqRW16SEdNaGQ0UzI0TlpiRzh3UjdBZE9WcVFmc2dOenBTSnhaZHllZlhSNG5WY25SbzQ1T2JhSlFGN241OXlTOFBtSW5jQnlETmtBR2hfeTktQXZnVTk5RUQ2bHlTdEhuczRUWm1lYjRsYnhWZnZQZjFKbUpMQ0JxVGwzaHpOWW9q?oc=5)
+
+---
 
 ### [STF mantém decisão que garantiu tempo extra a candidato com TDAH no PAS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LXZDZlNMYzdyYl90dlI0bkxzNUZxbU1ub0pjcXpYMWM2NWY1cC1XanJzejhsRVJMeHJRR1NlUmVGV1RMVWk1Q1otRU5EYTI1dDJiV0VKRm9LMlNlaW05SWxpSEF6RXhNa3VnTWR2OFdFY2VxZmc0ckthQ2dtaVZ6VlBVeWlWU21oRWd5TTNtQkJ0SWpSOFdSSGNXbmFUdkpiYlFPenJ5M2NwVk5NaXljYW9YUQ?oc=5)
 
