@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
 
 ### [O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
 
@@ -131,6 +131,16 @@ Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodz
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+---
+
+### [Consenso internacional sobre TDAH atualiza evidências clínicas - Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
 
 ### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
 
@@ -100,6 +100,16 @@ Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodz
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+---
+
+### [Consenso internacional sobre TDAH atualiza evidências clínicas - Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
 
 ---
 

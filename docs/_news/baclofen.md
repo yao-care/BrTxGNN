@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>16 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>17 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
 
 ### [Projeto premia estudantes por campanhas contra o tabagismo - O Diário Interativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1V1TWFhQ0t4SFYwN2NLSUpmWmtFTmR2MW1kaGNhdXVRQ1FqdDdLT2xUZmlhLU5SbjlOb2tHYXg5andKWUN0c09qU2tmYnBtYmFtRFJyNHNJSHRBcm1fNXZ6TkhTekdIbUJ4c3o1d3FDS3Z2VG9JWTV0T3BqTUt6eGo4LWhQMl92Z2VVNjBDdWFyWDFUSmJrR2d0aE9HWjBs?oc=5)
 
@@ -93,6 +93,16 @@ Fonte: [Prefeitura de Itaguaí](https://news.google.com/rss/articles/CBMirAFBVV9
 <span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
 
 Fonte: [Congresso em Foco](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGxzS2s3MjVOQjBuUnFydGJ2dnE5TVdKV1RBWFpkcENocDZzMU1ub3hWLU41UXFqRW16SEdNaGQ0UzI0TlpiRzh3UjdBZE9WcVFmc2dOenBTSnhaZHllZlhSNG5WY25SbzQ1T2JhSlFGN241OXlTOFBtSW5jQnlETmtBR2hfeTktQXZnVTk5RUQ2bHlTdEhuczRUWm1lYjRsYnhWZnZQZjFKbUpMQ0JxVGwzaHpOWW9q?oc=5)
+
+---
+
+### [Consenso internacional sobre TDAH atualiza evidências clínicas - Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
 
 ---
 

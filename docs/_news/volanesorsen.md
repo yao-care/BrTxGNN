@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (19)
+
+### [Terapia para anemia falciforme da Beam Therapeutics alivia sintomas em estudo em fase inicial](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hN01IcUtXSHlIVktwYUZHZTM3bkFzM01EcVJiOGYya1dQZWc0SG5nTjJJaF9mYy1qWU1zXzhpWXJkZVhWd2pRRVlLa2draUNaeDVRamZjR1ctWWhsanZRbDZsQ2l1Y2RjYldPc0ZWWmFQOWxUbWVn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hN01IcUtXSHlIVktwYUZHZTM3bkFzM01EcVJiOGYya1dQZWc0SG5nTjJJaF9mYy1qWU1zXzhpWXJkZVhWd2pRRVlLa2draUNaeDVRamZjR1ctWWhsanZRbDZsQ2l1Y2RjYldPc0ZWWmFQOWxUbWVn?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE9YOXAxSGQ3ZjdoQ3hEVkgxclVZMnJwMm5LdVpkSGZIMWJqNlJuMnFfcFFrRWFpZ0hWbVhBaXpvWmVhQUJ2ZEZVLTBGb3VUWjdad2I5amgwWjNTemFubHZ4M2paNWZ3TVlfS2lkUjAyVVBzbWl5YUJ3UA?oc=5)
+
+---
+
+### [Anemia falciforme: sintomas, causas e tratamento - Einstein Hospital Israelita](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0FOMm9aNnZ3bFpUaHlKUm02N1dORVFaVy1OT2hWNVZBNWJyOVVUUF9TYk5VbXNNNTJ5empQTWNYNm9rdkxuN1hZQ1F4bUZuRHltQ0puRFlMbTlBVUlsUmlkS3NISXJCN0tjdWZxcWZMX3hFcXA5MVdTWmtSMGpqekdiRU9PVkU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [Einstein Hospital Israelita](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0FOMm9aNnZ3bFpUaHlKUm02N1dORVFaVy1OT2hWNVZBNWJyOVVUUF9TYk5VbXNNNTJ5empQTWNYNm9rdkxuN1hZQ1F4bUZuRHltQ0puRFlMbTlBVUlsUmlkS3NISXJCN0tjdWZxcWZMX3hFcXA5MVdTWmtSMGpqekdiRU9PVkU?oc=5)
+
+---
 
 ### [EDITAL FAPESB Nº 030/2025 APOIO À PESQUISA CIENTÍFICA, TECNOLÓGICA E/OU DE INOVAÇÃO EM DOENÇAS E AGRAVOS PREVALENTES NA POPULAÇÃO NEGRA, COM ÊNFASE EM DOENÇA FALCIFORME E OS IMPACTOS DO RACISMO EST](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVjUjU4ZzlmdlVEVUlKUUlEZ1B0czBtNWNwaUlMNkY0OUE1bE1kN3ZBZ1VDdmgzREJDUkttMDlNWWxQT0J0QVN5RzNPVnJSY2ZWLVNGQVN4SnRoWEMzdS1KSzBfb3Z3NklaSVZHV21DSGxKeHN3OUZDZ3psdXZLUjdTVlNMZFVFNDM1dUJyLUpQMHU5NVpNR2lyTzhreEtqY3ZzVy1UdW9EQWVKQklwUVJjVi1sa01RVXE2U3Fma1ZTVDRCamtIemVuN3hZSVZyZElsODh4d0poSnZaNjhsZFhlbVg1UXZhYzJieTd0VER4ZERIWUJOQ2szVDNVOXRMcWJ1QkQxWXEyU1p0YnB1X0EzajgtV3NEWVgzRVZfUzM3bS1zNTdjX2k0VWtWdUdvdEkxd19MSi1YMi1JOVJYbFhoWGs?oc=5)
 

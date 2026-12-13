@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
 
 ### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2ho
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
+
+---
+
+### [Consenso internacional sobre TDAH atualiza evidências clínicas - Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
 
 ---
 

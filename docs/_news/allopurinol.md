@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Allopurinol. 10 indicações previstas."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Allopurinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Allopurinol?">
-<strong>Allopurinol</strong> tem atualmente <strong>13 notícias</strong> e 10 indicações previstas.
+<strong>Allopurinol</strong> tem atualmente <strong>14 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Allopurinol com as no
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
 
 ### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
 
@@ -171,6 +171,16 @@ Fonte: [ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF
 <span class="news-basis">Relação: “gota” → indicação original</span>
 
 Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
+
+---
+
+### [Monte Rosa inicia fase 2 de estudo com MRT-8102 para tratamento de gota - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação original</span>
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
 
 ---
 

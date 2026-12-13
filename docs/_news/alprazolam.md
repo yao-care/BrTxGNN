@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ALPRAZOLAM. 2 indicações previstas."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre ALPRAZOLAM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>24 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>29 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (29)
+
+### [Jejum Prolongado Pode Aumentar Sintomas de Ansiedade e Depressão, Revela Estudo Inédito da Universidade de Münster na Alemanha - Repórter Maceió](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObEEzdXA2WGlDTHlXaEJHSE02bWNXTmJ2VmQ5Wl9qMmRtR2oxSDdfN0tkOTZjZngyaUFSdW9zWk15VWJCdnhPbHZUOHY4UlVGdzF6QVJ2YWtmWUx4T1Fmb2Z1N0hxeGxoRTFRSlI5RTcwM2RnenBjYWpacW9mcDlNQS1WRFl6WDI1UVVVdU05dFZHeTJkRmVzNl9jeTNpOV8tbG1xZ0lvblI4UDhfWFIyUTk5RnR3MHNqREw4QU5lNlAycldhblVrNWFzY2FLS1Y0cGRPWDhvTGNaNzVfU2VyRFE4OUp3ZnVJMmR3MQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObEEzdXA2WGlDTHlXaEJHSE02bWNXTmJ2VmQ5Wl9qMmRtR2oxSDdfN0tkOTZjZngyaUFSdW9zWk15VWJCdnhPbHZUOHY4UlVGdzF6QVJ2YWtmWUx4T1Fmb2Z1N0hxeGxoRTFRSlI5RTcwM2RnenBjYWpacW9mcDlNQS1WRFl6WDI1UVVVdU05dFZHeTJkRmVzNl9jeTNpOV8tbG1xZ0lvblI4UDhfWFIyUTk5RnR3MHNqREw4QU5lNlAycldhblVrNWFzY2FLS1Y0cGRPWDhvTGNaNzVfU2VyRFE4OUp3ZnVJMmR3MQ?oc=5)
+
+---
+
+### [ONU aponta relação com a natureza como caminho para reduzir solidão e ansiedade climática - Jornal Grande Bahia](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWI5aFF0M25razhuVkJjN1pHRlc0cWh6NjRBbHdtV2VONFZ6czFrOUgtZjVnNm5yNGZPNVFEelZJRFowMVJNMFBfelVwXzctWVFoYVdkTUh3dG9wSHlGcDdIWlZ1ODdTOGtCcmJRcm82Y3ZlM1NvNjJ4eUpFSVI4bElSZDFfR1RwWUxCM2VLQWx3QmpUQWRzRDlrOENHRXkxM3JncThMbmFTYmt5MnJaLWNybmlOeW9uTGM4WXhrSjlpQVBJQ0d2RnA4cw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Jornal Grande Bahia](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWI5aFF0M25razhuVkJjN1pHRlc0cWh6NjRBbHdtV2VONFZ6czFrOUgtZjVnNm5yNGZPNVFEelZJRFowMVJNMFBfelVwXzctWVFoYVdkTUh3dG9wSHlGcDdIWlZ1ODdTOGtCcmJRcm82Y3ZlM1NvNjJ4eUpFSVI4bElSZDFfR1RwWUxCM2VLQWx3QmpUQWRzRDlrOENHRXkxM3JncThMbmFTYmt5MnJaLWNybmlOeW9uTGM4WXhrSjlpQVBJQ0d2RnA4cw?oc=5)
+
+---
+
+### [Entre a ansiedade e a confiança, estudantes encaram segundo dia do SSA da UPE - Diario de Pernambuco](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQclNZdzROMnRQV0xJdUtkTktyUmgwbExPNkEtdmlJSVVScDRhVmw1TDAzYU10dEsyWEpFNEVyM3JjNGN5dFV1QmRDb3BfV1pTV0tTTGE5a2JPQUJrMUQ1UXVXV2hpQkN6QVNtUDlPQWpDeUpER1hERHNQajdIdV9NRTVDNzRycHpBR1I2c0pQY2NxX2MzSUNwNTM0RjRFajltOHNLWHppanU4aWRiR0xMTVVyVHoxX0pIMTd2Qm5YY25sTGVJT1laNkwzdkNtQnpwQl9wb1FPeVVkQkR3ZU96Vw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Diario de Pernambuco](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQclNZdzROMnRQV0xJdUtkTktyUmgwbExPNkEtdmlJSVVScDRhVmw1TDAzYU10dEsyWEpFNEVyM3JjNGN5dFV1QmRDb3BfV1pTV0tTTGE5a2JPQUJrMUQ1UXVXV2hpQkN6QVNtUDlPQWpDeUpER1hERHNQajdIdV9NRTVDNzRycHpBR1I2c0pQY2NxX2MzSUNwNTM0RjRFajltOHNLWHppanU4aWRiR0xMTVVyVHoxX0pIMTd2Qm5YY25sTGVJT1laNkwzdkNtQnpwQl9wb1FPeVVkQkR3ZU96Vw?oc=5)
+
+---
+
+### [Edenilson revela ansiedade antes de convocação de Tite e emoção do filho - Gazeta Esportiva](https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXlUaDZXdnZWSGRMVmdDNF9UcTI4MVVJUXU0YnBpelVPTWU3dVBhUkREMVNvOE90Y3BqNUItMllQZWlzZm1QYkdvOFBCbDE4VVF3LWtQTklIU3FKUDNsZWNXb09DbVJvbmNyZmdHOC1YdjNEdmlHdGhDRkJXa0tKTkhISThGN25JN2xraGlLZW82VExHQ1FBQUJac19TbmZQdWQ2VXBXZlZGWS0ybW5Kd0pXSG94aWPSAbcBQVVfeXFMT3F5VGg2V3Z2VkhkTFZnQzRfVHEyODFVSVF1NGJwaXpVT01lN3VQYVJERDFTbzhPdGNwajVCLTJZUGVpc2ZtUGJHbzhQQmwxOFVRdy1rUE5JSFNxSlAzbGVjV29PQ21Sb25jcmZnRzgtWHYzRHZpR3RoQ0ZCV2tLSk5ISEk4RjduSTdsa2hpS2VvNlRMR0NRQUFCWnNfU25mUHVkNlVwV2ZWRlktMm1uSndKV0hveGlj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Gazeta Esportiva](https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXlUaDZXdnZWSGRMVmdDNF9UcTI4MVVJUXU0YnBpelVPTWU3dVBhUkREMVNvOE90Y3BqNUItMllQZWlzZm1QYkdvOFBCbDE4VVF3LWtQTklIU3FKUDNsZWNXb09DbVJvbmNyZmdHOC1YdjNEdmlHdGhDRkJXa0tKTkhISThGN25JN2xraGlLZW82VExHQ1FBQUJac19TbmZQdWQ2VXBXZlZGWS0ybW5Kd0pXSG94aWPSAbcBQVVfeXFMT3F5VGg2V3Z2VkhkTFZnQzRfVHEyODFVSVF1NGJwaXpVT01lN3VQYVJERDFTbzhPdGNwajVCLTJZUGVpc2ZtUGJHbzhQQmwxOFVRdy1rUE5JSFNxSlAzbGVjV29PQ21Sb25jcmZnRzgtWHYzRHZpR3RoQ0ZCV2tLSk5ISEk4RjduSTdsa2hpS2VvNlRMR0NRQUFCWnNfU25mUHVkNlVwV2ZWRlktMm1uSndKV0hveGlj?oc=5)
+
+---
+
+### [Utilizar o esporte como um "remédio para a alma" ajuda os alunos a reduzir a ansiedade.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGNzNmJqRVBsWnlFM1ZZOGd0YXViUDNKb2lPOTlIbEFkT3BSRUdKaHl0SHVKLWJVVnV4Wmp0TjRNeGxaeUs4Um1keGZESWJuTl9ZVXBWcWhSVmZYdm9nelpqVDdWbFRjcW4yTllvckw2SDg2OGNkbTVfaVRUdFNoeVBGYWQtZmVmSWd6QkV0ZVRiUEVTSjZ0Tkln?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGNzNmJqRVBsWnlFM1ZZOGd0YXViUDNKb2lPOTlIbEFkT3BSRUdKaHl0SHVKLWJVVnV4Wmp0TjRNeGxaeUs4Um1keGZESWJuTl9ZVXBWcWhSVmZYdm9nelpqVDdWbFRjcW4yTllvckw2SDg2OGNkbTVfaVRUdFNoeVBGYWQtZmVmSWd6QkV0ZVRiUEVTSjZ0Tkln?oc=5)
+
+---
 
 ### [Ortossonia: por que monitorar o sono com relógios e anéis inteligentes pode atrapalhar o descanso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Olmesartan?">
-<strong>Olmesartan</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
+<strong>Olmesartan</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Olmesartan com as not
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
 
 ### [Especialistas são categóricos: "Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética"](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VO
 <span class="news-basis">Relação: “Hipertensão Pulmonar” → indicação prevista «Hipertensão Pulmonar (pulmonary hypertension)» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+---
+
+### [Aos 82 anos, George Lucas ostenta cabeleira que desafia calvície; especialista explica fios volumosos](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOVl3SlY1MW9Yb0thaFpCRzRCX2JGOE1lVlhtMEtZOV9RQWpkTFVGNWFwU3dJRXBkNkRnZmE4ckJtM1R0b2FEZUtORDRxcWRONWpnY2p2MEZOS3ZVYkdza3JKcTdxZUgtT3hlNGR5RWdrd18tRTZncVVxNm1zSEFhQlhycTdOcU5USko4Q25YN2xPRGJYa1dzMEVTTjR0WU1HVlJFR2pCVDFWNVRRRGZ4SHdHWGc5ajVrYnJXUUNXR1RtM25BcjV1RlhiWGFIUUtoeHV1U1dxbC1PV1QzZElrZzFzUlNSOHdXNjZDX3NOa9IB_gFBVV95cUxQZ0ppS2czaWF3eUhEcjlkWTFzUkk5Z0lNQnZ6LTFCZmZqUDFVNS1oZ28tdG1EVlM5NWpsVk8xdDhaLTJvY0pDMGZubWRuNEJ5RE94bmhETUtIZ0NQQ01uTHRfMDd3LTNFTld3REdPb3diakFJbWlCWEJwdEVBRV95T3h2MXhsdEJwUDJVd3BkM1M2QmhfcGp6bFE4LWtxYzZRdUJLUEZFVGF2Xy15S2N2OE9ILU9odHJzMm1DTTd2TjRDam5PbG12UnF3MDJOR1EyVDJWUFhvRjRzMWRzZ3g3VDFQZFU2d0tjYktTUzNKT1VubHI2aHNCc0J1RVRrdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Gshow](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOVl3SlY1MW9Yb0thaFpCRzRCX2JGOE1lVlhtMEtZOV9RQWpkTFVGNWFwU3dJRXBkNkRnZmE4ckJtM1R0b2FEZUtORDRxcWRONWpnY2p2MEZOS3ZVYkdza3JKcTdxZUgtT3hlNGR5RWdrd18tRTZncVVxNm1zSEFhQlhycTdOcU5USko4Q25YN2xPRGJYa1dzMEVTTjR0WU1HVlJFR2pCVDFWNVRRRGZ4SHdHWGc5ajVrYnJXUUNXR1RtM25BcjV1RlhiWGFIUUtoeHV1U1dxbC1PV1QzZElrZzFzUlNSOHdXNjZDX3NOa9IB_gFBVV95cUxQZ0ppS2czaWF3eUhEcjlkWTFzUkk5Z0lNQnZ6LTFCZmZqUDFVNS1oZ28tdG1EVlM5NWpsVk8xdDhaLTJvY0pDMGZubWRuNEJ5RE94bmhETUtIZ0NQQ01uTHRfMDd3LTNFTld3REdPb3diakFJbWlCWEJwdEVBRV95T3h2MXhsdEJwUDJVd3BkM1M2QmhfcGp6bFE4LWtxYzZRdUJLUEZFVGF2Xy15S2N2OE9ILU9odHJzMm1DTTd2TjRDam5PbG12UnF3MDJOR1EyVDJWUFhvRjRzMWRzZ3g3VDFQZFU2d0tjYktTUzNKT1VubHI2aHNCc0J1RVRrdw?oc=5)
 
 ---
 

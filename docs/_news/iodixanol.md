@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Iodixanol?">
-<strong>Iodixanol</strong> tem atualmente <strong>10 notícias</strong> e 2 indicações previstas.
+<strong>Iodixanol</strong> tem atualmente <strong>13 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para Iodixanol com as not�
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (13)
+
+### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
+
+---
+
+### [Um médico estalou os dedos de uma só mão por mais de 60 anos para testar se isso causa artrite, e o resultado lhe rendeu um Ig Nobel - Portal UAI](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMVZXQUtaSlF5X3dLRzJnZVJvNkVIZVF1ZXJjNTRXMGcxZjBJa09VQ0s1M3NkMmI4TE90NHZDZ01ZQUhqcFJRcWJyb1lFVTNocFdNM3dNWU42dk1LOUF4cXZ4dl9MZXNxa3FJQUgzOXFrZ0xjLVd6TkJQbVU3RVZ0RFkydTBscHYzSjlUMzZPVzFMckJJZkFUNFhPeFB1MXptaEpxOFZlcEs5OFlmZ01QZWh0T1FnUUVrUHFpN3AxRldOWVBFTTFKMklITXNVbjltQWRpOWRveVFVOXY3cXloZVVMZ2w3bm01ODBVNTRDbHFBczJac19sWENlY1JpaU5Ob19VTW4yOHJlcDg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMVZXQUtaSlF5X3dLRzJnZVJvNkVIZVF1ZXJjNTRXMGcxZjBJa09VQ0s1M3NkMmI4TE90NHZDZ01ZQUhqcFJRcWJyb1lFVTNocFdNM3dNWU42dk1LOUF4cXZ4dl9MZXNxa3FJQUgzOXFrZ0xjLVd6TkJQbVU3RVZ0RFkydTBscHYzSjlUMzZPVzFMckJJZkFUNFhPeFB1MXptaEpxOFZlcEs5OFlmZ01QZWh0T1FnUUVrUHFpN3AxRldOWVBFTTFKMklITXNVbjltQWRpOWRveVFVOXY3cXloZVVMZ2w3bm01ODBVNTRDbHFBczJac19sWENlY1JpaU5Ob19VTW4yOHJlcDg?oc=5)
+
+---
 
 ### [Artrose: pesquisa identifica proteína do próprio organismo que pode reduzir danos à cartilagem e abre uma nova frente na busca por tratamentos para a doença - Estado de Minas](https://news.google.com/rss/articles/CBMisgJBVV95cUxNZjNxbEM3bkp3TFBONlU5RnNhX0VseTZ0eXRZUDBabTVuRW1Fckh1MC1sWlVCVE54NGhERU5DM0JEWkxCTERzT296b1E4TVBGMFkteFFNMHlXMEdLXzFQWVhhVktuRjhDcGhtV05GVkYzWXNqM0E3VFNMS3N1aUEwS2NacF9pRFRVemloSDdhUUlDeHI3anVSWWFSM2c3SjREbW1PNjEtRjNTTVk2T3loX0xpOU5nc1ZKSm5hejM4VFV0dlh1MHp2R0NQZ1J5QXFnbV9xdmlDM09Jd2JuNG9GSHJ6bGZQSS15LUFtelUxbFFLM09uYUtzNHBfUkNGM0p6Mll1VF9YZFgyRW1qcGE0Q0xKdGFXeWxqNndwNHNmUEtXdHNZLUtYQjBLX1lDdFJpYmfSAbcCQVVfeXFMTWx4RjNRZmZfM3ZnS0E5R2I4UERadzA4dEtwWGMxc1RONXhOcVlJLUhjU3Q0dWlKYlE5X3JUVTMwVVdXSzZoQmY1MzM2VDM0eUUyVWNTS3NkQ1hXMjc2LVIyR2ZQMUg2bVdYVUhVZTgwV3BzNzNoaHJtOV9mLWlTWjhMWWd2Zm5oRkIybkt3WEN4M2JoZkFQZWJKMUVIYnd4YlRndF9NWlQyVUktX1ZreWdjckJ4MVc3b1hOelUxTnIzUTlsRTQ5RlhxUDY5Uk5ORUtjdmpmNEdaeWVKbmFhdHZJQ3JaQTJKNE5vSGZjY01icFIwYk9xcEREcUM4dkpCTm52enpQdklJbWtvamVNUWRwTmJGVGJHSmROX242ZEEwV0VIMXdxRTNsY19jSnBTSHFBekJmUG8?oc=5)
 
@@ -63,6 +83,16 @@ Fonte: [Zatum](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnFieDhsQ1Rm
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXlpUUctNVhsTW9fZUEzNkt4TVduZHVOWDk5bnJheVNjTzV3M1VVQkRoRlJadzZ1UjhTc2s3MTNQRTBWU05OTVlFazNjS0psd3NzWnF3OGhkNjVvRnl1VmxUbzlTS0dXVU1SMjBjd2FzZHkxWlBuRUhvc1ZYMUhhUjZTOHlQeF9mc2Y4cWI4R25aMnBs?oc=5)
+
+---
+
+### [Ator Donald Sutherland, 82 anos, disse: "Não mereço um Oscar, mas tenho artrite e também não mereço isso"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpvOFB1Q3NCVDJad19WQnJGZTBVeEMyQU1BUGxmMnR4RmI0QU9ZaEhySDN2cWVIejFJcDFNUEY2Rkd2TVRrdHRRcXhyN2dCN3YzWnp3M25JWFVxZWRlblNzOVlqNTNHOGExX2ItREpWTWdrMEotc0F3R3o3MVotRHJxd0lJUTdiOGVpU1lMZnczakJtMWRZeklIN1FKNWZ6Sl9lZmFtRlh0TXYwOFd0Z1hPVUhXdU1QdE9yNHlyYzNTVG1kbWE0TzBJLUVqWmU5OEFLbmswTXJEQ2lhMEZvWGJkQV9iWUpxWXpLWGxrZ0hNcDI0a3ZMbXNuQjcxMGtYdXhHZ1pZVm1wOEJR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpvOFB1Q3NCVDJad19WQnJGZTBVeEMyQU1BUGxmMnR4RmI0QU9ZaEhySDN2cWVIejFJcDFNUEY2Rkd2TVRrdHRRcXhyN2dCN3YzWnp3M25JWFVxZWRlblNzOVlqNTNHOGExX2ItREpWTWdrMEotc0F3R3o3MVotRHJxd0lJUTdiOGVpU1lMZnczakJtMWRZeklIN1FKNWZ6Sl9lZmFtRlh0TXYwOFd0Z1hPVUhXdU1QdE9yNHlyYzNTVG1kbWE0TzBJLUVqWmU5OEFLbmswTXJEQ2lhMEZvWGJkQV9iWUpxWXpLWGxrZ0hNcDI0a3ZMbXNuQjcxMGtYdXhHZ1pZVm1wOEJR?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sotatercept?">
-<strong>Sotatercept</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+<strong>Sotatercept</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Sotatercept com as no
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Atualização sobre saúde, 11 de dezembro: Fique atento ao risco de acidente vascular cerebral (AVC) devido à pressão alta durante a estação fria.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pressão alta</span>
+
+<span class="news-basis">Relação: “pressão alta” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
+
+---
 
 ### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
 

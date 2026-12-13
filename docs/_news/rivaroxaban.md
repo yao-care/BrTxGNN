@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rivaroxaban. 4 indicações previstas."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rivaroxaban?">
-<strong>Rivaroxaban</strong> tem atualmente <strong>16 notícias</strong> e 4 indicações previstas.
+<strong>Rivaroxaban</strong> tem atualmente <strong>20 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Esta página combina as indicações previstas por IA para Rivaroxaban com as no
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (20)
+
+### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
+
+---
+
+### [Um médico estalou os dedos de uma só mão por mais de 60 anos para testar se isso causa artrite, e o resultado lhe rendeu um Ig Nobel - Portal UAI](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMVZXQUtaSlF5X3dLRzJnZVJvNkVIZVF1ZXJjNTRXMGcxZjBJa09VQ0s1M3NkMmI4TE90NHZDZ01ZQUhqcFJRcWJyb1lFVTNocFdNM3dNWU42dk1LOUF4cXZ4dl9MZXNxa3FJQUgzOXFrZ0xjLVd6TkJQbVU3RVZ0RFkydTBscHYzSjlUMzZPVzFMckJJZkFUNFhPeFB1MXptaEpxOFZlcEs5OFlmZ01QZWh0T1FnUUVrUHFpN3AxRldOWVBFTTFKMklITXNVbjltQWRpOWRveVFVOXY3cXloZVVMZ2w3bm01ODBVNTRDbHFBczJac19sWENlY1JpaU5Ob19VTW4yOHJlcDg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMVZXQUtaSlF5X3dLRzJnZVJvNkVIZVF1ZXJjNTRXMGcxZjBJa09VQ0s1M3NkMmI4TE90NHZDZ01ZQUhqcFJRcWJyb1lFVTNocFdNM3dNWU42dk1LOUF4cXZ4dl9MZXNxa3FJQUgzOXFrZ0xjLVd6TkJQbVU3RVZ0RFkydTBscHYzSjlUMzZPVzFMckJJZkFUNFhPeFB1MXptaEpxOFZlcEs5OFlmZ01QZWh0T1FnUUVrUHFpN3AxRldOWVBFTTFKMklITXNVbjltQWRpOWRveVFVOXY3cXloZVVMZ2w3bm01ODBVNTRDbHFBczJac19sWENlY1JpaU5Ob19VTW4yOHJlcDg?oc=5)
+
+---
+
+### [Ator Donald Sutherland, 82 anos, disse: "Não mereço um Oscar, mas tenho artrite e também não mereço isso"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpvOFB1Q3NCVDJad19WQnJGZTBVeEMyQU1BUGxmMnR4RmI0QU9ZaEhySDN2cWVIejFJcDFNUEY2Rkd2TVRrdHRRcXhyN2dCN3YzWnp3M25JWFVxZWRlblNzOVlqNTNHOGExX2ItREpWTWdrMEotc0F3R3o3MVotRHJxd0lJUTdiOGVpU1lMZnczakJtMWRZeklIN1FKNWZ6Sl9lZmFtRlh0TXYwOFd0Z1hPVUhXdU1QdE9yNHlyYzNTVG1kbWE0TzBJLUVqWmU5OEFLbmswTXJEQ2lhMEZvWGJkQV9iWUpxWXpLWGxrZ0hNcDI0a3ZMbXNuQjcxMGtYdXhHZ1pZVm1wOEJR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpvOFB1Q3NCVDJad19WQnJGZTBVeEMyQU1BUGxmMnR4RmI0QU9ZaEhySDN2cWVIejFJcDFNUEY2Rkd2TVRrdHRRcXhyN2dCN3YzWnp3M25JWFVxZWRlblNzOVlqNTNHOGExX2ItREpWTWdrMEotc0F3R3o3MVotRHJxd0lJUTdiOGVpU1lMZnczakJtMWRZeklIN1FKNWZ6Sl9lZmFtRlh0TXYwOFd0Z1hPVUhXdU1QdE9yNHlyYzNTVG1kbWE0TzBJLUVqWmU5OEFLbmswTXJEQ2lhMEZvWGJkQV9iWUpxWXpLWGxrZ0hNcDI0a3ZMbXNuQjcxMGtYdXhHZ1pZVm1wOEJR?oc=5)
+
+---
 
 ### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
 
@@ -165,6 +195,16 @@ Fonte: [ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF
 <span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
 
 Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
+
+---
+
+### [Monte Rosa inicia fase 2 de estudo com MRT-8102 para tratamento de gota - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
 
 ---
 

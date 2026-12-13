@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Trihexyphenidyl. 10 indicações previstas."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Trihexyphenidyl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Trihexyphenidyl?">
-<strong>Trihexyphenidyl</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+<strong>Trihexyphenidyl</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Trihexyphenidyl com a
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
 
 ### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1FYUzUxV2hoNExfX3Zvek1VekozUTNqWkNFVU5MaE1JZElsOUpvVS1XV2RIQlRQNDU1VjJjdGlHbWZKQVZ4Q09xd2lxTkxPa3BpdGZ1TXo1QTM3Ykw5RHkwTWozOThFWFdMaTQyaWtrc2V6d180UzdNNEhaRG8tMWhaSWlZTW84V0R5U3ZEajFBYXluUFEtMG1wXzlKa0dsenkzbmZNX3Y2ZXFOZVdESzJyTTdCQ3pHVVNGNUZGRlFIX1BFLVNaWS1RVkoxVGJkQnpnUlNkaW01Tmox0gHrAUFVX3lxTE5PdmpSNWlHZWQ5OWhRVlZGNEpJNmpzWjlnZTMxOC1XVVVEQ1FWNmdyWFJ5em1FSm9UQ25jQk9pVVh2TUsxWXhYRHJUMkFBNWw2b0IyTUxSYnpwejJDV0FWcW1TZHQ0S21lMUdTVkpGR2hNb2lGb0ZKak9NMFNNc3huMHM3LVZQX2drV2NlbDdQaGVFS3YwWTBva2llOHhUVm5Mbkh5dVMtc2ctYnBJVGJfSm03N0tMRG9tRmhPNkR1UHpybnQ1YU9HcnlvbEpLMTRqQWVzQ0REQnF4UjVpbTdrU3FKYXN5Yy1fRzg?oc=5)
+
+---
+
+### [Consenso internacional sobre TDAH atualiza evidências clínicas - Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEc4U1hTaTZSOWxXOWtsaW5XS2ZILXhoY1VyNENkTjRhUEw2bWhMUjNUSHlVeFF4REwyTzZ5VllSWVVfV0dQbWxmeHlIR19mZnVocXdfT1hacGV5WHcyMDU1U2J3czlfVEtvbEF2ZnhXcDF3TGgxaGFYQjZlZHhpdV8yUnJGcC1NU19oTUpMMmg2SGptZHo1VklnRQ?oc=5)
 
 ---
 

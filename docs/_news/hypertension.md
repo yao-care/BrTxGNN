@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre hipertensão (hypertension)"
+title: "Notícias sobre pressão alta (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hipertensão (hypertension). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre pressão alta (hypertension). 8 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-13
 ---
 
-# Notícias sobre hipertensão (hypertension)
+# Notícias sobre pressão alta (hypertension)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
-<strong>hipertensão (hypertension)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
+<strong>pressão alta (hypertension)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «pressão alta» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» 
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Atualização sobre saúde, 11 de dezembro: Fique atento ao risco de acidente vascular cerebral (AVC) devido à pressão alta durante a estação fria.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
+
+2026-12-11
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
+
+---
 
 ### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
 
