@@ -134,6 +134,16 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZW9pWWluMEJSdW
 
 ---
 
+### [Policlínica da Terceira Idade promove mutirão de prevenção ao câncer de pele nesta terça - CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5neUxVS1poMVN3TEJWenpjRHR6VnNWWjJFekwteW5fY3FmQkFjU1ByTzdXcVpPdkJobmNPLWlFdDd6VWZCZWxDTEpMR0RydFZjQktuQ2pHaVN2cVpzUGhST2FNcTR0eDBhd0plTUZtYXpERGRycWNXUXNEZEtYX3llOTd0VmJOZkQ5Z2JlRmNGNFNLSHRoa1NYYzEyQ3VmdjhVYzRzWm96bnhydVloWHlTUGx4WWZlU2VTSEpKY0JoQ2MzTVg4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
+
+Fonte: [CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5neUxVS1poMVN3TEJWenpjRHR6VnNWWjJFekwteW5fY3FmQkFjU1ByTzdXcVpPdkJobmNPLWlFdDd6VWZCZWxDTEpMR0RydFZjQktuQ2pHaVN2cVpzUGhST2FNcTR0eDBhd0plTUZtYXpERGRycWNXUXNEZEtYX3llOTd0VmJOZkQ5Z2JlRmNGNFNLSHRoa1NYYzEyQ3VmdjhVYzRzWm96bnhydVloWHlTUGx4WWZlU2VTSEpKY0JoQ2MzTVg4?oc=5)
+
+---
+
 ### [Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lsN0Iwenk0V2NvMjJSRWdOUTBKM3Fpc2JpSlNVYVNMcElVOWM0b2s2bkZmZ2dqSG9MZHpSbXhOMjNHdlVyN0g4TEdvS211emczRnA4MzN2OEQtMUlFU0NIemxvSXN5NFNpYU5KNG9CNENVaFJpWDd6TnBGVjh5eTBJeTEwWU5RWmJTWDdOZUtwdUdMU0RQNk9VVlIzU3hiemJ4d1htcDFwdUFDM0NJcEpxc20tQjIyRHh1d09WNlhtQdIB0AFBVV95cUxNN3E5LXcwcVFvQ1NrZDMwczJZb3k0Z0h0TGQxcFhGbkJkcEppT2RrNDNCS3pUcE45NExmcHpPUjRkOGh5bUNTTThGN21iOFNfUWh3SXJyaENIOVdieFJHQjRFcjlkUHpIUks5OTVfUDNvc0puMXBrX2MydmVaUmstRVVUMnJpcXF1WnlPaTN3RkZTUmt5M3EycENQUjhLNFE2VXd5VWlxdGQxa2c3VGVyNGhFWVU4TmlTejFPYk5lSHFpMmZKdTNpNTI2S2RwVW1x?oc=5)
 
 2026-12-07 <span class="news-indication-tag">câncer</span>
@@ -531,16 +541,6 @@ Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 <span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdlRNWUVEaEJJYm0xMFFwdWlwR2NZM0pLV1paUWJfRHNrQ0JSVXBIZVFEdE10QzZrcFZSLU1CMVFnMW40N2VfdmI4Q1NfU1BWM0lRWC1MWWZXM2hSRGw2N2ZjTkN1WklRV1VaRmJlSVVUQ1ZMVFF6aGRPSlpERGI0QVI5dFJ1el9kYmtvQWJIMEIzNmlaVHU3bkdvQ25iV3NNOFFRcTdsM1ZZN25YelVRX0hUWTRFUXN2MG9IMTZ5S2pFbTUyR201MjQwYlFKdjU1Y2U3dGJuOWl2Z2Z4RUM0?oc=5)
-
----
-
-### [Hospital é condenado a pagar R$ 150 mil por não informar diagnóstico de câncer a paciente em Marília](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVdySHpFYU44U1h2NnhndHhOR2E3TE55WFdTYzVZZXY1Q2tjbklrVHdhWGl2Zm05WExMYk41c2tOOGxLN2YwNk5mOEozalU0QXhvN3lJZkRJV1hwbnNCeXpPcDA5YWh1c1NjdzFObEoxekVMYXh6WHdWZWZuejBnNk81bElJNTV4NG9La2ZtbkpleUZzZk9CdFVkSzY5YVZlYnJzeHJXbkdMZGJSTktEbk5oUnRFV21iWHpEOFAzQU5lWHhSbEpXVmpqQWNudTlvblAxQlJwdXJtelotX1QzMTMyOThtLW1KdmswN19xSXc3S2Rf0gGDAkFVX3lxTFBGei1mYXViWFM5MDdNN1RFejNCWW5sWHJVVlJxOU0xVXJPRFZIQ2hXRHBfc1JLNGZmUzJWbk5NbEJfRWpSay1LU1NZaVVzV3hWaDZBZUs2bXUtc245ZTFJRzA2SkFDVE5FSE5hUGlOQk51Tk1YT3ViblhjYVZ3aXNZS1hUSWkzRjZoWHloSXhyektUMGV1OW8tc1FCd2Rsdk51NTJpMTBSUjRUS3VvUnY4YldpYVI0ZE43cWJudlJRcUtTZFpwWno5YlRNZjBUQlB4RzRPQXVWWGhPZFNfYUFWU0MtY1RnQlNObFNYRTJybUhHcUVIcVF6dUFlZmI3R3RnaHM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVdySHpFYU44U1h2NnhndHhOR2E3TE55WFdTYzVZZXY1Q2tjbklrVHdhWGl2Zm05WExMYk41c2tOOGxLN2YwNk5mOEozalU0QXhvN3lJZkRJV1hwbnNCeXpPcDA5YWh1c1NjdzFObEoxekVMYXh6WHdWZWZuejBnNk81bElJNTV4NG9La2ZtbkpleUZzZk9CdFVkSzY5YVZlYnJzeHJXbkdMZGJSTktEbk5oUnRFV21iWHpEOFAzQU5lWHhSbEpXVmpqQWNudTlvblAxQlJwdXJtelotX1QzMTMyOThtLW1KdmswN19xSXc3S2Rf0gGDAkFVX3lxTFBGei1mYXViWFM5MDdNN1RFejNCWW5sWHJVVlJxOU0xVXJPRFZIQ2hXRHBfc1JLNGZmUzJWbk5NbEJfRWpSay1LU1NZaVVzV3hWaDZBZUs2bXUtc245ZTFJRzA2SkFDVE5FSE5hUGlOQk51Tk1YT3ViblhjYVZ3aXNZS1hUSWkzRjZoWHloSXhyektUMGV1OW8tc1FCd2Rsdk51NTJpMTBSUjRUS3VvUnY4YldpYVI0ZE43cWJudlJRcUtTZFpwWno5YlRNZjBUQlB4RzRPQXVWWGhPZFNfYUFWU0MtY1RnQlNObFNYRTJybUhHcUVIcVF6dUFlZmI3R3RnaHM?oc=5)
 
 ---
 

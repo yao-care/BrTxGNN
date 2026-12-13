@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tezacaftor. 3 indicações previstas."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Tezacaftor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tezacaftor?">
-<strong>Tezacaftor</strong> tem atualmente <strong>6 notícias</strong> e 3 indicações previstas.
+<strong>Tezacaftor</strong> tem atualmente <strong>7 notícias</strong> e 3 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina as indicações previstas por IA para Tezacaftor com as not
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Laboratório Central do Paraná atesta qualidade dos exames de hanseníase realizados pela Unicentro - G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+---
 
 ### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
 

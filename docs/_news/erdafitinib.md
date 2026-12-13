@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Erdafitinib. 6 indicações previstas."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Erdafitinib?">
-<strong>Erdafitinib</strong> tem atualmente <strong>3 notícias</strong> e 6 indicações previstas.
+<strong>Erdafitinib</strong> tem atualmente <strong>4 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para Erdafitinib com as no
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensão</span> <span class="news-indication-tag">Hipertensão Pulmonar</span>
+
+<span class="news-basis">Relação: “Hipertensão Pulmonar” → indicação prevista «Hipertensão Pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+---
 
 ### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 

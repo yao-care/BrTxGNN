@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Olmesartan. 10 indicações previstas."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Olmesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Olmesartan?">
-<strong>Olmesartan</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
+<strong>Olmesartan</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Olmesartan com as not
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
 
 ### [Especialistas são categóricos: "Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética"](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Olmesartan com as not
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
+
+---
+
+### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensão</span> <span class="news-indication-tag">Hipertensão Pulmonar</span>
+
+<span class="news-basis">Relação: “Hipertensão Pulmonar” → indicação prevista «Hipertensão Pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
 
 ---
 

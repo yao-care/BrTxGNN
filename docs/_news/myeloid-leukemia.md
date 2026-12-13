@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre câncer no sangue (myeloid leukemia)"
+title: "Notícias sobre leucemia (myeloid leukemia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer no sangue (myeloid leukemia). 7 notícias, 9 medicamentos relacionados."
+description: "Notícias de saúde sobre leucemia (myeloid leukemia). 15 notícias, 9 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
-# Notícias sobre câncer no sangue (myeloid leukemia)
+# Notícias sobre leucemia (myeloid leukemia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre câncer no sangue (myeloid leukemia)?">
-<strong>câncer no sangue (myeloid leukemia)</strong> tem atualmente <strong>7 notícias</strong> e 9 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre leucemia (myeloid leukemia)?">
+<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>15 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «câncer no sangue» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «leucemia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -37,7 +37,71 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer no sang
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (15)
+
+### [Morre Aurora, menina que venceu a leucemia e comoveu Santa Catarina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0JaZ1dmR3hKREJjYk10cFB4T0ZGcjg5WUd5Y1dBUy1QQ0dPa3A1ZVdYNVZNbm1FenlSbzJZT045cmNlUzZmNFBHMTdYNTJZZ1h4R19DMmo4cWFON0Y4RElCVGxKZ2w5ck1iMzlRSE02dlBhOVFxWEh4c0EzeGVjOXhqVEhXM0lETndvcjlPOVByYl90QlBnb19VOFNlQ0JJNWc?oc=5)
+
+2026-12-10
+
+Fonte: [Mesorregional](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0JaZ1dmR3hKREJjYk10cFB4T0ZGcjg5WUd5Y1dBUy1QQ0dPa3A1ZVdYNVZNbm1FenlSbzJZT045cmNlUzZmNFBHMTdYNTJZZ1h4R19DMmo4cWFON0Y4RElCVGxKZ2w5ck1iMzlRSE02dlBhOVFxWEh4c0EzeGVjOXhqVEhXM0lETndvcjlPOVByYl90QlBnb19VOFNlQ0JJNWc?oc=5)
+
+---
+
+### [Ela trocou os brinquedos pelo hospital: aos 6 anos, Sarah vence a leucemia e volta a ser criança - Banda B](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSHQwZjcxejEwZE1sQmJHTThKcU1XQkFnMGQwbVRMQ3RETDdVSFlTYkVyMWptdDVBVEdvQXhiQWZKZkpsby1yYkRJNERvVGJVdFVzN1JTWkNCQUpZZ3hza05pcWpSTFpqWGNudURsbXExelNFYTJmTkV1RXZHcjhnOWhVakY1bmZkX3BPU3BkSEVtMUVGUkdLeDRtNXhMb2hFZ3kxVXBjc2x3QmZ0cjRDRjA1eWZpOC1tZTJVRUhGRDJxUzRiSl9rM3pzM0xiS05nVEZz0gHYAUFVX3lxTFBoY1NaUFQzelI5NW9yV1E1WEkta2lyTmplMWFDWVhzMWYwUmU2MklLZVlrdHN3SjJDRkphLVRuckJCUHR3elZPbVlGc1ViREtROHg0TGRkRV9kZkIyT3U5ZjAwSFJUeHByZUFmZVdSNlVrb0haakw0dkUzT3pYTHNvQXNFbTdvV1g4QW80OGdOOGhOdmxiLW9yZGNrbHVudm4zZ2tFSlFTc2NOR3VtTnB3eUtfZVBGVTlySzlsdTJfZzgtaWR0S2hmTzQ1NlRGdk5NZUFnYWdxYw?oc=5)
+
+2026-12-10
+
+Fonte: [Banda B](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSHQwZjcxejEwZE1sQmJHTThKcU1XQkFnMGQwbVRMQ3RETDdVSFlTYkVyMWptdDVBVEdvQXhiQWZKZkpsby1yYkRJNERvVGJVdFVzN1JTWkNCQUpZZ3hza05pcWpSTFpqWGNudURsbXExelNFYTJmTkV1RXZHcjhnOWhVakY1bmZkX3BPU3BkSEVtMUVGUkdLeDRtNXhMb2hFZ3kxVXBjc2x3QmZ0cjRDRjA1eWZpOC1tZTJVRUhGRDJxUzRiSl9rM3pzM0xiS05nVEZz0gHYAUFVX3lxTFBoY1NaUFQzelI5NW9yV1E1WEkta2lyTmplMWFDWVhzMWYwUmU2MklLZVlrdHN3SjJDRkphLVRuckJCUHR3elZPbVlGc1ViREtROHg0TGRkRV9kZkIyT3U5ZjAwSFJUeHByZUFmZVdSNlVrb0haakw0dkUzT3pYTHNvQXNFbTdvV1g4QW80OGdOOGhOdmxiLW9yZGNrbHVudm4zZ2tFSlFTc2NOR3VtTnB3eUtfZVBGVTlySzlsdTJfZzgtaWR0S2hmTzQ1NlRGdk5NZUFnYWdxYw?oc=5)
+
+---
+
+### [Quando o cansaço é sinal de leucemia mieloide crônica? - Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
+
+2026-12-09
+
+Fonte: [Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
+
+---
+
+### [Plano de saúde é condenado a pagar R$ 8 mil por negar remédio a jovem com leucemia - Farol da Bahia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblI5TzNSTjBpaWo0NzZQbXNHSGJvVm5QUUZzclAwMTNvS3R5S3ZsYUtUX3FWX1ZZSXBHdG5tWjVybENFdDJDYXM1RlZDT25EMVNiYUJwanc3QlpPYXlLVXNoX21XZ3VYRWVmZWFXMVp1bWpCTUtHc1ppSUttaGlZaUdXeV9hMVZKal9JcDltQmFuaVRsTDBjcmdmOGNvTzVEci1aWW1DUktGb2ZaRFhCbTEweXBFdlo5QURJTUFaWlNxQQ?oc=5)
+
+2026-12-08
+
+Fonte: [Farol da Bahia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblI5TzNSTjBpaWo0NzZQbXNHSGJvVm5QUUZzclAwMTNvS3R5S3ZsYUtUX3FWX1ZZSXBHdG5tWjVybENFdDJDYXM1RlZDT25EMVNiYUJwanc3QlpPYXlLVXNoX21XZ3VYRWVmZWFXMVp1bWpCTUtHc1ppSUttaGlZaUdXeV9hMVZKal9JcDltQmFuaVRsTDBjcmdmOGNvTzVEci1aWW1DUktGb2ZaRFhCbTEweXBFdlo5QURJTUFaWlNxQQ?oc=5)
+
+---
+
+### [TJBA condena plano de saúde por negar medicamento a paciente com leucemia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
+
+2026-12-07
+
+Fonte: [Bnews](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
+
+---
+
+### [Influenciadora vietnamita Dan Thy morre aos 23 anos após luta contra leucemia, chocando milhões de seguidores nas redes sociais. - Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
+
+2026-12-07
+
+Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
+
+---
+
+### [Plano de saúde nega medicamento a jovem com leucemia e é condenado a pagar indenização na Bahia - Jornal Correio](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRia0RGSXJUc1lkcGZfWndQd2RNaGVZakdwcUpDQnNFSGMtR0JBSDU3bWFCNUZEOFRfcXlrNEhlS1U1R0huOVhFUmI0MU53aGpFXzRtRjhIa1k4T3hhSDZFN2RCNTYwT2lsTjNJd3FmNVRocGdIVVh2ei04cGxjLW5Yc3dla1pndUdGZmsyZ0ExTnRzOHhRR25JV2s4SEw0TDBOazlmbGpZcjY4RHFUbVZheTBaV1ZqcWxUVDI2WUNvN3VsMTVtRm0teEdaUkttR0V0SXZSdw?oc=5)
+
+2026-12-07
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRia0RGSXJUc1lkcGZfWndQd2RNaGVZakdwcUpDQnNFSGMtR0JBSDU3bWFCNUZEOFRfcXlrNEhlS1U1R0huOVhFUmI0MU53aGpFXzRtRjhIa1k4T3hhSDZFN2RCNTYwT2lsTjNJd3FmNVRocGdIVVh2ei04cGxjLW5Yc3dla1pndUdGZmsyZ0ExTnRzOHhRR25JV2s4SEw0TDBOazlmbGpZcjY4RHFUbVZheTBaV1ZqcWxUVDI2WUNvN3VsMTVtRm0teEdaUkttR0V0SXZSdw?oc=5)
+
+---
+
+### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
+
+2026-12-07
+
+Fonte: [Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
+
+---
 
 ### [Aline Fanju revela diagnóstico de câncer no sangue](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5)
 

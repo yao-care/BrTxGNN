@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prasugrel. 9 indicações previstas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prasugrel?">
-<strong>Prasugrel</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Prasugrel</strong> tem atualmente <strong>11 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Prasugrel com as not�
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (11)
+
+### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensão</span> <span class="news-indication-tag">Hipertensão Pulmonar</span>
+
+<span class="news-basis">Relação: “Hipertensão Pulmonar” → indicação prevista «Hipertensão Pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+---
+
+### [Laboratório Central do Paraná atesta qualidade dos exames de hanseníase realizados pela Unicentro - G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+---
 
 ### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
 

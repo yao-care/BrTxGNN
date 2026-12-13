@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>25 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>27 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (27)
+
+### [Artrose: pesquisa identifica proteína do próprio organismo que pode reduzir danos à cartilagem e abre uma nova frente na busca por tratamentos para a doença - Estado de Minas](https://news.google.com/rss/articles/CBMisgJBVV95cUxNZjNxbEM3bkp3TFBONlU5RnNhX0VseTZ0eXRZUDBabTVuRW1Fckh1MC1sWlVCVE54NGhERU5DM0JEWkxCTERzT296b1E4TVBGMFkteFFNMHlXMEdLXzFQWVhhVktuRjhDcGhtV05GVkYzWXNqM0E3VFNMS3N1aUEwS2NacF9pRFRVemloSDdhUUlDeHI3anVSWWFSM2c3SjREbW1PNjEtRjNTTVk2T3loX0xpOU5nc1ZKSm5hejM4VFV0dlh1MHp2R0NQZ1J5QXFnbV9xdmlDM09Jd2JuNG9GSHJ6bGZQSS15LUFtelUxbFFLM09uYUtzNHBfUkNGM0p6Mll1VF9YZFgyRW1qcGE0Q0xKdGFXeWxqNndwNHNmUEtXdHNZLUtYQjBLX1lDdFJpYmfSAbcCQVVfeXFMTWx4RjNRZmZfM3ZnS0E5R2I4UERadzA4dEtwWGMxc1RONXhOcVlJLUhjU3Q0dWlKYlE5X3JUVTMwVVdXSzZoQmY1MzM2VDM0eUUyVWNTS3NkQ1hXMjc2LVIyR2ZQMUg2bVdYVUhVZTgwV3BzNzNoaHJtOV9mLWlTWjhMWWd2Zm5oRkIybkt3WEN4M2JoZkFQZWJKMUVIYnd4YlRndF9NWlQyVUktX1ZreWdjckJ4MVc3b1hOelUxTnIzUTlsRTQ5RlhxUDY5Uk5ORUtjdmpmNEdaeWVKbmFhdHZJQ3JaQTJKNE5vSGZjY01icFIwYk9xcEREcUM4dkpCTm52enpQdklJbWtvamVNUWRwTmJGVGJHSmROX242ZEEwV0VIMXdxRTNsY19jSnBTSHFBekJmUG8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMisgJBVV95cUxNZjNxbEM3bkp3TFBONlU5RnNhX0VseTZ0eXRZUDBabTVuRW1Fckh1MC1sWlVCVE54NGhERU5DM0JEWkxCTERzT296b1E4TVBGMFkteFFNMHlXMEdLXzFQWVhhVktuRjhDcGhtV05GVkYzWXNqM0E3VFNMS3N1aUEwS2NacF9pRFRVemloSDdhUUlDeHI3anVSWWFSM2c3SjREbW1PNjEtRjNTTVk2T3loX0xpOU5nc1ZKSm5hejM4VFV0dlh1MHp2R0NQZ1J5QXFnbV9xdmlDM09Jd2JuNG9GSHJ6bGZQSS15LUFtelUxbFFLM09uYUtzNHBfUkNGM0p6Mll1VF9YZFgyRW1qcGE0Q0xKdGFXeWxqNndwNHNmUEtXdHNZLUtYQjBLX1lDdFJpYmfSAbcCQVVfeXFMTWx4RjNRZmZfM3ZnS0E5R2I4UERadzA4dEtwWGMxc1RONXhOcVlJLUhjU3Q0dWlKYlE5X3JUVTMwVVdXSzZoQmY1MzM2VDM0eUUyVWNTS3NkQ1hXMjc2LVIyR2ZQMUg2bVdYVUhVZTgwV3BzNzNoaHJtOV9mLWlTWjhMWWd2Zm5oRkIybkt3WEN4M2JoZkFQZWJKMUVIYnd4YlRndF9NWlQyVUktX1ZreWdjckJ4MVc3b1hOelUxTnIzUTlsRTQ5RlhxUDY5Uk5ORUtjdmpmNEdaeWVKbmFhdHZJQ3JaQTJKNE5vSGZjY01icFIwYk9xcEREcUM4dkpCTm52enpQdklJbWtvamVNUWRwTmJGVGJHSmROX242ZEEwV0VIMXdxRTNsY19jSnBTSHFBekJmUG8?oc=5)
+
+---
 
 ### [Especialistas são categóricos: "Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética"](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
 
@@ -50,6 +60,26 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
+
+---
+
+### [Bloqueio de canal nervoso alivia dor da artrose](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnFieDhsQ1RmWHI0OUlVSTdTZDVaY0dfT0p5S2xYRHBVem5iRGs2ZWN6dFBNVm9SX2RlNGxIaGFReGRwX2F1c19waHFtelZvWkc5MFV5bkVucXdBU0FNSXRnT3VieXA1ZW4ybjZYNkJiWlJLek9DNDVVcUlyRElleTBzay1xY1BSTlB3cm90dw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Zatum](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnFieDhsQ1RmWHI0OUlVSTdTZDVaY0dfT0p5S2xYRHBVem5iRGs2ZWN6dFBNVm9SX2RlNGxIaGFReGRwX2F1c19waHFtelZvWkc5MFV5bkVucXdBU0FNSXRnT3VieXA1ZW4ybjZYNkJiWlJLek9DNDVVcUlyRElleTBzay1xY1BSTlB3cm90dw?oc=5)
+
+---
+
+### [Proteína ligada à dor da artrose abre caminho para novos tratamentos - Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXlpUUctNVhsTW9fZUEzNkt4TVduZHVOWDk5bnJheVNjTzV3M1VVQkRoRlJadzZ1UjhTc2s3MTNQRTBWU05OTVlFazNjS0psd3NzWnF3OGhkNjVvRnl1VmxUbzlTS0dXVU1SMjBjd2FzZHkxWlBuRUhvc1ZYMUhhUjZTOHlQeF9mc2Y4cWI4R25aMnBs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXlpUUctNVhsTW9fZUEzNkt4TVduZHVOWDk5bnJheVNjTzV3M1VVQkRoRlJadzZ1UjhTc2s3MTNQRTBWU05OTVlFazNjS0psd3NzWnF3OGhkNjVvRnl1VmxUbzlTS0dXVU1SMjBjd2FzZHkxWlBuRUhvc1ZYMUhhUjZTOHlQeF9mc2Y4cWI4R25aMnBs?oc=5)
 
 ---
 
@@ -73,16 +103,6 @@ Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRH
 
 ---
 
-### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
-
----
-
 ### [Canetas emagrecedoras: 1 em cada 12 mulheres relata queda de cabelo; entenda](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVkYjJBYzZXQUh4LWN2dlA4Z04wcjRqcUFBTlpnekhnWm92aEwtWnVSX0dKTHp0YjdFUlV2ZXdULUs5WGZvNGs4Um9TWWpZdU43eklYLWtQUHRORFktU3E4SlQtcUpuTHdwQW51WDV3YU9LYnh4ZDNRTEVFd3lTa09xbENkQjgwdkFNcG5kbUtBTFZjZmtudHE3TFF2eldlOWZlT2RIcXZHbkx3V2RYMnBIbkZJVzNxT3U4VWJzQkJwZFZTYlp6dDlNektVWDhHV01uX0w2X0lBUkFGNThfb3NWRllFMk54dDExNGhoNDBQN0FVRzJaeA?oc=5)
 
 2026-12-08 <span class="news-indication-tag">queda de cabelo</span>
@@ -103,13 +123,13 @@ Fonte: [TV RECORD Europa](https://news.google.com/rss/articles/CBMivwFBVV95cUxPN
 
 ---
 
-### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
+### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">artrose</span>
 
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
-Fonte: [G1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
+Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5) · [G1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
 
 ---
 

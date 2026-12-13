@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>8 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>10 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Quando o cansaço é sinal de leucemia mieloide crônica? - Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
+
+<span class="news-basis">Relação: “leucemia mieloide crônica” → indicação prevista «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fonte: [Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
+
+---
+
+### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
+
+<span class="news-basis">Relação: “leucemia mieloide crônica” → indicação prevista «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fonte: [Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
+
+---
 
 ### [Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
 

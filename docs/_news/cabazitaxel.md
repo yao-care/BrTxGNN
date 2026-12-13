@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Cabazitaxel. 10 indicações previstas."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Cabazitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cabazitaxel?">
-<strong>Cabazitaxel</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>Cabazitaxel</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Cabazitaxel com as no
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
+
+### [Atenção para as complicações do hipertireoidismo agudo após a interrupção do tratamento sem consultar um médico.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I4ZGZFUUNzS191ZV9STGFxdDY2WUEyRXNmNWJXVGk2UXpZbjlQcU9uZm50OUdRNFFsb19QeHlTMWVqaF9tUHVuQ2dDQVFwNkhwT00zYkxuNDBMR2NZNUJsN1c5cUVtMGZrU3J1VG82N0Eya2FvdF9TeHlZS0ZYZXZudUxpczVkYlFCMnZlaU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Hipertireoidismo</span>
+
+<span class="news-basis">Relação: “Hipertireoidismo” → indicação prevista «Hipertireoidismo (hyperthyroidism)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I4ZGZFUUNzS191ZV9STGFxdDY2WUEyRXNmNWJXVGk2UXpZbjlQcU9uZm50OUdRNFFsb19QeHlTMWVqaF9tUHVuQ2dDQVFwNkhwT00zYkxuNDBMR2NZNUJsN1c5cUVtMGZrU3J1VG82N0Eya2FvdF9TeHlZS0ZYZXZudUxpczVkYlFCMnZlaU0?oc=5)
+
+---
 
 ### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
 

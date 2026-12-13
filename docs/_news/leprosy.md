@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hanseníase (leprosy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hanseníase (leprosy). 6 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre Hanseníase (leprosy). 7 notícias, 6 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Hanseníase (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
-<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>6 notícias</strong> e 6 medicamentos relacionados.
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>7 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hanseníase» e
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Laboratório Central do Paraná atesta qualidade dos exames de hanseníase realizados pela Unicentro - G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+2026-12-09
+
+Fonte: [G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
+
+---
 
 ### [Pavilhões vazios, uma capela da época da colônia e botas usadas por pacientes amputados. O Portal 6 entrou na antiga Colônia Santa Marta, em Goiânia, onde oito moradores ainda vivem. Fundada em 1943, a colônia recebia pessoas com hanseníase, ent](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkN2ZvVXp3cXU1bURUdnZpenFwMEljcHV2OXJxckJ5dkNtd2twZS1jR0E5cl9NUS14cVkzNndBZ0dFZmlhTzl3VDZhS3I4M2pyNXc?oc=5)
 

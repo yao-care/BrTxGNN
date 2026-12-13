@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>31 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (32)
 
 ### ['Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX0Y1bTZWVnhVcFpEclBNUFNScnpxcUlodnhIQklDeXFKb2sxNVFkYy1uWlE1eFdEUGRScVV5aW1teDBfX2I0VkN6UURnUk5PZEt2Nl94OU13eXJJWC12MGJJdlBjTENMaTlFbGZja3NRRncteERFaTVvUElMSV9jR3NXQ044dEFUeXRFdFlWemxjZDJjYk80My1VQ09wLWd2b1ZKOVd6dUpib05YanpWT19fd1I3RTBZWk1nNjR0QXoxWjhsaVRyVDV2VGptMnd2ampldmMtcmQ4bnpPWjJvRkVxV0dlbE5TbWxlOXoxS2Uyekl4RzBzblZmTldfcHPSAY4CQVVfeXFMUFNUTzUzTFFsd01iV1VKWVl6UENZbmtmTHVhZkZFWTU4czdyZFVyTGJnbW15OTA0WllUMHNzWEs0NWVWTl9ncGFjMnhxU2NVOC0weEY2bVdrTDhyODF0WGgtRVluY3VYcHljbHdmSUVoQUh3eEdFYVFSVjFQRnZEY2R0TmdPQnNsNTJGaEFNanNkQVY5Um9rbnNtMWYxdGM1MDJXdjVTSWRPYllyb0pXYzNqNVMtWDMyLXpFazZtOE9jbDNTbW1HUFJzdy1qNTFubGNxWGtpcFJpcjMyRWJIbDNVVnFzcVkyNzZoaGRibjlDY3NJZGMzclgyOTZJTWI3UVFzWUNpQy1ZVmxWRWJR?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX0Y1bTZWVnhVcFpEclBNUFNScnpxcUlodnhIQklDeXFKb2sxNVFkYy1uWlE1eFdEUGRScVV5aW1teDBfX2I0VkN6UURnUk5PZEt2Nl94OU13eXJJWC12MGJJdlBjTENMaTlFbGZja3NRRncteERFaTVvUElMSV9jR3NXQ044dEFUeXRFdFlWemxjZDJjYk80My1VQ09wLWd2b1ZKOVd6dUpib05YanpWT19fd1I3RTBZWk1nNjR0QXoxWjhsaVRyVDV2VGptMnd2ampldmMtcmQ4bnpPWjJvRkVxV0dlbE5TbWxlOXoxS2Uyekl4RzBzblZmTldfcHPSAY4CQVVfeXFMUFNUTzUzTFFsd01iV1VKWVl6UENZbmtmTHVhZkZFWTU4czdyZFVyTGJnbW15OTA0WllUMHNzWEs0NWVWTl9ncGFjMnhxU2NVOC0weEY2bVdrTDhyODF0WGgtRVluY3VYcHljbHdmSUVoQUh3eEdFYVFSVjFQRnZEY2R0TmdPQnNsNTJGaEFNanNkQVY5Um9rbnNtMWYxdGM1MDJXdjVTSWRPYllyb0pXYzNqNVMtWDMyLXpFazZtOE9jbDNTbW1HUFJzdy1qNTFubGNxWGtpcFJpcjMyRWJIbDNVVnFzcVkyNzZoaGRibjlDY3NJZGMzclgyOTZJTWI3UVFzWUNpQy1ZVmxWRWJR?oc=5)
+
+---
+
+### [Brasil registra pela primeira vez em 40 anos queda simultânea de infecções por HIV, casos e mortes por aids, segundo o Boletim Epidemiológico 2026 do Ministério da Saúde, e o uso de PrEP triplicou - Olhar Digital](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPTDc5WVlHZ1A2ZGt3d0JvWEpUdkdGWG9fSUIxNnRESUZ0UEdOcVZrUzFQdTVReElFbXBtdElDZkdJZXBETTg5QjRfaVdYTWNabTl4OTFURVdrdmdIN1V4Q1RwMnVETlFKSWt0cHJqUk1fTTFVeDNwM3FDbkVMZi1YRVkzVnl4bE1kV3JNU3JKLVRoQXRHaGVLSGdjRmN3cEV4WDZxN0t0NmhoVzNxUndYazFyLXpOcUV2QVZxWldpR3ZSMkcxLWZVYVQ4a2pEaHVvRkxfMDNId2lXOUlnMGQ4YjZoa19RT0ppLWljR196NEpFZnhJb3F0WjZKVDNNQVVuUWF3a3dnZTlrNnhiRUFXRXdSSjFfTk1CLVdJdTdMNWxHMjU2T3RtOWFRdnc3LU80cUEwcklHTjJvM2lFeWdKV0dnUzVubGFZTW00N1ZhSmFCRHdaNEJqeV8xajlqUGJkNUdiTw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPTDc5WVlHZ1A2ZGt3d0JvWEpUdkdGWG9fSUIxNnRESUZ0UEdOcVZrUzFQdTVReElFbXBtdElDZkdJZXBETTg5QjRfaVdYTWNabTl4OTFURVdrdmdIN1V4Q1RwMnVETlFKSWt0cHJqUk1fTTFVeDNwM3FDbkVMZi1YRVkzVnl4bE1kV3JNU3JKLVRoQXRHaGVLSGdjRmN3cEV4WDZxN0t0NmhoVzNxUndYazFyLXpOcUV2QVZxWldpR3ZSMkcxLWZVYVQ4a2pEaHVvRkxfMDNId2lXOUlnMGQ4YjZoa19RT0ppLWljR196NEpFZnhJb3F0WjZKVDNNQVVuUWF3a3dnZTlrNnhiRUFXRXdSSjFfTk1CLVdJdTdMNWxHMjU2T3RtOWFRdnc3LU80cUEwcklHTjJvM2lFeWdKV0dnUzVubGFZTW00N1ZhSmFCRHdaNEJqeV8xajlqUGJkNUdiTw?oc=5)
 
 ---
 
@@ -64,16 +74,6 @@ Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtR
 
 ---
 
-### [São Paulo zera transmissão vertical do HIV em 2026, feito inédito desde 1985](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
-
-2026-12-11 <span class="news-indication-tag">transmissão vertical do HIV</span>
-
-<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
-
-Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
-
----
-
 ### ['A Aids entrou em casa com o meu marido e mudou a minha vida'](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -81,6 +81,16 @@ Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWt
 <span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5)
+
+---
+
+### [São Paulo zera transmissão vertical do HIV em 2026, feito inédito desde 1985](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
+
+2026-12-11 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9iNEd0SWtfb20yaVJsX1JncDJsalVFbWRSRm1qWGVfRVBFblFSMzNqRkFxM3ViZHVULUlCVXY3enNMVkUza1dlT09SUEFEb2R2a1VCMGhYQ21EWGZKU1k1QnlIeTBMTWtWSEIwV1NpMmdlYUFUX0pqbG13?oc=5)
 
 ---
 

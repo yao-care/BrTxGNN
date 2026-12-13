@@ -1,26 +1,7 @@
 {
-  "generated": "2026-12-13T00:32:35.047614+00:00",
-  "count": 433,
+  "generated": "2026-12-13T04:50:08.217611+00:00",
+  "count": 459,
   "news": [
-    {
-      "id": "77b9e34cf160",
-      "title": "Tosse e nariz entupido após a gripe: o que fazer - Correio do Povo Penedo",
-      "published": "2026-12-12T19:56:03+00:00",
-      "sources": [
-        {
-          "name": "Correio do Povo Penedo",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "gripe",
-          "related_drugs": []
-        }
-      ]
-    },
     {
       "id": "7edf9620ebea",
       "title": "A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora - O GLOBO",
@@ -37,6 +18,18 @@
           "name": "influenza",
           "keyword": "gripe",
           "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rinite",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
         }
       ]
     },
@@ -66,6 +59,31 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9af2c5dd377a",
+      "title": "NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026",
+      "published": "2026-12-12T16:26:41+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXJWSGJxdFoxQWtqUWw1TmdlTmplNkg5bGZqdTVPck9GQ3l5aUtxTG9sbmVEZWtwUlh5MUpuTVFBNGN0R1V5OE5qRVhzWkcxTUJiUHFpN3JkV0tSMGM3NlU0WHFXSHhUOWF4aFJuX2JrOE02UFhWLTlHUmJYMmxUTWp6eHhxZGgzSTE3NTQwYTFwZjFhMHhyY01RNVpVZUZZdTdhLTlZeUQzUUpPcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -174,35 +192,31 @@
       ]
     },
     {
-      "id": "20a13eac71c0",
-      "title": "O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.",
-      "published": "2026-12-12T01:02:21+00:00",
+      "id": "c400447081f7",
+      "title": "Brasil registra pela primeira vez em 40 anos queda simultânea de infecções por HIV, casos e mortes por aids, segundo o Boletim Epidemiológico 2026 do Ministério da Saúde, e o uso de PrEP triplicou - Olhar Digital",
+      "published": "2026-12-11T21:07:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5"
+          "name": "Olhar Digital",
+          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPTDc5WVlHZ1A2ZGt3d0JvWEpUdkdGWG9fSUIxNnRESUZ0UEdOcVZrUzFQdTVReElFbXBtdElDZkdJZXBETTg5QjRfaVdYTWNabTl4OTFURVdrdmdIN1V4Q1RwMnVETlFKSWt0cHJqUk1fTTFVeDNwM3FDbkVMZi1YRVkzVnl4bE1kV3JNU3JKLVRoQXRHaGVLSGdjRmN3cEV4WDZxN0t0NmhoVzNxUndYazFyLXpOcUV2QVZxWldpR3ZSMkcxLWZVYVQ4a2pEaHVvRkxfMDNId2lXOUlnMGQ4YjZoa19RT0ppLWljR196NEpFZnhJb3F0WjZKVDNNQVVuUWF3a3dnZTlrNnhiRUFXRXdSSjFfTk1CLVdJdTdMNWxHMjU2T3RtOWFRdnc3LU80cUEwcklHTjJvM2lFeWdKV0dnUzVubGFZTW00N1ZhSmFCRHdaNEJqeV8xajlqUGJkNUdiTw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "resfriado comum",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
           "related_drugs": [
             {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -234,25 +248,40 @@
       ]
     },
     {
-      "id": "f7bd2810c18a",
-      "title": "Estudo sugere que os efeitos da Covid longa podem ser menos duradouros - Afya | Home",
-      "published": "2026-12-11T19:41:42+00:00",
+      "id": "5943ae3fd863",
+      "title": "Artrose: pesquisa identifica proteína do próprio organismo que pode reduzir danos à cartilagem e abre uma nova frente na busca por tratamentos para a doença - Estado de Minas",
+      "published": "2026-12-11T15:19:00+00:00",
       "sources": [
         {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9Mb2FjYU9WVFpYOERyeWQ3clJja2dSNFBxYXFJSk1IS1BJbkNYZEhiTGhFVWJicTZRdkZjQlAyX1d1V3MzeEZJakEzbmt0dTFIbDlPcEpmWXBpS3VmaC1iRVlvNzZTRFp1b0J2Z3dyNnFLUHcwVFdkdlJJamRZR3YybndNMXFoNkVieHJkWlZTT2F6VXhfRnMwOXZGYUtSVHhKREdQN2NOLWM0YjVJ?oc=5"
+          "name": "Estado de Minas",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZjNxbEM3bkp3TFBONlU5RnNhX0VseTZ0eXRZUDBabTVuRW1Fckh1MC1sWlVCVE54NGhERU5DM0JEWkxCTERzT296b1E4TVBGMFkteFFNMHlXMEdLXzFQWVhhVktuRjhDcGhtV05GVkYzWXNqM0E3VFNMS3N1aUEwS2NacF9pRFRVemloSDdhUUlDeHI3anVSWWFSM2c3SjREbW1PNjEtRjNTTVk2T3loX0xpOU5nc1ZKSm5hejM4VFV0dlh1MHp2R0NQZ1J5QXFnbV9xdmlDM09Jd2JuNG9GSHJ6bGZQSS15LUFtelUxbFFLM09uYUtzNHBfUkNGM0p6Mll1VF9YZFgyRW1qcGE0Q0xKdGFXeWxqNndwNHNmUEtXdHNZLUtYQjBLX1lDdFJpYmfSAbcCQVVfeXFMTWx4RjNRZmZfM3ZnS0E5R2I4UERadzA4dEtwWGMxc1RONXhOcVlJLUhjU3Q0dWlKYlE5X3JUVTMwVVdXSzZoQmY1MzM2VDM0eUUyVWNTS3NkQ1hXMjc2LVIyR2ZQMUg2bVdYVUhVZTgwV3BzNzNoaHJtOV9mLWlTWjhMWWd2Zm5oRkIybkt3WEN4M2JoZkFQZWJKMUVIYnd4YlRndF9NWlQyVUktX1ZreWdjckJ4MVc3b1hOelUxTnIzUTlsRTQ5RlhxUDY5Uk5ORUtjdmpmNEdaeWVKbmFhdHZJQ3JaQTJKNE5vSGZjY01icFIwYk9xcEREcUM4dkpCTm52enpQdklJbWtvamVNUWRwTmJGVGJHSmROX242ZEEwV0VIMXdxRTNsY19jSnBTSHFBekJmUG8?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid longa",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
             }
           ]
         }
@@ -261,7 +290,7 @@
     {
       "id": "9ec47027cf2e",
       "title": "'A Aids entrou em casa com o meu marido e mudou a minha vida'",
-      "published": "2026-12-11T08:30:00+00:00",
+      "published": "2026-12-11T13:30:00+00:00",
       "sources": [
         {
           "name": "UOL",
@@ -290,60 +319,51 @@
       ]
     },
     {
-      "id": "d0edfd3c7b74",
-      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus",
-      "published": "2026-12-11T01:28:02+00:00",
+      "id": "4b175c9847fb",
+      "title": "A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY",
+      "published": "2026-12-11T11:06:39+00:00",
       "sources": [
         {
-          "name": "Agite Manaus",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5"
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "resfriado comum",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "73b5b3fba25f",
-      "title": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba",
-      "published": "2026-12-10T22:46:43+00:00",
-      "sources": [
-        {
-          "name": "CBN Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5"
-        }
-      ],
-      "keywords": [
+          "name": "hypertension",
+          "keyword": "hipertensão",
+          "related_drugs": []
+        },
         {
           "type": "indication",
-          "name": "headache disorder",
-          "keyword": "Cefaleia",
+          "name": "pulmonary hypertension",
+          "keyword": "Hipertensão Pulmonar",
           "related_drugs": [
             {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
+              "slug": "alpelisib",
+              "name": "Alpelisib",
+              "url": "/drugs/alpelisib/"
+            },
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
             },
             {
               "slug": "etoricoxib",
@@ -351,34 +371,39 @@
               "url": "/drugs/etoricoxib/"
             },
             {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
             },
             {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
             },
             {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
+              "slug": "nitrendipine",
+              "name": "Nitrendipine",
+              "url": "/drugs/nitrendipine/"
             },
             {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
             },
             {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
             },
             {
               "slug": "terlipressin",
@@ -390,30 +415,240 @@
       ]
     },
     {
-      "id": "29eda9afa781",
-      "title": "Sinusite - Correio da Manhã",
-      "published": "2026-12-10T14:23:00+00:00",
+      "id": "4ae3319d0144",
+      "title": "Atenção para as complicações do hipertireoidismo agudo após a interrupção do tratamento sem consultar um médico.",
+      "published": "2026-12-11T04:58:37+00:00",
       "sources": [
         {
-          "name": "Correio da Manhã",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I4ZGZFUUNzS191ZV9STGFxdDY2WUEyRXNmNWJXVGk2UXpZbjlQcU9uZm50OUdRNFFsb19QeHlTMWVqaF9tUHVuQ2dDQVFwNkhwT00zYkxuNDBMR2NZNUJsN1c5cUVtMGZrU3J1VG82N0Eya2FvdF9TeHlZS0ZYZXZudUxpczVkYlFCMnZlaU0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusite",
+          "name": "hyperthyroidism",
+          "keyword": "Hipertireoidismo",
           "related_drugs": [
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "palbociclibe",
+              "name": "PALBOCICLIBE",
+              "url": "/drugs/palbociclibe/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e888f6ea6cca",
+      "title": "Bloqueio de canal nervoso alivia dor da artrose",
+      "published": "2026-12-10T21:01:16+00:00",
+      "sources": [
+        {
+          "name": "Zatum",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnFieDhsQ1RmWHI0OUlVSTdTZDVaY0dfT0p5S2xYRHBVem5iRGs2ZWN6dFBNVm9SX2RlNGxIaGFReGRwX2F1c19waHFtelZvWkc5MFV5bkVucXdBU0FNSXRnT3VieXA1ZW4ybjZYNkJiWlJLek9DNDVVcUlyRElleTBzay1xY1BSTlB3cm90dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25abfe227c4a",
+      "title": "Morre Aurora, menina que venceu a leucemia e comoveu Santa Catarina",
+      "published": "2026-12-10T19:21:26+00:00",
+      "sources": [
+        {
+          "name": "Mesorregional",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0JaZ1dmR3hKREJjYk10cFB4T0ZGcjg5WUd5Y1dBUy1QQ0dPa3A1ZVdYNVZNbm1FenlSbzJZT045cmNlUzZmNFBHMTdYNTJZZ1h4R19DMmo4cWFON0Y4RElCVGxKZ2w5ck1iMzlRSE02dlBhOVFxWEh4c0EzeGVjOXhqVEhXM0lETndvcjlPOVByYl90QlBnb19VOFNlQ0JJNWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb8bbd47635a",
+      "title": "Ela trocou os brinquedos pelo hospital: aos 6 anos, Sarah vence a leucemia e volta a ser criança - Banda B",
+      "published": "2026-12-10T18:24:00+00:00",
+      "sources": [
+        {
+          "name": "Banda B",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSHQwZjcxejEwZE1sQmJHTThKcU1XQkFnMGQwbVRMQ3RETDdVSFlTYkVyMWptdDVBVEdvQXhiQWZKZkpsby1yYkRJNERvVGJVdFVzN1JTWkNCQUpZZ3hza05pcWpSTFpqWGNudURsbXExelNFYTJmTkV1RXZHcjhnOWhVakY1bmZkX3BPU3BkSEVtMUVGUkdLeDRtNXhMb2hFZ3kxVXBjc2x3QmZ0cjRDRjA1eWZpOC1tZTJVRUhGRDJxUzRiSl9rM3pzM0xiS05nVEZz0gHYAUFVX3lxTFBoY1NaUFQzelI5NW9yV1E1WEkta2lyTmplMWFDWVhzMWYwUmU2MklLZVlrdHN3SjJDRkphLVRuckJCUHR3elZPbVlGc1ViREtROHg0TGRkRV9kZkIyT3U5ZjAwSFJUeHByZUFmZVdSNlVrb0haakw0dkUzT3pYTHNvQXNFbTdvV1g4QW80OGdOOGhOdmxiLW9yZGNrbHVudm4zZ2tFSlFTc2NOR3VtTnB3eUtfZVBGVTlySzlsdTJfZzgtaWR0S2hmTzQ1NlRGdk5NZUFnYWdxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "808308208fb9",
+      "title": "Dados da Fase 3 do estudo MANGROVE sobre o BRUKINSA, da BeOne, apresentados na ASH, demonstram sobrevida livre de progressão sem precedentes em pacientes com linfoma de células do manto sem tratamento prévio - Vida Moderna",
+      "published": "2026-12-10T15:05:44+00:00",
+      "sources": [
+        {
+          "name": "Vida Moderna",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNMDduN1djUjIzaV9oeGY2Y19zR2tnbDJ5R1VmVnl1bm4tejcyOEFHSHBmU3VSUk5uY1NrVUluOW5lTkJiRWM1QVNpU0VyTThWWHp1VXlNUXN5ckFIWWg2cjNCNzV2YzFodzItcjJGMnRpZWhtbXBnVmE2SXIxUUZiaUFqdlQwSmNmLVVYWkF2dW56YVZmeGNXY29ZeF9tQTRCSHRJMXM1Mmxabkw5SmJaVHVkTFp5MkQ3MU5TaVBhMjVURWlObEw2R1hsUFh3Q05WeXlZZnk5ek53SUw5WUVudVRjQWUtRC12NVFLbmhnUldjUlh1NVJoZFZ3eTE5b0JfdUNlZDJuN1FUcllUNEdIdkNhM01WazZQQjVnWmRxbjBTMXFiZThOMlh1ZUJ6VG10cVNFV0lYdU5vSDMtZnlFNTlieUhoOE42eGlmVzBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous B-cell lymphoma",
+          "keyword": "linfoma",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "mometasone",
+              "name": "Mometasone",
+              "url": "/drugs/mometasone/"
             }
           ]
         }
@@ -465,82 +700,13 @@
       ]
     },
     {
-      "id": "1df094297260",
-      "title": "Rinite no verão: ventilador, poeira e ar-condicionado como gatilhos escondidos - Tua Saúde",
-      "published": "2026-12-09T13:07:25+00:00",
+      "id": "5bbd72ce68b0",
+      "title": "Proteína ligada à dor da artrose abre caminho para novos tratamentos - Diário do Centro do Mundo",
+      "published": "2026-12-10T13:02:10+00:00",
       "sources": [
         {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOElIa2VaelFJRHlsM0dJc1BUR1R0OFRmMU5ROGhJYmxpbkg0RmpUU3BocV9OcEtucHJBVU5pQTVqOXdiLTBZSmJxVG1qUDc4RzJsVnJETmJGVjJ2dU5Uck84LXpnUXF4UkpjZkpON3lNN1dmVWhmUTNsRlpwZVpTN3hlNWFkbGxqMmJjbDFmNnd3YnJBVFNDYjZXTmtFa3NlanNiZjE2dWd4dG1w?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rinite",
-          "related_drugs": [
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "badb555820e7",
-      "title": "Hantavírus: doença transmitida por ratos pode começar com sintomas parecidos com os da gripe; saiba como se proteger",
-      "published": "2026-12-09T11:54:40+00:00",
-      "sources": [
-        {
-          "name": "NCNews",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "gripe",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "808b4cc1b6bf",
-      "title": "El Niño, calor e falta de chuva: Crises de rinite e alergias castigam em Maceió e exigem atenção médica",
-      "published": "2026-12-09T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Cadaminuto",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd09FQlF5cF81THNRMVNuY2JSamcybHZZSWt2N2luX25pWjY5X2pqcFd2UmltNUE2N2IyZ1VEYV9GWUx4dV9oZGoyNWU5QmRmU000dFphbXdSeGExWkJiZ0tSTGpFN2RYNWNNbEVYRVFvMXVLclBkSUNhZExsNUdDYnU5cVFfeDU0ZE9Za3Y4NTd5ekNVRmpIekU4c0ZNTnZrZGM4RFRHNTNRS1NUbnRSQUlna3NPZFhpRVltRHpSTk8xRjV5X0tDRWxGOEFHd0dwTHVtaDREQ2xBN3dKcjlyS0JfYng?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rinite",
-          "related_drugs": [
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0a8cf34a2f2a",
-      "title": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Superinteressante",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5"
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXlpUUctNVhsTW9fZUEzNkt4TVduZHVOWDk5bnJheVNjTzV3M1VVQkRoRlJadzZ1UjhTc2s3MTNQRTBWU05OTVlFazNjS0psd3NzWnF3OGhkNjVvRnl1VmxUbzlTS0dXVU1SMjBjd2FzZHkxWlBuRUhvc1ZYMUhhUjZTOHlQeF9mc2Y4cWI4R25aMnBs?oc=5"
         }
       ],
       "keywords": [
@@ -574,13 +740,570 @@
       ]
     },
     {
-      "id": "cd7d1ee921ed",
-      "title": "Conceitos errôneos sobre o jejum para curar o câncer",
-      "published": "2026-12-09T04:17:26+00:00",
+      "id": "7783805491c4",
+      "title": "Lívia Andrade relata internação por neuralgia do trigêmeo - Diário do Centro do Mundo",
+      "published": "2026-12-10T11:06:05+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5"
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3k2eUEtdlhwdTUtdGM3VHBTYVJCWVVBcWNmTVRQQWJjVGRjaDFheVBoNzQ0U296VXJNNEdGYU9DdWNHRDdHVjQyYV9Kd2UxNmgxU1dNMXNhZTk5VUVHQl9GMnhJVV9NVFhrRnNJMkMybXdQWFB4UnZWSkhseUlzTDhFUTU0b1NkZ2RRNzhzajJXa0RPVzZzVTJtaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "cyclobenzaprine",
+              "name": "Cyclobenzaprine",
+              "url": "/drugs/cyclobenzaprine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "Neuralgia do trigêmeo",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "LAMOTRIGINE",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "PHENYTOIN",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a52e74c7a1f",
+      "title": "Lewis Hamilton Fires Back After Elon Musk Calls Him a ‘Hypocrite’ Over Views on Gaza",
+      "published": "2026-12-10T08:27:58+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15WXk4VTJmVWtTaDk0VTUzUHpqTTFpUVk4dUVZY19tYUZ5aDRoSXF5U1JlVm9MVGgwcmhaYUJ4YXl6ck9NdU94VmJCZXNsMEQ5UGFlbnZuRHRjZTBUOEdRT2VFanR6cUFpLUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfc76a5a6d7c",
+      "title": "Game of Thrones: Beasts of the Fourteen Fires explora a Velha Valíria",
+      "published": "2026-12-10T05:42:44+00:00",
+      "sources": [
+        {
+          "name": "diariodamidia.com.br",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUk1aGhxOWlFN21YNmVfOFQ1ckpGcGJVX29ac3ViMkFIMkNfODYtdFdPZTBPYWZUY0xEYS1yLXZGZlU5ME1JR3hqUU5YZTZ0VGJveVo1UGxMeUtjQi1FV3UzZzM5aF84cl85SG1wMFVOS3JoWXlxUW1hMlNSc1ZyaGljTTgyZ0xEX29mN1VWMVd2WHVxaThVSHl0Mld4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ade1a3d2d81",
+      "title": "Neuralgia do trigêmeo: Entenda a condição conhecida como uma das piores dores do mundo, diagnosticada em Lívia Andrade - CARAS Brasil",
+      "published": "2026-12-09T21:24:43+00:00",
+      "sources": [
+        {
+          "name": "CARAS Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUZGQ3pFaDJoeV9ITjBoQXhvdlR5cU0wR19rVWJwTzhvRTYwcTJZT0FXZmIzWkNJUkNJQmEzUGdVbDBlbTA0MGs2ZG8xSi1FX3kyX1lGTzQwX2pqSDBiWFptSEs0ckw0d0ZSWEg1U0gyeTV1VW4yaG1ONGlJZUdYUFFTQnktR09DUHIxWlJKbzdaQmc3M09JRmFxc2hBZXF5NEJEdFhDajJXZ0RucV9IcDczNlR2SVp1VDN1VVNHM0M5VkxFajdXTzU5cTRUYzVWOWxWWXdqOGxEeTgwcC1TbjFfVzduWkEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "cyclobenzaprine",
+              "name": "Cyclobenzaprine",
+              "url": "/drugs/cyclobenzaprine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "Neuralgia do trigêmeo",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "LAMOTRIGINE",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "PHENYTOIN",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e3f645f9d43",
+      "title": "Laboratório Central do Paraná atesta qualidade dos exames de hanseníase realizados pela Unicentro - G+ Notícias",
+      "published": "2026-12-09T20:02:36+00:00",
+      "sources": [
+        {
+          "name": "G+ Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Hanseníase",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "990a07545025",
+      "title": "Quando o cansaço é sinal de leucemia mieloide crônica? - Colatina em Ação",
+      "published": "2026-12-09T19:57:18+00:00",
+      "sources": [
+        {
+          "name": "Colatina em Ação",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chronic myelogenous leukemia, bcr-abl1 positive",
+          "keyword": "leucemia mieloide crônica",
+          "related_drugs": [
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4429f472bd75",
+      "title": "Neuralgia do trigêmeo: o que é a 'pior dor do mundo' relatada pela apresentadora Lívia Andrade",
+      "published": "2026-12-09T13:35:40+00:00",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3g4NjJSVUIzd3pPRGVrU25SY3VOZnBkVzJFYkZrMFVEMWE5OEg0V0RvalZFeWVpcVJmRU94QmRDRXh4c2dvOEYxeFVZTTRaYjNoYXI3YzBaVU82Rk5jQi1WclRaNlI2am1MbTQxVVpnZTJRYnRXQTRMVWltZ2U1WGhVVzVSTlhDMDRFU2kxQzFOcGp5WVZBYUVYQkdfOXVVcTB5U21YbHA2VmZZODdLaHNac2ZMX0k4VkdFOGkycjVnVXgtazlwa09kbGdMd3hsODBBbW9Ea2pCbjBpWmVHcDJCd9IB8gFBVV95cUxPdHJsZzczbVllMU1WTThlMGdMQmptdmRObHluNl9iRU1jeUh0czY2d0hNNFktR2xfeEViZmppU0tsalpqYTNWdWt2cm9qcEhNLXRIU0lBeENLMXBPYnFCYzRWQVlBX1Z1cVhURWtzRTVmSUJUdk9EQmE0bFNnRU5jMjRFVjBIcGxXM2pkOHpjNW02ejhJOU5helRpamZ2MlhkUXZQZktMWlotS3ZFOWZyUmIzZF9LczNrRUxiVTFXbjhCNUFRcnpkQTVKNWdLdXM3cFVvSGVXMUM4QmlMZkIwczRHeFBhbnY3SFlFY1Y1QUJzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "cyclobenzaprine",
+              "name": "Cyclobenzaprine",
+              "url": "/drugs/cyclobenzaprine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "Neuralgia do trigêmeo",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "LAMOTRIGINE",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "PHENYTOIN",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a8cf34a2f2a",
+      "title": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos",
+      "published": "2026-12-08T08:00:01+00:00",
+      "sources": [
+        {
+          "name": "Superinteressante",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5"
+        },
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65a64204db19",
+      "title": "\"Home Fires\" Episode #1.1 (Episódio de TV 2015) - Fotos",
+      "published": "2026-12-09T05:56:19+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vN3pRcEQ2M21KSngwUklNQmxoTWNudFNBLXUtMkxJQ0EzSVZINDdIQUpMTDZXdlZVbkJBYnVXN0djTUR2ZndGY1lrd3pGOTlhR1lBNkc5dklBam9oQUFOOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5597c9d9474",
+      "title": "Estudo associa hipertensão pulmonar a alterações cerebrais - Afya | Home",
+      "published": "2026-12-08T17:18:33+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnI0Z255T0JkNy0tcWFkLXZTbFpoeWdrX29QV1lVbUFFWFNHT1F3VHA4cVFPUkVhNmVDUXJEWElJcm5yeUVTOVVPQldmR1RyYjh5empleHpkdGllV1p5cUVuUVdWaldSeHI0SWlsT3RtejdlZlc0S0tDbHd6U0J3c0hiSFhtdTFwMWl2VFluTC02OU9PWWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensão",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9046c8f7686a",
+      "title": "Quem pode tomar remédio gratuito que previne HIV e Aids — e por que as mulheres desconhecem a PrEP",
+      "published": "2026-12-08T16:01:00+00:00",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2JxR3kyTkdlMU8wbEk0V2xvQmk1T3ctVVZkeWRRakVYYzd2T0RWZk9ERGlIMmYycFBjSGF0UW5hVHFmQVg1Qk1OMFNRU1JFUGFqVjBzSm9DYVdyamx1WVc1NDZqc3JLV2RVQjNYb0R2T3h5b01wTzdMWnhEYmNPRWg5cGNQa2s3ZWlKZEw5U2tHRW9yTWlKcEZRZW12NmpXM20tc05EN2JwU2N6SndBR0ZiYkY4SFFaMmhkQjNBVEJ1YnAzbXNKOXRHaUlpemd3WjJMYWZ3Zzk2NTZZRmcwZDE4MNIB6AFBVV95cUxPMHptS1hCa2pYQllFQ25vMFdkZjBIY0llVlNhTFZhTHU5WjR4VXhINVV0WG03N0FsWU9BMDJpOEs1Vi1sRnZjdFFjak9QbE1VZm9fUWZnZTJrTEVqRkJJUjdmNTB0d0VYSVhTWXJYY1QzQy1wUEdjQTd0MW9DcVVfVGR3VGRvdEhETkZjYlU3R3J6VS0xMnVRRUtJRFkxcldCYXdnNE9lWmVWb3JwbDNXZmRmLU82T0RhZHlTRm5VbUxQYzZHTUdwUjdiVkNVVjR6RTdWeHd4Y3NiaVB3YnRMN3pOaUFxNW1S?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc39a37218e5",
+      "title": "Plano de saúde é condenado a pagar R$ 8 mil por negar remédio a jovem com leucemia - Farol da Bahia",
+      "published": "2026-12-08T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Farol da Bahia",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblI5TzNSTjBpaWo0NzZQbXNHSGJvVm5QUUZzclAwMTNvS3R5S3ZsYUtUX3FWX1ZZSXBHdG5tWjVybENFdDJDYXM1RlZDT25EMVNiYUJwanc3QlpPYXlLVXNoX21XZ3VYRWVmZWFXMVp1bWpCTUtHc1ppSUttaGlZaUdXeV9hMVZKal9JcDltQmFuaVRsTDBjcmdmOGNvTzVEci1aWW1DUktGb2ZaRFhCbTEweXBFdlo5QURJTUFaWlNxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eedb71f26737",
+      "title": "Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final",
+      "published": "2026-12-08T03:50:09+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcnhicnN5eldEaFVVel9wNzZfYm1iQm1IMFk5d19WTmJFb3JUNUQ0YlQ5MGpYQXo1cW1OUURLSEFfd2xmdWh6YlJaN0d4T2V3ang5LU9ITmJsay11dTlQS29qVS1ETkdVaEc3eGhRWTdSU0k5RVJKRHdGTmtuTF9DVDJUd2hRdGt6Mlc2Z0U5eU1YYjRQaFFobUZyMy0wZG4yeWVJeHhSaUMxNEJxZXB3Um53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19c310cff04d",
+      "title": "Policlínica da Terceira Idade promove mutirão de prevenção ao câncer de pele nesta terça - CREMERJ News",
+      "published": "2026-12-07T21:33:13+00:00",
+      "sources": [
+        {
+          "name": "CREMERJ News",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5neUxVS1poMVN3TEJWenpjRHR6VnNWWjJFekwteW5fY3FmQkFjU1ByTzdXcVpPdkJobmNPLWlFdDd6VWZCZWxDTEpMR0RydFZjQktuQ2pHaVN2cVpzUGhST2FNcTR0eDBhd0plTUZtYXpERGRycWNXUXNEZEtYX3llOTd0VmJOZkQ5Z2JlRmNGNFNLSHRoa1NYYzEyQ3VmdjhVYzRzWm96bnhydVloWHlTUGx4WWZlU2VTSEpKY0JoQ2MzTVg4?oc=5"
         }
       ],
       "keywords": [
@@ -654,42 +1377,240 @@
       ]
     },
     {
-      "id": "511763e88964",
-      "title": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado? - Paranaíba Mais",
-      "published": "2026-12-08T22:19:47+00:00",
+      "id": "8bf2318175c7",
+      "title": "TJBA condena plano de saúde por negar medicamento a paciente com leucemia",
+      "published": "2026-12-07T21:00:04+00:00",
       "sources": [
         {
-          "name": "Paranaíba Mais",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5"
+          "name": "Bnews",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusite",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
           "related_drugs": [
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "1f60c9ced70e",
+      "title": "Lívia Andrade revela detalhes de internação e fala sobre dores intensas causadas por neuralgia",
+      "published": "2026-12-07T18:17:35+00:00",
+      "sources": [
+        {
+          "name": "EGOBrazil",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWRxUEtvdzdxaDhyTExWVXpReVA5VTBZTjNXUzd4M2Izb0xiWi10VW9YSFpJRXdVVzVqVGo3YnJTUFZzX1MxbFE3TGZReTZldDdPMVNZRnhFWWgtenM1VzhxVUJsbjQzNEpGbGlRRWVPMEdyX0NNckFZNElmYVZlOG5EQlVJbWhkWFpPMWVzZVN0cjFWMzFCZ1pPWUhsdUlSWW1UYnFYenkwRUJoUzZ1VTZVMEVRLWN4OEZjeQ?oc=5"
+        }
+      ],
+      "keywords": [
         {
           "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rinite",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
           "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "cyclobenzaprine",
+              "name": "Cyclobenzaprine",
+              "url": "/drugs/cyclobenzaprine/"
+            },
             {
               "slug": "prilocaine",
               "name": "Prilocaine",
               "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b42e954d7043",
+      "title": "Influenciadora vietnamita Dan Thy morre aos 23 anos após luta contra leucemia, chocando milhões de seguidores nas redes sociais. - Repórter Maceió",
+      "published": "2026-12-07T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Repórter Maceió",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd90ca2775dd",
+      "title": "SpaceX Static-Fires Starship 43 and Readies a Super Heavy for Florida. A Second Starship Site Means More Flights",
+      "published": "2026-12-07T15:01:06+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTAydjA0ZlZYbWN6aUFkVzZ2eHZQTXZQQm55YVFYTVFURVlrWW4wMHMzRkJOLWE0NVI5cnN6Rjd0cHhNRmh1UjBZa2EzUWd4U29SbVdac0RLM28yOGlqVVRxOHZXcXpMZ2lxMmRQaVU1NmZpdWVKMWhERkxBcTlzbExMaFNsOWxjTkhFQ29jODJiTGxKTDAtd3pCSHppMUFZQ1lPUVBxYThibFo4S2h5WkJYdV9kbEh5bEhFM25GWTVrWHV3dnNCc19neTVfRzJERkJsamhzRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8cecb4b103d",
+      "title": "Plano de saúde nega medicamento a jovem com leucemia e é condenado a pagar indenização na Bahia - Jornal Correio",
+      "published": "2026-12-07T13:11:53+00:00",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRia0RGSXJUc1lkcGZfWndQd2RNaGVZakdwcUpDQnNFSGMtR0JBSDU3bWFCNUZEOFRfcXlrNEhlS1U1R0huOVhFUmI0MU53aGpFXzRtRjhIa1k4T3hhSDZFN2RCNTYwT2lsTjNJd3FmNVRocGdIVVh2ei04cGxjLW5Yc3dla1pndUdGZmsyZ0ExTnRzOHhRR25JV2s4SEw0TDBOazlmbGpZcjY4RHFUbVZheTBaV1ZqcWxUVDI2WUNvN3VsMTVtRm0teEdaUkttR0V0SXZSdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
             }
           ]
         }
@@ -850,6 +1771,478 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4688fbdfcfe9",
+      "title": "Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Jornal da USP",
+      "published": "2026-12-07T10:34:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal da USP",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chronic myelogenous leukemia, bcr-abl1 positive",
+          "keyword": "leucemia mieloide crônica",
+          "related_drugs": [
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77b9e34cf160",
+      "title": "Tosse e nariz entupido após a gripe: o que fazer - Correio do Povo Penedo",
+      "published": "2026-12-12T19:56:03+00:00",
+      "sources": [
+        {
+          "name": "Correio do Povo Penedo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "gripe",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "20a13eac71c0",
+      "title": "O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.",
+      "published": "2026-12-12T01:02:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado comum",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7bd2810c18a",
+      "title": "Estudo sugere que os efeitos da Covid longa podem ser menos duradouros - Afya | Home",
+      "published": "2026-12-11T19:41:42+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9Mb2FjYU9WVFpYOERyeWQ3clJja2dSNFBxYXFJSk1IS1BJbkNYZEhiTGhFVWJicTZRdkZjQlAyX1d1V3MzeEZJakEzbmt0dTFIbDlPcEpmWXBpS3VmaC1iRVlvNzZTRFp1b0J2Z3dyNnFLUHcwVFdkdlJJamRZR3YybndNMXFoNkVieHJkWlZTT2F6VXhfRnMwOXZGYUtSVHhKREdQN2NOLWM0YjVJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid longa",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0edfd3c7b74",
+      "title": "Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus",
+      "published": "2026-12-11T01:28:02+00:00",
+      "sources": [
+        {
+          "name": "Agite Manaus",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado comum",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73b5b3fba25f",
+      "title": "Dor de cabeça: médico explica as principais causas e diferenças entre os tipos de cefaleia - CBN Curitiba",
+      "published": "2026-12-10T22:46:43+00:00",
+      "sources": [
+        {
+          "name": "CBN Curitiba",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1IxdkQzN29HT2ZiOUhKQ0JKc2g1ZjZ5LVdrMnRlVmw1andxaFk2UndxQkNPZlVXTzVhTzBmM1NQZHd4SFpnYnNNendIazBpbE5SQ2REd0pMSzBDVWQtb01OY0hMSWRyVVJtQWhmM2dYazA4YUFUdXNUTnpGY0dvZ0ZJQjdvQzF2Y1A0SU9iZ0tGaXlqU05wVEtGMGlXekJXMFlESVdsWWxXQTNqVDhCSmJCU0JQaTBuM2xaY0NzS2FsNzls?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefaleia",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29eda9afa781",
+      "title": "Sinusite - Correio da Manhã",
+      "published": "2026-12-10T14:23:00+00:00",
+      "sources": [
+        {
+          "name": "Correio da Manhã",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusite",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1df094297260",
+      "title": "Rinite no verão: ventilador, poeira e ar-condicionado como gatilhos escondidos - Tua Saúde",
+      "published": "2026-12-09T13:07:25+00:00",
+      "sources": [
+        {
+          "name": "Tua Saúde",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOElIa2VaelFJRHlsM0dJc1BUR1R0OFRmMU5ROGhJYmxpbkg0RmpUU3BocV9OcEtucHJBVU5pQTVqOXdiLTBZSmJxVG1qUDc4RzJsVnJETmJGVjJ2dU5Uck84LXpnUXF4UkpjZkpON3lNN1dmVWhmUTNsRlpwZVpTN3hlNWFkbGxqMmJjbDFmNnd3YnJBVFNDYjZXTmtFa3NlanNiZjE2dWd4dG1w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rinite",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badb555820e7",
+      "title": "Hantavírus: doença transmitida por ratos pode começar com sintomas parecidos com os da gripe; saiba como se proteger",
+      "published": "2026-12-09T11:54:40+00:00",
+      "sources": [
+        {
+          "name": "NCNews",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnBkLV9jbGZhQzFxSFhyc1ZCc2x4a05aZG5GVExBeUwyeUpiR2xNRFRqcE5IR1BMTERWUncwUDM1UHJ5MmtXVEt6amhCRWh0S3hBMGJXVUxSb19pUUV1QnpyczI5aGxNbEFfazQtcFlUME5VRHFZYTFHSmR6dnFBR3pTVVJNQjJnNUttNDI5dlpsXzNhY3hjd2lBMWlnTUprNUV6SnN3bk9pSjMzQUpIN1BmLXp6Q05NLU4wRXpTV2gySkd3MnZDT0lRWDJlbFMtVndFdkQzOUoxV2FlY3paQkNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "gripe",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "808b4cc1b6bf",
+      "title": "El Niño, calor e falta de chuva: Crises de rinite e alergias castigam em Maceió e exigem atenção médica",
+      "published": "2026-12-09T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cadaminuto",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd09FQlF5cF81THNRMVNuY2JSamcybHZZSWt2N2luX25pWjY5X2pqcFd2UmltNUE2N2IyZ1VEYV9GWUx4dV9oZGoyNWU5QmRmU000dFphbXdSeGExWkJiZ0tSTGpFN2RYNWNNbEVYRVFvMXVLclBkSUNhZExsNUdDYnU5cVFfeDU0ZE9Za3Y4NTd5ekNVRmpIekU4c0ZNTnZrZGM4RFRHNTNRS1NUbnRSQUlna3NPZFhpRVltRHpSTk8xRjV5X0tDRWxGOEFHd0dwTHVtaDREQ2xBN3dKcjlyS0JfYng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rinite",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd7d1ee921ed",
+      "title": "Conceitos errôneos sobre o jejum para curar o câncer",
+      "published": "2026-12-09T04:17:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "511763e88964",
+      "title": "Espirros, nariz entupido e coriza: será rinite, sinusite ou resfriado? - Paranaíba Mais",
+      "published": "2026-12-08T22:19:47+00:00",
+      "sources": [
+        {
+          "name": "Paranaíba Mais",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkwtdV9ySElEd2RsWFlnSFhzMVRpN3R0RGtFdjFSYmpzVWJTdlowc2N4QjdxVWZzZ0V0WlFBS0ZaYUZWcTBhdnRQblJfTGUtQjRzZEp2N01ab1JCNUFaRjJOVVByWHc3eUg3bV9kYWRzc25uaHQzaFJEMXRtTU41dlZ4d05nWlRhckE5TjA2ZFdPd2NmaUdmUUhheDZwLUlBYVEtU0pB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusite",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rinite",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
             }
           ]
         }
@@ -2117,37 +3510,6 @@
       ]
     },
     {
-      "id": "9046c8f7686a",
-      "title": "Quem pode tomar remédio gratuito que previne HIV e Aids — e por que as mulheres desconhecem a PrEP",
-      "published": "2026-12-08T16:01:00+00:00",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2JxR3kyTkdlMU8wbEk0V2xvQmk1T3ctVVZkeWRRakVYYzd2T0RWZk9ERGlIMmYycFBjSGF0UW5hVHFmQVg1Qk1OMFNRU1JFUGFqVjBzSm9DYVdyamx1WVc1NDZqc3JLV2RVQjNYb0R2T3h5b01wTzdMWnhEYmNPRWg5cGNQa2s3ZWlKZEw5U2tHRW9yTWlKcEZRZW12NmpXM20tc05EN2JwU2N6SndBR0ZiYkY4SFFaMmhkQjNBVEJ1YnAzbXNKOXRHaUlpemd3WjJMYWZ3Zzk2NTZZRmcwZDE4MNIB6AFBVV95cUxPMHptS1hCa2pYQllFQ25vMFdkZjBIY0llVlNhTFZhTHU5WjR4VXhINVV0WG03N0FsWU9BMDJpOEs1Vi1sRnZjdFFjak9QbE1VZm9fUWZnZTJrTEVqRkJJUjdmNTB0d0VYSVhTWXJYY1QzQy1wUEdjQTd0MW9DcVVfVGR3VGRvdEhETkZjYlU3R3J6VS0xMnVRRUtJRFkxcldCYXdnNE9lWmVWb3JwbDNXZmRmLU82T0RhZHlTRm5VbUxQYzZHTUdwUjdiVkNVVjR6RTdWeHd4Y3NiaVB3YnRMN3pOaUFxNW1S?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2c20b3b552c3",
       "title": "Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir",
       "published": "2026-12-11T13:53:54+00:00",
@@ -2409,68 +3771,6 @@
           "name": "influenza",
           "keyword": "influenza",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4ade1a3d2d81",
-      "title": "Neuralgia do trigêmeo: Entenda a condição conhecida como uma das piores dores do mundo, diagnosticada em Lívia Andrade - CARAS Brasil",
-      "published": "2026-12-09T21:24:43+00:00",
-      "sources": [
-        {
-          "name": "CARAS Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUZGQ3pFaDJoeV9ITjBoQXhvdlR5cU0wR19rVWJwTzhvRTYwcTJZT0FXZmIzWkNJUkNJQmEzUGdVbDBlbTA0MGs2ZG8xSi1FX3kyX1lGTzQwX2pqSDBiWFptSEs0ckw0d0ZSWEg1U0gyeTV1VW4yaG1ONGlJZUdYUFFTQnktR09DUHIxWlJKbzdaQmc3M09JRmFxc2hBZXF5NEJEdFhDajJXZ0RucV9IcDczNlR2SVp1VDN1VVNHM0M5VkxFajdXTzU5cTRUYzVWOWxWWXdqOGxEeTgwcC1TbjFfVzduWkEw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "cyclobenzaprine",
-              "name": "Cyclobenzaprine",
-              "url": "/drugs/cyclobenzaprine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "Neuralgia do trigêmeo",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "LAMOTRIGINE",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "PHENYTOIN",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
-            }
-          ]
         }
       ]
     },
@@ -4733,46 +6033,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3aa879cea461",
-      "title": "Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos",
-      "published": "2026-12-08T08:00:01+00:00",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "artrose",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "AZATHIOPRINE",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hipertensão (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hipertensão (hypertension). 5 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hipertensão (hypertension). 7 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre hipertensão (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
-<strong>hipertensão (hypertension)</strong> tem atualmente <strong>5 notícias</strong> e 2 medicamentos relacionados.
+<strong>hipertensão (hypertension)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» 
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+2026-12-11
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
+
+---
 
 ### [Corantes alimentares "naturais" elevam risco de hipertensão em quase 40% - CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamRxOElIMFNPRThNLU9OYTNIVEZmT2Jwd1l2WE9POC1TUmMxNEdPSXgzVWE2N2VBYW1tTDNwMUVVazJUVzQ2QnEwMXJEQ0ZDOXBIVDc5U0VVdWZrLUN6MHI3YldsUnN5S2dxLUNnWV9jeW52bW82eTBIM3ZnakFmUkxnSDdVN0EtbmhHYUhiUWRaM3FVSTlPVFI0cko2TklrakM3ZEkxSWk?oc=5)
 
 2026-12-10
 
 Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamRxOElIMFNPRThNLU9OYTNIVEZmT2Jwd1l2WE9POC1TUmMxNEdPSXgzVWE2N2VBYW1tTDNwMUVVazJUVzQ2QnEwMXJEQ0ZDOXBIVDc5U0VVdWZrLUN6MHI3YldsUnN5S2dxLUNnWV9jeW52bW82eTBIM3ZnakFmUkxnSDdVN0EtbmhHYUhiUWRaM3FVSTlPVFI0cko2TklrakM3ZEkxSWk?oc=5)
+
+---
+
+### [Estudo associa hipertensão pulmonar a alterações cerebrais - Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnI0Z255T0JkNy0tcWFkLXZTbFpoeWdrX29QV1lVbUFFWFNHT1F3VHA4cVFPUkVhNmVDUXJEWElJcm5yeUVTOVVPQldmR1RyYjh5empleHpkdGllV1p5cUVuUVdWaldSeHI0SWlsT3RtejdlZlc0S0tDbHd6U0J3c0hiSFhtdTFwMWl2VFluTC02OU9PWWc?oc=5)
+
+2026-12-08
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnI0Z255T0JkNy0tcWFkLXZTbFpoeWdrX29QV1lVbUFFWFNHT1F3VHA4cVFPUkVhNmVDUXJEWElJcm5yeUVTOVVPQldmR1RyYjh5empleHpkdGllV1p5cUVuUVdWaldSeHI0SWlsT3RtejdlZlc0S0tDbHd6U0J3c0hiSFhtdTFwMWl2VFluTC02OU9PWWc?oc=5)
 
 ---
 

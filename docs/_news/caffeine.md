@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Caffeine. 8 indicações previstas."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Caffeine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Caffeine?">
-<strong>Caffeine</strong> tem atualmente <strong>1 notícias</strong> e 8 indicações previstas.
+<strong>Caffeine</strong> tem atualmente <strong>4 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Caffeine com as notí
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (4)
+
+### [Lívia Andrade relata internação por neuralgia do trigêmeo - Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3k2eUEtdlhwdTUtdGM3VHBTYVJCWVVBcWNmTVRQQWJjVGRjaDFheVBoNzQ0U296VXJNNEdGYU9DdWNHRDdHVjQyYV9Kd2UxNmgxU1dNMXNhZTk5VUVHQl9GMnhJVV9NVFhrRnNJMkMybXdQWFB4UnZWSkhseUlzTDhFUTU0b1NkZ2RRNzhzajJXa0RPVzZzVTJtaw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">Neuralgia do trigêmeo</span>
+
+<span class="news-basis">Relação: “neuralgia” → indicação prevista «neuralgia» (L5)</span>
+
+Fonte: [Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3k2eUEtdlhwdTUtdGM3VHBTYVJCWVVBcWNmTVRQQWJjVGRjaDFheVBoNzQ0U296VXJNNEdGYU9DdWNHRDdHVjQyYV9Kd2UxNmgxU1dNMXNhZTk5VUVHQl9GMnhJVV9NVFhrRnNJMkMybXdQWFB4UnZWSkhseUlzTDhFUTU0b1NkZ2RRNzhzajJXa0RPVzZzVTJtaw?oc=5)
+
+---
 
 ### [Neuralgia do trigêmeo: Entenda a condição conhecida como uma das piores dores do mundo, diagnosticada em Lívia Andrade - CARAS Brasil](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUZGQ3pFaDJoeV9ITjBoQXhvdlR5cU0wR19rVWJwTzhvRTYwcTJZT0FXZmIzWkNJUkNJQmEzUGdVbDBlbTA0MGs2ZG8xSi1FX3kyX1lGTzQwX2pqSDBiWFptSEs0ckw0d0ZSWEg1U0gyeTV1VW4yaG1ONGlJZUdYUFFTQnktR09DUHIxWlJKbzdaQmc3M09JRmFxc2hBZXF5NEJEdFhDajJXZ0RucV9IcDczNlR2SVp1VDN1VVNHM0M5VkxFajdXTzU5cTRUYzVWOWxWWXdqOGxEeTgwcC1TbjFfVzduWkEw?oc=5)
 
@@ -49,6 +59,26 @@ Esta página combina as indicações previstas por IA para Caffeine com as notí
 <span class="news-basis">Relação: “neuralgia” → indicação prevista «neuralgia» (L5)</span>
 
 Fonte: [CARAS Brasil](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUZGQ3pFaDJoeV9ITjBoQXhvdlR5cU0wR19rVWJwTzhvRTYwcTJZT0FXZmIzWkNJUkNJQmEzUGdVbDBlbTA0MGs2ZG8xSi1FX3kyX1lGTzQwX2pqSDBiWFptSEs0ckw0d0ZSWEg1U0gyeTV1VW4yaG1ONGlJZUdYUFFTQnktR09DUHIxWlJKbzdaQmc3M09JRmFxc2hBZXF5NEJEdFhDajJXZ0RucV9IcDczNlR2SVp1VDN1VVNHM0M5VkxFajdXTzU5cTRUYzVWOWxWWXdqOGxEeTgwcC1TbjFfVzduWkEw?oc=5)
+
+---
+
+### [Neuralgia do trigêmeo: o que é a 'pior dor do mundo' relatada pela apresentadora Lívia Andrade](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3g4NjJSVUIzd3pPRGVrU25SY3VOZnBkVzJFYkZrMFVEMWE5OEg0V0RvalZFeWVpcVJmRU94QmRDRXh4c2dvOEYxeFVZTTRaYjNoYXI3YzBaVU82Rk5jQi1WclRaNlI2am1MbTQxVVpnZTJRYnRXQTRMVWltZ2U1WGhVVzVSTlhDMDRFU2kxQzFOcGp5WVZBYUVYQkdfOXVVcTB5U21YbHA2VmZZODdLaHNac2ZMX0k4VkdFOGkycjVnVXgtazlwa09kbGdMd3hsODBBbW9Ea2pCbjBpWmVHcDJCd9IB8gFBVV95cUxPdHJsZzczbVllMU1WTThlMGdMQmptdmRObHluNl9iRU1jeUh0czY2d0hNNFktR2xfeEViZmppU0tsalpqYTNWdWt2cm9qcEhNLXRIU0lBeENLMXBPYnFCYzRWQVlBX1Z1cVhURWtzRTVmSUJUdk9EQmE0bFNnRU5jMjRFVjBIcGxXM2pkOHpjNW02ejhJOU5helRpamZ2MlhkUXZQZktMWlotS3ZFOWZyUmIzZF9LczNrRUxiVTFXbjhCNUFRcnpkQTVKNWdLdXM3cFVvSGVXMUM4QmlMZkIwczRHeFBhbnY3SFlFY1Y1QUJzQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">Neuralgia do trigêmeo</span>
+
+<span class="news-basis">Relação: “neuralgia” → indicação prevista «neuralgia» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3g4NjJSVUIzd3pPRGVrU25SY3VOZnBkVzJFYkZrMFVEMWE5OEg0V0RvalZFeWVpcVJmRU94QmRDRXh4c2dvOEYxeFVZTTRaYjNoYXI3YzBaVU82Rk5jQi1WclRaNlI2am1MbTQxVVpnZTJRYnRXQTRMVWltZ2U1WGhVVzVSTlhDMDRFU2kxQzFOcGp5WVZBYUVYQkdfOXVVcTB5U21YbHA2VmZZODdLaHNac2ZMX0k4VkdFOGkycjVnVXgtazlwa09kbGdMd3hsODBBbW9Ea2pCbjBpWmVHcDJCd9IB8gFBVV95cUxPdHJsZzczbVllMU1WTThlMGdMQmptdmRObHluNl9iRU1jeUh0czY2d0hNNFktR2xfeEViZmppU0tsalpqYTNWdWt2cm9qcEhNLXRIU0lBeENLMXBPYnFCYzRWQVlBX1Z1cVhURWtzRTVmSUJUdk9EQmE0bFNnRU5jMjRFVjBIcGxXM2pkOHpjNW02ejhJOU5helRpamZ2MlhkUXZQZktMWlotS3ZFOWZyUmIzZF9LczNrRUxiVTFXbjhCNUFRcnpkQTVKNWdLdXM3cFVvSGVXMUM4QmlMZkIwczRHeFBhbnY3SFlFY1Y1QUJzQQ?oc=5)
+
+---
+
+### [Lívia Andrade revela detalhes de internação e fala sobre dores intensas causadas por neuralgia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWRxUEtvdzdxaDhyTExWVXpReVA5VTBZTjNXUzd4M2Izb0xiWi10VW9YSFpJRXdVVzVqVGo3YnJTUFZzX1MxbFE3TGZReTZldDdPMVNZRnhFWWgtenM1VzhxVUJsbjQzNEpGbGlRRWVPMEdyX0NNckFZNElmYVZlOG5EQlVJbWhkWFpPMWVzZVN0cjFWMzFCZ1pPWUhsdUlSWW1UYnFYenkwRUJoUzZ1VTZVMEVRLWN4OEZjeQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Relação: “neuralgia” → indicação prevista «neuralgia» (L5)</span>
+
+Fonte: [EGOBrazil](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWRxUEtvdzdxaDhyTExWVXpReVA5VTBZTjNXUzd4M2Izb0xiWi10VW9YSFpJRXdVVzVqVGo3YnJTUFZzX1MxbFE3TGZReTZldDdPMVNZRnhFWWgtenM1VzhxVUJsbjQzNEpGbGlRRWVPMEdyX0NNckFZNElmYVZlOG5EQlVJbWhkWFpPMWVzZVN0cjFWMzFCZ1pPWUhsdUlSWW1UYnFYenkwRUJoUzZ1VTZVMEVRLWN4OEZjeQ?oc=5)
 
 ---
 

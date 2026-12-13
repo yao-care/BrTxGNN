@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>14 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [Atenção para as complicações do hipertireoidismo agudo após a interrupção do tratamento sem consultar um médico.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I4ZGZFUUNzS191ZV9STGFxdDY2WUEyRXNmNWJXVGk2UXpZbjlQcU9uZm50OUdRNFFsb19QeHlTMWVqaF9tUHVuQ2dDQVFwNkhwT00zYkxuNDBMR2NZNUJsN1c5cUVtMGZrU3J1VG82N0Eya2FvdF9TeHlZS0ZYZXZudUxpczVkYlFCMnZlaU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Hipertireoidismo</span>
+
+<span class="news-basis">Relação: “Hipertireoidismo” → indicação prevista «Hipertireoidismo (hyperthyroidism)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I4ZGZFUUNzS191ZV9STGFxdDY2WUEyRXNmNWJXVGk2UXpZbjlQcU9uZm50OUdRNFFsb19QeHlTMWVqaF9tUHVuQ2dDQVFwNkhwT00zYkxuNDBMR2NZNUJsN1c5cUVtMGZrU3J1VG82N0Eya2FvdF9TeHlZS0ZYZXZudUxpczVkYlFCMnZlaU0?oc=5)
+
+---
 
 ### [Bursite ou tendinite? Ortopedista de Natal explica como diferenciar as dores no ombro - Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
 
