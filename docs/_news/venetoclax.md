@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>9 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>8 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
 
@@ -117,16 +117,6 @@ Fonte: [Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOc
 <span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
 
 Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
-
----
-
-### [Frutose pode estimular disseminação de células do câncer, sugere estudo](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnhxOE4yUUJEMDUyZjBRLVJYZThSSVFiSWpVcGM3OWhaUUpDZVdTNjI2TDM0dTdrTTFDVDBWWHB6Uk92cktEQlpZZk9Vb3dDQ1EyV2RjalVRSUJiWVMzcFhZWEdMcHZIQXdHaEZyUW40TWZ0SzlTak5mV2FDbDl0X3BsN0FVaXEtdVV1bEdsZHRRT2J1QVlIdy1OZzg4NGh6NW1Nak9B?oc=5)
-
-2026-11-12 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
-
-<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnhxOE4yUUJEMDUyZjBRLVJYZThSSVFiSWpVcGM3OWhaUUpDZVdTNjI2TDM0dTdrTTFDVDBWWHB6Uk92cktEQlpZZk9Vb3dDQ1EyV2RjalVRSUJiWVMzcFhZWEdMcHZIQXdHaEZyUW40TWZ0SzlTak5mV2FDbDl0X3BsN0FVaXEtdVV1bEdsZHRRT2J1QVlIdy1OZzg4NGh6NW1Nak9B?oc=5)
 
 ---
 

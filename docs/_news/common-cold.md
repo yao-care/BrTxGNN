@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre resfriado comum (common cold)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre resfriado comum (common cold). 3 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre resfriado comum (common cold). 4 notícias, 3 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre resfriado comum (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre resfriado comum (common cold)?">
-<strong>resfriado comum (common cold)</strong> tem atualmente <strong>3 notícias</strong> e 3 medicamentos relacionados.
+<strong>resfriado comum (common cold)</strong> tem atualmente <strong>4 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «resfriado comum
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
+
+2026-12-12
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
+
+---
 
 ### [Bronquiolite: sintomas iniciais podem ser confundidos com um resfriado comum - Agite Manaus](https://news.google.com/rss/articles/CBMiugFBVV95cUxObGpOUHdOa0htVm1iN29NYnBYNDRVZHVncmd0dzVfMzhYMXpuNVlZSW5lcVBIOWlleVo1eXUxbU9yQlJ0OXI3aVBrOXZNcWh2cFV0QmE0OWpsUWRfQlVIbUtnSGtDc1l1TE5nMi1iWktfd1RucVZxNGR0QXNFangtSUxXRXIzNXpOWks0SVFqd25RSG9rME52Y0RfT2tXUmk3VFMtZlVJX2gzSGpzcjhvQlRfbUVULWl0c0E?oc=5)
 

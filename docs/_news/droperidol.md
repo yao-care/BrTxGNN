@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
+
+---
 
 ### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
 

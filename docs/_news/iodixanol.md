@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Iodixanol. 2 indicações previstas."
 permalink: /news/iodixanol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Iodixanol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Iodixanol?">
-<strong>Iodixanol</strong> tem atualmente <strong>7 notícias</strong> e 2 indicações previstas.
+<strong>Iodixanol</strong> tem atualmente <strong>8 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Iodixanol com as not�
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
 
 ### [Descoberta de proteína ligada à dor da artrose abre caminho para novos tratamentos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Iodixanol com as not�
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUEN0VVRBZnlKd2JES2dvOXE5UGVyTDBQZFVsamY5bXItcG11Z2tXTEVfOWY0a0lfNVY5Q2pSNDMwZnYyUUh4TjhHT3ZfdlhuV2JPOTBkeEdSSVRnbDFXcW10WjhDMV9yTmhscmluUmdGb1NKUFRaNUhqSUNUWnBQck9OdE52WEJjRi1iSXFzcVlRYVdMRVExalJnWG52TDhIaTE1T2FEWF9aV3ZNczcyV1ozWlFPX1Jxa3pRVllCNmdncVdpR2k1SkJJVlpaNm90dXlNMHVQN0R6SFE?oc=5)
+
+---
+
+### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
 
 ---
 

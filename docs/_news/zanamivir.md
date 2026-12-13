@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanamivir. 2 indicações previstas."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notícias sobre Zanamivir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanamivir?">
-<strong>Zanamivir</strong> tem atualmente <strong>16 notícias</strong> e 2 indicações previstas.
+<strong>Zanamivir</strong> tem atualmente <strong>18 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (18)
+
+### [Tosse e nariz entupido após a gripe: o que fazer - Correio do Povo Penedo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Correio do Povo Penedo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5)
+
+---
+
+### [A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora - O GLOBO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5)
+
+2026-12-12 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5)
+
+---
 
 ### [Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5)
 

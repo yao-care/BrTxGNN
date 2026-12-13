@@ -215,12 +215,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Notícias sobre AZATHIOPRINE",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/baclofen/": [
@@ -332,18 +332,6 @@
       "count": 3
     }
   ],
-  "/drugs/brodalumab/": [
-    {
-      "url": "/news/brodalumab/",
-      "title": "Notícias sobre Brodalumab",
-      "count": 1
-    },
-    {
-      "url": "/news/eye-disease/",
-      "title": "Notícias sobre Doença ocular (eye disease)",
-      "count": 1
-    }
-  ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/cabazitaxel/",
@@ -449,12 +437,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -574,12 +562,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -671,17 +659,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/desogestrel/": [
@@ -758,7 +746,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Notícias sobre Droperidol",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -773,7 +761,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Notícias sobre resfriado comum (common cold)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/headache-disorder/",
@@ -898,16 +886,11 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Notícias sobre Fludrocortisone",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
-      "count": 1
-    },
-    {
-      "url": "/news/eye-disease/",
-      "title": "Notícias sobre Doença ocular (eye disease)",
       "count": 1
     }
   ],
@@ -939,12 +922,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/givosiran/": [
@@ -1047,12 +1030,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "Notícias sobre Iodixanol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1064,7 +1047,7 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
@@ -1074,7 +1057,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1245,17 +1228,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1303,7 +1286,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1313,7 +1296,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/metamizole/": [
@@ -1342,7 +1325,7 @@
     {
       "url": "/news/methadone/",
       "title": "Notícias sobre Methadone",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1352,7 +1335,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Notícias sobre resfriado comum (common cold)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/headache-disorder/",
@@ -1788,12 +1771,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notícias sobre Salbutamol",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Notícias sobre resfriado comum (common cold)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pharyngitis/",
@@ -1805,12 +1788,12 @@
     {
       "url": "/news/salicylamide/",
       "title": "Notícias sobre Salicylamide",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/hantavirus-infectious-disease/",
@@ -1827,17 +1810,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/secnidazole/": [
@@ -2017,12 +2000,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/congenital-human-immunodeficiency-virus/",
@@ -2135,12 +2118,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Notícias sobre Venetoclax",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Notícias sobre metástase (metastatic neoplasm)",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/vinblastine/": [
@@ -2198,12 +2181,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Notícias sobre Zanamivir",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/zanubrutinib/": [
