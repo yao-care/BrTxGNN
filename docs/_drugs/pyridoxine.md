@@ -5,7 +5,7 @@ parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 556
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 description: "Pyridoxine: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ O modelo TxGNN não apresenta, para Pyridoxine, nenhum candidato com pontuação
 | Novas indicações previstas | Nenhuma (nenhum candidato do modelo com pontuação igual ou superior a 0,99) |
 | Usos conhecidos registrados para este medicamento | 3 |
 | Nível de evidência | Não se aplica |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 458) |
-| Número de Registros | 458 (ativos: 53) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 54 de 459) |
+| Número de Registros | 459 (ativos: 54) |
 
 ## Usos conhecidos registrados para este medicamento
 
@@ -108,7 +108,7 @@ O modelo TxGNN não apresenta, para Pyridoxine, nenhum candidato com pontuação
 | 104971535 | NAUSICALM B6 | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 104971567 | TRIRUBIN | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 458 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 459 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
