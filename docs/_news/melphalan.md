@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Melphalan. 6 indicações previstas."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notícias sobre Melphalan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Melphalan?">
-<strong>Melphalan</strong> tem atualmente <strong>32 notícias</strong> e 6 indicações previstas.
+<strong>Melphalan</strong> tem atualmente <strong>31 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Melphalan com as not�
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (31)
 
 ### [Britânica de 39 anos morre após dores nas costas revelarem câncer de intestino avançado](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUkJHcEdiZDluWVVTMGdJdk15V3NXeThKOHdlLVJJLTFIUGEzUDFOQXRhZFhvc1BHa2hpSGs2c2psWHJDaW5MVGhnWVhqLUFTRGlUdEpUcC1uT3lJSkJuUzR2eGtJUW5fUXdtNnp6emRyYXlkWVdTelllNkJFZmRLN1pVeUNJSDNBZXlkTjdUdEZ2UW52dnF6NF9ZbVlFeXc1MUZfSU9tVENJYWEya2tHMy1VOXhkUDM0eVRUOFRCdHhVcVlIWk8zRmh2ekczZTZl?oc=5)
 
@@ -347,16 +347,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYU1LUXZaSFFtZ0p
 <span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
-
----
-
-### [Pesquisa da USP mostra que fibras de pitanga e cambuci podem combater células cancerígenas - Grafitti News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTJiNmN2NXNKQVhCTVF0bkZUNVpKWG9XaUtsWWhYWWE3UWc3dFg2VFdCNENnNWFMSlpwOVVjeGxOTVJpclRHRzZfTFhOZTlJek5USDI5dEdZVWpiRVQwRF96cXVCV01WSlNhRkg0TTNvLVZHNW1pRkR1NzdrWDQ4UklHY0NzQUJzR2Q1WHUtU1Z6YWQ5a2lXWC1SNXJweFFqYTNSYi1mVHNsbHR0d2o2Rlo2T1VRYXh6X2c4?oc=5)
-
-2026-11-14 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
-
-<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
-
-Fonte: [Grafitti News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTJiNmN2NXNKQVhCTVF0bkZUNVpKWG9XaUtsWWhYWWE3UWc3dFg2VFdCNENnNWFMSlpwOVVjeGxOTVJpclRHRzZfTFhOZTlJek5USDI5dEdZVWpiRVQwRF96cXVCV01WSlNhRkg0TTNvLVZHNW1pRkR1NzdrWDQ4UklHY0NzQUJzR2Q1WHUtU1Z6YWQ5a2lXWC1SNXJweFFqYTNSYi1mVHNsbHR0d2o2Rlo2T1VRYXh6X2c4?oc=5)
 
 ---
 

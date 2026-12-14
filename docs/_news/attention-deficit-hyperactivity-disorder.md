@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 8 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 10 notícias, 7 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>8 notícias</strong> e 7 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>10 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSTA3UWlQMTBtYVZFemRRcUhoZXF5NDBBeEZHSGRCVFpjRHhoLVhYRjJDYllQVFo3WlJCVVllbklPODQ5dUhlMnhvckM4Nzk4T2s4bzZ3NVVDRU1GZjZuYUNzS1BIVmVKa3RsaDA2X1I3eW9sOFZKS29mRF9qZDhTQmtyVjBJMDNiYmdiUm5zWFZvMTEyNmNiSVhFV2M2a0d6VWYzVDZzR2RzS3hIdTBZSUhleExZeFoxTVl4M0YzZUlzc3dhc2MzRDJVT2Z0eU5SZUYyakVtUENSZ18zaTcyZ3QyMXpRd2xZYXlOVVJ1V2loa0tGZThtbW1rbnV1TzAybklaVHdHRHRYa3JoR1FtNmotN0N2VHBTWUE?oc=5)
+
+2026-12-14
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSTA3UWlQMTBtYVZFemRRcUhoZXF5NDBBeEZHSGRCVFpjRHhoLVhYRjJDYllQVFo3WlJCVVllbklPODQ5dUhlMnhvckM4Nzk4T2s4bzZ3NVVDRU1GZjZuYUNzS1BIVmVKa3RsaDA2X1I3eW9sOFZKS29mRF9qZDhTQmtyVjBJMDNiYmdiUm5zWFZvMTEyNmNiSVhFV2M2a0d6VWYzVDZzR2RzS3hIdTBZSUhleExZeFoxTVl4M0YzZUlzc3dhc2MzRDJVT2Z0eU5SZUYyakVtUENSZ18zaTcyZ3QyMXpRd2xZYXlOVVJ1V2loa0tGZThtbW1rbnV1TzAybklaVHdHRHRYa3JoR1FtNmotN0N2VHBTWUE?oc=5)
+
+---
+
+### [Prefeitura de Palmas vai capacitar 2.562 professores para atendimento de estudantes com autismo e TDAH na rede municipal de ensino - Sou de Palmas](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV2JxWUl6OE94QnJVV3BCd00wTTJ4MHRSdnBGU1VRdzNIRVdTNVg3Q0tEZTh1Wk56VVhMUkxZVC1nODhMM3dXSXRrUDFXTFFRbGdVZ1J2dHpWSlkzQWFFMHVDY0R2OGdRUXB0dXkzT3BDQXlzTTVtamYwSjhCNU5sSktIMk1LVnRFY3QwVmdjZ2JuaDlFTmNVMlRfZjMwNWdUNXJJem52MEw3Q0txM2FjR2daN29kQUg3ejlXSndSUWdGVFh0THJJLVJVZFZLMDdzOWZPS1RMaU4wQnBYVU9UWDRBLU9Vc2lOUHoxc2RXVy1kUVA3NjNZ?oc=5)
+
+2026-12-14
+
+Fonte: [Sou de Palmas](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV2JxWUl6OE94QnJVV3BCd00wTTJ4MHRSdnBGU1VRdzNIRVdTNVg3Q0tEZTh1Wk56VVhMUkxZVC1nODhMM3dXSXRrUDFXTFFRbGdVZ1J2dHpWSlkzQWFFMHVDY0R2OGdRUXB0dXkzT3BDQXlzTTVtamYwSjhCNU5sSktIMk1LVnRFY3QwVmdjZ2JuaDlFTmNVMlRfZjMwNWdUNXJJem52MEw3Q0txM2FjR2daN29kQUg3ejlXSndSUWdGVFh0THJJLVJVZFZLMDdzOWZPS1RMaU4wQnBYVU9UWDRBLU9Vc2lOUHoxc2RXVy1kUVA3NjNZ?oc=5)
+
+---
 
 ### [Estudo associa TDAH em adultos a maior prevalência de tabagismo e consumo diário de álcool - Portal MPA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjJrdE9LQkNUejEtZnNDNmdESnVGSjk1LTNkeHQyQkprUWpiYVUxMmRXQUlzb2x3V25OaGlacjRlRVlmak1TNnk4akkyQmZzSUZSNjhXVTlUMWd6T3BGN2duOGtNMTFFTjZCVjlRb082RE9Hbk9FdVZJeVg4ZGdEcUNOWlRQeHFqUG5GYW4wZ3hreXlNM1VPSXhrUXRKWUJHN0ZmcVlqWk51Y0VWOUdacnVtaWZLSmlYMFNSa2Z6TkVwY1lWSnVvYkZVUnVYTEhKOVE?oc=5)
 
