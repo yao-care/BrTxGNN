@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre calvície (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre calvície (alopecia). 16 notícias, 8 medicamentos relacionados."
+description: "Notícias de saúde sobre calvície (alopecia). 15 notícias, 8 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre calvície (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre calvície (alopecia)?">
-<strong>calvície (alopecia)</strong> tem atualmente <strong>16 notícias</strong> e 8 medicamentos relacionados.
+<strong>calvície (alopecia)</strong> tem atualmente <strong>15 notícias</strong> e 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «calvície» e l
 </ul>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (15)
 
 ### [Especialistas são categóricos: "Não há mais calvície do que antes, mas a perda de cabelo já não é aceita por causa da pressão estética"](https://news.google.com/rss/articles/CBMisAJBVV95cUxQeU1fQ25xd3VOX1pReE5oX0tiQ3NUdlhtTXItcVZWLVM4OWpVd1dncms3Uk41Tkp6RDcxbWdSeUpPaGc0QTBoNUhnckMtZEZhMVdVaXlnb0hkSlJWSV9GU1dXSFRyZkMtTHNmM2YwenRlX1o2WmlUVzF5VmRlZmd1YWp5ZHBGc3JmbDRvbHRXWWRwNzJCWkV1QW5GOEg5TmlrWHdaNnphcEZTUVljN2dUNllXZTdKYVdGYV9yd09EQ2tVR1RsWS1CWG9XRGIwUkFNeTRRTEd6WDl4UzBCV0RjeG1BY2prdkctNHZfNTRMampaWVFqMWdXSFZMak5LbkpOV01vVHdtWExpeUNXVVFiTzBiWUxHdU14OGJGV1ZNXzB5NS15YnFDYmN4SzRvR3Fl?oc=5)
 
@@ -156,14 +156,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5wYnNPUTlGQVp
 2026-11-16
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUZsakRxQk11aXhnQ0ZwSXRXNnplbEp3YXMtT051Ul81OEJfS2luVHR5N0stNWM4QmtWczJUWW9faFNCWWtzckl1MUdmLUtyRnNlTzV4WW80eUFoc1BtMi1LbWItcGo5TllMNTNNWlpXTGRaWExKZ0h1aVVjdnRuN0FqOG9tWC1mRjFSOEluWkdQQV9SamJxaF9nY1NFeks1cGYtTUhHaWRGOHJlQ0lOUk1pV1ZxUzZrYVdYYng5UE1oQdIB0AFBVV95cUxNdUhPRUNFVzhseFpoZnQyTjJYOTBFdFlJZmczdU1tcnVPVDNSOHZMQk81UTZfNEp3OHUzN0xPT0ZkaFFnUV9PODdnWjdDWUhzM0RKTktBTC1hTWtMcGZ6dnk1OG5Kclp3SkpQWElhSTREeGF5OGRUajdaSkJuMFZLOVV1elBrTmR0MmdMc2dOMVZEVkRuUnVybS03WE5oaEIyeXhZb3pYdXVVV04yaUdoSC1jVnRfUFZWZVFwUl96RVBWQW1COU8zWnFBT1BfUzl2?oc=5)
-
----
-
-### [Olheiras, queda de cabelo e cansaço: o que esses sinais podem revelar sobre sua saúde - O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXhrZ3pkLUdnTjJFZ1FQa0tOWVZDR3owMW1sRmo5ZVduRFNWVmdNSzVzVE5Ed1I3Y09iOUJ3WWFlYVpGWE1XUnNqWlZ0VW5vV0NiM2RFc0FjeXY3S3VzRWRtUTF0TmdFRkh2bC1FRUtBX2ZhUEI1UXF0MXRNOTlsTmxxTzlUaUkxR2hjbVlmdFVLSDVLOWh2bklhcjBUN3R3QzVuMlFZZWwwbFNFdE9nTElrSXJHNTJsR1VQbTFMdjhfSGtZWkZTR292V0hVQ1V3bkUw0gHiAUFVX3lxTFBQc0I5RDRNNVFCSjZyN1pLUEZoMG5XRlpSTUhwVGxkVVhxZDdGRjVOOGlPUXVoWFU1NXlFbXBUYjFycng5cGxFUTZOVXlaeXlMSHpIUlhmS1BuSTMyZlFtLVlGNnVDakNEYmZBYlBlS3dPTFI1VEpDaVJQaVZ0RjZXMWI4cVRBRFhjTE01aGZia1pqSmE5VmxIaEVULVF0REZlSFU2TlUycjVub3dnLVVYUDBCSDU4bW5OMlpzT3d2eHBteTZrZnpYU2Y5SUI1VHc5c25BZnphQXh0bFRheUNLMnc?oc=5)
-
-2026-11-15
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXhrZ3pkLUdnTjJFZ1FQa0tOWVZDR3owMW1sRmo5ZVduRFNWVmdNSzVzVE5Ed1I3Y09iOUJ3WWFlYVpGWE1XUnNqWlZ0VW5vV0NiM2RFc0FjeXY3S3VzRWRtUTF0TmdFRkh2bC1FRUtBX2ZhUEI1UXF0MXRNOTlsTmxxTzlUaUkxR2hjbVlmdFVLSDVLOWh2bklhcjBUN3R3QzVuMlFZZWwwbFNFdE9nTElrSXJHNTJsR1VQbTFMdjhfSGtZWkZTR292V0hVQ1V3bkUw0gHiAUFVX3lxTFBQc0I5RDRNNVFCSjZyN1pLUEZoMG5XRlpSTUhwVGxkVVhxZDdGRjVOOGlPUXVoWFU1NXlFbXBUYjFycng5cGxFUTZOVXlaeXlMSHpIUlhmS1BuSTMyZlFtLVlGNnVDakNEYmZBYlBlS3dPTFI1VEpDaVJQaVZ0RjZXMWI4cVRBRFhjTE01aGZia1pqSmE5VmxIaEVULVF0REZlSFU2TlUycjVub3dnLVVYUDBCSDU4bW5OMlpzT3d2eHBteTZrZnpYU2Y5SUI1VHc5c25BZnphQXh0bFRheUNLMnc?oc=5)
 
 ---
 

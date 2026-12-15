@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/methotrexate/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Methotrexate"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Methotrexate. 7 indicações previstas."
+permalink: /news/methotrexate/
+last_modified_at: 2026-12-15
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/methotrexate/">
-<meta http-equiv="refresh" content="0; url=/drugs/methotrexate/">
-<script>location="/drugs/methotrexate/"</script>
-<a href="/drugs/methotrexate/">/drugs/methotrexate/</a>
-</html>
+
+# Notícias sobre Methotrexate
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Methotrexate?">
+<strong>Methotrexate</strong> tem atualmente <strong>1 notícias</strong> e 7 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Methotrexate com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (7)</strong>:<ul>
+<li>Blastoma Pulmonar (pulmonary blastoma)</li>
+<li>primary pulmonary lymphoma</li>
+<li>well-differentiated fetal adenocarcinoma of the lung</li>
+<li>Hodgkins lymphoma</li>
+<li>Rabdomiossarcoma (Rhabdomyosarcoma) (rhabdomyosarcoma (disease))</li>
+<li>parameningeal embryonal rhabdomyosarcoma</li>
+<li>botryoid-type embryonal rhabdomyosarcoma of the vagina</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (1)
+
+### [Maratonista confunde coceira com alergia e descobre linfoma de Hodgkin - Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">linfoma</span> <span class="news-indication-tag">linfoma de Hodgkin</span>
+
+<span class="news-basis">Relação: “linfoma de Hodgkin” → indicação prevista «Hodgkins lymphoma» (L5)</span>
+
+Fonte: [Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

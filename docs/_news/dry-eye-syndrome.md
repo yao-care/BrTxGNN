@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre síndrome do olho seco (dry eye syndrome)"
+title: "Notícias sobre olho seco (dry eye syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre síndrome do olho seco (dry eye syndrome). 6 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre olho seco (dry eye syndrome). 7 notícias, 7 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
-# Notícias sobre síndrome do olho seco (dry eye syndrome)
+# Notícias sobre olho seco (dry eye syndrome)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre síndrome do olho seco (dry eye syndrome)?">
-<strong>síndrome do olho seco (dry eye syndrome)</strong> tem atualmente <strong>6 notícias</strong> e 7 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre olho seco (dry eye syndrome)?">
+<strong>olho seco (dry eye syndrome)</strong> tem atualmente <strong>7 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «síndrome do olho seco» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «olho seco» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «síndrome do ol
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Mulheres com olho seco: menopausa (também) afeta visão - ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
+
+2026-12-14
+
+Fonte: [ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
+
+---
 
 ### [Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sancionada - Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Acetylcysteine. 10 indicações previstas."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Acetylcysteine?">
-<strong>Acetylcysteine</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+<strong>Acetylcysteine</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Acetylcysteine com as
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Mulheres com olho seco: menopausa (também) afeta visão - ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">olho seco</span>
+
+<span class="news-basis">Relação: “olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
+
+Fonte: [ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
+
+---
 
 ### [Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5)
 

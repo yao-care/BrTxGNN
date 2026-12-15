@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Desogestrel. 10 indicações previstas."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Desogestrel?">
-<strong>Desogestrel</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
+<strong>Desogestrel</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 <li>breast abscess</li>
 <li>lactation disease</li>
 <li>breast adenosis</li>
-<li>primary ovarian failure</li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 menopausa precoce</span></li>
 <li>Forma sintomática da síndrome do X frágil em mulheres portadoras (symptomatic form of fragile X syndrome in female carrier)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (12)
+
+### [Naomi Watts faz confissão sobre sua vida sexual após enfrentar menopausa precoce aos 30 anos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdUV3R3R2aGVCNzhCUFh3dXZnaXI5NFF0NndEWENYbGhFc21RdnctQ0dGV2NiOE9nMTUzRGt2UWRMV0tnWHVlc19ObmJPN3VIb2ExSkNfdE9QR0huakRqTFExZzBHMmdIZ2lZYTZfQXA3YTBMRDYzdUtEVmpsdFFSQzcyTkNjWEhBS0JvNWI3WElndXZ3dHI2LXVLSi1MdV82RHRuVXgzWXdMejBSRng1WGxXSWdkbG9Id0hwZEk2N1lWTHlENFBvdkMxS2xoWXJyYTcyMTFQWTRPS0ZiMWU3YWZWYnNtaHFJeDdsdkZEOTVaOFV5M2lnXy1MOG52Z9IB_gFBVV95cUxNdUV3R3R2aGVCNzhCUFh3dXZnaXI5NFF0NndEWENYbGhFc21RdnctQ0dGV2NiOE9nMTUzRGt2UWRMV0tnWHVlc19ObmJPN3VIb2ExSkNfdE9QR0huakRqTFExZzBHMmdIZ2lZYTZfQXA3YTBMRDYzdUtEVmpsdFFSQzcyTkNjWEhBS0JvNWI3WElndXZ3dHI2LXVLSi1MdV82RHRuVXgzWXdMejBSRng1WGxXSWdkbG9Id0hwZEk2N1lWTHlENFBvdkMxS2xoWXJyYTcyMTFQWTRPS0ZiMWU3YWZWYnNtaHFJeDdsdkZEOTVaOFV5M2lnXy1MOG52Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdUV3R3R2aGVCNzhCUFh3dXZnaXI5NFF0NndEWENYbGhFc21RdnctQ0dGV2NiOE9nMTUzRGt2UWRMV0tnWHVlc19ObmJPN3VIb2ExSkNfdE9QR0huakRqTFExZzBHMmdIZ2lZYTZfQXA3YTBMRDYzdUtEVmpsdFFSQzcyTkNjWEhBS0JvNWI3WElndXZ3dHI2LXVLSi1MdV82RHRuVXgzWXdMejBSRng1WGxXSWdkbG9Id0hwZEk2N1lWTHlENFBvdkMxS2xoWXJyYTcyMTFQWTRPS0ZiMWU3YWZWYnNtaHFJeDdsdkZEOTVaOFV5M2lnXy1MOG52Z9IB_gFBVV95cUxNdUV3R3R2aGVCNzhCUFh3dXZnaXI5NFF0NndEWENYbGhFc21RdnctQ0dGV2NiOE9nMTUzRGt2UWRMV0tnWHVlc19ObmJPN3VIb2ExSkNfdE9QR0huakRqTFExZzBHMmdIZ2lZYTZfQXA3YTBMRDYzdUtEVmpsdFFSQzcyTkNjWEhBS0JvNWI3WElndXZ3dHI2LXVLSi1MdV82RHRuVXgzWXdMejBSRng1WGxXSWdkbG9Id0hwZEk2N1lWTHlENFBvdkMxS2xoWXJyYTcyMTFQWTRPS0ZiMWU3YWZWYnNtaHFJeDdsdkZEOTVaOFV5M2lnXy1MOG52Zw?oc=5)
+
+---
+
+### [Menopausa precoce pode estar relacionada ao envelhecimento cerebral e ao risco de Alzheimer](https://news.google.com/rss/articles/CBMilgJBVV95cUxOWm9ZQUhOeFJDTHJlM0dVWWN3dGIzZ1ROMVRaTGI3YzJ6amU3T0pIT0puNzZDRlplSWpQZVJGVkhCN25hU0MxLUlRd0VqWnZYT2pMYm5DbjBGemtIMmdmN1hhdGp4Ykc1LUFVNnU3T3Q0cmJCTTZveWs4UmpQcDQwNDJaYWNjWk5FTm1Qb2ZrRDNZVzlTYUs3TkhDdk1qZlEtUjFYcTVTUE1xRlZLSENDeGhNWnQ1Nl9tblYxZ1I5a1Fqdy1aVDBBaGthXzB1eVo4ejBValNaNUxNQUd4WlN3U21POERFR3A4VnJxRW9hdnhGV18yQ3d2OFdudFBXUGxLQ3BGQkhsVDRZTFQ0YzlGSThrTi1sZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilgJBVV95cUxOWm9ZQUhOeFJDTHJlM0dVWWN3dGIzZ1ROMVRaTGI3YzJ6amU3T0pIT0puNzZDRlplSWpQZVJGVkhCN25hU0MxLUlRd0VqWnZYT2pMYm5DbjBGemtIMmdmN1hhdGp4Ykc1LUFVNnU3T3Q0cmJCTTZveWs4UmpQcDQwNDJaYWNjWk5FTm1Qb2ZrRDNZVzlTYUs3TkhDdk1qZlEtUjFYcTVTUE1xRlZLSENDeGhNWnQ1Nl9tblYxZ1I5a1Fqdy1aVDBBaGthXzB1eVo4ejBValNaNUxNQUd4WlN3U21POERFR3A4VnJxRW9hdnhGV18yQ3d2OFdudFBXUGxLQ3BGQkhsVDRZTFQ0YzlGSThrTi1sZw?oc=5)
+
+---
 
 ### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
 

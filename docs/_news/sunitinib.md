@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Sunitinib. 5 indicações previstas."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Sunitinib
@@ -39,6 +39,46 @@ Esta página combina as indicações previstas por IA para Sunitinib com as not�
 
 ## Notícias relacionadas (50)
 
+### [Núbio Lima, pioneiro do triatlo em Santos, morre aos 68 anos após luta contra o câncer - A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRSMU1zaFJzNDhOblJZZ3ByVHdLZTVjM3djNm1NbFhZci05bnhEWE5KV3A4WjV0ZGVBYV9Na1NxcXBxNjlFN29lWlVqUi1HTjkteXBwdF9IUFhmTXBzSVo4M3pTNVgtLV9YNFZ5dUF2ZUxpUG5zWGpLR3V4dV9faEljakFoWnVBY3pEWHNHQnpVWTRaZkVXWUc3WW1sOXAwbWpmbmxRdUJraDk0Zmpuc2N2VGJkUUk0eUZ5bzFPMk9RcGpCSU9LVjBWOERFb2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRSMU1zaFJzNDhOblJZZ3ByVHdLZTVjM3djNm1NbFhZci05bnhEWE5KV3A4WjV0ZGVBYV9Na1NxcXBxNjlFN29lWlVqUi1HTjkteXBwdF9IUFhmTXBzSVo4M3pTNVgtLV9YNFZ5dUF2ZUxpUG5zWGpLR3V4dV9faEljakFoWnVBY3pEWHNHQnpVWTRaZkVXWUc3WW1sOXAwbWpmbmxRdUJraDk0Zmpuc2N2VGJkUUk0eUZ5bzFPMk9RcGpCSU9LVjBWOERFb2c?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios contra vírus sincicial, dermatite e câncer - Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+---
+
+### [Medicamento contra o câncer da AbbVie e Genmab reduz risco em linfoma - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlJoU2dXODFSVFdDOFFWbHp6NXpocVVRMXY4Z0FCbDY4WS1sMXpnVS1ObVAwUGNTMU5GQnlreUNqYmtBNUV2U0tWeHNCVnl0b1JZVUx4OVVIVjd4SGhUZm1xZVFpdWdqTk9yclY1RU84LXdObFRwUVRmVXhQeFpGN3dVbFEzOWlJdndDZ1l0RjJrLW16dDZyMXZ2cmU1Z2s1dGRpT1ExRnV2X2ktNEU0aUpqRGtHOW5xdlE2ZXVrc3dLQi1uUGY5aEFB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">linfoma</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlJoU2dXODFSVFdDOFFWbHp6NXpocVVRMXY4Z0FCbDY4WS1sMXpnVS1ObVAwUGNTMU5GQnlreUNqYmtBNUV2U0tWeHNCVnl0b1JZVUx4OVVIVjd4SGhUZm1xZVFpdWdqTk9yclY1RU84LXdObFRwUVRmVXhQeFpGN3dVbFEzOWlJdndDZ1l0RjJrLW16dDZyMXZ2cmU1Z2s1dGRpT1ExRnV2X2ktNEU0aUpqRGtHOW5xdlE2ZXVrc3dLQi1uUGY5aEFB?oc=5)
+
+---
+
+### [Pacientes com câncer vão à Justiça por acesso à terapia CAR-T](https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0hIOTJ3eVhwNTMwa0YtWUoteXEzOG9CWkl5SmY1c1k1X0J0M0lOSzJXVUk4QzFTSWxUeWZuUEpER0hMejY4dU5VZDF6NC1zaWV1WXJqTkhXX0dBSXZyTTJlU3pwbXJNWmY1MS12MmNka1kyUHQzSksxLTgxbVlwNGhtYzM0ckQyMnBVdA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [redeutv.com.br](https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0hIOTJ3eVhwNTMwa0YtWUoteXEzOG9CWkl5SmY1c1k1X0J0M0lOSzJXVUk4QzFTSWxUeWZuUEpER0hMejY4dU5VZDF6NC1zaWV1WXJqTkhXX0dBSXZyTTJlU3pwbXJNWmY1MS12MmNka1kyUHQzSksxLTgxbVlwNGhtYzM0ckQyMnBVdA?oc=5)
+
+---
+
 ### [Médico: “Tem menos câncer quem evita pessoas tóxicas e tem fé”](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUV8tcExCV0dyNDZXM3EtOUtzaG10N05SUm4zVmJ4VFlMUlJpN0p4QWktWE14UTRBWWFhZHVabk9kQ3loOFNNbmlzdVcyN2prdWh5T05HMHF0Y3BTWkQ3aTRLb19zVEs5ZjVOUzZ3OGljb0NkR0RBaWc1S3RlZmpaa1NzX2VVUl9GNTR3NkxGVlhENE9tNlZyRDY2eUlIVll6cjFBdnV1ZFQ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">câncer</span>
@@ -69,6 +109,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aW
 
 ---
 
+### [Maria Clara, de 16 anos, toca o sino da vitória no Grendacc após tratamento contra o câncer - Tribuna de Jundiaí](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEdOa05tOHdabE5iRENEcFRtaVB0WE50U0JMRC0xSVoyUVBGdVUzdDdWbnVUZnRtVEN5VjBPYTI3VHFzcmFDQVpxZDFJNXhEVFlYTXpUX19fRUZNVFNxT0JYRGxFV3REVWZNcGxOT0Z4cTRkME9aRzlRVUJTLWNQRjE3cFBtMmFIVW9NU0VxdnJNdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Tribuna de Jundiaí](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEdOa05tOHdabE5iRENEcFRtaVB0WE50U0JMRC0xSVoyUVBGdVUzdDdWbnVUZnRtVEN5VjBPYTI3VHFzcmFDQVpxZDFJNXhEVFlYTXpUX19fRUZNVFNxT0JYRGxFV3REVWZNcGxOT0Z4cTRkME9aRzlRVUJTLWNQRjE3cFBtMmFIVW9NU0VxdnJNdw?oc=5)
+
+---
+
 ### [Câncer de pulmão: exame de sangue pode ajudar no diagnóstico precoce?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
@@ -79,6 +129,16 @@ Fonte: [BandNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc
 
 ---
 
+### [Atriz vai ao médico com dor nas costas que não passava e descobre câncer; entenda sintomas da doença - TNOnline](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0lWb09JbkJOTHRmaWs5M3Q3NzI3MlRMdVdLcy1nOFdPbF9CcFFVdmxUYkFSbWIybzlVd2JRN3QzdEhQLUNheHFmWEtESjJYV0F3clktQjhTbmhPaThCUkktODZvd1l3MlpuQWRlN2U3Ry0zakdXYi1TdUR6SUVJdUV5VTNWUEw1czJtdldfS1RnaUN1RmF0b3lJRUVKSEFKUU93TGtIZ1Vpd0J4dlk2cGZZUk5SazZnVlZZUkZkQzlUck8xTzRTVHM2aTBVY29ZNm1CMExZUzdOZmpWbFFtM01IblcydDdxVjkwM9IB9wFBVV95cUxPd3FvNG5CQVpGTkMwd1FYSU5vN2tMOVo2bkZ0bFVsWkUwSXRKRWZib2k0QzRwUW9VVzlGRjVtNFFkbkxFTkhZVHFnNXdRUzd5VTZaWng4eUt2N1lQeEtoWGNsM1JJcHFQdTJVTVFnNkVVNHRXUGNEVVRIQ20wZ0k5UjVDSG5pbzY2Z1RYUUFnZmgyNHY2YXdKaGM2UzJDb0g1czhhTzlqOVlxRFhrZjluQ3VOUmhQUXdHbmhoRFY3SUdzekdlZ2sxR3RCdlliWkFTc3VqOGduYzUtaGFlNk1fcENrTFZtX1U2bVE0aHNiaXM5aHJhQ0xZ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [TNOnline](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0lWb09JbkJOTHRmaWs5M3Q3NzI3MlRMdVdLcy1nOFdPbF9CcFFVdmxUYkFSbWIybzlVd2JRN3QzdEhQLUNheHFmWEtESjJYV0F3clktQjhTbmhPaThCUkktODZvd1l3MlpuQWRlN2U3Ry0zakdXYi1TdUR6SUVJdUV5VTNWUEw1czJtdldfS1RnaUN1RmF0b3lJRUVKSEFKUU93TGtIZ1Vpd0J4dlk2cGZZUk5SazZnVlZZUkZkQzlUck8xTzRTVHM2aTBVY29ZNm1CMExZUzdOZmpWbFFtM01IblcydDdxVjkwM9IB9wFBVV95cUxPd3FvNG5CQVpGTkMwd1FYSU5vN2tMOVo2bkZ0bFVsWkUwSXRKRWZib2k0QzRwUW9VVzlGRjVtNFFkbkxFTkhZVHFnNXdRUzd5VTZaWng4eUt2N1lQeEtoWGNsM1JJcHFQdTJVTVFnNkVVNHRXUGNEVVRIQ20wZ0k5UjVDSG5pbzY2Z1RYUUFnZmgyNHY2YXdKaGM2UzJDb0g1czhhTzlqOVlxRFhrZjluQ3VOUmhQUXdHbmhoRFY3SUdzekdlZ2sxR3RCdlliWkFTc3VqOGduYzUtaGFlNk1fcENrTFZtX1U2bVE0aHNiaXM5aHJhQ0xZ?oc=5)
+
+---
+
 ### [Metanálise avalia doses de imunoterapia no câncer de pulmão - Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl83OUxzOWNndkpVY3hkcEFuVmVNZ1pRNmprVUZRVnpOT2g3WTZDUkRtMm5DdjRYbWJpY1JyU2huQVNpOGVXRGduMmhyWFVwSUppV3hfTHZ5eEZoaDZHb1daczFCMjNhUUlSOWZjQXF0a2xNaURRcTRpTjU3RERJMm02Z2hwNUxBbkNTNGdzTkdBWWpJ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
@@ -86,6 +146,16 @@ Fonte: [BandNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl83OUxzOWNndkpVY3hkcEFuVmVNZ1pRNmprVUZRVnpOT2g3WTZDUkRtMm5DdjRYbWJpY1JyU2huQVNpOGVXRGduMmhyWFVwSUppV3hfTHZ5eEZoaDZHb1daczFCMjNhUUlSOWZjQXF0a2xNaURRcTRpTjU3RERJMm02Z2hwNUxBbkNTNGdzTkdBWWpJ?oc=5)
+
+---
+
+### [Dor nas costas levou atriz da Globo a descobrir câncer; médico capixaba alerta para sintomas - Portal Tempo Novo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOODNYa1RsZ1NIelBua1BHRWJZQS1xUHpVRVp2bjN1NlpMeTFtMFJDN0VWTmdCRGxEc0I2QThkMFA3WVNTTHZ3cXdtQmgzNTU1aVZ5c21jSzVVOTVPandoUTdIV0hRWEphX2lxR2VoU29sTjg2M0duU25TRUxvVzdKVlZ2X0RyMWlmRnhSamRTbFd6LTlFSmhR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Portal Tempo Novo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOODNYa1RsZ1NIelBua1BHRWJZQS1xUHpVRVp2bjN1NlpMeTFtMFJDN0VWTmdCRGxEc0I2QThkMFA3WVNTTHZ3cXdtQmgzNTU1aVZ5c21jSzVVOTVPandoUTdIV0hRWEphX2lxR2VoU29sTjg2M0duU25TRUxvVzdKVlZ2X0RyMWlmRnhSamRTbFd6LTlFSmhR?oc=5)
 
 ---
 
@@ -466,76 +536,6 @@ Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLV
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Jornal O candeeiro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5)
-
----
-
-### [Rio terá atendimento dermatológico gratuito para diagnóstico de câncer de pele neste sábado; veja os locais](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHFsTHVzZkhJaERycy14RUZDS2FDSWszVnBCTm9FSHE4VHFHNy1qZ2NaeWticjJyVllIQVNSX2d6S3p1dGgwYkFiTTJ1aUxFRjZYcWdnZklnQXF1N1ZWb0tXZ0sxa3R3RG5qMlItb0R5OFNJQ2d6X1RNYnI2NUFCRmRHdW5VblFpanlfaU5NV2JHN0JuUkhYN3VPWUdNT2FGRk80V2V2cXd2OHPSAboBQVVfeXFMUDNid04wcFVCbnVDZEw1ZVRmdjhydlVGVDJaaGYtRUpIWEJuVzFERTFtdHV4MkxTbTVCWEN4Z050NFZ3NURMMU5fMGFadjJHakY4MnZQcnhjdkhBYmhqZGFRVlZMemlHcmtZcGdTTEVNZXdxeElmYWZ1RXFNWjRxdDVjWWhHa3p0QmJzRXhvQVBqZlpHRHZjXzlEQUFMenlWNDJ2NFVQV3B5dHFqWGg5SE9ZeGFHT2RVVHd3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHFsTHVzZkhJaERycy14RUZDS2FDSWszVnBCTm9FSHE4VHFHNy1qZ2NaeWticjJyVllIQVNSX2d6S3p1dGgwYkFiTTJ1aUxFRjZYcWdnZklnQXF1N1ZWb0tXZ0sxa3R3RG5qMlItb0R5OFNJQ2d6X1RNYnI2NUFCRmRHdW5VblFpanlfaU5NV2JHN0JuUkhYN3VPWUdNT2FGRk80V2V2cXd2OHPSAboBQVVfeXFMUDNid04wcFVCbnVDZEw1ZVRmdjhydlVGVDJaaGYtRUpIWEJuVzFERTFtdHV4MkxTbTVCWEN4Z050NFZ3NURMMU5fMGFadjJHakY4MnZQcnhjdkhBYmhqZGFRVlZMemlHcmtZcGdTTEVNZXdxeElmYWZ1RXFNWjRxdDVjWWhHa3p0QmJzRXhvQVBqZlpHRHZjXzlEQUFMenlWNDJ2NFVQV3B5dHFqWGg5SE9ZeGFHT2RVVHd3?oc=5)
-
----
-
-### [Lúcia Helena: Como funciona o remédio 'feroz' para câncer de mama que pode chegar ao SUS](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlZIYWdHZGJwTWF5RjhTSFllX2txUUpFckFBd0cza21hSHAySE1xQTlpOFZhRGdfYUpDdGNsMWJfZ25vNTRkNXNlcC1JcUtjUGEtQWdCcDFKSjNQenY5YkNnNU5GUnJtNm5kMjBQd2x5R1EwU3BUd3I2cEN5OFRXVGd4ZVhHUVJQNFRadzd6TXpvX0RSRkdRdmgxWmN4d21WVmxKLTlrOGozbEJjbFZudUFTMi1ldVdvclNDNVhxQThhUjhqTjg2TDY5VjVzb0M4MTg2N1ZB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlZIYWdHZGJwTWF5RjhTSFllX2txUUpFckFBd0cza21hSHAySE1xQTlpOFZhRGdfYUpDdGNsMWJfZ25vNTRkNXNlcC1JcUtjUGEtQWdCcDFKSjNQenY5YkNnNU5GUnJtNm5kMjBQd2x5R1EwU3BUd3I2cEN5OFRXVGd4ZVhHUVJQNFRadzd6TXpvX0RSRkdRdmgxWmN4d21WVmxKLTlrOGozbEJjbFZudUFTMi1ldVdvclNDNVhxQThhUjhqTjg2TDY5VjVzb0M4MTg2N1ZB?oc=5)
-
----
-
-### [Tratamento contra um câncer mamário em metástase](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1JfSGswVk1XY19Qb1NtZlFvcURPNURvVjRGV0w0NjhiTTlNblZWTGV3UTZZbEdQTHJYb1RZVzladURUSUlXcENLX2ptSHBFbVFMMnpObTR6NERudmhNbHBhQm1kT2ptM0cwTmo5cExXZ0V0WGp3clZuNmN3QUJ6cVh0a3h3ekdCM3BPTTRzUkpYdzlUeDkxR3JXazI3RlY3dXpQcDRPdU51bFBVTEpSa3pfMXItMFRLMzkteQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Vakinha](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1JfSGswVk1XY19Qb1NtZlFvcURPNURvVjRGV0w0NjhiTTlNblZWTGV3UTZZbEdQTHJYb1RZVzladURUSUlXcENLX2ptSHBFbVFMMnpObTR6NERudmhNbHBhQm1kT2ptM0cwTmo5cExXZ0V0WGp3clZuNmN3QUJ6cVh0a3h3ekdCM3BPTTRzUkpYdzlUeDkxR3JXazI3RlY3dXpQcDRPdU51bFBVTEpSa3pfMXItMFRLMzkteQ?oc=5)
-
----
-
-### [Tabagismo aumenta risco de câncer de bexiga - Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">tabagismo</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFBjd3RIaWdpWWpjZTVyTHh4NzIxcnAwOWNrZ1cyRXNuYnpLZmJvRklkSEVWLU1NS1R4MVNPYzF4bVV6aGlSdDBNai1QRjlVSkkwWGxfTTZsQkNQVW1jTy1ZbWI4QmtJSlFXMlVKbEY5UmhXbUNKc1QzZ192WVJzQlQ0cjRpOVBjSUkwMmN5a01vS1FsNENqdWhneHk?oc=5)
-
----
-
-### [Quase metade dos casos evitáveis de câncer no mundo está ligada a dois hábitos; saiba quais - Seleções Reader's Digest](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVZ1YkUxb0xoek9EN0ExTXJQQUs2NlBoMHdfMDNMdlRQbTdDMDFQUnFURjJVS2h2a0xrWHluNlg1aUVGc1J4ZmxMOV9fTkJraXkyUkhZWXpzRU0zTkpsQjBKZVRTR3JNdHFXbUhGZnZnTzYyY1g5Z29zQkUwc2JXbXg4a190TWF5S2kzUTRUZ202NkxFdE5aSnVHZTlENm9KRjJLRUVIQ0Y3amlyTXU1T192RkZTSGc5WVlaR3VmdTk1QdIBxwFBVV95cUxPOUZaaFVJc2FGSV9nVk9qZlJQbFVzRFZ4YUZMTGFiT01UQVpESk94OHFsQlJ3TUIwR3ExcTVWTFRjMHJxWUhYeGlUc05BTVZKNDNkUEhTbkJ4d0hIVkFtRU1mYWZzb2RVdXE1M3J3UmxEck9KdXN5LWpoYmhvZ3pKanJvdWlUb0g0QnVRQXMtR2Y4SF9oc0VEZjVBdDZwWDBmUGtwUFRSbHNBOG9NcDF6Nmc1TGY5M3IyRzRxQ3hHX0twSHFCaWM4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [Seleções Reader's Digest](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVZ1YkUxb0xoek9EN0ExTXJQQUs2NlBoMHdfMDNMdlRQbTdDMDFQUnFURjJVS2h2a0xrWHluNlg1aUVGc1J4ZmxMOV9fTkJraXkyUkhZWXpzRU0zTkpsQjBKZVRTR3JNdHFXbUhGZnZnTzYyY1g5Z29zQkUwc2JXbXg4a190TWF5S2kzUTRUZ202NkxFdE5aSnVHZTlENm9KRjJLRUVIQ0Y3amlyTXU1T192RkZTSGc5WVlaR3VmdTk1QdIBxwFBVV95cUxPOUZaaFVJc2FGSV9nVk9qZlJQbFVzRFZ4YUZMTGFiT01UQVpESk94OHFsQlJ3TUIwR3ExcTVWTFRjMHJxWUhYeGlUc05BTVZKNDNkUEhTbkJ4d0hIVkFtRU1mYWZzb2RVdXE1M3J3UmxEck9KdXN5LWpoYmhvZ3pKanJvdWlUb0g0QnVRQXMtR2Y4SF9oc0VEZjVBdDZwWDBmUGtwUFRSbHNBOG9NcDF6Nmc1TGY5M3IyRzRxQ3hHX0twSHFCaWM4?oc=5)
-
----
-
-### [Câncer de mama silencioso: entenda como a doença pode evoluir sem apresentar sintomas | SEGS Portal... - SEGS Portal Nacional](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenBUQjhhZk00UnRWWUhXb1pOVUstVUctU3podC1qai1QWGlJUFFKXzNQNllMOXdYaUNKa0Y1NjNmczNoSXhodUtFSmF2ZW9zeTVfdjNrV0NiYzJ5Q2lLVVgtRjdleDFscmJjaDd0MHpIc0ItckJUaHZlbkpVNWpiWXNHRG0tSGs0X1F4R3d5MVVnRy04TkJxQjFLN2lnUlhLbzQzWlFHSWZsOEhLWjM0eTUtWjlmWFVvZ0I0THh30gHDAUFVX3lxTE0ya29sREw1MFBrbHE0dC1OSF9mcnFyRmtZZ3RrUFdfZDBVMHRzZmRXNWdBcmpkQ3QtMnFsZHhHM3hUdFNMNkV5S3VZZ2F1bnZBejVOS3J1VXJsUENZZTVfUzUtaGNpanFGRExRM3VaNnBST0c2M1g2RThhNHRtMGI5T29aUmNTZEx1b1RlSFNPd2VHeFdzemNUaU41SFJERi1YclVNWDVhZGhJQ1M0a0pYN2N2ZC05dl9xcU96YmdXMFgzbw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [SEGS Portal Nacional](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenBUQjhhZk00UnRWWUhXb1pOVUstVUctU3podC1qai1QWGlJUFFKXzNQNllMOXdYaUNKa0Y1NjNmczNoSXhodUtFSmF2ZW9zeTVfdjNrV0NiYzJ5Q2lLVVgtRjdleDFscmJjaDd0MHpIc0ItckJUaHZlbkpVNWpiWXNHRG0tSGs0X1F4R3d5MVVnRy04TkJxQjFLN2lnUlhLbzQzWlFHSWZsOEhLWjM0eTUtWjlmWFVvZ0I0THh30gHDAUFVX3lxTE0ya29sREw1MFBrbHE0dC1OSF9mcnFyRmtZZ3RrUFdfZDBVMHRzZmRXNWdBcmpkQ3QtMnFsZHhHM3hUdFNMNkV5S3VZZ2F1bnZBejVOS3J1VXJsUENZZTVfUzUtaGNpanFGRExRM3VaNnBST0c2M1g2RThhNHRtMGI5T29aUmNTZEx1b1RlSFNPd2VHeFdzemNUaU41SFJERi1YclVNWDVhZGhJQ1M0a0pYN2N2ZC05dl9xcU96YmdXMFgzbw?oc=5)
-
----
-
-### [Cachorrinha é resgatada vivendo em um espaço apertado e com tumor de grandes proporções na cabeça - ANDA - Agência de Notícias de Direitos Animais](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1JaODI2UndKSlpIUk9YMTF0cDM4N2dtV1FuY0FQUFQzcEpZUGVsajUxRnFTdEgtc25BT0RraHpXMFd1WmE5QWpGS21iWl9hNUk1RFp2Ry1mcGx5R1VCTHFqUl8wX2FmSGh2UDl2aC1uLWZjZlBQZXBHWUJ6eFpwV0pHSzFXdUtZOUJyZ3BTeEh3Rmo2QkR5TDJ6RTU5M0syc21IeDQ0UFprdDh5dUpwamRENUtqckdS?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relação: “tumor” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [ANDA - Agência de Notícias de Direitos Animais](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1JaODI2UndKSlpIUk9YMTF0cDM4N2dtV1FuY0FQUFQzcEpZUGVsajUxRnFTdEgtc25BT0RraHpXMFd1WmE5QWpGS21iWl9hNUk1RFp2Ry1mcGx5R1VCTHFqUl8wX2FmSGh2UDl2aC1uLWZjZlBQZXBHWUJ6eFpwV0pHSzFXdUtZOUJyZ3BTeEh3Rmo2QkR5TDJ6RTU5M0syc21IeDQ0UFprdDh5dUpwamRENUtqckdS?oc=5)
 
 ---
 

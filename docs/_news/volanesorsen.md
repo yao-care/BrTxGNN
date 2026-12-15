@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (23)
+
+### [Por que os especialistas alertam que 'mesmo um único caso de doença meningocócica é demais'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
+
+---
+
+### [Doença meningocócica: Não subestime o risco de contrair esta doença em qualquer idade.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZklEY1ptbkh0V1ZKbW10WkJDNDlQX2tRZ2xUM1RmS213RHNkaXVDM0M2ZHRmNUxuWGNKRHJtUGhuamsxTW5kcGZTTkxMS0RNQUJudkZLYnNkbnRkWGRVUU9nMzBJQWxrZ3M0RUx1YTlvelVhNURuam16NXRZckVmQ04yelZNSm9wS2tfd0phNUtkTUU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZklEY1ptbkh0V1ZKbW10WkJDNDlQX2tRZ2xUM1RmS213RHNkaXVDM0M2ZHRmNUxuWGNKRHJtUGhuamsxTW5kcGZTTkxMS0RNQUJudkZLYnNkbnRkWGRVUU9nMzBJQWxrZ3M0RUx1YTlvelVhNURuam16NXRZckVmQ04yelZNSm9wS2tfd0phNUtkTUU?oc=5)
+
+---
+
+### [Mais de 400 pessoas que tiveram contato com um caso de meningite meningocócica em Ca Mau serão liberadas em breve do monitoramento.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdLV0VrVFR0R1M1b1pGajRwUkNhQUtvOU8ybUVkbDhfb0g0RVNBQWlaSGhNT29Nc202Zjl3alA5cDZhMGJGelZ5X253STdYQXVEZ19UNjA2YnV0NVVHaTEwQ1dWUm84aThhX0w2cndmd0tqcENWTWJ3S0Z5Qm1Ub25IbWFSV093WkJOd3hTM3BDUDVOMkNpVWprV2dMQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdLV0VrVFR0R1M1b1pGajRwUkNhQUtvOU8ybUVkbDhfb0g0RVNBQWlaSGhNT29Nc202Zjl3alA5cDZhMGJGelZ5X253STdYQXVEZ19UNjA2YnV0NVVHaTEwQ1dWUm84aThhX0w2cndmd0tqcENWTWJ3S0Z5Qm1Ub25IbWFSV093WkJOd3hTM3BDUDVOMkNpVWprV2dMQQ?oc=5)
+
+---
 
 ### [Terapia para anemia falciforme da Beam Therapeutics alivia sintomas em estudo em fase inicial](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hN01IcUtXSHlIVktwYUZHZTM3bkFzM01EcVJiOGYya1dQZWc0SG5nTjJJaF9mYy1qWU1zXzhpWXJkZVhWd2pRRVlLa2draUNaeDVRamZjR1ctWWhsanZRbDZsQ2l1Y2RjYldPc0ZWWmFQOWxUbWVn?oc=5)
 
@@ -61,6 +91,16 @@ Fonte: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hN01IcU
 <span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
 
 Fonte: [Einstein Hospital Israelita](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0FOMm9aNnZ3bFpUaHlKUm02N1dORVFaVy1OT2hWNVZBNWJyOVVUUF9TYk5VbXNNNTJ5empQTWNYNm9rdkxuN1hZQ1F4bUZuRHltQ0puRFlMbTlBVUlsUmlkS3NISXJCN0tjdWZxcWZMX3hFcXA5MVdTWmtSMGpqekdiRU9PVkU?oc=5)
+
+---
+
+### [Santa Catarina registra 50 casos de doença meningocócica e Saúde emite alerta - Portal Engeplus](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU9mMzd0WF9POVhMdVdWcGtoSWxPd3dSUU9HYmUzZEI0SzZLQXlDOW9wSE5maVBvMWpzSXJmczBRcEotblpIV25ETEFwdzlRSzAyMndubmU0YTdvcEN3WHE2S1BGU3BBcGliOVRTM2pjQWZzY0dSS0M4Qldjd0lhWC03R1VydHRQMlM4NnVUY2NiQ2d2N2pBT01tUXFpVHgwQ19aQVBtM3gzNkx6d0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">doença meningocócica</span>
+
+<span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Portal Engeplus](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU9mMzd0WF9POVhMdVdWcGtoSWxPd3dSUU9HYmUzZEI0SzZLQXlDOW9wSE5maVBvMWpzSXJmczBRcEotblpIV25ETEFwdzlRSzAyMndubmU0YTdvcEN3WHE2S1BGU3BBcGliOVRTM2pjQWZzY0dSS0M4Qldjd0lhWC03R1VydHRQMlM4NnVUY2NiQ2d2N2pBT01tUXFpVHgwQ19aQVBtM3gzNkx6d0E?oc=5)
 
 ---
 

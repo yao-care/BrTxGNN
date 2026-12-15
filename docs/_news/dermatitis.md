@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 8 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 10 notícias, 2 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Anvisa amplia uso de remédios contra vírus sincicial, dermatite e câncer - Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+2026-12-15
+
+Fonte: [Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+---
+
+### [Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+2026-12-14
+
+Fonte: [Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+---
 
 ### [Campanha cobra medicamentos para dermatite atópica no SUS - Senado Federal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkppb0xBb2FUblFwRVhIUVNYaTlpWk9SUl9DUW0teW8tY2kwTjJnMUlvV3NSMVJqS1p1d1d6TTRyRl92RldaZnBUaDQyeFF1ZmFDaGYyQ1RkRm1aekRoMlZTN01EdXQzM25HM2pBNENOY3hESWJYRWgwTjg3SDI0RW94RHdUV2g5Y0hjTC14THR6cXIwQ2VfaFVIc0dPUGk1RmxJdmswcGFuM0UxXzFmZW1aWnB2ZWVjWnk4?oc=5)
 

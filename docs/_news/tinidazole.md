@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (33)
+
+### [Goiás registra maior taxa de detecção de HIV dos últimos 10 anos](https://news.google.com/rss/articles/CBMioAFBVV95cUxON3lRRU9ab196MXNVV1QtQTdMOEdGWVdBd3NaM2xIODl2LW5UYWtMcnRONGVRUzUzUnBjTkpMUkVWWWFrWFVZOE1ZU0xqODBuTkpGVFZYWm5MbFcwcWx0dnRUQkJzVUJMUEt6OXZBMGxYd3RWQWIzWkN3VHBqM1dqa2lkWUw5UzNjamRfU1YwTVZ3UE9vcmlYdnZ1NG9wLThV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMioAFBVV95cUxON3lRRU9ab196MXNVV1QtQTdMOEdGWVdBd3NaM2xIODl2LW5UYWtMcnRONGVRUzUzUnBjTkpMUkVWWWFrWFVZOE1ZU0xqODBuTkpGVFZYWm5MbFcwcWx0dnRUQkJzVUJMUEt6OXZBMGxYd3RWQWIzWkN3VHBqM1dqa2lkWUw5UzNjamRfU1YwTVZ3UE9vcmlYdnZ1NG9wLThV?oc=5)
+
+---
 
 ### ['Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX0Y1bTZWVnhVcFpEclBNUFNScnpxcUlodnhIQklDeXFKb2sxNVFkYy1uWlE1eFdEUGRScVV5aW1teDBfX2I0VkN6UURnUk5PZEt2Nl94OU13eXJJWC12MGJJdlBjTENMaTlFbGZja3NRRncteERFaTVvUElMSV9jR3NXQ044dEFUeXRFdFlWemxjZDJjYk80My1VQ09wLWd2b1ZKOVd6dUpib05YanpWT19fd1I3RTBZWk1nNjR0QXoxWjhsaVRyVDV2VGptMnd2ampldmMtcmQ4bnpPWjJvRkVxV0dlbE5TbWxlOXoxS2Uyekl4RzBzblZmTldfcHPSAY4CQVVfeXFMUFNUTzUzTFFsd01iV1VKWVl6UENZbmtmTHVhZkZFWTU4czdyZFVyTGJnbW15OTA0WllUMHNzWEs0NWVWTl9ncGFjMnhxU2NVOC0weEY2bVdrTDhyODF0WGgtRVluY3VYcHljbHdmSUVoQUh3eEdFYVFSVjFQRnZEY2R0TmdPQnNsNTJGaEFNanNkQVY5Um9rbnNtMWYxdGM1MDJXdjVTSWRPYllyb0pXYzNqNVMtWDMyLXpFazZtOE9jbDNTbW1HUFJzdy1qNTFubGNxWGtpcFJpcjMyRWJIbDNVVnFzcVkyNzZoaGRibjlDY3NJZGMzclgyOTZJTWI3UVFzWUNpQy1ZVmxWRWJR?oc=5)
 

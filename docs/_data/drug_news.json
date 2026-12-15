@@ -32,12 +32,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Notícias sobre Acetylcysteine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
-      "count": 6
+      "title": "Notícias sobre olho seco (dry eye syndrome)",
+      "count": 7
     },
     {
       "url": "/news/pharyngitis/",
@@ -184,12 +184,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Notícias sobre Anastrozole",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/armodafinil/": [
@@ -220,12 +220,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Notícias sobre Atosiban",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/axitinibe/": [
@@ -283,24 +283,24 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Notícias sobre mieloma múltiplo (plasma cell myeloma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/benralizumab/": [
     {
       "url": "/news/benralizumab/",
       "title": "Notícias sobre Benralizumab",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/bicalutamida/": [
@@ -329,12 +329,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notícias sobre Bimatoprost",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/biperiden/": [
@@ -481,12 +481,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -686,12 +686,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Notícias sobre Cysteine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
-      "count": 6
+      "title": "Notícias sobre olho seco (dry eye syndrome)",
+      "count": 7
     },
     {
       "url": "/news/pharyngitis/",
@@ -703,29 +703,34 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
       "title": "Notícias sobre Desogestrel",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/acne/",
       "title": "Notícias sobre espinhas (acne)",
       "count": 10
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Notícias sobre menopausa precoce (primary ovarian failure)",
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
@@ -749,12 +754,24 @@
     {
       "url": "/news/diazoxide/",
       "title": "Notícias sobre Diazoxide",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
+    }
+  ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Notícias sobre Dienogest",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Notícias sobre menopausa precoce (primary ovarian failure)",
+      "count": 2
     }
   ],
   "/drugs/docetaxel/": [
@@ -783,7 +800,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/droperidol/": [
@@ -940,12 +957,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Notícias sobre Fludrocortisone",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
-      "count": 2
+      "count": 10
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -976,12 +993,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/givosiran/": [
@@ -1012,36 +1029,36 @@
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/hesperidin/": [
     {
       "url": "/news/hesperidin/",
       "title": "Notícias sobre Hesperidin",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/hyaluronidase/": [
     {
       "url": "/news/hyaluronidase/",
       "title": "Notícias sobre Hyaluronidase",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/imipenem/": [
@@ -1101,12 +1118,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1227,7 +1244,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/lenvatinib/": [
@@ -1282,17 +1299,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1340,7 +1357,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1350,7 +1367,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/memantine/": [
@@ -1407,6 +1424,18 @@
       "url": "/news/headache-disorder/",
       "title": "Notícias sobre Cefaleia (headache disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/methotrexate/": [
+    {
+      "url": "/news/methotrexate/",
+      "title": "Notícias sobre Methotrexate",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/methylergometrine/": [
@@ -1473,12 +1502,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Notícias sobre Milrinone",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
@@ -1509,12 +1538,12 @@
     {
       "url": "/news/mometasone/",
       "title": "Notícias sobre Mometasone",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
-      "count": 2
+      "count": 10
     }
   ],
   "/drugs/nitrendipine/": [
@@ -1569,12 +1598,12 @@
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1635,6 +1664,18 @@
       "count": 1
     }
   ],
+  "/drugs/pegaspargase/": [
+    {
+      "url": "/news/pegaspargase/",
+      "title": "Notícias sobre PEGASPARGASE",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)",
+      "count": 1
+    }
+  ],
   "/drugs/phenobarbital/": [
     {
       "url": "/news/phenobarbital/",
@@ -1651,12 +1692,12 @@
     {
       "url": "/news/phenol/",
       "title": "Notícias sobre Phenol",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Notícias sobre síndrome do olho seco (dry eye syndrome)",
-      "count": 6
+      "title": "Notícias sobre olho seco (dry eye syndrome)",
+      "count": 7
     }
   ],
   "/drugs/phenytoin/": [
@@ -1687,12 +1728,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Notícias sobre PLERIXAFOR",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/prasugrel/": [
@@ -1932,17 +1973,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/secnidazole/": [
@@ -2057,12 +2098,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre calvície (alopecia)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
@@ -2151,12 +2192,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/congenital-human-immunodeficiency-virus/",
@@ -2293,17 +2334,22 @@
     {
       "url": "/news/venetoclax/",
       "title": "Notícias sobre Venetoclax",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Notícias sobre metástase (metastatic neoplasm)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Notícias sobre leucemia mieloide crônica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/vinblastine/": [
@@ -2320,7 +2366,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/liver-sarcoma/",
@@ -2332,12 +2378,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Notícias sobre Volanesorsen",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Notícias sobre meningite meningocócica (meningococcal infection)",
-      "count": 14
+      "title": "Notícias sobre doença meningocócica (meningococcal infection)",
+      "count": 18
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",
@@ -2373,24 +2419,24 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Notícias sobre Zanubrutinib",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 15
+      "count": 26
     }
   ],
   "/drugs/zolmitriptan/": [
     {
       "url": "/news/zolmitriptan/",
       "title": "Notícias sobre Zolmitriptan",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/migraine/",
       "title": "Notícias sobre enxaqueca (migraine)",
-      "count": 1
+      "count": 3
     }
   ]
 }
