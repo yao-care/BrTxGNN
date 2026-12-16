@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 6 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 7 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Medicamento para diabetes pode reduzir inflamação vascular em duas semanas](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmkydUt2WDFvemxMMG83SGc4WGtUbmN0QlRvN0FNN3dwQnRBRnVJbHlvdjk2TGpVOTFwR2JlS0JQd05sMkpPZ2Y3UW5weVROSk1tb2hQWGJ4blBmNDgzclMyblE5SFV3MGotb25EOTZPVTVMclgzaXRMSmdJaFljcDlCcTNBRVRhOG5mNWt5SnpVOThMWEs3SC1GLWswQzh2RV9fMllCeW5qaFU?oc=5)
+
+2026-12-15
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmkydUt2WDFvemxMMG83SGc4WGtUbmN0QlRvN0FNN3dwQnRBRnVJbHlvdjk2TGpVOTFwR2JlS0JQd05sMkpPZ2Y3UW5weVROSk1tb2hQWGJ4blBmNDgzclMyblE5SFV3MGotb25EOTZPVTVMclgzaXRMSmdJaFljcDlCcTNBRVRhOG5mNWt5SnpVOThMWEs3SC1GLWswQzh2RV9fMllCeW5qaFU?oc=5)
+
+---
 
 ### [Internações por diabetes tipo 2 saltam 33% no SUS, e tipo 1 lidera hospitalizações sob alerta de falta de insulina - O GLOBO](https://news.google.com/rss/articles/CBMihgJBVV95cUxNR1FLcnlFMmp1dm9NVGVFdjlpMm0wWWZLOW9jWUFCZG9SNmxydnY2b2E1TzhQY2N5am5ETWtvZ0JrUS1WSUVwV2tEQjFFekFPRWJna0NrYVU0V2xLaDZyRHEwOXRSNFlGbkxjeGJhRWU4RDhjY1ptcm5sOUVlUEJHVk83N19YTmh3YnNCZVhxemZTRHlSU1R4VTZQOWhPZkY1NFhyY3BhNmdIbzE5UG5ucDBrMlpnR0poTXBFM1dPOEpjTHFqZDBScTk3ejEzLXJNTWhPM3B2MUdVUVh0eURnMURzbGs0Q2o0bDM5NmNOWHkwV1Zacm1qV1ppaHRHbkNEOGZvVTB30gGUAkFVX3lxTE9LVGROc1hWNVNRdmFRT0V3QkhFMk45UGlxOTM5T2tlTU5fbTI3QmdJTTVRQ3V0cm1XUDRIQUJ1R3RNOXVITGRPejBocGVOOWYzWU90a1p2bWRqNDZCNlZmaWwtX3hPcGFTNHBQMnI4T3dDc05qSzVvcUlueWFQYkJoVlBheXQwdTFOMkZNMEw1bHBhNkdULVlIZFVrdjZKUHZFTnZYS21ZZ29FYzJZMTBCRVBEaGs5ekM3dWg2MzlmVjZPQ1JsbXBwOHBTZkVQbzIzNzY0T1NhNG9BbzNQVGpJYVJ5eG5jQlBHd01val9uVzZtWDl5RmJCaUFBaTVrNDVyN3pUTTNQN0YzTGNOeldwSV9iSA?oc=5)
 

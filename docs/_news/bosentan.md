@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Bosentan. 8 indicações previstas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Bosentan?">
-<strong>Bosentan</strong> tem atualmente <strong>20 notícias</strong> e 8 indicações previstas.
+<strong>Bosentan</strong> tem atualmente <strong>21 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Bosentan com as notí
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (21)
+
+### [O que o ácido úrico alto revela sobre a saúde - Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ácido úrico alto</span>
+
+<span class="news-basis">Relação: “ácido úrico alto” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+---
 
 ### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
 

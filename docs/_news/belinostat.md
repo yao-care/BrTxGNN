@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Belinostat. 3 indicações previstas."
 permalink: /news/belinostat/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Belinostat
@@ -36,6 +36,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 </div>
 
 ## Notícias relacionadas (50)
+
+### [EUA aprovam primeiro exame de sangue para rastrear vários cânceres - UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+---
 
 ### [Núbio Lima, pioneiro do triatlo em Santos, morre aos 68 anos após luta contra o câncer - A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRSMU1zaFJzNDhOblJZZ3ByVHdLZTVjM3djNm1NbFhZci05bnhEWE5KV3A4WjV0ZGVBYV9Na1NxcXBxNjlFN29lWlVqUi1HTjkteXBwdF9IUFhmTXBzSVo4M3pTNVgtLV9YNFZ5dUF2ZUxpUG5zWGpLR3V4dV9faEljakFoWnVBY3pEWHNHQnpVWTRaZkVXWUc3WW1sOXAwbWpmbmxRdUJraDk0Zmpuc2N2VGJkUUk0eUZ5bzFPMk9RcGpCSU9LVjBWOERFb2c?oc=5)
 
@@ -524,16 +534,6 @@ Fonte: [Poder360](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMGd6U0NaU
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWDgxVi1nZmotVU9DVmlDZnVoNGdPZ2w5ZkRGazBWcjQxOGh6UVlOVWpwem83d3ZSeER3aUotNEFOa2I0U096dEhvdksxNWlZMUtIVU1KZkotSWhiLWh0OEZaSkZqdzFWZWF2Z1I4WV95VWZYOU13cUY5Ym1OZDZhQUkxeWJLV2loNmxRU0tCTjV1Y3N0X0EyUFo5RVNBSUtDMUZUTENtWE5hbG1FTFVvSkZ3SVFMMG9GT2l2X1VCbU1Ta29hdFZxZklzdjcyalF2bFBnLUl1bWRLdWtWdTgwYjgxd3hkMXJqcUHSAfgBQVVfeXFMTXpSS3A3ZXFMOXZJVFlCUnpoSlpMQk5Rc25mTlM3RGpoM1V4ZzZJRjhxdlNJdS1kTDJUZTdDMjNlMm8tUFllRm5qbFRZaERHMWNuWWtFekpLbFdRaXJtOHRvRzNRSUpvMy1DY2x0aTkwWnFNVEh2NFl2bHA2YTVZdWhFRW9BMUlmZ002clUyb3FCY0JYc2c5TTFib1NQQTdvdzZPNU9DQ0hKMHZqZTl5Z05QVzJGTUY3YXNZMGt1NEMxRWN3Q3FQR0Y3OHVNRDktVU1fRzBFOGhuaVBIYkVuajZQc3FnbTd2Rlk5YXdqZFNPVWRNMngxazQ?oc=5)
-
----
-
-### [Mieloma múltiplo: entenda o câncer que afeta a medula óssea](https://news.google.com/rss/articles/CBMidkFVX3lxTE55YXo2d2lZaGk1VWZIRHlYMWlBLUVPSjVWUThmYmp1TUl1TjNubDBRRUlTTEdQSzJuVm4yekFIcVpVNTRkTzA0SkJsX3Znb0pWRWE3Vlc3a09lN0Vkck91bkE5VkpvR3gtQ3J0em5qT0d5NWtSV2c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">mieloma múltiplo</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2); “mieloma múltiplo” → indicação prevista «plasma cell myeloma» (L5)</span>
-
-Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMidkFVX3lxTE55YXo2d2lZaGk1VWZIRHlYMWlBLUVPSjVWUThmYmp1TUl1TjNubDBRRUlTTEdQSzJuVm4yekFIcVpVNTRkTzA0SkJsX3Znb0pWRWE3Vlc3a09lN0Vkck91bkE5VkpvR3gtQ3J0em5qT0d5NWtSV2c?oc=5)
 
 ---
 

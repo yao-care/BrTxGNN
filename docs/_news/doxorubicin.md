@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Doxorubicin. 8 indicações previstas."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Doxorubicin
@@ -41,6 +41,16 @@ Esta página combina as indicações previstas por IA para Doxorubicin com as no
 </div>
 
 ## Notícias relacionadas (50)
+
+### [EUA aprovam primeiro exame de sangue para rastrear vários cânceres - UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+---
 
 ### [Núbio Lima, pioneiro do triatlo em Santos, morre aos 68 anos após luta contra o câncer - A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRSMU1zaFJzNDhOblJZZ3ByVHdLZTVjM3djNm1NbFhZci05bnhEWE5KV3A4WjV0ZGVBYV9Na1NxcXBxNjlFN29lWlVqUi1HTjkteXBwdF9IUFhmTXBzSVo4M3pTNVgtLV9YNFZ5dUF2ZUxpUG5zWGpLR3V4dV9faEljakFoWnVBY3pEWHNHQnpVWTRaZkVXWUc3WW1sOXAwbWpmbmxRdUJraDk0Zmpuc2N2VGJkUUk0eUZ5bzFPMk9RcGpCSU9LVjBWOERFb2c?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [ncnews.com.br](https://news.google.com/rss/articles/CBMidkFVX3lxTE55YXo2
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSnNmSjVtdHQ5WC1IY0E1Ri1vYUwtQUNRLWphOVBsZklkandsekY3RTZ2b250U1lINXRMVkhqdzhPX0xEaWtiN3dQSFZSeDlFbEVXelR5Nm9YWkdnV291OUxET2ZCbl9CQ0FnWkcyTkR1d1J3VTVDVkxXdzBVbDB2NVNKYlJFNjA0NnlfTmFrNkczUFF4T3M1Z1JnS1ViUUxtUDlQQWpvZmhlaHpfcDhxbEdldjlmY0dzaWJPSl9JUnk5V20ySVB0cDltcTR1SXpJd28ySXNtRlpCWTByNmNKY0dxMUd1cFlya0pOTWVkYms4VGljV3V3?oc=5)
-
----
-
-### [Fumar maconha é 'provavelmente cancerígeno', diz nova classificação da OMS - CNN Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0V2N3gzc2FFb3NVNDVpZ2ZQX2NNNmJDaVo0NzhhcDMwZXo1VHA2X1pWNkQtMGZVWElNbDdoOGJVeVpCblVFeEpMa0NjNUt0REJ5b1RTUlBFX2xuM3A4V2JyMUJ6S0xYUmxIQkswdzJfUjlJWEZhd2Z1U0xIcEw5SUZGUXBlQWFHenBOM0t6R2k5cWVEV0c0NkR5bmNxcEFnNTN1Z3c2bWphLXlLQXpoUExhV3RBaFdKTVZYMF83Tmo?oc=5)
-
-2026-12-05 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0V2N3gzc2FFb3NVNDVpZ2ZQX2NNNmJDaVo0NzhhcDMwZXo1VHA2X1pWNkQtMGZVWElNbDdoOGJVeVpCblVFeEpMa0NjNUt0REJ5b1RTUlBFX2xuM3A4V2JyMUJ6S0xYUmxIQkswdzJfUjlJWEZhd2Z1U0xIcEw5SUZGUXBlQWFHenBOM0t6R2k5cWVEV0c0NkR5bmNxcEFnNTN1Z3c2bWphLXlLQXpoUExhV3RBaFdKTVZYMF83Tmo?oc=5)
 
 ---
 

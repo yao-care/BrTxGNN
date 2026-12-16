@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>30 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>38 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (30)
+## Notícias relacionadas (38)
+
+### [Queda de cabelo masculina: três tratamentos sem cirurgia, segundo médica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Paranashop](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
+
+---
+
+### [Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
+
+---
+
+### [Veradermics aposta em pílula contra calvície como próximo blockbuster - Panorama Farmacêutico](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2YycXNHMEpibHlJUEJCd0RzdFJOVGRZV2hGYktKNjBNRUp2eEJYN1dteFF6bDAwa1c3TEFiWmEyQTVMb0o3S0E4eVZ4LUJCRncxU3dCOThuREFvZ0NZNExTbHAxaUJZS1AxcnM0b3pGQm1NblBpS3JQQjlGamdlTl9NRWRhYlRBdFNzdlFQYWZ4ME9KVFU2MWZ5UDRIRm5LYmc0SWNJUTBzQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Panorama Farmacêutico](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2YycXNHMEpibHlJUEJCd0RzdFJOVGRZV2hGYktKNjBNRUp2eEJYN1dteFF6bDAwa1c3TEFiWmEyQTVMb0o3S0E4eVZ4LUJCRncxU3dCOThuREFvZ0NZNExTbHAxaUJZS1AxcnM0b3pGQm1NblBpS3JQQjlGamdlTl9NRWRhYlRBdFNzdlFQYWZ4ME9KVFU2MWZ5UDRIRm5LYmc0SWNJUTBzQQ?oc=5)
+
+---
+
+### [Queda de cabelo depois do verão: quantos fios por dia é normal perder](https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVBYeU44cjNKWUZaVkNmWmJjNFItVkxiRGVFcy1DTGpCbHJFYXplSkZJMldtN2pPaW85Q0NnSzd4YWhKNUprc1RWZ2s2ZXpHQzBxTy1xald0ZEs0a0E1YkFiY1J3RVBiY1N6UWxPalp6Wmx6Y0p2aGdaVVNrejNlYmhKYVpWU0tCTzl6VS1Wazk3ZXdWbEY1WXlLNDk4NFFBVjgybWZQbnZPbkFyTnRvRzlFUjdzdHJHU0V2LW9R0gHDAUFVX3lxTE80WUIyZ05JRTd4eWJad0gxdWxxYzBXckJjYnZyckpURlp1ZUZVeTVCYzUtV0pXMmRlc2NxODV1NExuaGVwWF9rbnh5N19BQ1dHZ1d2RUxEamswV1pRZVZMbzhONWJ2eTJkX3lPZ3pLSmc0N3o0OWRMMlgyaHJDWC1QSUt5TUV6OEp3T1RSUVlUSy1ZeDdURDIwWFgwTFRma0tMbXI5aWs4VEo4UjY1UldUdlF5SFZxa0V5V1kyTlpyUkpDUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [igmais](https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVBYeU44cjNKWUZaVkNmWmJjNFItVkxiRGVFcy1DTGpCbHJFYXplSkZJMldtN2pPaW85Q0NnSzd4YWhKNUprc1RWZ2s2ZXpHQzBxTy1xald0ZEs0a0E1YkFiY1J3RVBiY1N6UWxPalp6Wmx6Y0p2aGdaVVNrejNlYmhKYVpWU0tCTzl6VS1Wazk3ZXdWbEY1WXlLNDk4NFFBVjgybWZQbnZPbkFyTnRvRzlFUjdzdHJHU0V2LW9R0gHDAUFVX3lxTE80WUIyZ05JRTd4eWJad0gxdWxxYzBXckJjYnZyckpURlp1ZUZVeTVCYzUtV0pXMmRlc2NxODV1NExuaGVwWF9rbnh5N19BQ1dHZ1d2RUxEamswV1pRZVZMbzhONWJ2eTJkX3lPZ3pLSmc0N3o0OWRMMlgyaHJDWC1QSUt5TUV6OEp3T1RSUVlUSy1ZeDdURDIwWFgwTFRma0tMbXI5aWs4VEo4UjY1UldUdlF5SFZxa0V5V1kyTlpyUkpDUQ?oc=5)
+
+---
+
+### [Estudos apontam desafios da queda de cabelo em mulheres negras](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHhacVRwNEJOT1VOR1RnOWpvbC02cklrWlJLZFplM1ZVQkFMU3BEVFJ2TFU1TUd5N1JxREtLc2w3djBjODVvbHFWNlIwR2NqQzZkVWQyUGdMXy1DdGZ3Y1F2QjZFa3dibFl3RzFQYkRuZV85VFJ2SmxNMlVTRmQxb0c4VGN1OU1lV2JPYllGcmlFTjIwaUhpS2FYcTVOTzlFY1pJNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHhacVRwNEJOT1VOR1RnOWpvbC02cklrWlJLZFplM1ZVQkFMU3BEVFJ2TFU1TUd5N1JxREtLc2w3djBjODVvbHFWNlIwR2NqQzZkVWQyUGdMXy1DdGZ3Y1F2QjZFa3dibFl3RzFQYkRuZV85VFJ2SmxNMlVTRmQxb0c4VGN1OU1lV2JPYllGcmlFTjIwaUhpS2FYcTVOTzlFY1pJNA?oc=5)
+
+---
+
+### [Sem transplante capilar: conheça três alternativas para tratar a queda de cabelo masculina - Correio dos Municípios](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnRodW1CRUp6MnI0ekdiRF9ZM3VMak5vbW40ejVfeFZDcEVNMzhCd3BxeFR6WHlEeWJCQU83VWRvNXpvVW1fc2NsSU1Sc1ppU21pbTRNcEdIaS1nYm8xMUYtc0dPUHNMMWlSMjF3V2lnN3dwbWhsUGJkdmV6aHhZUUY4bDRFMG1tRmhob1JZMVhqLWYyLTFTbGhralhtYjNSZEt2NkpBTGlRYlFKX0VTSGE0bS1mQ0pmVFJHVzFuQkVNdXJ0bXYxWGlwaWYwNGNHbkZSa0cxbUhfMzR0dktKejRKSV9PUWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnRodW1CRUp6MnI0ekdiRF9ZM3VMak5vbW40ejVfeFZDcEVNMzhCd3BxeFR6WHlEeWJCQU83VWRvNXpvVW1fc2NsSU1Sc1ppU21pbTRNcEdIaS1nYm8xMUYtc0dPUHNMMWlSMjF3V2lnN3dwbWhsUGJkdmV6aHhZUUY4bDRFMG1tRmhob1JZMVhqLWYyLTFTbGhralhtYjNSZEt2NkpBTGlRYlFKX0VTSGE0bS1mQ0pmVFJHVzFuQkVNdXJ0bXYxWGlwaWYwNGNHbkZSa0cxbUhfMzR0dktKejRKSV9PUWc?oc=5)
+
+---
+
+### [Medicamento para queda de cabelo da Absci mostra resultados promissores em testes iniciais - Valor Econômico](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3RORk1mMkZvaDBHSHBGRUpndzAxRGJEVER2UjExdmRDcHM0UzNxMnkydlU5bFNkQ3NVMlZiTDIzVUE1ZjdmS3NDVHVFc3llNTZMVWZrY2xZNkZhMFlOTGxOZTZNdkNNRkw4OW5NMUpTVUhMUnU0aXdBLXRlLTJMb0xEWGlHUG1tT0dvcnpqTGNRSTdoelBNczhRcFZ4TjA0eldaVS1IZDBsd01JbFkwa1FWWDJiTmxubmZiUnlNa2M3bHlubG5Da3EzSUF5V3IyNV9ic1EyVnZtOGxCZWdyNW930gHwAUFVX3lxTE9pbE1TSnV2a1pxaE1KaTZKaFdPNTNPbHE1Yk8yRVpxUk9JRXhLcjJ1YWZEVG5YS1B0MXAzVHNaWFBTdy11dll4M0lZaFZRZGJINHcwdTZGaS1rWTNZdjMyRjRfSEVmR1NuUTBwVll3RVJHM2djdkh2UTZkcVVlTFFPTjJtdUZzQkFydUZzcU55SzB0eEgzeUhXVk4zQUZVRWc0dW8zbmJ2UXp2akVaanRNc0FUenJXRERGVmlCbnhwYU54M1IwVnhIbDhyYmNNSm10azA4YTlkZ3NORk14OW1TV2dfanp5VHhvd1NBekgzZA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Valor Econômico](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3RORk1mMkZvaDBHSHBGRUpndzAxRGJEVER2UjExdmRDcHM0UzNxMnkydlU5bFNkQ3NVMlZiTDIzVUE1ZjdmS3NDVHVFc3llNTZMVWZrY2xZNkZhMFlOTGxOZTZNdkNNRkw4OW5NMUpTVUhMUnU0aXdBLXRlLTJMb0xEWGlHUG1tT0dvcnpqTGNRSTdoelBNczhRcFZ4TjA0eldaVS1IZDBsd01JbFkwa1FWWDJiTmxubmZiUnlNa2M3bHlubG5Da3EzSUF5V3IyNV9ic1EyVnZtOGxCZWdyNW930gHwAUFVX3lxTE9pbE1TSnV2a1pxaE1KaTZKaFdPNTNPbHE1Yk8yRVpxUk9JRXhLcjJ1YWZEVG5YS1B0MXAzVHNaWFBTdy11dll4M0lZaFZRZGJINHcwdTZGaS1rWTNZdjMyRjRfSEVmR1NuUTBwVll3RVJHM2djdkh2UTZkcVVlTFFPTjJtdUZzQkFydUZzcU55SzB0eEgzeUhXVk4zQUZVRWc0dW8zbmJ2UXp2akVaanRNc0FUenJXRERGVmlCbnhwYU54M1IwVnhIbDhyYmNNSm10azA4YTlkZ3NORk14OW1TV2dfanp5VHhvd1NBekgzZA?oc=5)
+
+---
+
+### [Ações da Absci despencam 40% após resultados de ensaio contra queda de cabelo - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEs2QllHSHpfWkV2aTJLT0h3YVppWm9HZHFTOUdlMVNBQW9uTzAwSy1sYzhKUXJfLWsyb1RWTk5vamJlZ0NKZUtENDBFTUh0endXUjdBWjc4ZC1KSzlDWVB3dVQ0bGZwVTB4c01faTYteFNNNHpfMXJSOVNwVGEydmlQVFpWSmVXOFVjZHVTSW0tSWt6eW05LVVTR0k5VjN2QlR5VGlfdEZON3U2aWZOTHZpTGZqaDQ4cERKMXhiX1A5d1FnU1JUY2M2V3lKT2dfUWR3SkFTU2UwVGs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEs2QllHSHpfWkV2aTJLT0h3YVppWm9HZHFTOUdlMVNBQW9uTzAwSy1sYzhKUXJfLWsyb1RWTk5vamJlZ0NKZUtENDBFTUh0endXUjdBWjc4ZC1KSzlDWVB3dVQ0bGZwVTB4c01faTYteFNNNHpfMXJSOVNwVGEydmlQVFpWSmVXOFVjZHVTSW0tSWt6eW05LVVTR0k5VjN2QlR5VGlfdEZON3U2aWZOTHZpTGZqaDQ4cERKMXhiX1A5d1FnU1JUY2M2V3lKT2dfUWR3SkFTU2UwVGs?oc=5)
+
+---
 
 ### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
 

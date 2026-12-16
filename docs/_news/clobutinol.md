@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clobutinol. 10 indicações previstas."
 permalink: /news/clobutinol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Clobutinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clobutinol?">
-<strong>Clobutinol</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Clobutinol</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Clobutinol com as not
 <p><a href="{{ '/drugs/clobutinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (11)
+
+### [Maria Luísa tem quadro de saúde agravado por pneumonia e família faz novo apelo por doações de sangue - Meio News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmctR1NpTmpLRGFFTkhTWXV0WkxsYXNHZHNpckItY3JQQ1RiZFJCQm92QXhXTFB6OHNJWkVjVVpKM093TER0M3ZzZzNqN05BanVaV0xYblpfU3h2RmZsN3pHXzdGNndnV1NDeUVGaVpOWFNzMTk0RHVfbVBrVGFyeUZPUkhFVEN5MWt4N1I2N2dCRjlTdTdSWE10OEdwU2Y2UUxrWWpMUldBZ0NtUXU2d2lPR0RuOUxJdFJQUDhXMzFsSF9WRUEySmFucFhaRVJrX3hUZlZB0gHWAUFVX3lxTFBSZy1HU2lOaktEYUVOSFNZdXRaTGxhc0dkc2lyQi1jclBDVGJkUkJCb3ZBeFdMUHo4c0laRWNVWkozT3dMRHQzdnNnM2o3TkFqdVpXTFhuWl9TeHZGZmw3ekdfN0Y2d2dXU0N5RUZpWk5YU3MxOTREdV9tUGtUYXJ5Rk9SSEVUQ3kxa3g3UjY3Z0JGOVN1N1JYTXQ4R3BTZjZRTGtZakxSV0FnQ21RdTZ3aU9HRG45TEl0UlBQOFczMWxIX1ZFQTJKYW5wWFpFUmtfeFRmVkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [Meio News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmctR1NpTmpLRGFFTkhTWXV0WkxsYXNHZHNpckItY3JQQ1RiZFJCQm92QXhXTFB6OHNJWkVjVVpKM093TER0M3ZzZzNqN05BanVaV0xYblpfU3h2RmZsN3pHXzdGNndnV1NDeUVGaVpOWFNzMTk0RHVfbVBrVGFyeUZPUkhFVEN5MWt4N1I2N2dCRjlTdTdSWE10OEdwU2Y2UUxrWWpMUldBZ0NtUXU2d2lPR0RuOUxJdFJQUDhXMzFsSF9WRUEySmFucFhaRVJrX3hUZlZB0gHWAUFVX3lxTFBSZy1HU2lOaktEYUVOSFNZdXRaTGxhc0dkc2lyQi1jclBDVGJkUkJCb3ZBeFdMUHo4c0laRWNVWkozT3dMRHQzdnNnM2o3TkFqdVpXTFhuWl9TeHZGZmw3ekdfN0Y2d2dXU0N5RUZpWk5YU3MxOTREdV9tUGtUYXJ5Rk9SSEVUQ3kxa3g3UjY3Z0JGOVN1N1JYTXQ4R3BTZjZRTGtZakxSV0FnQ21RdTZ3aU9HRG45TEl0UlBQOFczMWxIX1ZFQTJKYW5wWFpFUmtfeFRmVkE?oc=5)
+
+---
+
+### [Ibiporã mantém vacinação contra pneumonia e meningite para idosos a partir de 85 anos - Rádio Paiquerê FM 98.9](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTS02bmlKdk5kc1QwWTdVQU5LdlJjVkxSOHdkcFhOTFhYU3VpUHMwNU8zOE9PYnNqcUlic2hmXzhodXZhS2x0bi13bDAyOExQTlJ6ckI1LXlaVlVac0JLZ0d4a1NMRW9Yd0JiYWJxTnN1VExWR3c2ZGdhd0tiVzhiSEF6aDBqRjdEMFVfQkFpeGpRMW9iTDQ3dXNHOTBpX3U4cDd5Z1ZpdXlZN1ptUzJYcjJ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [Rádio Paiquerê FM 98.9](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTS02bmlKdk5kc1QwWTdVQU5LdlJjVkxSOHdkcFhOTFhYU3VpUHMwNU8zOE9PYnNqcUlic2hmXzhodXZhS2x0bi13bDAyOExQTlJ6ckI1LXlaVlVac0JLZ0d4a1NMRW9Yd0JiYWJxTnN1VExWR3c2ZGdhd0tiVzhiSEF6aDBqRjdEMFVfQkFpeGpRMW9iTDQ3dXNHOTBpX3U4cDd5Z1ZpdXlZN1ptUzJYcjJ3?oc=5)
+
+---
+
+### [São José libera vacina contra pneumonia para idosos a partir de 85 anos; confira quem deve tomar](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmxGU29JTkpkNEo0bk9XYzdzeGZHNmtScUxmMUxEYzAyT1llZ3VKYjN0U01pR3dyWHZzSlFsVW1nbldPTktoTUcyV1Q2eWlQQ2JNY0lLTXJuZjFqcU9lU3VSSWtxSl9KQm1PM0tQZllSU2VTMGpBNVQ1Z1FzQ3VHMkp2MHZSZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [CLICSC](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmxGU29JTkpkNEo0bk9XYzdzeGZHNmtScUxmMUxEYzAyT1llZ3VKYjN0U01pR3dyWHZzSlFsVW1nbldPTktoTUcyV1Q2eWlQQ2JNY0lLTXJuZjFqcU9lU3VSSWtxSl9KQm1PM0tQZllSU2VTMGpBNVQ1Z1FzQ3VHMkp2MHZSZw?oc=5)
+
+---
 
 ### [Pneumonia pode ser confundida com gripe e exige atenção aos sinais de alerta; veja como prevenir](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNzctbGg2Z2w1QWdhdThfOGR3NmZydkxNdl8zRHU5aE5WTDhmc0hKSHc1NGJRNl9pZm9uLWFKTnZKRjFlUjFrUG9kWEJ4T3VmRXViRU5relM1Nmd5bTluOVVRYWZMNnVUcFNpQVZpbw?oc=5)
 

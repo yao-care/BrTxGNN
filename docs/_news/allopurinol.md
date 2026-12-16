@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Allopurinol. 10 indicações previstas."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Allopurinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Allopurinol?">
-<strong>Allopurinol</strong> tem atualmente <strong>14 notícias</strong> e 10 indicações previstas.
+<strong>Allopurinol</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Allopurinol com as no
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [O que o ácido úrico alto revela sobre a saúde - Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ácido úrico alto</span>
+
+<span class="news-basis">Relação: “ácido úrico alto” → indicação original</span>
+
+Fonte: [Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+---
 
 ### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
 

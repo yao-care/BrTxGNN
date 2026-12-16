@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 13 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 12 notícias, 2 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>13 notícias</strong> e 2 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>12 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (12)
 
 ### [Conselho Brasileiro de Oftalmologia estima mais de 1,7 milhão de brasileiros com glaucoma, principal causa de cegueira irreversível, e quase metade das pessoas com a doença nem sabe que a tem - Olhar Digital](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOXBiaXVxa3ZGY0poZGIzTUdsWEVZaU9IU2ZSM3o5Y05OSjJIOWdHSnI1YzR5bE5KbFU4blpRbE9zWnEwSnpmLWpJalJBaXk2STJhQjhmUjRxcFZoV19hZXFweTNDUks4V0R2UnJjbjBhVmp3ZVVSajNCd3FZVF9vcWZNbzF4ZURqUmszWHU0dy1NSjE3TTRBOTJrQ0dPd1A3ckp0RmRMY1VKbDJoUXktTzNJUnYzaXVFRGNhdF9lQ2MxQVBCd2twOHFVQ3VndXpXMVlKQ01XYVFCMnF3ZDdYVU9EVHphZjk2akZ3ZWRFT3gwbWJ1eWxnRFNmSE1ITDJWaG9UVXplQ1NzOGd2M25aZ213ZUxqN2NDNW43SkVmTS0zUzBiQWsycGpRbEhKR3JwMVhkSHEtTHpfc3VBenVjZkw2WEd6OG9lUUgtQVlEaUpuajdRaFVYRkxvblN1cVE?oc=5)
 
@@ -126,14 +126,6 @@ Fonte: [Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPO
 2026-11-22
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5)
-
----
-
-### [Novo teste identifica pessoas com maior risco de glaucoma, a principal causa de cegueira irreversível - O GLOBO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMk5BbDhyVi1LeTh3OTU0emRZcGJHV1pnVEc1azgxSTBhREh5ZExITjZ5bWZUX3RUTHBaOFVjeWdIY00zVGRLYktVV01QblYzX0ZyaTNsWGlyanU0NjlRMzd0eXZHV29TRW9PNzhFaUpkRjFNYVBRZGdERTZXU0RKZVEyZ1FKU1lxZGZIbG5PR09jWExXTTB3TGtlZ0d0bmE5dW8tR3lqVUJ5MUtxeGc3M1VKUFIwRDlRT3VTbGtIeVZydFVqcXNTcldZQlphUkNGMUJMandCZFItZ29nTUZ1bVZod3ItazZ5aU02NtIB-wFBVV95cUxNc0ZmMG5qOG1NNWlsVF91UlhRbFBsdWhNaUM1ZlNHejZXYzN0eVFFMVdDLW9jeEdjVTV1RDB4cXVhUWFtazdXaG92cm9NRUNWNUNLbHFSLWRYTXYxMi1RaTNaTmotZnl1RXpzbnJMeFF5R2VmTUxoYjBDVU1DWFJtRzZTVGhhOGsxM2YzWkN0dTdvdVVsTUdOZWdkWG9BU0FoOWJfY1NIcWQ1XzQ5QU1DWFd5UDlvTURJQUs2aTdodlQ3b3dqVUJhWXhJcTNFQ0hOdVd3UXVPQUxKak52Yk91Q1luNk9ZQVdYY2J5QTA3SnNzRWEtV3F4a0VBbw?oc=5)
-
-2026-11-15
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMk5BbDhyVi1LeTh3OTU0emRZcGJHV1pnVEc1azgxSTBhREh5ZExITjZ5bWZUX3RUTHBaOFVjeWdIY00zVGRLYktVV01QblYzX0ZyaTNsWGlyanU0NjlRMzd0eXZHV29TRW9PNzhFaUpkRjFNYVBRZGdERTZXU0RKZVEyZ1FKU1lxZGZIbG5PR09jWExXTTB3TGtlZ0d0bmE5dW8tR3lqVUJ5MUtxeGc3M1VKUFIwRDlRT3VTbGtIeVZydFVqcXNTcldZQlphUkNGMUJMandCZFItZ29nTUZ1bVZod3ItazZ5aU02NtIB-wFBVV95cUxNc0ZmMG5qOG1NNWlsVF91UlhRbFBsdWhNaUM1ZlNHejZXYzN0eVFFMVdDLW9jeEdjVTV1RDB4cXVhUWFtazdXaG92cm9NRUNWNUNLbHFSLWRYTXYxMi1RaTNaTmotZnl1RXpzbnJMeFF5R2VmTUxoYjBDVU1DWFJtRzZTVGhhOGsxM2YzWkN0dTdvdVVsTUdOZWdkWG9BU0FoOWJfY1NIcWQ1XzQ5QU1DWFd5UDlvTURJQUs2aTdodlQ3b3dqVUJhWXhJcTNFQ0hOdVd3UXVPQUxKak52Yk91Q1luNk9ZQVdYY2J5QTA3SnNzRWEtV3F4a0VBbw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre câncer. 50 notícias, 14 medicamentos relacionados."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre câncer
@@ -42,6 +42,14 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer» e lis
 </div>
 
 ## Notícias relacionadas (50)
+
+### [EUA aprovam primeiro exame de sangue para rastrear vários cânceres - UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+2026-12-15
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+---
 
 ### [Núbio Lima, pioneiro do triatlo em Santos, morre aos 68 anos após luta contra o câncer - A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRSMU1zaFJzNDhOblJZZ3ByVHdLZTVjM3djNm1NbFhZci05bnhEWE5KV3A4WjV0ZGVBYV9Na1NxcXBxNjlFN29lWlVqUi1HTjkteXBwdF9IUFhmTXBzSVo4M3pTNVgtLV9YNFZ5dUF2ZUxpUG5zWGpLR3V4dV9faEljakFoWnVBY3pEWHNHQnpVWTRaZkVXWUc3WW1sOXAwbWpmbmxRdUJraDk0Zmpuc2N2VGJkUUk0eUZ5bzFPMk9RcGpCSU9LVjBWOERFb2c?oc=5)
 
@@ -432,14 +440,6 @@ Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 2026-12-04
 
 Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
-
----
-
-### [Um dia após completar um Ironman, Cesar Aarão descobriu um câncer com metástase; sua travessia até a Maratona de Nova York vira livro - Jornal O candeeiro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5)
-
-2026-12-04
-
-Fonte: [Jornal O candeeiro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFJXMTZwMmVCaGVlRWZHLTBTTjUwWjItUzFCOWhDaG5hSXpmVjMxM2VEVG5qNDBsZHBoRHFGajNwUFQxZGFlUFFsSUFxWWFWZENjOFNpQU12MVlQUG9ZVG8wdWhZSm1GbFlXbFN3Y2Z3UXlVVnZabGU1MlZEOWZRMXE1LUlMTWJObUJzUnhmUXZYM081cXFwaXVxMDNhU1o5TkdYS1RBVHV0d0IxTHU1cWZCYTVlZ3BnUDdfUHZxOXFobkc2cFpOVlpXR25hSldiaDdySFdVQnlaSmZob2h4MlFwR2M4VG42MU1Cc1FkLWc?oc=5)
 
 ---
 
