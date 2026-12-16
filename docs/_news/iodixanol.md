@@ -36,6 +36,16 @@ Esta página combina as indicações previstas por IA para Iodixanol com as not�
 
 ## Notícias relacionadas (14)
 
+### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+---
+
 ### [Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
 
 2026-12-15 <span class="news-indication-tag">artrose</span>
@@ -163,16 +173,6 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTl
 <span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
----
-
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
 
 ---
 

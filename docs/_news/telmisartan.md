@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Telmisartan. 9 indicações previstas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Telmisartan?">
-<strong>Telmisartan</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+<strong>Telmisartan</strong> tem atualmente <strong>3 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Telmisartan com as no
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (3)
+
+### [Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico - ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
+
+---
+
+### [AVC hemorrágico leva 67,6% dos internados à UTI, quase o dobro do isquêmico, e neurologista explica quais sinais súbitos em casa pedem ligação imediata para o 192 - Olhar Digital](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUmtuV25hakkxRkxhSlVLaDVKRW5nZHVnQUF5UmlhdXdGRmNoZnJYY1BsTE11M21YckNfeVp5N2Z6QlNzTjRrVFU2QzJlSElCaXhPQy1DTGhPU1dIT0JzRTlmdENEblg1UHViT000SXNrMWhySC1Oa1FORkQzMXJyRmlyTHNoXy1tU3BrSHJDbm5xaFBJbmJnc256SlNhd01sZEVTU3NGdGwzQ0llRkJYY1VuWldjZWwyVlF4VExNUXFjVHFWMUxJajYta3NWamFBZG5PT2VsN1FoOVI5SFhqQzBkRy1MMUplMjJkNWQtb3J6eHFybjJ6b2ItUlp4Zy14SUE3RHF2RzdYM3VsVGlXN1ZZZ002MzBqU3lkUEJoVFVTN19sV3lpN19kRXIzbk5nYXZxdDkyMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUmtuV25hakkxRkxhSlVLaDVKRW5nZHVnQUF5UmlhdXdGRmNoZnJYY1BsTE11M21YckNfeVp5N2Z6QlNzTjRrVFU2QzJlSElCaXhPQy1DTGhPU1dIT0JzRTlmdENEblg1UHViT000SXNrMWhySC1Oa1FORkQzMXJyRmlyTHNoXy1tU3BrSHJDbm5xaFBJbmJnc256SlNhd01sZEVTU3NGdGwzQ0llRkJYY1VuWldjZWwyVlF4VExNUXFjVHFWMUxJajYta3NWamFBZG5PT2VsN1FoOVI5SFhqQzBkRy1MMUplMjJkNWQtb3J6eHFybjJ6b2ItUlp4Zy14SUE3RHF2RzdYM3VsVGlXN1ZZZ002MzBqU3lkUEJoVFVTN19sV3lpN19kRXIzbk5nYXZxdDkyMA?oc=5)
+
+---
 
 ### [Lutador de MMA morre aos 33 anos após sofrer hemorragia cerebral durante luta no Japão - Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5)
 

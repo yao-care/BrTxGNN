@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com VOXILAPREVIR. 10 indicações previstas."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre VOXILAPREVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre VOXILAPREVIR?">
-<strong>VOXILAPREVIR</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
+<strong>VOXILAPREVIR</strong> tem atualmente <strong>3 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para VOXILAPREVIR com as n
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Enchentes aumentam risco de doenças como leptospirose e hepatite A - Rádio Manchete Rio](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHVUdTJqY2g1bHk0QkcwdGlka2xuckJXdVBwaHpyQVZJYXR6dkM1M1N4VUZhWjJ1ZTkzaWNxTlM3SjVvd2Q4VEt3eDMtb2JTWkZxOVZwc0R4TUtqcUJBTjlrRFBCOFRFbVNPSDYwRy1YMExHNjlhRDNDcGNtVklWTVVmMlYxZHk2LWZ4VGNNZFY1Sl9hdkZRYzl3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hepatite A</span>
+
+<span class="news-basis">Relação: “hepatite A” → indicação prevista «hepatitis A virus infection» (L5)</span>
+
+Fonte: [Rádio Manchete Rio](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHVUdTJqY2g1bHk0QkcwdGlka2xuckJXdVBwaHpyQVZJYXR6dkM1M1N4VUZhWjJ1ZTkzaWNxTlM3SjVvd2Q4VEt3eDMtb2JTWkZxOVZwc0R4TUtqcUJBTjlrRFBCOFRFbVNPSDYwRy1YMExHNjlhRDNDcGNtVklWTVVmMlYxZHk2LWZ4VGNNZFY1Sl9hdkZRYzl3?oc=5)
+
+---
 
 ### [HBsAg quantitativo orienta a seleção de pacientes para tratar a hepatite B crônica - Revista Newslab](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fdVUzMVhIN3pyeFlsZnFYR3ZZcWd2Ukx1d2ZFTS02dkx4dHYzR0h2cVZPUGFvZ1dzYWZlbjNiTlZoVXNVY2VtOF9IVjhORjN0QjNVakd4Zmp3Z200VmZCMXJrSkdIaXhFUEZnOG9B?oc=5)
 

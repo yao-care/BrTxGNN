@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Salicylamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>21 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>23 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (23)
+
+### [Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5)
+
+---
+
+### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
 
 ### [Tosse e nariz entupido após a gripe: o que fazer - Correio do Povo Penedo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5)
 

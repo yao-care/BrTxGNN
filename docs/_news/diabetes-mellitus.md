@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 7 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 8 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+---
 
 ### [Medicamento para diabetes pode reduzir inflamação vascular em duas semanas](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmkydUt2WDFvemxMMG83SGc4WGtUbmN0QlRvN0FNN3dwQnRBRnVJbHlvdjk2TGpVOTFwR2JlS0JQd05sMkpPZ2Y3UW5weVROSk1tb2hQWGJ4blBmNDgzclMyblE5SFV3MGotb25EOTZPVTVMclgzaXRMSmdJaFljcDlCcTNBRVRhOG5mNWt5SnpVOThMWEs3SC1GLWswQzh2RV9fMllCeW5qaFU?oc=5)
 

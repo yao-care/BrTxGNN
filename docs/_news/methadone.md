@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Methadone. 7 indicações previstas."
 permalink: /news/methadone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Methadone?">
-<strong>Methadone</strong> tem atualmente <strong>21 notícias</strong> e 7 indicações previstas.
+<strong>Methadone</strong> tem atualmente <strong>22 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Methadone com as not�
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (22)
+
+### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
 
 ### [Pessoas com Tourette podem não ser reconhecidas como PCD; neurologista explica critérios - JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
 

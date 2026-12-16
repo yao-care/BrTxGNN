@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ALPRAZOLAM. 2 indicações previstas."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre ALPRAZOLAM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>28 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>30 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (30)
+
+### [O que a ciência já descobriu sobre ficar muito tempo em jejum](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWNidEg5Tm5zVFFfSkVYMlJjZjNlTnVwYi1RcEJiSjVGdk5HcnpwUThKWjhXTF9sS01leHdVWE0xVUhERm9QR3cxZFJvRklQNkFXMmduZXFqYXdwd2Nia1lXamlKZm03X0VmQUcxWWdyd1k5UWJZSDNVOWRURVh2M0YxM2xBUTVZSWE5Sm5hNFlTdkhsZkJEbnl3WXAyY2NxcnFnN21KVU5JcHIwRmE0STdvRVBXVUtTa3R1Tnduc3V5cm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWNidEg5Tm5zVFFfSkVYMlJjZjNlTnVwYi1RcEJiSjVGdk5HcnpwUThKWjhXTF9sS01leHdVWE0xVUhERm9QR3cxZFJvRklQNkFXMmduZXFqYXdwd2Nia1lXamlKZm03X0VmQUcxWWdyd1k5UWJZSDNVOWRURVh2M0YxM2xBUTVZSWE5Sm5hNFlTdkhsZkJEbnl3WXAyY2NxcnFnN21KVU5JcHIwRmE0STdvRVBXVUtTa3R1Tnduc3V5cm8?oc=5)
+
+---
+
+### [Ansiedade ou problema cardíaco? Veja como diferenciar os sintomas e quando buscar ajuda - Jornal Correio](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUy1iNWpHLXNFcFBDcG5JUERRUTNzRmNhd21GSGNyZmVZWDRfZ1U3blNwdi1kZlJqWC1MZXRXdTcwZUVMYWxseWJEcHdrcjZ0WTh5MGRNXzhMcTFTNHFNcGJPUDRkUnl0VldNSmxQYUR6Snc3SGFPMTBEUkJFQTNhS3pvUFB5NFVRNG1fbUJEdUVfbXh0UjAtQlFxR25VRDJfMWhpRnZ5QkZCVlJBLXV0cFJZRmc4RWcwaHFlZHFNUmw5MElrdHZSMzd0SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUy1iNWpHLXNFcFBDcG5JUERRUTNzRmNhd21GSGNyZmVZWDRfZ1U3blNwdi1kZlJqWC1MZXRXdTcwZUVMYWxseWJEcHdrcjZ0WTh5MGRNXzhMcTFTNHFNcGJPUDRkUnl0VldNSmxQYUR6Snc3SGFPMTBEUkJFQTNhS3pvUFB5NFVRNG1fbUJEdUVfbXh0UjAtQlFxR25VRDJfMWhpRnZ5QkZCVlJBLXV0cFJZRmc4RWcwaHFlZHFNUmw5MElrdHZSMzd0SQ?oc=5)
+
+---
 
 ### [Jejum Prolongado Pode Aumentar Sintomas de Ansiedade e Depressão, Revela Estudo Inédito da Universidade de Münster na Alemanha - Repórter Maceió](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObEEzdXA2WGlDTHlXaEJHSE02bWNXTmJ2VmQ5Wl9qMmRtR2oxSDdfN0tkOTZjZngyaUFSdW9zWk15VWJCdnhPbHZUOHY4UlVGdzF6QVJ2YWtmWUx4T1Fmb2Z1N0hxeGxoRTFRSlI5RTcwM2RnenBjYWpacW9mcDlNQS1WRFl6WDI1UVVVdU05dFZHeTJkRmVzNl9jeTNpOV8tbG1xZ0lvblI4UDhfWFIyUTk5RnR3MHNqREw4QU5lNlAycldhblVrNWFzY2FLS1Y0cGRPWDhvTGNaNzVfU2VyRFE4OUp3ZnVJMmR3MQ?oc=5)
 

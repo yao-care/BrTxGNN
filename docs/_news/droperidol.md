@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>31 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (32)
+
+### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
 
 ### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSTA3UWlQMTBtYVZFemRRcUhoZXF5NDBBeEZHSGRCVFpjRHhoLVhYRjJDYllQVFo3WlJCVVllbklPODQ5dUhlMnhvckM4Nzk4T2s4bzZ3NVVDRU1GZjZuYUNzS1BIVmVKa3RsaDA2X1I3eW9sOFZKS29mRF9qZDhTQmtyVjBJMDNiYmdiUm5zWFZvMTEyNmNiSVhFV2M2a0d6VWYzVDZzR2RzS3hIdTBZSUhleExZeFoxTVl4M0YzZUlzc3dhc2MzRDJVT2Z0eU5SZUYyakVtUENSZ18zaTcyZ3QyMXpRd2xZYXlOVVJ1V2loa0tGZThtbW1rbnV1TzAybklaVHdHRHRYa3JoR1FtNmotN0N2VHBTWUE?oc=5)
 

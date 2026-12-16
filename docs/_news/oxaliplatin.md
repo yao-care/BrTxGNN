@@ -38,6 +38,16 @@ Esta página combina as indicações previstas por IA para Oxaliplatin com as no
 
 ## Notícias relacionadas (50)
 
+### [FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUhsOHdBaU5KNGc2TVNjR0tKekdheFFjUmJSbHp1RUtES0hteWZ4TWQwc203VHhDbk5YUl9ycW1qMlU1OUNoallwX1o3OEtJUGMyTExDZTE4dGtSbjVvTjBSNkxPS0hPUDZqVXkwY2dnQWZzcHNURXJuQi1Yc1JueEt6Qm1zWVZYd2ZRejdjUjZqYzIyOGRFR25hY0R0VFp3TW10RmlvSC1CdVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUhsOHdBaU5KNGc2TVNjR0tKekdheFFjUmJSbHp1RUtES0hteWZ4TWQwc203VHhDbk5YUl9ycW1qMlU1OUNoallwX1o3OEtJUGMyTExDZTE4dGtSbjVvTjBSNkxPS0hPUDZqVXkwY2dnQWZzcHNURXJuQi1Yc1JueEt6Qm1zWVZYd2ZRejdjUjZqYzIyOGRFR25hY0R0VFp3TW10RmlvSC1CdVE?oc=5)
+
+---
+
 ### [EUA aprovam primeiro exame de sangue para rastrear vários cânceres - UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
 
 2026-12-15 <span class="news-indication-tag">câncer</span>
@@ -45,6 +55,16 @@ Esta página combina as indicações previstas por IA para Oxaliplatin com as no
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
+
+---
+
+### [Anvisa aprova novos medicamentos para hemofilia A, esclerose múltipla e pacientes com câncer - Âncora 1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWpoZmh3SV9fU2NtQi04UEtLVDFpb2RSd1FoaUFJZDlYaC0yMXkxWmVpRGFiUmZLQXNHQzRaaVh0dE1fZWdOOG5YYkxYdUxBNnpDOGdLdTJWVHJqVHZtdW5lc1pqaGJmQlVVamtkdXExQzhZOGJoLWkyMF92aDUzcW1JOU9weHE2cmM5T3BHLWR1UlprdGlmV3JFbjBiMjN5SDBHNmRSRmJLX1B1VGJ0VnJfNjI2TlJkX1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Âncora 1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWpoZmh3SV9fU2NtQi04UEtLVDFpb2RSd1FoaUFJZDlYaC0yMXkxWmVpRGFiUmZLQXNHQzRaaVh0dE1fZWdOOG5YYkxYdUxBNnpDOGdLdTJWVHJqVHZtdW5lc1pqaGJmQlVVamtkdXExQzhZOGJoLWkyMF92aDUzcW1JOU9weHE2cmM5T3BHLWR1UlprdGlmV3JFbjBiMjN5SDBHNmRSRmJLX1B1VGJ0VnJfNjI2TlJkX1E?oc=5)
 
 ---
 
@@ -65,6 +85,16 @@ Fonte: [A Tribuna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkR2STRS
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+---
+
+### [Apoie o Diogo Shigeharu na batalha contra o Câncer de Pâncreas](https://news.google.com/rss/articles/CBMinwFBVV95cUxOanNPdEI4clp2dTNLX3JHa3h6SEFMVTB4WE1DbmtDMzh0QW0wT1pSUF9YZG1qUHBocTVJVkRNRExoOFhTbDNOZS1VMEN4WVBEVUdpT2dPM3lNaEhZSmZySXdXeVFEXzRHMXpwQ2Z1UjJnejl1Mm9yMzNrb3FkMkRka19ESW9rSWFBRnBTNmZXTmxGM2dtTXlaNVJEallfZlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Vakinha](https://news.google.com/rss/articles/CBMinwFBVV95cUxOanNPdEI4clp2dTNLX3JHa3h6SEFMVTB4WE1DbmtDMzh0QW0wT1pSUF9YZG1qUHBocTVJVkRNRExoOFhTbDNOZS1VMEN4WVBEVUdpT2dPM3lNaEhZSmZySXdXeVFEXzRHMXpwQ2Z1UjJnejl1Mm9yMzNrb3FkMkRka19ESW9rSWFBRnBTNmZXTmxGM2dtTXlaNVJEallfZlE?oc=5)
 
 ---
 
@@ -95,6 +125,16 @@ Fonte: [redeutv.com.br](https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0h
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [MidiaNews](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUV8tcExCV0dyNDZXM3EtOUtzaG10N05SUm4zVmJ4VFlMUlJpN0p4QWktWE14UTRBWWFhZHVabk9kQ3loOFNNbmlzdVcyN2prdWh5T05HMHF0Y3BTWkQ3aTRLb19zVEs5ZjVOUzZ3OGljb0NkR0RBaWc1S3RlZmpaa1NzX2VVUl9GNTR3NkxGVlhENE9tNlZyRDY2eUlIVll6cjFBdnV1ZFQ?oc=5)
+
+---
+
+### [Principal causa de câncer de fígado: médicos apontam sinais de alerta.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUo5ZjV5MDNEMVV1YWRyTG94T3JQQ1Rnb0szbXBtajc2MDZkV3hHRUZ2MWN5b2xjV0hCZG4wWF9PZlREVkNFTDdnSWpWLUVfZ0dzNkc0YzNmTEZkcjYyWkRVQ0Vqc1U4U21RcF84X2ZpY0pHVHRTWEJJOVhxZUtCWFVGWDh6Q19jby00SmVSYk1JM0dGZGZB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUo5ZjV5MDNEMVV1YWRyTG94T3JQQ1Rnb0szbXBtajc2MDZkV3hHRUZ2MWN5b2xjV0hCZG4wWF9PZlREVkNFTDdnSWpWLUVfZ0dzNkc0YzNmTEZkcjYyWkRVQ0Vqc1U4U21RcF84X2ZpY0pHVHRTWEJJOVhxZUtCWFVGWDh6Q19jby00SmVSYk1JM0dGZGZB?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMipAFBVV9
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [O Dia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWRONWk5Rm1XVjJ5OTFnckxiMHFXdUZRSkhxWG5vdlo2RTJUMVN0WHRVUTdGcnU4Ymdjd010QWJ0OVFZRnM1ZllJalpLeDFadUF1bW9iTzlnN1RsQlcwTzVfaURsOEx6emd2c1d2NVhKdDFYeTNQN1hFOWw2R2ZTVE5DbGJTQzdtZEtUWGI5MFc0YlA4dVBCbUgyUUc5bG9qenBmanVUMmpqVFFIcUNrVnJuaXhPdW9kVzdKekhaOVXSAcYBQVVfeXFMUGhDcGIwTV9yT2dOVG5jRWlSTGQzcG5SOTMxd0s2Ylg2MW1lU291cE5WWDRwcnRyWG5fMGtRSWplM0dJcVdWYlNBTk9fcVRtV21ZZWY1QlJrTkRncjVpOFpZcHkxVDJ6bFlfZEVqOEhHZjVyZG44SzFvQmdUSUxDd25WSkVZSm0zT0szZjhkMURVYmhyYnR4VDRjSTBHcF9HVTUyd3ZqdHowcTExcnZIcHhwQ01XdnpnWjhCb3VEUFZ3ZWpvZ1JB?oc=5)
-
----
-
-### [Mulher morre de câncer aos 56 anos após confundir sintomas com gripe](https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1dHMG0xTGJheFZ5d3IyT0VaVXdMTHI3aGFiVklmeUY3LTFZRFVEUmxXM2xrS1MtWjBZSDduanFCb3BRM0I1S1E1VkZDX3B2QldzMjdYLW45Uzc2Sk00X2ppM056QklMM1pPSHZGcVFNYmVXb0hyNlBJay1fWlBjLUppSWIwTmNMRzQ1SXYxMkJoUldQeFVDMkplSnNRTGZTbEZV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">gripe</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [180graus](https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1dHMG0xTGJheFZ5d3IyT0VaVXdMTHI3aGFiVklmeUY3LTFZRFVEUmxXM2xrS1MtWjBZSDduanFCb3BRM0I1S1E1VkZDX3B2QldzMjdYLW45Uzc2Sk00X2ppM056QklMM1pPSHZGcVFNYmVXb0hyNlBJay1fWlBjLUppSWIwTmNMRzQ1SXYxMkJoUldQeFVDMkplSnNRTGZTbEZV?oc=5)
-
----
-
-### [Mulher morre de câncer aos 56 anos após confundir sintomas com gripe](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeV9kNFRkOVJiOW8ydWhRZkF3NmxIRlc2QVBkMmgxRFNHSmRvZTRER2x4QWQ3bXE3OEJoaVNRczl3cmZpNG9haHFNWTJrQlFnekVpb3VxdFVxcmVtOFF4c3RfOGlxRUZ5V0tTajdWZFZsczh0ejJyamJ5XzZTY0piMXdZSk5lREh3UDVqWXBVc3B0cEpxQU1BU3BUTlJiRmpFX21n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">gripe</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeV9kNFRkOVJiOW8ydWhRZkF3NmxIRlc2QVBkMmgxRFNHSmRvZTRER2x4QWQ3bXE3OEJoaVNRczl3cmZpNG9haHFNWTJrQlFnekVpb3VxdFVxcmVtOFF4c3RfOGlxRUZ5V0tTajdWZFZsczh0ejJyamJ5XzZTY0piMXdZSk5lREh3UDVqWXBVc3B0cEpxQU1BU3BUTlJiRmpFX21n?oc=5)
-
----
-
-### [Proteína do sangue ajuda câncer de mama agressivo a se espalhar pelo corpo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZpc21VRWhkNFJXVnllYVBuZGU0X0JYaTNHSXJPcEl4T3JCZVc3Q243WW5yY3FfNkRLUlRXNTFSUVBTTTdQY0tXdGJLaUd3QTJCMWJjZ2Z0NkNhTHFZaEkxLWtzbU9JU0V2d09pa3FNT2lrc2pNYWQ0eGpIQkZaTzJRTG42ajZlNVBwbFppVHJTVWFBWlJ6bDJySHRfZW9HT2Z1QUl5dndpOFQ4SXNST2lyRl9xNzEzREwtdDdZRdIBxAFBVV95cUxNZ0hsZ0N1NzRhamRnZDhhVHh3aGpvXzFHLVVOMzliazAwOVFaUTNGT0ZXMS1KdVhVTjhlYnJUUnRXM2xfbEl0Z3VmYjR1RzY5SnpibWlfdGJTRWdwb1FhV0tnTHpLUWROaUFFU014VGI5MTFsM254S3NGaXl4WEp5REpic3FIejhXN21uRmlhdUVVbzlaWnRuc2dIMVBOOUI1WFhoMWNtVElJX2RnNXV2LVhCbmE3ZXMwVWhYMXowdTlpSGUw?oc=5)
-
----
-
-### [Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
 
 ---
 

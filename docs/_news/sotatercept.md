@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Sotatercept. 10 indicações previstas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Notícias sobre Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sotatercept?">
-<strong>Sotatercept</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Sotatercept</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Sotatercept com as no
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensão</span>
+
+<span class="news-basis">Relação: “hipertensão” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+---
 
 ### [Atualização sobre saúde, 11 de dezembro: Fique atento ao risco de acidente vascular cerebral (AVC) devido à pressão alta durante a estação fria.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
 

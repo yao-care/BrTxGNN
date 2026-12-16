@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RIVASTIGMINE?">
-<strong>RIVASTIGMINE</strong> tem atualmente <strong>12 notícias</strong> e 1 indicações previstas.
+<strong>RIVASTIGMINE</strong> tem atualmente <strong>18 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ Esta página combina as indicações previstas por IA para RIVASTIGMINE com as n
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (18)
+
+### [Estudo identifica fatores prognósticos no glaucoma infantil - Afya | Home](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVh4Qm5uZE1MWjRyV3dOeVBFcE1FNTNyODludTF4VW1BQy1kMzVLcktrU0VNMTlyb0pMNWx1YXduZ2ZIS3VSXzU3QkNXVy0wMUlYNVVtYUpINW5RZHh0WXo5YTZDVU0yaWVwNEFTRFR1ckR1Ty1fVDVxdU0taWlrdk9SNF80cDRQYVYwcmhPelpkOFF6anNNZ2NDWlVXSDJ5?oc=5)
+
+2026-12-15 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVh4Qm5uZE1MWjRyV3dOeVBFcE1FNTNyODludTF4VW1BQy1kMzVLcktrU0VNMTlyb0pMNWx1YXduZ2ZIS3VSXzU3QkNXVy0wMUlYNVVtYUpINW5RZHh0WXo5YTZDVU0yaWVwNEFTRFR1ckR1Ty1fVDVxdU0taWlrdk9SNF80cDRQYVYwcmhPelpkOFF6anNNZ2NDWlVXSDJ5?oc=5)
+
+---
+
+### [Principal causa de cegueira irreversível, glaucoma só apresenta sinais quando 50% da visão já foi prejudicada - Diário PcD](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVFFVnM5MUdEcGdwc1MzYTdLTXRSem5ENTVueU5fckxoQ05QOTlsR3llV1ZTN1BTazN3R2FvRktabGdpWFlPOHdDdXlxOThiTGtVUU1BSkc1aWZjLTlWaWtIckhkbEcydGozajBKZFoyU0hSZjRfa1VWNnlONGY4WkZ0RVNDYW1SazRqdVFVMkNtNTBOcmJqQkR5Z3ptUGhTajlhR0o2YjBub3pmVy1FaERHQ1R0Ym14THNiRVhuVmVKbm1JVEx3ZHFNVzN6dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVFFVnM5MUdEcGdwc1MzYTdLTXRSem5ENTVueU5fckxoQ05QOTlsR3llV1ZTN1BTazN3R2FvRktabGdpWFlPOHdDdXlxOThiTGtVUU1BSkc1aWZjLTlWaWtIckhkbEcydGozajBKZFoyU0hSZjRfa1VWNnlONGY4WkZ0RVNDYW1SazRqdVFVMkNtNTBOcmJqQkR5Z3ptUGhTajlhR0o2YjBub3pmVy1FaERHQ1R0Ym14THNiRVhuVmVKbm1JVEx3ZHFNVzN6dw?oc=5)
+
+---
+
+### [Cegueira evitável: SUS oferece tratamento para catarata, glaucoma e retinopatia diabética no Brasil](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObS16Vmh6X0hOSWhqcXc3OUlEY2JPSV96REZDeTNVNndxd2ttRUFkbUNsM0t3Qk9jTkhlWWhMSl9SWnp1ejRrb2VrVXRmeGo5c2duT2ZTTS1JMklfdHk2amN3b0ZkN3lGNnQwQ192X0F1Ym5nRVBwYmc1aDFlUDBBUUpJLXg3aGotbjNELUxFNzlSVFRycjE5d05OZ05sQkxiNVdLaGdTTnhseDlhaklpdkpWVnQ3eFdqanlLRjQzWlNMTnVHekdwaVd2VVVmNTFpZm4xQnZ3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObS16Vmh6X0hOSWhqcXc3OUlEY2JPSV96REZDeTNVNndxd2ttRUFkbUNsM0t3Qk9jTkhlWWhMSl9SWnp1ejRrb2VrVXRmeGo5c2duT2ZTTS1JMklfdHk2amN3b0ZkN3lGNnQwQ192X0F1Ym5nRVBwYmc1aDFlUDBBUUpJLXg3aGotbjNELUxFNzlSVFRycjE5d05OZ05sQkxiNVdLaGdTTnhseDlhaklpdkpWVnQ3eFdqanlLRjQzWlNMTnVHekdwaVd2VVVmNTFpZm4xQnZ3?oc=5)
+
+---
+
+### [Cegueira evitável: catarata, glaucoma e retinopatia diabética no SUS - CNN Brasil](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGU4TWpCU3l1Nk00OTI5eFg0VndGWDJGNVpKSmtlbE5KOUdRM293NW9RN3JOR1E0MTB4SVA3TkV0VkNManJRVjExVFltcUdUS3hIcnVwSWd4cWhzeDYwX0poNDJxMHM0VjFERlVJSHlQMUtmNGtoU3UyblBKX19lNVdkbWdsZGJRbFZEU2h5XzFXcGZrVEF1eW14dVBKV3dyREhPWA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGU4TWpCU3l1Nk00OTI5eFg0VndGWDJGNVpKSmtlbE5KOUdRM293NW9RN3JOR1E0MTB4SVA3TkV0VkNManJRVjExVFltcUdUS3hIcnVwSWd4cWhzeDYwX0poNDJxMHM0VjFERlVJSHlQMUtmNGtoU3UyblBKX19lNVdkbWdsZGJRbFZEU2h5XzFXcGZrVEF1eW14dVBKV3dyREhPWA?oc=5)
+
+---
+
+### [Um terço da população com problemas da visão sofre de catarata ou glaucoma - RNA - Unimos o País](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGlrUTA2bWQ0eWFPY1pfTXdIZmtOWEJwRjZXSl96eWdTRjg2VUxNSnJxbGN3Y3NmZFhZcGc2eUNDZlFvelRsMU9vTEE2YzRYWElJLUVXRG1kY00tUkN0aDhYeEs0ejg2eENfZVQxbGRJMWlVYnZhUERYT3RwS2lMUW9adDB6ajFuOE1ESE5JcXlsNENUUFdHS3FTdzNpdXctUVdhX24wWGllcnFo?oc=5)
+
+2026-12-13 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [RNA - Unimos o País](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGlrUTA2bWQ0eWFPY1pfTXdIZmtOWEJwRjZXSl96eWdTRjg2VUxNSnJxbGN3Y3NmZFhZcGc2eUNDZlFvelRsMU9vTEE2YzRYWElJLUVXRG1kY00tUkN0aDhYeEs0ejg2eENfZVQxbGRJMWlVYnZhUERYT3RwS2lMUW9adDB6ajFuOE1ESE5JcXlsNENUUFdHS3FTdzNpdXctUVdhX24wWGllcnFo?oc=5)
+
+---
+
+### [Mutirões de catarata e glaucoma garantem mais de 1.500 atendimentos em Timon - Conecta Piauí](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2RRcUx2ajB3NTMwQkR0bGF4YUVzeHVQUDRMX0FLU0x3Nkcwd2x0dUM0UldnQi1QVlM4Zzd5dHRJWnJfVFQ2OWo1UVdGMjJlM0QtbTVkT0pUYkg4NVVINV9XaHp1MHhsNEI1QVFtTW9jNEtMQ3pKbnZHNnBERFkyRlFWSWdlYUwxcmVXYk9RTFdRX2NTZkVGRWRlMERmejVsdGVLTXdjSEg4STBoT2RGcTM1Y3JxSEh0cENlQ3lkRU16N0tMYlQyUVVaZDJVNmVXWXVXTNIB2gFBVV95cUxOdThNVm9neUlSWnA1dXBvTE5WYjhFdUZKWll4V0FraXI3ZjRfQXZaeGMzUklQNkgtOTByOTJjdkJyd0xvaEZEQmJfS0FfRjFxWndra1ByM2FCS3dYa3pxbWxacUtEMFZxNGJQVUFzUHVRVW5iU1dFTUFHaGlRQ25zV0pGU3dIYUxnNlVCR0d5LU1aal9tSnNlMGNIbjllSm1sWTZZRkJvOGlHNXhrWjJaa1hxOEsxeC1oUXo2dmlRN08tMHV0R2M5TFhlaW5JZ3JEYnJ6c2ZkTHBEZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Conecta Piauí](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2RRcUx2ajB3NTMwQkR0bGF4YUVzeHVQUDRMX0FLU0x3Nkcwd2x0dUM0UldnQi1QVlM4Zzd5dHRJWnJfVFQ2OWo1UVdGMjJlM0QtbTVkT0pUYkg4NVVINV9XaHp1MHhsNEI1QVFtTW9jNEtMQ3pKbnZHNnBERFkyRlFWSWdlYUwxcmVXYk9RTFdRX2NTZkVGRWRlMERmejVsdGVLTXdjSEg4STBoT2RGcTM1Y3JxSEh0cENlQ3lkRU16N0tMYlQyUVVaZDJVNmVXWXVXTNIB2gFBVV95cUxOdThNVm9neUlSWnA1dXBvTE5WYjhFdUZKWll4V0FraXI3ZjRfQXZaeGMzUklQNkgtOTByOTJjdkJyd0xvaEZEQmJfS0FfRjFxWndra1ByM2FCS3dYa3pxbWxacUtEMFZxNGJQVUFzUHVRVW5iU1dFTUFHaGlRQ25zV0pGU3dIYUxnNlVCR0d5LU1aal9tSnNlMGNIbjllSm1sWTZZRkJvOGlHNXhrWjJaa1hxOEsxeC1oUXo2dmlRN08tMHV0R2M5TFhlaW5JZ3JEYnJ6c2ZkTHBEZw?oc=5)
+
+---
 
 ### [Conselho Brasileiro de Oftalmologia estima mais de 1,7 milhão de brasileiros com glaucoma, principal causa de cegueira irreversível, e quase metade das pessoas com a doença nem sabe que a tem - Olhar Digital](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOXBiaXVxa3ZGY0poZGIzTUdsWEVZaU9IU2ZSM3o5Y05OSjJIOWdHSnI1YzR5bE5KbFU4blpRbE9zWnEwSnpmLWpJalJBaXk2STJhQjhmUjRxcFZoV19hZXFweTNDUks4V0R2UnJjbjBhVmp3ZVVSajNCd3FZVF9vcWZNbzF4ZURqUmszWHU0dy1NSjE3TTRBOTJrQ0dPd1A3ckp0RmRMY1VKbDJoUXktTzNJUnYzaXVFRGNhdF9lQ2MxQVBCd2twOHFVQ3VndXpXMVlKQ01XYVFCMnF3ZDdYVU9EVHphZjk2akZ3ZWRFT3gwbWJ1eWxnRFNmSE1ITDJWaG9UVXplQ1NzOGd2M25aZ213ZUxqN2NDNW43SkVmTS0zUzBiQWsycGpRbEhKR3JwMVhkSHEtTHpfc3VBenVjZkw2WEd6OG9lUUgtQVlEaUpuajdRaFVYRkxvblN1cVE?oc=5)
 
