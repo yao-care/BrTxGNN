@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com AZATHIOPRINE. 7 indicações previstas."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre AZATHIOPRINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AZATHIOPRINE?">
-<strong>AZATHIOPRINE</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
+<strong>AZATHIOPRINE</strong> tem atualmente <strong>9 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para AZATHIOPRINE com as n
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
 
 ### [Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina as indicações previstas por IA para AZATHIOPRINE com as n
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
+
+---
+
+### [Por que a proteína TRPM3 pode ser a chave para tratar a dor intensa na artrose](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [www.jornalcruzeiro.com.br](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
 
 ---
 

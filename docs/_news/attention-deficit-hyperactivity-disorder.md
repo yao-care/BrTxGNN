@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 10 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 15 notícias, 7 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>10 notícias</strong> e 7 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>15 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (15)
+
+### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+2026-12-16
+
+Fonte: [GZH](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+---
+
+### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+2026-12-16
+
+Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [Bruno Gagliasso fala sobre luto, paternidade, TDAH e transformações na carreira](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+2026-12-16
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+---
+
+### [Livro amplia discussão sobre TDAH e associação entre dificuldades de atenção - Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+2026-12-16
+
+Fonte: [Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+---
+
+### [Acusado de movimentar R$ 7,7 milhões em golpes usa TDAH para anular ação - VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+2026-12-16
+
+Fonte: [VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+---
 
 ### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSTA3UWlQMTBtYVZFemRRcUhoZXF5NDBBeEZHSGRCVFpjRHhoLVhYRjJDYllQVFo3WlJCVVllbklPODQ5dUhlMnhvckM4Nzk4T2s4bzZ3NVVDRU1GZjZuYUNzS1BIVmVKa3RsaDA2X1I3eW9sOFZKS29mRF9qZDhTQmtyVjBJMDNiYmdiUm5zWFZvMTEyNmNiSVhFV2M2a0d6VWYzVDZzR2RzS3hIdTBZSUhleExZeFoxTVl4M0YzZUlzc3dhc2MzRDJVT2Z0eU5SZUYyakVtUENSZ18zaTcyZ3QyMXpRd2xZYXlOVVJ1V2loa0tGZThtbW1rbnV1TzAybklaVHdHRHRYa3JoR1FtNmotN0N2VHBTWUE?oc=5)
 

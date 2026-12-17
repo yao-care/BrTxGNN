@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tizanidine. 5 indicações previstas."
 permalink: /news/tizanidine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Tizanidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tizanidine?">
-<strong>Tizanidine</strong> tem atualmente <strong>15 notícias</strong> e 5 indicações previstas.
+<strong>Tizanidine</strong> tem atualmente <strong>16 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina as indicações previstas por IA para Tizanidine com as not
 <p><a href="{{ '/drugs/tizanidine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
 
 ### [Pessoas com Tourette podem não ser reconhecidas como PCD; neurologista explica critérios - JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
 
@@ -51,7 +61,7 @@ Fonte: [JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9k
 
 ### [Por trás dos tiques: o que acontece no cérebro de quem tem síndrome de Tourette - JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
 
-2026-12-13 <span class="news-indication-tag">Tourette</span>
+2026-12-12 <span class="news-indication-tag">Tourette</span>
 
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 

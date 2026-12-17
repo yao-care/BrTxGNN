@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Isoniazid. 1 indicações previstas."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Isoniazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Isoniazid?">
-<strong>Isoniazid</strong> tem atualmente <strong>6 notícias</strong> e 1 indicações previstas.
+<strong>Isoniazid</strong> tem atualmente <strong>5 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,17 +33,7 @@ Esta página combina as indicações previstas por IA para Isoniazid com as not�
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
-
-### [Mpox pode ser transmitida por aparelhos de academia, confirma especialista - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmhQZFBQQ2hIc2xQTjlVNjVoODgwbm02c2RPRTNJZFktZWdnYjJRSEFRdTI4RmFsUUF5dnFHZ1FmZ3NvS3ZYMy1IYmdZaTdIRzhldTlOQm1fMFpFRHpnZmJDQXZoV19XaktJN1ZUNnBNZDhzWFFET1E1VGpiLUFVeWNVVTk3alBBMU43WC1sZk91Ty1FdG44aVRjbllZUGY1M0stcDFtTDl4TWJuckE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Conjuntivite</span>
-
-<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L5)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmhQZFBQQ2hIc2xQTjlVNjVoODgwbm02c2RPRTNJZFktZWdnYjJRSEFRdTI4RmFsUUF5dnFHZ1FmZ3NvS3ZYMy1IYmdZaTdIRzhldTlOQm1fMFpFRHpnZmJDQXZoV19XaktJN1ZUNnBNZDhzWFFET1E1VGpiLUFVeWNVVTk3alBBMU43WC1sZk91Ty1FdG44aVRjbllZUGY1M0stcDFtTDl4TWJuckE?oc=5)
-
----
+## Notícias relacionadas (5)
 
 ### [Gato com tuberculose bovina apresenta evolução favorável após seis meses de tratamento - Veterinaria Atual](https://news.google.com/rss/articles/CBMicEFVX3lxTE1tV0VNSThMUTZhMXJRQTZuS3RGUVAtUkVBXzQ5NU5uRHpxY0lpekpKR3MtdTUyVk53cEtEZWoybEx3ajBZcmFHWk1ES2psZWU3NkRGcGxBYTlvSlMzT3o0YzZ4VlNndjFFZnFFSEZtU08?oc=5)
 

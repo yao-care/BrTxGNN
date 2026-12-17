@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>30 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>36 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (30)
+## Notícias relacionadas (36)
+
+### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [GZH](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+---
+
+### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [Bruno Gagliasso fala sobre luto, paternidade, TDAH e transformações na carreira](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+---
+
+### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Livro amplia discussão sobre TDAH e associação entre dificuldades de atenção - Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+---
+
+### [Acusado de movimentar R$ 7,7 milhões em golpes usa TDAH para anular ação - VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+---
 
 ### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSTA3UWlQMTBtYVZFemRRcUhoZXF5NDBBeEZHSGRCVFpjRHhoLVhYRjJDYllQVFo3WlJCVVllbklPODQ5dUhlMnhvckM4Nzk4T2s4bzZ3NVVDRU1GZjZuYUNzS1BIVmVKa3RsaDA2X1I3eW9sOFZKS29mRF9qZDhTQmtyVjBJMDNiYmdiUm5zWFZvMTEyNmNiSVhFV2M2a0d6VWYzVDZzR2RzS3hIdTBZSUhleExZeFoxTVl4M0YzZUlzc3dhc2MzRDJVT2Z0eU5SZUYyakVtUENSZ18zaTcyZ3QyMXpRd2xZYXlOVVJ1V2loa0tGZThtbW1rbnV1TzAybklaVHdHRHRYa3JoR1FtNmotN0N2VHBTWUE?oc=5)
 
@@ -75,7 +135,7 @@ Fonte: [JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9k
 
 ### [Por trás dos tiques: o que acontece no cérebro de quem tem síndrome de Tourette - JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
 
-2026-12-13 <span class="news-indication-tag">Tourette</span>
+2026-12-12 <span class="news-indication-tag">Tourette</span>
 
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 

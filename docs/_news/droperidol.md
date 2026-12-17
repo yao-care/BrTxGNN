@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>38 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (38)
+
+### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [GZH](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
+
+---
+
+### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [Bruno Gagliasso fala sobre luto, paternidade, TDAH e transformações na carreira](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+---
+
+### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Livro amplia discussão sobre TDAH e associação entre dificuldades de atenção - Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Universidade Federal de Alagoas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS3lHZnNaZXpWTkVBT05BSVo3QW1mVERhTEQtUFZVR2RIMk02QVNKLUtSZ1dhZFpFMFVPS0xWRTdCY1R5ZWhreE91NXlhVkVnVl92dml3OUh1RFpFVC1RQXRvejFFamxYOEZuQzdfNi1hYVUtU0hSZTV2S0UzcGt1Z1dEOTVQZUlzeGxWYmh1QWtVVXFGZGF5SEd6Vzh0aVJsWnRNbFJGT09Vd19XMWxiUHVyV0NaVVlfX04tbnlDOXMzNjlnQjZyQzFMaGhlaFJVNHFKQzJBMEZhVmp0WDE2WFdQaw?oc=5)
+
+---
+
+### [Acusado de movimentar R$ 7,7 milhões em golpes usa TDAH para anular ação - VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+---
 
 ### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
 
@@ -86,7 +146,7 @@ Fonte: [JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9k
 
 ### [Por trás dos tiques: o que acontece no cérebro de quem tem síndrome de Tourette - JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
 
-2026-12-13 <span class="news-indication-tag">Tourette</span>
+2026-12-12 <span class="news-indication-tag">Tourette</span>
 
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 

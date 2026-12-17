@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 28 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 30 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>28 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>30 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (30)
+
+### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+2026-12-16
+
+Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [Ansiedade com IA passa de preocupações com demissões para medos existenciais - Money Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVzazg5MWlBd0trNFZwSEw5RDJ1azdsemU3QjN1MXU1dE9id2hHeTR3OHV6T3BnNzZuc2c2eDhaLTVIcm1SNjFJYUU4NGJoeFdGQ3FCdlA0cDZWUDhSMUZ0MkM2TXBlYWpWVWVMb1hMNVVyVER0cmpiQVh3cDJocjFsMVVQdmRaQW5JcmIySzJncUhuU0FSclkyc2t5d2hNR3NlZ0RrYm15cjRDWmxtbkZvQUthb28?oc=5)
+
+2026-12-16
+
+Fonte: [Money Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVzazg5MWlBd0trNFZwSEw5RDJ1azdsemU3QjN1MXU1dE9id2hHeTR3OHV6T3BnNzZuc2c2eDhaLTVIcm1SNjFJYUU4NGJoeFdGQ3FCdlA0cDZWUDhSMUZ0MkM2TXBlYWpWVWVMb1hMNVVyVER0cmpiQVh3cDJocjFsMVVQdmRaQW5JcmIySzJncUhuU0FSclkyc2t5d2hNR3NlZ0RrYm15cjRDWmxtbkZvQUthb28?oc=5)
+
+---
 
 ### [O que a ciência já descobriu sobre ficar muito tempo em jejum](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWNidEg5Tm5zVFFfSkVYMlJjZjNlTnVwYi1RcEJiSjVGdk5HcnpwUThKWjhXTF9sS01leHdVWE0xVUhERm9QR3cxZFJvRklQNkFXMmduZXFqYXdwd2Nia1lXamlKZm03X0VmQUcxWWdyd1k5UWJZSDNVOWRURVh2M0YxM2xBUTVZSWE5Sm5hNFlTdkhsZkJEbnl3WXAyY2NxcnFnN21KVU5JcHIwRmE0STdvRVBXVUtTa3R1Tnduc3V5cm8?oc=5)
 
