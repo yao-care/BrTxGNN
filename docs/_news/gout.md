@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 22 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 26 notícias, 7 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>22 notícias</strong> e 7 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>26 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,39 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (26)
+
+### [Gota D'água - Água é direito avança com aprovação na Câmara dos Deputados](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+---
+
+### [Combinação da medicina tradicional e moderna no tratamento da gota e do AVC.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+---
+
+### [PCJ de Pirassununga deflagra "Operação Colombian Bank" contra agiotagem “gota a gota” e prende suspeito em flagrante por lavagem de dinheiro - Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+2026-12-17
+
+Fonte: [Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+---
+
+### [Pacientes com gota desenvolvem deformidades articulares e insuficiência adrenal devido ao uso de medicamentos não regulamentados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+---
 
 ### [Zé Gota homenageia policial militar e empresário com título de Cidadão Barra-garcense VEJA VÍDEO - Araguaia Notícia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODN0Q2tOQTZXWUNmcmNBcXBKU0VkY3B2RVctRWNDRzc5Z1IteWZiTFNSM1N0aVdMUzVIWEJaZEJXckdRdEo3d05aT1ZTVUhMeHpkSDlzaS1IVmlxX3cwWmtjbFNpbm1XNXVIZzlSUU5uaFBscTE1d1o1NzRrU3hINk9MX2I5TFNTd1pYVnhaT2ZxWmVnazVDeFVMWW1aYWg3YVVzYTEtaWZXamIyTWhYRGhBU293XzdhV1NfeTk1Q0kwLVd4ZDJrampVeU0?oc=5)
 

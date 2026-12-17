@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Camphor?">
-<strong>Camphor</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
+<strong>Camphor</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Camphor com as notíc
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Dedos que ficam brancos e depois roxos no frio ou no ar-condicionado: o que é o fenômeno de Raynaud - Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fenômeno de Raynaud</span>
+
+<span class="news-basis">Relação: “fenômeno de Raynaud” → indicação prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
+
+---
 
 ### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>26 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (33)
+
+### [Barra de São Francisco entrega 90 carteirinhas de identificação para pessoas com TEA e fibromialgia - Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5) · [PREFEITURA DE BARRA DE SÃO FRANCISCO - ES](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeGh1X3VHbWNQT0tEcHpySHZ1U0NSWVhjWVFsb01NdVpseEtSZEZzUHdPWEtGOTMzWk5rUEVmS2pkVjJhdDJpMzIxUkxzTURkbzRTLXZGM1RFUDV6WEhod2l1eVJOdG5WSmt5dm9YUkZvanQyV3pXbG5qaTBFVURJcjlTVTRZNFotTG1kNDMySlJjdlgwUmV2Wl9tcTZOVWl6WFF2WXV5bFZCQmQ5ZnVuTWdQV3EtOW5rQ0JmTG5UeG93N2VWM25jVF9vejM4a2pVMEhMQzlHd2liejNE?oc=5)
+
+---
+
+### ["Fibromialgia pontual"? Gabriela Barros é criticada e Sónia Tavares reage - Notícias ao Minuto](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnR1VkVQdnVRVnJUMGZjUEluWVBBbThQWEE5OGc1ZFBhdkl3dlR1dEZPeXVNV2lTdUlwVWtoSEt3d3FMU1FZTlF0cXI4dWJFdU1KdVQ5bkRvb0ZTSXY2Y0FwSTlCaEZxRTR6eklaTEJOdmJsZmtxUkdjTGRuX1ZodXU2cVkzakFhemdhcFllNTh5a2dSeEs0T05aY1dleU5sS3l1R1lWYVJuYVNIN2NLa1NfLVBFODA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Notícias ao Minuto](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnR1VkVQdnVRVnJUMGZjUEluWVBBbThQWEE5OGc1ZFBhdkl3dlR1dEZPeXVNV2lTdUlwVWtoSEt3d3FMU1FZTlF0cXI4dWJFdU1KdVQ5bkRvb0ZTSXY2Y0FwSTlCaEZxRTR6eklaTEJOdmJsZmtxUkdjTGRuX1ZodXU2cVkzakFhemdhcFllNTh5a2dSeEs0T05aY1dleU5sS3l1R1lWYVJuYVNIN2NLa1NfLVBFODA?oc=5)
+
+---
+
+### [Jóia passa a contar com carteira de identificação para pessoas com fibromialgia - Rádio Progresso](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDc4bF9TVkIxdkV4LVE4MlE2WmE5Mzg1NjAwSFB2VFBEZV9qMjVyVTQyWEFxUHJvUXZHZDhWQ3ZUSnZxekNhRGotbUtpNEhaQlRyNmdnM011X3dtWURpeDJqX0lDUEw1RHExMDR5M1QwTnVNQmFMUTlPTEFaYlVIVDJyZzE4YWlzRjJjZktKelhtR2Vob18xS1RvLXVMcEVVS1hfd1drNXh6b0J2TFBR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Rádio Progresso](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDc4bF9TVkIxdkV4LVE4MlE2WmE5Mzg1NjAwSFB2VFBEZV9qMjVyVTQyWEFxUHJvUXZHZDhWQ3ZUSnZxekNhRGotbUtpNEhaQlRyNmdnM011X3dtWURpeDJqX0lDUEw1RHExMDR5M1QwTnVNQmFMUTlPTEFaYlVIVDJyZzE4YWlzRjJjZktKelhtR2Vob18xS1RvLXVMcEVVS1hfd1drNXh6b0J2TFBR?oc=5)
+
+---
+
+### [Sónia Tavares reage às declarações de Gabriela Barros sobre fibromialgia: “Não devemos pôr em causa o sofrimento”](https://news.google.com/rss/articles/CBMiygFBVV95cUxONlhzQVhLTVFqZmxlRjVRaEl3eEUzNTgzYWt6OWN5ZGdjTjU4bndCYms1Y3JEZkJITEZXZXRCaTVtV1pJNERsN2F3UUp1M1dHczhtTmJlaTlKdXNoX1lWX1R1dVJaT1VyZ1p1RW9yMmgydjBqNnRBQVVGWGJaOV9KMDY0MkJ2NnM0Qlc0LUtibWpRdkFTTWNyOVJQZlk0bzZkeW1EenNyLTY1Nm5JUlhnWU5LTThWWVdCU2ZZdFM4M3E0cGpxSS10Q1R3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Infocul](https://news.google.com/rss/articles/CBMiygFBVV95cUxONlhzQVhLTVFqZmxlRjVRaEl3eEUzNTgzYWt6OWN5ZGdjTjU4bndCYms1Y3JEZkJITEZXZXRCaTVtV1pJNERsN2F3UUp1M1dHczhtTmJlaTlKdXNoX1lWX1R1dVJaT1VyZ1p1RW9yMmgydjBqNnRBQVVGWGJaOV9KMDY0MkJ2NnM0Qlc0LUtibWpRdkFTTWNyOVJQZlk0bzZkeW1EenNyLTY1Nm5JUlhnWU5LTThWWVdCU2ZZdFM4M3E0cGpxSS10Q1R3?oc=5)
+
+---
+
+### [Sónia Tavares alerta após declarações de Gabriela Barros sobre fibromialgia: “Não existe, clinicamente, o conceito de fibromialgia pontual”](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVUxvZEFtcUdaanhJMWU3blFZWURFOWZSWmFwdnVxYl9ob0VDZmFSN1g2dVFkbmJjMTV2U3BHQS1xRF9XZzhyVFRSNFNZNndCUW1rZmdFV19fSEdzcUFTVkxna1FkSS00Z0d3Q0RmdEd3M1oycnBmcXlpTkxTNTUxM3k2MlotVDNaZnEwRWpyTmsydlFoQzRMSXFTOHkwenNqTGRTS2RnSDJZZ1FwTTJndXM2aFM0XzRVWC16OG5zejB4SkFDcHlyRGIyQjlGbkxCVFcyWTZqUThhaU83MlUwXzRmMENUeE1lcnFib1h6WmVVYl9YNFUxN2RKempjOW91dXNNSl9nbGIyVG1LNHpSQ0pOcGZuQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [SIC](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVUxvZEFtcUdaanhJMWU3blFZWURFOWZSWmFwdnVxYl9ob0VDZmFSN1g2dVFkbmJjMTV2U3BHQS1xRF9XZzhyVFRSNFNZNndCUW1rZmdFV19fSEdzcUFTVkxna1FkSS00Z0d3Q0RmdEd3M1oycnBmcXlpTkxTNTUxM3k2MlotVDNaZnEwRWpyTmsydlFoQzRMSXFTOHkwenNqTGRTS2RnSDJZZ1FwTTJndXM2aFM0XzRVWC16OG5zejB4SkFDcHlyRGIyQjlGbkxCVFcyWTZqUThhaU83MlUwXzRmMENUeE1lcnFib1h6WmVVYl9YNFUxN2RKempjOW91dXNNSl9nbGIyVG1LNHpSQ0pOcGZuQQ?oc=5)
+
+---
 
 ### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
 
@@ -51,6 +101,26 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Carol Castro sente dores todos os dias após diagnóstico de fibromialgia; entenda a doença - Jornal Folha do Progresso](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSC1uTmJiNU5VSlJlT3VrSXZfc1F1cDBLSFlyUS0tN182WGV0VEhabUhNLTM2NThHeHJSWU4tSVlIaXNybnBxSG00QlRYLUtVTHZjcjF6dnlJb3g3dS1mSlJQRjJGMkhnTDQ4ZVd0SE9RbU5WQkotVnFWZ2dIUU9XbkV3bXQ2cDlvU2ZZak03YkJleklGQndkUHhNUHk1MVJ5Nzg5STlOaUF4NVRORmZ2MEdHdUNvbEo4NGpnWWdDQTI0Q29B?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Jornal Folha do Progresso](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSC1uTmJiNU5VSlJlT3VrSXZfc1F1cDBLSFlyUS0tN182WGV0VEhabUhNLTM2NThHeHJSWU4tSVlIaXNybnBxSG00QlRYLUtVTHZjcjF6dnlJb3g3dS1mSlJQRjJGMkhnTDQ4ZVd0SE9RbU5WQkotVnFWZ2dIUU9XbkV3bXQ2cDlvU2ZZak03YkJleklGQndkUHhNUHk1MVJ5Nzg5STlOaUF4NVRORmZ2MEdHdUNvbEo4NGpnWWdDQTI0Q29B?oc=5)
+
+---
+
+### [Justiça determina teletrabalho parcial a empregada da Caixa com fibromialgia - Sindicato dos Bancários de Cascavel](https://news.google.com/rss/articles/CBMirgFBVV95cUxORzJ2bFVtNzY3b0N1UWNtUjhRNjgzMGRRVWkwTEc4OVJhOVlvbGNsUE44MXc5VThWNF9peDRBaUpBc1I0NWt0MlZDalBBeTRTZnZIMVpReHRCZDhOc2pOOFNpallsb2RZOWNGWUlqdjRoMDVvd0VBMGFVYXM5NDJ2RXA3QnlsOVFlOHJydlFjSGNacjZ5SUFfcjVGcjIwNGR5UjRqeWtuSnZjTDNfREE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Sindicato dos Bancários de Cascavel](https://news.google.com/rss/articles/CBMirgFBVV95cUxORzJ2bFVtNzY3b0N1UWNtUjhRNjgzMGRRVWkwTEc4OVJhOVlvbGNsUE44MXc5VThWNF9peDRBaUpBc1I0NWt0MlZDalBBeTRTZnZIMVpReHRCZDhOc2pOOFNpallsb2RZOWNGWUlqdjRoMDVvd0VBMGFVYXM5NDJ2RXA3QnlsOVFlOHJydlFjSGNacjZ5SUFfcjVGcjIwNGR5UjRqeWtuSnZjTDNfREE?oc=5)
 
 ---
 

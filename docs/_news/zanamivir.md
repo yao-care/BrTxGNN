@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanamivir. 2 indicações previstas."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Zanamivir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanamivir?">
-<strong>Zanamivir</strong> tem atualmente <strong>20 notícias</strong> e 2 indicações previstas.
+<strong>Zanamivir</strong> tem atualmente <strong>22 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (22)
+
+### [Médico alerta para mudanças nos sintomas da Covid-19: “Parece uma gripe, mas é Covid” - O Bom da Notícia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFxYTNDSVF6OEc4OWVzbjdhNXctSVBaRXo2SU1McXNTUUQyU3gtZW9ZbzFneFVjN3R3SHgtWW9Fb0JVRzF4UUowRHZ3U2RiX1JqM2ZaeWJtanY3SWhZeThVOTFxLVRXUTkwOWtOZm9PUnN2MEFPU3Yya3JRZ1VIS2xGa3BEeGh2OXJFY0RPSDhSdWVKSXhzZmRKV0pEYWdNZGZ5M3BlaWZtOGYwa2ZNTEN2d3NfM0s0SjFiRVRoQlRCaXB3TGtqWktWWW8zekdlU2k4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [O Bom da Notícia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFxYTNDSVF6OEc4OWVzbjdhNXctSVBaRXo2SU1McXNTUUQyU3gtZW9ZbzFneFVjN3R3SHgtWW9Fb0JVRzF4UUowRHZ3U2RiX1JqM2ZaeWJtanY3SWhZeThVOTFxLVRXUTkwOWtOZm9PUnN2MEFPU3Yya3JRZ1VIS2xGa3BEeGh2OXJFY0RPSDhSdWVKSXhzZmRKV0pEYWdNZGZ5M3BlaWZtOGYwa2ZNTEN2d3NfM0s0SjFiRVRoQlRCaXB3TGtqWktWWW8zekdlU2k4?oc=5)
+
+---
+
+### [Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5)
+
+---
 
 ### [Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5)
 

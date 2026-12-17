@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Urofollitropin?">
-<strong>Urofollitropin</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Urofollitropin</strong> tem atualmente <strong>10 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Urofollitropin com as
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
 
 ### [9z Globant sweep LEONES to secure VCT Americas Kickoff spot - Sheep Esports](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDZIbmpURWpmZ3lrYVRjeGFVRjl4Mk0tNXJ6Y1JnclpOVTNsaTBnb1BxdEsycUdsTGI5RXNYdFNkNlZteElnM3NTV1Q0VjI2RERUZnFiSVpaWlM4V294bDFMUzFQVW1BWnRFRkNtM0R2Q1J6U3JWZ3B3VEtTZ1F5OFA2c3dNZnp2NlhaWEpTRWYzU0hqX2piN3FhYw?oc=5)
 
@@ -110,6 +110,16 @@ Fonte: [Phemex](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjA5TWxWVHh
 <span class="news-basis">Relação: “SPOT” → indicação prevista «Síndrome da Taquicardia Postural Ortostática (postural orthostatic tachycardia syndrome)» (L5)</span>
 
 Fonte: [Phemex](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWR2dVlIX0FFdl9pUTVMaWNUeXZxTXBPNU1NZk1Md0M3bnJfeUcxM0gwenhMRjlKNWFEek9ySldnU2R6a2hsajZZREJVc296bFM4UUxBbV90VmlRdzJjUGdRYnBibXpaQW1IMjJVUUU3SmF4aXNDWkJmd1Z5ZGd3WmtJVDhuanVWazNrOVJvWUw?oc=5)
+
+---
+
+### [Dedos que ficam brancos e depois roxos no frio ou no ar-condicionado: o que é o fenômeno de Raynaud - Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fenômeno de Raynaud</span>
+
+<span class="news-basis">Relação: “fenômeno de Raynaud” → indicação prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
 
 ---
 

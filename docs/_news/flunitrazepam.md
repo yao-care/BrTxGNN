@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>30 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>29 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (30)
+## Notícias relacionadas (29)
 
 ### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
 
@@ -59,16 +59,6 @@ Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdG
 <span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
 
 Fonte: [Money Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVzazg5MWlBd0trNFZwSEw5RDJ1azdsemU3QjN1MXU1dE9id2hHeTR3OHV6T3BnNzZuc2c2eDhaLTVIcm1SNjFJYUU4NGJoeFdGQ3FCdlA0cDZWUDhSMUZ0MkM2TXBlYWpWVWVMb1hMNVVyVER0cmpiQVh3cDJocjFsMVVQdmRaQW5JcmIySzJncUhuU0FSclkyc2t5d2hNR3NlZ0RrYm15cjRDWmxtbkZvQUthb28?oc=5)
-
----
-
-### [O que a ciência já descobriu sobre ficar muito tempo em jejum](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWNidEg5Tm5zVFFfSkVYMlJjZjNlTnVwYi1RcEJiSjVGdk5HcnpwUThKWjhXTF9sS01leHdVWE0xVUhERm9QR3cxZFJvRklQNkFXMmduZXFqYXdwd2Nia1lXamlKZm03X0VmQUcxWWdyd1k5UWJZSDNVOWRURVh2M0YxM2xBUTVZSWE5Sm5hNFlTdkhsZkJEbnl3WXAyY2NxcnFnN21KVU5JcHIwRmE0STdvRVBXVUtTa3R1Tnduc3V5cm8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWNidEg5Tm5zVFFfSkVYMlJjZjNlTnVwYi1RcEJiSjVGdk5HcnpwUThKWjhXTF9sS01leHdVWE0xVUhERm9QR3cxZFJvRklQNkFXMmduZXFqYXdwd2Nia1lXamlKZm03X0VmQUcxWWdyd1k5UWJZSDNVOWRURVh2M0YxM2xBUTVZSWE5Sm5hNFlTdkhsZkJEbnl3WXAyY2NxcnFnN21KVU5JcHIwRmE0STdvRVBXVUtTa3R1Tnduc3V5cm8?oc=5)
 
 ---
 

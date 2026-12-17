@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CABERGOLINA. 4 indicações previstas."
 permalink: /news/cabergolina/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre CABERGOLINA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CABERGOLINA?">
-<strong>CABERGOLINA</strong> tem atualmente <strong>18 notícias</strong> e 4 indicações previstas.
+<strong>CABERGOLINA</strong> tem atualmente <strong>19 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para CABERGOLINA com as no
 <p><a href="{{ '/drugs/cabergolina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
 
 ### [Estudo identifica fatores prognósticos no glaucoma infantil - Afya | Home](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVh4Qm5uZE1MWjRyV3dOeVBFcE1FNTNyODludTF4VW1BQy1kMzVLcktrU0VNMTlyb0pMNWx1YXduZ2ZIS3VSXzU3QkNXVy0wMUlYNVVtYUpINW5RZHh0WXo5YTZDVU0yaWVwNEFTRFR1ckR1Ty1fVDVxdU0taWlrdk9SNF80cDRQYVYwcmhPelpkOFF6anNNZ2NDWlVXSDJ5?oc=5)
 
@@ -75,6 +75,16 @@ Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObS16Vm
 <span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
 
 Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGU4TWpCU3l1Nk00OTI5eFg0VndGWDJGNVpKSmtlbE5KOUdRM293NW9RN3JOR1E0MTB4SVA3TkV0VkNManJRVjExVFltcUdUS3hIcnVwSWd4cWhzeDYwX0poNDJxMHM0VjFERlVJSHlQMUtmNGtoU3UyblBKX19lNVdkbWdsZGJRbFZEU2h5XzFXcGZrVEF1eW14dVBKV3dyREhPWA?oc=5)
+
+---
+
+### [Alerta em Sergipe: Uso Indiscriminado de Corticoides Aumenta Risco de Glaucoma e Pressiona Saúde Pública - Imprensa 24h](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT2pKa1BPT0lZLVZmU2JqY2NHT0R3YTFBZlJRMGhBNFZzNjdmRDQtdG10YUg5am9SYXBiY3BQNWRVMngtY0xlbFpkVy1MbTFmb0tLUHRHYXlidXowaTFyaFlNam9pczlPRVJ1ZGtVdkhHMVFkRE5yZ1dEMHdieHR6VVp0ck5ZRWxJZ25FM2swR2JYRnZqNzFITzM0SDJLU3hOZ2cyX0tyN3JXbVdzZDV0WVVFdVRuSXJKOThEMmhrVWJUN0drQWxGbWtZOA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Imprensa 24h](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT2pKa1BPT0lZLVZmU2JqY2NHT0R3YTFBZlJRMGhBNFZzNjdmRDQtdG10YUg5am9SYXBiY3BQNWRVMngtY0xlbFpkVy1MbTFmb0tLUHRHYXlidXowaTFyaFlNam9pczlPRVJ1ZGtVdkhHMVFkRE5yZ1dEMHdieHR6VVp0ck5ZRWxJZ25FM2swR2JYRnZqNzFITzM0SDJLU3hOZ2cyX0tyN3JXbVdzZDV0WVVFdVRuSXJKOThEMmhrVWJUN0drQWxGbWtZOA?oc=5)
 
 ---
 

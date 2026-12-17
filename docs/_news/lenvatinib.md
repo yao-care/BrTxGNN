@@ -39,6 +39,16 @@ Esta página combina as indicações previstas por IA para Lenvatinib com as not
 
 ## Notícias relacionadas (50)
 
+### [FDA aprova exame de sangue que detecta sinais de câncer; teste já é oferecido no Brasil - ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFWTi1xWnktakhaQzZ5R1E5c05xN1dzTDd2S3BtdXBYbnV1Z3FWdTdGenNVZWZQME5WaXlrS2dLbVlwOFNsX2t4VWx5eXFKSGgxcDZMY0d3Um9CTTNDVXhTYmFXSGhGWEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFWTi1xWnktakhaQzZ5R1E5c05xN1dzTDd2S3BtdXBYbnV1Z3FWdTdGenNVZWZQME5WaXlrS2dLbVlwOFNsX2t4VWx5eXFKSGgxcDZMY0d3Um9CTTNDVXhTYmFXSGhGWEE?oc=5)
+
+---
+
 ### [FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUhsOHdBaU5KNGc2TVNjR0tKekdheFFjUmJSbHp1RUtES0hteWZ4TWQwc203VHhDbk5YUl9ycW1qMlU1OUNoallwX1o3OEtJUGMyTExDZTE4dGtSbjVvTjBSNkxPS0hPUDZqVXkwY2dnQWZzcHNURXJuQi1Yc1JueEt6Qm1zWVZYd2ZRejdjUjZqYzIyOGRFR25hY0R0VFp3TW10RmlvSC1CdVE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">câncer</span>
@@ -526,16 +536,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGZGRDFaQW
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
 
 Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeFJUbk5OSEc1V3hLbXlhU0JSVXRXbVQ2V0FVMVJnNndEZENxdFY3SUZLbnBDTDNYSFUxR21QT0hWR1c1T3czNlRQWXJMdk01MTdPMks1N0Qyc2tVRWRWdlRyQkZCMEdxV3d0UHJRRlhUVzNGbVRLQ2s4Y0J0bnBhV3NVWG56eXc5dzNKY3A0OXM0UzlYaUU1dklhajdWWWt3VEk1VFprbks0UDVrRWQ1a05MUzFRM3E5UGlIY0JhWnd2OTBzQTRsVnlUTE1Uei1CLWllSUdLd1JuYlNUazAw?oc=5)
-
----
-
-### [Capeba: a folha usada contra o fígado na Amazônia que a ciência testa contra o câncer de pele - Portal do Holanda](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMENFelhfTExpYVdLQjU1ZmwxdDZjdVhxTE9FR09YZ1NudHV6SFpXUkRsQVlYYmJSdXBfbTFUbTZMVGZuVzMxLVZhREl3ZU8xRFVjN2RUeWlfNXJvMnRuUTdkT0c5d1gwaE5ySjdxTlZjMlNsOHRQZ0xyaFVUSW9hVVBCaTBnM2VzMmhScmJKUHBOYjBKMzdVOUF3QXBEaHlNRDV3ZWwzSzNLd3FreFdneUJlaWN0TTlKZmNCMVVQem1aNDJIT1ltOXBJYmJnakFERVdaUkdUMzlGVXdONkFmbWJSVjhrQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
-
-Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMENFelhfTExpYVdLQjU1ZmwxdDZjdVhxTE9FR09YZ1NudHV6SFpXUkRsQVlYYmJSdXBfbTFUbTZMVGZuVzMxLVZhREl3ZU8xRFVjN2RUeWlfNXJvMnRuUTdkT0c5d1gwaE5ySjdxTlZjMlNsOHRQZ0xyaFVUSW9hVVBCaTBnM2VzMmhScmJKUHBOYjBKMzdVOUF3QXBEaHlNRDV3ZWwzSzNLd3FreFdneUJlaWN0TTlKZmNCMVVQem1aNDJIT1ltOXBJYmJnakFERVdaUkdUMzlGVXdONkFmbWJSVjhrQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Hemin. 10 indicações previstas."
 permalink: /news/hemin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Hemin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hemin?">
-<strong>Hemin</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Hemin</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Hemin com as notícia
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
 
 ### [Anvisa aprova novos medicamentos para hemofilia A, esclerose múltipla e pacientes com câncer - Âncora 1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWpoZmh3SV9fU2NtQi04UEtLVDFpb2RSd1FoaUFJZDlYaC0yMXkxWmVpRGFiUmZLQXNHQzRaaVh0dE1fZWdOOG5YYkxYdUxBNnpDOGdLdTJWVHJqVHZtdW5lc1pqaGJmQlVVamtkdXExQzhZOGJoLWkyMF92aDUzcW1JOU9weHE2cmM5T3BHLWR1UlprdGlmV3JFbjBiMjN5SDBHNmRSRmJLX1B1VGJ0VnJfNjI2TlJkX1E?oc=5)
 
@@ -124,13 +124,23 @@ Fonte: [Brasil Fora da Caverna](https://news.google.com/rss/articles/CBMiqwFBVV9
 
 ---
 
+### [Anvisa aprova registro de medicamento da Novo Nordisk para hemofilia A - Times Brasil | CNBC](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0wyYmp1MWw5b0JsalZVTmJZeDVnUVhPRERvbzR1bW9ad1dmRHdhRWNQemZhSkotVkZMcjIxWTNqc21XbHQtYlc4YjQ0MUt6MjI0VDhCV2lGOUJETGhDTjIwS3lkZ0tSaWJVRFh3ZVVuNUVlbFJmTy0xdkhMdF92eUhRQlZUQjZkdW5fbnNHbHF6dGJ4UmN3eW40QkVWbFYzcGxGUkJtVm9FampIaFZUTy1vbUVpQ29vMXVVc184OXJQRXZtb0ZHY3dZeVp5R21E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [Times Brasil | CNBC](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0wyYmp1MWw5b0JsalZVTmJZeDVnUVhPRERvbzR1bW9ad1dmRHdhRWNQemZhSkotVkZMcjIxWTNqc21XbHQtYlc4YjQ0MUt6MjI0VDhCV2lGOUJETGhDTjIwS3lkZ0tSaWJVRFh3ZVVuNUVlbFJmTy0xdkhMdF92eUhRQlZUQjZkdW5fbnNHbHF6dGJ4UmN3eW40QkVWbFYzcGxGUkJtVm9FampIaFZUTy1vbUVpQ29vMXVVc184OXJQRXZtb0ZHY3dZeVp5R21E?oc=5)
+
+---
+
 ### [Anvisa aprova novo medicamento para tratamento preventivo da hemofilia A](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUZvbjRULTB6M2NDRC1BRjBKZndJU0p5YWVSYzdTMDZIUTRFWU1NbDZ2X0pZYl9YbkNRakhWV0c1blVyNl92ZTNTeTBqV0o4TF9vZXMwZXJpckRVMmYzN2RybWtvd2JOOFhxR21VRHhWcGVTZE1FTmtIQzNZRHRGb0YxQS02UTlQZW9ieGNGODJSVlZsLVBTbERjS09VTjFJODVINA?oc=5)
 
 2026-12-14 <span class="news-indication-tag">hemofilia</span>
 
 <span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
 
-Fonte: [Midiamax](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUZvbjRULTB6M2NDRC1BRjBKZndJU0p5YWVSYzdTMDZIUTRFWU1NbDZ2X0pZYl9YbkNRakhWV0c1blVyNl92ZTNTeTBqV0o4TF9vZXMwZXJpckRVMmYzN2RybWtvd2JOOFhxR21VRHhWcGVTZE1FTmtIQzNZRHRGb0YxQS02UTlQZW9ieGNGODJSVlZsLVBTbERjS09VTjFJODVINA?oc=5)
+Fonte: [Midiamax](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUZvbjRULTB6M2NDRC1BRjBKZndJU0p5YWVSYzdTMDZIUTRFWU1NbDZ2X0pZYl9YbkNRakhWV0c1blVyNl92ZTNTeTBqV0o4TF9vZXMwZXJpckRVMmYzN2RybWtvd2JOOFhxR21VRHhWcGVTZE1FTmtIQzNZRHRGb0YxQS02UTlQZW9ieGNGODJSVlZsLVBTbERjS09VTjFJODVINA?oc=5) · [bra1.com.br](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHNoOGNMQ0tsTXBIUTZPQXM0RnVTbE0zU0NjNjdxX3ZjVkM4eHZsa2pBdmZ5VUFwc0VsMURWdzRwOC1tZWNONUMxSzB1aHZmT1dkWUQ4ZFBYNGJUb2FMN1ZrSzZaZHBmdUczX0VLMXBEdTNqcFZtWEgweXQ5SkFra002ZWlLUWQxTUdGa1ZuSFlLd3RsV2xpX1FYRXJlNjNFYkY0?oc=5)
 
 ---
 
