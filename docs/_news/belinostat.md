@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 
 ## Notícias relacionadas (50)
 
+### [Obesidade é ligada pela 1ª vez à forma mais comum de câncer de estômago - O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
+
+---
+
 ### [FDA aprova exame de sangue que detecta sinais de câncer; teste já é oferecido no Brasil - ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFWTi1xWnktakhaQzZ5R1E5c05xN1dzTDd2S3BtdXBYbnV1Z3FWdTdGenNVZWZQME5WaXlrS2dLbVlwOFNsX2t4VWx5eXFKSGgxcDZMY0d3Um9CTTNDVXhTYmFXSGhGWEE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">câncer</span>
@@ -64,6 +74,16 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUh
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [ND Mais](https://news.google.com/rss/articles/CBMie0FVX3lxTE5hd0phRWFXTjExanFfWWVVQzBkS0dGdndSM2pVUUItWHhQX2JNS1V5S043SzVYd1gzWlZObXZ2di0yeUdGWlBLV2JZbFZrX1lNXzdCeDZ5elFZNlBvYWZ2dXpxdlhYQ1RBZTdoQjdWN0NId0lpZzEzT0hiRQ?oc=5)
+
+---
+
+### [Câncer medular da tireoide: Se uma pessoa for diagnosticada, é necessário avaliar o risco de toda a família.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY21maDVkdE5vQndIUEtfLTBuQllVaEN2eDdpcHVXYTZTOFFKSG1Wek54QW5IanVzTXc5a245ZDA1X0I3aUdRbHFEZlhlX3A4NE0zN3F4Z0lhcHVkcnJETTVoOWtJTmF6VzdIa2hzdkc2bF9iNEc5RVN6Q3JfT0EzVllXdk5IZE0xT1dkS1R1UGR2a3hiX2tUVTN2ZjY2eEdoeFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY21maDVkdE5vQndIUEtfLTBuQllVaEN2eDdpcHVXYTZTOFFKSG1Wek54QW5IanVzTXc5a245ZDA1X0I3aUdRbHFEZlhlX3A4NE0zN3F4Z0lhcHVkcnJETTVoOWtJTmF6VzdIa2hzdkc2bF9iNEc5RVN6Q3JfT0EzVllXdk5IZE0xT1dkS1R1UGR2a3hiX2tUVTN2ZjY2eEdoeFE?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fonte: [CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5ne
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Bnews](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
-
----
-
-### [Pesquisa sobre exercício e câncer é apresentada em congresso](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFg1Y2ViSFRmVjVQaVhqSEJiVjl1SHlPN0MtV1ViUzZBaW5fSTBEOWxFN0NnWDk3SmlTUF9LeE5Ld1RDUkZCS3ZmLWN6RXJCdXpYeUdLbUliZWlBYnlMRVhzbVo1X2hEekFNT09PQktJVTN5cVV5ZWlzWElyLWEwMkNaUEYzZWJfQlJVdjdFMXVhbzdQWnc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Unoeste](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFg1Y2ViSFRmVjVQaVhqSEJiVjl1SHlPN0MtV1ViUzZBaW5fSTBEOWxFN0NnWDk3SmlTUF9LeE5Ld1RDUkZCS3ZmLWN6RXJCdXpYeUdLbUliZWlBYnlMRVhzbVo1X2hEekFNT09PQktJVTN5cVV5ZWlzWElyLWEwMkNaUEYzZWJfQlJVdjdFMXVhbzdQWnc?oc=5)
-
----
-
-### [Influenciadora vietnamita Dan Thy morre aos 23 anos após luta contra leucemia, chocando milhões de seguidores nas redes sociais. - Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
 
 ---
 
