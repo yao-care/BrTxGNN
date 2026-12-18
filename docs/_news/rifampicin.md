@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (21)
+
+### [Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
+
+---
+
+### [Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Imparcial](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [O Imparcial](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5) · [O Norte de Goiás](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5) · [redeutv.com.br](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5) · [Notícias ao Minuto Brasil](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5)
+
+---
+
+### [Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - Jornal O Sul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5)
+
+---
 
 ### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
 
@@ -221,16 +251,6 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW4
 <span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
 
 Fonte: [rastro101](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
-
----
-
-### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
-2026-11-18 <span class="news-indication-tag">artrite</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
 
 ---
 

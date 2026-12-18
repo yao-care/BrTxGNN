@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>38 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>39 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (38)
+## Notícias relacionadas (39)
 
 ### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
 
@@ -111,6 +111,16 @@ Fonte: [VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV
 <span class="news-basis">Relação: “gripe comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [ES1](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
 
 ---
 

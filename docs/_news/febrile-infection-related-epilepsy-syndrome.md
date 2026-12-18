@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre FIRES (febrile infection-related epilepsy syndrome). 7 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre FIRES (febrile infection-related epilepsy syndrome). 11 notícias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne as notícias de saúde mais recentes sobre «FIRES» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (11)
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5)
+
+2026-12-18
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5)
+
+---
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUUZ2VmtpME9yWVNmTnMyLWNoTlBidGNLTTUxeVNKY3RzMzRiWXduTVhjQmY4NmJxNkwzcmRacE1KOG1Id3RwRTAzbGRLZ2wzRlJVRXlOTHVCcDIwekdZeS1HQmhiXzRDZlE?oc=5)
+
+2026-12-16
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUUZ2VmtpME9yWVNmTnMyLWNoTlBidGNLTTUxeVNKY3RzMzRiWXduTVhjQmY4NmJxNkwzcmRacE1KOG1Id3RwRTAzbGRLZ2wzRlJVRXlOTHVCcDIwekdZeS1HQmhiXzRDZlE?oc=5)
+
+---
+
+### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjY5NGZ4a3lSSFJJMF85enh3Mk90VTZTSkRrbl9ac2pxamNkclExWnRQdEpHUmFOdTMxbkF3LW9Gd2M5OXhwZ0R5VzFLRzY3WVA4LUhBeE5fZ0VqWjdWVXlza2VHNzh6VHhnWVR1UUR4RzRGM0ZWV1FPcmoySGYzZ2k1UTI5RmUydHJBX3F0WlhMa3puSDlZcWNn?oc=5)
+
+2026-12-14
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjY5NGZ4a3lSSFJJMF85enh3Mk90VTZTSkRrbl9ac2pxamNkclExWnRQdEpHUmFOdTMxbkF3LW9Gd2M5OXhwZ0R5VzFLRzY3WVA4LUhBeE5fZ0VqWjdWVXlza2VHNzh6VHhnWVR1UUR4RzRGM0ZWV1FPcmoySGYzZ2k1UTI5RmUydHJBX3F0WlhMa3puSDlZcWNn?oc=5)
+
+---
+
+### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkF6TmRoM0FDTXlwMmpseHRaQTN1MUtVZXhjRnc0cjhkUm9OTnIzQVhtSDFHdms4OWVuRXV5OENXV3M1UTcwQWdDdHJSc1Q1WFV6YVcxR3o4OVl2TG01d0Y1cG13bnp1MTZpSUdDWXRud2xoalRvMG1RZXBMSGxxbGt5V3dGZDF1MTBCU0M4aFg4eHlTVDNjMkNR?oc=5)
+
+2026-12-14
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkF6TmRoM0FDTXlwMmpseHRaQTN1MUtVZXhjRnc0cjhkUm9OTnIzQVhtSDFHdms4OWVuRXV5OENXV3M1UTcwQWdDdHJSc1Q1WFV6YVcxR3o4OVl2TG01d0Y1cG13bnp1MTZpSUdDWXRud2xoalRvMG1RZXBMSGxxbGt5V3dGZDF1MTBCU0M4aFg4eHlTVDNjMkNR?oc=5)
+
+---
 
 ### [NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026](https://news.google.com/rss/articles/CBMirgFBVV95cUxORXJWSGJxdFoxQWtqUWw1TmdlTmplNkg5bGZqdTVPck9GQ3l5aUtxTG9sbmVEZWtwUlh5MUpuTVFBNGN0R1V5OE5qRVhzWkcxTUJiUHFpN3JkV0tSMGM3NlU0WHFXSHhUOWF4aFJuX2JrOE02UFhWLTlHUmJYMmxUTWp6eHhxZGgzSTE3NTQwYTFwZjFhMHhyY01RNVpVZUZZdTdhLTlZeUQzUUpPcFE?oc=5)
 

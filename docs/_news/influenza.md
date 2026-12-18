@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 24 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 25 notícias, 2 medicamentos relacionados."
 permalink: /news/influenza/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>24 notícias</strong> e 2 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>25 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (25)
 
 ### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
 
@@ -70,6 +70,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1
 2026-12-16
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
 
 ---
 

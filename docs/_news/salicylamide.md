@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>27 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>28 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
 
 ### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
 
@@ -90,6 +90,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1
 <span class="news-basis">Relação: “gripe” → indicação original</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanubrutinib. 6 indicações previstas."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanubrutinib?">
-<strong>Zanubrutinib</strong> tem atualmente <strong>26 notícias</strong> e 6 indicações previstas.
+<strong>Zanubrutinib</strong> tem atualmente <strong>27 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para Zanubrutinib com as n
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (27)
+
+### [Ajude o meu pai a retomar o tratamento de leucemia](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vakinha](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5)
+
+---
 
 ### [Com leucemia aos 17 anos, Duda precisa de ajuda para chegar à quimioterapia todos os dias - A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTNoM1dIOHp0YW1mTlgxbThCZ2FqMWw0ZkVSSm9GdmhVM2lnVG5LQU5qeUp5QW90LV9iSFdxZEZESDRsR0d1ZWJ6U1F0ZHRabGpDREF4M2JRZ1ZCSnAxSU1WT0NMemdKMk9ScGdHSlMtTFJsZ3JNYUxIaUUzbGNQRFR5OE1OZkRzemVsa29fVVRCdkVjWnZXMGt5bG1fcXROc0UtWFJFUjhybWNrSGs2NzRNVHE?oc=5)
 

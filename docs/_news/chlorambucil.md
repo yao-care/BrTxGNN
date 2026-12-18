@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Chlorambucil. 5 indicações previstas."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Chlorambucil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Chlorambucil?">
-<strong>Chlorambucil</strong> tem atualmente <strong>14 notícias</strong> e 5 indicações previstas.
+<strong>Chlorambucil</strong> tem atualmente <strong>15 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina as indicações previstas por IA para Chlorambucil com as n
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [5 grupos de pessoas que devem fazer exames de rastreio de câncer de pulmão.](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
+
+<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5)
+
+---
 
 ### [Câncer de pulmão: exame de sangue pode ajudar no diagnóstico precoce?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tenoxicam. 8 indicações previstas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>23 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>24 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
 
 ### [Queda de cabelo masculina: três tratamentos sem cirurgia, segundo médica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
 
@@ -109,6 +109,16 @@ Fonte: [Valor Econômico](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc
 <span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEs2QllHSHpfWkV2aTJLT0h3YVppWm9HZHFTOUdlMVNBQW9uTzAwSy1sYzhKUXJfLWsyb1RWTk5vamJlZ0NKZUtENDBFTUh0endXUjdBWjc4ZC1KSzlDWVB3dVQ0bGZwVTB4c01faTYteFNNNHpfMXJSOVNwVGEydmlQVFpWSmVXOFVjZHVTSW0tSWt6eW05LVVTR0k5VjN2QlR5VGlfdEZON3U2aWZOTHZpTGZqaDQ4cERKMXhiX1A5d1FnU1JUY2M2V3lKT2dfUWR3SkFTU2UwVGs?oc=5)
+
+---
+
+### [ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [ES1](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Conjuntivite (conjunctivitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 3 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 6 notícias, 5 medicamentos relacionados."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Conjuntivite (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Conjuntivite (conjunctivitis)?">
-<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>3 notícias</strong> e 5 medicamentos relacionados.
+<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>6 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «Conjuntivite» 
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (6)
+
+### [Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
+
+2026-12-17
+
+Fonte: [Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
+
+---
+
+### [Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Imparcial](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5)
+
+2026-12-17
+
+Fonte: [O Imparcial](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5) · [O Norte de Goiás](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5) · [redeutv.com.br](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5) · [Notícias ao Minuto Brasil](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5)
+
+---
+
+### [Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - Jornal O Sul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5)
+
+2026-12-16
+
+Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5)
+
+---
 
 ### [Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5)
 

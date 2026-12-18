@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Methadone. 7 indicações previstas."
 permalink: /news/methadone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Methadone?">
-<strong>Methadone</strong> tem atualmente <strong>23 notícias</strong> e 7 indicações previstas.
+<strong>Methadone</strong> tem atualmente <strong>24 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para Methadone com as not�
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
 
 ### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
 
@@ -58,6 +58,16 @@ Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMH
 <span class="news-basis">Relação: “gripe comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefaleia</span>
+
+<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
+
+Fonte: [ES1](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fludrocortisone. 8 indicações previstas."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Fludrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fludrocortisone?">
-<strong>Fludrocortisone</strong> tem atualmente <strong>10 notícias</strong> e 8 indicações previstas.
+<strong>Fludrocortisone</strong> tem atualmente <strong>11 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Fludrocortisone com a
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
 
 ### [jovem de 19 anos lutava contra linfoma de hodgkin - AM POST](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWM5LXZHSEJNWVpnbkNKTWlJdldZU1JaV2hEcWNJOE5rX1g0N2JQX0VEcG9CUW1wZVdiZjZKT1ZzSm1vNlNqd09pRWhLZG1zUjJMTlU1WExMbW13clExOWNDZXg0akZpZlo0aGFCcTF0cHZBZVdMekV6eVI5TF94U19YeGIzVTg?oc=5)
 
@@ -59,6 +59,16 @@ Fonte: [AM POST](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWM5LXZHSE
 <span class="news-basis">Relação: “linfoma” → indicação prevista «linfoma cutâneo primário de células T (primary cutaneous T-cell lymphoma)» (L5)</span>
 
 Fonte: [PR Newswire](https://news.google.com/rss/articles/CBMirgNBVV95cUxOSG9lVnN1X1VNZFdFVEpFYVJMNk5hYi1sUzVmMmRQTW5HeTYtQnhzZnFBaGphUUlncTg3elY1dGtydkdNellrNTZWS3BoQTYwczRud21OUWdrTW9kNWo0aF9xMm0ycjJNNGFWYjBULTlnbFNkNWZ5NFRGVmxUb01xaG1ZRG1ERHBDU1MyOWZCSGllZEVDRUVCQ3dXRTIxWENTZENKT2ZUYmNCMmJ5VldhSXVMTU56UnUybDVGbldEU0FhVU84QkRiUDZycnBZSU1STFVfLWc1RmFtOTJUUy13b2llSTc3UFd6RXpmYl96c084WTBUaHNzSTZncmRlZ1ZJS3BSYXViZDJCSDFLY29NMmhLNVgyb0o4SEVLMzZCajZNeVFEMW4wdmVVRkE3ZEJ5bEkxWnJveFZ1cXg5T19VTWxLYTM2bEdvZ3g1Q2w3cTRoMDlkZHk1Z2Rlc1VDNkFpM1k3dFh3WXFVUTI3czB6OVBoQkxmS0hJMmtkSzhPZUZ2TU1kdU5zb2c5WkhMcFZ3Q3I2Wk0xMk9zT1gzRWhnUnNJZFBqMWk2dmJCbkF3?oc=5)
+
+---
+
+### [Editores genéticos compactos bloqueiam doença ocular sem cortar DNA - Tribuna do Paraná](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Doença ocular</span>
+
+<span class="news-basis">Relação: “Doença ocular” → indicação prevista «Doença ocular (eye disease)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5)
 
 ---
 
