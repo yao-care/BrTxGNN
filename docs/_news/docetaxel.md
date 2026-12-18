@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Docetaxel. 7 indicações previstas."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Docetaxel
@@ -41,6 +41,16 @@ Esta página combina as indicações previstas por IA para Docetaxel com as not�
 
 ## Notícias relacionadas (50)
 
+### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+---
+
 ### [Obesidade é ligada pela 1ª vez à forma mais comum de câncer de estômago - O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">câncer</span>
@@ -48,6 +58,16 @@ Esta página combina as indicações previstas por IA para Docetaxel com as not�
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
+
+---
+
+### [Rouquidão persistente: um sinal de alerta para câncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Fonte: [Tribuna do Sertão](https://news.google.com/rss/articles/CBMi7wFBVV95cUx
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQVRFQ3RmWVdpazZaVGluc1l0S3NCbVZWTzF4VWhHQkVrQWQ0RUk4U0hiRFluN0wyOVZ4VHh2clNWWEJYa3NhcFVKaTNlWTlCSGVqd3VRSFV2ZktmOWhKLVNpcUNaeHE5OF9MUlBZY2RpUHk5OTg3SEduN1lTYlFKYjdrRGd1X2REcW9VTndLZ3d3blYxdEtjSFlGUWdHVGNQRFcxRkVaVDF4NmdfQ2k5YUM0OUtHWHRfRUVXdTBpZzhYdDUzZGhEV3BTY0o?oc=5)
-
----
-
-### [Cientistas criam chip multi-órgãos que revela como o câncer se espalha pelo corpo humano](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDhtSWdiczNSQ1dIdDJlRlV5ZFo1TUR1SUtJaEp3SmpHdHlyQ016clAtcmNkUmUwX1IzLU5hMUlDN200S0k2WW9tSHRYMERfYlowWUl1QkFBS0stektOX0FKU1hkRlk5cE1yYVR2NUpvb1dVMzh2bXZwYldBUDBQaUhJM0cxd05GdHdSNGhQZV9CYWNMd3hHZndUMkNnUjJzWFZiZ2lUUUJsbkVaTVRsOUNudnFuQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Exame](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDhtSWdiczNSQ1dIdDJlRlV5ZFo1TUR1SUtJaEp3SmpHdHlyQ016clAtcmNkUmUwX1IzLU5hMUlDN200S0k2WW9tSHRYMERfYlowWUl1QkFBS0stektOX0FKU1hkRlk5cE1yYVR2NUpvb1dVMzh2bXZwYldBUDBQaUhJM0cxd05GdHdSNGhQZV9CYWNMd3hHZndUMkNnUjJzWFZiZ2lUUUJsbkVaTVRsOUNudnFuQQ?oc=5)
-
----
-
-### [Agência da OMS classifica fumar maconha como 'provavelmente cancerígeno'; entenda - O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMizwFBVV95cUxObU5RLTRIdXZycTk3TXJyb1FjOTBMVnFVaGt2c0hURWNlTF9oc3cyNG9mRksyc1BDMnpobklvT2wtZ2tfbEhub3hoaWtjTl93MWtFZDVPdy1mNnNvZUhPOXpoVW1sWkM4UTM0endCTWt2dXltZHMwQTN5QWc2WG1USnJTc1R2X1lPamlMdUZ3RFZmS2YzME9POHJNMDIwdHZid0VpX0F0VXpXVThreWxYdlNuMno0anB5TGJVcDJWVkdqQVVzYXNZM1BHZ216bUnSAd4BQVVfeXFMTVU5cUNEaXNNS2t2Uld0dERmQ09ES2p5U3RPbHRlYTFZcnhBRTgyS0ZOUG83TWxrQ3ZBaFEyaUpueFRfMy1sOGFnWFFuY0hBTWJOeDdNeUdpR1BsSHFrSlNzRVhZRTZfSUZQUEpKMmdfclhWeE9VQlU1VF9hcGV0NXhxMjNWR0dZWW41dkptMDJQcnpjeVVpWVIzc09lQmx6LTZ5NGxKSVdkeTlqeWRXUktMeE5ZOE43MVMtcS04U0x1Qi01OWZPeEcybl9GSkpONGU5RnpQaFdPNTJfZUJ3?oc=5)
 
 ---
 

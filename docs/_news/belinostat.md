@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Belinostat. 3 indicações previstas."
 permalink: /news/belinostat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Belinostat
@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 
 ## Notícias relacionadas (50)
 
+### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+---
+
 ### [Obesidade é ligada pela 1ª vez à forma mais comum de câncer de estômago - O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">câncer</span>
@@ -44,6 +54,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
+
+---
+
+### [Rouquidão persistente: um sinal de alerta para câncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fonte: [Farol da Bahia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblI
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZW9pWWluMEJSdWpWcUhqYVVzSG91Q01nS3FTWVl6ekVPSHc3YUdFSWdtUEVFME5PNGRMT0J6NGVMZTNBUGpzNFVkbmQwNnlrQkMwbl9mQ0VEa0pYWk1jX3Y1cjhMVTgtRjdvdzJIRVNPb0JCUkJtdEtYTjZQNjhmV0hRV1JfRGZEdEhDZkVvRTA0emdQLV8yU3JycV81cExWQkxMSHl5eGN6aTQzdmt1N2NWLXNpeU5jWXcteFRqdVl0YjJaT3hZaUx6RWpHdw?oc=5)
-
----
-
-### [Policlínica da Terceira Idade promove mutirão de prevenção ao câncer de pele nesta terça - CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5neUxVS1poMVN3TEJWenpjRHR6VnNWWjJFekwteW5fY3FmQkFjU1ByTzdXcVpPdkJobmNPLWlFdDd6VWZCZWxDTEpMR0RydFZjQktuQ2pHaVN2cVpzUGhST2FNcTR0eDBhd0plTUZtYXpERGRycWNXUXNEZEtYX3llOTd0VmJOZkQ5Z2JlRmNGNFNLSHRoa1NYYzEyQ3VmdjhVYzRzWm96bnhydVloWHlTUGx4WWZlU2VTSEpKY0JoQ2MzTVg4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5neUxVS1poMVN3TEJWenpjRHR6VnNWWjJFekwteW5fY3FmQkFjU1ByTzdXcVpPdkJobmNPLWlFdDd6VWZCZWxDTEpMR0RydFZjQktuQ2pHaVN2cVpzUGhST2FNcTR0eDBhd0plTUZtYXpERGRycWNXUXNEZEtYX3llOTd0VmJOZkQ5Z2JlRmNGNFNLSHRoa1NYYzEyQ3VmdjhVYzRzWm96bnhydVloWHlTUGx4WWZlU2VTSEpKY0JoQ2MzTVg4?oc=5)
-
----
-
-### [TJBA condena plano de saúde por negar medicamento a paciente com leucemia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Bnews](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
 
 ---
 

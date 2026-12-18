@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Caplacizumab. 9 indicações previstas."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tem atualmente <strong>10 notícias</strong> e 9 indicações previstas.
+<strong>Caplacizumab</strong> tem atualmente <strong>12 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Caplacizumab com as n
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (12)
+
+### [Hemofilia A: Anvisa aprova Frehemgo para prevenir sangramentos - Agora RN](https://news.google.com/rss/articles/CBMib0FVX3lxTE43SGVCVENvbHdoeG1Mc3pmWUpxT0ZON21aQk5iR19nMUxaMWg0NG5uVXZPSmoyaE1qX0hHWlFWd0xoSHpkdUc5VzFEamdhRENPV3d4eFVxdmtlSnFuS0FhZXQ5SE1DSWs2OVA2dVZtUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMib0FVX3lxTE43SGVCVENvbHdoeG1Mc3pmWUpxT0ZON21aQk5iR19nMUxaMWg0NG5uVXZPSmoyaE1qX0hHWlFWd0xoSHpkdUc5VzFEamdhRENPV3d4eFVxdmtlSnFuS0FhZXQ5SE1DSWs2OVA2dVZtUQ?oc=5)
+
+---
 
 ### [Anvisa aprova novos medicamentos para hemofilia A, esclerose múltipla e pacientes com câncer - Âncora 1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWpoZmh3SV9fU2NtQi04UEtLVDFpb2RSd1FoaUFJZDlYaC0yMXkxWmVpRGFiUmZLQXNHQzRaaVh0dE1fZWdOOG5YYkxYdUxBNnpDOGdLdTJWVHJqVHZtdW5lc1pqaGJmQlVVamtkdXExQzhZOGJoLWkyMF92aDUzcW1JOU9weHE2cmM5T3BHLWR1UlprdGlmV3JFbjBiMjN5SDBHNmRSRmJLX1B1VGJ0VnJfNjI2TlJkX1E?oc=5)
 
@@ -90,6 +100,16 @@ Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3ZD
 <span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
 
 Fonte: [Portal N1N](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1E1MzM2SXowSGFYd0Zra2xiMzlBVEp5QkNBSTJRY0hIOFdocXotLXdGUERScklLM3Q3WUF1MlRfWnhZcnIwbHFBS01NaVphVEVJOTUzTDVFS2REcGIxRWtBaFdJdHZYcE84R0hRdU9GUERfaDBvSUhWVTlzRnUxNWVPTkU5UzNVb1lqRmE4dWJuZw?oc=5)
+
+---
+
+### [Anvisa aprova novo medicamento para hemofilia A - Contexto Notícias](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV003Q1ozNWpmSUJjU1kzZUhTT3Y0b1oyaTVPQ3YwbnlnZGh0TlhGakNBRDNDNmZlT0pnRDZleE93Q3hzMVVKTlAtYzI2UVFJYzVyLUFiQWtJQVFCU3gxVUhRZ2M1UklWRjBfZTVvVzBGTTlBSVVqSVhlMkkxSkxkYTFVX1RoYzg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [Contexto Notícias](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV003Q1ozNWpmSUJjU1kzZUhTT3Y0b1oyaTVPQ3YwbnlnZGh0TlhGakNBRDNDNmZlT0pnRDZleE93Q3hzMVVKTlAtYzI2UVFJYzVyLUFiQWtJQVFCU3gxVUhRZ2M1UklWRjBfZTVvVzBGTTlBSVVqSVhlMkkxSkxkYTFVX1RoYzg?oc=5)
 
 ---
 

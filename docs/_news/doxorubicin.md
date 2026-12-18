@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Doxorubicin. 8 indicações previstas."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Doxorubicin
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para Doxorubicin com as no
 
 ## Notícias relacionadas (50)
 
+### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+---
+
 ### [Obesidade é ligada pela 1ª vez à forma mais comum de câncer de estômago - O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">câncer</span>
@@ -49,6 +59,16 @@ Esta página combina as indicações previstas por IA para Doxorubicin com as no
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHo0TGVreGV1a1FIejB1YUFkMmpIcjN2SV9vMXNyTnBEU0EwenRNYjNSSEtVX3FhekdwSmxkSTllc1hjeXB3WWRmMExTWmxLT1ZpRzY3TFNYNmQtc0MtLWxuTkJkdFYzci1FaWpJNXRVTUtCUkUyZkkwSVgwWUxpZU9idVNtSWk1QWdvbDluaUhwT2hrOUxBS1JfSzBlVTZ5MlRkWUp6eEhNdnZabEZvWGhjb1ZoZTQ1cUhWNnluSkdlcFNBOHfSAdQBQVVfeXFMTkdTZy1seW5tZUdIUjMxbmh1ZU5DN21DcktaNlJOMFpPNU02X2JvODJRMEN4SWdzMDNGa0NPNFFhSEdFTHdpQjN6NzFuNlE3VWdjRmV6NmJ5M2d1ODFHeVRDeU5uMmN2QXFFNW8xQlhHY0pvV1VkMjJ3OV8ybk5CVW4zVzhFRnh0NmI5VWpHUDZBTWJkQ0J1Yks1UVFSS0ZrV1RTMGtXUEFnOW9TUzBWM1ZSR1g4d1ZlMndtTm4yUWtOZ00zTm9xbmtsR0JuTUpYLVpMTDE?oc=5)
+
+---
+
+### [Rouquidão persistente: um sinal de alerta para câncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDROZXVvcmM0SjlraE1MTUVCSXdZSUUyZUI2RXdqMGIzZVZQd3JEVmdIbEcwSWYydkUxZWMxeHRtUjBOTGthQlNnc05uaGVEVnVGTGVBWmtWV0FnWEtKQmxqUGJCbTA0cEE0U1VZR0FKTVVSNDE0U183ZVhGMlYtbDdobEx0?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Fonte: [CREMERJ News](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk5ne
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Bnews](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRqVUlIcWU4YnBUTngtT0lDQ2NHbWxKMmFIZWdHUFJjTC14eUd4NWtseG83MHh4MjQ1Z3NpY0VmRlpKc2VfSjJ1TE9sNUhFdENfNEhBSGpNcTdWaXFDOGphUFJaaDVSaGUyRl8xRHNOZFg3RlhSXzlBMTBhbF8yeVRkQWhjVTFBa0pOQnd5ZnkzdU82d1lOdWpZWS1YTDAwMXFtWGFUUjduRTd4cS1PNDl5ZTJ1bkxiclIxYW1xMU1DcnFCalVLTXPSAdQBQVVfeXFMUG1YOXd6ZmhIdFFWX0t1dlFvZUQxR0EwdDh0cnZOUUFKR2tqN2Z6cGhDeksxT2haZWo4Q0c1UERmbDg4ZEV1MEpUN1JZSVhfY1JHVGZsSkpRTHBwU3hpZXFSQTZNR3pROW5NTDJDSjNhYTRPRENrM3BHck16WXhMY1Zra1Z1RW02LWJHU2J4T2NMSUJYR1dnRXZUYU1mU2U2dUcxNUw1THY2R2RmT0RSYkR0MWFFMmpra0ptczJIa1JFRUV4WEtINWd6U21leFh1QnN2a1E?oc=5)
-
----
-
-### [Pesquisa sobre exercício e câncer é apresentada em congresso](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFg1Y2ViSFRmVjVQaVhqSEJiVjl1SHlPN0MtV1ViUzZBaW5fSTBEOWxFN0NnWDk3SmlTUF9LeE5Ld1RDUkZCS3ZmLWN6RXJCdXpYeUdLbUliZWlBYnlMRVhzbVo1X2hEekFNT09PQktJVTN5cVV5ZWlzWElyLWEwMkNaUEYzZWJfQlJVdjdFMXVhbzdQWnc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Unoeste](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFg1Y2ViSFRmVjVQaVhqSEJiVjl1SHlPN0MtV1ViUzZBaW5fSTBEOWxFN0NnWDk3SmlTUF9LeE5Ld1RDUkZCS3ZmLWN6RXJCdXpYeUdLbUliZWlBYnlMRVhzbVo1X2hEekFNT09PQktJVTN5cVV5ZWlzWElyLWEwMkNaUEYzZWJfQlJVdjdFMXVhbzdQWnc?oc=5)
-
----
-
-### [Influenciadora vietnamita Dan Thy morre aos 23 anos após luta contra leucemia, chocando milhões de seguidores nas redes sociais. - Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
 
 ---
 

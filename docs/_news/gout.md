@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 26 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 31 notícias, 7 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>26 notícias</strong> e 7 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,53 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (31)
+
+### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+2026-12-18
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae se reúne com trabalhadores do SAAE de Bom Jesus da Lapa](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae visita servidores do SAAE de Macaúbas para debater concurso público e avanços na pauta de reivindicações da categoria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+---
+
+### [Gota D'água - Câmara aprova projeto de Joseildo que reconhece água e saneamento como direitos humanos](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+---
 
 ### [Gota D'água - Água é direito avança com aprovação na Câmara dos Deputados](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
 
 2026-12-17
 
 Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+---
+
+### [O Departamento de Construção da província de An Giang está participando da campanha de doação voluntária de sangue durante o Tet (Ano Novo Lunar) e o Festival da Primavera de 2027, com o tema "Doar uma gota de sangue durante o Tet - Adicionand](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
 
 ---
 

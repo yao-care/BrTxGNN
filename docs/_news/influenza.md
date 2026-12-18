@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 22 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 24 notícias, 2 medicamentos relacionados."
 permalink: /news/influenza/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre gripe (influenza)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>22 notícias</strong> e 2 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>24 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (24)
+
+### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
+
+2026-12-17
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
+
+---
 
 ### [Médico alerta para mudanças nos sintomas da Covid-19: “Parece uma gripe, mas é Covid” - O Bom da Notícia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFxYTNDSVF6OEc4OWVzbjdhNXctSVBaRXo2SU1McXNTUUQyU3gtZW9ZbzFneFVjN3R3SHgtWW9Fb0JVRzF4UUowRHZ3U2RiX1JqM2ZaeWJtanY3SWhZeThVOTFxLVRXUTkwOWtOZm9PUnN2MEFPU3Yya3JRZ1VIS2xGa3BEeGh2OXJFY0RPSDhSdWVKSXhzZmRKV0pEYWdNZGZ5M3BlaWZtOGYwa2ZNTEN2d3NfM0s0SjFiRVRoQlRCaXB3TGtqWktWWW8zekdlU2k4?oc=5)
 
@@ -62,6 +70,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1
 2026-12-16
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [Estudo não acha benefício do Tamiflu em caso grave de gripe na UTI - TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
+
+2026-12-16
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
 
 ---
 

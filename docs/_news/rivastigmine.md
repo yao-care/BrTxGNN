@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com RIVASTIGMINE. 1 indicações previstas."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre RIVASTIGMINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RIVASTIGMINE?">
-<strong>RIVASTIGMINE</strong> tem atualmente <strong>19 notícias</strong> e 1 indicações previstas.
+<strong>RIVASTIGMINE</strong> tem atualmente <strong>20 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina as indicações previstas por IA para RIVASTIGMINE com as n
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (20)
+
+### [Justiça mantém multa de R$ 300 mil e manda bloquear verba do Estado para compra de equipamento de glaucoma no HCAL - Ministério Público do Amapá (MPAP)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVV8tWHlEaUR5UHFwOGc5bWtWR0JRX1J0LUNqeWVOMmxPYkFoNGMtWklSRGNsT2FjZ3RvaUhqQVFORVBreGhVOVV3ZUJ1QTFNdWo2N050LXc4S1ptRGlOeFY1VDhYZFhVdm1xMDN3cUs0S3FyR2xsVmRVQ0M3ZEJnQWJyWGczTXNkNDZKR1ZFR2F2N1QyTVZfMnZXa0hlQmJNVGJIcS1obkY3clBqVzRtTE9jd084UE81MUtfUG9UbEQtX3FMMTJkeHo3S2I0RnNxalZWd3dudEwwbjdV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relação: “glaucoma” → indicação prevista «glaucoma» (L5)</span>
+
+Fonte: [Ministério Público do Amapá (MPAP)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVV8tWHlEaUR5UHFwOGc5bWtWR0JRX1J0LUNqeWVOMmxPYkFoNGMtWklSRGNsT2FjZ3RvaUhqQVFORVBreGhVOVV3ZUJ1QTFNdWo2N050LXc4S1ptRGlOeFY1VDhYZFhVdm1xMDN3cUs0S3FyR2xsVmRVQ0M3ZEJnQWJyWGczTXNkNDZKR1ZFR2F2N1QyTVZfMnZXa0hlQmJNVGJIcS1obkY3clBqVzRtTE9jd084UE81MUtfUG9UbEQtX3FMMTJkeHo3S2I0RnNxalZWd3dudEwwbjdV?oc=5)
+
+---
 
 ### [Estudo identifica fatores prognósticos no glaucoma infantil - Afya | Home](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVh4Qm5uZE1MWjRyV3dOeVBFcE1FNTNyODludTF4VW1BQy1kMzVLcktrU0VNMTlyb0pMNWx1YXduZ2ZIS3VSXzU3QkNXVy0wMUlYNVVtYUpINW5RZHh0WXo5YTZDVU0yaWVwNEFTRFR1ckR1Ty1fVDVxdU0taWlrdk9SNF80cDRQYVYwcmhPelpkOFF6anNNZ2NDWlVXSDJ5?oc=5)
 
