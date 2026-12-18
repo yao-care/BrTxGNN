@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 22 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 23 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre aids
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>22 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>23 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
+
+### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
+
+2026-12-15
+
+Fonte: [AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
+
+---
 
 ### [Goiás registra maior taxa de detecção de HIV dos últimos 10 anos](https://news.google.com/rss/articles/CBMioAFBVV95cUxON3lRRU9ab196MXNVV1QtQTdMOEdGWVdBd3NaM2xIODl2LW5UYWtMcnRONGVRUzUzUnBjTkpMUkVWWWFrWFVZOE1ZU0xqODBuTkpGVFZYWm5MbFcwcWx0dnRUQkJzVUJMUEt6OXZBMGxYd3RWQWIzWkN3VHBqM1dqa2lkWUw5UzNjamRfU1YwTVZ3UE9vcmlYdnZ1NG9wLThV?oc=5)
 

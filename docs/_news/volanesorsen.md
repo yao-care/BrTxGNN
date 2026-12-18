@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>24 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
+
+### [Vacinação proativa: Criar um "escudo" contra a doença e minimizar as consequências negativas da infecção meningocócica.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">infecção meningocócica</span>
+
+<span class="news-basis">Relação: “infecção meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+---
 
 ### [Por que os especialistas alertam que 'mesmo um único caso de doença meningocócica é demais'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
 

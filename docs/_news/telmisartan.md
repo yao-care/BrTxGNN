@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Telmisartan. 9 indicações previstas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Telmisartan?">
-<strong>Telmisartan</strong> tem atualmente <strong>3 notícias</strong> e 9 indicações previstas.
+<strong>Telmisartan</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Telmisartan com as no
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (5)
+
+### [AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hemorragia intracerebral</span>
+
+<span class="news-basis">Relação: “hemorragia intracerebral” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+---
+
+### [Turista sofre agressões do namorado, tem hemorragia cerebral e suspeito é preso em Cabo Frio - Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relação: “hemorragia cerebral” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+---
 
 ### [Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico - ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre hipertensão (hypertension)"
+title: "Notícias sobre pressão alta (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hipertensão (hypertension). 9 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre pressão alta (hypertension). 10 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Notícias sobre hipertensão (hypertension)
+# Notícias sobre pressão alta (hypertension)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
-<strong>hipertensão (hypertension)</strong> tem atualmente <strong>9 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
+<strong>pressão alta (hypertension)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «pressão alta» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» 
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
+
+### [Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+2026-12-18
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+---
 
 ### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
 

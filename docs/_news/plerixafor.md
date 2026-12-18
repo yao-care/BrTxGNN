@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre PLERIXAFOR?">
-<strong>PLERIXAFOR</strong> tem atualmente <strong>27 notícias</strong> e 6 indicações previstas.
+<strong>PLERIXAFOR</strong> tem atualmente <strong>28 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para PLERIXAFOR com as not
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
+
+### [O que o diagnóstico de leucemia viral felina significa para o seu gato?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+---
 
 ### [Ajude o meu pai a retomar o tratamento de leucemia](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5)
 

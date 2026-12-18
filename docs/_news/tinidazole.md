@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>34 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (34)
+
+### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
+
+---
 
 ### [Goiás registra maior taxa de detecção de HIV dos últimos 10 anos](https://news.google.com/rss/articles/CBMioAFBVV95cUxON3lRRU9ab196MXNVV1QtQTdMOEdGWVdBd3NaM2xIODl2LW5UYWtMcnRONGVRUzUzUnBjTkpMUkVWWWFrWFVZOE1ZU0xqODBuTkpGVFZYWm5MbFcwcWx0dnRUQkJzVUJMUEt6OXZBMGxYd3RWQWIzWkN3VHBqM1dqa2lkWUw5UzNjamRfU1YwTVZ3UE9vcmlYdnZ1NG9wLThV?oc=5)
 

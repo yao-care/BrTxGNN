@@ -1,1188 +1,395 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T13:10:48.478725+00:00",
-  "count": 89,
+  "fetched_at": "2026-12-18T22:17:27.872024+00:00",
+  "count": 101,
   "queries": [
-    "Carcinoma de mama HER2 positivo",
-    "Cefaleia",
-    "Cenurose",
-    "Ceratoconjuntivite epitelial puntiforme",
-    "Ceratose Seborreica",
-    "Ceratose folicular invertida vulvar",
-    "Cirrose associada ao cobre idiopática",
-    "Coarctação atípica da aorta",
-    "Conjuntivite",
-    "Conjuntivite parasitária",
-    "Deficiência de Cofator 2 da Heparina",
-    "Deficiência de antitrombina tipo 2",
-    "Deficiência de beta-cetotiolase",
-    "Deficiência de vitamina D obsoleta",
-    "Deficiência do inibidor de C1",
-    "Dermatite",
-    "Dermatite seborreica",
-    "Dispepsia",
-    "Displasia acromesomélica tipo Hunter-Thompson",
-    "Doença Brônquica",
-    "Doença da Cavidade Nasal",
-    "Doença da região orbital",
-    "Doença de Paget mamária",
-    "Doença de Tay-Sachs",
-    "Doença infecciosa ectotrix",
-    "Doença inflamatória uterina",
-    "Doença ocular",
-    "Doença perinatal",
-    "Doença pulmonar obstrutiva",
-    "EMRR",
-    "Empiema Pleural",
-    "Encefalite subaguda de Rasmussen",
-    "Epiglotite",
-    "Epilepsia do susto",
-    "Equinococose granulosa",
-    "Esclerose Lateral Amiotrófica",
-    "Espondilite anquilosante",
-    "Estrongiloidíase",
-    "FIRES",
-    "Fasciolíase",
-    "Fibromatose gengival",
-    "Fibrossarcoma cardíaco",
-    "GUNA",
-    "Gamopatia Monoclonal",
-    "Glaucoma hereditário primário",
-    "HIV congênito",
-    "Hanseníase",
-    "Hemoglobinopatia",
-    "Hipercolesterolemia familiar homozigótica",
-    "Hiperfosfatemia",
-    "Hipertensão Pulmonar",
-    "Hipertensão pulmonar de mecanismo multifatorial incerto",
-    "Hipertensão renovascular maligna",
-    "Hipertireoidismo",
-    "Hipertricose",
-    "Hipertricose universal congênita tipo Ambras",
-    "Hipervitaminose",
-    "Hipouricemia Renal",
-    "Infarto do tronco encefálico",
-    "Infecção pelo vírus da hepatite B"
+    "hemoglobinopatia SC",
+    "hemoglobinopatias",
+    "hemoglobinúria paroxística noturna",
+    "hemorragia cerebral",
+    "hemorragia digestiva varicosa",
+    "hemorragia intracerebral",
+    "hepatite A",
+    "hepatite B crônica",
+    "hepatite C crônica",
+    "hepatite E",
+    "herpes genital feminino",
+    "hiperamilasemia",
+    "hiperargininemia",
+    "hiperlipidemia familiar combinada",
+    "hipermobilidade do cóccix",
+    "hiperoxalúria primária",
+    "hipertensão arterial pulmonar",
+    "hipertensão arterial pulmonar esquistossomótica",
+    "hipertensão pulmonar esquistossomótica",
+    "hipertensão pulmonar persistente do recém-nascido",
+    "hipertermia maligna induzida por exercício",
+    "hipertiroxinemia",
+    "hipocalemia",
+    "hipodisplasia renal",
+    "hipofosfatasia",
+    "hipofosfatemia ligada ao X",
+    "hipogonadismo hipogonadotrófico",
+    "hipoplasia renal bilateral",
+    "hipopotassemia",
+    "hipotricose simples do couro cabeludo",
+    "hérnia de disco cervical",
+    "icterícia obstrutiva",
+    "ictiose ligada ao X",
+    "iminoglicinúria",
+    "imperfuração anal",
+    "imunodeficiência felina",
+    "incompatibilidade Rh",
+    "incompatibilidade sanguínea",
+    "infarto cerebral",
+    "infarto hepático",
+    "infecção do trato urinário",
+    "infecção estafilocócica",
+    "infecção meningocócica",
+    "infecção pelo HIV",
+    "infecção por Staphylococcus aureus",
+    "infecção por salmonela",
+    "infecção pulmonar",
+    "infecção urinária",
+    "insuficiência aórtica",
+    "insuficiência ovariana prematura",
+    "insuficiência pancreática exócrina",
+    "insônia",
+    "intestino irritável",
+    "laringofaringite aguda",
+    "laringotraqueíte",
+    "leishmaniose cutânea difusa",
+    "leishmaniose mucocutânea",
+    "leishmaniose mucosa",
+    "lepra",
+    "lesão de Dieulafoy"
   ],
-  "failed": 5,
+  "failed": 0,
   "news": [
     {
-      "id": "868a6299ea90",
-      "title": "A dor de cabeça do sorvete tem nome científico, e um estudo testou se comer devagar evita - Portal UAI",
-      "published": "2026-12-17T23:16:00+00:00",
-      "summary": "A dor de cabeça do sorvete tem nome científico, e um estudo testou se comer devagar evita&nbsp;&nbsp;Portal UAI",
+      "id": "3d52b4e111ce",
+      "title": "Doenças raras colocam o acesso no centro da discussão - G1",
+      "published": "2026-12-18T20:48:01+00:00",
+      "summary": "Doenças raras colocam o acesso no centro da discussão&nbsp;&nbsp;G1",
       "sources": [
         {
-          "name": "Portal UAI",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnp6LUVUSzB0NjFwbTNXVE9HX2dSTFNCVkN4VkZEVi1BZ2I5OTFrT2Yxc3Z6NDBWUFlRLUhsLUtpZ0pUengtV2plZHVldVc0Z1lldW1uWVg4ZmhMYU9adzduTzdYbDE0RTg1aGtVSXlaVEJUOGREVmEzcFVKc2VSNDl2dDIxMEhreXJLaXVZekpldXktTUdBcHBDU0VHUkdtejN4aE1xd3pOZ2NWbWs2MmVhWDFxdXJfNzQzc0hERkJleWU3RHNScUNsOVRWdkR1N3c?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3hIWlVwVjlCT1BKQXpuM3c0OUtuUXU2bFNlQlpoRkpTa1lFbUNzV2F2c0xvRVY5Zld2UnBDZjAwVXJ2RTRYVUhqS0Y1UzVpSHY4cXg4VnpwNlFNRXJXU2R4Z0gzLWM5NnI5Sk1ZWF85WktNZkZZNTdFQUQtelZjUnd4TVk3SDVicEx5YzhUZmNIVVBUeGNVTFpKblAzRl83Ym9ZVkF5UEtnYU1wdFBzTndpYWdIZFlFcG9fYjdBUjA5M3NhcnBhVWZMRVp0QdIB3AFBVV95cUxNek91SWdCUFNBVmlTWDYxQmxSM3hpb2FSZ29XbjJXdUp4SXVwcGc3ZXg3aFBxcTktS1JGWlNsTlF3VWRIejY5QzRxenVfbWxCOHdwcm5HcWwxVGl0bWZLVkhxaXZuTEF2TmZOd3FBWFQ1LUVSV2dnUFRadS1IQTRJMkpCX21UZWRROHdCU240REpJeDdVbThLV2NQbGJVQ3NMU3c1NmhtclBfWXFnMGVEdmVzcDZpbjF6NVRmenNyQVpTWGpEMzZ4WlhJN0lPWl9DMU9rN3hhUi05dkJz?oc=5"
         }
       ],
-      "query": "Cefaleia"
+      "query": "hemoglobinúria paroxística noturna"
     },
     {
-      "id": "520aa6a54d8b",
-      "title": "Por que a enxaqueca dói de um lado só? Veja em 3D o que acontece numa crise - Rádio Corredor",
-      "published": "2026-12-16T17:15:53+00:00",
-      "summary": "Por que a enxaqueca dói de um lado só? Veja em 3D o que acontece numa crise&nbsp;&nbsp;Rádio Corredor",
+      "id": "b1653b358926",
+      "title": "Doenças raras desafiam pacientes desde o diagnóstico até o acesso ao tratamento - G1",
+      "published": "2026-12-17T17:48:18+00:00",
+      "summary": "Doenças raras desafiam pacientes desde o diagnóstico até o acesso ao tratamento&nbsp;&nbsp;G1",
       "sources": [
         {
-          "name": "Rádio Corredor",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdU5peG9reGM4MFEzU25pVG9FeENwX3ZGLVQ0YzRLdC01M0hTMUFaUnJESXAxSC1rRlk4bUpkNG9oR3B0enhhaFk2RXc4R0ZkdFRfbDBBRGNLb2RhcndUcXZQUkdBWFA1U21zT2t1dldtcTJ1aHVIVmF1S3ZuV0t4RTln?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmZTRkdtdFNYN29tNnRHaFhjSWkxTnVXM2FJelR4b3daM0VUWkllV3pSSV9wYnJMTEJvYlRMM3JCb1hXUEROaXkwQ2FjMFlrVDZ2LWtNeDRIN0pVWEpPd2llb0FNOXdabzZMTS0zYTNncnRLNGtQbkFLaE1DbUw2M0RRdkY3RTNZUGRnOWczRGgtN0ROTHo4TDRweXppWmI0ZWtPakRHMlVKbldzVFJHN2R2cFlRbGhJbzNCeng3WVVtcUwtT3dtNkt4SER1TDZtalI5XzVyMHBzQzlsR3hNQ3dBYndYR2ZMN2F1dmJ3Q2bSAf8BQVVfeXFMTmdmZzJTSk9GSHZYV25nTVhXdEV5RHRTdlNIQ3huakNxMlhBR1had053M2FOSFhDSkptTTY1RFVRRGxWdXYtcHc2cmJvY0Q3LUhsdzZHWjNwTldVcHlZN1VXejNnd2VjR2REMUNPMjE4dHdSc2pXeDR4WEtqLWNnc1RrR19fa3hValFkOWJ0bks4V3RBRG1pZG83eE1UZDVsN3dCU181UHFXQzhaQkNITFRBRk5kd3dzR0FHTFNhQmxJbXFDMF9KcEsxTWdjU2MtblJtSjZQSTVyOHRQdjI5RzEyeEN1bmpaLTN6M0RSdlRTUWpUNEVmLXdKRUVsT0t3?oc=5"
         }
       ],
-      "query": "Cefaleia"
+      "query": "hemoglobinúria paroxística noturna"
     },
     {
-      "id": "80a5a8484543",
-      "title": "Enxaqueca é 68% mais comum em mulheres e pode piorar com hábitos do dia a dia - bra1.com.br",
-      "published": "2026-12-16T15:05:21+00:00",
-      "summary": "Enxaqueca é 68% mais comum em mulheres e pode piorar com hábitos do dia a dia&nbsp;&nbsp;bra1.com.br",
+      "id": "290d4287a989",
+      "title": "Turista sofre agressões do namorado, tem hemorragia cerebral e suspeito é preso em Cabo Frio - Clique Diário",
+      "published": "2026-12-18T14:45:53+00:00",
+      "summary": "Turista sofre agressões do namorado, tem hemorragia cerebral e suspeito é preso em Cabo Frio&nbsp;&nbsp;Clique Diário",
+      "sources": [
+        {
+          "name": "Clique Diário",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5"
+        }
+      ],
+      "query": "hemorragia cerebral"
+    },
+    {
+      "id": "42e2d4ee4092",
+      "title": "A distorção facial persiste por 3 dias, mas as pessoas continuam aplicando o bálsamo medicamentoso: médicos alertam para oportunidades perdidas de intervenção. - Vietnam.vn",
+      "published": "2026-12-18T01:28:06+00:00",
+      "summary": "A distorção facial persiste por 3 dias, mas as pessoas continuam aplicando o bálsamo medicamentoso: médicos alertam para oportunidades perdidas de intervenção.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUldxNHA1XzZCUW84RlUzOHViQVlYdFd2UWJpVDFYOUJ2dFpnX25vYjJCTHIyVWRpYi1UZ1YyLTVWT3I0ZUxpeGRVdktqbU5vMlJaRUJCckhjWWlpcWtUNXhTVTZTQ1B3VF9yYUQ3MEZ1ZG03OEtVcVZfaHRwUmVab1U0M2ZfamJfRXU0akN2SzE4TTJ4dGRn?oc=5"
+        }
+      ],
+      "query": "hemorragia cerebral"
+    },
+    {
+      "id": "b466dc363f5a",
+      "title": "Assoar o nariz pode piorar o resfriado? Entenda os riscos e como aliviar a congestão - Perfil Brasil",
+      "published": "2026-12-17T20:16:40+00:00",
+      "summary": "Assoar o nariz pode piorar o resfriado? Entenda os riscos e como aliviar a congestão&nbsp;&nbsp;Perfil Brasil",
+      "sources": [
+        {
+          "name": "Perfil Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlUtaHhpalg5MUJUendsangzZ1kzY3MtQlBsb3lmS25HeTJraEVjTnpSMU0zTkRqN3JJeVd1T0x5c1BlNFY0bjlNQ1hBMlFOcmY0SG9YUjBYTXllVTFUN3pFcUt4OVk4NW8zcWNLTVJheVlwcFRtdmhkb3V5VEl5NHMtcE1LSm93d1BrZGQwSTNmdTlvempvbzNTUm9FZkpVZTZRdDU3TU5wQndlVUtMRjV1SDE5LWlmU3R6aHd3?oc=5"
+        }
+      ],
+      "query": "hemorragia cerebral"
+    },
+    {
+      "id": "b7ea8ef6cd25",
+      "title": "Questionada com respostas de IA, advogada morreu a falar com o cliente - ZAP Notícias",
+      "published": "2026-12-15T20:30:00+00:00",
+      "summary": "Questionada com respostas de IA, advogada morreu a falar com o cliente&nbsp;&nbsp;ZAP Notícias",
+      "sources": [
+        {
+          "name": "ZAP Notícias",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0RCM3FMbDA2ZnN2X21RM2owbDZVRUgyMzVOMTFsZlpDa1AzWnNzdHZEUGpqMTN4dy1NaVlhZWhNLTlQN3dxd3NRdW10UjhkOV9hM3g4TFhVTGdpallrOWUxTXJ2NXRDUXdwcUFwekNmSUhjMkRheEJDU1FmQWhLdG9jdTlSeEpvZ0V0eHg0R1lhaVRXaGVMSElpT2tXQQ?oc=5"
+        }
+      ],
+      "query": "hemorragia cerebral"
+    },
+    {
+      "id": "8839a7f3cbd2",
+      "title": "Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico - ESC PORTUGAL",
+      "published": "2026-12-15T17:55:00+00:00",
+      "summary": "Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico&nbsp;&nbsp;ESC PORTUGAL",
+      "sources": [
+        {
+          "name": "ESC PORTUGAL",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5"
+        }
+      ],
+      "query": "hemorragia cerebral"
+    },
+    {
+      "id": "1bd70fecdb3c",
+      "title": "Médico Joseph Mercola retira artigos que alertavam contra injeção de vitamina K para recém-nascidos - bra1.com.br",
+      "published": "2026-12-15T12:35:16+00:00",
+      "summary": "Médico Joseph Mercola retira artigos que alertavam contra injeção de vitamina K para recém-nascidos&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
           "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1ZyTXdHUVpRQ2dFUFRaSDJfOG12LU53VUREa1Y1Qnl3TVJhOFFKOVc0QVlWQ2lXOG5tNTVZcE8wMFhrWlZQMmZHNTdIS2VGck1nYm93S0lJMDB5S211QVRDZTZPMkh4M3JMbEJfdU9DRUtYS1hkSHNsSlVFS05RX0cwSFR0cjhkRzg5R1pNRGNkc3ZpcjRHeGs2Vml3M0pkN01RXzN5cGZaNExzSVBnQmtOZzVndE0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMl9QcDFOb3lUaTNzMVZzbFVxcDRGTm8xc0xyYkdPb3pQTEFDd01QUlgwdWdfUHNJT0M2bmtQNWN6VkhUOC1JUVRRUVVRSS01ejdqNlY2eGpQcnA0NmpVM3p2UG5jX3JnWGpqOWtROUVYblZmQ25DQWQyQWFpeGN0anJXRUtwdHd6VXhoRUR6aUlnaWRHNl9rZHIwUG9Ja1daUjUzelplYXFQY01Wal9jU2VtcjFWblpxTGxnendiQ256MW9rXzNFUmxET3ZYd2plY0NQblB3?oc=5"
         }
       ],
-      "query": "Cefaleia"
+      "query": "hemorragia cerebral"
     },
     {
-      "id": "d1f7942da5db",
-      "title": "Mpox: Brasil contabiliza 2.932 casos e quatro óbitos no ano - UOL",
-      "published": "2026-12-15T23:16:00+00:00",
-      "summary": "Mpox: Brasil contabiliza 2.932 casos e quatro óbitos no ano&nbsp;&nbsp;UOL",
+      "id": "8c2b0608bcd6",
+      "title": "Vídeo mostra os últimos momentos de chef chinês antes de ser agredido até a morte no metrô de Nova York - bra1.com.br",
+      "published": "2026-12-15T10:05:21+00:00",
+      "summary": "Vídeo mostra os últimos momentos de chef chinês antes de ser agredido até a morte no metrô de Nova York&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW1uQ2NNM3hqWV94QzgtbmNyTTZ5T0JwWjhGc2tFOXhUNzdqWGtqLV9RMUZ2d0g0MWNrYVlGeDAya201TDd6WGJjNWFHanJhUUxHYm1rUWlQaGtlcm9CQzNqeHU0Z2hPWldhNjR3TTBJVldYT1dsTDA5QmFFTVFWY0stMHpaNUN0V2JSS0VQOU9EWkE?oc=5"
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUo1UGYxNzVnMnI1bXRBXzlDU3dSWWstMzJoYTB5VmM3d1pvOG1TSE5ueWxyZG5feE43NVl2dlJxTkh5Q2l2QnA5U1dZVncxQ1Rna1ZmUW12QkE2emxveFpFWGdkbDJvREpub2pTd19zT2RudGU1UXc1VWhKZnFnelJLb2Y5RWUwTjJ2ZFJfVnV0NXN5VHhhNFphanNTX2pYNDJINkltQ1U0aGJHcnJlelFQTUlKNVA1S1hhRUdidmJOUThlcVc0SEhjbVliR21CemkyTnIzT3VYM3M?oc=5"
         }
       ],
-      "query": "Cefaleia"
+      "query": "hemorragia cerebral"
     },
     {
-      "id": "ff7a68328d5a",
-      "title": "Enxaqueca no calor: por que as crises aumentam? - Olimpíada Todo Dia",
-      "published": "2026-12-15T13:18:31+00:00",
-      "summary": "Enxaqueca no calor: por que as crises aumentam?&nbsp;&nbsp;Olimpíada Todo Dia",
+      "id": "56f7f103c209",
+      "title": "Neurocientista que sobreviveu a um AVC conta como dominar as emoções - bra1.com.br",
+      "published": "2026-12-14T10:26:44+00:00",
+      "summary": "Neurocientista que sobreviveu a um AVC conta como dominar as emoções&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
-          "name": "Olimpíada Todo Dia",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTVuUktUZXJJaG5tc3lOb3lFazNtajJ3UGxreFkyblZvRlNuNWppcWZUalFWaFRaTjk3UGxzSUZibDZKYlo5NjdyZ2FHWjJUZFZ5bGtxaFkwdkhlYzdVRU1oYVJsODRfNnE0Q241R1hhV0Z0VzljT3JQNnJ1bGowTGtMTWZvZTF3M2JyN2N6NUhhaDF6T19YTFF4YmlrZWhydDNz?oc=5"
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc25PbmV5N1RHQ0hkMXZVWWRsWnNxNkJQZjByQ1ZXTDcwc2ktYmhLMVgwRHdpMzAtUzNpS1RxeE9pRUMxMDkwbkl0a21ZMU1nb3RGemlneTJscjR4ekF6SnQ1WVY0WDdmN3JRRDk0QmNqNVNYdmw1WmxINzZ1SnROblZWRkxnb0duZm9HRE91X3RIWmlrT01LQ3RtNUp2SVA5aDNBZWZLaFJwQmlY?oc=5"
         }
       ],
-      "query": "Cefaleia"
+      "query": "hemorragia cerebral"
     },
     {
-      "id": "19c4543d0265",
-      "title": "Auralog, o marcador de enxaqueca, é a dica de app da semana - Mobile Time",
-      "published": "2026-12-15T02:56:37+00:00",
-      "summary": "Auralog, o marcador de enxaqueca, é a dica de app da semana&nbsp;&nbsp;Mobile Time",
-      "sources": [
-        {
-          "name": "Mobile Time",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDeF9YTmVkb0tCMjZ5LTVMRzhZZFA2YUN3N2tiY3piai11azJlYVNlR3N6emJzNkgwT3ZXeGtxV2tQUDRBM0FYdU1vbFFFS1BxOHdhTkdUOEFfMTBjQmplQXlxZl9kTHI1LW9pOTVRY0Rzc1dvZnc?oc=5"
-        }
-      ],
-      "query": "Cefaleia"
-    },
-    {
-      "id": "65482b04df0e",
-      "title": "ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas - ES1",
-      "published": "2026-12-14T17:10:55+00:00",
-      "summary": "ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas&nbsp;&nbsp;ES1",
-      "sources": [
-        {
-          "name": "ES1",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5"
-        }
-      ],
-      "query": "Cefaleia"
-    },
-    {
-      "id": "d3b422f3c46b",
-      "title": "Enxaqueca: 51% dos homens já deixaram de trabalhar ou estudar por causa da doença, indica estudo da farmacêutica Teva - PR Newswire",
-      "published": "2026-12-14T15:25:00+00:00",
-      "summary": "Enxaqueca: 51% dos homens já deixaram de trabalhar ou estudar por causa da doença, indica estudo da farmacêutica Teva&nbsp;&nbsp;PR Newswire",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVkJadG4yTkxWVnJQRTktcEpQbWJpNk5mNnl0Q0l4UWlldHhYT1F1eVYzOGNuZEhZcU1JeFRncVBCdzBvVGVMYldRT2tzVkotRklPTzhmejgzVV8tLVAtVWJDQUR3RDBDZE4tMTBtNmlNWDVkWlRLOExTcE4ydWhTSWo2RlhxS3B3OFdEXy1USmZLajhra2VnT0xYS1EzMl9fRWlISVBhbEpYS29Wd1RsRDNreHZ0UXcyd1ZoSmQtVGg4eVJBcXFUWXlSZWtlQUlOU2VjaEg1SjdCcWJnQnEwOWxPaEdLaEtYdHNJblRHOHVxdFh2eE5CbWlEX0U1d3BSVlBobEh2N3NLcGs5NDhldDVwcmJhUQ?oc=5"
-        }
-      ],
-      "query": "Cefaleia"
-    },
-    {
-      "id": "01b890cee96a",
-      "title": "A CULPA É DO MOSQUITO - Correio de Corumbá",
-      "published": "2026-12-14T01:47:00+00:00",
-      "summary": "A CULPA É DO MOSQUITO&nbsp;&nbsp;Correio de Corumbá",
-      "sources": [
-        {
-          "name": "Correio de Corumbá",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDRLUkYzNGhYdkxmZzFZVGdJTERmaVpUNDBiOEJ1SzhvTnBoeHlGMnFkdWk5RkhTZTViVkVhYncwWlZYbHRjR2I4d25hUS1MSWlPX3dxcktMeGR4NnkyNmFGcmxWOVBxZG1KVUV0Rzk4dzRxYW9td1hEaTVjZFFRbFQtQUxnUHJsQ3RGaUZkbk55eXBJeWVsdUNR0gGaAUFVX3lxTE1qSGxsOFR4TnRKSy1vVmdrZXZrLTZFWWJtaVBlbWxucGJKSW1xSUxBU0UyTDJ4WkpFT3dwU2wyejJKd1dlWEZaRm9wVUN2OC01bTFYTGtWaEtFeGFzU2hETGtoZXc2ZEI5SlF2X3ZZek5VS3hmNnJUeUNyZU1hTkYtRVppNk5GM3djYV83R0phUmtsbTFuRkpEUUE?oc=5"
-        }
-      ],
-      "query": "Cefaleia"
-    },
-    {
-      "id": "327856783f8e",
-      "title": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados - 18 Horas | Rádio Mix Manaus",
-      "published": "2026-12-17T17:05:54+00:00",
-      "summary": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados&nbsp;&nbsp;18 Horas | Rádio Mix Manaus",
-      "sources": [
-        {
-          "name": "18 Horas | Rádio Mix Manaus",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHF6OHRoTXhJMVVaUndKWUk4VFROaHc2bEgtb0FUSWdDMEFRVEVTRnNoYzhodWZPZ0dpOU9wLUJrNDBEUWRxVXJYNklZM3NhOW1sS2F4ZDJGMDczMG5ibzk0UTJjUmYzUHdpLU1jaDZWX2pfSjdyMTFCU2Jqck1kU3Z6WlpOYTRYRXgtSEJPLUJUYmhmNVJhQ1c4MUR0VjNHUzZTSzI5R185cXIxMi1ZYm5JMXc1NWo5LWZNWFVWTEt3Qm9pcGpPUVVhUQ?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "288737d092da",
-      "title": "Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi",
-      "published": "2026-12-17T14:44:58+00:00",
-      "summary": "Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias&nbsp;&nbsp;Portal & TV Gurupi",
-      "sources": [
-        {
-          "name": "Portal & TV Gurupi",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "966fa5f29508",
-      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Imparcial",
-      "published": "2026-12-17T13:16:00+00:00",
-      "summary": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias&nbsp;&nbsp;O Imparcial",
-      "sources": [
-        {
-          "name": "O Imparcial",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "8a40a845e1f9",
-      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Norte de Goiás",
-      "published": "2026-12-17T13:08:30+00:00",
-      "summary": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias&nbsp;&nbsp;O Norte de Goiás",
-      "sources": [
-        {
-          "name": "O Norte de Goiás",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "127a24194915",
-      "title": "Sarampo chega a 45 casos no Amazonas e quase 89% dos infectados não foram vacinados - O Chefão da Notícia",
-      "published": "2026-12-17T12:52:34+00:00",
-      "summary": "Sarampo chega a 45 casos no Amazonas e quase 89% dos infectados não foram vacinados&nbsp;&nbsp;O Chefão da Notícia",
-      "sources": [
-        {
-          "name": "O Chefão da Notícia",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFhEVXNCa1RKbXRGWWRVcUs3T2Q0amNfMTBRdU5QdXRFSkowVEwxSk1oU1V3eURUMFZiYUw3cGt5aXVhVHFBYl9BWWhuUWJRZzYyN2xWeDR1dzBWaGl0VExZekVCWE9kZDVJX0diWnJvWXBzTHRkNkJ5eXhkWGN1ZV96RkpMOG9aTTFiSXdyUVM3WUtERV9Gcnd6N2N3TEJraDBxdmNUM0REcTlZYi02UE5Kdk9YdVN0M0w4TWZ3?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "9dfb49481aa0",
-      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - redeutv.com.br",
-      "published": "2026-12-17T08:40:00+00:00",
-      "summary": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias&nbsp;&nbsp;redeutv.com.br",
-      "sources": [
-        {
-          "name": "redeutv.com.br",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "9dec7f5aed97",
-      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - Notícias ao Minuto Brasil",
-      "published": "2026-12-17T08:23:54+00:00",
-      "summary": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias&nbsp;&nbsp;Notícias ao Minuto Brasil",
-      "sources": [
-        {
-          "name": "Notícias ao Minuto Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "0b47f3cd8c9d",
-      "title": "Gatos Estariam Há Dias Sem água E Comida Em Apartamento No Curió-Utinga, Em Belém - Portal & TV Gurupi",
-      "published": "2026-12-17T02:42:23+00:00",
-      "summary": "Gatos Estariam Há Dias Sem água E Comida Em Apartamento No Curió-Utinga, Em Belém&nbsp;&nbsp;Portal & TV Gurupi",
-      "sources": [
-        {
-          "name": "Portal & TV Gurupi",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekk4V2N4NWp5ZlFORGF3cUhjY3FQQ2NFd0UxUUpnSnBORDFYWkhpOEdVTTV4bkRhZzYxXzQ4bTBEc0I1T3plUlhSaUhfeU9wY0Rxd2owR0psZFFwMF9LNWM4cXMzNVdYSTY5MmNlam81bzFOSVBRZmQ5VU42aHhZMXRUV2NpNk51b1pVbWZrNVVUeW9IX0lkdG9BaWJTbVZtREV0QzRBd05qZVNjNnc?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "26eff6da8d28",
-      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - Jornal O Sul",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las)&nbsp;&nbsp;Jornal O Sul",
-      "sources": [
-        {
-          "name": "Jornal O Sul",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5"
-        }
-      ],
-      "query": "Conjuntivite"
-    },
-    {
-      "id": "75592775dae2",
-      "title": "Inovações na medicina em 2026 e perspectivas para 2027 - Afya | Home",
-      "published": "2026-12-14T22:07:01+00:00",
-      "summary": "Inovações na medicina em 2026 e perspectivas para 2027&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk5nUXJEX254M0NtLXdPZnBVbndfNlFyYlF2dVFaem14X3M2d053R1ZNZ2xldklGdlN3OVBiY3pWeTBaZFJJMkU4VDB4MUZucnhiS3Rwbkx3UTE2OVZsZ0J0akwtdUhsbGFNSUcyZE1MNUJRNXJaazNZVzhUVFAtT3BOaGJWRHVkOExMTXZ5N1A5NXVZ?oc=5"
-        }
-      ],
-      "query": "Deficiência do inibidor de C1"
-    },
-    {
-      "id": "5808b2c6be68",
-      "title": "Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos",
-      "published": "2026-12-17T13:42:34+00:00",
-      "summary": "Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave&nbsp;&nbsp;Pais e Filhos",
-      "sources": [
-        {
-          "name": "Pais e Filhos",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5"
-        }
-      ],
-      "query": "Dermatite"
-    },
-    {
-      "id": "4f520cd0712f",
-      "title": "A dermatite atópica procura uma brecha na agenda política: PSOE, PP e Vox coincidem em exigir uma estratégia nacional - Demócrata",
-      "published": "2026-12-16T09:46:49+00:00",
-      "summary": "A dermatite atópica procura uma brecha na agenda política: PSOE, PP e Vox coincidem em exigir uma estratégia nacional&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE13LTJQdFVZVm9nZmNwenprYlpXLURBN01sRVNfUk53bnBvX2pMWlU3Uncza0hjNTYxeEdVeU9xbVZtQ2dQWnFONk1Nb1lWd3ZiS2xNaWk2QzVOSXRfa0NQeXM2Z19venB3T04zUEZwS010c2lhNWo3MElXeko3SWoxclhXVnFOVHRBNWpoZ3E3ZnkyaHhRamh2RHp0b3I1aEp1ODNPVjc5OXN2VUFZYk51dmlwS1RoQ0ktTFZmbl9NaV9wNmxtTnVfeVJmQXc1dWhRRGF2SEl1LU1LZUNLbkpsNGJ4VER3VGVfWS1OcngzWjFTdVdzaHc4N0VBUWw5MGNBSUtMNWhYd3E1WjN3THdBcXpzN194R1BkdnpmZ0Jn0gGqAkFVX3lxTE1UNTU1WDR1ZVh2SXQ0bWVJZFNHVXRneWtZSENpR1JKV1liU0ZFc1k4TGJwU3MwMDRWVkx1QS00UHdWc3loU1c0X1hfNklzOF9LajJHenR4TGhXNGtGa2VqZy1DN1dlUDFqWmJUY1ZKbjNfQ1RqRUNCVXEwLXB4SXpBeFFsWW9QbkFTN2pCZndfVksyS2IzZWJMODUzWWlOZDZXSGVOM2xET0R2Z2hvdDdacnlXUlc4T19wXzViTWx2WXUxU3ZBSTlSZF91UTlWY0ZIYjdjTnZsNjVjWnVlVFdMZnR4ODcxS0ZxU3NhYTVxOW1rZV8xaVluZExFcUl2SnNjaVlHQzZBTDY5SHBseDk2UjdETTYyT01jRVNwTGVIQ2thUGh6UE9nMXc?oc=5"
-        }
-      ],
-      "query": "Dermatite"
-    },
-    {
-      "id": "8da0e26c7017",
-      "title": "Anvisa amplia uso de remédios contra VSR e dermatite em crianças - TV Sim Brasil",
-      "published": "2026-12-16T07:35:23+00:00",
-      "summary": "Anvisa amplia uso de remédios contra VSR e dermatite em crianças&nbsp;&nbsp;TV Sim Brasil",
+      "id": "44dfa5fb0dda",
+      "title": "Lula iguala recorde de Roosevelt ao tomar posse para o 4º mandato - TV Sim Brasil",
+      "published": "2026-12-14T09:28:29+00:00",
+      "summary": "Lula iguala recorde de Roosevelt ao tomar posse para o 4º mandato&nbsp;&nbsp;TV Sim Brasil",
       "sources": [
         {
           "name": "TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJCMlBwNFEtUEh5NGhpa0l6SG13NkRZcWc2OWMtUTBHdDNUc2lCNlhfNUVuRHd4ZWZlUVBDT2h2TG4zRHBlMWtQQ0FVejJ5SmJnXzFQOTZOZmlnLW8zcGpOa2RYVGNmUHNqWjlpdllKRFBiVnBvNmtjaG9zLXdFRTZFYU9GeUhMZUNTemI0TEFzMnVUVmRtYW9HdWJIZlNlVkZWSTYxRmNJT1ppcnExUmJtT1hXM2JF?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hemorragia cerebral"
     },
     {
-      "id": "061006bf8803",
-      "title": "Anvisa amplia uso de medicamentos contra bronquiolite e dermatite em crianças - Farol da Bahia",
-      "published": "2026-12-15T23:13:01+00:00",
-      "summary": "Anvisa amplia uso de medicamentos contra bronquiolite e dermatite em crianças&nbsp;&nbsp;Farol da Bahia",
+      "id": "54bcce5ae34d",
+      "title": "Paraíba registra duas doações de múltiplos órgãos em menos de 24 horas e 11 pessoas são beneficiadas - BigPB",
+      "published": "2026-12-12T14:02:12+00:00",
+      "summary": "Paraíba registra duas doações de múltiplos órgãos em menos de 24 horas e 11 pessoas são beneficiadas&nbsp;&nbsp;BigPB",
       "sources": [
         {
-          "name": "Farol da Bahia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhXQVhUaFVBb1FZSXdSbmdfY19IWF9BZGNwVHJrOGwycGx5MTVfVDZwUFkwZDEtQk50X21JVEVMLTRCMVVzSnl4aDF2ajVHTGRVc242Yi1xMkkwYlhubFpmT092N2lqcmtESko2V3dBSnMtQXZvbDBueVFhRzVOb2NHcGl0aDN1SW5MOUR5bExuYzAwRjdGdWR5NnpqdzkxM2Y4S1h1Skc2emlERkdyTDBqV3hzZDRt?oc=5"
+          "name": "BigPB",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSk9HWl82TmU5SFhsZnUweEk0QWVvNEZHbUtfSDNWVFh6V3ItdGNyX1ZHaXpUeFlSaUFXbGRkODJ6bkpSWDRPVHZETGhEREJ2Tlp6aGM0RXdmbFZRWUtoYUxPX0J4S05NbHgyWmt1cU1SUjhQdm5rVHNKS1d0d283V2xQcVNLTEdFWDZTY3habnRYbHZVcXBhaW12MU5TSjFzcEo2NWpXZXZxRGs4MFNwTkx4UlYyUHF2OGxjQUlHMA?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hemorragia cerebral"
     },
     {
-      "id": "9ad2fa9be0bc",
-      "title": "Dermatite no couro cabeludo: veja como aliviar os sintomas e controlar as crises - A Gazeta",
-      "published": "2026-12-15T19:24:00+00:00",
-      "summary": "Dermatite no couro cabeludo: veja como aliviar os sintomas e controlar as crises&nbsp;&nbsp;A Gazeta",
+      "id": "1324202aa490",
+      "title": "AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home",
+      "published": "2026-12-18T21:37:14+00:00",
+      "summary": "AHA atualiza manejo da hemorragia intracerebral espontânea&nbsp;&nbsp;Afya | Home",
       "sources": [
         {
-          "name": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG9FMnZvZXZ2WTNLX25XNk9xM2xZVG1RbDJOdHNoR25ITmF5aWFzOTFXZFdURmgtOEc4YU96aUZPYktLZ0p1MVFOdXFGOGwtTFY2S3ZhTy1DNXdFcDc3N0ZUSmpaQ2ZoblBTcV9NQzc0d2M3MGJFdFNhNWZuTlZXYzAzbzBEcVRjdWdsMUU5akw1WGpIWGY5LXE2WVlEdVN2bzZ1OXc5QWRSckN3d1JaX09qcDVua0x4TlhTQg?oc=5"
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hemorragia intracerebral"
     },
     {
-      "id": "0737ce398c1f",
-      "title": "Anvisa autoriza medicamento para tratar dermatite atópica em crianças a partir dos 2 anos - Rádio Clube de Canoinhas",
-      "published": "2026-12-15T17:54:36+00:00",
-      "summary": "Anvisa autoriza medicamento para tratar dermatite atópica em crianças a partir dos 2 anos&nbsp;&nbsp;Rádio Clube de Canoinhas",
+      "id": "5463093a52f2",
+      "title": "Vai viajar nas férias? Confira as vacinas que precisam estar em dia antes de embarcar - Plox",
+      "published": "2026-12-18T12:47:00+00:00",
+      "summary": "Vai viajar nas férias? Confira as vacinas que precisam estar em dia antes de embarcar&nbsp;&nbsp;Plox",
       "sources": [
         {
-          "name": "Rádio Clube de Canoinhas",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1NnMFROUkFhNEcxbEs3dDZUeFZiNUh6amJhNGFNalNkV1ZjN3VfTGFvZTBWT09USjhBYkFHRzlGZ2ZiZ2FENFRtVmQ4S2ZVc1JIMnhMamFMb3p2S3JNQVZxaGU1d0tjM3hLcjlHXzFxUEJzSWNsc3hFTVV2MjF0TF94aVFpY19lS2NvX0sybkRIMF9heWpOYVI5YnV1RmRtMkpYVHFTNU1wMFotUXR5MTdDWjFpaWNJd3pLRUlESFA3M0lCOTN2NlBn?oc=5"
+          "name": "Plox",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWZJd1d6MEhpLU5yTDhiaElESVRlQ2YzTkRnbVEtdm16anAydEVOd0hoVl9SZ19JalBDSzVUcTZDbHV2aFk1bFNZcDdaUC1nZlFQRkhRMDgyQUxrQ3pLLXMzbG5TZlZrWHJuakxEQ1lNV0FUSGVPYTZRTjhSNWRBNUsyRU1jN0hsbFNIODFVdHM3YnZyZXlxWEJaWElWV2NyWnZlV3pkaw?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hepatite A"
     },
     {
-      "id": "350481ef281c",
-      "title": "Crianças passam a ter novas opções de remédios contra bronquiolite e dermatite - Campo Grande News",
-      "published": "2026-12-14T18:05:00+00:00",
-      "summary": "Crianças passam a ter novas opções de remédios contra bronquiolite e dermatite&nbsp;&nbsp;Campo Grande News",
+      "id": "7cb8c8f47dbd",
+      "title": "Saúde orienta moradores sobre prevenção de doenças em casos de alagamentos durante fortes chuvas - O Mato Grosso",
+      "published": "2026-12-18T02:00:00+00:00",
+      "summary": "Saúde orienta moradores sobre prevenção de doenças em casos de alagamentos durante fortes chuvas&nbsp;&nbsp;O Mato Grosso",
       "sources": [
         {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0thVVQtZWZqMDk0UC1Nb3ZJTlVWTzdtYmMyRHdSYVN6cGx1NGxtOGRsWXNfcFBXam55VlhVOC1RNUItTklQakt1SzRrTFMwcmFrV1FqRlJDdnZVOEV1NUpYX3k0V2Z2bnRNQlZpcS1YS3hId3VIeDVfNE5CcFRGTEZ3THc1TDNPS2JKQnpORU5ENEdDTkUxZFFJQ3pGU2E3dVVPVE56VXM5UGp0Y2lBRUJZcGpXMTk0UnFSeTNEbVBmS0cxXy1wTF9uaw?oc=5"
+          "name": "O Mato Grosso",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUxMMEkzYTJ1R3N1cDdjRnVkeXQ1S1JHUmNBVzBDZFRYMUc4U3dibFA5dTRqNl9IYVFIUFJfWHJlVXRMNHRzaFdlSWkxOU9FOW9WQnN2LXBZTWcxcGtIOHVwZkFYaWw1MnFUeVF4U2FHUHoxaEVmbVVqZGFkOWRLOUlzeHFmYkFiYUNWSWRWczRKTUJqYm13dWxIUVZ6aWxick1QR0VFSlNneF9HUVdES1drSlVHUG84dUwzVy13?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hepatite A"
     },
     {
-      "id": "21d2d185defc",
-      "title": "Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1",
-      "published": "2026-12-14T17:55:00+00:00",
-      "summary": "Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo&nbsp;&nbsp;Âncora 1",
+      "id": "0f85e4c9daeb",
+      "title": "Saúde de Suzano reforça medidas de prevenção a doenças após fortes chuvas - Diário de Suzano",
+      "published": "2026-12-17T21:24:00+00:00",
+      "summary": "Saúde de Suzano reforça medidas de prevenção a doenças após fortes chuvas&nbsp;&nbsp;Diário de Suzano",
       "sources": [
         {
-          "name": "Âncora 1",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5"
+          "name": "Diário de Suzano",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQmNmbGplbVhJWk1LX2tTR3JwVDBZejBnc0lqTXA5QUZtQ3k3d0ZjLWRxZkZRallKM3VRcHFsR09kRjRuRWlhWFM4WG54WVV3ME9PV0FhZzZsc09SemNKYVFHUjhsZmthNzhPcWhHWFhmQWFnSXhOQTY2Y1MxNlpQZFFZd1ptbU9qeFBEZnJKQ3RvdlgxQ0ZWV3ZEeDBJMEVPMzZwR1Q5bHFlOHdpeHF1ZzV5NU13eTZhbGhjVk5hLTU3eE9tYW43Y2JDYw?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hepatite A"
     },
     {
-      "id": "fa3c99c3b17d",
-      "title": "O Hospital Infantil Hai Phong inaugura uma clínica especializada em dermatologia. - Vietnam.vn",
-      "published": "2026-12-14T14:09:52+00:00",
-      "summary": "O Hospital Infantil Hai Phong inaugura uma clínica especializada em dermatologia.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0cb0dd3ace9a",
+      "title": "Teve contato com água de alagamento? O que fazer e os riscos para a saúde - viva.com.br",
+      "published": "2026-12-17T17:10:00+00:00",
+      "summary": "Teve contato com água de alagamento? O que fazer e os riscos para a saúde&nbsp;&nbsp;viva.com.br",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGxneHA1NHJTMTZwcnV1bEEzMUgwRXVRal90S2N2eFdxRDlSeFd2OVNlS1ZHbVgzV2JlaUJVWXhYNHZKUkZPWkgwdEFaemtGVW9YZ2RfVDNxMEpDSk9hMDlrYWg4aEx3SFhIYTE3WlhHR041RGh6S2pHbnl3UTFpZXRsSUhKNnRCSzhR?oc=5"
+          "name": "viva.com.br",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSm0zVkxCMzZSaE4zMFp4dWw1N1hOcEdBRmxHRlJXc2JxV0lCZGJlTlRtNWNZS08taGRzMWF1OG9IcHp4Y0E3SUJ4ZS1GWW1BejhaeFcxdlctNWxIVkZ4TEoxZm5acXhMSUVNdWI3SUZJdS1JMF9md3ZzQ3pHbVN4eVRtVnFVdEl1d1pOSTBjMnhEaTZ1OF85LWk5cDY1OTR5NWxRM19SdkNkdnRiS1puN2dDU0ZJdw?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hepatite A"
     },
     {
-      "id": "c779ef27c42c",
-      "title": "Pequeno Hariel enfrenta batalha contra dermatite atópica grave - Terra",
-      "published": "2026-12-14T14:00:00+00:00",
-      "summary": "Pequeno Hariel enfrenta batalha contra dermatite atópica grave&nbsp;&nbsp;Terra",
+      "id": "34b20f51b573",
+      "title": "Enchentes vão além dos danos materiais e ampliam riscos de doenças e infecções - Entre-Rios Jornal",
+      "published": "2026-12-16T18:51:00+00:00",
+      "summary": "Enchentes vão além dos danos materiais e ampliam riscos de doenças e infecções&nbsp;&nbsp;Entre-Rios Jornal",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbE0xVFUxUDFFWlZicEc5WGxQZ1gtTVQ1TFBpXzRyZjVYZ0NXMnBzX2RadFpXZEo0cmpDV29PZE9tdnhJM0kwT2J6Wm1HMnFaaHdyemF2OW1WdFptZnYtVmlLOWhDeUlOSW90WUNnVmZqeDNPNktvNWZHdmE2QUhSQlNCNXBFMEpwV0FJQVZ1YmNSMEVNZm8xRWIzT3c4a0cydDNqV0R6d3B2N1pvSTBEWXlCUGVXZzZfYy1NeGU2TG1wXzUyRklVT3BKR2V5YTN5WkcxMFppUE9Ldw?oc=5"
+          "name": "Entre-Rios Jornal",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaE5BdzJVWGJydFVWdUxrZzFQS0tCZDdxYmpTTVQ5c2VyQXFlLTdJRUgtZ2ZrMUVObHg1d0l2dGlkSnhIbXJVTGpTdE1NV0Fia2E0aDBNZENWRGNFS3NIV1RzdTdReEZlT296ZTRybTl2TkNYa0x5VE8zUHJ5bUpXa3BEY29GcFVha3NR?oc=5"
         }
       ],
-      "query": "Dermatite"
+      "query": "hepatite A"
     },
     {
-      "id": "4c4b4efc8f5a",
-      "title": "Head Spa: por que o ritual japonês que chamou atenção de Kim Kardashian virou tendência? - O GLOBO",
-      "published": "2026-12-17T06:15:00+00:00",
-      "summary": "Head Spa: por que o ritual japonês que chamou atenção de Kim Kardashian virou tendência?&nbsp;&nbsp;O GLOBO",
+      "id": "de4dc27dcd9e",
+      "title": "Enchentes aumentam risco de doenças como leptospirose e hepatite A - Rádio Manchete Rio",
+      "published": "2026-12-14T21:30:00+00:00",
+      "summary": "Enchentes aumentam risco de doenças como leptospirose e hepatite A&nbsp;&nbsp;Rádio Manchete Rio",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0JXdHFWOVV4SktGQTZLTXZ0RlpyZHhCSWpDMHlUc2dOLVRIdUdpTS15eDdFNEt3ODJTa3VCQllxNzhJMHJDWFVBMG1sbUpJZW9jS3FFY0doU1pmeXE0bkRCZEVZeElMaDZaY2ViSGM5R0tPTFFNaGhkTy1MdkZLNE1YYUNYdS0xOFh1bUZWNUFpSWVmY1hKWXlCQlVDNnZZanZCTnJpTHdvM0cxYXJPOHdHMjBfS3M3RUlCa3phR2lrdXp1eVM2MThVOUdEVkJoVTBDWkpRRdIB5gFBVV95cUxObnRDMnlZcUh0Z0ZjQ0djeXRyRkc5eDBYY0xZcGZkOUlaUEk4YUxTdXZ1NklWVkxJSW5ZTWNHTWQzR3BNM1FldnpjaldpdkdFcGNPQmJaLUdnS2JpTnVBN1Z5V0pvMVNjQlEzMGpFTzI1NHprWHpBNi1MWnhqOFFzRDBuZFhlNzA3Y0VNU1NsTUh1eFdLX3lWaWs3bUIySWFVYU00cHUyRVljdUJzQXpTMXZieHJGN21uVm9MeDZnR29BTDlzVjVJNEtKTmsyMlNCU1ZMQndBUU52bGFISjBKNkxVUWotdw?oc=5"
+          "name": "Rádio Manchete Rio",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHVUdTJqY2g1bHk0QkcwdGlka2xuckJXdVBwaHpyQVZJYXR6dkM1M1N4VUZhWjJ1ZTkzaWNxTlM3SjVvd2Q4VEt3eDMtb2JTWkZxOVZwc0R4TUtqcUJBTjlrRFBCOFRFbVNPSDYwRy1YMExHNjlhRDNDcGNtVklWTVVmMlYxZHk2LWZ4VGNNZFY1Sl9hdkZRYzl3?oc=5"
         }
       ],
-      "query": "Dermatite seborreica"
+      "query": "hepatite A"
     },
     {
-      "id": "5e62ac2c630d",
-      "title": "Óleo de coco no cabelo: para que serve, quem deve evitar e como aplicar sem pesar os fios - Catraca Livre",
-      "published": "2026-12-16T17:04:00+00:00",
-      "summary": "Óleo de coco no cabelo: para que serve, quem deve evitar e como aplicar sem pesar os fios&nbsp;&nbsp;Catraca Livre",
+      "id": "78fb777a0ddf",
+      "title": "Alerj volta a discutir criação de Polícia Legislativa após 12 anos - Rede MRio",
+      "published": "2026-12-14T20:46:00+00:00",
+      "summary": "Alerj volta a discutir criação de Polícia Legislativa após 12 anos&nbsp;&nbsp;Rede MRio",
       "sources": [
         {
-          "name": "Catraca Livre",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUJocUR2MUtzOHNmc3VhMlo2ZE1qMEJXN3BSTEpER3EtUHBJcnV6NEFHRmYxVHBjUUxSNkhkeGFPV2FUSjVQaDZCUUx4WmlsNFZ4bWU5WEpTTmF3YlNiWWV2aGoxQXVwaW5XdE1DV3lCa1VGRDcwdHdKZGo1aGQzMzRZbzVMbE8tQy1kZjgxWDM0SXp6cUY5dW93?oc=5"
+          "name": "Rede MRio",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUVhxZkJmR09MNm9hdU5YZWdNQ1VrME9DWWVhWTE5a1pCR3RSR2dVV1JReHJOYUd2QXVMcWVrY3dUbzhUTHFXM3NFWmhfeG5pX1NpWXpUa1JfV29EODR6dkVGS2NLZkdnWE9yYTBaalY0enotWERQa0hPRlh6ZHRpUnV3T2ZTWlg3OEdTMXc3SU9XbzU3d1E?oc=5"
         }
       ],
-      "query": "Dermatite seborreica"
+      "query": "hepatite A"
     },
     {
-      "id": "1ed3f17f10d0",
-      "title": "Tranças no verão: veja como cuidar dos fios na estação mais quente do ano - Gshow",
-      "published": "2026-12-16T07:00:00+00:00",
-      "summary": "Tranças no verão: veja como cuidar dos fios na estação mais quente do ano&nbsp;&nbsp;Gshow",
+      "id": "217d542a4399",
+      "title": "Bomba é detonada a menos de 100 m de escola em Del Castilho - Rede MRio",
+      "published": "2026-12-14T13:53:00+00:00",
+      "summary": "Bomba é detonada a menos de 100 m de escola em Del Castilho&nbsp;&nbsp;Rede MRio",
       "sources": [
         {
-          "name": "Gshow",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNay1CYUxLTGNpOE5jYzFwbUNGSkN4ZEswa1ZDMXFNOXFnaERHZ016QlpNcTYtbFlON0dnbWJBczdSdmxIUTA2TmE3MWRaYmxzNHBwWnBlSDBDVGh6b0pwLWxwdm5YZnZLYldjZmwycTNiTVRXakFXWnEyN3A1VVpQR0g3bFpjaWY3aFNfRWhVQkd1dHRleTIzVTdUS2hpRHhxMHBHOG1QVS1aNWJpa3VGYml5aXZjNDVnbFJMZUVhVUV6UWxEckp6TGpQSdIB2gFBVV95cUxQamVPMzdiVFRnZ21PWFROMHdlNHAwUHNRblJLaHhGaGJ4T09EaTlYT1M3enM4dFdLX3JON2tENEFKYXVsaG5VUEU2Mi1Ua1dITV9NRHZpSzdWaHREM1pibVFleEdqVTZ5a01UT1BodU1OUl9BQ3ZvZ2drWWs5WkVuWmN6OEJGZHpFQzdQdmpxcmY5TW5OazdFb2RUMVVwbHBRem44N05xeUczUXVsdnJkZFlfVHBZSDdIUTlRdFpUdFpLdXNpRTZTcTdWaTlteDRkbXZJQmxBaHFKUQ?oc=5"
+          "name": "Rede MRio",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFRtZWkwSHRWN1FWSmJFYXhsY1dPc3RFMk5udDdDZDJzZE9rU3RQbnRUcmQ3S3h6Sk9KNGRWV3NCczFORjUwMDBVb2RCYmpBeE1ESGhYRXdmSXBVZVRHYWhQb1Fid3BsMEdES2t5RU5ZN0N4cDI4S0J3VUs1cVp0bGhOQURHZnVFVlNCVQ?oc=5"
         }
       ],
-      "query": "Dermatite seborreica"
+      "query": "hepatite A"
     },
     {
-      "id": "34d117fbb1af",
-      "title": "Dermatite seborreica: causas, sintomas e como controlar - Terra",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Dermatite seborreica: causas, sintomas e como controlar&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0w4YXFvYTBxLTVIYjI4X2ZsMlRaVjE5ZUxTZTBTZGZHaVBCUkEzdnF5SHhGQ1pNOERPWV9RYkJPbUc4U1c5QUJ4bC1ReUFrb1Z3SnlfQ0VKSXlGMkNzSTMwcXV5ajViV1VlOW9zQmlGMGw0eFdWeWpLb1JMZW4tSldYSzJEVXpkNVY3c2kybXlQdGhJVzdXQnVaanZDVXIzUXR0MnV3VEUyT2FxTW5BQ2RVSlhRRlR1UWZxWWdHb2VIdS1kUEJjQjRSZnhNNlJFR3k1Sg?oc=5"
-        }
-      ],
-      "query": "Dermatite seborreica"
-    },
-    {
-      "id": "5ce989276104",
-      "title": "Câncer de pele: treinos outdoor pedem atenção extra à proteção ao couro cabeludo - Assine Abril",
-      "published": "2026-12-13T23:50:00+00:00",
-      "summary": "Câncer de pele: treinos outdoor pedem atenção extra à proteção ao couro cabeludo&nbsp;&nbsp;Assine Abril",
-      "sources": [
-        {
-          "name": "Assine Abril",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LVUd4QzhXMG9UMHQ3UGd1MFFBZkM2cFpCdy1TQ2R1aXVTZ0JDeFFQQ0pDT09mcTU1UUFPMmZpQzVNaHhzeFpHMkUyQjJfYThsVzhsUGpnT1hMTnBhbFIyTXBSTDcwb24zUUliRUxaWExJUDgxSkZLWkZaUmU?oc=5"
-        }
-      ],
-      "query": "Dermatite seborreica"
-    },
-    {
-      "id": "9a64d3a9bebe",
-      "title": "Usa Mounjaro? Médico orienta sobre álcool e alimentação nas festas de fim de ano - O Liberal",
-      "published": "2026-12-18T11:07:48+00:00",
-      "summary": "Usa Mounjaro? Médico orienta sobre álcool e alimentação nas festas de fim de ano&nbsp;&nbsp;O Liberal",
-      "sources": [
-        {
-          "name": "O Liberal",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVHZnpVU0JTX1Z2RnNPRUR1QkdJWmdNQVdscGRRNjZtNjZvX19EOFRsN2NyTG9EYWVQeEl4M3ZPVXVTb0RjcXh2QnJZVXZnZG90b0Q4Nm9ZeDRKQnZUSjBYWHZTWGtBZGp6NXpqQkJfek5raTJGMTNhcEIxS21aNWVkVlVfRndZZ2stU3ZQLURjR2FmM3dkbUdCSEpNSU5lWmNPR0lWRG1WVXY1UWVJSzhYeFRQVVotamIxZw?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "327527a04116",
-      "title": "A fumaça do tabaco afeta os olhos. - Vietnam.vn",
-      "published": "2026-12-18T00:43:16+00:00",
-      "summary": "A fumaça do tabaco afeta os olhos.&nbsp;&nbsp;Vietnam.vn",
+      "id": "92d96651a7d0",
+      "title": "Principal causa de câncer de fígado: médicos apontam sinais de alerta. - Vietnam.vn",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Principal causa de câncer de fígado: médicos apontam sinais de alerta.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80a25tbXhNOE9obGFFNmIyUDhRRENLdm51bWptMlgwT0FVbm5yZk1POWk0Nk8xMVNLaXJxUDRfb1lxazQ4OUZpZU0wV0gzVzFNZFlucUZBWmVTWTItRlJZMjByTjBFQVZLZnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUo5ZjV5MDNEMVV1YWRyTG94T3JQQ1Rnb0szbXBtajc2MDZkV3hHRUZ2MWN5b2xjV0hCZG4wWF9PZlREVkNFTDdnSWpWLUVfZ0dzNkc0YzNmTEZkcjYyWkRVQ0Vqc1U4U21RcF84X2ZpY0pHVHRTWEJJOVhxZUtCWFVGWDh6Q19jby00SmVSYk1JM0dGZGZB?oc=5"
         }
       ],
-      "query": "Doença ocular"
+      "query": "hepatite A"
     },
     {
-      "id": "30e7646d8bdb",
-      "title": "Leia a Bula: Comida funcional na ceia: chef mostra como adaptar pratos típicos sem perder o sabor - Portal do Holanda",
-      "published": "2026-12-17T10:34:00+00:00",
-      "summary": "Leia a Bula: Comida funcional na ceia: chef mostra como adaptar pratos típicos sem perder o sabor&nbsp;&nbsp;Portal do Holanda",
+      "id": "7ea4233ba7c8",
+      "title": "SÃO GONÇALO FOI PALCO PARA DO ENCONTRO NACIONAL 16º ENONG HV / TX - O Gonçalense",
+      "published": "2026-12-12T21:04:52+00:00",
+      "summary": "SÃO GONÇALO FOI PALCO PARA DO ENCONTRO NACIONAL 16º ENONG HV / TX&nbsp;&nbsp;O Gonçalense",
       "sources": [
         {
-          "name": "Portal do Holanda",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT0ZyWlhWNXN0UWNfY3RkQzVibFVhQzJDdjV0R1p4LUxESWdBQ1pmZHhtR25WOHVuVG9rSGtRTGlPQmwzbHJiU3hCbXJmNVRhRGZYaEFWb0RBUFJJZDNaYV9Ga2FwdmRXQm4xMHhaOV9jS1ZLS0RFZ1BPNC04R0cyYl9ublRGWkV0NTNWaGhYNE5iVU4tMFFpWUVCQzVsQ29xc25ualU3NFhmWWluNEJtM0dLek1Fclo1LUpvaEN3V0Fla0dLYUdQV3ZWSjJnUUppU0l0am9yZlE?oc=5"
+          "name": "O Gonçalense",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTZSd19OQm1VdGsybDc2aU1sYlhOQ0hYRGpySXFET1BTMUJTbDhTSzdaWnpwblVBN0hRV2tiVDI4ZDNtbC1mc3dtTzdXRTNrcU1CcGNlTTJoSEhNZWtSd2c5NHFqOTY5NmNjNDgzWl9iWi1LRWdKWXVJYXA1Rm1ZNm9JQmw3bDJ3bTRXMnphVDV6X0ladGJ3UkJCazh4dw?oc=5"
         }
       ],
-      "query": "Doença ocular"
+      "query": "hepatite A"
     },
     {
-      "id": "75f13e0adb29",
-      "title": "Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina - Ceará Agora",
-      "published": "2026-12-16T11:45:19+00:00",
-      "summary": "Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina&nbsp;&nbsp;Ceará Agora",
+      "id": "b489eabb3858",
+      "title": "Ufes e ICEPi lançam Laboratório de Inovação em Saúde e consolidam parceria para outras ações - Universidade Federal do Espírito Santo",
+      "published": "2026-12-18T20:25:00+00:00",
+      "summary": "Ufes e ICEPi lançam Laboratório de Inovação em Saúde e consolidam parceria para outras ações&nbsp;&nbsp;Universidade Federal do Espírito Santo",
       "sources": [
         {
-          "name": "Ceará Agora",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5"
+          "name": "Universidade Federal do Espírito Santo",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEdMWmRWaGM2N0lDNm5ZYkhtbU10YTdPWHZrQVR0XzZQb2lPLUFkNUdmUzlQc3lkbV92Z1k5aG5MYnlQZlYwOHhJZGxYZnllal9LbWlXZkkzd0tQcDRDaDJzRkxiVlBuYWlIdXl3ZTh3UXM3LUJ1by1kRVJZX0o0c2NlSVNzUktOSW82OUxHNmtJQThsVGQ3bkI5bVdLbW9jVEFPb1F3MGR0eXM0cXVmaG0yRTZwQQ?oc=5"
         }
       ],
-      "query": "Doença ocular"
+      "query": "hepatite B crônica"
     },
     {
-      "id": "9cfd8a71638e",
-      "title": "Pálpebra tremendo? Estresse, café e telas podem ser a causa - Rede 98",
-      "published": "2026-12-15T22:00:00+00:00",
-      "summary": "Pálpebra tremendo? Estresse, café e telas podem ser a causa&nbsp;&nbsp;Rede 98",
-      "sources": [
-        {
-          "name": "Rede 98",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3ZYdmxTU1RfSUF1OF9VTk1rZk9TMTZ6d1lCQUJ5WTFtc0Q2NHhFRmV2UDZhZXk3RUIzRTNtZzRNeW50RzJhMHZZb1MtN1lackY4TTJ2QU9EaElNNFlCZVRNbjduNGQtVWlqRGNLUzdYLWIwNWpzb1hSUlNWMUhfRzE0dlhIZzdXTGVXOGNucw?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "bf7313055991",
-      "title": "Estudo com pacientes com diabetes aponta que 41% têm alterações renais e 29%, na retina - Estadão",
-      "published": "2026-12-14T23:00:00+00:00",
-      "summary": "Estudo com pacientes com diabetes aponta que 41% têm alterações renais e 29%, na retina&nbsp;&nbsp;Estadão",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjVvVEh2cjM1ZVo1eVhSdnVpUkJMQ0diZmhDaVhXWmtsYUEzdWVUNTVPWVQ3RjIzRTFXSHgwNTJkX1lGZldJOUhvenl4WTZMZUpINnQ5aUl4R1F4LWJIRk1QeWNVWVNMSzcwTVlaWmx3WXRqeUtHOVp6OEhmZmpNbjQzX3V4dEd5cUJGS1NSa3BPOXFmTzNuZ05BTHp2NWRxMlctbS03LTYySi1HWTFJMlptRVIwcldBckZ2a3o4LUlKS2lDRnZXX1M0OHlyQS1yb0VmdTloSUFVd9IB3wFBVV95cUxPRnNfbjdZdTFkdkplbjFhM1dKT1NfSDk2SVBfdWZpZW9kT2Fkd3Z1X3NwMkhrQV9KY1ZBODMxbTFjVlg4dXhrcEh0VU83SlJqc0RUVThGMWZRSGtEQV9HMFdfSzJxNDhTazdjbkdBREo2YmdZX0N3cUJpbEduNXBVN1hwUEM2aEpQWFZMOEhLOXdfQ29yQTI2VkZtbUdtYmJlY285RDg3N0ljZF9YckJMdUtKX3g5b1d6bVlZM242eVJxWGtrNU1Ec2hFaDB3MnBuU3pwZzcwOUJUU0JldW5j?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "1c3287abdbb4",
-      "title": "Editores genéticos compactos bloqueiam doença ocular sem cortar DNA - Tribuna do Paraná",
-      "published": "2026-12-14T15:07:00+00:00",
-      "summary": "Editores genéticos compactos bloqueiam doença ocular sem cortar DNA&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "1d83de712f32",
-      "title": "\"Não esperes por sintomas\": médico diz-te o que deves fazer para proteger a tua visão - versa - lifestyle",
-      "published": "2026-12-14T13:21:10+00:00",
-      "summary": "\"Não esperes por sintomas\": médico diz-te o que deves fazer para proteger a tua visão&nbsp;&nbsp;versa - lifestyle",
-      "sources": [
-        {
-          "name": "versa - lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU1E0VXdZbVYxNklQaW1zZ1h4dEpCNUtfeURBcDNRVElRNThwN0UyTzZpeFRDcVpOVGItRVh2ZGpuNTMyeXRoblZSX01nMXEyLTI4NmVyamVEaEpNUGxaZVZHSVRJSG40YWxmMW9rN0l2RklmWkd1WFF5aUd1OWIyQklVZ1AzQ2xsVjhqY2FrZjQ5Sy1aM2ZWQ3Npb1ZMT0ZtSlJDZ3VBQ0dySU05a3lOQW1PNUEtX3VBQWdhdHBlejFDUGVXTFc0ZDFQajJjVHQ1amZLX0Z1N2lCOFRBWGlZRnNwNm1ISUZtclgtb3VrWQ?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "8d01e49eb92b",
-      "title": "FDA adiciona perda de visão à lista de raros riscos das canetas para obesidade - Jornal de Brasília",
-      "published": "2026-12-13T13:04:11+00:00",
-      "summary": "FDA adiciona perda de visão à lista de raros riscos das canetas para obesidade&nbsp;&nbsp;Jornal de Brasília",
-      "sources": [
-        {
-          "name": "Jornal de Brasília",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSUxIUHdLdVl2czJaX3NDQjRBS1pkNVN4aUhlX2dYaDM2U2RkeVRkMHhSLV9iZUt5LVhlR25pSWgyS2RhamdXeVFyS1Z6ZWZ3RXZ6T2k3VUdIQ3JseGtTejRVWVdqWVBJVTVGa2hSdzktbFRsOTdNN2VkSDJCS2NVTlFpVlNiOFlubWxsTE1iNVNQUi1Oa3g3V0otWHd4RnlSQVFlTVVzaFRRWDZKMlJBRmxXcE96OEZhRVlnbGZXbmRkYlVD?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "82f1f42bc53d",
-      "title": "Amor animal – Leoa fica cega e sobrevive mais cinco anos, com a comovente ajuda das filhas - Expressão Rondônia",
-      "published": "2026-12-12T15:42:28+00:00",
-      "summary": "Amor animal – Leoa fica cega e sobrevive mais cinco anos, com a comovente ajuda das filhas&nbsp;&nbsp;Expressão Rondônia",
-      "sources": [
-        {
-          "name": "Expressão Rondônia",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXpqUU54MElWRHJKUUE2V0xVRzJjclNSMlMydVl0dFJuZGMzLXRJNlJTZmJuX2g2TnItcUJVS1VRNmpuUDR2TDhUUTlZQzRjakg5S0RjSk5xRzJxYndodXpMUkFGWFoySlZMX3RzOTN1Z0dGUE9RbWRib0I2XzFTYUE2aGdOSGFWaUMyeUhlYVNIQ2pfalowdHJQYzNqMlY1QXplRDg1aHY4d0FlN0MxSFVVQXBvUzFBV2dPX0JB?oc=5"
-        }
-      ],
-      "query": "Doença ocular"
-    },
-    {
-      "id": "f0efaa46e6c6",
-      "title": "Melhorar a eficácia do tratamento e reduzir os custos para pessoas com doenças pulmonares crônicas. - Vietnam.vn",
-      "published": "2026-12-17T12:51:06+00:00",
-      "summary": "Melhorar a eficácia do tratamento e reduzir os custos para pessoas com doenças pulmonares crônicas.&nbsp;&nbsp;Vietnam.vn",
+      "id": "941cdd3dc862",
+      "title": "O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado. - Vietnam.vn",
+      "published": "2026-12-18T02:48:22+00:00",
+      "summary": "O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2FzbHQzQUFIcmR1Q0s4TThXUlVrWm03bEVMbnZwSE4xMHpNTEUtckZZNnd5c1J4MG5kT0JVYlBaUHI1MHZ6cEFPODNSMS14bG5kZlJQZkRINFNJSm5xRnNUc2JaZUotWTU5MTNLQlgzYWowWVc0ZzgySk92c3puSTVER0ViSTl5YldoSHhmdURYVzk3LWRKT1FaSXk3TkU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5"
         }
       ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "b48111c4b790",
-      "title": "DiCaprio lamenta morte do cacique Raoni: \"Privilégio aprender com ele\" - O Bom da Notícia",
-      "published": "2026-12-15T15:22:00+00:00",
-      "summary": "DiCaprio lamenta morte do cacique Raoni: \"Privilégio aprender com ele\"&nbsp;&nbsp;O Bom da Notícia",
-      "sources": [
-        {
-          "name": "O Bom da Notícia",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTTVZTW9QcEQtaFUxZ185ZHRVNGc1dnIzX3J2SjcxZm9wRXBIWnREdUNwTVNzWmNYbHBRU1lsZ1BfN0dRUHdidWJiLUllLVUyNUdGSnBST0xmeWJlUlBSX2xqRldYTV93U2tBZktORTloZUdiUlZPMWdzaVFteUZRTHd2eUxxYXg1QWpXMEt4OEpXODFDVkY3R19NSEJuZkRmaFFmLXBMMGd1clFBMVpuRjVURWxuZzU0SWc?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "25a53e7610cd",
-      "title": "5 grupos de pessoas que devem fazer exames de rastreio de câncer de pulmão. - Vietnam.vn",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "5 grupos de pessoas que devem fazer exames de rastreio de câncer de pulmão.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "eb7894054954",
-      "title": "Comoção Internacional | Cacique Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas - Blog do Anderson",
-      "published": "2026-12-15T02:34:10+00:00",
-      "summary": "Comoção Internacional | Cacique Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas&nbsp;&nbsp;Blog do Anderson",
-      "sources": [
-        {
-          "name": "Blog do Anderson",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00bFlmb3R1N0NXc3VmMG04NzFKWVJoMFU1SjdmUmVwUWFsMVdteVVWUW1XblZQcWlsMnRRbGtRam1OU0JqUFFuZUU3dHlsY04tVzVhdkxJYmxDb3ZNbWc?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "d263f062c5d9",
-      "title": "Morte de Raoni, aos 94 anos, leva Leonardo DiCaprio a se despedir do cacique nas redes - InMagazine",
-      "published": "2026-12-15T00:38:31+00:00",
-      "summary": "Morte de Raoni, aos 94 anos, leva Leonardo DiCaprio a se despedir do cacique nas redes&nbsp;&nbsp;InMagazine",
-      "sources": [
-        {
-          "name": "InMagazine",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ESWpnTnl3bXFIVGNoSHppbHNpU0J3MTdRNHVERE56VVhqRkN1RVpiaGd5U25ERkhadHJjdGlxUHV5b0gzZENOTlFPUnZhWnFJVnVIS2thbkFkc05BNy00WGtnYmtBdTBuMHJrYWVIekVQM0gwYmx2V1JJMzI?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "984bf4b7a3d6",
-      "title": "Leonardo DiCaprio lamenta morte do cacique Raoni, aos 94 anos - Portal iG",
-      "published": "2026-12-15T00:31:26+00:00",
-      "summary": "Leonardo DiCaprio lamenta morte do cacique Raoni, aos 94 anos&nbsp;&nbsp;Portal iG",
-      "sources": [
-        {
-          "name": "Portal iG",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY01Md0pVRUl2ZFVSYU10dVdrTGhWWVRHWFhJZlNsdEU1OWFQU0E4WGxLZ1gwdHN6QWpTb1NQaTZjRm1hVVZwYi1MeER3VFBlYW9pUWkyVm50WGVvR0lGVnhRcWxyQy14WWd5clpBOHZpSEFzcjJBaVFQTU8wLVBSTlNHaVlUQQ?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "5d18673a1165",
-      "title": "Cacique Raoni morre aos 94 anos - Diário Gaúcho",
-      "published": "2026-12-15T00:14:24+00:00",
-      "summary": "Cacique Raoni morre aos 94 anos&nbsp;&nbsp;Diário Gaúcho",
-      "sources": [
-        {
-          "name": "Diário Gaúcho",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVVuTGhzd3NQNjRkc2NfMDZ6M25aWjVLVGdicGlBVWlrSXhpZ01lM2Z3Q0F3elkyYmdGUWdLNWt1TDVGZXpyam9oVVV6YWVyUFYtSzBtX1czeVFtMHpvTHZIZld0UWNHRWtZM1JjbXIxc29vcjlPNld3bHN1OHk3dmMzYnhONElOcjhpSzRxNDFodUlMb2ttY3pMOUc3SHk2WFplOXA3cFJFMU15OGF6bUQwcmNHanowaVhsdTBzb05zQQ?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "b7bca056f905",
-      "title": "Morre o cacique Raoni, líder indígena que ensinou ao mundo como respeitar e proteger a Amazônia - Blog de Assis Ramalho",
-      "published": "2026-12-14T20:21:00+00:00",
-      "summary": "Morre o cacique Raoni, líder indígena que ensinou ao mundo como respeitar e proteger a Amazônia&nbsp;&nbsp;Blog de Assis Ramalho",
-      "sources": [
-        {
-          "name": "Blog de Assis Ramalho",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1BHakpXMUEwdE5WRkZMSDAzN3pmTmFab0Fwcnc3WHBhSWNDVGVVc3BkVmd4eGkwUExuVlBBV090UmxpR3NJb2pDMWc0aEw5UHNGNzVZWWRiMk1kMXhKcWJhRENHOXhEYXIyaEE3X1RFQW9VZDQxVng2djRoWmJCenQwLTNkd3NW?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "c8481a4e6731",
-      "title": "Morre Raoni, Liderança Indígena Kayapó Reconhecida Mundialmente - InMagazine",
-      "published": "2026-12-14T19:51:32+00:00",
-      "summary": "Morre Raoni, Liderança Indígena Kayapó Reconhecida Mundialmente&nbsp;&nbsp;InMagazine",
-      "sources": [
-        {
-          "name": "InMagazine",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xWG95d21qZmVCNzR5ZGJQT3FuSi1GUlJxcmxoVHN3d05kd29sOWJmM2ZKSVpxcTc2VUJDNnZrUkQyNlhHcEw2SDE3a2JIU084VjRfeTItaHFmTF9Ic0dLUGRTT0FyY3Z3UGczWnFYLTkxcldIcklZ?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "55fbd33c80b8",
-      "title": "Cacique Raoni morre aos 94 anos e deixa legado na defesa da Amazônia - Portal iG",
-      "published": "2026-12-14T19:49:53+00:00",
-      "summary": "Cacique Raoni morre aos 94 anos e deixa legado na defesa da Amazônia&nbsp;&nbsp;Portal iG",
-      "sources": [
-        {
-          "name": "Portal iG",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KM3QwMXBzN0RXOGN6NmhUWFEyX2s4SkJmUjhrY2lNTzhmNExMY3pkb05xeGVSQUl6ZWd0cVZ3bGJaYks5VFpfX1ZhMmEyY3JKUzlzQm9CVXV2Wk1ma3pOUjdVT2JyM0xIQkdObFVhQVc?oc=5"
-        }
-      ],
-      "query": "Doença pulmonar obstrutiva"
-    },
-    {
-      "id": "21c91db4b324",
-      "title": "Juiz confirma derrota de Mick Mars em processo contra Mötley Crüe - Igor Miranda",
-      "published": "2026-12-18T12:55:06+00:00",
-      "summary": "Juiz confirma derrota de Mick Mars em processo contra Mötley Crüe&nbsp;&nbsp;Igor Miranda",
-      "sources": [
-        {
-          "name": "Igor Miranda",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVUwbWdUTkpXMHBGVHhhQ0R4c0czbXBpVVE5NFBja2xVWUJzWldtVXRwOVJwWVRGTExMTkhXbWFTcWpObVVBTzRFUUtRNVg3MDFHWEtIWU9fNmVtNzZWeVhHeDhSLVVucDR2aDBPY2l3aTQ5cWhMN3Z2YmhFX0tWaVBUaUhpRUliMHdyT1AwR0pSazZIMmlJcjNGeWhNRzZFcDZ3?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "a0461781adbf",
-      "title": "Pesquisa do UniSALESIANO de Araçatuba ganha publicação científica nacional - RP10",
-      "published": "2026-12-17T00:28:00+00:00",
-      "summary": "Pesquisa do UniSALESIANO de Araçatuba ganha publicação científica nacional&nbsp;&nbsp;RP10",
-      "sources": [
-        {
-          "name": "RP10",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTdJMmppZkE2TEtaS1ZPQk9WWmgzeU16am9MTTRNTjEwa2FHRmYtUzEzcUVEZFBPdk9mMXRCejlLekhua0hOR3VLdDNiRzdHOU96YklnSmJfZW04cmtDbmpWdkYtSFVxTDA0VC0xeExpVDVwRmpfTkRZbXEyMVpMN2JROTVidEdyZXdqaXpoaDU2c1QzQ2VRWElxaEVzSm9KU1NfQjJFV0lveW8?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "273482a7d74e",
-      "title": "Pesquisa acadêmica do Unisalesiano é reconhecida pela Sociedade Brasileira de Anatomia - Hojemais.com.br",
-      "published": "2026-12-16T14:51:00+00:00",
-      "summary": "Pesquisa acadêmica do Unisalesiano é reconhecida pela Sociedade Brasileira de Anatomia&nbsp;&nbsp;Hojemais.com.br",
-      "sources": [
-        {
-          "name": "Hojemais.com.br",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOenUwbWpxSEJlaXpsczY0V1QycWpNMVg0NzhqWHV1NDlUQTNaSmZpMlJtRmZEWWYxV2V2b3VDVnJLUmF6NWpFRlZLb3lFNjNUNXV3ZmpqODB3UHotX1lmbUxvaDRxSG50WXpRTUdtOEFJTlFuaUFjdHlxX3dYM1pIdkNpdHRqcks3Y3ZFVnBFQmY3WEhqdTIzZW9VbF85Z3Y5OGRva2JCbl94LU9tMFFad2JucFhZY1pVWjNSb3I2aU9ZcXRjb0JnNXg4NnQ1a0Q4OXFpUkpOQ0NmTVVRYVM2N1dPOVlxRFdYTGc?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "2aa7b739a930",
-      "title": "Após investidas românticas de Zé Felipe, atriz portuguesa empolga fãs ao desembarcar no Brasil - Terra",
-      "published": "2026-12-14T15:30:00+00:00",
-      "summary": "Após investidas românticas de Zé Felipe, atriz portuguesa empolga fãs ao desembarcar no Brasil&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPejRmMWZlbUMzMVB3QlZIOUtZZFFzclVxVV9XMXpiY0pGSlhiQkw5QUY5SlRiMktrZTB2Mmx5YWhqZWFCOXRNalVjVWNmcEtJQ3JpSzJOQl9Xa0s5Q3hsOFZpWW5Nb1pQQWhEc0dnaFpuTGppN0dWUXF5UVd4TXpRcF91dXp4bjZybHJqN0J0NWFBUEV5SHJETHpqZG02NzdhZEZsczNHYl95SkFBU0FjNnllbnVIeG4tcklBeldyaWJudVk0akkwVU5JRmN2bElFUVhGYmZ4a2xiRTVMcWZ2WTZJNXhoUVZINTNJMmpST0ZWdnIwRVBka1ZsT0pwTERtV0VVZlA0MFBIeU0?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "c640e5797838",
-      "title": "Reumatologista Dr. Manuel Rocha Crossetti atende dia 22 em Santiago - Rafael Nemitz",
-      "published": "2026-12-14T10:10:00+00:00",
-      "summary": "Reumatologista Dr. Manuel Rocha Crossetti atende dia 22 em Santiago&nbsp;&nbsp;Rafael Nemitz",
-      "sources": [
-        {
-          "name": "Rafael Nemitz",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1ZWhlS25kT0FJMklONU9WNGFrUXcyQUtjTTFoTXd2cmU2OE5kVWJ1RlVEV0Q1eXlQMVBtLWdQdjZsaGVpZmtXTUtHbmRrY1UwYlcyMzBSbm5vU01vY0xlSkFLWlNPNWlyYmNFNmpvb21rT3Yyakp0WXZ4dWs?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "99f5cf9487c9",
-      "title": "Medicamento no Tempo Certo - Biored Brasil",
-      "published": "2026-12-11T15:29:25+00:00",
-      "summary": "Medicamento no Tempo Certo&nbsp;&nbsp;Biored Brasil",
-      "sources": [
-        {
-          "name": "Biored Brasil",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Y1pWejEzV3dfNHYxNER3YUs5ekYyQjBleWM0ZU1MLTI1SGR2UmJhanVxUVJBRGZkYk02M29ORmF5UmM0bDBvcC1GUXBEQmR3X2dESTIzSWxnamExTDVrR1kyT1ZvTk8xUUxoaTlR?oc=5"
-        }
-      ],
-      "query": "Espondilite anquilosante"
-    },
-    {
-      "id": "84c098629d72",
-      "title": "Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu - OneFootball",
-      "published": "2026-12-18T08:21:05+00:00",
-      "summary": "Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu&nbsp;&nbsp;OneFootball",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "d0242ea3e86b",
-      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts” - IMDb",
-      "published": "2026-12-16T18:59:49+00:00",
-      "summary": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”&nbsp;&nbsp;IMDb",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUUZ2VmtpME9yWVNmTnMyLWNoTlBidGNLTTUxeVNKY3RzMzRiWXduTVhjQmY4NmJxNkwzcmRacE1KOG1Id3RwRTAzbGRLZ2wzRlJVRXlOTHVCcDIwekdZeS1HQmhiXzRDZlE?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "c145e50e7d29",
-      "title": "Orionis Quarters — Indicador de Dr_Zain_Al_Fayyadh - TradingView",
-      "published": "2026-12-16T17:15:52+00:00",
-      "summary": "Orionis Quarters — Indicador de Dr_Zain_Al_Fayyadh&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gek5WXzRKYkdocUZQN1p0azNGbE1ocHMwcHJZM0JfUHZGTWw0cVhRT2g1eXY5UHlNUUZXSFltVVZyQk56SU1PQjU0R0VBTXBSN3RKaWVIbVFKeGxSdUZkSzhwZWdqRFJsSmotRw?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "ae2473fa315d",
-      "title": "Jeremie Boga fires in fourth goal against Udinese - OneFootball",
-      "published": "2026-12-14T13:47:58+00:00",
-      "summary": "Jeremie Boga fires in fourth goal against Udinese&nbsp;&nbsp;OneFootball",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjY5NGZ4a3lSSFJJMF85enh3Mk90VTZTSkRrbl9ac2pxamNkclExWnRQdEpHUmFOdTMxbkF3LW9Gd2M5OXhwZ0R5VzFLRzY3WVA4LUhBeE5fZ0VqWjdWVXlza2VHNzh6VHhnWVR1UUR4RzRGM0ZWV1FPcmoySGYzZ2k1UTI5RmUydHJBX3F0WlhMa3puSDlZcWNn?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "763ab01f0573",
-      "title": "Sullivan fires on the rebound in Jamaica friendly - OneFootball",
-      "published": "2026-12-14T11:55:45+00:00",
-      "summary": "Sullivan fires on the rebound in Jamaica friendly&nbsp;&nbsp;OneFootball",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkF6TmRoM0FDTXlwMmpseHRaQTN1MUtVZXhjRnc0cjhkUm9OTnIzQVhtSDFHdms4OWVuRXV5OENXV3M1UTcwQWdDdHJSc1Q1WFV6YVcxR3o4OVl2TG01d0Y1cG13bnp1MTZpSUdDWXRud2xoalRvMG1RZXBMSGxxbGt5V3dGZDF1MTBCU0M4aFg4eHlTVDNjMkNR?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "66e5fa8c81d5",
-      "title": "O que acontece com Tóquio e Rio no final de La Casa de Papel? - Mídia Paulistana",
-      "published": "2026-12-14T13:47:44+00:00",
-      "summary": "O que acontece com Tóquio e Rio no final de La Casa de Papel?&nbsp;&nbsp;Mídia Paulistana",
-      "sources": [
-        {
-          "name": "Mídia Paulistana",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzdCcUM5MXhHQktLODdYQ1A1ME00M3piX3dfaU44OTk5TjJzOTBHQUN5c2JDMUVmZ1hCRk9oVGR2UWkwM2tpWXViSEs2Q2FSX1Q2Z2J1Nm1BOTF0Z1ZJVHVJeXQzaDM0OW5iMFNxNElJeW9xUEF2MFAzc3RqQ3lCaERfQW5maUFmampiVkdSUlJBSHV5WnZn?oc=5"
-        }
-      ],
-      "query": "GUNA"
-    },
-    {
-      "id": "fa8ac9f90584",
-      "title": "Saúde pública no Brasil em 2026: da prevenção à continuidade do cuidado - Correio Paulista",
-      "published": "2026-12-18T03:07:00+00:00",
-      "summary": "Saúde pública no Brasil em 2026: da prevenção à continuidade do cuidado&nbsp;&nbsp;Correio Paulista",
-      "sources": [
-        {
-          "name": "Correio Paulista",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3ljSEF2OHlVZEFQUFI3b3hlODh3cHhPUFlIcVItamdwcUpNNXZmRnFFNGpoMGhqenh6Nm9hWDF2ejcwbWp1Y2o5OXVmNUhSdnpaXzFGRk1PMWRXaEJMNDczSVdCcUFCMjFMbU5XMzJFQWc3aS1UXzNTRVFEUllMMU4yb01yYlMxZ0ltUHZFMkszdHNLakdnWHBBOWxwcWVH?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "7083776f7978",
-      "title": "Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase - JBNEWS",
-      "published": "2026-12-18T01:56:42+00:00",
-      "summary": "Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase&nbsp;&nbsp;JBNEWS",
-      "sources": [
-        {
-          "name": "JBNEWS",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "203e6c6e5de7",
-      "title": "Remédios de graça no SUS para crianças: veja as 7 doenças contempladas pelo novo programa - Terra",
-      "published": "2026-12-17T19:20:00+00:00",
-      "summary": "Remédios de graça no SUS para crianças: veja as 7 doenças contempladas pelo novo programa&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUEpHZ3NSTW4yaWJ0YnFGNnR5V19OTDVNdmdYRHhmZXpRUm9naC1PdkpJZmoxQTB4a2FXWjd6VDhyQ3dqc0pKbUxkWXdWNHk4UkVBZTNQazRianVZMzFxeEJzNXNnRXg2SWVER1ZMTHA0RjFGVTJtNWxtc3NTaWVoUnExVG9iQW5QelFhdUZ2bDB6QlRUWThDU3JKSFZqVjJld2ppV3F3Y05iSGJUSGl5eHNUTWl1RUhMdDkzWnpxSkZEUWE4eWpfX2M2NERDdGU1bF9XaFMtekZ4QTNGV3c1eTJLMC14U3YtNDc4b0ZtUU9oRUZFaEFCWlJGWTdDaU4wUUtYYXBWZUJUYzA?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "9006a3989260",
-      "title": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal",
-      "published": "2026-12-16T20:26:09+00:00",
-      "summary": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania&nbsp;&nbsp;Governo Federal",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "1ca6f85ac57f",
-      "title": "Comissão cobra segurança e preservação do patrimônio histórico do Hospital Colônia Itapuã - PT Assembleia RS",
-      "published": "2026-12-16T17:32:43+00:00",
-      "summary": "Comissão cobra segurança e preservação do patrimônio histórico do Hospital Colônia Itapuã&nbsp;&nbsp;PT Assembleia RS",
-      "sources": [
-        {
-          "name": "PT Assembleia RS",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUVBaeW03Qy1WMF9LbmpZM2F0RlVINEFZRjRLclUyZEJEa0k5T0Z1QWszRUhvUWRqT3BYTW8xd0VOaEpjVVNCWUdZYXI4ZU1QekFQUG1pNENYT1NTam1WWUpXbGRIT2hQMmozUnQ5NzN1Y3BWQjBjOTFFR050TDl5Q3NXTlFvTk1zZWMyOWZtYUFkSUVBUThYNkZVQTZ4S1NTdzNPMTFvNXJIYzR2Ul9yQXNicDQxa1BrN1pFSk5lbmZ3c3Q1VUNpSXNOZw?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "9910e26d9a88",
-      "title": "Farmácia Popular terá medicamentos líquidos gratuitos para crianças; veja quais doenças serão atendidas - Jornal Extra SC",
-      "published": "2026-12-16T16:22:04+00:00",
-      "summary": "Farmácia Popular terá medicamentos líquidos gratuitos para crianças; veja quais doenças serão atendidas&nbsp;&nbsp;Jornal Extra SC",
-      "sources": [
-        {
-          "name": "Jornal Extra SC",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0xzNTNBdTh0Y2dfcnFOTHlyUWYtSW9KS3pZZk1FM2VMQVFzNDFlYzF2MGZBUkVuS1M1WEo4THRyakhkR0ZmbkRBRDRYY3ZPRzFKM1hSV2ZaYklYMEtoT3d0LXpQdUZGOU9UMFR5RTcxRGtaRW9QeVNvOTY5WEtMWnoxdEdwTU5lZHRYMmZZMkt5OGNHZXI4V0FUZHR5VXFVN0stZTJmSEZySkF4Uk9RVmhWaW9yV0llVUY4X1ZyOWlaSFpNOU9iNnJvb0M4MmtvZjYzLQ?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "13fa7ddcb5c1",
-      "title": "Farmácia Popular prevê remédios manipulados para crianças; entenda o que falta para começar - Belém.com.br",
-      "published": "2026-12-16T15:45:37+00:00",
-      "summary": "Farmácia Popular prevê remédios manipulados para crianças; entenda o que falta para começar&nbsp;&nbsp;Belém.com.br",
-      "sources": [
-        {
-          "name": "Belém.com.br",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOURfUjdSVGk3WGpWblg0Zi1wTGxaNlBjdGdibENaVkJuaUdaOFRJalYzdUZWMHVDcDE4Z3h4dmJyb3A4d1E2ejY2TXdGR3dTTkhBbHNtVF94QndGYzZKWVFTQXMxWUFsMlc2NnNVc2VWSHhQTlRQSU1FZWYyWEowb3B0NEg0T3RvcThzd01mR1FLZTRMVkFGdGhBaUxfRHVvRG5YNjB0Ml9JeS05VzRoNjJXc1pEWlAzaHpNcg?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "0bf5357b376a",
-      "title": "Farmácia Popular terá remédios manipulados gratuitos para crianças - A Tribuna RJ",
-      "published": "2026-12-16T14:10:00+00:00",
-      "summary": "Farmácia Popular terá remédios manipulados gratuitos para crianças&nbsp;&nbsp;A Tribuna RJ",
-      "sources": [
-        {
-          "name": "A Tribuna RJ",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW9MQnhlNHBFYXRsLXk0SXBZOWJxV21LRjVTT01QSk1HS0U3UDVlbjBVeFBXQzk3NUhTX3JadVNnYVJDZUx0ZHEzQjY3Z0RkcXVyU0dFWDQ5UlAyR3JWTUtvNGprMHVZMHp0NlJhTFNnZnY2ZkRDWkZoQndVTVQ5WXNISzdsUVZvby1vMnRHV3hncTFWVmFnaUV6SWExSWhHTkE?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "c3ecdadede5d",
-      "title": "Farmácia Popular vai ofertar medicamentos manipulados pediátricos - Paiquerê",
-      "published": "2026-12-16T12:45:11+00:00",
-      "summary": "Farmácia Popular vai ofertar medicamentos manipulados pediátricos&nbsp;&nbsp;Paiquerê",
-      "sources": [
-        {
-          "name": "Paiquerê",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFR2bHI3SU52dEtLbjRrT2J6UVk2dWk5aDlFazNORFJSUFdqUGQ2bU5pT3NfNmhkTlFEejNyS1dWWk9DWDNralp1MDBBQ3VWSC1rS2pqOWF4MENhd2I2TzhSVERKeFlLbjczbVo3SVY1aHlTTVVVdE1pYm81bFNNZUtOeU5CckJ0TVBPV3lfSjVLdG84VWltWVZkOEJrVjFkZGF1dkV6N3Y?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "11354723ca3a",
-      "title": "Capacitação da Força Estadual do SUS reforça diagnóstico precoce da hanseníase e da doença de Chagas na região de Divinópolis - Secretaria de Estado de Saúde de Minas Gerais",
-      "published": "2026-12-16T12:44:42+00:00",
-      "summary": "Capacitação da Força Estadual do SUS reforça diagnóstico precoce da hanseníase e da doença de Chagas na região de Divinópolis&nbsp;&nbsp;Secretaria de Estado de Saúde de Minas Gerais",
-      "sources": [
-        {
-          "name": "Secretaria de Estado de Saúde de Minas Gerais",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRlpBXzBfcDNzNXVHWV9DbFhSZ2YwOUstT0xYVWkyT3RhUHVaZ0hKOEJvalo3V2MxZlpraEdadHE2aTJoSEJKOERLTVJiMW5VZHh2d0VQRnFGVmUwS0JNM3BYNGl5RklJWmtHNm9SZ2pfVVlCX3AzOUhrTEpGR1VLS2RldnFHTFl6NXEzWkw3eWlOOUpzSkU0U1Z3bHZidWlESEQyYmV4NFBqSHB3ZkdHUjY2Si1DOVE4YzJsQTU5VXJsWDIxMnRDbDRieTgzRG1fbG5qblFPU1FUSGxldUJPQmF4eS12VzkybzRsNklQTF94TEZCQ1E?oc=5"
-        }
-      ],
-      "query": "Hanseníase"
-    },
-    {
-      "id": "65edba6fb7ea",
-      "title": "A SERAM sublinha que a tomografia de alta resolução pode evitar biópsias pulmonares - Demócrata",
-      "published": "2026-12-18T12:50:48+00:00",
-      "summary": "A SERAM sublinha que a tomografia de alta resolução pode evitar biópsias pulmonares&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3hfTTk0YUgwNXVJaldoWTdjaHlJZlVBV1hiVWpLdHhTZ08yRTFwMk80QUZYblduaEdFMmVuREMwcXY4OTRCTFdPRTBlS2wyTmpDbmc5Si1wQjZtOHFuMEppdmEwTWNLQVNVcHVhQzBrVDI4TjMweU5CVnQySm55RnQzY2Y1VnVRck9PUllYejVLTEdPZ3c4QW92LU1BZzdIUVRSZi1zU1dxUUdxa3NLTVB2T3REaVRqVVHSAb8BQVVfeXFMUERTd0hEUktnYjZ2QjNhY3BPRFVTbElVOTNXdVhOQjEyRDV4LU50MTI3WmJlUlFxYUtMNFlTX2RJS0x5UThzRkVmOUdjQ3hHSmtiRG92YTB4T0ViODFwRHVVbEJ3T0trXy1NdGVVcEZlS0ozZk0zemJocUdpVG5Lck9Tc25VVkJUdENsanhQOFg1aWVMLW1kcWE3SEpzY2k5R0JoczMxUHRLN1pwWVhVc1pJU3M3V1RnSjUtLTNSdDQ?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "972a458e27d4",
-      "title": "Hồi hộp, đánh trống ngực, bệnh gì? - Vietnam.vn",
-      "published": "2026-12-17T08:25:28+00:00",
-      "summary": "Hồi hộp, đánh trống ngực, bệnh gì?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CQzdTc2V6Nm50cFRXUmNwc3FCMVJTUGIwZF9VY0ZmOGMwUzdWXzk3RzhIb1hHZy1GMWtaRmoxSXlmcnM2VXMzZWVjYy1Tb1MyOFdRd1Q4ODhQTjhWV0VUMGdfVmhpVmpr?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "552ba2b63f7e",
-      "title": "Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A. - Vietnam.vn",
-      "published": "2026-12-16T14:50:42+00:00",
-      "summary": "Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "1fc07712722f",
-      "title": "Álcool, comida, saúde mental e viagens: fim de ano pede personalização de cuidados para cada paciente - Medscape",
-      "published": "2026-12-16T12:32:58+00:00",
-      "summary": "Álcool, comida, saúde mental e viagens: fim de ano pede personalização de cuidados para cada paciente&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUYxd0RKYkpzU19vMk5vbGwycXpVUHlUaXFob3pjY2JUaFdDa0VLRXo5NHNic2R5T1FLWks4bElIRzdtNldpTVgzT01mak1zdVdBczlSN0RsZ2dwdXVhZm0wdXVUc2N2T3hlVXFxYzlwcjFKVmlSc1hPaE40QVYtcDNPdlhVMXB6RXBYYWxWRFR0S3I5R3dGNUFidS1JQUZSeDJPeS04S1FkNk1KYU8tU1ZZWUJvQQ?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "ed56ecd5ca24",
-      "title": "CalciMedica nomeia CEO da Lexicon Pharmaceuticals para seu conselho - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "2026-12-16T12:06:00+00:00",
-      "summary": "CalciMedica nomeia CEO da Lexicon Pharmaceuticals para seu conselho&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sources": [
-        {
-          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEJjTTB1ZkxNVjhSdkU3NTRwcVRTak4xQTV1S2tGRFFLSmprRkxmUkRSYWc3U1M2ZVpPREFUcnZOZEd0b0tqa1VGSXFta1B4dzNjbngwcW9TNTVYcERVUkRXbW1vbXVGblMtVWRjV3RaU0xFcFE3bUM5VF9WNGRlOHhJeERaTmdYN3hXb1ZUbGRkR190VVpRakdYZ3lRMWxTZkdvWlpuVmRfMzZTMHZYWnN6STRfOU5aVVJDZWItM1M?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "6db11d89f3c9",
-      "title": "Bebé húngaro com problema nos pulmões colocado em ECMO quando tinha uma hora de vida - Público",
-      "published": "2026-12-16T11:18:28+00:00",
-      "summary": "Bebé húngaro com problema nos pulmões colocado em ECMO quando tinha uma hora de vida&nbsp;&nbsp;Público",
-      "sources": [
-        {
-          "name": "Público",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDBaNU54SzJUdm1mQzJkaGMybHI5dmRzbnFWclpNTExGbnBqY1BtbkVPWk11M21ndmx5cE83ZlpRanJ5ci13SjM0TWhBZFJ2QlFkUGg5QWZhYTF5QUJCZnVkNW84YTZkUS1RcFlwTTFudUpNNzZ2aTJRRE1kV3JxWjFmNUU2eDJDaUxYWVlqQ2xvY0szdU5UWFU0WlNqSUZYaXU5SlZOV2YtMXB2OHZzdzkzVllmZW9PTUM0YTdjRzQ?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "256dfe2b5066",
-      "title": "O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO. - Vietnam.vn",
-      "published": "2026-12-16T08:10:30+00:00",
-      "summary": "O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "56782a0f0d08",
-      "title": "Ajude o meu pai a retomar o tratamento de leucemia - Vakinha",
-      "published": "2026-12-16T03:37:47+00:00",
-      "summary": "Ajude o meu pai a retomar o tratamento de leucemia&nbsp;&nbsp;Vakinha",
-      "sources": [
-        {
-          "name": "Vakinha",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "5c61b5c23150",
-      "title": "Vinho tinto tem substâncias que aumentam a força de contração do coração - Tribuna de Minas",
-      "published": "2026-12-11T16:33:00+00:00",
-      "summary": "Vinho tinto tem substâncias que aumentam a força de contração do coração&nbsp;&nbsp;Tribuna de Minas",
-      "sources": [
-        {
-          "name": "Tribuna de Minas",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3YwMnBteVpCTG0zazNUcmsxQm5jNVJSQTFQVTNLbEZCX1lJZkhnNzFlNE80aUVXMlFNTi1UcnNIa2RvM0ttTERZeEt6aWkyMFY2cWkzQTZLV3BEbEU2Y1JsS1lrNUFSMG1TTW16Sm04TlNwSlBKXzFoQmYwaUdjeEVjaWRjSzgyVHVoT0ZJU2tzWDVwWUdjU2tVRkhFQVNUWDZXUnpPR0lHekdQRTVITVRzbTlaV2xCeHFxdWxWX2RWajJ4?oc=5"
-        }
-      ],
-      "query": "Hipertensão Pulmonar"
-    },
-    {
-      "id": "d8761ea30c0e",
-      "title": "Colírio clareador para noivas: riscos e cuidados antes do casamento - UOL",
-      "published": "2026-12-14T16:51:01+00:00",
-      "summary": "Colírio clareador para noivas: riscos e cuidados antes do casamento&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0FmWTVEVnlXd0JnYlk3OUJPbk9fUE1WZDl5RERrR3ZhQnI2QmhFNGltVGlndTRia1Nzbzdsa3N6SUVscnV2eUtzRlJxbk1DSFcyN0owTXBNLVF4Qi1Pc2VFNDFRS1dLT3hEUGhiYUxCd2ZYNGw3VV80YmM5WmFQbzFDemlUanhndzNrSzVNdVFZNENLeXNIcU5LMllNYnJDWFRIYk5YSUlBS2YycXl4eWdfUdIBuAFBVV95cUxQMEVtaTdRZ2JsMFpTUDVwZmNydURQV2FBcTlXYUh3ZmEwREdMX0lZdWNGaVBUamRTeTM5RHV1bVhwd3ZRd3F3OXVXUDZOVW1hUTlrbkYzYjQ5bVlZSThDbmo1RmdaVWdlMjMxei1DSE9FQVJ0Yzk5S3BYcGJlaFdxaUdzSzFYNXk0SEN1aWVGTjRuQXVYaFF3dHNWbjBabTRGOHV0aFR2RV95dDR4VkhQbHY1LXBmSWhV?oc=5"
-        }
-      ],
-      "query": "Hipertireoidismo"
+      "query": "hepatite B crônica"
     },
     {
       "id": "15338bc9e145",
@@ -1195,20 +402,33 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5"
         }
       ],
-      "query": "Infecção pelo vírus da hepatite B"
+      "query": "hepatite B crônica"
     },
     {
-      "id": "52ce472714ba",
-      "title": "Vacinação proativa – Um escudo que protege a saúde das mulheres em idade ativa. - Vietnam.vn",
-      "published": "2026-12-17T09:28:50+00:00",
-      "summary": "Vacinação proativa – Um escudo que protege a saúde das mulheres em idade ativa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8bd191d076d0",
+      "title": "Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais. - Vietnam.vn",
+      "published": "2026-12-16T08:36:38+00:00",
+      "summary": "Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenh6ZVBTZE9CQ0hCN1JKRThieFplWm5KWWJVeHJZQUhiVjZrM0dTZ01TdkdZRXFGa2ZEc0h5NVc5Mmxwdmxub1BmdHVQMGpXV3ZIcnNfS3FzS1I2MUlTeVpJWVlDRFc0dWp4UlRZQWFhUFRQb0MtcXBTRm9zeS0zVWMxYlg1TGNwdVJiUjBaVk9yQ05qcW16YzE3cW1QQWty?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5"
         }
       ],
-      "query": "Infecção pelo vírus da hepatite B"
+      "query": "hepatite B crônica"
+    },
+    {
+      "id": "012c02412942",
+      "title": "Mais de 500 profissionais de saúde participaram da conferência científica internacional \"Atualizações em Gastroenterologia e Hepatologia em 2026\", em Gia Lai. - Vietnam.vn",
+      "published": "2026-12-13T03:09:15+00:00",
+      "summary": "Mais de 500 profissionais de saúde participaram da conferência científica internacional \"Atualizações em Gastroenterologia e Hepatologia em 2026\", em Gia Lai.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX291T0ViRU03TlFnaHhxdy1EeHJlMHVIRU03SURuLTlpM2VMTENuUXd3ZTc1bW96OUVNNW1TZWw3MDNCbHVEckktdFVPM2RQSUZlSnZrWHU1WWR2cVEwdktUUmpUeE8tLWlDcGprM3F6bldNSWNVS2FKd1Z6eThjbWdxdlhaMmRkQjRCcnVjWHQyeW9qaXQzNmpCaS1CU09UZWhBUHN0Q1N5Z0NnN1g5akYydHAzR1ktbHFjV29hYnFwbjl0V3VxRA?oc=5"
+        }
+      ],
+      "query": "hepatite B crônica"
     },
     {
       "id": "928c836cc2d0",
@@ -1221,7 +441,943 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXBPblZGZjRFNjMzYnNsRHc4T3doUjNtSlphbnNNVWtpeS1kcHB6YWQ1eHdoYWlodnpIRVRReHR6OS00WlJfT0hBTV9RTnhvcTlVM3ZWM2lZbWstV092MWw2OTNhZFFVTEphSXV6ZjZ3RW1mcl8za0hPX2JCX0hOT3ZpY2EzR0ZRY0lETE5tZDItME0?oc=5"
         }
       ],
-      "query": "Infecção pelo vírus da hepatite B"
+      "query": "hepatite B crônica"
+    },
+    {
+      "id": "0ed9643904ad",
+      "title": "Espécie invasora avança na América Latina e provoca prejuízo de US$ 1,6 bilhão - Rádio Itatiaia",
+      "published": "2026-12-16T22:50:34+00:00",
+      "summary": "Espécie invasora avança na América Latina e provoca prejuízo de US$ 1,6 bilhão&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNk42T1ZCbGxKMWZaNWxCaEMyN05ldTZocEtXcW9VQU56NmJEWXZFVzFqUVVhRzRIUzFqMEdGTWtkN2hzV2sxTTM1QTRpbnJBOW1rdmhZdTRMZFlCb3E3MmMwMjFhV1p2VWViQkktYWw0bFhudlZWOXZDOXdCZ1EzV2VscExDdmRfTUJZcmtrc0QyTk8xTmxNR2x1dFhvWl9Pel9rQ1dqNjN6aVEtaHlKN204LXE?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "25dbe9cc6011",
+      "title": "Sinais de alerta de que seu fígado está acumulando muita gordura. - Vietnam.vn",
+      "published": "2026-12-16T05:39:30+00:00",
+      "summary": "Sinais de alerta de que seu fígado está acumulando muita gordura.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUtJR2ZSRUpEb2w5TkhZMTVTWjdjSjNCbG5yR0ZETy1YRmlHUkJ6b25BSUIzYndvdkZpczdVdG9HN2VKWlRjYThpMUpjUzg1LUJ4dzB6dlAySU81aXljVGFkd0VfMS1NV3BaMG94bWV3cWx3OUxMWjBJdWRHZkZXMnJ3VF9pZw?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "15821201f1b3",
+      "title": "Violência no Sudão força fuga de mais de 130 mil crianças no Nilo Azul - UN News",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "Violência no Sudão força fuga de mais de 130 mil crianças no Nilo Azul&nbsp;&nbsp;UN News",
+      "sources": [
+        {
+          "name": "UN News",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nalI0b2NrODh4OGZfQ0dnUk5SWjBrSllTLWJ3UmljdmZfeHZZYXFLS0dBQWJRaDhUa0JDY0lGMlJ3S0kwOFBKUTVnV2VqcWxtcmpXRDhYaw?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "2a93ba399bf0",
+      "title": "TJPE promove quinta ação da Casa da Justiça e Cidadania - TJPE",
+      "published": "2026-12-15T18:44:02+00:00",
+      "summary": "TJPE promove quinta ação da Casa da Justiça e Cidadania&nbsp;&nbsp;TJPE",
+      "sources": [
+        {
+          "name": "TJPE",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajVKd2xuemNuVjgtemtTYmZMTmJoNlpTTm9kZDV0Q2pQSDJBN1BqeGhISjhsUDJvaFFuM09KX2xCSzd2WlRqYjh1VFpReHQyLTEweVIyQWhCSmhwRFYtdy16eHZTOWZWcENyVTJFY0x3a21WWC12QkRGRWhZUjlQenpNMGU3THdEUzRDZw?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "bf2899babcb5",
+      "title": "Quimerismo: como células de outras pessoas podem afetar nossa saúde - BBC",
+      "published": "2026-12-14T19:52:12+00:00",
+      "summary": "Quimerismo: como células de outras pessoas podem afetar nossa saúde&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54aFBTQ0syTENFSVVyZ0dfYl9JLWxDYzhaaDZ6dE9rRENNY05oYVNpbkxYYXRxcF9KWXBRNXN6NHA0YUVhU0V2UzZYVVc3SE1LTkZickVjWkgwcmxfUnFYTEFma9IBaEFVX3lxTE5Ua21PYmJ4dE1GTW1qVVpNWHBjTzVOOE1qb0dzNC1Qbm9UV0lwWEJXTTAxSE1LdG1YZmYwQjdmcWN5ZHpoYnhUendOM2I0MjZURFU0d0l0M2FpQW9yNjlHaFNkeUhxZkF0?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "26d983788635",
+      "title": "Estudantes de Carnaíba usam plantas da Caatinga para testar a qualidade da água - Jornal do Commercio",
+      "published": "2026-12-12T10:00:56+00:00",
+      "summary": "Estudantes de Carnaíba usam plantas da Caatinga para testar a qualidade da água&nbsp;&nbsp;Jornal do Commercio",
+      "sources": [
+        {
+          "name": "Jornal do Commercio",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOVBuSFd3ZnBLdHRRRlNOSXZjVkR5XzdqT1Ewd0g2TVJhLW1QVU1obWVrcHVTT2ZELUZTYVVoLUFNNHFRdWZ3VVdzOG9hWVVXM0lIWk5BbWZDWGd3Z0VMVUxyLUVudVZMcE8wSzlIdHc0RTl3LXlOSm10bkF6Nl8xaUkzajI0MFdaeWxQdzFoZHdodW9UdDllczdaRV85RFpJN2lvUi11dHlpV0IxazRCLUtSOGgxYlNMYlRaRE9mMWZRaFZB?oc=5"
+        }
+      ],
+      "query": "hepatite E"
+    },
+    {
+      "id": "b4de2c79a6d6",
+      "title": "'O gato mais triste que já vi': Gato vesguinho que ninguém queria adotar ganha lar dos sonhos e mais de 300 mil fãs em rede social - Amo Meu Pet",
+      "published": "2026-12-18T11:10:00+00:00",
+      "summary": "'O gato mais triste que já vi': Gato vesguinho que ninguém queria adotar ganha lar dos sonhos e mais de 300 mil fãs em rede social&nbsp;&nbsp;Amo Meu Pet",
+      "sources": [
+        {
+          "name": "Amo Meu Pet",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQkJMUkZ6YWZrZ1haVjlhXzZmcGF1YXoyWEFkeEtONDBoZEQxYzhHUzNyTVotQVZGanlhWFlLMTV5UDM1c0ZYN0pEeThaZGthN2IxalZIc3MxcWRkVzVBR01HVEpTaHdYMkdfeGhLaGdVYWVOWXdtTjZZLV9aSHh1ME14SUVqOVQ2V2ZQZTlNWWQyTmZJbUVGaXgwU2VITUJOR2FUS1FfTXZNVHhVRmpWN0VmMklDSEU5ZVlqdjdqMXJMVmhFU0xvQU5GcnZWUUhLMGFLMkh3Y09wX0M3YkhYaVA1LV_SAeoBQVVfeXFMTkhfSGJtelQ2MFA4MXoybERfLVNCYzdGdGhHWk41VE1ILXBlOEl4aUpZbmdvQjdBdWZITDNjOHgwYkdjLWNiYk1OWkIzSWh3ZmVJV1lobXg2dzZCb1UycnV1MjRNXzFSeE95ZDlfQ0VFTks1MGpmcXIzOTF0c2R2ZHpyYmhNLWg3emMyM2ZDRFo4UnlTbWE0Ql9QMnFDS3ZjbFBhYnpEdXZrcVVWS3NVSFFoTEVKU1ZDbnlUY0x1dEZROGROaWVEa3VEeWZCaV9MTUU3djZSNWZzei1udzNxTHB4OHVBdk9vN3pB?oc=5"
+        }
+      ],
+      "query": "imunodeficiência felina"
+    },
+    {
+      "id": "82adfe3206fb",
+      "title": "O que o diagnóstico de leucemia viral felina significa para o seu gato? - AgitoSP",
+      "published": "2026-12-16T14:51:06+00:00",
+      "summary": "O que o diagnóstico de leucemia viral felina significa para o seu gato?&nbsp;&nbsp;AgitoSP",
+      "sources": [
+        {
+          "name": "AgitoSP",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5"
+        }
+      ],
+      "query": "imunodeficiência felina"
+    },
+    {
+      "id": "f6c6e2e83a1d",
+      "title": "Abandono atinge 30 milhões de cães e gatos no Brasil - Canal do Pet",
+      "published": "2026-12-14T17:54:00+00:00",
+      "summary": "Abandono atinge 30 milhões de cães e gatos no Brasil&nbsp;&nbsp;Canal do Pet",
+      "sources": [
+        {
+          "name": "Canal do Pet",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbVFfM3k5dWlwUmY3R0xoSnRFSlpQOFlsN1ZRQ0pIclN4bFpXZ0RaYlpGNzBQTzZyY2VJVWF4c0VMQndpSkpVNWs0eXFMeFZOZGo3SEdIakF3ek9PTkk2MF9zZmVCRm1VWmxjbm5OV3Y3cE9FZEJlcUREbVZKWFpsNmJSRnRKVk1wanZfU3JRbzFJTlVGd191TUt1VDVhd9IBowFBVV95cUxQc3Z1b2ZWVVdmQ0dWQjdyeDZaT2kzZmpaN2h0blF2Z0ZNWG1kQkVxRE4tWnZ0MFAyUEFnYm5pMkJFOFlFcVhncFNUQzM2akR4emR5MUIzRG9Jbk4tenBpa3B1NDAyMmhYeFJwNkJ5aVN3V19yaW1vaGV6SVZDYTJsM0NDcmQ4eFR5WVdPMmlIX1puYVRJWTFkRlgtUHB3MW1wbTl3?oc=5"
+        }
+      ],
+      "query": "imunodeficiência felina"
+    },
+    {
+      "id": "6968dd6f9659",
+      "title": "Número de animais em situação de abandono supera 30 milhões - Portal AquiVale",
+      "published": "2026-12-13T15:00:00+00:00",
+      "summary": "Número de animais em situação de abandono supera 30 milhões&nbsp;&nbsp;Portal AquiVale",
+      "sources": [
+        {
+          "name": "Portal AquiVale",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMDk2LXVIdGdDQ0syNGlHdnQ5ZEgtd1kyYW9LcTNQM0wybzFqTXFua0dZV1ZneHlDNjM1dmFtbTV2XzJCTGlPVWlBUktJOGlZZV80eThJTjdSYmdFbm5kOVZXUEFYNzh0QkdPOTlWZDdDMGZhR1ZnR3FqazVKYTExUVh4cHdEOF9JOFRJbTJrYVhQemM?oc=5"
+        }
+      ],
+      "query": "imunodeficiência felina"
+    },
+    {
+      "id": "ea005e378b00",
+      "title": "Brasil tem cerca de 30 milhões de cães e gatos abandonados, aponta levantamento - Repórter Ceará",
+      "published": "2026-12-13T14:28:47+00:00",
+      "summary": "Brasil tem cerca de 30 milhões de cães e gatos abandonados, aponta levantamento&nbsp;&nbsp;Repórter Ceará",
+      "sources": [
+        {
+          "name": "Repórter Ceará",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjJ1bGJYWlNPVDlHMHpxX1pPNHhLVENON3lORzhuU1pJc1NVTWtkRENDVXFUTWgzRDdmaUJIc0Y2NFhoRG5tVEFtSnpxeTFPT2hTVmJiaGJTZllxNnl4WjJBVFl3ZHZ5VnUzUWUyWFF6RlFIVTV0U2F2SXNvZy1TZWZkWmlwdVFyOWNXaFJTVThKSm9McnRTNW02M1plbHd6UUtlT3pvNjBnTFNQSFRvTFZwRjNrbXlCMld30gG7AUFVX3lxTE9GMnVsYlhaU09UOUcwenFfWk80eEtUQ043eU5HOG5TWklzU1VNa2REQ0NVcVRNaDNEN2ZpQkhzRjY0WGhEbm1UQW1KenF5MU9PaFNWYmJoYlNmWXE2eXhaMkFUWXdkdnlWdTNRZTJYUXpGUUhVNXRTYXZJc29nLVNlZmRaaXB1UXI5Y1doUlNVOEpKb0xydFM1bTYzWmVsd3pRS2VPem82MGdMU1BIVG9MVnBGM2tteUIyV3c?oc=5"
+        }
+      ],
+      "query": "imunodeficiência felina"
+    },
+    {
+      "id": "b33dc05dd8e0",
+      "title": "Quem Ama Cuida: Choque com verdadeiro pai de Brigitte ao DNA confirmar paternidade de Ademir - Correio Braziliense",
+      "published": "2026-12-15T10:41:48+00:00",
+      "summary": "Quem Ama Cuida: Choque com verdadeiro pai de Brigitte ao DNA confirmar paternidade de Ademir&nbsp;&nbsp;Correio Braziliense",
+      "sources": [
+        {
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQktrYzRXSlNyaTRhTHAwVWRxQWRSNzR0c2YwelY5SlFEeHNYX2NIMmItTDZ6QW93dTI2dnQtdjZXQkd0cUNqTEZiazJEVC11U083VTduVmg5Zzh2aGMtY0JyV2tqdWpLMTRfcUVKVTVTUmtUR1AxZXYwQVBvNG9UenBKWGFWczd0VWZRYVJBdy0yWTY5aEh5N21zLTUzR3c2dFlxV3B1SHRrSkUwSk5LSFJaaFJpUHNEd1l5MDNSMl83VHVJaC13emo3UHZraUNaWkZZYnV5RUZhN1ZoaUNaWDBsUXgtWjF4T3NsbFVBb3pLNmlyTmsxcg?oc=5"
+        }
+      ],
+      "query": "incompatibilidade sanguínea"
+    },
+    {
+      "id": "eaefc88c11c1",
+      "title": "Quem Ama Cuida hoje (14): Pilar revela traição a Brigitte - Globo",
+      "published": "2026-12-14T16:00:00+00:00",
+      "summary": "Quem Ama Cuida hoje (14): Pilar revela traição a Brigitte&nbsp;&nbsp;Globo",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2ZRd29UZkNzSTJHU2t5U1pmUE1JTTZqdGtucGZ2YnB3WWxJYUtqSmtZSHhtekZ2ZVVPT3ZlOUdzX3hZY3cwS1JwUHNneHhUd0NTd0lTbUFhRXJHSTU5aEJaYmpqTUxSbEdaTTFhWmhad2RYZks3d0g5VUVtUkNCbjduQWFleG1BVU1UUEcybVJGWEFOWm9WZFAyZHVhYWN6NEZMNk9YX3JxZEk5OUVFM1JpcVNJZHRzRUZDN09ac3EtMDRaYjZhejNn0gHYAUFVX3lxTFA1X1UyZjJiZk5zWUcyY0JuamVUcHhjdm9idXJxYW1qODFsS2Z6WTRleGVmblVEQkt6U0RHVWRFZklTN1hfb3o4bVdoWC1EdFd5czl1TWJPc3IzUkwxREwzcEY5S0xrZEJmaXcwck9ZUTVSem1OU2NTY1U5TldhV1BRNnNSMDhvdnF2bi1ENnVJc3pPMnE1WDRLNFRfNmtoY2N3NVp4UWlmZm9UMm9SRHN2dTBzakFYN1I0Q0FrVDAxYUdjVzRtM0JCbjFfWjJabG5LakFOMHFjWA?oc=5"
+        }
+      ],
+      "query": "incompatibilidade sanguínea"
+    },
+    {
+      "id": "ed3d2568ad08",
+      "title": "Quem Ama Cuida: Pilar revela a Brigitte que Rodolfo não é seu pai e confessa traição - Globo",
+      "published": "2026-12-12T18:59:21+00:00",
+      "summary": "Quem Ama Cuida: Pilar revela a Brigitte que Rodolfo não é seu pai e confessa traição&nbsp;&nbsp;Globo",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUXJuY1lfN1daSTVuMmFPTHpXZGxCRDhWODE4ZjU1Z19kZHo0NE4wWThtMURBWW1aV1gxRTFIbWJtSjdaRGM4cUNnTmJWX2c1a1k5bkpsZV84Y1BvLUNocUhwWG1BOEVmeDFNTWVWb0ZTal9EUGpYdkN4NEFBUHp5b2VCQ2lSLXJKODJ3enJHNFVSUUx0WjE0ZDRscFRKR21NWnfSAbABQVVfeXFMT01kNVE2ZXNVdUQzc0JRZU9NdDgtYXJyTmdhY1JTdTdGaEVSZWxHQnFtOURMM3FMS2U5M1NVSFNHc1hXcVNickZQVjVQWDFqLTR6WEdIS3BHX0o3Rzk5VEFKTWhjYkNpUFYxc3VTNURsaWd1UlBCTWV2WXdJUzl1WnIzNVRWUmtraGM4bk9vbDdheUJUTmpUSWxueXRMUEF5Q0VVUUVpZDZ6UDNhNkZqT28?oc=5"
+        }
+      ],
+      "query": "incompatibilidade sanguínea"
+    },
+    {
+      "id": "cef6804703b1",
+      "title": "Quem Ama Cuida: Pilar finalmente revela por que odeia Brigitte e deixa a filha chocada - Portal iG",
+      "published": "2026-12-11T23:57:37+00:00",
+      "summary": "Quem Ama Cuida: Pilar finalmente revela por que odeia Brigitte e deixa a filha chocada&nbsp;&nbsp;Portal iG",
+      "sources": [
+        {
+          "name": "Portal iG",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkN3TzNOOGdCWVU0VzZlbnE0OXdSWF9RWmtsc3R6NW82R0VTcWhuei1LS3lKSXB3cllxUmdEMERqSlQxSXdtMmI4UmdudE54eXlmSTh2YnVoWlpKczVPR2pCcUZwbk9hR1k5UkRwUFhMS0VGNk9DTGU4SFNJeXplU01IcG84WjR4SW50UEstQ2lnTi1pcGhUclBrMUh0dkdBeTllRkdhUkhreWxYa0hma01kMU5GZDBGSW4zOFNR?oc=5"
+        }
+      ],
+      "query": "incompatibilidade sanguínea"
+    },
+    {
+      "id": "f3599aa54019",
+      "title": "Brigitte descobre segredo sobre sua paternidade em Quem Ama Cuida - Gshow",
+      "published": "2026-12-11T22:24:20+00:00",
+      "summary": "Brigitte descobre segredo sobre sua paternidade em Quem Ama Cuida&nbsp;&nbsp;Gshow",
+      "sources": [
+        {
+          "name": "Gshow",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDhySzFSeDBUSGVGR0ZKang5LUZCczVuZjFvbm5kS3o5Yjl6ZHNwdmp4VEpDdElmbmRrdm4zUzMydVdEdFhLaDhfMlFhWTVrSzc4d255NmxFUW1ERWtYd2xGNFh2NFBNQUNSVTdSLVctTVBpSFRaSkZrYTBnUjZSRVp2dXdRd2pVTFY2alVSeEFkVmVzRzIxMy1ZSmlXNkhjMUtCVVdGTWFwZHBkT3dicTdvUFBvTlRKZUMzUjdFOFhIMVJjbGRkMXR1VXB3bTJ6NXQ40gHiAUFVX3lxTE9hQ1htQUxiYlBuWGNRYnhZWThtTVk3ZTBiRTVueEcyU0FyMk5Vb1drTzVDbWdYMkdBaV9pNUxHOVcwc1VmcFZzV1NBRkhyQ1ZRYVgwSTlUNUV6T2I4OHpDYjFsbFhPQTVoTDdJcGpLTnZaSVZ0RzFwY3hLUHhoU3lPUEdUUC1hOERCZFZtdXpjRXZBYXNBQkJfeHhHWlUyYUxhU3Bqd2dEYmk0RWl0NVV0RU1tZjJGWXFydjdvc2lUWURBVWt1c21KM0JrV2VGRXdOdjBKUEVCQU5zSUxYTlR1Q2c?oc=5"
+        }
+      ],
+      "query": "incompatibilidade sanguínea"
+    },
+    {
+      "id": "5a46c478bb9e",
+      "title": "Combinação da medicina tradicional e moderna no tratamento da gota e do AVC. - Vietnam.vn",
+      "published": "2026-12-17T10:09:43+00:00",
+      "summary": "Combinação da medicina tradicional e moderna no tratamento da gota e do AVC.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5"
+        }
+      ],
+      "query": "infarto cerebral"
+    },
+    {
+      "id": "97aab7c144c5",
+      "title": "Uru Okabe insinua jogo de Yajin que continuará o mangá em 2028 - Critical Hits",
+      "published": "2026-12-15T12:31:12+00:00",
+      "summary": "Uru Okabe insinua jogo de Yajin que continuará o mangá em 2028&nbsp;&nbsp;Critical Hits",
+      "sources": [
+        {
+          "name": "Critical Hits",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTWJwWFdXNTg2ZXVCR2tRNVhZcTZqSEc1N3YxRk9ROVdkLUlJR1dXYUFwNERpUDNJUTdDcTR0VTJVaTQwQWhHX0FwWXFsUlNna2JnclNuRl9VaGpLRTI1U3pwM1JDQzlHZGxVOFotUTkzNmtDMHNhSFEteTlaQVhKLWM2bmh3c3dxODVRNTBIZWRvTjJUd1pVWU0tQXU5UQ?oc=5"
+        }
+      ],
+      "query": "infarto cerebral"
+    },
+    {
+      "id": "085986372ff1",
+      "title": "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico - Afya | Home",
+      "published": "2026-12-14T15:31:55+00:00",
+      "summary": "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico&nbsp;&nbsp;Afya | Home",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzZiTTV3RDE0SnFTS2pSMHd5a2dQZlhhd3NQYkNEeXZxbU1IS3dSdFJNNFNqTnBMRjZQbl9yREVCaWdfdEdURFBxaENxLVl0cDU2dG5tWmhMSVdNR2dMLUJUWG5YWnhZNTZja09ETlA2WXFNM0p4UTFFUFVpa29vQ3lRVnY3UFhTazFpWmJvQ0pNRzBEUVpFSVl4YVhIVU9SSXVsdHhhSU5IeXY4WjVzdFhZSEpHQQ?oc=5"
+        }
+      ],
+      "query": "infarto cerebral"
+    },
+    {
+      "id": "e986a6fb6fe4",
+      "title": "Boletim médico informa estado de saúde de Sarney - Área VIP",
+      "published": "2026-12-18T21:50:09+00:00",
+      "summary": "Boletim médico informa estado de saúde de Sarney&nbsp;&nbsp;Área VIP",
+      "sources": [
+        {
+          "name": "Área VIP",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1FrNTlYYXAwVG9WcTFBWmZaWjRrdHQ2S2RkRzEtZ3d2Tk1QUEtuOFNIRXhOM2pVR0lTXzBFQ2YySklZSVRqbmFlXzU0bDUxNjVTbGROU3F4VDNlWGFYNkE1S0ZCYTRaWlFOVHFDREJCbmJNOUlGOVJaWWE0bF9xSWlGS01vNWIyd1VpRzVUcExhU1JhbGlBOG5R?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "db859e8de96c",
+      "title": "Sarney tem quadro de saúde estável após ser transferido para o Hospital Sírio-Libanês - Diário do Amapá",
+      "published": "2026-12-18T21:38:39+00:00",
+      "summary": "Sarney tem quadro de saúde estável após ser transferido para o Hospital Sírio-Libanês&nbsp;&nbsp;Diário do Amapá",
+      "sources": [
+        {
+          "name": "Diário do Amapá",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVNod2JjclA5QmIxTHJETXRmMVVyZ2pBSFVDOS1RbU52YzlvclJZNlhVdDdIRmp2NWs1ekF3ZURxdmRycWpUNXItQnEzZm9TRGs3U0lYdm9MTzhMVmczR1F6LUVBNTk2LW0ybnlmOEE4dldUbmJVcjNQQkZKRFYyaUtnZ3VFcWxQcXBsOENYclB0b3d5Y3lwc1NkbDdQazBSdDlRNUU4ckFoMkxoYVJvdDlfcEQyeWRJeEJhM2I0SlBaYTA3aWF4UkppQThwcUcwNVZV?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "16ed0fb1d627",
+      "title": "José Sarney permanece estável na UTI em São Paulo - TODODIA",
+      "published": "2026-12-18T21:30:36+00:00",
+      "summary": "José Sarney permanece estável na UTI em São Paulo&nbsp;&nbsp;TODODIA",
+      "sources": [
+        {
+          "name": "TODODIA",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFR6UHB0NkNqeVNnT002OVZzUHduRnZJWlRtNTdJQ0JCTVE3czBDTkJGSDFrVmpIVzhlSU82dnFaV1BpY0ZGUi1xWlJ3Q1BDdGcwcDhCRWs4MjBVTnU1ZmlxSE5OWUZOZ3lOdUpiak1CZzZlcWNpVXZfVUU5VXNIRzdVNGVzdnVKSmRnRi1hQQ?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "a74e6fa0b4db",
+      "title": "José Sarney segue internado e apresenta quadro estável, diz boletim médico - Portal Tela",
+      "published": "2026-12-18T21:02:57+00:00",
+      "summary": "José Sarney segue internado e apresenta quadro estável, diz boletim médico&nbsp;&nbsp;Portal Tela",
+      "sources": [
+        {
+          "name": "Portal Tela",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEpsV2RWTWVaeWRhV3dhTEI0WmZULVVyalNWbFZHbWF1Q1gwaGZQeV9VeXByNGVEbWZoTG9kbzdxUC1janFiNEdFNlFMbkFzVXRKLWxhdE5McGhwTmpMOEw2Q2w0N3JUeXRSTjJaT1BTQVc5ZS1fMjJoZktqYTl5Q2pDdmdQT252c3MyaHpQaHY1TVlyWHNwM25nbjdRWGo1YlFDVEg2S21ldnlyeGxSRlpQbVBIZi01MEZB?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "6bf3f9be6edd",
+      "title": "Sarney permanece na UTI em SP e apresenta quadro estável, diz boletim médico - Rádio Itatiaia",
+      "published": "2026-12-18T20:30:00+00:00",
+      "summary": "Sarney permanece na UTI em SP e apresenta quadro estável, diz boletim médico&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IVi1pc2RpTm51YnBkWGJaaEpwUTg5cTJ5OEVTcU4yZkZmMjlLUklOOHpTYjhjRlk3bV9vZ000NURXMUpEU2ZqLXhCMmg1SVpMVlNWMnhfM3pMUDVtVW9CVWUzLWJKQ3ZtZU9ac0JxOUhaYVh2dlIxeGFjRlZUQQ?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "7c393b653dd2",
+      "title": "Boletim médico informa que estado de saúde de Sarney é estável - Agência Brasil",
+      "published": "2026-12-18T18:36:00+00:00",
+      "summary": "Boletim médico informa que estado de saúde de Sarney é estável&nbsp;&nbsp;Agência Brasil",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2wzSUtsWkFva0tyaHo3a1docVc1WEZOOEZlVXZRTm5hUVlSemt6Nm55ZGpRYklkaFFrWXBRQWo4cFBIcW5MZGs3ZVhzdzk1SFZuTzdONTd6c2ZqLUt3Wm8zcE1UeVRhNVhhTTZzYkl0ckdBWDdIalMwU2w2WUhkSjhiR1Z3Qm42TW1fUWJFaERsVzY0NVA4S3NsNVN4bXVUbDZzc2JwMWdkZmRfSUFyTGtyZE5BZzhfOF9Geg?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "cd55f2be9f47",
+      "title": "Sarney segue internado em São Paulo para tratamento de broncopneumonia - Rádio Itatiaia",
+      "published": "2026-12-18T18:30:12+00:00",
+      "summary": "Sarney segue internado em São Paulo para tratamento de broncopneumonia&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjJLeE0yOHExSERMM2M1ZTRWZDlaUjZScjkzXzB5RklTVkJsMGZ5RlB1WU5TbmxMdkpEMTVyOTAxMWJRMk43WllJQnhqT3AtMHQ3SWQ0QkpZWWU3cHN1eThUekE1WEhDYTZpMmZTN21BZUpJY3hiT1pud3l4NE1vV2R4ZEptcTh2T2lmek56akJ4d2lQQmZ5RTM1WUlmSXA4c0ZLUEZKbW1oTTNKYWc?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "658f404dd3a7",
+      "title": "José Sarney tem quadro de saúde estável na UTI após ser transferido para o Hospital Sírio-Libanês em São Paulo - O GLOBO",
+      "published": "2026-12-18T18:28:18+00:00",
+      "summary": "José Sarney tem quadro de saúde estável na UTI após ser transferido para o Hospital Sírio-Libanês em São Paulo&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd2EyWlloVDBYaFJVRkZ4akxtZTBrYTg5Y3JjSVVBaS0tSDcxS0l1UW5kLXA1STZQdXNXenZvbzk2WTZnSUVuZFU5Y0xMUVkyaC1pYVJzT0FBR2RZWmVfSnBlazhiaTAyUWhsZFNmZUZGWG51cXoxN1oyZXNLM3RXRHpWcWJ5Q2RKS2VoOXB0MTdzam9FcWtPX25XczFxQWV4Q054RmNFaWd0VlBMSWYzWFYxUEl6bmM0QW9uc3ZNXzFNUTVWaXFEQVlGazJ3YUlsbzRRU0JZb1d0aHhldDV0SXlla1ZzTzdVRnBuMjNBUDQyVFFteU04b3ZJdHlsd9IBjAJBVV95cUxNZFNRVzBHOVhqSnJyTFB3cU84Q0lwelBGZ1pxRVM3aFNGRFpOd2h0Zi1tWlRnenZzVDVkM2gwaVhGYllqUnpucUVCNmxOZ1pvRFJ1cWNiMWxLWXYwc2JSd0pLa09nUmxqWGd3X1B4SnhRMHZCQmRTUktfX1BDV1dTWERIVGJIUlFNRjA1QzFxTGZRUUQwSTNiOEpUeXVJdnFBc1QzYlQ2OVZvb2RIY0d1VllhTlRtWVIxOEZreEdORklzUFFBY05ZYUJWNkYzOXBkb0p1SUVOZTExcjdBcVlCenA0azl2ck9CSC02QV9iN0x0LUJHdE1Eb2txR3dPd2tSRXJYeGlLSmViX2NE?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "7397f1f0af67",
+      "title": "José Sarney está clinicamente estável, mas segue internado na UTI - Band",
+      "published": "2026-12-18T18:15:30+00:00",
+      "summary": "José Sarney está clinicamente estável, mas segue internado na UTI&nbsp;&nbsp;Band",
+      "sources": [
+        {
+          "name": "Band",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmgxTDFWUmJ4TXk0bXRwLU40ZDRLSGtTSVlkZEozWl9JZ2J4cFNuSzk1SUhTT0VzRS1NblE1YVRFdThkMjlwVWNhSFdtSmRnQnlkRlpaZmZzOXNfNUZJTFpoOHk1V2l2elQ2ZTJxR2lNU0c1R1ZERWVPb0RNQldFODJhaXdoUzhOSmFCR29GREF3ZGVHeG5xd244ZmQ5Zw?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "6e2ef3c3432d",
+      "title": "Sarney se encontra estável e segue em tratamento na UTI, diz boletim médico - SBT News",
+      "published": "2026-12-18T18:15:04+00:00",
+      "summary": "Sarney se encontra estável e segue em tratamento na UTI, diz boletim médico&nbsp;&nbsp;SBT News",
+      "sources": [
+        {
+          "name": "SBT News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVZOMUFlaGJUNFB2RjRObG50Q0pPdDJjelJyWGdEeXNOcHk4OE5EM2NjcDloMjFIMjhyQVlyd25qcE9HbjFwNXducU5oanFCbTF4RTc5dnFETGdHOWJzcXdYb0ZtZjFRZ1lydE91ZW9MRTc4bFlYSU1vTlNWaFZPVUtwaG5rbFIzUEJWVnBvX1cza1RTaXJUWW5oU1VQTVdiWWlIT2Q3VHFkbkpkLU5NWk1vaF95UlZ5bFE?oc=5"
+        }
+      ],
+      "query": "infecção do trato urinário"
+    },
+    {
+      "id": "d5eb808ca38c",
+      "title": "Vacinação proativa: Criar um \"escudo\" contra a doença e minimizar as consequências negativas da infecção meningocócica. - Vietnam.vn",
+      "published": "2026-12-17T14:53:04+00:00",
+      "summary": "Vacinação proativa: Criar um \"escudo\" contra a doença e minimizar as consequências negativas da infecção meningocócica.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5"
+        }
+      ],
+      "query": "infecção meningocócica"
+    },
+    {
+      "id": "e4d0e75af9ac",
+      "title": "Quase 60% das mortes por dengue no Sul são de adultos. - Vietnam.vn",
+      "published": "2026-12-17T01:26:10+00:00",
+      "summary": "Quase 60% das mortes por dengue no Sul são de adultos.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM002X1I2c2ZVcDhnVmlLcmNpOEZKZ3d1R19GTlVwcEZRYmt0d1dVUHQxaUgyd3NsRzlZcUg0YjJTZkJFTDN2M3hFUnBZQ1hjV1lZa3p2Rk1NSl9PTDNwMGJhRzduR1BTQ0pRTzM0SnBtSGc5TFF4bUhNeFFPZHlpWENZQUcxMVNyNG4tR2hnMmR6eVFsdVV5eGljRQ?oc=5"
+        }
+      ],
+      "query": "infecção meningocócica"
+    },
+    {
+      "id": "a64f42282ea1",
+      "title": "Dezembro Vermelho: infectologista explica os avanços no combate ao HIV e os desafios da prevenção - Correio da Lavoura",
+      "published": "2026-12-18T20:36:00+00:00",
+      "summary": "Dezembro Vermelho: infectologista explica os avanços no combate ao HIV e os desafios da prevenção&nbsp;&nbsp;Correio da Lavoura",
+      "sources": [
+        {
+          "name": "Correio da Lavoura",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1ZhZW5wcUFLQzFZZU8yUC1Camlndi1Uanc4MGJJb2Fpd1JuMnZsSjd5Q0VoVDFoZWlia19QTzFvb0JNVUI3d1FVT2lRRGxlMm5RaGtjaVhlQ3ZQUUlFZXV4MHJ4dFVXX09wdjIteV9GMkVfbkExdkxiaUwyUFRyYVdjbGU?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "fbb30cb0693d",
+      "title": "Procura por testes de HIV cai 23% em dezembro, mês de conscientização sobre a doença - Blog Antenado",
+      "published": "2026-12-17T20:14:35+00:00",
+      "summary": "Procura por testes de HIV cai 23% em dezembro, mês de conscientização sobre a doença&nbsp;&nbsp;Blog Antenado",
+      "sources": [
+        {
+          "name": "Blog Antenado",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzM5UDdmRWJ5MVJ4Z3U1Y2xheXZseWdDWHFYdTNUMWhMVGhNc3lDQjl2WnN1UXFpU3lIalZfN1pHeGtlWUQ5a09oNG1QMG5FWlUwX3JueE1rT09NVnhwNnZrOTVuQlhybWdKaERSaElDeU1tTWREZi0wVC1BWW52bk5ZN1plc1dGV09oMVphSGNuSlNPSnJMazFuRUhybWxPeGpJcjM2SHdpSWJ3?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "671815bae3c3",
+      "title": "Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias",
+      "published": "2026-12-16T22:25:19+00:00",
+      "summary": "Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus&nbsp;&nbsp;Portal do Zacarias",
+      "sources": [
+        {
+          "name": "Portal do Zacarias",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "06ef9591f37b",
+      "title": "Inovando os esforços de prevenção da infecção pelo HIV na comunidade. - Vietnam.vn",
+      "published": "2026-12-16T12:59:17+00:00",
+      "summary": "Inovando os esforços de prevenção da infecção pelo HIV na comunidade.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "a2c174777340",
+      "title": "HIV apresenta sintomas? Saiba onde fazer o teste rápido e conheça opções gratuitas pelo SUS - Terra",
+      "published": "2026-12-15T23:00:00+00:00",
+      "summary": "HIV apresenta sintomas? Saiba onde fazer o teste rápido e conheça opções gratuitas pelo SUS&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMXI2MWdwTW82XzlXTTd3TUJoUXgzWnlkQmQwQ2JXbFhkZTk2elFrYkdXamRCQm9qUk85Ty0xYVRzSlNVT2dmNTdLVEdpRUFDMUxYWW1XZzlSZnBTYnQ0ZlV6Mmo5Y2VRdmFwR29nRnlUTERMczBPVWMweHB3WFh3RlNGY0lwWEtxNDN6YVJnR1B1YmI5WjRkNldySERRLXRGSzM1bWFOT2FReE9fTjlKUzFTczd1NFdpTmFJdHBoNmJLUW9nYU01YTIyTmxiSVhOWnF5Nk54V3hEX1JQTjhfbjUwRU1TRHRKZ25LY1pkTWRLb0djS0prNm8yZ3p5TG5YeWhsbWIwT242RDhCbGc?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "f65e9e481b11",
+      "title": "Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE",
+      "published": "2026-12-15T03:02:48+00:00",
+      "summary": "Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV&nbsp;&nbsp;AU ONLINE",
+      "sources": [
+        {
+          "name": "AU ONLINE",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "44366a59a0a0",
+      "title": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida - BBC",
+      "published": "2026-12-14T19:43:32+00:00",
+      "summary": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rMGVGWVBZUkJxTWtsR3IyTjJrdG0wWHpicWYtRS1RWTRCY253RDhHb1pHWHFtX1E0Zm5VRVVVZ1pXc1ptU283MlRzb3ZpZzdWUGVrUy1wbEdMRmVCLXlJVzN6c9IBaEFVX3lxTE1XLUthMHpzNVNmbDdLeFpFUHB2Y2RRWnJFTTU4R0RiUDJJWlJxV2NmNExhejF0Z3RjLWtYbnlXRFk4N21NemhyNk92LUJEV2tOa2tPUHpuVEpKZFdjZG1DdmZ4dmZyY2Jo?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "0eb0a9ffb16b",
+      "title": "Dezembro Vermelho reforça prevenção ao HIV e direitos de quem vive com a infecção em Campos - Campos 24 Horas",
+      "published": "2026-12-13T13:21:01+00:00",
+      "summary": "Dezembro Vermelho reforça prevenção ao HIV e direitos de quem vive com a infecção em Campos&nbsp;&nbsp;Campos 24 Horas",
+      "sources": [
+        {
+          "name": "Campos 24 Horas",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVkRjMnlOZzFHOTI3aHJ2MmVfZWhKNktVV3Q2MmFrakxNU0J1VzA5SV9CQV82Sm5qRW9fS3d1eUJKa3N4RzFsbjJYV25mRVlsQTlmV0VMU0RnbDFyRGI1aHYtdVAycE50ZFdSTFBiYTZNbzJ5T0Nic0p2Q3o2em1mNVRYX0tmQVNDT2trQktua3J6X054R1diVi1ZbURBWkJTN0xUNC1VVG9paU5iRnZtVlZqenR2SmhIUENkTWFJd0k4OU9qOGNJ?oc=5"
+        }
+      ],
+      "query": "infecção pelo HIV"
+    },
+    {
+      "id": "dde9fe89563c",
+      "title": "Tosse persistente pode indicar problema grave; veja 5 sinais de alerta que todo mundo deve conhecer - bra1.com.br",
+      "published": "2026-12-18T11:40:45+00:00",
+      "summary": "Tosse persistente pode indicar problema grave; veja 5 sinais de alerta que todo mundo deve conhecer&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm0zMlo3ZGJaTXc5ZTcwWWxLQ3lUTUs1djE3Tlo1ejVDMURIOEFRa3pNeEZKVGFpUWV0SW05cmpIYjItSTg3RTQwR3c0UUc1TXZkUEdnSW5aenFXZHhzVzRXS0Nnb0h0ODJQNWtKeFBBMEplQmVCbzAyUlpvd1dFbTE0RkR6dzYxQzdpc21DN2cyZ2NRN29DWUlhZFIwSElwTlVXaVZzSVRhQzVCMENaSFBXeld5UkpoOVVjaUVQSmFiNlBETDl1ME1MNG9tWXkxeHBkYg?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "24e28fcbfed4",
+      "title": "Corpo do cacique Raoni é enterrado em aldeia no MT após homenagens - Metrópoles",
+      "published": "2026-12-16T20:25:00+00:00",
+      "summary": "Corpo do cacique Raoni é enterrado em aldeia no MT após homenagens&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjFzckhIVWxvelFlTmdKenQtbTR2OVpiS3NaNUo3UjV5RGgxRTFyeWdaOTFTWlc0Q09KNGFJQTVzTkNMZGxHaFVDeG5ZRFdWMV9JM1dIUUFOeWl4OVFid0xrTERKbGM3LTZ6end4akdXSXFDVVpvYzlqY3k5YUNwVnc2NEtRVXpSWXFGODhfWThmeEE5ZnBwNW0zeERkbkRCRVE?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "8266893a69a0",
+      "title": "Corpo do cacique Raoni é enterrado em aldeia no MT após homenagens - Portal SGC",
+      "published": "2026-12-16T16:54:46+00:00",
+      "summary": "Corpo do cacique Raoni é enterrado em aldeia no MT após homenagens&nbsp;&nbsp;Portal SGC",
+      "sources": [
+        {
+          "name": "Portal SGC",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFQ3SUhyMnNtTHVOYVcyTFdpMG00cWU0V3Ntc2FFNjJBX1lRRENHaVdkTEhpa0tGQ1kzM1d1cnNKMzVvbVdPN1BiUGdYQ1RxOTNVRlNzb2Vnc2tUVV9LbERSS1ViUUNadGhTMXZPYUl3Qk5VZ2F4cmIzZ1pnVFRpMlVyM0t3SVA0cHpKTGFTaHM2WjRPNS0tV3BmQ2l6eEY2ODh1Nw?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "50001bf0d094",
+      "title": "Brasil — Brasil: cacique Raoni morre de choque séptico causado por infecção pulmonar e insuficiência renal - Prensa Mercosur",
+      "published": "2026-12-15T11:43:26+00:00",
+      "summary": "Brasil — Brasil: cacique Raoni morre de choque séptico causado por infecção pulmonar e insuficiência renal&nbsp;&nbsp;Prensa Mercosur",
+      "sources": [
+        {
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTV0c2pDd2N6QXh1aFVjTUNySHhrcWVMNzBxenZQTjV2UVpkaU9UbWZ3WjhKOFQyMVctbDIybm9ZckhrZnotY0o3cHFzdndpYWxxaE4tVnA5Und6YXYxSTBvYUxUbVExeDVQR0FqRTZQd3hWY3JMWWsycVQ1XzItQjJ4M0JJQ3N3SnhiV1NRZ2RWbkpLbmJ6OHZPQ1V4Q011NFhCV3dQUHpHRUYybE4xQ0pDRkRocFE5YTJOVE52U2xMY3otbHViSldVSHZNMVlHV1h2ZFZka0Ezdw?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "985478e751cb",
+      "title": "Complicações de infecção pulmonar foram a causa da morte do Cacique Raoni - rdmonline.com.br",
+      "published": "2026-12-15T10:11:00+00:00",
+      "summary": "Complicações de infecção pulmonar foram a causa da morte do Cacique Raoni&nbsp;&nbsp;rdmonline.com.br",
+      "sources": [
+        {
+          "name": "rdmonline.com.br",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmxydFFJUlV5SWkyNnp2aDlpbGdzdTdTbWI0b0JhaU42UVNuVUpad0NKb1c1SUhrY0F2aWZCd1lPanh6a2ZRM1ZjdkR0VkZ5WmJja3I1LWhnbHlBS1ZaZXFJc0FYVGxqMUszcEx0QmM1QXJKY1lvTnR5UEdxc0FUT1BnRFIxc3dmSjZ5NnpYdUliSmJDNXVDSmRXMWVqUnhO?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "d51c33a4c56a",
+      "title": "Raoni morreu após quadro de sepse; saiba o que aconteceu - UOL Notícias",
+      "published": "2026-12-15T01:18:52+00:00",
+      "summary": "Raoni morreu após quadro de sepse; saiba o que aconteceu&nbsp;&nbsp;UOL Notícias",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNE84U1NMcUctOE9MZl9pcXQ5cXB3LWhoNU1aZ1BYakZBRVBRY1dhb0FtWmdEamUtSXp1b0FUMWZvdXk5LU9GUGlkMTNNN1RzY1kxcWRBNDJNZm1jV1RJUWhldWtqSVlPYjNqeU1NNzRzaHV2bXhjbHl0emJSQnFEQ3k1Vm9KQW45a19yTXU0blFnLXZhYjY2aHIzdmhQSVRX?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "5d18673a1165",
+      "title": "Cacique Raoni morre aos 94 anos - Diário Gaúcho",
+      "published": "2026-12-15T00:14:24+00:00",
+      "summary": "Cacique Raoni morre aos 94 anos&nbsp;&nbsp;Diário Gaúcho",
+      "sources": [
+        {
+          "name": "Diário Gaúcho",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVVuTGhzd3NQNjRkc2NfMDZ6M25aWjVLVGdicGlBVWlrSXhpZ01lM2Z3Q0F3elkyYmdGUWdLNWt1TDVGZXpyam9oVVV6YWVyUFYtSzBtX1czeVFtMHpvTHZIZld0UWNHRWtZM1JjbXIxc29vcjlPNld3bHN1OHk3dmMzYnhONElOcjhpSzRxNDFodUlMb2ttY3pMOUc3SHk2WFplOXA3cFJFMU15OGF6bUQwcmNHanowaVhsdTBzb05zQQ?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "a364484cec3e",
+      "title": "Boletim médico aponta choque séptico e infecção pulmonar como causa da morte do cacique Raoni - Olhar Direto",
+      "published": "2026-12-14T23:22:00+00:00",
+      "summary": "Boletim médico aponta choque séptico e infecção pulmonar como causa da morte do cacique Raoni&nbsp;&nbsp;Olhar Direto",
+      "sources": [
+        {
+          "name": "Olhar Direto",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTy0xV2FRRG5HMUVkUnl0ZEpISVZhU2FzdVZ1cUk0R0k5cS12VWJFcVJEQXRkbHRZbERIS1BrOERZekxLbjVFM3hzekExcjl1ekM3Qk9EUlY3ci13QVFCZXBpNnB1MURqVHh2c0VjVFQtWUJVREJYMnhRQXZIeXRQYkI2Tm9YWkwxSktsYU14S2I3NGlNRkF2Q3NPckZEcUprREZDUm43U1l4UXVoRGw2bEI5MkpSaDNvOHVyQ25OX3lFajVGNWhsVXlMU3U1Zw?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "96425e05fd8b",
+      "title": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), lamentou em suas redes sociais na tarde desta segunda-feira (14) a morte do cacique Raoni Metuktire, liderança indígena do povo Kayapó mundialmente conhecida. Liderança indíge - Instagram",
+      "published": "2026-12-14T20:10:01+00:00",
+      "summary": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), lamentou em suas redes sociais na tarde desta segunda-feira (14) a morte do cacique Raoni Metuktire, liderança indígena do povo Kayapó mundialmente conhecida. Liderança indíge&nbsp;&nbsp;Instagram",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmbGRiNEZRVUNWcVRvYTZJQWRKUVdxWnR0RTFzdjRLcjBCQWt5S3ZSUVJzQWlHekdjQXF2MVRtWUdKMGdFdTZGWGhaNVR1UnhkZ3c?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "8b392e958044",
+      "title": "Boletim médico aponta infecção generalizada como causa da morte de cacique - Gazeta Digital",
+      "published": "2026-12-14T20:01:00+00:00",
+      "summary": "Boletim médico aponta infecção generalizada como causa da morte de cacique&nbsp;&nbsp;Gazeta Digital",
+      "sources": [
+        {
+          "name": "Gazeta Digital",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FpenFOUGNscFlEbW9oUVNjUFV6TFVoNFpMNzZoMWV4XzFKcnUtRzRPdTVoVGlQR1dsekJvZkVIbTFSLTY3VUtPMjJUOUFpd2xwbWxiamJBZUlodUxmZy00OHBmbU45ZWtpc1VnWFpFOVpBOEtNc1NpNENtZWFtQkdCWHZ5S1lmODJ0clVnYlFIYzdJYUp3QXVGUS1mYWR0Mm1oRlhCN3VST0FoR19jVjdydmRrUG5jeWxON3ljV3Rtb3c5V0JEdGlSMXE?oc=5"
+        }
+      ],
+      "query": "infecção pulmonar"
+    },
+    {
+      "id": "b056a7859b7f",
+      "title": "Veja o momento da chega de Sarney a hospital em São Paulo; Ex-presidente é diagnosticado com broncopneumonia e infecção urinária - John Cutrim",
+      "published": "2026-12-18T20:44:37+00:00",
+      "summary": "Veja o momento da chega de Sarney a hospital em São Paulo; Ex-presidente é diagnosticado com broncopneumonia e infecção urinária&nbsp;&nbsp;John Cutrim",
+      "sources": [
+        {
+          "name": "John Cutrim",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNXJhd0xSVDlIdnN3eHN0NVU3YjdGQVJ2SVlGT0Z3UXd1QjlnQmNiSXFaMmkzYUZ0NS1pcE1Yb1lTTDlqSFNvR2s3VkZiYnpBTnlxM2RJNnJXQUNwdGJ4dXREZFhwcGR5Q1U1cHhjeFJBTXh1SDV0dWxhQ2laaXptR3Z0REZXaXpSSm1VZlNfZEZkc0tmSmhDZU9lMGxvby1mM2l6Q2ZydDhERWl1U1hSRFhlRUZPQzVUZUFOWXl6bG9rRTczcWlIQTJjLWNRQUpDcE5NRzAwODd0bk1nWmNDZVdFcFIzZw?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "29546af72c06",
+      "title": "Sarney é diagnosticado com broncopneumonia e infecção urinária e permanece na UTI em SP - Blog do Minard",
+      "published": "2026-12-18T18:57:32+00:00",
+      "summary": "Sarney é diagnosticado com broncopneumonia e infecção urinária e permanece na UTI em SP&nbsp;&nbsp;Blog do Minard",
+      "sources": [
+        {
+          "name": "Blog do Minard",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm9MaGZ5OEM0VlJMYTFVMzNzTDQ3WnRuOEw3MWRHS3VLeVJqYXBESXlMcVljTFk3LU1NelJHV09UbjVsbmU3dTVNVTEweUpRUUtXUXBDdUNQZ1NCRVZORFRGb1lRcm1iMzZTRk50VkYyR2VUdkNUSlBNZGJhd0VuVE8tTk9EU1BlWVhUVEcxeC1rNVh3YTc1TEVRYlBuRjRaQ0l5UDdWV2xNUWRsd2VvekZ1QUNUV1gzdVkyeW5HV0pOQQ?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "83698009c3fc",
+      "title": "Sarney tem quadro estável enquanto trata pneumonia e infecção urinária, dizem médicos - VEJA",
+      "published": "2026-12-18T18:15:45+00:00",
+      "summary": "Sarney tem quadro estável enquanto trata pneumonia e infecção urinária, dizem médicos&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "17be8b3cc437",
+      "title": "José Sarney é transferido para hospital em São Paulo - Correio do Povo Penedo",
+      "published": "2026-12-18T09:27:03+00:00",
+      "summary": "José Sarney é transferido para hospital em São Paulo&nbsp;&nbsp;Correio do Povo Penedo",
+      "sources": [
+        {
+          "name": "Correio do Povo Penedo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTC13NVA1LW1FZ0xUSTM3YjVQWGZOZzBMaURZRVYtdXd0UHZXN0FEY21VM0gtWVdRU1BILUdqUXgwS2VIZXJnRHhvdGFJUFR3cVhTb1gzN2dNTTVMUlZra0U1VXpidElCdTEwZDRaanZlRnJCdmRrVllaaTAyYVJlZkdKRDk1UU9ucUYtNl9SeFNCZjlxWkFjQVBRNHJ2S0cxVE1rMzBB?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "ab0b1ab23ab6",
+      "title": "Ex-presidente José Sarney tem alta hospitalar após internação por infecção urinária - Estadão",
+      "published": "2026-12-17T23:18:56+00:00",
+      "summary": "Ex-presidente José Sarney tem alta hospitalar após internação por infecção urinária&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWllXVzVPQ0xyejhyT2ZWZmRXZkJ0TmV0YmdDSFFyTTF1bWRPZ0t6TVY3ZUpTVUxTc2tqQ1BlYnIyX1B3NWZkQ25UMXExSjZ2YWJ4Q3o2SGxXV2pEWTd3aXk1X3VER3kyNngwR3phNEI2UjdjX0RfTWhlLVFadjE1ZGtkVjctX2l2NVpENjdSdUI5QUV2NmJLdFQ5bHhvb2VELTRucGwwWlh1RS1vT254NUs4Sm1SZWE0czNaSw?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "33abc139d337",
+      "title": "José Sarney é internado novamente com pneumonia e insuficiência cardíaca - Bnews",
+      "published": "2026-12-17T19:34:02+00:00",
+      "summary": "José Sarney é internado novamente com pneumonia e insuficiência cardíaca&nbsp;&nbsp;Bnews",
+      "sources": [
+        {
+          "name": "Bnews",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2E3Z0twbTh4YmdxTnlFc0hWR3hrdXBFRVdnU3l2bTNBVmJmYzduX0IteWtLQVdsbm5acFk2YjZrejZuVS00Qk9kVUZuUU53eXZWc1B0Rl92T3hRazE0cGJ6VTBINnJFTUF4UjBRV3lYSHprMEx6Qi0xRk1GV0xVbGNMS0g3aHFtYXpQVnVIRWl3RFJueW5KSWtjaDFBb1c1dmFoQUZoSFZMUmdha0xXcUpDd0ZXcnlldTBPQtIBwgFBVV95cUxQNzFUUjEzd2NuVTBuaDZVdWduelU0Yk10MW45eVA3dWtJNzR3YzBJTVVuY1RRRnA1M196cDlVZmFhNW1lSXBiZDE3NXFjY2gwTS05WV9BbGlMRndHR2VJZUZnT0RUTUY1NWM2VG5xVkFmUDR0dURST2NSamJWYllxUWVBbXdtd0RlTUNEb0dUU0JaRDZvbVk4UGEyTHpGdUlvb3lNS1ZFcmZ1SExQS0FoS2ZKU25wZWFkSzBmOE53LWZFdw?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "f7b7048efd95",
+      "title": "José Sarney volta a ser internado três dias após receber alta hospitalar - CidadeVerde.com",
+      "published": "2026-12-17T15:58:00+00:00",
+      "summary": "José Sarney volta a ser internado três dias após receber alta hospitalar&nbsp;&nbsp;CidadeVerde.com",
+      "sources": [
+        {
+          "name": "CidadeVerde.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakFRRGZlTTIwYnBsUU1xenlkbXI3QzM2dkNTQ1QzYnFHZzUyUklCdEtvRVlINXhuQ21lbnY2a0dhZXV2VE9famtLeDBrcHgtSzJpV2kydFctX3gxWUFQdUt2UG5OVG4zSDk3OGJZeUdWS0M0Y3FMRGMzalJGRk55MU1jdFItVDJ2ZVZZSkZ4WDlSVGdxNWV3Sy1JU0ZBaVpaZE5sR0NXdW1oSmJ0dUJWM0R3?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "6273ef3c03b2",
+      "title": "Sarney é internado para tratar pneumonia e insuficiência cardíaca - Poder360",
+      "published": "2026-12-17T15:47:48+00:00",
+      "summary": "Sarney é internado para tratar pneumonia e insuficiência cardíaca&nbsp;&nbsp;Poder360",
+      "sources": [
+        {
+          "name": "Poder360",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGFiWl9uWW5zbVJmclY5Wjc4U1Z0dXFwWEF1c196ZEhCdE9kMnI4MURCY09DdkdTY0lqb0ljSGZSR2VydUowYjZhZnd6aGZESjNLaWIwVnd5RGhiMVJWczJQZXBPcE5UWWhIbWNRbE9Eel9zc0xfWVQ5cXN1RW5BOVdNcHNYS1M3UW5wbmlvRTNEVGVHa19HMFRmaHFrY3NWSVJrT05TdDRfQQ?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "15513fdbfe7e",
+      "title": "Sarney volta a ser internado para tratar infecção urinária - Poder360",
+      "published": "2026-12-17T15:08:22+00:00",
+      "summary": "Sarney volta a ser internado para tratar infecção urinária&nbsp;&nbsp;Poder360",
+      "sources": [
+        {
+          "name": "Poder360",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbGpLYW4zRHNGNUVwMVVJcDRCbjdNVXVMZnVLcG9SM1BjUnM0Mm9IME1CQzZTOE1IRnhZTjhHYmZDRDFqZGJJNUN6ZUhEMGEtRElZN2ZZOXJyOGNZS09LeFExMUdNMjZtSVVIZnd4RUtzdVFFYjQ4REhiQl9IWnZ6S3dCbV9ma3A4S3l3U0cybm9Ta2VoR2RIemQtaEJkVmJr?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "976946509a85",
+      "title": "Ex-presidente José Sarney é transferido para São Paulo após suspeita de infecção - Midiamax",
+      "published": "2026-12-17T15:06:00+00:00",
+      "summary": "Ex-presidente José Sarney é transferido para São Paulo após suspeita de infecção&nbsp;&nbsp;Midiamax",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYWxfRmx5ejQyZnN0aGRVTnlRR3NYTXRiWG0tbHlwb2c1QTVRMWFvcGowNE5qTGdQRXRWb1ZqLW5CT2FKNWpwS080anVfSVZIemZjVnI4VkFKOXRYMXVSaFJ5czREdWRJZko3STV2WnFnbDZWcEpKT1BpQ1lRajN5YVltd2oxalN2WXN2NkVTTnFRbUxucVVIc1dQc1hIdjAwWndYM1FpcGI5djg?oc=5"
+        }
+      ],
+      "query": "infecção urinária"
+    },
+    {
+      "id": "a64bc58566d9",
+      "title": "As colírios concentram mais de uma em cada quatro faltas em farmácias no fim de novembro - Demócrata",
+      "published": "2026-12-18T16:40:50+00:00",
+      "summary": "As colírios concentram mais de uma em cada quatro faltas em farmácias no fim de novembro&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGxNbXdCbTdnYmxlUkhBNVV0czZyQXA4c0tJZ0ZMbzBIWnF3Wko2Zy1tMEhpRGI3b245UHRBeWhzZ29BUmZlVkZiYU5iUEhrRml3MHF4enNkdG8yOUdXa2ZoX2E3aThudHZpWGVmbHRtb1JuYmpTTzFlRmxPSVVEZ0dmdnlxQVQwUFRVbENaSEppdFRlZEhTYkd3dEtFQWJiS0RRcmdOR1lNem1DTF9FbFhoSUJIX0Z2MzM2R3ZJVmHSAcYBQVVfeXFMTVlIZV9OeERaOVdhM2p5bmpYcmNuc2xTNDVqQUt6Y2I5bEFxT3hqVHhid0JCblA5ejJIWWEwdjJyX2UwenZYa3FoLVRsLThleHBKN3NzX1JBVFpvdjdJLU5Kall0RHVfc1M4VlFUUVozVWhuS3U3RTJqY3ZMVVZGZmJ3RDhHTktzWk0wRUJxVFZXRmdiYW9SaXBhSm5yUUl1bnc1WW5PZkVSVk03MFRqY3FhTzdlUm42Y1NjNUk4T2NfaVJlY3NB?oc=5"
+        }
+      ],
+      "query": "insuficiência pancreática exócrina"
+    },
+    {
+      "id": "7c76eff25950",
+      "title": "Novo medicamento para insônia começa a chegar às farmácias brasileiras - Fala Você Notícias",
+      "published": "2026-12-18T20:54:00+00:00",
+      "summary": "Novo medicamento para insônia começa a chegar às farmácias brasileiras&nbsp;&nbsp;Fala Você Notícias",
+      "sources": [
+        {
+          "name": "Fala Você Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "4530f28344f7",
+      "title": "Novo remédio para insônia chega às farmácias brasileiras; veja como funciona e quais são os riscos - Jornal Correio",
+      "published": "2026-12-18T20:21:04+00:00",
+      "summary": "Novo remédio para insônia chega às farmácias brasileiras; veja como funciona e quais são os riscos&nbsp;&nbsp;Jornal Correio",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM0eE9yU0JOVmZGWXBfS1ZFS2QzcnRGQ0tMeGFzQmg3RERJZEpMYlhKT3Z3eVpjcncweUdpSy0xNXVUckVyRklRYmhRWnE0Z0s2Y19aU2FaVE15eDFSbXdZSFExbzdid0V0eEZmVlhvMk42VUR4SmZYMGc1by1sMlhzdlpIZjV1eEtSSWdUTnJUd1h2N3FOWUhDUXc2SGlIb2hnNTVaeHNTczVEM2xIZl9rR2RjVUdvVkpBRjY0Q3g1YjJPQ2piYWRNUGI5VDc1VGNUX2R3N2FJUQ?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "753214c5dfef",
+      "title": "Magnésio é tudo isso mesmo? Saiba quando é recomendado suplementar - Portal Drauzio Varella",
+      "published": "2026-12-18T18:04:44+00:00",
+      "summary": "Magnésio é tudo isso mesmo? Saiba quando é recomendado suplementar&nbsp;&nbsp;Portal Drauzio Varella",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUhzRUZHdGNFZnhxRzI2cjJyb2FrOTMxMVJQaGpIeUhHVDBOS3dURWYyWU9aYU9IT25TWHFTYm1fSEFDVGQ2eERxOE1UeS1Zc0U3TUJrWk1WZDVhSDNqZ1FIVkRSWHN3WTRndG1Sa2ZRT3QzWWJrYkdILVNHd21CMklYc1VINDR0RzdlWG5LUEJYS3NMVFZEck5sbWlDMlFmMjdzZldPTzcxU2FmS01heF9B?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "52fec2b3c321",
+      "title": "Polissonografia: para que serve, quais os tipos e como o exame é realizado - Estadão",
+      "published": "2026-12-18T16:04:00+00:00",
+      "summary": "Polissonografia: para que serve, quais os tipos e como o exame é realizado&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm9QeVVNek8xTGRSeDJFVWlQN0RFemJsNEdHcXZGRk9Ba2pxaW1tV0g3WjhUaUMtN1drRzd6NldNS1QyelpCWm50eVk0RnZOV29URG5sVURUbTYzcmtweTNmUzRGLXo4TDFadDROSk9kaEFMVDZKRHkweFlxY25JbzFDbUNsdmpDZVdkTXVnSmJWZG5EZk9SWVlzekVxSms2eXI4UEh3Ym1DUlp5cmlwZ0dVYmdfOVhqYmJnVFR4SjJBSFBwc0HSAcsBQVVfeXFMUHFDZ0FOazR6OFhJUE1ZT3U4QkdiNG80ZUZwUGxTSnlRTmxpYzBqMzhrUmF1cHdtWm1DcTJrUUNUR3N6dXZaNk5hc2NpVUwzWXNDN3dUZk13OEJ3emZiLTZXMkpiYktSb2NiQWg5Mk9LQ3Bac3pRbnNjR0QwU3pIVUhOaVo2TVlfM0VwX2s5Y2NHMG0zMEc4amZMUXdPVjZHcDE0YVdUWUJKTm1CQUpfa3RMby1qOHdka1dpaERkQWJrTVlISmF0a1p6ZlU?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "d10ef60ecde3",
+      "title": "Ronald Araújo abre o jogo sobre depressão, insônia e sua recuperação - ogol.com.br",
+      "published": "2026-12-18T14:54:00+00:00",
+      "summary": "Ronald Araújo abre o jogo sobre depressão, insônia e sua recuperação&nbsp;&nbsp;ogol.com.br",
+      "sources": [
+        {
+          "name": "ogol.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "247073b98972",
+      "title": "Remédios para dormir: entenda os riscos do uso prolongado e da dependência desse tipo de medicamento - O Popular do Paraná",
+      "published": "2026-12-18T12:02:00+00:00",
+      "summary": "Remédios para dormir: entenda os riscos do uso prolongado e da dependência desse tipo de medicamento&nbsp;&nbsp;O Popular do Paraná",
+      "sources": [
+        {
+          "name": "O Popular do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM01HaWN0NlI4NURlMmZoMENIZ2hISGxGRDhkZmR2cVVUbHJrbWtPTEtyZm5iMDF0QkRJSUVvNE9iSFZCcHMxdE1YWTEyV2hYejVwRk02a2hFb3JGM09oRDFPb2VmZEtnTEt2SUVwdGxXV2x3ODZWRHhxZ0JvdlN0YXhUQXpxaHJaN29KbHlLc29KWkRJZDE1MGlnaktIYm5xQTlJUkhzWFE3VVFrV3gwN0dJd01OblViY1oxbzRySmgwTmNl?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "1dc831f1c151",
+      "title": "Gorila Albino construiu carreira internacional no fisiculturismo, conquistou pódios no Mr. Olympia e Arnold Classic, mas morreu aos 28 anos após sofrer um AVC em São Paulo - Gazeta de São Paulo",
+      "published": "2026-12-17T17:24:24+00:00",
+      "summary": "Gorila Albino construiu carreira internacional no fisiculturismo, conquistou pódios no Mr. Olympia e Arnold Classic, mas morreu aos 28 anos após sofrer um AVC em São Paulo&nbsp;&nbsp;Gazeta de São Paulo",
+      "sources": [
+        {
+          "name": "Gazeta de São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNU0VjSTNPbGdIZDlZdDhPc0ppdTVnQzFPRVN2RGxWb3lGR19tRER1d1l1VjFobTRtcko3R3E0SGwteW82cGJncUlHRG50MXU0ZmpIZVl2MWhNWXhlV2JYNGxWbVBvVllSNnBKZVltQnhscV9xS1l0QmNQUm5SSjFEdFYtQ0dPQUlDSmRYU1R2LW5kSGgtVjBkZ01rWXUwbkVUX0N4ejdydllzMWQ4TExUR2ZENEpwbmhXSjR1NWhwb0ZMbHdqWkJCTmdfVHFpdkhCeVo1Mzc0YlhNTjNlZDJpR0ZpbGhmczZrd3FOanFZTzJSMzQ5SkhPRHl4Q2gydEpyazZSTTlYY0NvX2h2cHNYSFJhVVROcGlLdWM5TmpWVG1jR3d2clh4WFlvMVJUS2M?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "c31d901db87f",
+      "title": "Sabrina Sato entrega pista sobre a chegada do bebê e resposta inesperada surpreende - Terra",
+      "published": "2026-12-17T17:18:00+00:00",
+      "summary": "Sabrina Sato entrega pista sobre a chegada do bebê e resposta inesperada surpreende&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdGhRUjdGZF9OS3czMTdGeUprcTJYZklMVi0wUE0xWnRnM0lFYklEWUZfY1NTVG16aGZSNEEtRzRNZnRydjVBN2FLSU1yVk1rYWhCRk1uVHVQZDhJSjh3ZlloejJkQ0FOOTFKTEJkN1Y2dlpEZjVKUk8zUGNTNWZaZUE5QVl0MGpva2hLeEI2N2RuV1ZsQ0Y5VDlFN21BTjV6b3pQNzFqQXF6N1lKVDhIam8zNmgwY1Y5eUpUMDd5LVktSHp3RklIY1VPQllNbTBVQ0NUVGozTzVkRWxfLV9RMElGdXRTTnN2SXdmcVNFbGpUN0lzMTBEYncwamM3Zw?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "d2e3f86c6450",
+      "title": "Dezembrite: veja como identificar a exaustão de fim de ano e proteger a saúde mental - DOL",
+      "published": "2026-12-17T12:57:11+00:00",
+      "summary": "Dezembrite: veja como identificar a exaustão de fim de ano e proteger a saúde mental&nbsp;&nbsp;DOL",
+      "sources": [
+        {
+          "name": "DOL",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHhIN1Y1a3V5Y3NOcC1QQ3ZHZnBvSjB6MndtNWNrS19BOW5EZ3lWY1UyRHJkWTFuU09jc2hEbC1DaGhOQXRvN3VuM3JoU1RxOEpTNkVNYWlSNndlWWxoY1Utcnc5X2ltOXZVbDRYeTc3OGJPLVVfNnltSjZEdS1EeDUxek1VRGZxUnZVeEJvOGlqVDF0d3BoeklnQTlYdW5pN29vTFM1YWJvYVBaSTFtdTZQLWlrdWo3VkxfMEtmSDN2OXd6RzF1WlZlMNIBzgFBVV95cUxOSmtwemx1SkN4SDdleEYxaWJtR1VlZ3JjcEdmQ3c2dzdqQ3pNbm9XUl81Z2t1bUtCRnpvZEU3QVIyY201VFN0UVpsanhVd0RPZG1JMXNiWGRJdm4xVU0xY3RkZ1F0TWRtd2dkOWJpejFWazZKTWFxNmlaR1A4aEsySGtyeUpUZEx5RWFMNkt0cTVVYnpseW1PZ0ZlSmF4cWFDd2wweHJUbXl2Vk1wYVktbGV6ajcwV2MtVkhlY0Z6SXQyNTlLQTBhZTZtQnNTdw?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "99ec0d338be9",
+      "title": "Glutamato cerebral reduzido acelera início do sono, revela estudo - Tribuna do Paraná",
+      "published": "2026-12-17T07:07:00+00:00",
+      "summary": "Glutamato cerebral reduzido acelera início do sono, revela estudo&nbsp;&nbsp;Tribuna do Paraná",
+      "sources": [
+        {
+          "name": "Tribuna do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmFUOFZiQXVxSm1GcldQOTlTaWcxUlYxMmJleFNWRWJyaXp6Zl9wTXRJWGRjSzdTb1pXRUR6UVJ6cGk5LXI3M0FkVDRGWDVBeHJzei1xNGFwVU5KLWhlLVdKUHhEVlA1NHNBVFFqbjJmOVBwLUVhWUdSdWp4TG5ScmJGemx4elUxOEU2OFNGTE1PWW9fYkFxQXpBaWFfN1dJbTRtMzhTTWgzUzBTLXRPMW1B0gG3AUFVX3lxTE1KM1gySnhuUVI0OWxBVktkajhOSGlNT1BXeF9YMGRLb2VxQU9XSzZYbE15UEVHSDJoVmoxLXhVZGhDUjNXZWV3aU1WeHZXS2wyckNFTlBHRDZrUUpIeUZKNW9hUU5xX3NUdTFfUWYzOXlESV9UTmRhY0NhUGIxUWtjRGhTVnIzaHY3NFpqR0Y1ZFkzd2RxWXRiWUd6a1RNQlotYWlJT0lBWXBzUGdaV0xPODhCRjc0UQ?oc=5"
+        }
+      ],
+      "query": "insônia"
+    },
+    {
+      "id": "d457a11f0d6c",
+      "title": "Ceia de Natal: veja como deixar o cardápio mais leve para o intestino - TNH1",
+      "published": "2026-12-17T16:00:00+00:00",
+      "summary": "Ceia de Natal: veja como deixar o cardápio mais leve para o intestino&nbsp;&nbsp;TNH1",
+      "sources": [
+        {
+          "name": "TNH1",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeURUMC1NaUJZS1lJZkdWd2ZzR21mNndad2t2NlE4QkVMREFZZVlFV0ZISUZQZVUzVDNLekZJekd4ank4N2VMZ0ZrdFF2c3VhWVBkNHQ5dmVVd20xSGxndC02Q21Na3FiSk1Lc1JBNkZNejB2cGxPc1VRSW9NTFVBMDZZQ092a2NWSFFrNGEtWVcyVXM1S2N5a3VrbEFYTF9QMzZucjJQZUhIYXJTS291atIBqwFBVV95cUxQTTFaMjRhRElRWk8wMVA3c2lGSFBWdUNWZDk1X002dlgtZXZ5NlhfVzJOLXBFNzZ1S2RFR0pCYThFeDdDTmJjUGQ4YXlObm4wWHQ2bko0NHFVYjN0OFA1SVo2X1BhcFVDTnIwY015TUxCUkJKZVY0SVlXbHJmWjc0YVV1dzdXSVFiUHk4WkI1NEVXcjFVaUR4VzJEMnpYQVI3T1NpXzlsY2hwUGM?oc=5"
+        }
+      ],
+      "query": "intestino irritável"
+    },
+    {
+      "id": "7938790f0e5a",
+      "title": "Intestino que muda com o estresse: por que a barriga dói e alterna entre preso e solto - Tua Saúde",
+      "published": "2026-12-12T18:17:31+00:00",
+      "summary": "Intestino que muda com o estresse: por que a barriga dói e alterna entre preso e solto&nbsp;&nbsp;Tua Saúde",
+      "sources": [
+        {
+          "name": "Tua Saúde",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXk5TUFhTE9xeE54VVU2UVZuUzlZTzVRNEZwX3g1bzFMRFpuQkJYTXFoTlBoM253S3JMS21faWZnZUQ0Y0MwVkl0a2tCTkZYZm9ZUTNuMkZudTB0amhWVjdwMmZfY1pDVF9QZUJVSEViUkExUENYaVl2VWg0YUpFbWpGcjJlZGszbjdnOWdTdzlGc0Z6NzMtVkRCWVFuZw?oc=5"
+        }
+      ],
+      "query": "intestino irritável"
     }
   ]
 }

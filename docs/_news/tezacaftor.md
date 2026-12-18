@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tezacaftor?">
-<strong>Tezacaftor</strong> tem atualmente <strong>10 notícias</strong> e 3 indicações previstas.
+<strong>Tezacaftor</strong> tem atualmente <strong>12 notícias</strong> e 3 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina as indicações previstas por IA para Tezacaftor com as not
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (12)
 
 ### [Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
 
@@ -47,6 +47,16 @@ Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWN
 
 ---
 
+### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+---
+
 ### [MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Hanseníase</span>
@@ -54,6 +64,16 @@ Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWN
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
 
 Fonte: [Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
+
+---
+
+### [Inovando os esforços de prevenção da infecção pelo HIV na comunidade.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
 
 ---
 

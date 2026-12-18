@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (23)
 
 ### [Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
 
@@ -61,6 +61,26 @@ Fonte: [Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
 
 Fonte: [O Imparcial](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5) · [O Norte de Goiás](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5) · [redeutv.com.br](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5) · [Notícias ao Minuto Brasil](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5)
+
+---
+
+### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+---
+
+### [Inovando os esforços de prevenção da infecção pelo HIV na comunidade.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
 
 ---
 

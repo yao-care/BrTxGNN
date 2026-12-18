@@ -52,6 +52,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjRkV2dEY2phNzZ
 
 ---
 
+### [O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+---
+
 ### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
@@ -529,16 +539,6 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0V2N3g
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2ctZGV1UXVwYkIzQjA0SHI3azV4bzdUWGlxU2tpY2paLUltQ1UxME9FbWhyM1VqcVNMQzZ0RjFIbHExVFpVcW1CTFlnR2hEUmRMOFNhM0hDZlQ4UURnMHpRVEdyb0lWQ2ZVWExhUlRlT1RuSkVfSllCbWpGdnJsTkdmWGU0b29sdnFjRXQ5dWxMbUtQeTZlVVF0MXlqRmxIWUpGR3ZR?oc=5) · [redeutv.com.br](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDBtTFF6em5pWjIxX3dxR0hMZmcwaEt6U080V3RoVHlqQ25OTmJaR3RneExTc3J1WWFVbFZIZW5zMHhfTG9oYXpqTkNwMjhRenJiLUp5LWZBR1ZNUlFaQ05sUTlWQ093b1JmT1hhSUdPSUN5aEpTRDlkMnU4SkJIQzhKYnNzLVNBQVNVN0hkQ3JkY21qbllyREhuR0FIV3NF?oc=5)
-
----
-
-### [Aline Fanju revela diagnóstico de câncer no sangue](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2w2VWpqOXc2R09feUR3YjVlUmNoTTVHTEI0N211TFNOMXJyMGNrTWZuZ1RYd1JXblRVbHV0VVV2T0UzRWxZZUVpc2RQOWtyeHhhbTM3UHViQkxsTGREeDdBVWh4QXRRM1FUdl9mdXdmZlptZS1iNkJERWg5WnE0VnEtVUNqUm94b0tHYVdSYmREaGxfN3c?oc=5)
 
 ---
 

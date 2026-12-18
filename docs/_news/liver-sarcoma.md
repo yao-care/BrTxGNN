@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 4 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 5 notícias, 1 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>4 notícias</strong> e 1 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+---
 
 ### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
 

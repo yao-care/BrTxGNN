@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Sotatercept. 10 indicações previstas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sotatercept?">
-<strong>Sotatercept</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Sotatercept</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Sotatercept com as no
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
+
+### [Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pressão alta</span>
+
+<span class="news-basis">Relação: “pressão alta” → indicação original</span>
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+---
 
 ### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
 

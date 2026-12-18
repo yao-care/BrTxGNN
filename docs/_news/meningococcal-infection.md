@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre doença meningocócica (meningococcal infection)"
+title: "Notícias sobre infecção meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 18 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção meningocócica (meningococcal infection). 19 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
-# Notícias sobre doença meningocócica (meningococcal infection)
+# Notícias sobre infecção meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
-<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>18 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre infecção meningocócica (meningococcal infection)?">
+<strong>infecção meningocócica (meningococcal infection)</strong> tem atualmente <strong>19 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «infecção meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «doença meningo
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
+
+### [Vacinação proativa: Criar um "escudo" contra a doença e minimizar as consequências negativas da infecção meningocócica.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+---
 
 ### [Por que os especialistas alertam que 'mesmo um único caso de doença meningocócica é demais'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
 

@@ -48,6 +48,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjRkV2dEY2phNzZ
 
 ---
 
+### [O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+---
+
 ### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
@@ -105,6 +115,16 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUh
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [ND Mais](https://news.google.com/rss/articles/CBMie0FVX3lxTE5hd0phRWFXTjExanFfWWVVQzBkS0dGdndSM2pVUUItWHhQX2JNS1V5S043SzVYd1gzWlZObXZ2di0yeUdGWlBLV2JZbFZrX1lNXzdCeDZ5elFZNlBvYWZ2dXpxdlhYQ1RBZTdoQjdWN0NId0lpZzEzT0hiRQ?oc=5)
+
+---
+
+### [O que o diagnóstico de leucemia viral felina significa para o seu gato?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXc
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5)
-
----
-
-### [Fumar maconha passa a ser considerado 'provavelmente cancerígeno' pela OMS - Diário do Nordeste](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakV1cjc5ZlFiWHhpZHZhV2ZIS1BEZFgxZ1BmYnBXMmI2emIzZ3NDQWU4Zk9SUFJfOXQtcl9aQ0EyRnFLbnIwM1hsQXEydkxBZ3hYZU5LQUdSR3FqTlVtbUIyRW4xYUZnMm9OT0RtV3FHYi1MOFI5NlNMWGlYREpzdk5VQkN0Vk92X1FqRmdCVS1wNDU2dU9Ub0VXRDR0VDI1Y0J5cVV6MndvMUcyRFFCQ04zMVI4Yzk2RVlJQkdrWG9lZUN1QWRzVTV6N2NUWGI1VGc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Diário do Nordeste](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakV1cjc5ZlFiWHhpZHZhV2ZIS1BEZFgxZ1BmYnBXMmI2emIzZ3NDQWU4Zk9SUFJfOXQtcl9aQ0EyRnFLbnIwM1hsQXEydkxBZ3hYZU5LQUdSR3FqTlVtbUIyRW4xYUZnMm9OT0RtV3FHYi1MOFI5NlNMWGlYREpzdk5VQkN0Vk92X1FqRmdCVS1wNDU2dU9Ub0VXRDR0VDI1Y0J5cVV6MndvMUcyRFFCQ04zMVI4Yzk2RVlJQkdrWG9lZUN1QWRzVTV6N2NUWGI1VGc?oc=5)
-
----
-
-### [Câncer de tireoide: endocrinologista explica os sintomas e sinais de alerta - O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxQMFZZS0w4MVNoZ1BKc1VmeG1zWVBSU3ZyeEFsMG1NTGd5T3czV3BsWUQ0R05XYl9Gb181UG1wX2hQTzdsb19pTkVaaGp3ek5XVUgzaWVSN2hESF9CdjFqYUJ2cDVEUXJtQ2ZSMm1Dd2FHRERMY3RqUlZraW10TUZPNTB1cXJYbnU2djdKTUZCMy1DT1I3OUZzTDJNZzF5VXRqc1hGMWZKY29GdkVoLW95MkNndVpQVnFjMXRNLTI2akN4NUJZSU13Q2pn0gHYAUFVX3lxTE9CRk9hNzFMZ1oxUEhBR2xWZTBSYlR5d0JjOU1DbVdxSUprbHRFbS1WN0dLV2VPZUpEVnQzRVlIQUZPUXJROUl3a0ZjRkNfT0J5dWVLYWVqVVpRYmxlSTlja3A5Qk5LQ1pvZi1RUDRLbjN5NERLWHdnVzBvVkpmcUZQdTdhX3I3aGQ2SGNkTS05LVVqREY4TkhRRFRRQXZSMGU1LWdOcE44aVNka0JKQ1AxeHFBVzktYzN3bVBiNkRPb01VTEJxdDh3SkhLZXVCYWo0ZzhiaC1Oag?oc=5)
-
-2026-12-08 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxQMFZZS0w4MVNoZ1BKc1VmeG1zWVBSU3ZyeEFsMG1NTGd5T3czV3BsWUQ0R05XYl9Gb181UG1wX2hQTzdsb19pTkVaaGp3ek5XVUgzaWVSN2hESF9CdjFqYUJ2cDVEUXJtQ2ZSMm1Dd2FHRERMY3RqUlZraW10TUZPNTB1cXJYbnU2djdKTUZCMy1DT1I3OUZzTDJNZzF5VXRqc1hGMWZKY29GdkVoLW95MkNndVpQVnFjMXRNLTI2akN4NUJZSU13Q2pn0gHYAUFVX3lxTE9CRk9hNzFMZ1oxUEhBR2xWZTBSYlR5d0JjOU1DbVdxSUprbHRFbS1WN0dLV2VPZUpEVnQzRVlIQUZPUXJROUl3a0ZjRkNfT0J5dWVLYWVqVVpRYmxlSTlja3A5Qk5LQ1pvZi1RUDRLbjN5NERLWHdnVzBvVkpmcUZQdTdhX3I3aGQ2SGNkTS05LVVqREY4TkhRRFRRQXZSMGU1LWdOcE44aVNka0JKQ1AxeHFBVzktYzN3bVBiNkRPb01VTEJxdDh3SkhLZXVCYWo0ZzhiaC1Oag?oc=5)
 
 ---
 

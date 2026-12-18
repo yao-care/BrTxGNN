@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (21)
+
+### [Novo medicamento para insônia começa a chegar às farmácias brasileiras - Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
+
+Fonte: [Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
+
+---
+
+### [Novo remédio para insônia chega às farmácias brasileiras; veja como funciona e quais são os riscos - Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM0eE9yU0JOVmZGWXBfS1ZFS2QzcnRGQ0tMeGFzQmg3RERJZEpMYlhKT3Z3eVpjcncweUdpSy0xNXVUckVyRklRYmhRWnE0Z0s2Y19aU2FaVE15eDFSbXdZSFExbzdid0V0eEZmVlhvMk42VUR4SmZYMGc1by1sMlhzdlpIZjV1eEtSSWdUTnJUd1h2N3FOWUhDUXc2SGlIb2hnNTVaeHNTczVEM2xIZl9rR2RjVUdvVkpBRjY0Q3g1YjJPQ2piYWRNUGI5VDc1VGNUX2R3N2FJUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM0eE9yU0JOVmZGWXBfS1ZFS2QzcnRGQ0tMeGFzQmg3RERJZEpMYlhKT3Z3eVpjcncweUdpSy0xNXVUckVyRklRYmhRWnE0Z0s2Y19aU2FaVE15eDFSbXdZSFExbzdid0V0eEZmVlhvMk42VUR4SmZYMGc1by1sMlhzdlpIZjV1eEtSSWdUTnJUd1h2N3FOWUhDUXc2SGlIb2hnNTVaeHNTczVEM2xIZl9rR2RjVUdvVkpBRjY0Q3g1YjJPQ2piYWRNUGI5VDc1VGNUX2R3N2FJUQ?oc=5)
+
+---
+
+### [Ronald Araújo abre o jogo sobre depressão, insônia e sua recuperação](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
+
+Fonte: [ogol.com.br](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+---
 
 ### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
 

@@ -47,6 +47,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjRkV2dEY2phNzZ
 
 ---
 
+### [O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
+
+---
+
 ### [O câncer de fígado pode se desenvolver mesmo sem cirrose; não se acomode se você for portador do vírus da hepatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
@@ -104,6 +114,16 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUh
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [ND Mais](https://news.google.com/rss/articles/CBMie0FVX3lxTE5hd0phRWFXTjExanFfWWVVQzBkS0dGdndSM2pVUUItWHhQX2JNS1V5S043SzVYd1gzWlZObXZ2di0yeUdGWlBLV2JZbFZrX1lNXzdCeDZ5elFZNlBvYWZ2dXpxdlhYQ1RBZTdoQjdWN0NId0lpZzEzT0hiRQ?oc=5)
+
+---
+
+### [O que o diagnóstico de leucemia viral felina significa para o seu gato?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONF
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
-
----
-
-### [Conceitos errôneos sobre o jejum para curar o câncer](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5)
-
-2026-12-09 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5)
-
----
-
-### [Vidente Val Couto revela diagnóstico de mieloma múltiplo e emociona seguidores durante live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnpIVjZDSTBYenNfelcwZlVsSG14aHdqVndoUFVheENKbS03aHBVcU9hY05rdVF4OF9sQmxZSlZsVDNqcjcwb3MxQ0dzWGtnNEFKTzZVVXdzVFQ5NWh6Z29JUnZxOXdham5vTHI0RTJaNHZxa3M3eWM0ZkpyZHRnOWxJZUNKOVdYS2o3RnBBMnRGN1ZUVzEtdjNKaHF2WWMyRGNZUXJPQXQtZWVLODktOGh4T2NFRXNI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">mieloma múltiplo</span>
-
-<span class="news-basis">Relação: “mieloma múltiplo” → indicação prevista «plasma cell myeloma» (L5)</span>
-
-Fonte: [EGOBrazil](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnpIVjZDSTBYenNfelcwZlVsSG14aHdqVndoUFVheENKbS03aHBVcU9hY05rdVF4OF9sQmxZSlZsVDNqcjcwb3MxQ0dzWGtnNEFKTzZVVXdzVFQ5NWh6Z29JUnZxOXdham5vTHI0RTJaNHZxa3M3eWM0ZkpyZHRnOWxJZUNKOVdYS2o3RnBBMnRGN1ZUVzEtdjNKaHF2WWMyRGNZUXJPQXQtZWVLODktOGh4T2NFRXNI?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rivaroxaban?">
-<strong>Rivaroxaban</strong> tem atualmente <strong>35 notícias</strong> e 4 indicações previstas.
+<strong>Rivaroxaban</strong> tem atualmente <strong>37 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para Rivaroxaban com as no
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (35)
+## Notícias relacionadas (37)
 
 ### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
 
@@ -125,6 +125,26 @@ Fonte: [Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxN
 <span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+---
+
+### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
+
+---
+
+### [Inovando os esforços de prevenção da infecção pelo HIV na comunidade.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">infecção pelo HIV</span>
+
+<span class="news-basis">Relação: “infecção pelo HIV” → indicação prevista «Infecção por HIV (HIV infectious disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHg5LVFEN1dwaW1PX3pJdG5taEZyLUxXZWZzSXRfdnJEVTJPRHNSekZ4VnBsZjFRYnJlWXNyZmZYMDY3aEJPSnZ1eHI0di1aOGlXdDR0MUdmbng1NlJseWZoU2lyU0IzMEI0NEFsalhWRjJialpxU0FPd0d2Y3o3OXVsbnZNVFUt?oc=5)
 
 ---
 

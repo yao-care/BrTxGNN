@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre pneumonia"
+title: "Notícias sobre infecção pulmonar (pneumonia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pneumonia. 11 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção pulmonar (pneumonia). 16 notícias, 1 medicamentos relacionados."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Notícias sobre pneumonia
+# Notícias sobre infecção pulmonar (pneumonia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre pneumonia?">
-<strong>pneumonia</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre infecção pulmonar (pneumonia)?">
+<strong>infecção pulmonar (pneumonia)</strong> tem atualmente <strong>16 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «pneumonia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «infecção pulmonar» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «pneumonia» e l
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (16)
+
+### [Sarney tem quadro estável enquanto trata pneumonia e infecção urinária, dizem médicos](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5)
+
+2026-12-18
+
+Fonte: [VEJA](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5)
+
+---
+
+### [José Sarney é internado novamente com pneumonia e insuficiência cardíaca](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2E3Z0twbTh4YmdxTnlFc0hWR3hrdXBFRVdnU3l2bTNBVmJmYzduX0IteWtLQVdsbm5acFk2YjZrejZuVS00Qk9kVUZuUU53eXZWc1B0Rl92T3hRazE0cGJ6VTBINnJFTUF4UjBRV3lYSHprMEx6Qi0xRk1GV0xVbGNMS0g3aHFtYXpQVnVIRWl3RFJueW5KSWtjaDFBb1c1dmFoQUZoSFZMUmdha0xXcUpDd0ZXcnlldTBPQtIBwgFBVV95cUxQNzFUUjEzd2NuVTBuaDZVdWduelU0Yk10MW45eVA3dWtJNzR3YzBJTVVuY1RRRnA1M196cDlVZmFhNW1lSXBiZDE3NXFjY2gwTS05WV9BbGlMRndHR2VJZUZnT0RUTUY1NWM2VG5xVkFmUDR0dURST2NSamJWYllxUWVBbXdtd0RlTUNEb0dUU0JaRDZvbVk4UGEyTHpGdUlvb3lNS1ZFcmZ1SExQS0FoS2ZKU25wZWFkSzBmOE53LWZFdw?oc=5)
+
+2026-12-17
+
+Fonte: [Bnews](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2E3Z0twbTh4YmdxTnlFc0hWR3hrdXBFRVdnU3l2bTNBVmJmYzduX0IteWtLQVdsbm5acFk2YjZrejZuVS00Qk9kVUZuUU53eXZWc1B0Rl92T3hRazE0cGJ6VTBINnJFTUF4UjBRV3lYSHprMEx6Qi0xRk1GV0xVbGNMS0g3aHFtYXpQVnVIRWl3RFJueW5KSWtjaDFBb1c1dmFoQUZoSFZMUmdha0xXcUpDd0ZXcnlldTBPQtIBwgFBVV95cUxQNzFUUjEzd2NuVTBuaDZVdWduelU0Yk10MW45eVA3dWtJNzR3YzBJTVVuY1RRRnA1M196cDlVZmFhNW1lSXBiZDE3NXFjY2gwTS05WV9BbGlMRndHR2VJZUZnT0RUTUY1NWM2VG5xVkFmUDR0dURST2NSamJWYllxUWVBbXdtd0RlTUNEb0dUU0JaRDZvbVk4UGEyTHpGdUlvb3lNS1ZFcmZ1SExQS0FoS2ZKU25wZWFkSzBmOE53LWZFdw?oc=5) · [Poder360](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGFiWl9uWW5zbVJmclY5Wjc4U1Z0dXFwWEF1c196ZEhCdE9kMnI4MURCY09DdkdTY0lqb0ljSGZSR2VydUowYjZhZnd6aGZESjNLaWIwVnd5RGhiMVJWczJQZXBPcE5UWWhIbWNRbE9Eel9zc0xfWVQ5cXN1RW5BOVdNcHNYS1M3UW5wbmlvRTNEVGVHa19HMFRmaHFrY3NWSVJrT05TdDRfQQ?oc=5)
+
+---
 
 ### [Maria Luísa tem quadro de saúde agravado por pneumonia e família faz novo apelo por doações de sangue - Meio News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmctR1NpTmpLRGFFTkhTWXV0WkxsYXNHZHNpckItY3JQQ1RiZFJCQm92QXhXTFB6OHNJWkVjVVpKM093TER0M3ZzZzNqN05BanVaV0xYblpfU3h2RmZsN3pHXzdGNndnV1NDeUVGaVpOWFNzMTk0RHVfbVBrVGFyeUZPUkhFVEN5MWt4N1I2N2dCRjlTdTdSWE10OEdwU2Y2UUxrWWpMUldBZ0NtUXU2d2lPR0RuOUxJdFJQUDhXMzFsSF9WRUEySmFucFhaRVJrX3hUZlZB0gHWAUFVX3lxTFBSZy1HU2lOaktEYUVOSFNZdXRaTGxhc0dkc2lyQi1jclBDVGJkUkJCb3ZBeFdMUHo4c0laRWNVWkozT3dMRHQzdnNnM2o3TkFqdVpXTFhuWl9TeHZGZmw3ekdfN0Y2d2dXU0N5RUZpWk5YU3MxOTREdV9tUGtUYXJ5Rk9SSEVUQ3kxa3g3UjY3Z0JGOVN1N1JYTXQ4R3BTZjZRTGtZakxSV0FnQ21RdTZ3aU9HRG45TEl0UlBQOFczMWxIX1ZFQTJKYW5wWFpFUmtfeFRmVkE?oc=5)
 
@@ -53,6 +69,30 @@ Fonte: [Rádio Paiquerê FM 98.9](https://news.google.com/rss/articles/CBMisgFBV
 2026-12-15
 
 Fonte: [CLICSC](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmxGU29JTkpkNEo0bk9XYzdzeGZHNmtScUxmMUxEYzAyT1llZ3VKYjN0U01pR3dyWHZzSlFsVW1nbldPTktoTUcyV1Q2eWlQQ2JNY0lLTXJuZjFqcU9lU3VSSWtxSl9KQm1PM0tQZllSU2VTMGpBNVQ1Z1FzQ3VHMkp2MHZSZw?oc=5)
+
+---
+
+### [Brasil — Brasil: cacique Raoni morre de choque séptico causado por infecção pulmonar e insuficiência renal - Prensa Mercosur](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTV0c2pDd2N6QXh1aFVjTUNySHhrcWVMNzBxenZQTjV2UVpkaU9UbWZ3WjhKOFQyMVctbDIybm9ZckhrZnotY0o3cHFzdndpYWxxaE4tVnA5Und6YXYxSTBvYUxUbVExeDVQR0FqRTZQd3hWY3JMWWsycVQ1XzItQjJ4M0JJQ3N3SnhiV1NRZ2RWbkpLbmJ6OHZPQ1V4Q011NFhCV3dQUHpHRUYybE4xQ0pDRkRocFE5YTJOVE52U2xMY3otbHViSldVSHZNMVlHV1h2ZFZka0Ezdw?oc=5)
+
+2026-12-15
+
+Fonte: [Prensa Mercosur](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTV0c2pDd2N6QXh1aFVjTUNySHhrcWVMNzBxenZQTjV2UVpkaU9UbWZ3WjhKOFQyMVctbDIybm9ZckhrZnotY0o3cHFzdndpYWxxaE4tVnA5Und6YXYxSTBvYUxUbVExeDVQR0FqRTZQd3hWY3JMWWsycVQ1XzItQjJ4M0JJQ3N3SnhiV1NRZ2RWbkpLbmJ6OHZPQ1V4Q011NFhCV3dQUHpHRUYybE4xQ0pDRkRocFE5YTJOVE52U2xMY3otbHViSldVSHZNMVlHV1h2ZFZka0Ezdw?oc=5)
+
+---
+
+### [Complicações de infecção pulmonar foram a causa da morte do Cacique Raoni](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmxydFFJUlV5SWkyNnp2aDlpbGdzdTdTbWI0b0JhaU42UVNuVUpad0NKb1c1SUhrY0F2aWZCd1lPanh6a2ZRM1ZjdkR0VkZ5WmJja3I1LWhnbHlBS1ZaZXFJc0FYVGxqMUszcEx0QmM1QXJKY1lvTnR5UEdxc0FUT1BnRFIxc3dmSjZ5NnpYdUliSmJDNXVDSmRXMWVqUnhO?oc=5)
+
+2026-12-15
+
+Fonte: [rdmonline.com.br](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmxydFFJUlV5SWkyNnp2aDlpbGdzdTdTbWI0b0JhaU42UVNuVUpad0NKb1c1SUhrY0F2aWZCd1lPanh6a2ZRM1ZjdkR0VkZ5WmJja3I1LWhnbHlBS1ZaZXFJc0FYVGxqMUszcEx0QmM1QXJKY1lvTnR5UEdxc0FUT1BnRFIxc3dmSjZ5NnpYdUliSmJDNXVDSmRXMWVqUnhO?oc=5)
+
+---
+
+### [Boletim médico aponta choque séptico e infecção pulmonar como causa da morte do cacique Raoni - Olhar Direto](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTy0xV2FRRG5HMUVkUnl0ZEpISVZhU2FzdVZ1cUk0R0k5cS12VWJFcVJEQXRkbHRZbERIS1BrOERZekxLbjVFM3hzekExcjl1ekM3Qk9EUlY3ci13QVFCZXBpNnB1MURqVHh2c0VjVFQtWUJVREJYMnhRQXZIeXRQYkI2Tm9YWkwxSktsYU14S2I3NGlNRkF2Q3NPckZEcUprREZDUm43U1l4UXVoRGw2bEI5MkpSaDNvOHVyQ25OX3lFajVGNWhsVXlMU3U1Zw?oc=5)
+
+2026-12-14
+
+Fonte: [Olhar Direto](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTy0xV2FRRG5HMUVkUnl0ZEpISVZhU2FzdVZ1cUk0R0k5cS12VWJFcVJEQXRkbHRZbERIS1BrOERZekxLbjVFM3hzekExcjl1ekM3Qk9EUlY3ci13QVFCZXBpNnB1MURqVHh2c0VjVFQtWUJVREJYMnhRQXZIeXRQYkI2Tm9YWkwxSktsYU14S2I3NGlNRkF2Q3NPckZEcUprREZDUm43U1l4UXVoRGw2bEI5MkpSaDNvOHVyQ25OX3lFajVGNWhsVXlMU3U1Zw?oc=5)
 
 ---
 

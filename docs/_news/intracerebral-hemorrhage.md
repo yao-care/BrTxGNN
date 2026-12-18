@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)"
+title: "Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 3 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre hemorragia intracerebral (intracerebral hemorrhage). 5 notícias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Notícias sobre AVC hemorrágico (intracerebral hemorrhage)
+# Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre AVC hemorrágico (intracerebral hemorrhage)?">
-<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>3 notícias</strong> e 3 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre hemorragia intracerebral (intracerebral hemorrhage)?">
+<strong>hemorragia intracerebral (intracerebral hemorrhage)</strong> tem atualmente <strong>5 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágico» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «hemorragia intracerebral» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágic
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (5)
+
+### [AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+2026-12-18
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+---
+
+### [Turista sofre agressões do namorado, tem hemorragia cerebral e suspeito é preso em Cabo Frio - Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+2026-12-18
+
+Fonte: [Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+---
 
 ### [Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico - ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre leucemia (myeloid leukemia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre leucemia (myeloid leukemia). 27 notícias, 9 medicamentos relacionados."
+description: "Notícias de saúde sobre leucemia (myeloid leukemia). 28 notícias, 9 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre leucemia (myeloid leukemia)?">
-<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>27 notícias</strong> e 9 medicamentos relacionados.
+<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>28 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «leucemia» e li
 </ul>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
+
+### [O que o diagnóstico de leucemia viral felina significa para o seu gato?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+2026-12-16
+
+Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+---
 
 ### [Ajude o meu pai a retomar o tratamento de leucemia](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5)
 

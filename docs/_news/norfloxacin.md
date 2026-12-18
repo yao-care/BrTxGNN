@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Norfloxacin. 10 indicações previstas."
 permalink: /news/norfloxacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Norfloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Norfloxacin?">
-<strong>Norfloxacin</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
+<strong>Norfloxacin</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Norfloxacin com as no
 <p><a href="{{ '/drugs/norfloxacin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (7)
+
+### [Veja o momento da chega de Sarney a hospital em São Paulo; Ex-presidente é diagnosticado com broncopneumonia e infecção urinária - John Cutrim](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNXJhd0xSVDlIdnN3eHN0NVU3YjdGQVJ2SVlGT0Z3UXd1QjlnQmNiSXFaMmkzYUZ0NS1pcE1Yb1lTTDlqSFNvR2s3VkZiYnpBTnlxM2RJNnJXQUNwdGJ4dXREZFhwcGR5Q1U1cHhjeFJBTXh1SDV0dWxhQ2laaXptR3Z0REZXaXpSSm1VZlNfZEZkc0tmSmhDZU9lMGxvby1mM2l6Q2ZydDhERWl1U1hSRFhlRUZPQzVUZUFOWXl6bG9rRTczcWlIQTJjLWNRQUpDcE5NRzAwODd0bk1nWmNDZVdFcFIzZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação original</span>
+
+Fonte: [John Cutrim](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNXJhd0xSVDlIdnN3eHN0NVU3YjdGQVJ2SVlGT0Z3UXd1QjlnQmNiSXFaMmkzYUZ0NS1pcE1Yb1lTTDlqSFNvR2s3VkZiYnpBTnlxM2RJNnJXQUNwdGJ4dXREZFhwcGR5Q1U1cHhjeFJBTXh1SDV0dWxhQ2laaXptR3Z0REZXaXpSSm1VZlNfZEZkc0tmSmhDZU9lMGxvby1mM2l6Q2ZydDhERWl1U1hSRFhlRUZPQzVUZUFOWXl6bG9rRTczcWlIQTJjLWNRQUpDcE5NRzAwODd0bk1nWmNDZVdFcFIzZw?oc=5)
+
+---
+
+### [Sarney é diagnosticado com broncopneumonia e infecção urinária e permanece na UTI em SP - Blog do Minard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm9MaGZ5OEM0VlJMYTFVMzNzTDQ3WnRuOEw3MWRHS3VLeVJqYXBESXlMcVljTFk3LU1NelJHV09UbjVsbmU3dTVNVTEweUpRUUtXUXBDdUNQZ1NCRVZORFRGb1lRcm1iMzZTRk50VkYyR2VUdkNUSlBNZGJhd0VuVE8tTk9EU1BlWVhUVEcxeC1rNVh3YTc1TEVRYlBuRjRaQ0l5UDdWV2xNUWRsd2VvekZ1QUNUV1gzdVkyeW5HV0pOQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação original</span>
+
+Fonte: [Blog do Minard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm9MaGZ5OEM0VlJMYTFVMzNzTDQ3WnRuOEw3MWRHS3VLeVJqYXBESXlMcVljTFk3LU1NelJHV09UbjVsbmU3dTVNVTEweUpRUUtXUXBDdUNQZ1NCRVZORFRGb1lRcm1iMzZTRk50VkYyR2VUdkNUSlBNZGJhd0VuVE8tTk9EU1BlWVhUVEcxeC1rNVh3YTc1TEVRYlBuRjRaQ0l5UDdWV2xNUWRsd2VvekZ1QUNUV1gzdVkyeW5HV0pOQQ?oc=5)
+
+---
+
+### [Sarney tem quadro estável enquanto trata pneumonia e infecção urinária, dizem médicos](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação original</span>
+
+Fonte: [VEJA](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5)
+
+---
+
+### [Ex-presidente José Sarney tem alta hospitalar após internação por infecção urinária](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWllXVzVPQ0xyejhyT2ZWZmRXZkJ0TmV0YmdDSFFyTTF1bWRPZ0t6TVY3ZUpTVUxTc2tqQ1BlYnIyX1B3NWZkQ25UMXExSjZ2YWJ4Q3o2SGxXV2pEWTd3aXk1X3VER3kyNngwR3phNEI2UjdjX0RfTWhlLVFadjE1ZGtkVjctX2l2NVpENjdSdUI5QUV2NmJLdFQ5bHhvb2VELTRucGwwWlh1RS1vT254NUs4Sm1SZWE0czNaSw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação original</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWllXVzVPQ0xyejhyT2ZWZmRXZkJ0TmV0YmdDSFFyTTF1bWRPZ0t6TVY3ZUpTVUxTc2tqQ1BlYnIyX1B3NWZkQ25UMXExSjZ2YWJ4Q3o2SGxXV2pEWTd3aXk1X3VER3kyNngwR3phNEI2UjdjX0RfTWhlLVFadjE1ZGtkVjctX2l2NVpENjdSdUI5QUV2NmJLdFQ5bHhvb2VELTRucGwwWlh1RS1vT254NUs4Sm1SZWE0czNaSw?oc=5)
+
+---
+
+### [Sarney volta a ser internado para tratar infecção urinária](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbGpLYW4zRHNGNUVwMVVJcDRCbjdNVXVMZnVLcG9SM1BjUnM0Mm9IME1CQzZTOE1IRnhZTjhHYmZDRDFqZGJJNUN6ZUhEMGEtRElZN2ZZOXJyOGNZS09LeFExMUdNMjZtSVVIZnd4RUtzdVFFYjQ4REhiQl9IWnZ6S3dCbV9ma3A4S3l3U0cybm9Ta2VoR2RIemQtaEJkVmJr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação original</span>
+
+Fonte: [Poder360](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbGpLYW4zRHNGNUVwMVVJcDRCbjdNVXVMZnVLcG9SM1BjUnM0Mm9IME1CQzZTOE1IRnhZTjhHYmZDRDFqZGJJNUN6ZUhEMGEtRElZN2ZZOXJyOGNZS09LeFExMUdNMjZtSVVIZnd4RUtzdVFFYjQ4REhiQl9IWnZ6S3dCbV9ma3A4S3l3U0cybm9Ta2VoR2RIemQtaEJkVmJr?oc=5)
+
+---
 
 ### [Sarney recebe alta após cinco dias internado para tratar infecção urinária em São Luís - URB News](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRU55ZGZYM3VQQ2NEWkFSOFdjbTVER2Y4aFJWT1RZUmx4RUJodG9BNEc1QlRsUFphZlVRSVV0LTIwUlItSXJKTWJZT1lyT1g3b2VFTU9VZGFjaGFTcG5iZm00WUV5UzhjNzR6ZFE3REVPa1JKVEVzaUNyMDZPWUhFZXBvQXI5bXBpdGdZNmhTLW9zWjdyeXV0MjAxUVlwZl85Tmg5MTA0NjBqMTNQNExyRGdIcktmNHgxYUVHUTBR?oc=5)
 
