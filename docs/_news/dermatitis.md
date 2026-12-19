@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 19 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 20 notícias, 2 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>19 notícias</strong> e 2 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>20 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 </ul>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (20)
 
 ### [Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5)
 
@@ -110,6 +110,14 @@ Fonte: [Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJk
 2026-12-14
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbE0xVFUxUDFFWlZicEc5WGxQZ1gtTVQ1TFBpXzRyZjVYZ0NXMnBzX2RadFpXZEo0cmpDV29PZE9tdnhJM0kwT2J6Wm1HMnFaaHdyemF2OW1WdFptZnYtVmlLOWhDeUlOSW90WUNnVmZqeDNPNktvNWZHdmE2QUhSQlNCNXBFMEpwV0FJQVZ1YmNSMEVNZm8xRWIzT3c4a0cydDNqV0R6d3B2N1pvSTBEWXlCUGVXZzZfYy1NeGU2TG1wXzUyRklVT3BKR2V5YTN5WkcxMFppUE9Ldw?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios para vírus respiratório e dermatite atópica - UOL Notícias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVJNZnZDN09yUkE4NG1RU0xOcHNWVHVVWm9pTy1mbWdPNTdoQmhDQVl5RlFpNmtBcDJvc0pMNk4tRHNvMGFubFc3WTZBVEs1OVhDaDdvZDc4MUwzemtoS2Y1Tmk1NnpVMk1rZUNrdm1sdkNLLUR0TjEzUS1sVVdpbVZkUFZYdnJ3bTQyLTJNRUd5SFlrVVJhU0tFa3hMUV95cUk3OVdpbUlNeG9SUXlnMnlNdF9aTDJaT2twOHhLM0lkZS10QVdKQ2dyT1ZkVUFZc2prMjFVYw?oc=5)
+
+2026-12-14
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVJNZnZDN09yUkE4NG1RU0xOcHNWVHVVWm9pTy1mbWdPNTdoQmhDQVl5RlFpNmtBcDJvc0pMNk4tRHNvMGFubFc3WTZBVEs1OVhDaDdvZDc4MUwzemtoS2Y1Tmk1NnpVMk1rZUNrdm1sdkNLLUR0TjEzUS1sVVdpbVZkUFZYdnJ3bTQyLTJNRUd5SFlrVVJhU0tFa3hMUV95cUk3OVdpbUlNeG9SUXlnMnlNdF9aTDJaT2twOHhLM0lkZS10QVdKQ2dyT1ZkVUFZc2prMjFVYw?oc=5)
 
 ---
 

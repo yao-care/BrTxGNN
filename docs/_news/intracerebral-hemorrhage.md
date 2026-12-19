@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)"
+title: "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hemorragia intracerebral (intracerebral hemorrhage). 5 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 6 notícias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)
+# Notícias sobre AVC hemorrágico (intracerebral hemorrhage)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre hemorragia intracerebral (intracerebral hemorrhage)?">
-<strong>hemorragia intracerebral (intracerebral hemorrhage)</strong> tem atualmente <strong>5 notícias</strong> e 3 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre AVC hemorrágico (intracerebral hemorrhage)?">
+<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>6 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «hemorragia intracerebral» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágico» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hemorragia intr
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+2026-12-19
+
+Fonte: [Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+---
 
 ### [AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
 

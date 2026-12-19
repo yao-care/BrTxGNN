@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>30 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>31 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (30)
+## Notícias relacionadas (31)
 
 ### [Natal: como lidar com a ansiedade social — 'Entro em pânico em festas'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTEZ3dWpCRlVCQUdHbDFIZWY0ZEdOdWpmNWhkaWI5blZsUTZpRFdxV1llSXV2STVWYnRxSk81RjVBSW9EaENjVlNwYktBd196Y3FnNS1mNGpkRdIBaEFVX3lxTFBLSnh1cWt3N2liazRKUzZYNlFaTWJjb2xZZlJKWGRtTV9JVmowdTU0eWlwT2lWaG5lZUdfM3RtTnMxRENpSXR2alh0by1XeURIeHhSZHplcVFnRjhKV0ZWTV9WV2djTW52?oc=5)
 
@@ -59,6 +59,16 @@ Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTE
 <span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
 
 Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [O Natal em Praga é isto? É perigoso para quem tem agorafobia - ZAP Notícias](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zRVlrNGFHSHFEcjlLS19qVWVkbVI0b3RqNGJaMjZ4OXBVYkV3UUREYzJuX0NkUWkxOFNsRVpTMHc3RUdIcU9veFY5SDFKeUt4Zk5KdEF2ZVFZb3dK?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Agorafobia</span>
+
+<span class="news-basis">Relação: “Agorafobia” → indicação prevista «Agorafobia (agoraphobia)» (L5)</span>
+
+Fonte: [ZAP Notícias](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zRVlrNGFHSHFEcjlLS19qVWVkbVI0b3RqNGJaMjZ4OXBVYkV3UUREYzJuX0NkUWkxOFNsRVpTMHc3RUdIcU9veFY5SDFKeUt4Zk5KdEF2ZVFZb3dK?oc=5)
 
 ---
 

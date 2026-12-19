@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Telmisartan. 9 indicações previstas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Telmisartan?">
-<strong>Telmisartan</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
+<strong>Telmisartan</strong> tem atualmente <strong>6 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Telmisartan com as no
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+---
 
 ### [AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer de intestino (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 10 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 9 notícias, 3 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
-<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>9 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de inte
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (9)
 
 ### [Britânica de 39 anos morre após dores nas costas revelarem câncer de intestino avançado](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUkJHcEdiZDluWVVTMGdJdk15V3NXeThKOHdlLVJJLTFIUGEzUDFOQXRhZFhvc1BHa2hpSGs2c2psWHJDaW5MVGhnWVhqLUFTRGlUdEpUcC1uT3lJSkJuUzR2eGtJUW5fUXdtNnp6emRyYXlkWVdTelllNkJFZmRLN1pVeUNJSDNBZXlkTjdUdEZ2UW52dnF6NF9ZbVlFeXc1MUZfSU9tVENJYWEya2tHMy1VOXhkUDM0eVRUOFRCdHhVcVlIWk8zRmh2ekczZTZl?oc=5)
 
@@ -103,14 +103,6 @@ Fonte: [DOL](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNn
 2026-11-24
 
 Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2VLSjMyVTBqMzNZQUFZbi1namhpRjZILTZMRWMxQ3JrRy1VVGRsWGZqcnFxRnNmREcyWWg1b01kcXZiRmFwdXNRX3pRaGZBNGhBeVpnYUszYUtmNVpKSWQyckdzRUpQc3FWRW04S1ZWZzdMODZFWUwyUUJMTHJjMkZYMV9NVTBJM0ZxWjdxMVQta2JqczlFb1lqSy00TXZzUVpFcmVXeVFCYktWVlFEUERPVmZnY082SUZHTVBCeVJ0TGpsUmVKbFhZZ1FTWlFTSEhFMTkyajFYSEZiMlJPUXVnem5ZWjg?oc=5)
-
----
-
-### [Exame para rastreamento do câncer colorretal chega ao SUS em dezembro - Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFVmVGtwVzBJMmFzczhKUGpYdzhzNTFJUURpR1NYZjhiTHh6SU1CTEdEaTU3SHVtVEJSMW9zYUtsV2ZVbFNldVBwa2VuNWJneUJ2aEtPZVVSSU9WLTRCaGtzYnoyaXp2aUZjY0FMblhTSll6dHlBOGhRcVdmcUNyVy1JeEFCRmJ3Q2tYWmk1VmJiRlpIWlRLbHhhQ2YwLXhlZHV2NG5tNC1maTFHYWtYb2FNYURqMDhSRzVSdUNaQWI?oc=5)
-
-2026-11-19
-
-Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFVmVGtwVzBJMmFzczhKUGpYdzhzNTFJUURpR1NYZjhiTHh6SU1CTEdEaTU3SHVtVEJSMW9zYUtsV2ZVbFNldVBwa2VuNWJneUJ2aEtPZVVSSU9WLTRCaGtzYnoyaXp2aUZjY0FMblhTSll6dHlBOGhRcVdmcUNyVy1JeEFCRmJ3Q2tYWmk1VmJiRlpIWlRLbHhhQ2YwLXhlZHV2NG5tNC1maTFHYWtYb2FNYURqMDhSRzVSdUNaQWI?oc=5)
 
 ---
 

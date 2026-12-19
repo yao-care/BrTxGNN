@@ -85,6 +85,11 @@
     {
       "url": "/news/agomelatina/",
       "title": "Notícias sobre AGOMELATINA",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Notícias sobre Agorafobia (agoraphobia)",
       "count": 1
     },
     {
@@ -295,12 +300,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Notícias sobre Benralizumab",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/bicalutamida/": [
@@ -426,12 +431,12 @@
     {
       "url": "/news/cabergolina/",
       "title": "Notícias sobre CABERGOLINA",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notícias sobre glaucoma",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/cabotegravir/": [
@@ -532,12 +537,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -754,17 +759,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Notícias sobre DARUNAVIR",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -931,12 +936,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Notícias sobre Epinephrine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notícias sobre Doença pulmonar obstrutiva (obstructive lung disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/erdafitinib/": [
@@ -1054,12 +1059,17 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Notícias sobre Flunitrazepam",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Notícias sobre ansiedade (anxiety disorder)",
       "count": 30
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Notícias sobre Agorafobia (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -1078,12 +1088,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/givosiran/": [
@@ -1150,12 +1160,12 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Notícias sobre Hyaluronidase",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/imipenem/": [
@@ -1411,17 +1421,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Notícias sobre LOPINAVIR",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1474,7 +1484,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1484,7 +1494,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/memantine/": [
@@ -1679,12 +1689,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Notícias sobre Norepinephrine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notícias sobre Doença pulmonar obstrutiva (obstructive lung disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/norfloxacin/": [
@@ -1708,6 +1718,18 @@
     {
       "url": "/news/postmenopausal-atrophic-vaginitis/",
       "title": "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/olanzapine/": [
+    {
+      "url": "/news/olanzapine/",
+      "title": "Notícias sobre OLANZAPINE",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Notícias sobre Agorafobia (agoraphobia)",
       "count": 1
     }
   ],
@@ -1995,7 +2017,7 @@
     {
       "url": "/news/ramipril/",
       "title": "Notícias sobre RAMIPRIL",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/hypertension/",
@@ -2004,8 +2026,8 @@
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)",
-      "count": 5
+      "title": "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)",
+      "count": 6
     }
   ],
   "/drugs/relebactam/": [
@@ -2085,12 +2107,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Notícias sobre RIVASTIGMINE",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notícias sobre glaucoma",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/salbutamol/": [
@@ -2114,12 +2136,12 @@
     {
       "url": "/news/salicylamide/",
       "title": "Notícias sobre Salicylamide",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/pharyngitis/",
@@ -2136,17 +2158,17 @@
     {
       "url": "/news/saquinavir/",
       "title": "Notícias sobre SAQUINAVIR",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/hiv-infection/",
       "title": "Notícias sobre AIDS (HIV infection)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2276,12 +2298,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Notícias sobre Telmisartan",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "Notícias sobre hemorragia intracerebral (intracerebral hemorrhage)",
-      "count": 5
+      "title": "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)",
+      "count": 6
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2387,12 +2409,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Notícias sobre Tinidazole",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/aids/",
       "title": "Notícias sobre aids",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/congenital-human-immunodeficiency-virus/",
@@ -2445,6 +2467,11 @@
     {
       "url": "/news/tranylcypromine/",
       "title": "Notícias sobre Tranylcypromine",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Notícias sobre Agorafobia (agoraphobia)",
       "count": 1
     },
     {
@@ -2651,12 +2678,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Notícias sobre Zanamivir",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/zanubrutinib/": [

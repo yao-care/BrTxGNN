@@ -42,13 +42,23 @@ Esta página combina as indicações previstas por IA para Everolimus com as not
 
 ## Notícias relacionadas (50)
 
-### [Vacina personalizada de mRNA contra câncer de bexiga avança em estudo - CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDBjS2pGc2ZocG9IOEEzR1lxMWRNd3hCUVpPZzZocGE2N1Nnb2ppS2NqclFpdmRjR0R6NzlSbk11U3pqVzd5QkVJVDdUNUZtOFZDanlsODRPa3J5QXBGY3E5bm1fNkdueDVRVDR6bUpxS1kwRFNiVHRrY0xTaGdOZnlQVTYwX3IwVjZxUDVOZEZWN1NkekY1MkpwY0IwZTBxMW8zVTlPYUM?oc=5)
+### [Como o câncer pode afetar a fala, a voz e a deglutição - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMinwFBVV95cUxORnR4UEZFNmFIM0tsOVNZWWl2eXBxZWxjbC03TWRIamVVel9jMjluWTBnZk8wN2FTNzNJcmFVanluN1poMmU5Z1paLUZsMU5Ealdyc2R6cWQ3cU5VYWhBOW94OXVhR3VCZVJoenp6a3NOeUsxLURCVkNsZGpDNUpGR25heExyMG5GcjJtNlhrWTFGd0M2N1VfUzMwNHpPbTg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span>
 
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDBjS2pGc2ZocG9IOEEzR1lxMWRNd3hCUVpPZzZocGE2N1Nnb2ppS2NqclFpdmRjR0R6NzlSbk11U3pqVzd5QkVJVDdUNUZtOFZDanlsODRPa3J5QXBGY3E5bm1fNkdueDVRVDR6bUpxS1kwRFNiVHRrY0xTaGdOZnlQVTYwX3IwVjZxUDVOZEZWN1NkekY1MkpwY0IwZTBxMW8zVTlPYUM?oc=5)
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMinwFBVV95cUxORnR4UEZFNmFIM0tsOVNZWWl2eXBxZWxjbC03TWRIamVVel9jMjluWTBnZk8wN2FTNzNJcmFVanluN1poMmU5Z1paLUZsMU5Ealdyc2R6cWQ3cU5VYWhBOW94OXVhR3VCZVJoenp6a3NOeUsxLURCVkNsZGpDNUpGR25heExyMG5GcjJtNlhrWTFGd0M2N1VfUzMwNHpPbTg?oc=5)
+
+---
+
+### [Vacina personalizada contra câncer de bexiga avança em estudo clínico - JM Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhmZjZXLVpwNGdXT1RVVlJMSEsycktvMjBfSkQzbHJjOUxaSVNJY1RtdE9UWDJnUXphcEdzU0ZNNGYxRGtZZVdONE9LQlBzTFJBdjl5UHAxaUNnRmZFWHFlOF9FcWxMTHZ5dGMxWEIyeGpUZEtLYklBcU91dXlUcno0WjNQcmQ4MWtYaDlLVUVrdmszMG1rMUxOSV82cnFCVld0STFWY0VkLWJs0gG0AUFVX3lxTFBIZGdxTi0tWUZGY1RKdjB6RGJsMDdMX0FXZVlOSHVVR3p3MjMzZFBIQ3YtMzBPSUVqbWlubF9pWUYzLVl0RHk1ZEJ3dGZ4UW5GNUJ6ZlR6XzB6aXdzaVZaZmkxajMwdV9oYW9FVTVvZGx0QWdCTDFGLWhybHZ3aGJsTzFYamNkeC05VzZpdEU4ZEY1a2NqRGtUVjZVa2dRNGY5VE82QncwMU5HSEd0NF9jTThNUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [JM Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhmZjZXLVpwNGdXT1RVVlJMSEsycktvMjBfSkQzbHJjOUxaSVNJY1RtdE9UWDJnUXphcEdzU0ZNNGYxRGtZZVdONE9LQlBzTFJBdjl5UHAxaUNnRmZFWHFlOF9FcWxMTHZ5dGMxWEIyeGpUZEtLYklBcU91dXlUcno0WjNQcmQ4MWtYaDlLVUVrdmszMG1rMUxOSV82cnFCVld0STFWY0VkLWJs0gG0AUFVX3lxTFBIZGdxTi0tWUZGY1RKdjB6RGJsMDdMX0FXZVlOSHVVR3p3MjMzZFBIQ3YtMzBPSUVqbWlubF9pWUYzLVl0RHk1ZEJ3dGZ4UW5GNUJ6ZlR6XzB6aXdzaVZaZmkxajMwdV9oYW9FVTVvZGx0QWdCTDFGLWhybHZ3aGJsTzFYamNkeC05VzZpdEU4ZEY1a2NqRGtUVjZVa2dRNGY5VE82QncwMU5HSEd0NF9jTThNUw?oc=5) · [CNN Brasil](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDBjS2pGc2ZocG9IOEEzR1lxMWRNd3hCUVpPZzZocGE2N1Nnb2ppS2NqclFpdmRjR0R6NzlSbk11U3pqVzd5QkVJVDdUNUZtOFZDanlsODRPa3J5QXBGY3E5bm1fNkdueDVRVDR6bUpxS1kwRFNiVHRrY0xTaGdOZnlQVTYwX3IwVjZxUDVOZEZWN1NkekY1MkpwY0IwZTBxMW8zVTlPYUM?oc=5)
 
 ---
 
@@ -149,16 +159,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHZ6bDR
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFWTi1xWnktakhaQzZ5R1E5c05xN1dzTDd2S3BtdXBYbnV1Z3FWdTdGenNVZWZQME5WaXlrS2dLbVlwOFNsX2t4VWx5eXFKSGgxcDZMY0d3Um9CTTNDVXhTYmFXSGhGWEE?oc=5)
-
----
-
-### [Vacina personalizada contra câncer de bexiga avança em estudo clínico - JM Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhmZjZXLVpwNGdXT1RVVlJMSEsycktvMjBfSkQzbHJjOUxaSVNJY1RtdE9UWDJnUXphcEdzU0ZNNGYxRGtZZVdONE9LQlBzTFJBdjl5UHAxaUNnRmZFWHFlOF9FcWxMTHZ5dGMxWEIyeGpUZEtLYklBcU91dXlUcno0WjNQcmQ4MWtYaDlLVUVrdmszMG1rMUxOSV82cnFCVld0STFWY0VkLWJs0gG0AUFVX3lxTFBIZGdxTi0tWUZGY1RKdjB6RGJsMDdMX0FXZVlOSHVVR3p3MjMzZFBIQ3YtMzBPSUVqbWlubF9pWUYzLVl0RHk1ZEJ3dGZ4UW5GNUJ6ZlR6XzB6aXdzaVZaZmkxajMwdV9oYW9FVTVvZGx0QWdCTDFGLWhybHZ3aGJsTzFYamNkeC05VzZpdEU4ZEY1a2NqRGtUVjZVa2dRNGY5VE82QncwMU5HSEd0NF9jTThNUw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [JM Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhmZjZXLVpwNGdXT1RVVlJMSEsycktvMjBfSkQzbHJjOUxaSVNJY1RtdE9UWDJnUXphcEdzU0ZNNGYxRGtZZVdONE9LQlBzTFJBdjl5UHAxaUNnRmZFWHFlOF9FcWxMTHZ5dGMxWEIyeGpUZEtLYklBcU91dXlUcno0WjNQcmQ4MWtYaDlLVUVrdmszMG1rMUxOSV82cnFCVld0STFWY0VkLWJs0gG0AUFVX3lxTFBIZGdxTi0tWUZGY1RKdjB6RGJsMDdMX0FXZVlOSHVVR3p3MjMzZFBIQ3YtMzBPSUVqbWlubF9pWUYzLVl0RHk1ZEJ3dGZ4UW5GNUJ6ZlR6XzB6aXdzaVZaZmkxajMwdV9oYW9FVTVvZGx0QWdCTDFGLWhybHZ3aGJsTzFYamNkeC05VzZpdEU4ZEY1a2NqRGtUVjZVa2dRNGY5VE82QncwMU5HSEd0NF9jTThNUw?oc=5)
 
 ---
 

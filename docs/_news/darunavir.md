@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre DARUNAVIR?">
-<strong>DARUNAVIR</strong> tem atualmente <strong>26 notícias</strong> e 4 indicações previstas.
+<strong>DARUNAVIR</strong> tem atualmente <strong>25 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,17 +36,7 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
-
-### [De uma "espinha" a um mês de isolamento: o relato de quem já teve Mpox - CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlo5Nkc3T2sxcEN4bmxKc0xXWmFPV0hlUWF3RExFaXBmVzRUUWw4Y0NNTTFKMnM1QjY0aGFjbllhb28zNkdRcDNBcG9fcTBjcmpkb05rS0J2VG1pQ1ByTE83X1JwUXFVUGZxd0VBTlZhOHFJOHVUWmY3MXkyVVE2MU9hc1NnNmpDQkgydVVUSzBJNmpJa1JMOWh5cGVSVWYxa3dxYUpB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlo5Nkc3T2sxcEN4bmxKc0xXWmFPV0hlUWF3RExFaXBmVzRUUWw4Y0NNTTFKMnM1QjY0aGFjbllhb28zNkdRcDNBcG9fcTBjcmpkb05rS0J2VG1pQ1ByTE83X1JwUXFVUGZxd0VBTlZhOHFJOHVUWmY3MXkyVVE2MU9hc1NnNmpDQkgydVVUSzBJNmpJa1JMOWh5cGVSVWYxa3dxYUpB?oc=5)
-
----
+## Notícias relacionadas (25)
 
 ### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
 

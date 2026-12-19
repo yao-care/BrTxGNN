@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Doença pulmonar obstrutiva (obstructive lung disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Doença pulmonar obstrutiva (obstructive lung disease). 1 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Doença pulmonar obstrutiva (obstructive lung disease). 2 notícias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Doença pulmonar obstrutiva (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Doença pulmonar obstrutiva (obstructive lung disease)?">
-<strong>Doença pulmonar obstrutiva (obstructive lung disease)</strong> tem atualmente <strong>1 notícias</strong> e 2 medicamentos relacionados.
+<strong>Doença pulmonar obstrutiva (obstructive lung disease)</strong> tem atualmente <strong>2 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «Doença pulmona
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Tabaco – a principal causa da doença pulmonar obstrutiva crônica (DPOC).](https://news.google.com/rss/articles/CBMijgFBVV95cUxObWI2Q0dRTzBEVUt2QllVTWRkRUNEOHVKc3VOSVVKQXhfMkFvRExvMHNOdy1kLWUxQWVnWm5OSm9PZ1hGWjVnVndJSHlmcmNKdXUtZkVMY3lSLUlkQUNReDR1eTIxcEJKUzFtV04yaDlZZ1BkWnJSNndubnV0NW54WkE1a3NMUmRBTGRTSHJn?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxObWI2Q0dRTzBEVUt2QllVTWRkRUNEOHVKc3VOSVVKQXhfMkFvRExvMHNOdy1kLWUxQWVnWm5OSm9PZ1hGWjVnVndJSHlmcmNKdXUtZkVMY3lSLUlkQUNReDR1eTIxcEJKUzFtV04yaDlZZ1BkWnJSNndubnV0NW54WkE1a3NMUmRBTGRTSHJn?oc=5)
+
+---
 
 ### [Complicações perigosas para pessoas com doença pulmonar obstrutiva crônica.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNnc3TU5Mcmx6V3E1V0ZMY043SFlfZWFEUmJNSDQ4ZDlCWkZBWFNyLXhFLXBhSGViQnducXN2dUotcFpKN0lKcmhKMW5USGN3RjkyLW0tQ2R1RFJOM1UtbWNweUdVNzRZWWVlLWJIN1hqZDZaUFQ2SkUxWDFHQWI5YktkQVdSclkxRHFFR0hQQ0ZKMnpHZ2FrNQ?oc=5)
 
