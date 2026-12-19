@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Acetylcysteine. 10 indicações previstas."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Acetylcysteine?">
-<strong>Acetylcysteine</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Acetylcysteine</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Acetylcysteine com as
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Médico é indiciado por violação sexual de jovem que procurou UPA com dor de garganta em Palmas - AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
+
+---
+
+### [Pensando que era apenas uma dor de garganta causada pelo frio, o homem precisou drenar o pus antes de poder abrir a boca.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1YyRGhSRGM5NF9OeEVDQWhkbV9vTWlHVWJjcVBMUG5zaXlzRElwSThKU2swaXgtbjhlMmxWaGVRSG54NmkwLXZUTDRkNzE5d0xOMVhpNUJmaENoMEozR29IS0xDRzRaRzJxeWV4VzQ3cGoyN2xLSTNscUhTbV9VQS1IUFoxVERTOUN5QzFseGNjSURIY3dBRGlETllOSkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1YyRGhSRGM5NF9OeEVDQWhkbV9vTWlHVWJjcVBMUG5zaXlzRElwSThKU2swaXgtbjhlMmxWaGVRSG54NmkwLXZUTDRkNzE5d0xOMVhpNUJmaENoMEozR29IS0xDRzRaRzJxeWV4VzQ3cGoyN2xLSTNscUhTbV9VQS1IUFoxVERTOUN5QzFseGNjSURIY3dBRGlETllOSkU?oc=5)
+
+---
 
 ### [Mulheres com olho seco: menopausa (também) afeta visão - ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
 

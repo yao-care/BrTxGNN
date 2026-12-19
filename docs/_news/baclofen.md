@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>24 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>25 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (25)
+
+### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+---
 
 ### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
 

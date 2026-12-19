@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Salicylamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>28 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>32 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (32)
+
+### [Estado do Rio amplia vacinação contra gripe para público de seis meses - O Dia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [O Dia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5)
+
+---
+
+### [Restrições da Covid-19 levaram uma cepa de gripe à extinção](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDBrS0NTcHlvRXpNb3Q5V1ptVVhRczNvSkw3bXIxQlJqaHlIWGQ1ODdGSHRyVHBNVzB2LXdJVDBjZmlyUGRsZUlJaHFvenlUTG1HdkJkUndqTHZYcEloOURydGhHRFZCdEJkVUw2LS1QNUR5YVRIUUpRejRseXprNVFIalVsblZ1eG9YZ29Bck5GZEJlRWFtdFFlOU03ZG5rOXNr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDBrS0NTcHlvRXpNb3Q5V1ptVVhRczNvSkw3bXIxQlJqaHlIWGQ1ODdGSHRyVHBNVzB2LXdJVDBjZmlyUGRsZUlJaHFvenlUTG1HdkJkUndqTHZYcEloOURydGhHRFZCdEJkVUw2LS1QNUR5YVRIUUpRejRseXprNVFIalVsblZ1eG9YZ29Bck5GZEJlRWFtdFFlOU03ZG5rOXNr?oc=5)
+
+---
+
+### [Médico é indiciado por violação sexual de jovem que procurou UPA com dor de garganta em Palmas - AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
+
+---
+
+### [Pensando que era apenas uma dor de garganta causada pelo frio, o homem precisou drenar o pus antes de poder abrir a boca.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1YyRGhSRGM5NF9OeEVDQWhkbV9vTWlHVWJjcVBMUG5zaXlzRElwSThKU2swaXgtbjhlMmxWaGVRSG54NmkwLXZUTDRkNzE5d0xOMVhpNUJmaENoMEozR29IS0xDRzRaRzJxeWV4VzQ3cGoyN2xLSTNscUhTbV9VQS1IUFoxVERTOUN5QzFseGNjSURIY3dBRGlETllOSkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «faringite (pharyngitis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1YyRGhSRGM5NF9OeEVDQWhkbV9vTWlHVWJjcVBMUG5zaXlzRElwSThKU2swaXgtbjhlMmxWaGVRSG54NmkwLXZUTDRkNzE5d0xOMVhpNUJmaENoMEozR29IS0xDRzRaRzJxeWV4VzQ3cGoyN2xLSTNscUhTbV9VQS1IUFoxVERTOUN5QzFseGNjSURIY3dBRGlETllOSkU?oc=5)
+
+---
 
 ### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Droperidol. 10 indicações previstas."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Droperidol?">
-<strong>Droperidol</strong> tem atualmente <strong>39 notícias</strong> e 10 indicações previstas.
+<strong>Droperidol</strong> tem atualmente <strong>40 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Droperidol com as not
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (39)
+## Notícias relacionadas (40)
+
+### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+---
 
 ### [TDAH: sintomas podem passar despercebidos na infância e levar ao diagnóstico na vida adulta](https://news.google.com/rss/articles/CBMihgJBVV95cUxORmJSWDUyRGF6TmFrZ2pXdzRibTk4cnNaa0J4RmFjX2h3SnhoeDV2LUlTVl9hY1RYYkhXQm5LMUpKYnFYRE1YSzZzNmc0Q3R6alJhM1NlOHdwOEpFTHY5TUE4T2pYZXFvZVRTUk5PMHJDYkNla0FsWXdQcFJpTUJ0V2FRZlRNRWc0YjhQYW1KUlFnaGFpNU9LTkkzOVVXMXgydXZWeHpqYktlU0wyMGJVRzltemw4VUFkUVVkaVVsemtxUkE3SEdhMWwtSXJTV2w3ZUNNbnVoNjF4SDhpSVctWkNnYlZwX2ZFcEhEZEJnZHZkT0JRMncwN3dVSFFlLTFTS29seUh3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Atosiban. 10 indicações previstas."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Atosiban?">
-<strong>Atosiban</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
+<strong>Atosiban</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Atosiban com as notí
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (22)
+
+### [Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia androgenética</span>
+
+<span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+---
 
 ### [Queda de cabelo masculina: três tratamentos sem cirurgia, segundo médica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (22)
 
 ### [Novo medicamento para insônia começa a chegar às farmácias brasileiras - Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
 
 Fonte: [ogol.com.br](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+---
+
+### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 
 ---
 

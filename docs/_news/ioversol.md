@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ioversol?">
-<strong>Ioversol</strong> tem atualmente <strong>38 notícias</strong> e 9 indicações previstas.
+<strong>Ioversol</strong> tem atualmente <strong>39 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (38)
+## Notícias relacionadas (39)
+
+### [Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia androgenética</span>
+
+<span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+---
 
 ### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
 

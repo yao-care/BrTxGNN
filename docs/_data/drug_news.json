@@ -32,7 +32,7 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Notícias sobre Acetylcysteine",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -42,7 +42,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "Notícias sobre dor de garganta (pharyngitis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/acitretin/": [
@@ -220,12 +220,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Notícias sobre Atosiban",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/axitinibe/": [
@@ -256,12 +256,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -329,24 +329,29 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notícias sobre Bimatoprost",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
+    },
+    {
+      "url": "/news/genetic-alopecia/",
+      "title": "Notícias sobre alopecia androgenética (genetic alopecia)",
+      "count": 1
     }
   ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
       "title": "Notícias sobre Biperiden",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/bosentan/": [
@@ -527,12 +532,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/carfilzomibe/": [
@@ -691,17 +696,17 @@
     {
       "url": "/news/clozapine/",
       "title": "Notícias sobre Clozapine",
-      "count": 36
+      "count": 37
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notícias sobre Tourette (tourette syndrome)",
       "count": 16
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -732,7 +737,7 @@
     {
       "url": "/news/cysteine/",
       "title": "Notícias sobre Cysteine",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -742,7 +747,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "Notícias sobre dor de garganta (pharyngitis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/darunavir/": [
@@ -800,12 +805,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Notícias sobre Diazepam",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/insomnia/",
@@ -817,12 +822,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Notícias sobre Diazoxide",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/dienogest/": [
@@ -870,17 +875,17 @@
     {
       "url": "/news/droperidol/",
       "title": "Notícias sobre Droperidol",
-      "count": 39
+      "count": 40
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notícias sobre Tourette (tourette syndrome)",
       "count": 16
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
     },
     {
       "url": "/news/common-cold/",
@@ -1073,12 +1078,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/givosiran/": [
@@ -1109,12 +1114,12 @@
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/hemin/": [
@@ -1215,12 +1220,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1469,7 +1474,7 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -1479,7 +1484,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer de intestino (colonic neoplasm)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/memantine/": [
@@ -1614,12 +1619,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Notícias sobre Milrinone",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/headache-disorder/",
@@ -1710,12 +1715,12 @@
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2092,7 +2097,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notícias sobre Salbutamol",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/common-cold/",
@@ -2102,29 +2107,29 @@
     {
       "url": "/news/pharyngitis/",
       "title": "Notícias sobre dor de garganta (pharyngitis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/salicylamide/": [
     {
       "url": "/news/salicylamide/",
       "title": "Notícias sobre Salicylamide",
-      "count": 28
+      "count": 32
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 25
+      "count": 27
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Notícias sobre dor de garganta (pharyngitis)",
+      "count": 3
     },
     {
       "url": "/news/hantavirus-infectious-disease/",
       "title": "Notícias sobre hantavirose (hantavirus infectious disease)",
       "count": 2
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "Notícias sobre dor de garganta (pharyngitis)",
-      "count": 1
     }
   ],
   "/drugs/saquinavir/": [
@@ -2283,12 +2288,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/headache-disorder/",
@@ -2346,12 +2351,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Notícias sobre THEOPHYLLINE",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Notícias sobre dor de garganta (pharyngitis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/thiocolchicoside/": [
@@ -2464,12 +2469,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Notícias sobre Trihexyphenidyl",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notícias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/tryptophan/": [
@@ -2607,12 +2612,12 @@
     {
       "url": "/news/volanesorsen/",
       "title": "Notícias sobre Volanesorsen",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/meningococcal-infection/",
-      "title": "Notícias sobre infecção meningocócica (meningococcal infection)",
-      "count": 19
+      "title": "Notícias sobre doença meningocócica (meningococcal infection)",
+      "count": 21
     },
     {
       "url": "/news/sickle-cell-disease-and-related-diseases/",
@@ -2646,12 +2651,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Notícias sobre Zanamivir",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/influenza/",
       "title": "Notícias sobre gripe (influenza)",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/zanubrutinib/": [

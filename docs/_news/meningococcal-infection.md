@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre infecção meningocócica (meningococcal infection)"
+title: "Notícias sobre doença meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre infecção meningocócica (meningococcal infection). 19 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 21 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Notícias sobre infecção meningocócica (meningococcal infection)
+# Notícias sobre doença meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre infecção meningocócica (meningococcal infection)?">
-<strong>infecção meningocócica (meningococcal infection)</strong> tem atualmente <strong>19 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
+<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>21 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «infecção meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «infecção meni
 </ul>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (21)
+
+### [A doença meningocócica é perigosa porque seus sintomas, como febre e dor de cabeça, são facilmente ignorados.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
+
+---
+
+### [Prevenção e controle proativos do risco de disseminação da doença meningocócica.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXRMdVBJX1UtOHFnR2VBUzVCSFRHQ2hpcTljbng1bnFQc3B2TTVJaUpwY2RBU05kQURPdnN0cjJ0Nnh4UG1mbGR4aF9pMVhQaTdETlVXeGtTSTZndXB1YUdnWW44RFlwbnNPN2lLNHRtX2hjMjNJR2FkMDBzY3hRU1Q2NEV4M1FRc0ZPY2VJUUE?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXRMdVBJX1UtOHFnR2VBUzVCSFRHQ2hpcTljbng1bnFQc3B2TTVJaUpwY2RBU05kQURPdnN0cjJ0Nnh4UG1mbGR4aF9pMVhQaTdETlVXeGtTSTZndXB1YUdnWW44RFlwbnNPN2lLNHRtX2hjMjNJR2FkMDBzY3hRU1Q2NEV4M1FRc0ZPY2VJUUE?oc=5)
+
+---
 
 ### [Vacinação proativa: Criar um "escudo" contra a doença e minimizar as consequências negativas da infecção meningocócica.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
 
