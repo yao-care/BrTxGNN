@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Artemether. 8 indicações previstas."
 permalink: /news/artemether/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Artemether
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Artemether?">
-<strong>Artemether</strong> tem atualmente <strong>6 notícias</strong> e 8 indicações previstas.
+<strong>Artemether</strong> tem atualmente <strong>7 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Artemether com as not
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Com Olarte foragido, advogado tenta adiar julgamento com atestado médico de conjuntivite - O Jacaré](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3FzRExUc2NDNG1yYzFLeGdEd3Z5OWV0WWlmSTdxR1FGLTRNN0lhQUxJZ0t5U3pGRGRxQl80bnFId1Q3TFpZbXg0ZC1xNWItWVpYX2Q3SnNRdkRRSWxhNDMtU2MweTdJbjdSZk1NSFFkZFl2Q0Y1VlYySWk4Q2pucEJCZjFuSC01M1BxVzFlWklMaUxacmVYQ1BMXzgxTHo5SnNNak5zREdDdVB3OUdfRi1HcDV0aUtkTGdpOU9qeGFXMjBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [O Jacaré](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3FzRExUc2NDNG1yYzFLeGdEd3Z5OWV0WWlmSTdxR1FGLTRNN0lhQUxJZ0t5U3pGRGRxQl80bnFId1Q3TFpZbXg0ZC1xNWItWVpYX2Q3SnNRdkRRSWxhNDMtU2MweTdJbjdSZk1NSFFkZFl2Q0Y1VlYySWk4Q2pucEJCZjFuSC01M1BxVzFlWklMaUxacmVYQ1BMXzgxTHo5SnNNak5zREdDdVB3OUdfRi1HcDV0aUtkTGdpOU9qeGFXMjBB?oc=5)
+
+---
 
 ### [Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5)
 

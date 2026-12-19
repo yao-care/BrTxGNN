@@ -1,7 +1,1700 @@
 {
-  "generated": "2026-12-18T22:19:49.048879+00:00",
-  "count": 668,
+  "generated": "2026-12-19T05:38:48.437307+00:00",
+  "count": 679,
   "news": [
+    {
+      "id": "7a39ed5da3fa",
+      "title": "Vacina personalizada de mRNA contra câncer de bexiga avança em estudo - CNN Brasil",
+      "published": "2026-12-18T18:31:45+00:00",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDBjS2pGc2ZocG9IOEEzR1lxMWRNd3hCUVpPZzZocGE2N1Nnb2ppS2NqclFpdmRjR0R6NzlSbk11U3pqVzd5QkVJVDdUNUZtOFZDanlsODRPa3J5QXBGY3E5bm1fNkdueDVRVDR6bUpxS1kwRFNiVHRrY0xTaGdOZnlQVTYwX3IwVjZxUDVOZEZWN1NkekY1MkpwY0IwZTBxMW8zVTlPYUM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3e6fcdfe9f6",
+      "title": "Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT",
+      "published": "2026-12-18T18:26:41+00:00",
+      "sources": [
+        {
+          "name": "Agora MT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Hanseníase",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59991b1b34e9",
+      "title": "De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox - CNN Brasil",
+      "published": "2026-12-18T16:15:50+00:00",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlo5Nkc3T2sxcEN4bmxKc0xXWmFPV0hlUWF3RExFaXBmVzRUUWw4Y0NNTTFKMnM1QjY0aGFjbllhb28zNkdRcDNBcG9fcTBjcmpkb05rS0J2VG1pQ1ByTE83X1JwUXFVUGZxd0VBTlZhOHFJOHVUWmY3MXkyVVE2MU9hc1NnNmpDQkgydVVUSzBJNmpJa1JMOWh5cGVSVWYxa3dxYUpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa6e814a7579",
+      "title": "TCE-MT destaca redução do abandono da hanseníase",
+      "published": "2026-12-18T15:12:00+00:00",
+      "sources": [
+        {
+          "name": "FOLHAMAX",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Hanseníase",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76245c010c75",
+      "title": "Com Olarte foragido, advogado tenta adiar julgamento com atestado médico de conjuntivite - O Jacaré",
+      "published": "2026-12-18T13:11:20+00:00",
+      "sources": [
+        {
+          "name": "O Jacaré",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3FzRExUc2NDNG1yYzFLeGdEd3Z5OWV0WWlmSTdxR1FGLTRNN0lhQUxJZ0t5U3pGRGRxQl80bnFId1Q3TFpZbXg0ZC1xNWItWVpYX2Q3SnNRdkRRSWxhNDMtU2MweTdJbjdSZk1NSFFkZFl2Q0Y1VlYySWk4Q2pucEJCZjFuSC01M1BxVzFlWklMaUxacmVYQ1BMXzgxTHo5SnNNak5zREdDdVB3OUdfRi1HcDV0aUtkTGdpOU9qeGFXMjBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6db21a47d07e",
+      "title": "Vacina de mRNA mostra avanço em teste contra câncer de bexiga - Folha de S.Paulo",
+      "published": "2026-12-18T12:46:00+00:00",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDZqSFhhQVBoazRuSWdMUVRMeGVuMTFmYWIza00yVXl0Q1ptUDAwaE5QY3BUNWtENmo3QzZuSkNIbC1ZZVo2LXlJdGo3dkEyTVlZNEg2MnFuYjdOamtFTXBvR2R1em5jSE03WW9YakJtOWJnUUd1Qy13OGZnY3I1bmF4QlBWWmpEXzZYdVRIRGpBRTFuamFnbk81eG1CVC1PRW9aQ3p3STU4RDA5cG9ja3lSb3FPa2tOUHlHVnhRSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dea07ca07dc",
+      "title": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias",
+      "published": "2026-12-18T12:30:28+00:00",
+      "sources": [
+        {
+          "name": "ICL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressão alta",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "84c098629d72",
+      "title": "Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu",
+      "published": "2026-12-18T08:21:05+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7083776f7978",
+      "title": "Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase",
+      "published": "2026-12-18T01:56:42+00:00",
+      "sources": [
+        {
+          "name": "JBNEWS",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Hanseníase",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf5362639946",
+      "title": "Moderna e MSD afirmam que resultados de estudo de vacina contra câncer de bexiga são promissores - Folha de Pernambuco",
+      "published": "2026-12-17T19:36:00+00:00",
+      "sources": [
+        {
+          "name": "Folha de Pernambuco",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnBmb3hsVjdSVzZCXzN6N0ZyMGdjUmVXVDdEOFVmbHp4Z0ZDc0h5TUVWQlRodFVYeHNtMTJ4T08xNm90eXIteHBkTHN0a3Z5U3RRS09lVXlyMmtKU1l2OEs0bktScjlfUjRCbW5VVEdGV0tTOFotRC16Nl9sNUlfLXNZYWFwUE02bFZIX1g3NXVuN0NoVEFXWVVnYldnbTZkdUZQeG45VUJrRTZYNjhZcVBvQ2_SAbgBQVVfeXFMTm9QZkFScU00Y0RFaWRCaGhXaTFUbFFQa1Nid0MyRmJwaXhFWmdXQnE4VjNjb2VLYmVBZGZFa2VxX001WGtIdHd3a2lveC1hUFZOVjBoTU5VZTBwUEVsWXlpQ29QRnlEaXJQNkJtT1JVaTRFSW5kQzVWZF82eXJlWFA3cmtyLWd0Y0J1Q3hVai05d181b3hseHNFRzRNQUROZ0xDQkhkXzhVOG1MVXJNbXhBWGgzM0lnTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c98f3f440cd8",
+      "title": "Ações da Moderna disparam 27% após progresso positivo em estudo de Fase 2 de vacina contra câncer de bexiga",
+      "published": "2026-12-17T16:33:36+00:00",
+      "sources": [
+        {
+          "name": "TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3pqdS1BekFybWU0aExxbTJmSzVrd0VNQTUtNjhoaE9aTU5sM2ZHU3I1b3kwT20xREsyWnFWUWpOMFNqNjBfbWg2OEJNVHN1YzByQXN1NWVrRjNSb2ZPQmxlSWVXblVieVczdzdVOWRmRmNJb0ozemk3VmxGZmNxaWotU1YzTlI3am8zZl8yeG9aR05BOEh6aGdaWFp0MUU1MXBwWXlja1hKMUpmeVh4a1R1VTdFLXIydXdPeVVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "288737d092da",
+      "title": "Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi",
+      "published": "2026-12-17T14:44:58+00:00",
+      "sources": [
+        {
+          "name": "Portal & TV Gurupi",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54db4abcbfec",
+      "title": "Jefferies mantém recomendação da Moderna após atualização de estudo contra câncer - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "published": "2026-12-17T14:08:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEtBNF9HSm5tYkU2b0NVZk5mcVl3elhIT0V0akhPLVFRZ2MxWDhIZ0xqTk55NTUtNkVKZXZ0YjRLTU8ySkFVOGhLWENVU1c0YW0zZm1iQ080N1ZQTDJTbHFlOGpqcDEzSUxZSGpKRzdsOWFLOWNBRG9IZlA4dTFRZzlTbUZTNHBGWndGYmxJSWtPRXdKYnI3clZjc0NTMTN1cndDbm9VUm9UekI0TzZPbi1vdVF6Um9zMTVuTmpSTXUzcEZjT2N6UlczQUFoYWJCTTFLY253UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5808b2c6be68",
+      "title": "Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos",
+      "published": "2026-12-17T13:42:34+00:00",
+      "sources": [
+        {
+          "name": "Pais e Filhos",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "966fa5f29508",
+      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Imparcial",
+      "published": "2026-12-17T08:23:54+00:00",
+      "sources": [
+        {
+          "name": "O Imparcial",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5"
+        },
+        {
+          "name": "O Norte de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5"
+        },
+        {
+          "name": "redeutv.com.br",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5"
+        },
+        {
+          "name": "Notícias ao Minuto Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdf35ae99c07",
+      "title": "Natal: como lidar com a ansiedade social — 'Entro em pânico em festas'",
+      "published": "2026-12-17T12:22:42+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTEZ3dWpCRlVCQUdHbDFIZWY0ZEdOdWpmNWhkaWI5blZsUTZpRFdxV1llSXV2STVWYnRxSk81RjVBSW9EaENjVlNwYktBd196Y3FnNS1mNGpkRdIBaEFVX3lxTFBLSnh1cWt3N2liazRKUzZYNlFaTWJjb2xZZlJKWGRtTV9JVmowdTU0eWlwT2lWaG5lZUdfM3RtTnMxRENpSXR2alh0by1XeURIeHhSZHplcVFnRjhKV0ZWTV9WV2djTW52?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f780e9b2ada9",
+      "title": "Vacina personalizada contra câncer de bexiga avança em estudo clínico - JM Online",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "JM Online",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhmZjZXLVpwNGdXT1RVVlJMSEsycktvMjBfSkQzbHJjOUxaSVNJY1RtdE9UWDJnUXphcEdzU0ZNNGYxRGtZZVdONE9LQlBzTFJBdjl5UHAxaUNnRmZFWHFlOF9FcWxMTHZ5dGMxWEIyeGpUZEtLYklBcU91dXlUcno0WjNQcmQ4MWtYaDlLVUVrdmszMG1rMUxOSV82cnFCVld0STFWY0VkLWJs0gG0AUFVX3lxTFBIZGdxTi0tWUZGY1RKdjB6RGJsMDdMX0FXZVlOSHVVR3p3MjMzZFBIQ3YtMzBPSUVqbWlubF9pWUYzLVl0RHk1ZEJ3dGZ4UW5GNUJ6ZlR6XzB6aXdzaVZaZmkxajMwdV9oYW9FVTVvZGx0QWdCTDFGLWhybHZ3aGJsTzFYamNkeC05VzZpdEU4ZEY1a2NqRGtUVjZVa2dRNGY5VE82QncwMU5HSEd0NF9jTThNUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35418b289471",
+      "title": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet",
+      "published": "2026-12-17T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "TAMIFLU",
+          "name": "Oseltamivir",
+          "slug": "oseltamivir",
+          "url": "/drugs/oseltamivir/"
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9006a3989260",
+      "title": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal",
+      "published": "2026-12-16T20:26:09+00:00",
+      "sources": [
+        {
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Hanseníase",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0242ea3e86b",
+      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”",
+      "published": "2026-12-16T18:59:49+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUUZ2VmtpME9yWVNmTnMyLWNoTlBidGNLTTUxeVNKY3RzMzRiWXduTVhjQmY4NmJxNkwzcmRacE1KOG1Id3RwRTAzbGRLZ2wzRlJVRXlOTHVCcDIwekdZeS1HQmhiXzRDZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "520aa6a54d8b",
+      "title": "Por que a enxaqueca dói de um lado só? Veja em 3D o que acontece numa crise - Rádio Corredor",
+      "published": "2026-12-16T17:15:53+00:00",
+      "sources": [
+        {
+          "name": "Rádio Corredor",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdU5peG9reGM4MFEzU25pVG9FeENwX3ZGLVQ0YzRLdC01M0hTMUFaUnJESXAxSC1rRlk4bUpkNG9oR3B0enhhaFk2RXc4R0ZkdFRfbDBBRGNLb2RhcndUcXZQUkdBWFA1U21zT2t1dldtcTJ1aHVIVmF1S3ZuV0t4RTln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "enxaqueca",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "80a5a8484543",
+      "title": "Enxaqueca é 68% mais comum em mulheres e pode piorar com hábitos do dia a dia",
+      "published": "2026-12-16T15:05:21+00:00",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1ZyTXdHUVpRQ2dFUFRaSDJfOG12LU53VUREa1Y1Qnl3TVJhOFFKOVc0QVlWQ2lXOG5tNTVZcE8wMFhrWlZQMmZHNTdIS2VGck1nYm93S0lJMDB5S211QVRDZTZPMkh4M3JMbEJfdU9DRUtYS1hkSHNsSlVFS05RX0cwSFR0cjhkRzg5R1pNRGNkc3ZpcjRHeGs2Vml3M0pkN01RXzN5cGZaNExzSVBnQmtOZzVndE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "enxaqueca",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75f13e0adb29",
+      "title": "Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina - Ceará Agora",
+      "published": "2026-12-16T11:45:19+00:00",
+      "sources": [
+        {
+          "name": "Ceará Agora",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4f520cd0712f",
+      "title": "A dermatite atópica procura uma brecha na agenda política: PSOE, PP e Vox coincidem em exigir uma estratégia nacional",
+      "published": "2026-12-16T09:46:49+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE13LTJQdFVZVm9nZmNwenprYlpXLURBN01sRVNfUk53bnBvX2pMWlU3Uncza0hjNTYxeEdVeU9xbVZtQ2dQWnFONk1Nb1lWd3ZiS2xNaWk2QzVOSXRfa0NQeXM2Z19venB3T04zUEZwS010c2lhNWo3MElXeko3SWoxclhXVnFOVHRBNWpoZ3E3ZnkyaHhRamh2RHp0b3I1aEp1ODNPVjc5OXN2VUFZYk51dmlwS1RoQ0ktTFZmbl9NaV9wNmxtTnVfeVJmQXc1dWhRRGF2SEl1LU1LZUNLbkpsNGJ4VER3VGVfWS1OcngzWjFTdVdzaHc4N0VBUWw5MGNBSUtMNWhYd3E1WjN3THdBcXpzN194R1BkdnpmZ0Jn0gGqAkFVX3lxTE1UNTU1WDR1ZVh2SXQ0bWVJZFNHVXRneWtZSENpR1JKV1liU0ZFc1k4TGJwU3MwMDRWVkx1QS00UHdWc3loU1c0X1hfNklzOF9LajJHenR4TGhXNGtGa2VqZy1DN1dlUDFqWmJUY1ZKbjNfQ1RqRUNCVXEwLXB4SXpBeFFsWW9QbkFTN2pCZndfVksyS2IzZWJMODUzWWlOZDZXSGVOM2xET0R2Z2hvdDdacnlXUlc4T19wXzViTWx2WXUxU3ZBSTlSZF91UTlWY0ZIYjdjTnZsNjVjWnVlVFdMZnR4ODcxS0ZxU3NhYTVxOW1rZV8xaVluZExFcUl2SnNjaVlHQzZBTDY5SHBseDk2UjdETTYyT01jRVNwTGVIQ2thUGh6UE9nMXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26eff6da8d28",
+      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - Jornal O Sul",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal O Sul",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8da0e26c7017",
+      "title": "Anvisa amplia uso de remédios contra VSR e dermatite em crianças - TV Sim Brasil",
+      "published": "2026-12-16T07:35:23+00:00",
+      "sources": [
+        {
+          "name": "TV Sim Brasil",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "061006bf8803",
+      "title": "Anvisa amplia uso de medicamentos contra bronquiolite e dermatite em crianças - Farol da Bahia",
+      "published": "2026-12-15T23:13:01+00:00",
+      "sources": [
+        {
+          "name": "Farol da Bahia",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhXQVhUaFVBb1FZSXdSbmdfY19IWF9BZGNwVHJrOGwycGx5MTVfVDZwUFkwZDEtQk50X21JVEVMLTRCMVVzSnl4aDF2ajVHTGRVc242Yi1xMkkwYlhubFpmT092N2lqcmtESko2V3dBSnMtQXZvbDBueVFhRzVOb2NHcGl0aDN1SW5MOUR5bExuYzAwRjdGdWR5NnpqdzkxM2Y4S1h1Skc2emlERkdyTDBqV3hzZDRt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ad2fa9be0bc",
+      "title": "Dermatite no couro cabeludo: veja como aliviar os sintomas e controlar as crises - A Gazeta",
+      "published": "2026-12-15T19:24:00+00:00",
+      "sources": [
+        {
+          "name": "A Gazeta",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG9FMnZvZXZ2WTNLX25XNk9xM2xZVG1RbDJOdHNoR25ITmF5aWFzOTFXZFdURmgtOEc4YU96aUZPYktLZ0p1MVFOdXFGOGwtTFY2S3ZhTy1DNXdFcDc3N0ZUSmpaQ2ZoblBTcV9NQzc0d2M3MGJFdFNhNWZuTlZXYzAzbzBEcVRjdWdsMUU5akw1WGpIWGY5LXE2WVlEdVN2bzZ1OXc5QWRSckN3d1JaX09qcDVua0x4TlhTQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0737ce398c1f",
+      "title": "Anvisa autoriza medicamento para tratar dermatite atópica em crianças a partir dos 2 anos - Rádio Clube de Canoinhas",
+      "published": "2026-12-15T17:54:36+00:00",
+      "sources": [
+        {
+          "name": "Rádio Clube de Canoinhas",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1NnMFROUkFhNEcxbEs3dDZUeFZiNUh6amJhNGFNalNkV1ZjN3VfTGFvZTBWT09USjhBYkFHRzlGZ2ZiZ2FENFRtVmQ4S2ZVc1JIMnhMamFMb3p2S3JNQVZxaGU1d0tjM3hLcjlHXzFxUEJzSWNsc3hFTVV2MjF0TF94aVFpY19lS2NvX0sybkRIMF9heWpOYVI5YnV1RmRtMkpYVHFTNU1wMFotUXR5MTdDWjFpaWNJd3pLRUlESFA3M0lCOTN2NlBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff7a68328d5a",
+      "title": "Enxaqueca no calor: por que as crises aumentam? - Olimpíada Todo Dia",
+      "published": "2026-12-15T13:18:31+00:00",
+      "sources": [
+        {
+          "name": "Olimpíada Todo Dia",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTVuUktUZXJJaG5tc3lOb3lFazNtajJ3UGxreFkyblZvRlNuNWppcWZUalFWaFRaTjk3UGxzSUZibDZKYlo5NjdyZ2FHWjJUZFZ5bGtxaFkwdkhlYzdVRU1oYVJsODRfNnE0Q241R1hhV0Z0VzljT3JQNnJ1bGowTGtMTWZvZTF3M2JyN2N6NUhhaDF6T19YTFF4YmlrZWhydDNz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "enxaqueca",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4cd6fac22515",
+      "title": "Infertilidade masculina pode elevar risco de câncer e morte precoce - Correio Braziliense",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVVseFl0SGo0VFIyUm56RTdxQzJmTWNnZlBMdVJzWUxKWWNZLTJ6NXVpVWpwRVFFaXdGVU9JZUN0Y3cwem9oZndRdnE4RnNEb3ExOEZxeml6bmVtcXFJV1BtZkp0eTVvUkRVb0RBSURtd0d3bkdyMnFUUmItRHZrN0hyZEZ5VXBuXzJDNko2ZGFwWXBydERTNVVQRUhyMmpOR2FCTzB3VlBTTDJINzhjNWZwR1hLcmtpTVNLcWRvQjVaRnV2RXFib0c5ODFNUl9vbWxUckpjMkJUQdIB3wFBVV95cUxPdEExYUdPdFRJQWhhRlYyTVdvcUMybklIbzFDWHp2TXRfSnQ3T2RvUXlnaWNGaFRRVmltSkdNci14RWtBeVVRLVkxLWRUNDd6eWphRk9MSXlsQzJBT3ZnaUhoWHlfQU0yRjBaWmRuVzNwWWFMRjdNeFE3N1hMbUNSRmY3VXBoV2FRUHRVNjNTc1VMRHFZSmF3U2RsTDVYUnNwSmpZOThiZHJMUG9fNGppUTNtQWkzb2JtaTduUC1fV0c1bHJZRDlpcmZkUUlaRFRiT19uN3hjUlJaSDh1RDJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19c4543d0265",
+      "title": "Auralog, o marcador de enxaqueca, é a dica de app da semana - Mobile Time",
+      "published": "2026-12-15T02:56:37+00:00",
+      "sources": [
+        {
+          "name": "Mobile Time",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDeF9YTmVkb0tCMjZ5LTVMRzhZZFA2YUN3N2tiY3piai11azJlYVNlR3N6emJzNkgwT3ZXeGtxV2tQUDRBM0FYdU1vbFFFS1BxOHdhTkdUOEFfMTBjQmplQXlxZl9kTHI1LW9pOTVRY0Rzc1dvZnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "enxaqueca",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bf7313055991",
+      "title": "Estudo com pacientes com diabetes aponta que 41% têm alterações renais e 29%, na retina",
+      "published": "2026-12-14T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjVvVEh2cjM1ZVo1eVhSdnVpUkJMQ0diZmhDaVhXWmtsYUEzdWVUNTVPWVQ3RjIzRTFXSHgwNTJkX1lGZldJOUhvenl4WTZMZUpINnQ5aUl4R1F4LWJIRk1QeWNVWVNMSzcwTVlaWmx3WXRqeUtHOVp6OEhmZmpNbjQzX3V4dEd5cUJGS1NSa3BPOXFmTzNuZ05BTHp2NWRxMlctbS03LTYySi1HWTFJMlptRVIwcldBckZ2a3o4LUlKS2lDRnZXX1M0OHlyQS1yb0VmdTloSUFVd9IB3wFBVV95cUxPRnNfbjdZdTFkdkplbjFhM1dKT1NfSDk2SVBfdWZpZW9kT2Fkd3Z1X3NwMkhrQV9KY1ZBODMxbTFjVlg4dXhrcEh0VU83SlJqc0RUVThGMWZRSGtEQV9HMFdfSzJxNDhTazdjbkdBREo2YmdZX0N3cUJpbEduNXBVN1hwUEM2aEpQWFZMOEhLOXdfQ29yQTI2VkZtbUdtYmJlY285RDg3N0ljZF9YckJMdUtKX3g5b1d6bVlZM242eVJxWGtrNU1Ec2hFaDB3MnBuU3pwZzcwOUJUU0JldW5j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "350481ef281c",
+      "title": "Crianças passam a ter novas opções de remédios contra bronquiolite e dermatite - Campo Grande News",
+      "published": "2026-12-14T18:05:00+00:00",
+      "sources": [
+        {
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0thVVQtZWZqMDk0UC1Nb3ZJTlVWTzdtYmMyRHdSYVN6cGx1NGxtOGRsWXNfcFBXam55VlhVOC1RNUItTklQakt1SzRrTFMwcmFrV1FqRlJDdnZVOEV1NUpYX3k0V2Z2bnRNQlZpcS1YS3hId3VIeDVfNE5CcFRGTEZ3THc1TDNPS2JKQnpORU5ENEdDTkUxZFFJQ3pGU2E3dVVPVE56VXM5UGp0Y2lBRUJZcGpXMTk0UnFSeTNEbVBmS0cxXy1wTF9uaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21d2d185defc",
+      "title": "Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1",
+      "published": "2026-12-14T17:55:00+00:00",
+      "sources": [
+        {
+          "name": "Âncora 1",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "mieloma múltiplo",
+          "related_drugs": [
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65482b04df0e",
+      "title": "ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas",
+      "published": "2026-12-14T17:10:55+00:00",
+      "sources": [
+        {
+          "name": "ES1",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefaleia",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terlipressin",
+              "name": "Terlipressin",
+              "url": "/drugs/terlipressin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3b422f3c46b",
+      "title": "Enxaqueca: 51% dos homens já deixaram de trabalhar ou estudar por causa da doença, indica estudo da farmacêutica Teva - PR Newswire",
+      "published": "2026-12-14T15:25:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVkJadG4yTkxWVnJQRTktcEpQbWJpNk5mNnl0Q0l4UWlldHhYT1F1eVYzOGNuZEhZcU1JeFRncVBCdzBvVGVMYldRT2tzVkotRklPTzhmejgzVV8tLVAtVWJDQUR3RDBDZE4tMTBtNmlNWDVkWlRLOExTcE4ydWhTSWo2RlhxS3B3OFdEXy1USmZLajhra2VnT0xYS1EzMl9fRWlISVBhbEpYS29Wd1RsRDNreHZ0UXcyd1ZoSmQtVGg4eVJBcXFUWXlSZWtlQUlOU2VjaEg1SjdCcWJnQnEwOWxPaEdLaEtYdHNJblRHOHVxdFh2eE5CbWlEX0U1d3BSVlBobEh2N3NLcGs5NDhldDVwcmJhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "enxaqueca",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1c3287abdbb4",
+      "title": "Editores genéticos compactos bloqueiam doença ocular sem cortar DNA - Tribuna do Paraná",
+      "published": "2026-12-14T15:07:00+00:00",
+      "sources": [
+        {
+          "name": "Tribuna do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Doença ocular",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae2473fa315d",
+      "title": "Jeremie Boga fires in fourth goal against Udinese",
+      "published": "2026-12-14T13:47:58+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjY5NGZ4a3lSSFJJMF85enh3Mk90VTZTSkRrbl9ac2pxamNkclExWnRQdEpHUmFOdTMxbkF3LW9Gd2M5OXhwZ0R5VzFLRzY3WVA4LUhBeE5fZ0VqWjdWVXlza2VHNzh6VHhnWVR1UUR4RzRGM0ZWV1FPcmoySGYzZ2k1UTI5RmUydHJBX3F0WlhMa3puSDlZcWNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "763ab01f0573",
+      "title": "Sullivan fires on the rebound in Jamaica friendly",
+      "published": "2026-12-14T11:55:45+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkF6TmRoM0FDTXlwMmpseHRaQTN1MUtVZXhjRnc0cjhkUm9OTnIzQVhtSDFHdms4OWVuRXV5OENXV3M1UTcwQWdDdHJSc1Q1WFV6YVcxR3o4OVl2TG01d0Y1cG13bnp1MTZpSUdDWXRud2xoalRvMG1RZXBMSGxxbGt5V3dGZDF1MTBCU0M4aFg4eHlTVDNjMkNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ce989276104",
+      "title": "Câncer de pele: treinos outdoor pedem atenção extra à proteção ao couro cabeludo - Assine Abril",
+      "published": "2026-12-13T23:50:00+00:00",
+      "sources": [
+        {
+          "name": "Assine Abril",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LVUd4QzhXMG9UMHQ3UGd1MFFBZkM2cFpCdy1TQ2R1aXVTZ0JDeFFQQ0pDT09mcTU1UUFPMmZpQzVNaHhzeFpHMkUyQjJfYThsVzhsUGpnT1hMTnBhbFIyTXBSTDcwb24zUUliRUxaWExJUDgxSkZLWkZaUmU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1324202aa490",
       "title": "AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home",
@@ -360,25 +2053,6 @@
       ]
     },
     {
-      "id": "9dea07ca07dc",
-      "title": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias",
-      "published": "2026-12-18T12:30:28+00:00",
-      "sources": [
-        {
-          "name": "ICL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "pressão alta",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "941cdd3dc862",
       "title": "O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.",
       "published": "2026-12-18T02:48:22+00:00",
@@ -677,31 +2351,6 @@
       ]
     },
     {
-      "id": "fdf35ae99c07",
-      "title": "Natal: como lidar com a ansiedade social — 'Entro em pânico em festas'",
-      "published": "2026-12-17T12:22:42+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTEZ3dWpCRlVCQUdHbDFIZWY0ZEdOdWpmNWhkaWI5blZsUTZpRFdxV1llSXV2STVWYnRxSk81RjVBSW9EaENjVlNwYktBd196Y3FnNS1mNGpkRdIBaEFVX3lxTFBLSnh1cWt3N2liazRKUzZYNlFaTWJjb2xZZlJKWGRtTV9JVmowdTU0eWlwT2lWaG5lZUdfM3RtTnMxRENpSXR2alh0by1XeURIeHhSZHplcVFnRjhKV0ZWTV9WV2djTW52?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "ansiedade",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a46c478bb9e",
       "title": "Combinação da medicina tradicional e moderna no tratamento da gota e do AVC.",
       "published": "2026-12-17T10:09:43+00:00",
@@ -743,32 +2392,6 @@
               "url": "/drugs/rivaroxaban/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "35418b289471",
-      "title": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet",
-      "published": "2026-12-17T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "TAMIFLU",
-          "name": "Oseltamivir",
-          "slug": "oseltamivir",
-          "url": "/drugs/oseltamivir/"
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "influenza",
-          "related_drugs": []
         }
       ]
     },
@@ -1311,31 +2934,6 @@
       ]
     },
     {
-      "id": "84c098629d72",
-      "title": "Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu",
-      "published": "2026-12-18T08:21:05+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d91ee34946ed",
       "title": "Consumir menos açúcar na infância pode reduzir risco de câncer décadas depois, aponta estudo",
       "published": "2026-12-18T05:00:00+00:00",
@@ -1410,96 +3008,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7083776f7978",
-      "title": "Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase",
-      "published": "2026-12-18T01:56:42+00:00",
-      "sources": [
-        {
-          "name": "JBNEWS",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Hanseníase",
-          "related_drugs": [
-            {
-              "slug": "bicalutamida",
-              "name": "BICALUTAMIDA",
-              "url": "/drugs/bicalutamida/"
-            },
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "288737d092da",
-      "title": "Sarna, Micose E Conjuntivite: Alerta Para Quem Frequenta Academias - Portal & TV Gurupi",
-      "published": "2026-12-17T14:44:58+00:00",
-      "sources": [
-        {
-          "name": "Portal & TV Gurupi",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0dQV0NVaWVwWmxyQTlIcEJfclJRRXltc1Z1Q2VWOExOTWVzT2hFTXhvUkl1SU5yZEtOVm51UzBKS0tObFJCUnAxS2tfVm4zVVB3eGtXQkl0eTZvZzEzWEhqWXZCRlg0Rnhhek03VU1FN0U3TExVcmdPMXZERDhqOHdzS0NPaXlWZTUtLXZDUm51TmZfaDZXcA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
             }
           ]
         }
@@ -1586,93 +3094,6 @@
       ]
     },
     {
-      "id": "5808b2c6be68",
-      "title": "Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos",
-      "published": "2026-12-17T13:42:34+00:00",
-      "sources": [
-        {
-          "name": "Pais e Filhos",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "966fa5f29508",
-      "title": "Sarna, micose e conjuntivite: o alerta para quem frequenta academias - O Imparcial",
-      "published": "2026-12-17T08:23:54+00:00",
-      "sources": [
-        {
-          "name": "O Imparcial",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHdiUTIzUEphYm92VzlUaTQtMlRmbnNKWFIya3h5TzBqVVptcXFjTTR6MDZCOTlXejhOaTNnd3JWRUh4LTRnTVJRc1hBU3BtX1kwRUFoZ1BfNElZRzdaS2thS3l5UTVPSjdESWwwMzF2QWE5Y1VWaVB3dUhEY3dTUVRmSGVDdU5IQm5LRzljSWhSRG1UbHRWSjFLbVdEYnhoTnpNd1ViT3ZETkpReXZv?oc=5"
-        },
-        {
-          "name": "O Norte de Goiás",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXU4SUxES2dzTURNX0djQkhuSS1sNzdma2lVQ294MGt3Y3FmR1NHaG9iQ0I5RGUteE84VmFJNWdJV1dUdTRJd014SW0wYXpWbG5EX082QUo3U2hUS1p5NU1xbFBGWW83LURHZlhoOU8wMlpudHRZb3QteXJScDBYWHE1dURVWEJSRlVEeFRTVGJKMFQtVjdwSlQ3aEE?oc=5"
-        },
-        {
-          "name": "redeutv.com.br",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZrN3VYRGRFWUZqMWRsb2xEdFZJb2xaMllMbWo2dlhuLXBhNGVtOW9uOUlHZ3lYNEp3TkoxbGxzbW4teVJVOVBfQkkwdG1aZzFBYTlrVGltY3oxVDFLa25UWDBJRi1sM2p2cURXR2JBa1JJLWlRNG1NcHphLTVLNXp4ZVV3M3g5X0tra25uSUtpY2s?oc=5"
-        },
-        {
-          "name": "Notícias ao Minuto Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEMzRXE2dXd2WmsxZ2JzcDVmSUg2c1NXLU1ya1pnUGlFRkQ1NDlnXzdqVVc3dFVtVzVsRS1ONEphMUJQSjRuTzEwclJMQ1VEUThPUklrMHlpY0VVaFRGdnFGMW85cTNIWFZoUE1VakdFYXZqSUNmY2R5SzM2Y0ZOWnc4WGx4cTBZbzlMaElsRU11eXJDN29TWGVCbnViakFEQnl6ZW1BVnIxaWdPVVRKckRHTXRhN1BN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "41640f21a24f",
       "title": "FDA aprova exame de sangue que detecta sinais de câncer; teste já é oferecido no Brasil - ICL Notícias",
       "published": "2026-12-17T08:00:27+00:00",
@@ -1753,114 +3174,6 @@
       ]
     },
     {
-      "id": "9006a3989260",
-      "title": "MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal",
-      "published": "2026-12-16T20:26:09+00:00",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Hanseníase",
-          "related_drugs": [
-            {
-              "slug": "bicalutamida",
-              "name": "BICALUTAMIDA",
-              "url": "/drugs/bicalutamida/"
-            },
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0242ea3e86b",
-      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”",
-      "published": "2026-12-16T18:59:49+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUUZ2VmtpME9yWVNmTnMyLWNoTlBidGNLTTUxeVNKY3RzMzRiWXduTVhjQmY4NmJxNkwzcmRacE1KOG1Id3RwRTAzbGRLZ2wzRlJVRXlOTHVCcDIwekdZeS1HQmhiXzRDZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "520aa6a54d8b",
-      "title": "Por que a enxaqueca dói de um lado só? Veja em 3D o que acontece numa crise - Rádio Corredor",
-      "published": "2026-12-16T17:15:53+00:00",
-      "sources": [
-        {
-          "name": "Rádio Corredor",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdU5peG9reGM4MFEzU25pVG9FeENwX3ZGLVQ0YzRLdC01M0hTMUFaUnJESXAxSC1rRlk4bUpkNG9oR3B0enhhaFk2RXc4R0ZkdFRfbDBBRGNLb2RhcndUcXZQUkdBWFA1U21zT2t1dldtcTJ1aHVIVmF1S3ZuV0t4RTln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "enxaqueca",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "80a5a8484543",
-      "title": "Enxaqueca é 68% mais comum em mulheres e pode piorar com hábitos do dia a dia",
-      "published": "2026-12-16T15:05:21+00:00",
-      "sources": [
-        {
-          "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1ZyTXdHUVpRQ2dFUFRaSDJfOG12LU53VUREa1Y1Qnl3TVJhOFFKOVc0QVlWQ2lXOG5tNTVZcE8wMFhrWlZQMmZHNTdIS2VGck1nYm93S0lJMDB5S211QVRDZTZPMkh4M3JMbEJfdU9DRUtYS1hkSHNsSlVFS05RX0cwSFR0cjhkRzg5R1pNRGNkc3ZpcjRHeGs2Vml3M0pkN01RXzN5cGZaNExzSVBnQmtOZzVndE0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "enxaqueca",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "552ba2b63f7e",
       "title": "Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A.",
       "published": "2026-12-16T14:50:42+00:00",
@@ -1925,55 +3238,6 @@
       ]
     },
     {
-      "id": "75f13e0adb29",
-      "title": "Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina - Ceará Agora",
-      "published": "2026-12-16T11:45:19+00:00",
-      "sources": [
-        {
-          "name": "Ceará Agora",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4f520cd0712f",
-      "title": "A dermatite atópica procura uma brecha na agenda política: PSOE, PP e Vox coincidem em exigir uma estratégia nacional",
-      "published": "2026-12-16T09:46:49+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE13LTJQdFVZVm9nZmNwenprYlpXLURBN01sRVNfUk53bnBvX2pMWlU3Uncza0hjNTYxeEdVeU9xbVZtQ2dQWnFONk1Nb1lWd3ZiS2xNaWk2QzVOSXRfa0NQeXM2Z19venB3T04zUEZwS010c2lhNWo3MElXeko3SWoxclhXVnFOVHRBNWpoZ3E3ZnkyaHhRamh2RHp0b3I1aEp1ODNPVjc5OXN2VUFZYk51dmlwS1RoQ0ktTFZmbl9NaV9wNmxtTnVfeVJmQXc1dWhRRGF2SEl1LU1LZUNLbkpsNGJ4VER3VGVfWS1OcngzWjFTdVdzaHc4N0VBUWw5MGNBSUtMNWhYd3E1WjN3THdBcXpzN194R1BkdnpmZ0Jn0gGqAkFVX3lxTE1UNTU1WDR1ZVh2SXQ0bWVJZFNHVXRneWtZSENpR1JKV1liU0ZFc1k4TGJwU3MwMDRWVkx1QS00UHdWc3loU1c0X1hfNklzOF9LajJHenR4TGhXNGtGa2VqZy1DN1dlUDFqWmJUY1ZKbjNfQ1RqRUNCVXEwLXB4SXpBeFFsWW9QbkFTN2pCZndfVksyS2IzZWJMODUzWWlOZDZXSGVOM2xET0R2Z2hvdDdacnlXUlc4T19wXzViTWx2WXUxU3ZBSTlSZF91UTlWY0ZIYjdjTnZsNjVjWnVlVFdMZnR4ODcxS0ZxU3NhYTVxOW1rZV8xaVluZExFcUl2SnNjaVlHQzZBTDY5SHBseDk2UjdETTYyT01jRVNwTGVIQ2thUGh6UE9nMXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "256dfe2b5066",
       "title": "O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO.",
       "published": "2026-12-16T08:10:30+00:00",
@@ -1989,81 +3253,6 @@
           "name": "influenza",
           "keyword": "gripe",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "26eff6da8d28",
-      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - Jornal O Sul",
-      "published": "2026-12-16T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Jornal O Sul",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjA1ZnJnaHJfczQ3NlNPcTBtUlF4VmRsUE9FMnU2NFZSeU5BcUItbEJFQmdCMlFMSGJwNkhSeXFNb2hfaXJhZFpjNHF4cmZJNDM0QjAwZmJEUTJfTzlNcjhLQ0JQUTFJQzBFZXVLT2VqRkRlMGJJZFhXZ1V1SDRvb1BGMnlBb1F1UGpleEJUa2tPTWZCY3dQa2E0MkRNVGpKUGZUWlRXOF_SAa4BQVVfeXFMUEhna2tVa09XU1FGQ1l4dW5PanF3aXdFOGZ5Tk1PWmNHLTc4N1FrTlkyZXBqYWVQbUtCV1NOajUzNWpjV3U0dUxObUt4RndWY3RWZGhFUnNXNzNhS1g3ZDhaQUVGQlBqVEZJTlN3QXM1aVRZOU9uOVFEeTh6VWpRTkFJZUljcldVMkloNXlMbmEwcElYYms0Z3dwNDJLWW9STTJvMlRnMWpnVHV3bF93?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8da0e26c7017",
-      "title": "Anvisa amplia uso de remédios contra VSR e dermatite em crianças - TV Sim Brasil",
-      "published": "2026-12-16T07:35:23+00:00",
-      "sources": [
-        {
-          "name": "TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
         }
       ]
     },
@@ -2128,36 +3317,6 @@
       ]
     },
     {
-      "id": "061006bf8803",
-      "title": "Anvisa amplia uso de medicamentos contra bronquiolite e dermatite em crianças - Farol da Bahia",
-      "published": "2026-12-15T23:13:01+00:00",
-      "sources": [
-        {
-          "name": "Farol da Bahia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhXQVhUaFVBb1FZSXdSbmdfY19IWF9BZGNwVHJrOGwycGx5MTVfVDZwUFkwZDEtQk50X21JVEVMLTRCMVVzSnl4aDF2ajVHTGRVc242Yi1xMkkwYlhubFpmT092N2lqcmtESko2V3dBSnMtQXZvbDBueVFhRzVOb2NHcGl0aDN1SW5MOUR5bExuYzAwRjdGdWR5NnpqdzkxM2Y4S1h1Skc2emlERkdyTDBqV3hzZDRt?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "149b4aff1643",
       "title": "Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora",
       "published": "2026-12-15T21:39:18+00:00",
@@ -2194,85 +3353,6 @@
               "url": "/drugs/ioversol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9ad2fa9be0bc",
-      "title": "Dermatite no couro cabeludo: veja como aliviar os sintomas e controlar as crises - A Gazeta",
-      "published": "2026-12-15T19:24:00+00:00",
-      "sources": [
-        {
-          "name": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG9FMnZvZXZ2WTNLX25XNk9xM2xZVG1RbDJOdHNoR25ITmF5aWFzOTFXZFdURmgtOEc4YU96aUZPYktLZ0p1MVFOdXFGOGwtTFY2S3ZhTy1DNXdFcDc3N0ZUSmpaQ2ZoblBTcV9NQzc0d2M3MGJFdFNhNWZuTlZXYzAzbzBEcVRjdWdsMUU5akw1WGpIWGY5LXE2WVlEdVN2bzZ1OXc5QWRSckN3d1JaX09qcDVua0x4TlhTQg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0737ce398c1f",
-      "title": "Anvisa autoriza medicamento para tratar dermatite atópica em crianças a partir dos 2 anos - Rádio Clube de Canoinhas",
-      "published": "2026-12-15T17:54:36+00:00",
-      "sources": [
-        {
-          "name": "Rádio Clube de Canoinhas",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1NnMFROUkFhNEcxbEs3dDZUeFZiNUh6amJhNGFNalNkV1ZjN3VfTGFvZTBWT09USjhBYkFHRzlGZ2ZiZ2FENFRtVmQ4S2ZVc1JIMnhMamFMb3p2S3JNQVZxaGU1d0tjM3hLcjlHXzFxUEJzSWNsc3hFTVV2MjF0TF94aVFpY19lS2NvX0sybkRIMF9heWpOYVI5YnV1RmRtMkpYVHFTNU1wMFotUXR5MTdDWjFpaWNJd3pLRUlESFA3M0lCOTN2NlBn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ff7a68328d5a",
-      "title": "Enxaqueca no calor: por que as crises aumentam? - Olimpíada Todo Dia",
-      "published": "2026-12-15T13:18:31+00:00",
-      "sources": [
-        {
-          "name": "Olimpíada Todo Dia",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTVuUktUZXJJaG5tc3lOb3lFazNtajJ3UGxreFkyblZvRlNuNWppcWZUalFWaFRaTjk3UGxzSUZibDZKYlo5NjdyZ2FHWjJUZFZ5bGtxaFkwdkhlYzdVRU1oYVJsODRfNnE0Q241R1hhV0Z0VzljT3JQNnJ1bGowTGtMTWZvZTF3M2JyN2N6NUhhaDF6T19YTFF4YmlrZWhydDNz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "enxaqueca",
-          "related_drugs": []
         }
       ]
     },
@@ -2369,230 +3449,6 @@
       ]
     },
     {
-      "id": "19c4543d0265",
-      "title": "Auralog, o marcador de enxaqueca, é a dica de app da semana - Mobile Time",
-      "published": "2026-12-15T02:56:37+00:00",
-      "sources": [
-        {
-          "name": "Mobile Time",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDeF9YTmVkb0tCMjZ5LTVMRzhZZFA2YUN3N2tiY3piai11azJlYVNlR3N6emJzNkgwT3ZXeGtxV2tQUDRBM0FYdU1vbFFFS1BxOHdhTkdUOEFfMTBjQmplQXlxZl9kTHI1LW9pOTVRY0Rzc1dvZnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "enxaqueca",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "bf7313055991",
-      "title": "Estudo com pacientes com diabetes aponta que 41% têm alterações renais e 29%, na retina",
-      "published": "2026-12-14T23:00:00+00:00",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjVvVEh2cjM1ZVo1eVhSdnVpUkJMQ0diZmhDaVhXWmtsYUEzdWVUNTVPWVQ3RjIzRTFXSHgwNTJkX1lGZldJOUhvenl4WTZMZUpINnQ5aUl4R1F4LWJIRk1QeWNVWVNMSzcwTVlaWmx3WXRqeUtHOVp6OEhmZmpNbjQzX3V4dEd5cUJGS1NSa3BPOXFmTzNuZ05BTHp2NWRxMlctbS03LTYySi1HWTFJMlptRVIwcldBckZ2a3o4LUlKS2lDRnZXX1M0OHlyQS1yb0VmdTloSUFVd9IB3wFBVV95cUxPRnNfbjdZdTFkdkplbjFhM1dKT1NfSDk2SVBfdWZpZW9kT2Fkd3Z1X3NwMkhrQV9KY1ZBODMxbTFjVlg4dXhrcEh0VU83SlJqc0RUVThGMWZRSGtEQV9HMFdfSzJxNDhTazdjbkdBREo2YmdZX0N3cUJpbEduNXBVN1hwUEM2aEpQWFZMOEhLOXdfQ29yQTI2VkZtbUdtYmJlY285RDg3N0ljZF9YckJMdUtKX3g5b1d6bVlZM242eVJxWGtrNU1Ec2hFaDB3MnBuU3pwZzcwOUJUU0JldW5j?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "350481ef281c",
-      "title": "Crianças passam a ter novas opções de remédios contra bronquiolite e dermatite - Campo Grande News",
-      "published": "2026-12-14T18:05:00+00:00",
-      "sources": [
-        {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0thVVQtZWZqMDk0UC1Nb3ZJTlVWTzdtYmMyRHdSYVN6cGx1NGxtOGRsWXNfcFBXam55VlhVOC1RNUItTklQakt1SzRrTFMwcmFrV1FqRlJDdnZVOEV1NUpYX3k0V2Z2bnRNQlZpcS1YS3hId3VIeDVfNE5CcFRGTEZ3THc1TDNPS2JKQnpORU5ENEdDTkUxZFFJQ3pGU2E3dVVPVE56VXM5UGp0Y2lBRUJZcGpXMTk0UnFSeTNEbVBmS0cxXy1wTF9uaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "21d2d185defc",
-      "title": "Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1",
-      "published": "2026-12-14T17:55:00+00:00",
-      "sources": [
-        {
-          "name": "Âncora 1",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "mieloma múltiplo",
-          "related_drugs": [
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatite",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "65482b04df0e",
-      "title": "ES poderá ter Dia da Conscientização sobre a Cefaleia em Salvas",
-      "published": "2026-12-14T17:10:55+00:00",
-      "sources": [
-        {
-          "name": "ES1",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVB2V1FhWDJGWWE2bGxyTGxRalVWWjFPWFN6dFJPM1VnOWFHYVZSZXd0aWl1b2ZkWmVXNThoaWZYSXRzUU1hdjZ5clhsM0pDejk2MU4tdVBGUzZWbXdtc1hqR3VGX3RodEVNRlhzWWNNd012MHZNZlVGZWVjclp5ZWczeF9RN2dlTGRZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "Cefaleia",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terlipressin",
-              "name": "Terlipressin",
-              "url": "/drugs/terlipressin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d3b422f3c46b",
-      "title": "Enxaqueca: 51% dos homens já deixaram de trabalhar ou estudar por causa da doença, indica estudo da farmacêutica Teva - PR Newswire",
-      "published": "2026-12-14T15:25:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVkJadG4yTkxWVnJQRTktcEpQbWJpNk5mNnl0Q0l4UWlldHhYT1F1eVYzOGNuZEhZcU1JeFRncVBCdzBvVGVMYldRT2tzVkotRklPTzhmejgzVV8tLVAtVWJDQUR3RDBDZE4tMTBtNmlNWDVkWlRLOExTcE4ydWhTSWo2RlhxS3B3OFdEXy1USmZLajhra2VnT0xYS1EzMl9fRWlISVBhbEpYS29Wd1RsRDNreHZ0UXcyd1ZoSmQtVGg4eVJBcXFUWXlSZWtlQUlOU2VjaEg1SjdCcWJnQnEwOWxPaEdLaEtYdHNJblRHOHVxdFh2eE5CbWlEX0U1d3BSVlBobEh2N3NLcGs5NDhldDVwcmJhUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "enxaqueca",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1c3287abdbb4",
-      "title": "Editores genéticos compactos bloqueiam doença ocular sem cortar DNA - Tribuna do Paraná",
-      "published": "2026-12-14T15:07:00+00:00",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Doença ocular",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c779ef27c42c",
       "title": "Pequeno Hariel enfrenta batalha contra dermatite atópica grave",
       "published": "2026-12-14T14:00:00+00:00",
@@ -2617,56 +3473,6 @@
               "slug": "hyaluronidase",
               "name": "Hyaluronidase",
               "url": "/drugs/hyaluronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae2473fa315d",
-      "title": "Jeremie Boga fires in fourth goal against Udinese",
-      "published": "2026-12-14T13:47:58+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjY5NGZ4a3lSSFJJMF85enh3Mk90VTZTSkRrbl9ac2pxamNkclExWnRQdEpHUmFOdTMxbkF3LW9Gd2M5OXhwZ0R5VzFLRzY3WVA4LUhBeE5fZ0VqWjdWVXlza2VHNzh6VHhnWVR1UUR4RzRGM0ZWV1FPcmoySGYzZ2k1UTI5RmUydHJBX3F0WlhMa3puSDlZcWNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "763ab01f0573",
-      "title": "Sullivan fires on the rebound in Jamaica friendly",
-      "published": "2026-12-14T11:55:45+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkF6TmRoM0FDTXlwMmpseHRaQTN1MUtVZXhjRnc0cjhkUm9OTnIzQVhtSDFHdms4OWVuRXV5OENXV3M1UTcwQWdDdHJSc1Q1WFV6YVcxR3o4OVl2TG01d0Y1cG13bnp1MTZpSUdDWXRud2xoalRvMG1RZXBMSGxxbGt5V3dGZDF1MTBCU0M4aFg4eHlTVDNjMkNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -2709,86 +3515,6 @@
               "slug": "tacrolimus",
               "name": "TACROLIMUS",
               "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5ce989276104",
-      "title": "Câncer de pele: treinos outdoor pedem atenção extra à proteção ao couro cabeludo - Assine Abril",
-      "published": "2026-12-13T23:50:00+00:00",
-      "sources": [
-        {
-          "name": "Assine Abril",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LVUd4QzhXMG9UMHQ3UGd1MFFBZkM2cFpCdy1TQ2R1aXVTZ0JDeFFQQ0pDT09mcTU1UUFPMmZpQzVNaHhzeFpHMkUyQjJfYThsVzhsUGpnT1hMTnBhbFIyTXBSTDcwb24zUUliRUxaWExJUDgxSkZLWkZaUmU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

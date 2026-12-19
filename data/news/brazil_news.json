@@ -1,43 +1,19 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-18T22:17:24.378485+00:00",
-  "total_fetched": 94,
-  "unique_count": 93,
-  "health_related_count": 33,
+  "fetched_at": "2026-12-19T05:35:09.705523+00:00",
+  "total_fetched": 69,
+  "unique_count": 69,
+  "health_related_count": 13,
   "news": [
     {
-      "id": "60c677674d83",
-      "title": "Bebê de 8 meses é internado com mpox em Teresina - Folha de S.Paulo",
-      "published": "2026-12-18T20:55:00+00:00",
-      "summary": "Bebê de 8 meses é internado com mpox em Teresina&nbsp;&nbsp;Folha de S.PauloMpox: estoque de vacinas está zerado no Piauí, diz Sesapi&nbsp;&nbsp;G1Pais de bebê com mpox são isolados de abrigo em Teresina&nbsp;&nbsp;SBT NewsPiauí chega a 25 casos confirmados de Mpox; bebê de 8 meses está entre os casos&nbsp;&nbsp;CidadeVerde.comMpox no nordeste: Piauí registra quase 20 casos da doença&nbsp;&nbsp;CNN Brasil",
+      "id": "457f5d735903",
+      "title": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem - CNN Brasil",
+      "published": "2026-12-18T21:04:42+00:00",
+      "summary": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem&nbsp;&nbsp;CNN Brasil",
       "sources": [
         {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUW5TOUNBZjhMSXNjcFp0NWFzMWdsVGxHMXVwMEZsZ0lha2NEMVpPeXdWTDZPMjBPZ3dVTl8wSFc2bFZRZjVrSzlROU9Gd0tMQTJWT3FHVDRYbTdHLXkxaWxJaTFpc21PamJodklRQWhPRFFMYWh2MWdGWXByT0gwYmxNcVpoTkp4RUVvaGlEYnphTUg0LV80aWJtcDVFTXNNSU1mNDFwS3NyUXk1WWc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2c9ef8d59754",
-      "title": "Suspeita de Mpox gera pânico em escola de Cuiabá; crianças são retiradas - FOLHAMAX",
-      "published": "2026-12-18T19:40:00+00:00",
-      "summary": "Suspeita de Mpox gera pânico em escola de Cuiabá; crianças são retiradas&nbsp;&nbsp;FOLHAMAXCuiabá nega Mpox após comunicado em grupo de pais de alunos&nbsp;&nbsp;Gazeta DigitalEscola libera turma após aluna apresentar sintomas de Mpox&nbsp;&nbsp;MidiaNewsMT confirma dois novos casos de mpox e chega a sete registros em 2026&nbsp;&nbsp;G1Casos de mpox crescem 75% em MT e Saúde investiga 16 suspeitas&nbsp;&nbsp;Diario de Cáceres",
-      "sources": [
-        {
-          "name": "FOLHAMAX",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDlCNm5HZUVIbTdodjJlN3h5QVlWU2dCQl9fcWhvTW96cVh2LURxVmd2YnQ3UUFwTE1EQzBFY3U5c2NaMUhDMHJReDJza3Zkdk9kQ0RiQkFuOUFxZHpyR0V4ZEptMFljeExRek8tSE9TRHpSdmJUS2JzNFlzbTlOSXpGRG5NUDRDaUVnaWZFWC1CX0p5dkZ4Y0xzTHg0enhkSjJQOUlNR0tJcWpad2N5eQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "95f863f5b07a",
-      "title": "Mpox: SP ampliará vacinação em dezembro; saiba quem receberá as doses - O GLOBO",
-      "published": "2026-12-18T15:30:23+00:00",
-      "summary": "Mpox: SP ampliará vacinação em dezembro; saiba quem receberá as doses&nbsp;&nbsp;O GLOBODe uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox&nbsp;&nbsp;CNN BrasilEstado de São Paulo recebe 3.000 frascos de vacina contra mpox&nbsp;&nbsp;Folha de S.PauloMpox: entre a escassez de vacinas e a abundância de opiniões&nbsp;&nbsp;O POVOMpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde&nb",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVpsNENLb0VKOW9JSlZkeEpTMldDYnY2cGZRbmNNZFZZS0hxMmJXcEN3UmMza3NCYS1TZHpQdElVVEh4cDlCbk05YW82d21ST2V2MVhFWUs0amZGR09HSTZHcGFZRkdBbDZEXzRoVGpfNTBXMU9SR3JsQ3NBVU0zNW1STUdFOUUwTk9KTmo2cmdqTTBHaWhqX01LcjgtOW1VY3owZWxKM2NNdFlpajU2RzNTTC0zYWYtSy1GMGJvYmjSAc8BQVVfeXFMT243d2EwWDZjQmJsZno2WmNzTzR6T0ZyY0NFUlI3MDRpRnAxWUNoemR6b3M4OUxCeVV6eHh0QVNRT0ZaRllOLW1vd2ktdHZkWWtVUDNVbFV2cTBqVFpRbUwwNW9QekhnNjdSZW1wT0FWZTdPMk0wc21CUkE2bFU4WndObjRtSkJVTk01WUY4TThtU2hnLVdJVGJ2WTAzWEVlMjIxeEJpNlJIbm5DVFFOcmhHV21HTXBUWW83TGlBeE9JYUk3MVRmUF9QaFp3MFQ4?oc=5"
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUZrXzNtbVBXR0J4R2wta3NiSVRuQkVhRDVrNU1pVXU2czdXSFlROERxdnNMNVhjclhORDhPT1R0NElYa2hfWnBzT2Q5UElZZVNaMVBWdzVVSXpMTEVfNHgyb1o4WUtrbExJZEZ6XzJjdEFEQkJ6czZwX0E5SlQ0Yml2QVRGbjYtX185RDhuMmZaY25xX1VwY2RIdFdrYzFTV1h6bE05b3M2eE5rVVFtY0c2ZWc5NlZDakxBOWdqUVJJZ2dpaTRGZ25OY0JzbVAxaDRXQmNpWkQ?oc=5"
         }
       ]
     },
@@ -57,7 +33,7 @@
       "id": "9fae25d302f7",
       "title": "A mudança simples na rotina que reduziria o risco de demência, segundo estudo - Estadão",
       "published": "2026-12-18T13:02:00+00:00",
-      "summary": "A mudança simples na rotina que reduziria o risco de demência, segundo estudo&nbsp;&nbsp;EstadãoCinco minutos diários de atividade física vigorosa estão associados a menor risco de demência&nbsp;&nbsp;MedscapeA ciência sugere que os homens terão menos declínio cognitivo se ajudarem suas esposas a levar as compras ao mercado.&nbsp;&nbsp;Vietnam.vnAtividades de 15 segundos reduzem o risco de demência em 50%, diz estudo&nbsp;&nbsp;Notícias ao Minuto",
+      "summary": "A mudança simples na rotina que reduziria o risco de demência, segundo estudo&nbsp;&nbsp;Estadão",
       "sources": [
         {
           "name": "Estadão",
@@ -66,146 +42,26 @@
       ]
     },
     {
-      "id": "9dea07ca07dc",
-      "title": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias",
-      "published": "2026-12-18T12:30:28+00:00",
-      "summary": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração&nbsp;&nbsp;ICL NotíciasDr. Nicholas Ruthmann, cardiologista da Cleveland Clinic, recomenda, acima de tudo, vegetais folhosos verdes para regular a pressão arterial&nbsp;&nbsp;TudoGostoso4 alimentos simples que ajudam a baixar a pressão alta, aponta cardiologista&nbsp;&nbsp;www.bra1.com.br",
+      "id": "b62c593be412",
+      "title": "Farroupilha reforça prevenção diante do risco de novos eventos climáticos extremos - Spaço FM",
+      "published": "2026-12-18T01:10:03+00:00",
+      "summary": "Farroupilha reforça prevenção diante do risco de novos eventos climáticos extremos&nbsp;&nbsp;Spaço FM",
       "sources": [
         {
-          "name": "ICL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5"
+          "name": "Spaço FM",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdEMwek1IblFmSVhiejJ2SkxqTlpJQ1daMHlRVmZRX19ocmczcHRSNDZsZFlOSWdGdHJlUWVwUFc4R3A3Vk5rSl9neWQ1bGtwWXNiZGVkNTBJRDdIcnZmNV9RUmhlYy14Ny1CTEd4Z1ZNcVV1SnYtY1lGbG4zb3pMTVpRM2MtX1NIaXhLal9pWkVvTjUxWmxYNGFVR21TN1hHanFxUDIybU5HUQ?oc=5"
         }
       ]
     },
     {
-      "id": "bc69ba906686",
-      "title": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha - BBC",
-      "published": "2026-12-18T09:54:22+00:00",
-      "summary": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha&nbsp;&nbsp;BBC",
+      "id": "bad54788a8f6",
+      "title": "Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA - InfoMoney",
+      "published": "2026-12-17T21:17:01+00:00",
+      "summary": "Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA&nbsp;&nbsp;InfoMoney",
       "sources": [
         {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qM1ZIMXZ2VjItQ1pUVHBoUkNhVTh6aXRveTdPVVFCWEhaS3Y2LTRqVnNxZ000ZnNGZE5aTm9renEyVWV0WmJrWjFMOHVLc0NOSElnS0R6a1JWM1dSclJzWmoxMNIBaEFVX3lxTE9QdG0xMFNFQzVSLURld0IzVUlTSlIxMUx3NXNmWkY0TlJJeXpTLUN0TlpXWWVackhaaXd6bUhRdVQtWFlISEZiSzl4QTduaFpXQVRVNjl2aXZwbW1zOUF1Q2pPSWRoTDRy?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f6f6a7263745",
-      "title": "'Anorexia da caneta': o efeito pouco mapeado do mau uso dos medicamentos - UOL",
-      "published": "2026-12-18T08:30:00+00:00",
-      "summary": "'Anorexia da caneta': o efeito pouco mapeado do mau uso dos medicamentos&nbsp;&nbsp;UOLUso de canetas emagrecedoras exige atenção à alimentação&nbsp;&nbsp;O GLOBO‘Tentei parar, mas não consegui’: os riscos de usar Mounjaro para chegar ao verão em forma&nbsp;&nbsp;EstadãoCanetas emagrecedoras: como evitar o déficit nutricional durante o tratamento?&nbsp;&nbsp;Assine AbrilA era das canetas&nbsp;&nbsp;CartaCapital",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdjNBUWdETHFHbENzYi00dlMzZEhpV2tkNkluVnVaOHY3Wkp3QXI3VkhYQ2VKUVl2YnpQMlZEUVhJZmpKcWIxX1MzVnJGWlZRTWFiQ29hdUlNOXRKWFdiVVFpMGNtYXdvN3FFemp2LWFmQTN1ODJGeGxFc1ZrMjJvQzFmWFFNbFg5U0ZBZlVCdlBoUUduMDVDSXltcVZiQ3FKNm5WcUE4MVBOYnJR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "427b6b2fdd54",
-      "title": "Bahia registra aumento de 115% nos casos de mpox; veja sintomas, transmissão e como se proteger - Jornal Correio",
-      "published": "2026-12-18T08:20:00+00:00",
-      "summary": "Bahia registra aumento de 115% nos casos de mpox; veja sintomas, transmissão e como se proteger&nbsp;&nbsp;Jornal CorreioApós confirmação do primeiro caso de mpox, Juazeiro reforça orientações sobre sintomas, prevenção e atendimento&nbsp;&nbsp;Prefeitura Municipal de Juazeiro - BABahia está entre os oito estados com mais casos de mpox em 2026; veja cidades com mais registros&nbsp;&nbsp;Jornal CorreioSalvador registra 43 casos de M-Pox e alerta para subnotificação&nbsp;&nbsp;R7MP-BA recomenda sus",
-      "sources": [
-        {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDNKYjVpQXFjU1hxTVNBUDN5WlRCajdtSlhZODRTWWsxcEszdmkydktMV01JYTRheHBHWjk5RUxRa3RzbFVDN3ZsUHJkd1oyRkwzNnRNZW5WRUR2RGl1b1FJbXEwQUprWWZNTlZSOUFKNUU2dXh2TjRhdUZ6ajJ3bU9BVVdIeWNHaFVib0pIQWF0N0x6M1BTbGVyWjdTZk1tbFBqMTZDcXh2Q2Yyc18xU3lfOTIxM1FfM2w0ZHJZaTRrS1FlSGg5b2JtckJPZFFWX2JR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eaaba7b910e3",
-      "title": "18/12/2026 - Previsão de riscos geo-hidrológicos - www.gov.br",
-      "published": "2026-12-18T06:29:37+00:00",
-      "summary": "18/12/2026 - Previsão de riscos geo-hidrológicos&nbsp;&nbsp;www.gov.br",
-      "sources": [
-        {
-          "name": "www.gov.br",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTG1fekp2cElubk1RQ1Z6ZVFiVHo5dTAzamxJR1hhcWh3OHVIemhvcy1KaWFHSDAwSHNxNVFDVXUtN1BhNVZhR0ItRlViOE1WSW1JUko1Zi1TbGdCMjRBdlY3ellZTjlUWnlfLUJtczZHVGluMnNnb1I1MXJObkVEZHVGRmMyeGMzZFFoZ1J3THRWb0NSajB5VW9TSmFhVDlLanBPX1NvZmVENlZ3eUxDbHc5dWw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "23841752921e",
-      "title": "Isolado com mpox, empresário relata desmaio de dor: \"Acordei no chão\" - Metrópoles",
-      "published": "2026-12-18T05:15:00+00:00",
-      "summary": "Isolado com mpox, empresário relata desmaio de dor: \"Acordei no chão\"&nbsp;&nbsp;MetrópolesMS vai receber 350 doses de vacina contra mpox após registrar 45 casos e 17 internações&nbsp;&nbsp;G1Mpox soma 44 casos em MS, com 100% dos registros entre homens&nbsp;&nbsp;MidiamaxIsolamento, feridas e onda de apoio: com mpox, empresário de MS faz vídeos sobre a doença e viraliza nas redes sociais&nbsp;&nbsp;TerraEmpresário com mpox apresenta melhora, mas teme passar o Natal isolado&nbsp;&nbsp;Hojemais.c",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGtuN0xnejRYSHFqZWxXTjh0emNZbnVMUVFqUnluQUtXY0NGRjBieVY2XzlNb2VwSjhZZEhLZkp4MWlvX3NLbUszTEtLWWVLS1B6ZDNlMGxsMzNCdXhVZ2pJOXlDX0E2ZmJ5eWpoM3ZRcFFwdVVEMEFYOWY1R2VoU24taExHY3dnOHZMa3ZLZWhmbW1PQXRWdzVqZndpaHZLQjcySg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "157b98cfc6b6",
-      "title": "Bióloga que se veste de bactéria critica hábito terrível dos internautas; entenda - R7 Entretenimento",
-      "published": "2026-12-18T05:00:01+00:00",
-      "summary": "Bióloga que se veste de bactéria critica hábito terrível dos internautas; entenda&nbsp;&nbsp;R7 Entretenimento",
-      "sources": [
-        {
-          "name": "R7 Entretenimento",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWVJjWGVVWC1PX0ptTkNiUHh0aVNJUDR5OVE5b1pSWVVKc0tKWjRwT29lVFhoTlY4aE90QmdTVm1xa2EyVnAtTlRXY2NXRTRicEpQREx4Sy1Ca3V4U2FxVi1fbHBCU2NlQXJDbGlQWGl4ekswelM2NjFva210Z3E2UUpMTm1PRW9xNGZZM0RDdWlIa1NJbGkwLWVXSDZsckNHdVpSSTJKck1Vc0Qtb3loTGY1TFB0WDdweF9sR1Jmc0pJZnozUmhzMkhSUzJhYkZRcU5wZUJTR1YzeU1SU290SzhGUk5OQWpNUG9vSW5Bb24?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b426bd88477e",
-      "title": "Paraná confirma 24 casos de Mpox: RMC concentra quase metade dos registros - Tribuna do Paraná",
-      "published": "2026-12-17T22:15:00+00:00",
-      "summary": "Paraná confirma 24 casos de Mpox: RMC concentra quase metade dos registros&nbsp;&nbsp;Tribuna do ParanáParaná confirma casos de mpox e aguarda novas doses da vacina&nbsp;&nbsp;Bem ParanáParaná confirma 24 casos de mpox em 2026; Regional de Londrina registra três&nbsp;&nbsp;Rádio Paiquerê FM 98.9Paraná confirma 24 casos de mpox em 2026; veja onde estão os registros e quais sintomas observar&nbsp;&nbsp;Banda BParaná tem 24 casos de mpox; veja as regiões afetadas&nbsp;&nbsp;Folha Extra",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVpGWGllQnBZNG9CY0w5TDFfSmZuX1JZdWJHNHctTnY1cVJiaFNfMlUyZTlYREI3TXBtQkhpR2t2a3djcXZSVlBPWlhtNWtsbmc5RF9XbVhxQjQxNEZUcjYzb3VaMUxlV1k1S2FOdzdOX0xPaThLOG1USVA0MFlBcHd0eUFmQWtpSHdrVlRXc0swMmNQYktIVEdNSzRpX05YQWVxNWlUMGJiVDVvS3Fybkp4Wi1RUmt3RU5N0gHAAUFVX3lxTE1tR1lFbXF6MS1DVy1iRkV0eDUyd25sNGw0Q25xYlFobHY0VG45V3laQWtuMnlyOExpU2VFdmszZ1ZyVXJ4d0l3dzJ0aklic2c2WF9mYi05OVg2OFM4SF9OSThxU0RRa3RRekhUOF9UT1ZNa1pwUTV4YmtrTW41SkgzNDNKQWc4bFRLbmpnYWFoUnRTTVptVllWeHk4dGM3dDRSN0o3MmNRWTcwMFEzbDZmQW1feXIzMDhVQngxczFpYQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c227c346a1bd",
-      "title": "Com alta da covid-19, Marília avalia abrir unidade para casos respiratórios - Marília Notícia",
-      "published": "2026-12-17T20:37:14+00:00",
-      "summary": "Com alta da covid-19, Marília avalia abrir unidade para casos respiratórios&nbsp;&nbsp;Marília NotíciaCovid-19: Marília normaliza estoques de vacinas e amplia novamente os locais de imunização&nbsp;&nbsp;Visão NotíciasNota Oficial – Vacina contra a COVID-19&nbsp;&nbsp;Grupo Portal de NotíciasNota de Esclarecimento - Vacinas Contra Covid-19 -&nbsp;&nbsp;Prefeitura Municipal de ItapetingaPrefeitura intensifica as ações de controle da Covid-19 no município&nbsp;&nbsp;Conexão Marília",
-      "sources": [
-        {
-          "name": "Marília Notícia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGZUZUpwVDhDS1NvV2xCcmhCSnFFOGFvUDJSVUg5STJYckM4ZzBaanVta2g0WXp3cmlEd3EzNEJ0VlgyZkVPc3ZPdVZURTBBMURiMTVYWDhoY3ZPdW5lbE9aRXZfT0NEczZVdmxLOWQ3Y3YybFNOMHBlRl94dEoyWE9LUTdxM2pPUlFuM3BkdzR1TV9ybFBhZ0Y1NzVxcWxlQWxwa0thZFFsVEh1ZDg0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4dd3a4ff59f2",
-      "title": "Sesau intensifica acompanhamento epidemiológico de caso suspeito de Mpox em Alagoas - TNH1",
-      "published": "2026-12-17T20:16:01+00:00",
-      "summary": "Sesau intensifica acompanhamento epidemiológico de caso suspeito de Mpox em Alagoas&nbsp;&nbsp;TNH1Alagoas registra segundo caso suspeito de mpox em 2026&nbsp;&nbsp;Jornal Extra AlagoasRoraima registra dois casos de mpox em novembro e Sesau reforça orientações de prevenção&nbsp;&nbsp;Portal do HolandaAlagoas investiga uma suspeita de mpox e descarta outras 14 notificações&nbsp;&nbsp;Tribuna do SertãoMpox: Alagoas registra casos da doença e alerta para cuidados com a proximidade do Carnaval&nbsp;",
-      "sources": [
-        {
-          "name": "TNH1",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0hKWGl1MWFUb3JJNTF2dTYxYlZWQl83Qjd4SEpKVjkzMGRxbnZhcFdXMnIxZDB6MkUtVVBKaFd0QkNzT2c4MlB0dVJfblZMaEtUN2Z6dkdvTzZJcHRnQi15eGJFT0pUTE1Zb09FeU5yLU1UdzltYTl0TkJIYWtaVEJRUzA5VFZqSUJNZ25uMFhpaW9rRUYybVFOdWRPRnZFZmYwZkt4Z1FFZGhqQU5GcE5JTlZhXzlUbmRpZ9IBtwFBVV95cUxONWgwSWpkSnI0TEtIZm02ZUV6MkFCMWFMck1ENE1OVUxxLUtwbWRnR3ZPMkRpZDhWc19TX0YtX2dyZjRPNnhaOEk5dHBqY1JiNjdvQ1h3RFhjZ0V5cDJKX092eEkyTWZsaVRZVUZlX1dlT1prWC0wUXVrclRuS3BfSHFwMFJ5ZmtrQjl0SWxsZTQzdHY2MUV5VmNCRjVyckZPMDR1dV9BMW9yb3JGTmZYV0pHR0lmU3M?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1b8443b7be47",
-      "title": "Psoríase: novo medicamento promete facilitar o tratamento da doença; veja como funciona - Estadão",
-      "published": "2026-12-17T19:32:00+00:00",
-      "summary": "Psoríase: novo medicamento promete facilitar o tratamento da doença; veja como funciona&nbsp;&nbsp;Estadão",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2VBZ3hpcWlja0pOQnlHd3BKSmhEYTdnTXlFTW0yakZOd1IxODFFWUphcnB6VE9WNG8taVhxcmRVUW44M3RNc2dYaC0yS092Unl3bmlvb3Y4TGhPcTJiaEZ6V2xEdDYwQXJaaDFtX1N3M3l0c21FNzNEa2dUM0cwQ0FIU2FjS0lLTW9XZV9NM1lTSGVCVzlSMm9sSjBPV0d2TlE5UHl1R1FXeDE0dFRIMmVVOFlyUXZEUG9ERkdkTUZ1SG42QWl0SGFvSGtuSmVLOFc1U9IB2gFBVV95cUxPazVsV3ZtYlVyNHBVbHREY0cyN0tHeVBuREpwTXdnbHg0QkhuTFRNbzVLUTlhTnZCckltSk0wX3doUWJwTUJ3dnJ6RF9MVndZOVNlQzZCU1lGQkpjUzVjZTZaOXZzUHMxWG00VFF2Q0xYMjBPQm9KOWtOUXotRVBuSjI2ZkpsMC1BaDZpbm0wVzVQMlIzTVNUSjdDclhCNy0yd1NOZE9nT1I1QjdIUURjaVkzLVhaaFdyVU05MHUzOVhYWE1xM0RjSkxNeFlzbUFac1o0akJmcV9LUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5130bba05530",
-      "title": "Letícia Sabatella toma 5 vacinas em UBS: 'Fui salva' - UOL",
-      "published": "2026-12-17T19:11:50+00:00",
-      "summary": "Letícia Sabatella toma 5 vacinas em UBS: 'Fui salva'&nbsp;&nbsp;UOL'Fui salva': Letícia Sabatella faz post em UBS recebendo 5 tipos de vacinas&nbsp;&nbsp;O GLOBOApós tomar 5 vacinas de uma vez em UBS, Letícia Sabatella brinca: “Fui salva”&nbsp;&nbsp;VEJALetícia Sabatella atualiza vacinação após descobrir doses pendentes em UBS&nbsp;&nbsp;Portal MPALetícia Sabatella toma vacinas em UBS e incentiva imunização&nbsp;&nbsp;Correio do Povo Penedo",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjBoelFFbGFtMmdRYUR1blVnRUlLMUtrN2xENlJURnpRV1hhYktUdWlINXA4SFVGN0JNempseE1RNFBrc1JXZFhVWlVFQUY0RUJybmhPc3RJd21kQ2tvbk9WNkNPdzZtWkFoREF0akJ0X2p1QzJyYW1mcnNOTDE3Q1EzZlczQWxWZzNLMUpja3E3Qi1nTDhmSGFCanFXRnJROEtBcmVjczdCNVlXanMxY2pxT2F4QQ?oc=5"
+          "name": "InfoMoney",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUC1vaG1TSDJNSHF6TnFpbGtmQXo1cnhNYkZKSFpHX0RtdkxUZ3lsYVdoMkE4dng0QWRsUjRTQmk4LUd6STRxOEVKMkRZclJwLTRqckZtVEExRnROSXRCaV9yNGZLOV9Fc0ZGYWl6bW9JdkJ3bFpUUXlzVnBOR1ZSYVU3bzlKSHJJdzg2OGxlTGszc3JhaTRXeWlGWl9hblREX2lodHpXU1pfcVZHV1p6bTgyeVVuUDExNnQ0WnhMSFfSAcYBQVVfeXFMUERnVjRaWjVMX1Z5a0pwUC1abHFFalBvamtYRkUwZ0hTMk9UUFpmYlpxMzExQUZaekVydGJMZGY1WEtrMzRYeEUzNVdvM3FHaGlVbTRDYkE0a1A0M0xuMVJibGhlYTJ1aUNwLW9wYW5OaXZKZzczRFltR2M0MW5aNXlJY1k3MUM2ODVjRDdheU5GbDBWcFIzanJSR09CV2xKcWtxV0I5bVBOOGxoWE4yUHVUX2tBTEhIWksxa1NMMlFpSkozTnhn?oc=5"
         }
       ]
     },
@@ -294,110 +150,14 @@
       ]
     },
     {
-      "id": "8e38a19a98a5",
-      "title": "Jovem que perdeu parte da perna após sinistro em Guaraí ainda aguarda cirurgia em Araguaína - Guaraí Notícias",
-      "published": "2026-12-17T13:01:00+00:00",
-      "summary": "Jovem que perdeu parte da perna após sinistro em Guaraí ainda aguarda cirurgia em Araguaína&nbsp;&nbsp;Guaraí Notícias",
+      "id": "bf2899babcb5",
+      "title": "Quimerismo: como células de outras pessoas podem afetar nossa saúde - BBC",
+      "published": "2026-12-14T19:52:12+00:00",
+      "summary": "Quimerismo: como células de outras pessoas podem afetar nossa saúde&nbsp;&nbsp;BBC",
       "sources": [
         {
-          "name": "Guaraí Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa2twUElzS3hxb3VwNU12bTlPOVBHUU1nZlRQVGxPaU8xNXRKVWk4bm9YMUZzRHo5RW5WaktFWExYOEZZYy1TYWlvbWliaFQyamtPcVdXX3BXRGlrUlg2SDNRTnNoclVGRTctTmE0QWl6RGZ4ZklCM1pWSDNjNHVhamEyc3J2Sy1FTUtjY2hyandxR2ROc2ZsUUJiS19KUGZSNFZjWW81Rkw4S3FFUWk2dFJqdUFDRXNucW5lNl9TR3dJLWljaUhhcA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6e9d2125a17a",
-      "title": "Hodors, elementos genéticos recém-descritos, podem transportar vírus entre bactérias - Agência FAPESP",
-      "published": "2026-12-17T05:12:31+00:00",
-      "summary": "Hodors, elementos genéticos recém-descritos, podem transportar vírus entre bactérias&nbsp;&nbsp;Agência FAPESP",
-      "sources": [
-        {
-          "name": "Agência FAPESP",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0VtaVI2LUZKaVZGcnRIYkZMQjRkTHZfOTdvcF9hQjVTdVlsc0UyRmFPZVRsVWNhMVIzMkJIZ245WERRblV4WFd0TVVqQVNoLVhMVGZjU195bmFxekZwWEIyczAycHBTOWxDRG1vckoxVVNWVXFwWVQ4R21YbzZROHV4Wmw2RUQyX3V5VEV2cF9rWXpsbURQYU5tMHNQRFlDR1JYUWZXalBwTUQzMkxXcWtZQ20?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "35418b289471",
-      "title": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet - G1",
-      "published": "2026-12-17T03:00:00+00:00",
-      "summary": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet&nbsp;&nbsp;G1Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo&nbsp;&nbsp;MetrópolesTamiflu não reduz mortes por gripe grave e pode causar danos, indica estudo&nbsp;&nbsp;UOL NotíciasOseltamivir não reduz mortalidade na influenza grave em UTI, aponta estudo&nbsp;&nbsp;Afya | HomeEnsaio internacional não identifica benefício do Tamiflu na sobrevivência de pacientes críticos com",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "292c482467e2",
-      "title": "Nova espécie de dinossauro tinha braços curtos e garras preservadas; veja descoberta - TNH1",
-      "published": "2026-12-17T02:47:00+00:00",
-      "summary": "Nova espécie de dinossauro tinha braços curtos e garras preservadas; veja descoberta&nbsp;&nbsp;TNH1",
-      "sources": [
-        {
-          "name": "TNH1",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDBWZjNONkdzZ3RGTDB6eUhibVhjVnRsVWJ4UzBJRUM3aUtlN2xqWVd5dWsyS3RxbHFSUHJqcGpGdHYzX1N4MWRMTTFfdEphZ0g0bjJ2WW9UeWZiQjE5YmZJbkNEUC1nUF9sUDBWancwRGQxMXllR0NVYmVpQTRZTkZDS253dUxObExOQzQwX05vbDNjaGt0eUZxNnZ0VW1oUWVhSy1RWW1CZ0cyTGNIYmZfd25IRE01MjYyVtIBtwFBVV95cUxPemRjbE9ZS0FPLUs5SjRFcG1ZX2tyTHVJbndiX01VUmxaeHV3SzREaGd2VEFXeGtObWJrSFB0eDBmeF9EemstMGZyemxZSWJ1QXZGbmd3Skx1NTdxTXR4OHhCQUtHS3pPQjBMd043bVdTX2lNTEdmTjg0dUdldWRQb3BiTEgtbzhKdmhsUThwWXhiMkdPdnM4b3BMQWtyVjdpLXY1cUxHN3VCYUhMWFN3SVV1cF84cEk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b4ae78130597",
-      "title": "Pesquisadora do Inpa Noemia Ishikawa recebe honraria do governo japonês em Manaus - A Crítica",
-      "published": "2026-12-17T00:46:44+00:00",
-      "summary": "Pesquisadora do Inpa Noemia Ishikawa recebe honraria do governo japonês em Manaus&nbsp;&nbsp;A Crítica",
-      "sources": [
-        {
-          "name": "A Crítica",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWsyaDYwQWRLWkF4RlNWRjU5T09aN0Q2VTRVemdrdk9DQnRXZXRRUk1RWDFRbC15cVp1NldsTlBHbEZsZ3l2TmpYSWFKY1k4aGU0ZWpNTlo2X2loS3pIb0VSdXIyY0FDc1YzQWlRUU9MMTFxZDFxLU9ZOXJiMFc3LWc4UjF6YU1ocEtULWN6YlhaT2hsZ3dROWRJNnVYNVhVaWpEZFg3cU5DQ05VVUNFTVJWR0M?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d498f94d31ee",
-      "title": "Quimioterapia aplicada diretamente no braço ou na perna pode reduzir a extensão de amputações - Portal Drauzio Varella",
-      "published": "2026-12-16T20:05:34+00:00",
-      "summary": "Quimioterapia aplicada diretamente no braço ou na perna pode reduzir a extensão de amputações&nbsp;&nbsp;Portal Drauzio Varella",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHhhODdOSkdEa291Sm1qNHk3VUN2TTRIa0ZGeFgzd0RJdmUyUmphNHNQMHhRMzVwMFlTWVpfWVExLU5XdlFJbFFBeThTTjBzRm9fR1ptMlFZMEI5S3kyd1NBXzdOTFhjQXNWQkFSQmhCNFp1MWRsdnJWYndBNnVONjJRVkZPWktCbnM2bUpIenEtUm50QmwzWHFsNXBTNEJoT0w5LWhqSk5BYVlkZ09FelVoeTViMTE1WGNwbWtqTHhHZUtRZ1dQdlVRTG56TE9tRkFaOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "05271ae1a538",
-      "title": "Vírus respiratórios somam 1.590 casos confirmados e 191 mortes na Capital - Campo Grande News",
-      "published": "2026-12-16T03:56:00+00:00",
-      "summary": "Vírus respiratórios somam 1.590 casos confirmados e 191 mortes na Capital&nbsp;&nbsp;Campo Grande News",
-      "sources": [
-        {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQW1vTEVnbndkeGpNSEdJbDBub3pTY0NPcDRkeV9sUjVQbDg1blhKTXh1TlJhV0gxVkszUDVSZkVIX09tTVRtd19hTkxIc0lwUEtCVEYwQlUzcGpxdkRRU3RQR3AtX2FOUUhuTzlvTnEyUHd6REEwOEVlOTdYbkI4R3djamptdFkxY0dfZXNTTHhaOW1UeWRjT09HZTVJb3hmSDF1a0lmZnd3YzVaR0Q4SGQwZnE1M0ZveVBFNW5RdFJlcHVa?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "13e20f37d554",
-      "title": "Pepe, 100 anos: \"Você tem que trabalhar, comer um bom ovo frito com linguiça, cercar-se de boas pessoas e dar passeios\" - Minha Vida Saúde",
-      "published": "2026-12-15T12:08:48+00:00",
-      "summary": "Pepe, 100 anos: \"Você tem que trabalhar, comer um bom ovo frito com linguiça, cercar-se de boas pessoas e dar passeios\"&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XX0dSM08wS2NMRS02WGV4QlllamVwNFdlTFZxSlBtajlXSXBHaEdYZHVkem5MSGMtSGZiSGhXTlRvb21McEhTZnRlWFRGclo0a2NZekRZMEtBbjFFTGlXZtIBZkFVX3lxTE9QczV3Mk1UXzNTMlk4ZjZ5WEJQb3VqSVl0NjNjQjhYS2FMZDhuVVBXT0lUR2gxdmhVbFc3bkhQTU44ZkloaVVCV0h5cUtTZ2tmeVJvRFNvSUlxQVBvejhLNXFta1BNZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d77623183098",
-      "title": "Desafio Diagnóstico: Dor abdominal aguda e vômitos há uma semana - Medscape",
-      "published": "2026-12-15T11:52:55+00:00",
-      "summary": "Desafio Diagnóstico: Dor abdominal aguda e vômitos há uma semana&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEY5M3BobmU4MklfS0dzd1FDSWVfT2hiSHh4cklRR28zSXZyWGw4alhwVEpXQUE3YkJXSzJaaHU4MDJRYTk0UW1WZHlFdFpkUWVqVVpkRTUwWFMyRFdFUVZiaV9DVWQ2N0phTDVLWmFkTzd1ZG1KZW5pSlVPeE5FT2lnYXJMR09yb0M4dDhScm83dHdwcExFdWg0bWZ1VnMzR3dIakZKako2eTk0aGI1SGpZejJ2UQ?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54aFBTQ0syTENFSVVyZ0dfYl9JLWxDYzhaaDZ6dE9rRENNY05oYVNpbkxYYXRxcF9KWXBRNXN6NHA0YUVhU0V2UzZYVVc3SE1LTkZickVjWkgwcmxfUnFYTEFma9IBaEFVX3lxTE5Ua21PYmJ4dE1GTW1qVVpNWHBjTzVOOE1qb0dzNC1Qbm9UV0lwWEJXTTAxSE1LdG1YZmYwQjdmcWN5ZHpoYnhUendOM2I0MjZURFU0d0l0M2FpQW9yNjlHaFNkeUhxZkF0?oc=5"
         }
       ]
     }

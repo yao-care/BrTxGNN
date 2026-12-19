@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fosaprepitant. 10 indicações previstas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
+<strong>Fosaprepitant</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Fosaprepitant com as 
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (12)
+
+### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+---
+
+### [TCE-MT destaca redução do abandono da hanseníase](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+---
 
 ### [Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
 

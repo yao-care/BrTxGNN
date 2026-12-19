@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre AIDS (HIV infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AIDS (HIV infection). 23 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AIDS (HIV infection). 24 notícias, 3 medicamentos relacionados."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre AIDS (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> tem atualmente <strong>23 notícias</strong> e 3 medicamentos relacionados.
+<strong>AIDS (HIV infection)</strong> tem atualmente <strong>24 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «AIDS» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
+
+### [De uma "espinha" a um mês de isolamento: o relato de quem já teve Mpox - CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlo5Nkc3T2sxcEN4bmxKc0xXWmFPV0hlUWF3RExFaXBmVzRUUWw4Y0NNTTFKMnM1QjY0aGFjbllhb28zNkdRcDNBcG9fcTBjcmpkb05rS0J2VG1pQ1ByTE83X1JwUXFVUGZxd0VBTlZhOHFJOHVUWmY3MXkyVVE2MU9hc1NnNmpDQkgydVVUSzBJNmpJa1JMOWh5cGVSVWYxa3dxYUpB?oc=5)
+
+2026-12-18
+
+Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlo5Nkc3T2sxcEN4bmxKc0xXWmFPV0hlUWF3RExFaXBmVzRUUWw4Y0NNTTFKMnM1QjY0aGFjbllhb28zNkdRcDNBcG9fcTBjcmpkb05rS0J2VG1pQ1ByTE83X1JwUXFVUGZxd0VBTlZhOHFJOHVUWmY3MXkyVVE2MU9hc1NnNmpDQkgydVVUSzBJNmpJa1JMOWh5cGVSVWYxa3dxYUpB?oc=5)
+
+---
 
 ### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
 
