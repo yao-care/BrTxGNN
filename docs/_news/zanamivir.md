@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanamivir. 2 indicações previstas."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Zanamivir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanamivir?">
-<strong>Zanamivir</strong> tem atualmente <strong>18 notícias</strong> e 2 indicações previstas.
+<strong>Zanamivir</strong> tem atualmente <strong>28 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,107 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (28)
+
+### [Estado do Rio amplia vacinação contra gripe para público de seis meses - O Dia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [O Dia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5)
+
+---
+
+### [Internações por influenza quase dobram no RJ em dezembro, e Saúde faz alerta para vacinação](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG0wcXktcmo2RThVcm51cHZjM2R6bm9iY2lINmhjNlRZcVZvNDlTQ0dIY181SmlKOUJ0VUFyV053bmUwTWpyOTdZQ0txZUVqUXVyaTl0OVdDWmJtSTBTaTlmaHVJeXd6VGVXYTNnTnlmNnB3MkFZZzFCTGJPVVlkR3czYjFfXzc5R3VLZGdKa0lzd0Q0d3psMEV3ONIBqgFBVV95cUxQcV84UDAxUWZPSGZ5M3dDa1VrOE9BdjcxblNrZXhUU0IzbVZxREVWRHlBQlgzenI2Nl9YTktfVlgzcWJZaEw1YXFXTTFPa1ViWUVwbEtjVmVjWDZVbmJWR0RmTk5oWlBGSm43OEw0TnpfSUVPT3Y4ZFgtbFRHdUFTV3hjcVJCeTNLb0Rzc2g4QjFZNUxSa0U3YTdrUXA0bWcweGEtbHltUHVqQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG0wcXktcmo2RThVcm51cHZjM2R6bm9iY2lINmhjNlRZcVZvNDlTQ0dIY181SmlKOUJ0VUFyV053bmUwTWpyOTdZQ0txZUVqUXVyaTl0OVdDWmJtSTBTaTlmaHVJeXd6VGVXYTNnTnlmNnB3MkFZZzFCTGJPVVlkR3czYjFfXzc5R3VLZGdKa0lzd0Q0d3psMEV3ONIBqgFBVV95cUxQcV84UDAxUWZPSGZ5M3dDa1VrOE9BdjcxblNrZXhUU0IzbVZxREVWRHlBQlgzenI2Nl9YTktfVlgzcWJZaEw1YXFXTTFPa1ViWUVwbEtjVmVjWDZVbmJWR0RmTk5oWlBGSm43OEw0TnpfSUVPT3Y4ZFgtbFRHdUFTV3hjcVJCeTNLb0Rzc2g4QjFZNUxSa0U3YTdrUXA0bWcweGEtbHltUHVqQQ?oc=5)
+
+---
+
+### [Restrições da Covid-19 levaram uma cepa de gripe à extinção](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDBrS0NTcHlvRXpNb3Q5V1ptVVhRczNvSkw3bXIxQlJqaHlIWGQ1ODdGSHRyVHBNVzB2LXdJVDBjZmlyUGRsZUlJaHFvenlUTG1HdkJkUndqTHZYcEloOURydGhHRFZCdEJkVUw2LS1QNUR5YVRIUUpRejRseXprNVFIalVsblZ1eG9YZ29Bck5GZEJlRWFtdFFlOU03ZG5rOXNr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDBrS0NTcHlvRXpNb3Q5V1ptVVhRczNvSkw3bXIxQlJqaHlIWGQ1ODdGSHRyVHBNVzB2LXdJVDBjZmlyUGRsZUlJaHFvenlUTG1HdkJkUndqTHZYcEloOURydGhHRFZCdEJkVUw2LS1QNUR5YVRIUUpRejRseXprNVFIalVsblZ1eG9YZ29Bck5GZEJlRWFtdFFlOU03ZG5rOXNr?oc=5)
+
+---
+
+### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
+
+---
+
+### [Médico alerta para mudanças nos sintomas da Covid-19: “Parece uma gripe, mas é Covid” - O Bom da Notícia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFxYTNDSVF6OEc4OWVzbjdhNXctSVBaRXo2SU1McXNTUUQyU3gtZW9ZbzFneFVjN3R3SHgtWW9Fb0JVRzF4UUowRHZ3U2RiX1JqM2ZaeWJtanY3SWhZeThVOTFxLVRXUTkwOWtOZm9PUnN2MEFPU3Yya3JRZ1VIS2xGa3BEeGh2OXJFY0RPSDhSdWVKSXhzZmRKV0pEYWdNZGZ5M3BlaWZtOGYwa2ZNTEN2d3NfM0s0SjFiRVRoQlRCaXB3TGtqWktWWW8zekdlU2k4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [O Bom da Notícia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFxYTNDSVF6OEc4OWVzbjdhNXctSVBaRXo2SU1McXNTUUQyU3gtZW9ZbzFneFVjN3R3SHgtWW9Fb0JVRzF4UUowRHZ3U2RiX1JqM2ZaeWJtanY3SWhZeThVOTFxLVRXUTkwOWtOZm9PUnN2MEFPU3Yya3JRZ1VIS2xGa3BEeGh2OXJFY0RPSDhSdWVKSXhzZmRKV0pEYWdNZGZ5M3BlaWZtOGYwa2ZNTEN2d3NfM0s0SjFiRVRoQlRCaXB3TGtqWktWWW8zekdlU2k4?oc=5)
+
+---
+
+### [Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Relação: “influenza” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJIcHNnRmxpSnJLZ3FlZzBzUTlHWkNXMHhiSUtkUXNxMm5JVXh5MTloZzBEN0NZNWRGaHlsY3J3eHlYcVQ1RDI2eTB4WFJRSUF5R0poUmwxZmpiWXZlWlpZVmtkRmhMNTFvODZHT0t0cnJIUTB5S2tHc244WkpCMnN3dG1DRW1jd2hSZW10eUVyWDdKdTRGYWMtY0ZyNTFGemtnMERnbll1YjdFaVlvTFpjN01TalJxczY4VFdRSHpoS01yR3I0VGI0ZzQya1c2a0czMzJZbm5VTkZ3ZzJDVHFNUlbSAfMBQVVfeXFMTzEycnBvUDZWMUYzX3Y2a3ZTdlliOVU3ZnNxckF4RFBxLUlQTlB5QllaY3l6UlRNRWNkQ1FnS0t0bDh4UWhzakpESElrTVRKRGtEczBCUlZGcHpiUGxkLXEzcmtnM3dJVDQtRmU0TG9nTGswNHI2T2RVVU1DbGduRGVrd29xWE93MWpsVDhlbGtYaEhCTDVpU0s4dXhSUktEYUdnUDRac0pUT1A4UkJlR3BHNF80eXhRWWV3amQyWXQ5QUc5X1FXaUw3alZ0aTRUeVF4TFVHLWQ1YU5xdjNVYkwwc3IxbU9FX05yWXhpUEpvWTZZ?oc=5)
+
+---
+
+### [Uma criança de 6 anos encontra-se em estado crítico com graves danos pulmonares devido à gripe A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOczJRQm1MbFVQc1NYTUxONEF1Z2FiQmpHbmwzVy11NEVNbTZSNldvVVhiQnFXNGx5RnpBdGtlNEhYT212cmJCX1FpMXJjcWNUNjZ0ZjJrc2EycEZJekh6N1lfUnFBZUM3ZV80YWdXMkJFZVgzcDNwVlotbmhVbjdIXw?oc=5)
+
+---
+
+### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">gripe comum</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
+
+### [O Hospital Infantil 2 salva criança gravemente doente com gripe A usando a técnica de ECMO.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
+
+---
+
+### [Estudo não acha benefício do Tamiflu em caso grave de gripe na UTI - TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
+
+---
 
 ### [Tosse e nariz entupido após a gripe: o que fazer - Correio do Povo Penedo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQem44NWN5R1RQMlB0ODRVY2VuczdFR1R2Q0dfaUdGWW9LY25YSUtqRjhmdkY0MGx2QlBiLVk2VEZ0LWVsekRDdzRWamZhQUJIVGYyWmFsQjl2N202TEV2S25fZi1CVXQ1eVAxdnZXaDNwWlBzUEZEajFFbE5aRUVFLUNyREZwYnkxSkE1UlpIcFU4bXgzcGlnR05NdFdBZGc?oc=5)
 
@@ -48,7 +148,7 @@ Fonte: [Correio do Povo Penedo](https://news.google.com/rss/articles/CBMinwFBVV9
 
 ### [A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora - O GLOBO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5)
 
-2026-12-12 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">rinite</span>
+2026-12-12 <span class="news-indication-tag">gripe</span>
 
 <span class="news-basis">Relação: “gripe” → indicação original</span>
 

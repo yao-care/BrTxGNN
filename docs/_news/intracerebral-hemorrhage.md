@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre hemorragia cerebral (intracerebral hemorrhage)"
+title: "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hemorragia cerebral (intracerebral hemorrhage). 1 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 6 notícias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
-# Notícias sobre hemorragia cerebral (intracerebral hemorrhage)
+# Notícias sobre AVC hemorrágico (intracerebral hemorrhage)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tem atualmente <strong>1 notícias</strong> e 3 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre AVC hemorrágico (intracerebral hemorrhage)?">
+<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>6 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «hemorragia cerebral» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágico» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «hemorragia cere
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (6)
+
+### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+2026-12-19
+
+Fonte: [Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+---
+
+### [AHA atualiza manejo da hemorragia intracerebral espontânea - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+2026-12-18
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNUjlJdkhzSW82Z0huemNTeUNJSUFIZEsxMUZhbHpLaUIzLXhZLVdfclZvaWFjREJpVExQQ0ROMnNpSjQ4c2U4M3NnR0hFVWsyYUtCekMtN21mbG5OS01BT3MtbWVqZFkyMlo2Z2N1dlFzZ2Y3TWd3U2VUSWFWTmtUSEs0MS1pdVpta2Fyc01WcFBabGJmbWU3MUozd3J4Zw?oc=5)
+
+---
+
+### [Turista sofre agressões do namorado, tem hemorragia cerebral e suspeito é preso em Cabo Frio - Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+2026-12-18
+
+Fonte: [Clique Diário](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEx6RzRLNTc4djRpMy16cERQZUg4amNMLXlPNGNoVUpMcmJlNVBaSGx4VFNVUV9KeHA1UWpjdVFsdUtzQjZrQjZPX3Z4em1HZFRpZTNydl9kNEVLMkVuTk5tNmpiVmo5REM4a3NnYWY1WXVkQm4zR21fOEY5Q2QzeXN2QUVCZ3NqXzdNZkNLY2tCSjlwaDNOQ2JBcEI2RDF2NUVja1YtRHlldExaUUhoMFBCSm9YbmF4S2hWUngxNHdvUzhRSlHSAcsBQVVfeXFMTzBsZmJONV9idWVHSnNSNE5DcVBBXzh6RlhUSm5FbnJ5WGhGYklJVlRieWFZUkgtYnpDUjI3SXhDVi0xM1BTeFU3RkZoQzJkZFM1aWRCVHJYNkExaDNnYzJHRHNma0Ftc1ZNUlpfb2NMV3cxTjl4UlBkZzZFY1QzcGR6TDc4SUl3blBkRnpMbFl2bml4SmlUZE0xNzVwN2R4WVduTDBnRG9CSzZtZUdULUVWZ2I3cVFINVBaT21zclg2VkFjcTFPbGNST1E?oc=5)
+
+---
+
+### [Suécia: Ali Jammali, dos Medina, sofreu um AVC hemorrágico - ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
+
+2026-12-15
+
+Fonte: [ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZmVVWXlyWEh1STExM3lCMnZFX19lUkFNTkJScV9vUzdXZ0EtRzlEUHJFUk9BdHpSb2phZWI1c1Y1aEwySmptdXVLT1NIN3NkNHU2M1dKTDZBN2h5cDBRTk12QTNwZDNzTERJVTJlWHZqc3h6cVlYNU9qbjhwa1pKdkFpUQ?oc=5)
+
+---
+
+### [AVC hemorrágico leva 67,6% dos internados à UTI, quase o dobro do isquêmico, e neurologista explica quais sinais súbitos em casa pedem ligação imediata para o 192 - Olhar Digital](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUmtuV25hakkxRkxhSlVLaDVKRW5nZHVnQUF5UmlhdXdGRmNoZnJYY1BsTE11M21YckNfeVp5N2Z6QlNzTjRrVFU2QzJlSElCaXhPQy1DTGhPU1dIT0JzRTlmdENEblg1UHViT000SXNrMWhySC1Oa1FORkQzMXJyRmlyTHNoXy1tU3BrSHJDbm5xaFBJbmJnc256SlNhd01sZEVTU3NGdGwzQ0llRkJYY1VuWldjZWwyVlF4VExNUXFjVHFWMUxJajYta3NWamFBZG5PT2VsN1FoOVI5SFhqQzBkRy1MMUplMjJkNWQtb3J6eHFybjJ6b2ItUlp4Zy14SUE3RHF2RzdYM3VsVGlXN1ZZZ002MzBqU3lkUEJoVFVTN19sV3lpN19kRXIzbk5nYXZxdDkyMA?oc=5)
+
+2026-12-11
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUmtuV25hakkxRkxhSlVLaDVKRW5nZHVnQUF5UmlhdXdGRmNoZnJYY1BsTE11M21YckNfeVp5N2Z6QlNzTjRrVFU2QzJlSElCaXhPQy1DTGhPU1dIT0JzRTlmdENEblg1UHViT000SXNrMWhySC1Oa1FORkQzMXJyRmlyTHNoXy1tU3BrSHJDbm5xaFBJbmJnc256SlNhd01sZEVTU3NGdGwzQ0llRkJYY1VuWldjZWwyVlF4VExNUXFjVHFWMUxJajYta3NWamFBZG5PT2VsN1FoOVI5SFhqQzBkRy1MMUplMjJkNWQtb3J6eHFybjJ6b2ItUlp4Zy14SUE3RHF2RzdYM3VsVGlXN1ZZZ002MzBqU3lkUEJoVFVTN19sV3lpN19kRXIzbk5nYXZxdDkyMA?oc=5)
+
+---
 
 ### [Lutador de MMA morre aos 33 anos após sofrer hemorragia cerebral durante luta no Japão - Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5)
 

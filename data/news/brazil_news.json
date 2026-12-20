@@ -1,31 +1,367 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-13T22:04:15.046595+00:00",
-  "total_fetched": 96,
-  "unique_count": 94,
-  "health_related_count": 34,
+  "fetched_at": "2026-12-20T05:29:30.586811+00:00",
+  "total_fetched": 90,
+  "unique_count": 89,
+  "health_related_count": 31,
   "news": [
     {
-      "id": "0cd040af2bee",
-      "title": "O que acontece no cérebro durante um jejum prolongado? Estudo encontra possíveis efeitos - O GLOBO",
-      "published": "2026-12-13T17:29:17+00:00",
-      "summary": "O que acontece no cérebro durante um jejum prolongado? Estudo encontra possíveis efeitos&nbsp;&nbsp;O GLOBO",
+      "id": "7295c12a4158",
+      "title": "Não é filme de terror: O fungo ligado a infecção cerebral que mata até 70% dos infectados - abc+",
+      "published": "2026-12-19T21:18:00+00:00",
+      "summary": "Não é filme de terror: O fungo ligado a infecção cerebral que mata até 70% dos infectados&nbsp;&nbsp;abc+",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT2NMdVV4MlQ2VTlWa1F5MllUVFl0bmRKeHF1eHU5NVdFdG4yLUN5MkZPSDFaTjJqaXBpY0ZuZkUzSmQ5ZGl1NUF0YmFmazRWYkpRM3hvZFpkbWNRbzE4Nm1mRUJLS0V6RUJuT0VCdTVPVml2YTBVT29BbC12Y0JROV9HRGR3REljNk9HLWgxMGdaLWttUUVVSmlidzdaa1Q2ZFRBU0p0c0cwcjNQV3hqN0lrd2xySVRkX2JQT2QzSWRROFQ1d0xhalJyUzRLek5QbkQ1OFZTSXBVRUXSAeoBQVVfeXFMUEtrS19SdHZ6T2thbzRmWGFJMm1aOWEwZF9NT0xXNHZhcWtmTkFucmZFbnhPR25NZTNHNF9fenE4d1Z5S3M2a08wVDFaVUtYdDRLUzdFZ0FEcjlPU2ZpRzBBeUd5cVJ5aVZESzZNTmpEcWVhMUtlWGpVdmlHVkVoWHQ5S0FsSW92ODMwT0lPQzkwUnY2NF8tLUNERG1ZZ2V6Y2tOSXBjQ3N6Mnl4a3JRQ1h1TkpkV0EwR05nWFQxQkVqWXZqSlRrTzlvbUdaRHh4T25VanBMS0NTM1dBQ0pLa29TdzI2UzkxMHhB?oc=5"
+          "name": "abc+",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdm1KaWVYQmN2M0xvaTg2VWdqSGhkLTBZQ1M3NUVPX25vM0hLUkE3aV81ZU9kWF9hUEQ4SUJHTTNQOVRsM1Q1azEyMGtDTUkycE9kbjVfVG5tb2VCSW1MYTNHdjI1OXhITnhUOFhxZVdCUlZQcWVyNG8wVVMtOXBJcmdTdTJteWVmLTRqMDlZcUlUUHhDUnZGR0xPZU5kc2c1azJsRmRrM1Y1UEh6UXNUeGxYV1U1MDl6c3c?oc=5"
         }
       ]
     },
     {
-      "id": "588fdc4bb35a",
-      "title": "Médico: “Tem menos câncer quem evita pessoas tóxicas e tem fé” - MidiaNews",
-      "published": "2026-12-13T12:00:00+00:00",
-      "summary": "Médico: “Tem menos câncer quem evita pessoas tóxicas e tem fé”&nbsp;&nbsp;MidiaNews",
+      "id": "bbd53230580c",
+      "title": "Feijoa pode ajudar a reduzir pressão arterial, aponta estudo - Diário do Centro do Mundo",
+      "published": "2026-12-19T21:00:26+00:00",
+      "summary": "Feijoa pode ajudar a reduzir pressão arterial, aponta estudo&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
-          "name": "MidiaNews",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUV8tcExCV0dyNDZXM3EtOUtzaG10N05SUm4zVmJ4VFlMUlJpN0p4QWktWE14UTRBWWFhZHVabk9kQ3loOFNNbmlzdVcyN2prdWh5T05HMHF0Y3BTWkQ3aTRLb19zVEs5ZjVOUzZ3OGljb0NkR0RBaWc1S3RlZmpaa1NzX2VVUl9GNTR3NkxGVlhENE9tNlZyRDY2eUlIVll6cjFBdnV1ZFQ?oc=5"
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnZFbjFhT3dkMTh2Vm5XVlVuMHIyaHRqeF9VdHEtMENsb1lDUkZweVVITlZrNGJ1NGo0TmtCck03S3RNMGZLb3dvczl6Z01NMWhuN3FFUGR4Y2I2VUNleE9zU016Sk14N3JvZjNraDdMZ1V1dTF0OTVYTFpKUFVTSWVMYnBOVDF4cHlBYTNPRDRPSUw4V2dtZS1lZ2o4ODI5N3VzQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b31a8222add0",
+      "title": "Padilha desmonta fake news de Julia Zanatta sobre vacinação - Revista Fórum",
+      "published": "2026-12-19T19:03:04+00:00",
+      "summary": "Padilha desmonta fake news de Julia Zanatta sobre vacinação&nbsp;&nbsp;Revista FórumPadilha rebate Zanatta por fala sobre vacinação contra covid-19&nbsp;&nbsp;Poder3609 em cada 10 crianças de 2 a 4 anos hospitalizadas por covid-19 não estavam vacinadas&nbsp;&nbsp;CrescerAlexandre Padilha rebate críticas de Julia Zanatta sobre vacinação infantil&nbsp;&nbsp;Sobral Online",
+      "sources": [
+        {
+          "name": "Revista Fórum",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2eGNHSmdqeWJtRGY4OG1nNnNIQzBZc0o3R212ZHdWQ1hYamRnVEJIYmx3Z3lSTnpHWmExbDVFbXdBbkdRdGx4bnd6UHFuZndYWDBMNzk0ZFUtQUVjd1paTmlaOEw1blZhVkZHQVdsQnFCUEti?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dafeab562972",
+      "title": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão - G1",
+      "published": "2026-12-19T15:15:15+00:00",
+      "summary": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão&nbsp;&nbsp;G1Pressão por vacina, medo e estigma: mpox e comunidade LGBTI+&nbsp;&nbsp;Nexo JornalDe uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox&nbsp;&nbsp;CNN BrasilOMS recomenda não fazer sexo com novos parceiros durante surtos de mpox&nbsp;&nbsp;MetrópolesVacinação contra mpox: escassez de doses e alta de casos desafiam o país&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d9a1dfef0777",
+      "title": "Onze postos de saúde abrem em Fortaleza com testagem para Mpox neste sábado (19) e domingo (20) - Diário do Nordeste",
+      "published": "2026-12-19T14:43:26+00:00",
+      "summary": "Onze postos de saúde abrem em Fortaleza com testagem para Mpox neste sábado (19) e domingo (20)&nbsp;&nbsp;Diário do NordesteFortaleza abre 11 postos de saúde neste fim de semana para testagem de mpox e outros atendimentos&nbsp;&nbsp;G1Postos de saúde funcionam neste sábado e domingo (19 e 20/12) com testagem para Mpox, vacinação e entrega de medicamentos&nbsp;&nbsp;Prefeitura de FortalezaCeará confirma 421 casos de Mpox; outros 437 estão em investigação&nbsp;&nbsp;CN7Postos de saúde de Fortalez",
+      "sources": [
+        {
+          "name": "Diário do Nordeste",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWW41X1paaXJCUEpCQ2VHMUZocVRVWlFucVR0X0xUNUk2Ylh1dms4QlNETFZzOE5oQkNtOGVzRXBNSTJ2cEx1WlVNRnRQUktLOVVPSmtzaGU4OVNRWXNEX2pnNVJsQ2pCNVFLTHNVOTNrMmxaMWltdndGZFBQQks5MHRQVE5WaUVpVGM2NFF5MDV3NWdjTG0xWXo5NU5HRWdhaVh1YzZrZTBuTl9sbGpBNkkzQkxmU2NYQnZpYThDOTF5Si1LQjc1T3VjZVRySkhCREJnV0Z0WE43UVRydnl1cDZKNVdFZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c58e9acbabe0",
+      "title": "ES receberá doses de vacina contra a mpox; veja quem pode se imunizar - A Gazeta",
+      "published": "2026-12-19T13:40:00+00:00",
+      "summary": "ES receberá doses de vacina contra a mpox; veja quem pode se imunizar&nbsp;&nbsp;A GazetaRio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro&nbsp;&nbsp;O GLOBO‘Desde o ano passado na fila’: pacientes relatam falta de informação e doses de vacina contra mpox&nbsp;&nbsp;EstadãoQuem pode se vacinar contra mpox em São Paulo?&nbsp;&nbsp;Poder360Em vídeo, Luana Araújo esclarece avanço da mpox, novas regras de vacinação e rebate boatos&nbsp;&nbsp;Jornal GGN",
+      "sources": [
+        {
+          "name": "A Gazeta",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU18zZTlXVHZkaVFYOTJtNHpScjBER1RoOEdZZlBMLXlvWTI3X1FNYWM2NWhPeUZ3QjlnTkdqQmk4YkRIejNnRU1KVWg4VVV5S1YwOGhFeWpYZjU5SlhVTjdnTDNrVW54dm85LUk2VDgtYmJWQm1oelhUc2NQNFVMRHh3TWp4N2U2SmFQZ2VCSEUtQ1RpYzZMaUh6dXBhS29GR2kyOEJ1S3JPeGd2aV9DTnRjVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d2982b53f97a",
+      "title": "Menina de 3 anos é internada com suspeita de Mpox em Maceió; outras 4 pessoas realizam exames - TNH1",
+      "published": "2026-12-19T13:40:00+00:00",
+      "summary": "Menina de 3 anos é internada com suspeita de Mpox em Maceió; outras 4 pessoas realizam exames&nbsp;&nbsp;TNH1Alagoas tem seis casos suspeitos de Mpox em investigação&nbsp;&nbsp;GazetaWebRoraima registra dois casos de mpox em novembro e Sesau reforça orientações de prevenção&nbsp;&nbsp;Portal do HolandaMpox: doença infecciosa é da mesma cepa da varíola e já circula em Alagoas. Veja como se prevenir&nbsp;&nbsp;082noticias.comSilêncio perigoso: Caso de MPOX em Maceió não foi divulgado pelas autorid",
+      "sources": [
+        {
+          "name": "TNH1",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGc0WndHcmVoX2E3ZF9QdVZJZDVyQnBHNnYzbDBSVmVBQ0FhNFlIN3k0MHhFS0psZzAyZUs5dzFMR284RTM0aGpKY3pjMkdLeDZDNTNKSWxESXdXd3I2ZTVMYjBPRlVRS1dlMFI4bTlySTdRT1N1SzJCSXJjeVUzNXRFVU5kTHVRU2RDeXoxRkRyOUQzV3YyTzBKaE1zREhkNk1tazdSUzlXcUYxMzlJNzNtTjFoRlE1aUxWTk9tY013Y0JwdERLT9IBwwFBVV95cUxNbWFQVUxvZ1YxalBlSlZGcHd6bi1kZFFXSUxYVnd2VVprbVQzd29TcTlZaHdqZGxqOGcxZ20xMmR0M0luT2Jjak5HNnFmbndyUU1oakRkaHdkbWYyME1SekVxdy00bGdYcHVFVXNhdVc5dlhnRTQwdGRJU1FCNDgtUGZ6cE5OMi1lbmhpZWVhZkFrRzZycW9JcXZaZmlCa3JaV0dRUnMycXRFS1gxdnlTTFVaLVBkNG81MHhQVF9JTkktOFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d5ffd077b33c",
+      "title": "Derramamento de químico com arsênio em córrego de Lajinha coloca em risco três rios entre MG e ES - Guia Muriaé",
+      "published": "2026-12-19T09:59:52+00:00",
+      "summary": "Derramamento de químico com arsênio em córrego de Lajinha coloca em risco três rios entre MG e ES&nbsp;&nbsp;Guia Muriaé",
+      "sources": [
+        {
+          "name": "Guia Muriaé",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLS1PWU8xTE9neUduaVZKWW1UMWtDdjRaUEV2QXNEejNlbGJkWHFUWXhqU1RLQ3FPUUhwdHlHSW40eXRCZm9Za2VPeHdDUV9XUERVOTdYOC11TlUtcmJLMUt5Y3JCaXp5WjBOdDdZVWlGWDFXODBfb25kVGZMc25oNEhINlVRMnRudDhvemdHc1NPbG9qbW4wLV9kWXBqY2t0eG9EN2JrU0E0Vmk2MjZ4dmZjbGYzRVQ0UDlHOEhIQm9EM01ITFJJeXhlQXJQYktLNkdobk1FdGFJdWZu?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f53c83c416ab",
+      "title": "A 12,6 bilhões de anos-luz, cientistas descobrem a galáxia mais primitiva do Universo - Correio Braziliense",
+      "published": "2026-12-19T08:08:00+00:00",
+      "summary": "A 12,6 bilhões de anos-luz, cientistas descobrem a galáxia mais primitiva do Universo&nbsp;&nbsp;Correio Braziliense",
+      "sources": [
+        {
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONzduQzQ1QWhFSnVvWW8zUjlseFR3QWZONDYwS1VwUlNTdGVZYURaTWZ3VWFHY3l3MTV6VUcxY1ppYmJEYmh2LXp1dExmOWxLcGx2cDEzWURNVEhRelRoeEtOTGFnQi0tMEwyMVBMRkNncjZ5aXdKWUE5M2N4Vk5sTFRZQTVGR2V0Wkhza3ZEZTFranVOdHV0dWFjd05PTUtjN1J2S0lwQy1IMFhfd2ZfRjY4c0hNT0gzUFY1VHprNVZ3NjJ2Si04Tlpfcnh3aXhiQ2d1bklpbXJvRGlFUkgwb25tb1RaM1NHWlBCS0s3b9IB9AFBVV95cUxNaV9LWm1yUDZLaE1oMGJGcjQ4TzNRTTBQTS1jQnBGV2xFOFZERTI3MGtVM0cydXh3dnRJMGJoTEJuelRVX0xwczR0STZBOTRMR3A5NVhIT21QMUtxWE9fMzhNWkxxcGVkMk5hdkFEUUxTZGpTbmpmTS1QVEFCWTU4S2Y5ekt4eVpWdjBGRGw2enRBb1VRbjRPX0JQc2RtMjhQa0JBcEVMTFkyeG1tVkd6SGdvazJxQmE0NWFFVVBnMGFPZUpVVFNxNDA1M3l1VnIzWWFteWlWWUdEMkpHV2JqQWhEemlVZFhCQnFCbWpOTlE2TVJB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ef9159a01e23",
+      "title": "Nova pesquisa mostra que \"Foto 51\", imagem histórica do DNA feita por Rosalind Franklin, não foi acidente e refuta narrativa de James Watson - CNN Brasil",
+      "published": "2026-12-19T06:35:19+00:00",
+      "summary": "Nova pesquisa mostra que \"Foto 51\", imagem histórica do DNA feita por Rosalind Franklin, não foi acidente e refuta narrativa de James Watson&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSWkxNW5HM2N3Z0Q3Z2dpMEh0U3piQjNhM0Y3Q0U1NE5UVjgzcnQzSzNoRExNQkRiNjNPTy1iQ3FKeV95b3drYld1MW1lN0Fzck5KcUJyYkF1S1E1dTJQSzVlZ2Q5QkowaUlsY0tRZTBJUGNyUk9ZeFFkTEt6X1Z0MG5kTWtaWUxUMEhkelo4OFJ5cE1HcE9HTkxIRWFGNlc2Tjk2ZmhWWkdkU1duX1d6UFZXUzBWRFFhQkcycXAteUllVUQ3YW9pU0VfSTdzMFEwMDg5bFZDNDgzV1NOMV95dXEtRjBSeEhPZHJIMThwM0VDTG9ST0ZKcUlfdS1aLVl2VlFuaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "449805cf2b05",
+      "title": "Ioga e exercícios físicos podem aliviar dores da endometriose, aponta estudo brasileiro - G1",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary": "Ioga e exercícios físicos podem aliviar dores da endometriose, aponta estudo brasileiro&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3F3dERUT3MwVzBRUUtmMHNNVE1ydlBtNTQxOFhfeGdTa2hfOG9lV3BBb2drYXpuZnExOTNSZk5YQ2NWX1pHNEE4ZG91My1zRlluVEpFYVdwSUh2VzlGNzZNbmpDemFKNFdiODhrUW1PLVNka0IzNTFXYy10TE1YY3Vab1dVRjI2S2IyVlNMTGROR3M4Nk1UdXRNNDMxb3plTVpEMXdWc3MyNTVOd0R2WVBQUm5jWG5MU1hVNXA0akZ4aDRiVV9nVGhMSVd0MzJWalh2cNIB4wFBVV95cUxNRVQ2X3dMLXlGblg3OVIzRzFOd0E1S255VFlWRmJYYmYwM1lWMlA1Z09ZYzVpZFRaRENiVGdid3JSbEtpSUtRc180dVlPMENSZnpkRUhBaW80VmNiWkw2UEhxcXJ5VHpfcVVBcnA3VjFfRXB2WDJaSjJ1LWtwM3pUcUFnc251MHNkdFBhNlJBZkthdGE0LWxDZEpKMTJTWFIzbjVtU21Xa2dYdmt3RWFPSXJqb0hkeDJtbV8xSTlOZ2NXYURmNDhQZGtya0lFYS1PUVVNdUVTaW4tdk05a0tTYkdaSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c2546e934af8",
+      "title": "Pesquisadora passou cinco anos estudando árvore em Goiás até confirmar que era uma espécie desconhecida pela ciência - Portal 6",
+      "published": "2026-12-19T05:30:36+00:00",
+      "summary": "Pesquisadora passou cinco anos estudando árvore em Goiás até confirmar que era uma espécie desconhecida pela ciência&nbsp;&nbsp;Portal 6",
+      "sources": [
+        {
+          "name": "Portal 6",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR1pYSC1LRkZkemx3dW5nRnYwODVlbkFiTmRoMXY0V21zdWYtZWREZWFIRkthbmo4YXFjR0ExQk44dlRzNHo0VVJzX0NqTUFKRWk0N3d0QS00SEFwazJGS2V1S1NkYU93bVdnWmh3QjRDa1gtdmFseEtqNmZqbzBhTDFySlVlY1JOYXVVNjQ3dEJlcVMwWjJURVJGd0JKd085R2lYZ3VxSWdZLTNqN19teHh2b0tLaXExUWhvamtFOG9EZG54UGtRR2hvWnZJcGgwMDFKclN6S0VtZjJUWnlFQXJROTNMdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "179534797d22",
+      "title": "Disfunção erétil e baixa contagem de espermatozoides podem ser sinais de problemas graves de saúde - R7",
+      "published": "2026-12-19T05:00:00+00:00",
+      "summary": "Disfunção erétil e baixa contagem de espermatozoides podem ser sinais de problemas graves de saúde&nbsp;&nbsp;R7Homens e mulheres têm diferentes riscos cardiovasculares&nbsp;&nbsp;Diário da Saúde",
+      "sources": [
+        {
+          "name": "R7",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUUpmbzhnVXlOb1hiMW56QkEySU9aMC1PcmpsT3RVbjdnbGduU04wMWdWR2JhRlZTc1BQZnlVU3lia1prMlpFZmlOVHlfVDQ4UGpOeVBrbXdUbHJIamF0MzlxamlpWlBWU19qM19pY01lVHdkc2tNbWoyRGFFRWlGaW1WU09GV2pJNjNlYzljUU5ERjJJSkJkc3FsREJTZTE4QmxxM1hfaXlSRVFkSndHa1hhdW5FX2d6VTREemgycDFyREhWQjI0SmdUaUhLekJBNncyMQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "68752ab4de42",
+      "title": "Estado do Rio amplia vacinação contra gripe para público de seis meses - O Dia",
+      "published": "2026-12-18T23:54:00+00:00",
+      "summary": "Estado do Rio amplia vacinação contra gripe para público de seis meses&nbsp;&nbsp;O DiaInternações por influenza quase dobram no RJ em dezembro, e Saúde faz alerta para vacinação&nbsp;&nbsp;G1Rio alerta para mudança na circulação do vírus da Influenza A&nbsp;&nbsp;Agência BrasilInfluenza: casos no Rio aumentam, e secretaria alerta para baixa cobertura vacinal&nbsp;&nbsp;VEJARio de Janeiro alerta para avanço da gripe H1N1 e baixa cobertura vacinal&nbsp;&nbsp;ISTOÉ Independente",
+      "sources": [
+        {
+          "name": "O Dia",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e910d397ddae",
+      "title": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado - G1",
+      "published": "2026-12-18T22:04:37+00:00",
+      "summary": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado&nbsp;&nbsp;G1Rio Claro confirma três casos de Mpox em adultos; um paciente está internado&nbsp;&nbsp;portaldacidade.comItapira confirma segundo caso de mpox e investiga outros dois casos suspeitos ‹&nbsp;&nbsp;O Regional.netItapetininga confirma caso de Mpox após dois anos sem registros&nbsp;&nbsp;TVS+ SBTTeresópolis confirma primeiro caso de mpox e amplia prevenção&nbsp;&nbsp;O Dia",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVdNZHBndUdWdE92elhvcFRtLVJ1eDJNbUVWd0Vka0RmMkl4eXlZV0ctVU5QN1hxd0tWYk9ydWg2N1NlYlpQczh3T1dPdUJiZnlfdTBrUFVWR05BMWFNdXRSbEF1NEJMNXYzZkpTV3diSlcwOEhkN1lFdTJEV05zX1VFYm5SNVFWQjlNZ3ItTExaLWNXQ2dhdkpnbE9ILVVPcFFsbHdLanBsV21fN0NUUXk5MGwwVWxHMnRwczVRLWtaVXFGcjNoUWNXZTlrQ0hJQkY1dFBtVGdJSlVHZzRzRjRXS2VBSXhqUnlretIB-wFBVV95cUxNSVg4Y2ZfT0ZwRE5kQTJMYmhTbU1EVUhnNnp6bGkxS1pXc3YySU8tX0xKdURiWHZDNG1LNFZkci12WndOM1dvZnpPVWYwRzlCVW5qcVk2UFAtMmFBT1lpb0RvbnJuY3pKc2JuRzVoLUtHVk15Wmg4V1Z0NjRqNXZaVGk3UnBRSUhoQS02OVdlTzh4MzNSeFBQbVdBeHBZT2VMaU5ja0M3VnlGclJ6OHAzZ01DSHc0ay1IUWtoUXA1ZE0zeGtKaUJHTkpieEp2OTJSRFpDVzd3aUhERThENzNtTm1JOW1McnpYYzhlbmxJUVVHQ1NxWDZFdThQSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "457f5d735903",
+      "title": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem - CNN Brasil",
+      "published": "2026-12-18T21:04:42+00:00",
+      "summary": "Imagens de um raríssimo panda-gigante branco são feitas por pesquisadores na China em ambiente selvagem&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUZrXzNtbVBXR0J4R2wta3NiSVRuQkVhRDVrNU1pVXU2czdXSFlROERxdnNMNVhjclhORDhPT1R0NElYa2hfWnBzT2Q5UElZZVNaMVBWdzVVSXpMTEVfNHgyb1o4WUtrbExJZEZ6XzJjdEFEQkJ6czZwX0E5SlQ0Yml2QVRGbjYtX185RDhuMmZaY25xX1VwY2RIdFdrYzFTV1h6bE05b3M2eE5rVVFtY0c2ZWc5NlZDakxBOWdqUVJJZ2dpaTRGZ25OY0JzbVAxaDRXQmNpWkQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0387dcbe5b39",
+      "title": "James Webb pode ter encontrado as primeiras estrelas do Universo - Olhar Digital",
+      "published": "2026-12-18T19:20:00+00:00",
+      "summary": "James Webb pode ter encontrado as primeiras estrelas do Universo&nbsp;&nbsp;Olhar Digital",
+      "sources": [
+        {
+          "name": "Olhar Digital",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXJQWmg1QWpqNGNPX0E4ZXlPTkFRME1qTXVTRll4ZWZZaXR1akU5OTBPNURETHhwRUhCMkpCWXVMVHpRUEtUXzYtbjdUN2hUUmVBN2dLUThJM3hDVXNWMW1PcjVnTTNndWxEM3VkbXdrcWJKSHkyT1pncW95TkJJYUE3YmpGeFZrNHRvNnEtLWhUNUNxT0M4NjhDTWFnT0dxNUdFNm1JUWMxZ0YxV01nYmI4Q0lPTWcwQk0tT0RB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "370cbee6060e",
+      "title": "Como o câncer pode afetar a fala, a voz e a deglutição - Portal Drauzio Varella",
+      "published": "2026-12-18T19:03:57+00:00",
+      "summary": "Como o câncer pode afetar a fala, a voz e a deglutição&nbsp;&nbsp;Portal Drauzio Varella",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORnR4UEZFNmFIM0tsOVNZWWl2eXBxZWxjbC03TWRIamVVel9jMjluWTBnZk8wN2FTNzNJcmFVanluN1poMmU5Z1paLUZsMU5Ealdyc2R6cWQ3cU5VYWhBOW94OXVhR3VCZVJoenp6a3NOeUsxLURCVkNsZGpDNUpGR25heExyMG5GcjJtNlhrWTFGd0M2N1VfUzMwNHpPbTg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e69415c6e5c8",
+      "title": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos - Governo Federal",
+      "published": "2026-12-18T17:44:53+00:00",
+      "summary": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos&nbsp;&nbsp;Governo FederalCovid-19: especialistas reforçam importância da vacinação antes das festas de fim de ano&nbsp;&nbsp;G1Secretaria de Saúde de Coruripe orienta população a manter vacinação contra a Covid-19 em dia&nbsp;&nbsp;Correio dos MunicípiosSecretaria de Saúde de Cabedelo alerta para importância da vacinação e orienta população a atualizar cadernetas&nbsp;&nbsp;Prefeitura de Cabedelo - PBTrês Lagoas",
+      "sources": [
+        {
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1RzMGFscjZ4QW9JNXNyS2YwNW9FaXhzZmpiODgxUFdSWFZzcldEV04zem9WVDFQbmQ0a0dybWFLLVdDYkozTDZ0YkRrNGdEUkt3WEUzclZUZWZDUDBJbjViWDBoTFRJbjRBLWo4d0x0YndMdEp2TzRfeHdXZzZDbFI4QkFCTXF6ajZ4MHdteTJVUVRINlhLU1RkSFJ5anFZdms2amFKR0FXUW9GNmJDN3pNa0hBbUpLb29nQzB3UjJvZHcyM1ZUMWh3T3JZRVpQTXpJT2N4QjNZc0VUWlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a0bae323ede5",
+      "title": "Choque térmico pode acontecer fora do banho; veja como se prevenir - Portal Mie",
+      "published": "2026-12-18T16:10:27+00:00",
+      "summary": "Choque térmico pode acontecer fora do banho; veja como se prevenir&nbsp;&nbsp;Portal MieFrio causa resfriado? Entenda a relação entre temperatura baixa e propagação de doenças respiratórias&nbsp;&nbsp;Assine AbrilFique atento a doenças perigosas durante períodos prolongados de frio intenso.&nbsp;&nbsp;Vietnam.vnDoenças respiratórias aumentam com o calor&nbsp;&nbsp;G1Após sofrer um AVC em um clima frio, o homem ficou em casa por 3 dias e aplicou pomada de mentol no corpo.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Portal Mie",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXFyUXc0OEtuUUxnRlByUVRDZmdxajhoNnkxVFJfdG9hSFZQaTZnbWwxTUdZbTVSNVJ3b25veHJPbzNITjZLOTFCYTl6eFlzX3V6T1N2NXV2a3FkZUx6MjJkeVdzc0U2R2diZVBrYkhxeU5Hd1J4VXBLVVpLTjZjbkZoMkVGeTN0Mk9BajdXNk1sSzBqLXRVRjVadGF0aUdjVHhLLV9vR2UzM0U?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3e3fae941eac",
+      "title": "'Estrela de Belém' citada na Bíblia não pode ser explicada por movimento de corpo celeste natural, conclui estudo - Globo",
+      "published": "2026-12-18T15:13:50+00:00",
+      "summary": "'Estrela de Belém' citada na Bíblia não pode ser explicada por movimento de corpo celeste natural, conclui estudo&nbsp;&nbsp;Globo",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcUhkMjlETS1pQTY2NlJuMDVxWlZLTkMtbHFaR0EtZVRtRlI5WDllci1BcUNPNDVyZVl5VjZWQWRqUXQ4bDhSTGQ3YUE4dHVFTjJVRmJzMzRJcVlVNEhkT01PVktFT0FlVi1QZ1FndDN3dUx1SVhoNWlNdUlmSnppLTVJNDZlME00SjFsTXp2RmVJSm5hN3paNDZNVGJDWjBZc2ZOcTZmQlhnT1N2WHJLdUsxNlZ0Q3V4ckFBclkwdGdqaGk5bkRZLXBCVE5OX2hlS3l3a0puYjVrZjFqekZsd0hQQnF5R01BcmRudDVJbWdWSlhDZjA3UHdycUh1SU1EQVQ00gGSAkFVX3lxTE42d0NlaVNOV3BUcDhtT1Y5T1lNN2NFQWZZSHIydm51X1BGREc0eTFtcTZJTlU4eXVYUXdvSXZnZ1FJN1hpYWtMVzdmT0VxTE10SEY1MmtWYUFqQy1WX1ZibFZjLVRqcmFNd0pUQkV2Y2ZZbmpwMWl5ZXJGTXpxdmtpTzh4UXJSSXhLd3NuVFVRNjJka2hwaDFkblNBYm52RHlJYjh6VTZ5aVpRcHp5YTNUc3lYVHU0Y1Y2dnA0djhJdGlxcVhET04tY25JZVdnSUdhbXhiVlhiVFc0YVZfYkVrUEVUSkFsRXMyM0dNclhJdUczS25rQmowdHpCRXN4dWdVbG1oUk5VMkpCLVBTcFdpdHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4a08f0fb7d57",
+      "title": "José Antonio Marina, filósofo de 87 anos: \"A inteligência não se mede por um teste; ser inteligente tem a ver com perseverança, flexibilidade e resiliência diante da frustração.\" - Minha Vida Saúde",
+      "published": "2026-12-18T14:09:15+00:00",
+      "summary": "José Antonio Marina, filósofo de 87 anos: \"A inteligência não se mede por um teste; ser inteligente tem a ver com perseverança, flexibilidade e resiliência diante da frustração.\"&nbsp;&nbsp;Minha Vida Saúde",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZzZ5UllYSDlNME82ZmZWT0ZxV1BlRG9OT09QczQ2NjJybEFNenFpWk1nQWk1WTZkYWYtcW4xTk01Sy0wZFF0b3B3MHNWZUl5ZnRzM29tR19SbkxLVFIzZ9IBZkFVX3lxTE1hRHotS29jLW1GNEp1dkZnc2Y4c0tlT3NnNW1DQUZfcDU1TjlGSDVCV1hRZW5xWkJGdnhOcXVlNWJjSXFXeC0xV3lNM01rdDdIMU5LdUJIVFRFWEZsNy1MS0JRTUpNZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9fae25d302f7",
+      "title": "A mudança simples na rotina que reduziria o risco de demência, segundo estudo - Estadão",
+      "published": "2026-12-18T13:02:00+00:00",
+      "summary": "A mudança simples na rotina que reduziria o risco de demência, segundo estudo&nbsp;&nbsp;EstadãoVeja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUdoTUd3c1I3b2NnVm1iRVBVT1FGX0RMOGJ4UzZnTGhGM2tIWnJmVUNZQ3UzUEgta3JyWEw5bFJZSTN4Ukw3SnI0djVMODZEQ0hUblItV1ZwSFJMMENoajNNU2xCeF9HWk00MHZ5Tk52aHVEaW1TajdRZE9kS2FJdGhOQ3JMOGo1UW4wZHY3eG9IMGpTaFItVDdnSi1ubTdtaGJ6RjlMQmRsRzNaZUR3MVNnWm5EUjdGcTZCTE1ObW5zMTND?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ca4504109cf0",
+      "title": "Opinião - Martha Nowill: Ionara Rabelo leva cuidado em saúde mental a zonas de guerra e crises - Folha de S.Paulo",
+      "published": "2026-12-18T13:00:00+00:00",
+      "summary": "Opinião - Martha Nowill: Ionara Rabelo leva cuidado em saúde mental a zonas de guerra e crises&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSi1Rck5WWjlNWlgwcmFjVWVyWllvMENkMkRKS2E5bG55WkVBNUhlZWRwb25oNFZjb3FXUG9hQXg2SGZMWjZSWmxNLTRiendoTUFGcDhHRjhnUVNxQUxsQmtvOE9Xb3B2aVhNbzBpcU1DM1FNNDJRVUlJcFUxd2p2YnpZMXNUSXEyNVd2OTJLYnNXcEphQm40NFpQNTVqUTdJdmRYbGNRSWhvb1NDVGcwQ3ZtM3pfN2d1RTNibzJ5LTc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9dea07ca07dc",
+      "title": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias",
+      "published": "2026-12-18T12:30:28+00:00",
+      "summary": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração&nbsp;&nbsp;ICL Notícias4 alimentos simples que ajudam a baixar a pressão alta, aponta cardiologista&nbsp;&nbsp;www.bra1.com.br",
+      "sources": [
+        {
+          "name": "ICL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bc69ba906686",
+      "title": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha - BBC",
+      "published": "2026-12-18T09:54:22+00:00",
+      "summary": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qM1ZIMXZ2VjItQ1pUVHBoUkNhVTh6aXRveTdPVVFCWEhaS3Y2LTRqVnNxZ000ZnNGZE5aTm9renEyVWV0WmJrWjFMOHVLc0NOSElnS0R6a1JWM1dSclJzWmoxMNIBaEFVX3lxTE9QdG0xMFNFQzVSLURld0IzVUlTSlIxMUx3NXNmWkY0TlJJeXpTLUN0TlpXWWVackhaaXd6bUhRdVQtWFlISEZiSzl4QTduaFpXQVRVNjl2aXZwbW1zOUF1Q2pPSWRoTDRy?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "87a48d9e0ce7",
+      "title": "Adotada ainda bebê, filha localiza mãe biológica 37 anos depois com ajuda da internet - Primeira Página",
+      "published": "2026-12-17T14:57:53+00:00",
+      "summary": "Adotada ainda bebê, filha localiza mãe biológica 37 anos depois com ajuda da internet&nbsp;&nbsp;Primeira Página",
+      "sources": [
+        {
+          "name": "Primeira Página",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDhYWFhoNG5wUHF6R1kxWkpjLTEwdE9jYWdMSGRxQVQ0V2NZVDY2SDcxc0JZTHdSVEdfS20yZzNvb3ZITmZVTXpYanpSODJEcnBoVmQ2WmMzVnRTN2F0U1JxRDlXWEtUYzRzSm8wZHdPOUJwck5rZGRna1RkeHRGdkVkdjRXRElWV1lTMkh2N0JLWGpvYjRIdE5tOUEyYklQU2IwdTF5allpY2FWLUNrRlo3dFJNaS1rRDdZRGQ1V0drSmM5bnp6Q3lTUUFjUjhHWUlmc0ViRUlIRUNNazE5Nw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "675b4d08443f",
+      "title": "O risco da terapia com Inteligência Artificial no universo do adoecimento mental - Partido dos Trabalhadores",
+      "published": "2026-12-17T13:37:00+00:00",
+      "summary": "O risco da terapia com Inteligência Artificial no universo do adoecimento mental&nbsp;&nbsp;Partido dos Trabalhadores",
+      "sources": [
+        {
+          "name": "Partido dos Trabalhadores",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzk0a1J6eFZZVFlSSUxWc1FOVVc4TFBWNllqeFdtTmpkSWRHbEw2RHNtQTJzVjVSTV9mQmRtVzNLYTRFdEhwNjdHOEVzcXpqYldMbjZjM1YtVml6OXlveVRuaXF3UkFJdzIwMktSOXBUT2cya2dXeTVybVVTUnVfeUJqNEh5YUM5dGt6OXJvd0VqN0prVDBoNnpwSk9mUlpI0gGoAUFVX3lxTE11NnIxbnhKRWdwc0xHeHROQzVYcTI5aHlJX2N5ellBWmt6N2ZKTXpBUGxNdHJmblRYSVVMQzV3bU5hU0tPeVZRcWZ4cWIyT0lzSm1Bcm1TcDlxNnRjX3AxX2hFbDJ2R0FCN1gtZnl3UWdGbVZjOFc1aFFZTlEtQktTYmQ0ejZBSmtNbFVGOFdkcktYYW5NQ25Oa3NGejFXakxxSktQRWhjVg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bf2899babcb5",
+      "title": "Quimerismo: como células de outras pessoas podem afetar nossa saúde - BBC",
+      "published": "2026-12-14T19:52:12+00:00",
+      "summary": "Quimerismo: como células de outras pessoas podem afetar nossa saúde&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54aFBTQ0syTENFSVVyZ0dfYl9JLWxDYzhaaDZ6dE9rRENNY05oYVNpbkxYYXRxcF9KWXBRNXN6NHA0YUVhU0V2UzZYVVc3SE1LTkZickVjWkgwcmxfUnFYTEFma9IBaEFVX3lxTE5Ua21PYmJ4dE1GTW1qVVpNWHBjTzVOOE1qb0dzNC1Qbm9UV0lwWEJXTTAxSE1LdG1YZmYwQjdmcWN5ZHpoYnhUendOM2I0MjZURFU0d0l0M2FpQW9yNjlHaFNkeUhxZkF0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c183faedc835",
+      "title": "Creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios, mostra novo estudo - O GLOBO",
+      "published": "2026-12-14T13:29:12+00:00",
+      "summary": "Creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios, mostra novo estudo&nbsp;&nbsp;O GLOBOEstudo pequeno sugere que creatina traz força e massa magra sem treino&nbsp;&nbsp;UOLEstudo descobre que creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios&nbsp;&nbsp;TerraO que acontece no cérebro e nos músculos quando você toma creatina todos os dias&nbsp;&nbsp;BandCreatina e músculos: o que o novo estudo mostra sobre ganho de força mesmo sem exercício&nbsp;&nbsp",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeXJsejRoWHFXTXVQdTVRWkE5eG1hcjRMNDFJOUFyWkJiNGp3Y3h3Q2lxcXlHbm03MkxfU1VKUEM1OEhJXzRCOGI0YmswelMzZ0g5VTBsbzVqbGluWm43cVItSnNoNFFwOC05UlRuYm4tWjRDZEZoS0Z5NGNiS3FDcElMT2lVOFZUQ0psUGdUQnFNY3ZLeEdCUVlsREFUeF8xVndObUNIcjJpSGttY3UzdU1RUTdZTEw1Qkh0b0ltYVUxdnZSc3dpWTFmMzYtSzF3ZEotVFdRSDBBRnB4OGtMUdIB7wFBVV95cUxONnE4dWVWSDNRUW9GeFVzRm1FZnBpYk1yRHFTSTdGVUk0QjRLNFdPN0k4R3hkZnVwTW02NHZHbEJ3M3lYOWFwVzY3cHJzWHZRV2Z4QUFHakR3NnhIbTE5elV5TUF1cXVQeDB2N3V4WVhXajJvYjR0dDAzZW1xSUhuS1gyaWpfUzExZUNnREh2ZXhYWVVkWFh0cVRlRmU3OXlnVFRRZmhtZ0JKamVydG1nek1EN1h1NHNqUXRvdVZHeXJud0Rtd0ZzM2tmeHVNSTV5UGlmb1gyemVBemZnRVN2TTNRZjRWZFdOSFNoVnplaw?oc=5"
         }
       ]
     },
@@ -38,378 +374,6 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lenFHcHlDbVlseFMtVE0wLWdzWmZsOEdpaGRBNzViYUd5aXkyTHo4NDJRcG94VnlTNXpTWWprdUlHbXZzcTVrYU9uUWVTRGFPcWptSEZTQ1p3RW5jckRpczlxTdIBaEFVX3lxTFBjOHRIWE9zUnBPLVROTXNFQ3VmZ21yZjZjTEZSMjVCeDBuaDJJSzRTUlprVzAyRkFiNjM1QmV3eHBtSG1wd0lUQUdIelNZMGJ6MzlVU1dyR3JNaUxfQmgzM0RMQkI4WTZH?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "86fc8b0fdc66",
-      "title": "Cuidadores de pessoas com demência estão se tornando influenciadores - e filmando tudo - Estadão",
-      "published": "2026-12-13T08:30:00+00:00",
-      "summary": "Cuidadores de pessoas com demência estão se tornando influenciadores - e filmando tudo&nbsp;&nbsp;Estadão",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWdVc3A2bndBWWczMU96NzV0UUxtaDdlektEaFYtczREVU00VWczVTFPM2xHbjlReWk5YkRncktvcUFxb3pBR2dFd3BfaXRWMnZtTlFnajkyYldJTlhmQVYtZFpDdmhiMFBYeFFyY0ZPR1VwT2loYXEzV000bHh0Q24xTl8wVW02R01SWXlrenBPWHhsTi1Ub001NTdJRUhqQWRnZmE2U0cySTVSOV81RXBFeDVpeHV3ajF5N2xZZ0FSV1hjc3dEbWdoSTNoQVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bc9f8369defa",
-      "title": "Leite integral ou desnatado: qual a melhor opção para sua saúde? - G1",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Leite integral ou desnatado: qual a melhor opção para sua saúde?&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa3diUG5VTXJRa25LVkZFeDNFTlFJYVNRNWNLdnNaMzluNUZNOVNYU3lRRkdTMWpnQ1NvZlRqcFFWenh4LWVQdG5EbFNtQlNlYnNVQmxrYWNwekw3a2ZvWkwzMEd4N2haelRuOFlyV19faGVWLTlaRnZKaF9ZNVhiZTBhTkVqTUdTT1lhU0ZMcHA1M251dmJ5bk5Na1RmbjlJR0RDZ1hxWXpwbWNrSHBQSVIyb1lWVE9DOEJOQXFhclN5a1JGRW9ueWRPRU51QXdaQmgtTGJNNmV1RXFY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7edf9620ebea",
-      "title": "A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora - O GLOBO",
-      "published": "2026-12-12T17:16:51+00:00",
-      "summary": "A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b19bf0f886ce",
-      "title": "'Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids - G1",
-      "published": "2026-12-12T16:35:15+00:00",
-      "summary": "'Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids&nbsp;&nbsp;G1HIV/Aids: 3 avanços que explicam a queda de infecções e de mortes pelo vírus&nbsp;&nbsp;Assine AbrilCiência acelera diagnóstico do HIV e amplia acesso ao tratamento&nbsp;&nbsp;iG SaúdeDe 30 comprimidos ao dia à dose única: evolução do tratamento transforma a vida de pessoas com HIV&nbsp;&nbsp;EufemeaBrasil tem queda simultânea nos três principais indicadores de HIV e Aids&nbs",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX0Y1bTZWVnhVcFpEclBNUFNScnpxcUlodnhIQklDeXFKb2sxNVFkYy1uWlE1eFdEUGRScVV5aW1teDBfX2I0VkN6UURnUk5PZEt2Nl94OU13eXJJWC12MGJJdlBjTENMaTlFbGZja3NRRncteERFaTVvUElMSV9jR3NXQ044dEFUeXRFdFlWemxjZDJjYk80My1VQ09wLWd2b1ZKOVd6dUpib05YanpWT19fd1I3RTBZWk1nNjR0QXoxWjhsaVRyVDV2VGptMnd2ampldmMtcmQ4bnpPWjJvRkVxV0dlbE5TbWxlOXoxS2Uyekl4RzBzblZmTldfcHPSAY4CQVVfeXFMUFNUTzUzTFFsd01iV1VKWVl6UENZbmtmTHVhZkZFWTU4czdyZFVyTGJnbW15OTA0WllUMHNzWEs0NWVWTl9ncGFjMnhxU2NVOC0weEY2bVdrTDhyODF0WGgtRVluY3VYcHljbHdmSUVoQUh3eEdFYVFSVjFQRnZEY2R0TmdPQnNsNTJGaEFNanNkQVY5Um9rbnNtMWYxdGM1MDJXdjVTSWRPYllyb0pXYzNqNVMtWDMyLXpFazZtOE9jbDNTbW1HUFJzdy1qNTFubGNxWGtpcFJpcjMyRWJIbDNVVnFzcVkyNzZoaGRibjlDY3NJZGMzclgyOTZJTWI3UVFzWUNpQy1ZVmxWRWJR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9f899cd02d1c",
-      "title": "Dopamina influencia a forma como o cérebro percebe o tempo, diz estudo - Globo",
-      "published": "2026-12-12T13:55:50+00:00",
-      "summary": "Dopamina influencia a forma como o cérebro percebe o tempo, diz estudo&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQi1KcDE1a0t0RDVsQnBnbUdyUkpkYUo0RlY3bmZXX2FwbERIOW1sZ1RaaDJIbHJiN25DVERNMVk1ZFl3SW1EYzR2ZXgwOVRyaHBlNGlia1lMcDc2QWt5bm1Vc1FsT1ZnQ0JhMUlONzJTVWQtQ3pFUTFXTWkzOTRFaVNQQWpCWGNaa2NObHk5WlA4ZDVfeGtJazVSUkxxMzhUeFEtU2ROSkRNVlZhQ25fcDdrLThpOFcwRWJHOVFCSjh0YUcwRVBRLWRFYTLSAdsBQVVfeXFMTlpHdHA5X3BrZ1htdnotMGItc3pIMVFzZTlBZEJxa2pldmMxOEpyb1hVM1U0MFFrb01Xd3Ntc2xOYU5nSjlaT3kxeFo5X19jZEdXdHdsZGJQZDN3bHQ0RGQzM3J3S3JQd2NyWWpKMVJtM0plSUYzWkVHOVFqdmNwS0V5M1VjVEZjeVFVb3RTZEFaTmhsNDdad1hTc3dMSlEzZ2k1RmoyMDlCVmF5cWlmdEgxY1VkZHJxZW05VWpfOXE0OE1ibEZncnctd0daNVdzcTZjSmJ2STI2cE9B?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "12599a9a1a28",
-      "title": "Por que os mosquitos sempre me picam? Estudo descobre hábitos que tornam alguns mais atraentes; saiba quais são - O GLOBO",
-      "published": "2026-12-12T13:36:16+00:00",
-      "summary": "Por que os mosquitos sempre me picam? Estudo descobre hábitos que tornam alguns mais atraentes; saiba quais são&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHlXaXBSSl9NeFRFdm8xY3dnaklOZEVDcWlZRk9yX0dSQkJmQWRzVEU1VmVLQzFXc1B5MlVRY3l3WUpxeFZXaG41ZXBEZGZiSXJBRzVZMzQwWVVLM0NTOVFsU3dOeXczdldVVlJ5YU13RFVTMm4yVnRHeTNNZGZBekNXN05reEJFbGQ3YTdzVmpkblA4NS1temM0MFQyakppSDlSTnZmbjdyZUdvVFFsclF6ZlhKTXlKa2NpQnFmcFJwdmwyVklDRkRibS1fVlNLTzNNUW5qUEJaVTFqSEZacUVmUXo5MDV3ZEZsMFlDb2JYZ1VnZjhWTdIBhwJBVV95cUxNbjVCNTZMekdGRWprRERIcXBTQmdLczl2ZFRFRmh5TXV2RVhHa2plQlE2MlJLWWJwZjh2OEJxYUpSMlpWUUI3VHpMQUJDZnNSTjVOaEtZUjNHRExPdkpHeWR3VjhJbFg2d1ZnUXZySkpXbnFwcFpXeFdaTHpqY0p1SUZrNkxmWmRsUEczNjJzeS1GUGs4Nnhndk1hVnA0ZUlveWN3b21HY1c4ZFV1R0J5QUNvX2tkRE9YbTNZREdnUVRqd3gyNGk2aXRaWng3aG41ajBycGhnZGxBQk5TanJiSEZMNXVfQ1FVUFp6QXFoNHVTeWV5OTUwLWJhSlBVV1dvdEVIM214Yw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0574c47930ef",
-      "title": "Cientistas identificam, pela 1ª vez, variantes genéticas ligadas à depressão na adolescência - Globo",
-      "published": "2026-12-12T13:35:55+00:00",
-      "summary": "Cientistas identificam, pela 1ª vez, variantes genéticas ligadas à depressão na adolescência&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUm5Pbko0REpuX3AweXlCRmV1TmF2OUtmRzFaWl9oQnVRbkN6NWhOQ1ZIbVJtY3FMaHBxREZMYmZkMVRqMmhhdktCNjAwSWdDX2IxUGUtUTdubTM1dE5EbTRkVXlHVVlrN2hTNFdtN1NSYjI1eDdiVTdJRmtFeUdNYzh5VWNjR2ZhZHFIYnlNc240YklMc3RHZzUtU0M5bzZKSXV6QUdiNElzSEQxR1pyWFhFYU1YU08xSXJqTGpsZVlJOUxGNWFCQW5RSE1wcm9SVnlkWE5KMGIyYmdfeThRa2JB0gHwAUFVX3lxTE0xcERGeURvT2ltX3NHalkzN1BWODh3T1pDc1hFVlFzY2JtRlFZWjdOY3NmR3lTaVhBVVFEWXBSVy1SSENvR0Jac0M4czU3S3daTHVUQmNXWDhKNkhzY0szRWJ6eWFqOWlhb0QtaTctNlBJWUtUTFk5Tmp2emQybGlnOE50VzVWYl9qTmZEVk1ncDBubVZVNXpXQUZwRG56S0FHQ3NlYjhBSVdqYllYTmY2bGFhM3gtc0EtaW0tb19XcTBFWGtOWkVmMUxpR0lOdVgzMS1TYUVWNkJwa1RNbThBajJwdkJuekFDNTBuU3otbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "209cd302c70a",
-      "title": "Cólica intensa e endometriose: o que a violência sofrida ao longo da vida tem a ver com essas doenças - Globo",
-      "published": "2026-12-12T09:00:00+00:00",
-      "summary": "Cólica intensa e endometriose: o que a violência sofrida ao longo da vida tem a ver com essas doenças&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcWhLVjNJR0hLc3ZpaGtES2x2V1NXbjloWVlCSUhyX2FDQTRjSGlBbVM4bTY4Y2JkZnB6TXdxVUw1dGN2anlHM3JSeHJrZjdIZVg4NDdPcXgxY1hiazZDQmhCMnhCODJKOEwzS2t2OE84SEJrWkJsR2l3clM2cVpIeTJ3TWE3b0JXdWd3Tm1ISzB6ckoxMDNfMGtCd3pLRjFtV1pNQTBfbTVRQ0t0ZS0xbUJOOURjZEtoWmIxbzB0Y242WEdvc1lCejQzdlFxMXBHOHQ2VGhIZVJkWjlURFZEVThJQml6dmdpMnh2UFdmcW1paUxOblB1RdIBhwJBVV95cUxOZ3pxWExpOGJ5VVNJanBOSmVfN2JmSE9nNHlrREhGMjJBQ0hYT1ZMVjBOYWtiTzc1TzlnQVo4T0RvbkVtZTZhM3BzcElCZW51cGhtV2dVMWtuSklKbFA3b0x5SGx5YXRSZFVHVE5jUUdnanZ3WWxvd0xxR1o4aDlVQ3RXc3BldG01Mk9zZ1R5SmxSaUdFanZ3MXJsaHhuV0J1OThUQWlSZ2tsVG1jX1JjcE5jQVYzNk5xV3pwOXRIUkpjZ2NnU09pUnBza1ViX3ByYjdYcEl1QkoyQlhCam5SMndtRW5uNm1JWl83R1p4TnVUcFBFSDdBVDVrUkhjc2lHbFNrVGItOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d885fdf88ab9",
-      "title": "Beber mais de 4 doses de álcool em apenas um final de semana já aumenta risco de doença no fígado em 3 vezes; entenda - O GLOBO",
-      "published": "2026-12-12T07:30:00+00:00",
-      "summary": "Beber mais de 4 doses de álcool em apenas um final de semana já aumenta risco de doença no fígado em 3 vezes; entenda&nbsp;&nbsp;O GLOBOQuanto tempo o fígado leva para se recuperar dos danos do álcool?&nbsp;&nbsp;MetrópolesExagerar na bebida em um único dia pode triplicar risco de fibrose no fígado&nbsp;&nbsp;Jornal da FrancaSinais de alerta de sobrecarga hepática devido ao consumo de álcool.&nbsp;&nbsp;Vietnam.vnConsumo excessivo de álcool uma vez ao mês triplica risco de fibrose no fígado&nbsp",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLVp2Q09QTG1BcENpSUxhYmFtMVVhMUFrdjNaVnZfLUJSQ1JkUzhkckxyNUgwLTg2NEVDTGFkN2xGaHhKLWJuQ21YTzhlX25QOGc4Y3I2WmdqTDdQeVByd1JFdVhrTVlzWVhzTjlfWi13UTJIcG9GQXJCcGdKTFM0SkZkeUZUYUpSQll5UVA0OWVwRkhsTjRKVFNWV0NKNDJJM1JfVHFIVlFLa1VrQVZaNnJSY1p2aVZzU3R0d2RtejVxcXplWE05QUk4OFJJSlpWZS15d0FUMlZpVmRlZ0ltc2VJbEJwanYwd3ZEUlFSMnJGcXNYTjlLTVp30gGIAkFVX3lxTE5GMHRTVUwyZ2hGLVItYTdvRzBkRDljQnNlT1AyWXZzVjA1T2xRaW5HbTJiZHY0SlNMZy1IOFhwTVhjaTRQb0NmV0FvakJQU0did2ZuY2w0TlBqanU5OTRUa2lCMDJzdjdEODFvVDZDZHJ0cHE4UUxQZHU0TlNhd095YTROcGlzckdPY2dQUk83aGJ5SlYzd3VVLVBBSUdDZ0hBSUR1X3FRNG12bGJtOUZJWWh0Tl9BYjJKWEd5QkF5WF9oR1BwandjY2EzU29LUkI0VkxRRjZDTDRGU21GZUtrUXdpYkpQdEhwNldQNXJQUFE3cVpVdWctcTlFQzZpaFZidFlVNzBxag?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a5acfd9ec773",
-      "title": "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana - G1",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana&nbsp;&nbsp;G1Estudo investiga efeitos do vinho tinto no coração&nbsp;&nbsp;Revista ADEGA ·Nova diretriz afirma que álcool não previne doenças cardíacas e maconha pode causar infarto&nbsp;&nbsp;R7Janela aberta para a prevenção&nbsp;&nbsp;Correio BrazilienseTaça de vinho no jantar não protege o coração, aponta nova diretriz de cardiologistas&nbsp;&nbsp;A Crítica de Campo Grande",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTVpuRm5iZGtSNjZUT2QycU1aQnY0S3d2RW1vWlg0ZGUyWGF1UU1oVzdzYjc2am41NUlaQ3RJcHIxUm1ENDZMaTNlMzE4OHpQenRaa0lrNHdSVUZ3aGZ0cjM2RTAzNDhXOEZ5a19xTkE4MmtKbmZxQzdtakRZZVdFNGN0VlNXTnBycE04TTVlNWpLWURuZHdMS19rWXFabXRheWllVHRzSlIzZmxKb1FfYi15QS1QMGFDaG5UekJwdmJtcVFJRy1WLWZVWXo3RjJGLWx2bWdOVm14N2hndzZOOGxBdjBIcklleHVUaVZqNWlFYVFkcDY40gGGAkFVX3lxTE1Jb1cyci1KcmFvWnZkdmxqYWJoUVo5RjlHS0plRGxESUpCRHg2VFpwaTJWWkhVNTAzTjFzX3NlREt1dnVEU3Bqb0RNZk9HWXkxNHdPQVZvVXNLa2RQY1NnSllSSTZMUHFORUlHSENSenVJUWx3WFNuSklFeXp6ZnJIR3dtZ2pLMXgtMjhyejhqUXg2clo1cm16bW5OTUl5cXctRzRFTmdtcFE2WEthSDZjMklYQ2xQbnBObEtzM0g5MmdJd2QtUTZOcDhUT25INGRvUklGQ3dzN2xUNjdpemh5WDMzVnAydVdXNW9nWEVvcHphU0xFZmJYaGlXeFN4UzlUSnBLM1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cb6c39e157de",
-      "title": "Indígenas faziam pães e os enterravam na Amazônia há 800 anos, revela estudo - G1",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "Indígenas faziam pães e os enterravam na Amazônia há 800 anos, revela estudo&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDVGY2M3N09DakxfaUhvOUNoVHdZWkh4Z2pOUk5DRDk5MGNOckFHUUtTU2FwcTd3R2VOcEtsWV8td1pVVHdlNmpPT1RJM0JJUEtVZUhnVW9jbUFBMFFKQ3p2Sjc1TWgtOXROZmozUmt3ak1sRVlRY0FrbjRRMkhDMFpkYnlTREt1VjV5bHRlVEcwZjRDR2RXRnZMdnlkdU1tM21yMWhyZVp3alRnZ2ViTW5HYjdOOGR4WWJ2Qy14Q3QzRTRVb0lLaNIB1wFBVV95cUxOZmdzTjExa0tsNWlROFBsTEFLb3p3dUhqc2xMTDViX1pwM1NtZ1FfRWFBWlowOVFWczFfVjhkYmw3SWRzQVZOSzB5VUNic01sLVFKMVJvRG1qbmQ2RG1RT2d0bmN6dVpuQ3dVVTR0cWtDcVBzZE9oWXZIUUpZU1l4OXhobTQxUFhjQ2ZnSHpyTy12ZlFWS3pfUDYwVXRIX3FZVVBzTk1ibk56aXRpVVdyanlqT2J5cEF6OS1QSTNnX0U4QUdDRmZhTDNaVjJnTzh4M3RpZ0d6RQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8632b72f98b2",
-      "title": "O que diz a sociologia criminal sobre a psique de Daniel Vorcaro, o 'Homem do Ano' - O GLOBO",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "O que diz a sociologia criminal sobre a psique de Daniel Vorcaro, o 'Homem do Ano'&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDBNbTNBZFU4TWJuRkkwY1hLZHFLUy12UWU1VUxqZy1HdzJUcmJGWXp6T2FxWDd1X3dGandORDdXeTBBcTNYTVZhOWpUSmd3aHZfT3R2VWpmcXI3eGlnQlhwZDBDZEt0NHNPek43S1BRQkFfR01pUXh4TGxUQ25jMlpiSzFhaGtyY2RJUnU3NmhGb3p6VEdLMURGMVhSdFpwb3NXS3RmX3B1U25qeFQ3aFc0STBkNFMtOE55QkNlSkpZcGZ3TXluVGV0ZjJxR1Y3UlZjVkQtVUZ6UdIB6AFBVV95cUxQaVNobTVka1huS25ib29NZ1BtRFFvWmQzRWl0NmV5bFhGOGZDdUFOOXpWNkplQ1pXSEdlZ2lnd2pEMHZhY1VYMXVVbnpIbVI3VnVzWmxKZTlMZHF3bWdpMk9MQzdOa1ZZUEZ0cTNQWDI1eE9hSEZtSUFON1dhNlh3bkJmTUtQbGFSNDFTbmFtMFdGS3E4V3N6dVJhR3dQY1pha2J1MEN3TXZuMW90TFltNWw4Q0tEaDJNOGR3SWdEVXlhd2ZiZWFxYVBwMUFDRjNOWVNvQUxSTWJDaFU0dWtuZUxnUXJrRXRY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d6f1d734fb2b",
-      "title": "12 maneiras de reduzir o risco de Alzheimer - Portal Drauzio Varella",
-      "published": "2026-12-11T20:52:22+00:00",
-      "summary": "12 maneiras de reduzir o risco de Alzheimer&nbsp;&nbsp;Portal Drauzio VarellaDemência: os primeiros sinais, como reduzir o risco e como cuidar de quem tem Alzheimer&nbsp;&nbsp;Observador",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXZqN2RuYlJvY2l1YzRfWGlVai1iMUhweDVzMGIyeDNIZERWa3U4Qk9ORXNDeXA5MGFmTGJYMGZaRmZ0NG9XeFVyTkhSNEVYdlM5Qnhfak9FVWg5a0tBZ1FzRndFRXpIbUQtSnIzNk5fZk1KejZRaTVEMUxZamx6bWpDNnJRWGNKci1QcWFkOXFNY0ZwTlQ3YmRaN18yczM5VHU4c3JSZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b82f19c92a0a",
-      "title": "Mulher de 39 anos morre após descobrir que dores na costas frequentes eram sintoma de câncer avançado - O GLOBO",
-      "published": "2026-12-11T19:44:54+00:00",
-      "summary": "Mulher de 39 anos morre após descobrir que dores na costas frequentes eram sintoma de câncer avançado&nbsp;&nbsp;O GLOBOMulher de 39 anos morre após descobrir que dores nas costas eram sintoma de câncer&nbsp;&nbsp;GZHCâncer colorretal: saiba quais são os sinais da doença que matou britânica de 39 anos&nbsp;&nbsp;O TempoDores nas costas escondiam câncer intestinal avançado em mulher de 39 anos&nbsp;&nbsp;MetrópolesBritânica de 39 anos morre após dores nas costas revelarem câncer de intestino avan",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aWpBRF9tRW9VZDFDMUl6VWNIRWZ0NzVnYl9NbUF3Nl9mUGYyTXdPNzJvR0dPX25oREJRQ051c2JTX1J3VnY2WDVCQ05PRVFCVk56b1NNYms0d2xfTGMzQkxhZGo2VThaNVUtRzhkUkpCcUpKUDV6eV92N19fb2N6ZTZSeUJacE53VWpqVHBPUW1sUHhVNEY2RFRpUjR3d0J4M3Rhem5YTFpKaXg3Wk9ZTF9Ec3o2SUUwa0lSazVIeERLbWdjTGxjVVRVV0h1d2FES0d6SnVqVFBJZGhNeTE5aXhQYjA5aDl30gH8AUFVX3lxTE1icXhQRm1hdHhJSmVocU9SRVhPRWVvZVBOZVVwS3BDU0laaFk2VkZOeFp1ZW1TQUJYeTNqN212c3lFOVJ5VG1kbTBjUXdXZlJHQ3BwVTFPa0Y1TFkwVzBrMnRkcG5SNzRWYWlSX2ZSWGY0NmFpbDFlS0xoLVN0VkttQ1dPZTdXTzU5dkhRVDJIaGVaSlhVT29Oa3hGR1dXVG52WjlPMlhMVHZPVDlwMjZ5bWRjZVlzWmcySFVqWDFPUmVDdVVDQ1U2QWRRcGhnbWxfalFDYnVsUGR4SDhKdWw3ZlQ4Q0VVcEFkLXdIZ0NTRk05WDlsdnZ5a2JSaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c0942654745d",
-      "title": "Especialista aponta risco de colapso e recomenda demolir passarela - ContilNet Notícias",
-      "published": "2026-12-11T17:25:42+00:00",
-      "summary": "Especialista aponta risco de colapso e recomenda demolir passarela&nbsp;&nbsp;ContilNet Notícias",
-      "sources": [
-        {
-          "name": "ContilNet Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDZJWjhGbHhwUVN2eFV4bGtHa1loWDRncFNiUzVSTjBoSEpSTm9Gb1FNQm40M0MyZGRuTDUxWVRGd0lBUW1rMU9OSlNoWVcxME9TOVNsZ0lraUwxWExsVG92N1Z3SUw5UW8tMC1YczVLWFV1ZGZRWWpMcDhSQVNLeEZ5UHBnZm9ial9OSEZSdm5SSEVab01wbTBYOHQ3M1ZYcGdBcW9IdWFVZ3p1eXNjZDVidDNxeVhnTm5LUkREVWl6Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "43c6dd63f3e9",
-      "title": "Brasil recebe 25 mil doses da vacina contra a mpox; veja quem pode se vacinar pelo SUS - G1",
-      "published": "2026-12-11T17:06:10+00:00",
-      "summary": "Brasil recebe 25 mil doses da vacina contra a mpox; veja quem pode se vacinar pelo SUS&nbsp;&nbsp;G1SUS recebe 25 mil doses contra mpox; veja quem pode vacinar&nbsp;&nbsp;Brasil 61Campina Grande disponibiliza vacina contra Mpox para grupos prioritários; veja quem pode receber&nbsp;&nbsp;ParaibaOnlineTudo sobre sistema unico de saude&nbsp;&nbsp;Folha do Estado da BahiaMinistério da Saúde recebe 25.000 doses de vacina contra mpox&nbsp;&nbsp;Poder360",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmlNMmc4Z0JER0Vld0RKSmIyWG1ja2FRb1FSRWVKaGRxaElVUzBqcHo4VzhzeDk1MnpfR1pwcEZYMmQ0cmExZVdSaUdsX0VBWm5xNzBrUm5PZ2UwRHIyUjJ2dUpXSTBKNVdIOUZUVnA5d0E1YlExTDllQ1BSVHJIdkJJaWVpbHR5SlB3Q2RqYWJLekh6TjJNTS01MVk4YmFPX1pMN3J1NmQwdk9nWHlQMWd4YlRFbUpGYXRXV1ktM2JyYmY3THdlekt4SFIzdlhLdlA40gHiAUFVX3lxTFB6bUMwaHV3NDU0TmQyWHVic19QcGEyeTVSN3lQWFJVQUNnVXVFenNlM3NhMGNKMVhhSU9LTjhQNGROaUl0MjBWclNsWmdDUnI5VFlTTE81YnhrbmRBT2c5by1yU3h1bVJxWjhQcmVZTkZoem5JMGI2V2Rod2JLX2s1bUUzcUhfOFBiMkdaeHYwWFgyODZoZnRYTFRSR1RYUFBfUWtXR2ZjUHlVOHpFU2Y4aDVxSkRXU0pXUTEtTVpEVF83RS1FQXhhN1F5cVJwSjZQN0IxdjNLLTNWdFcyM0hYQ3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9ec47027cf2e",
-      "title": "'A Aids entrou em casa com o meu marido e mudou a minha vida' - UOL",
-      "published": "2026-12-11T13:30:00+00:00",
-      "summary": "'A Aids entrou em casa com o meu marido e mudou a minha vida'&nbsp;&nbsp;UOLCom queda nas mortes por aids, maior barreira para quem vive com HIV no DF é o preconceito&nbsp;&nbsp;Agência de Notícias CEUBEnchentes de 2024 afetaram tratamento de pessoas que vivem com HIV em Porto Alegre, aponta estudo&nbsp;&nbsp;PUCRSCrise climática agrava vulnerabilidades de pessoas que vivem com HIV em Porto Alegre, revela Índice de Estigma&nbsp;&nbsp;Agência Aids",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3FZbk80WVBIU25GRkNTNFNVa3NqbWRmZlNuVnlza2FEZU1RcWI0ZEhtcVRHanVqSGs2bFNaVHR0OFF6LTFUdzY4alNqQWdGc2J0dDFaOFBVRW9WV3lhblFUZ3BnT1pnNXhmYllIYTRYdzRfUzZjS2FvTFZHSnlQbENFUDMySFc4NUtJSkNfOXlPUnNXMFJUQkdpbF9xMWU3ZTZjZTFKRHRDZG45VFY2Q0pRZ3hxdDVya1JPRXZmSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9a6227385545",
-      "title": "Retatrutida: usuários de nova caneta emagrecedora relatam sintoma inesperado - Exame",
-      "published": "2026-12-11T11:16:21+00:00",
-      "summary": "Retatrutida: usuários de nova caneta emagrecedora relatam sintoma inesperado&nbsp;&nbsp;Exame",
-      "sources": [
-        {
-          "name": "Exame",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUsyWC1XVWR1UG5kZ2huZ1ZrLXI0ekJoYk5iQU5oVHpqTks5UUl0YzJCVzVQY21HWnVtMUw2dkZaUVlKNlRJUFVpbFRvZmZkTDJYT1dsQVlaNG5OaDREczJJU2RUYXYwcnNKc1VkUVMybl9VMWFjYnNyTlVUdTk3WkQ1a1l0emZNSlZDN0xoS0UwQnpRNUVjSEdGMnVyWkpuNGk3Vg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6060e238bc13",
-      "title": "'Eu sentia dores insuportáveis por anos, mas os médicos perguntavam se aquilo era só coisa da minha cabeça' - BBC",
-      "published": "2026-12-11T08:26:40+00:00",
-      "summary": "'Eu sentia dores insuportáveis por anos, mas os médicos perguntavam se aquilo era só coisa da minha cabeça'&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UZGlCd2lSOGNldlBFWFk4MHQ2elEzUGY3d3QxRWdtUjdlT3ozT0xkSjczT3hKb084d0tScmV0SlNBaHc4bnpGaUdXM28wRlM3MFgzNW03VjNjT2ZCMzdaOGhUNNIBaEFVX3lxTE44Y3I5TTgzczhYNTl0ejFBMmdKQjM2aHllbjRQNEtpcF9PRXdQaXRnV2ZxeXhYNkZrOUh3c0o4c1pSaENpcVV6QzBkQzJJZjk2Y1RUWXEyNXBVbGN1TzZJZFIwbTBNbTJf?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e9f26936fa32",
-      "title": "Cientista brasileiro envia minicérebros ao espaço para estudar o Alzheimer - Terra",
-      "published": "2026-12-11T08:00:35+00:00",
-      "summary": "Cientista brasileiro envia minicérebros ao espaço para estudar o Alzheimer&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZm5nelNDYkxiZDVFUVVIekxQNDZyemt3MlFaTHUzTXZWcVRyRkVjVi1lc1o5X0FHT01LR0hKNFFqOU9tbk8zcjV4bFBKY0dVcVpSbUpDNlNnek5WUUNjRUtQQzJWMlNYa2pDX2VCUXFrelBVX2wyVWhsUlhsT0VXUnJSc1FIRDdvbmtrMTBqUzlvRFpHZ3Q3b3hYaVBWWjF2Y1VnUS05MjNMY0tvcDFOdlJ6QzRlRnMwMklicHBob1Q2LTVrNjF3NE0xX2V1cVNYUDExTm5iNGpjRU1BT0lvaGkzMjhQWHU2RUgxbzIxaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ede30593d080",
-      "title": "3 segredos para arrasar no primeiro encontro (e não tem a ver com o lugar), segundo a ciência - O GLOBO",
-      "published": "2026-12-11T07:30:00+00:00",
-      "summary": "3 segredos para arrasar no primeiro encontro (e não tem a ver com o lugar), segundo a ciência&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLVVXRWtwMnZ1a2FoWktpNXZIYzFVbmI3UzhPcUhwc1NWNklUZjBOLVEtWW1QdGx2Y1VWR3VSZk5IclpyVFNsa2U0cUFGQV9acENFSzBHTWRFN3llMzF3eWdSUWE1SFRaTjZqMmFPbTN4Q3Z2ajJYM0dVMUVZTGxsblJRb1o4NzJkU1lZbnh6cmxnbWZkemNlSVRTX3l6ZXJEamZRd1dLQmprZE5HNHpKMzVWc1ZNc212bHNGbllUNGZyX3hoWmt3WEVqYTVBdGM2bFlWYkRzUGtvZXRqM2x30gHuAUFVX3lxTE90Q3lzV25xN2dvUVRfWTc2eEdBQW95TURHMXA1T0RrNzZvNHNDRHZFbklJRFRrRENKSzMtTXA4emh4aThZQmpNdzg5dE9MZ0wxQlBRZWVkcXZSeC1wYzltLWpTdGxMN0xPQklDMnZ2a0hoSkd0M3RBTG9oeTZBQkdib2RDVTgxUmFaWk9DMUtuN2tKd25LekxrcmdoRHFxc0JucWNBdXYyYVlEVWhhYVhjTjNOOVlZWkd6UDZZdldoaVhHS0J6R2FlcnlvOHRnRjJ5c0l5VmptM2hfRjFJNlpIZ2lLMVp3dkY5WXpad2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "057002440f1c",
-      "title": "Cachorro-quente pode fazer você envelhecer mais rápido? Veja o que diz novo estudo - O GLOBO",
-      "published": "2026-12-11T07:00:00+00:00",
-      "summary": "Cachorro-quente pode fazer você envelhecer mais rápido? Veja o que diz novo estudo&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcEx3dEtfQkFwRG16aG5WWjBWd0NjVTNpQnJBX1lsM2xCMmNIWDNHM1pvZW9UNnRYaUFzd0dSNWZPNEJqSUVsc1JoX0hmMGFqUGxWZmtQRkw5UU4yQm5fOG8yMEtzbVRDcnNYZ25mbGUzT3NfeTZtWmlhYlU1T3BfemRwZC1neWMzbThTT2JVXzByb1RYRms2dnRETldxYWlPSE5vUHFQVWo5UFowRzZHdGl3RjdxOHVNeTB2b0NUMFB3aTNOeWlpck9WQjcxT0dId2tJanFmNElja1MzeFHSAewBQVVfeXFMTWlCUmVNZS1nTnRrcXpXdzFRX1RhenBiMldOdzBaRDZycFU1VEhYSnhsdGtnbzFTNmh5YW1OTlVocllaQU56RUxwV3BOODlLaUZsSmNNNU5pRzRtOVBXRzNrc2lxQjF5WUJUOE1OdmJVQUtCLWNCcFdLb0VRVDJYVk52RXpmYUVQRkprcGh3OTl0N1ZvV2tmRlRDb3RBN2dVaVU0Y2NDcFluZHNKUHBqVkFhU3BlRENkU1J3YTlyWUZOWkJKdlBjZUx2aGE3SzJ4SElEN3hPOU40S1d0dUNZZXNJdnQ2WFZXS0dLWkY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a00887d6de0f",
-      "title": "Escoliose: como identificar, diagnosticar e tratar a condição? - Portal Drauzio Varella",
-      "published": "2026-12-10T18:03:42+00:00",
-      "summary": "Escoliose: como identificar, diagnosticar e tratar a condição?&nbsp;&nbsp;Portal Drauzio VarellaDr. Kalil: Especialista explica o que é escoliose e quando fazer cirurgia&nbsp;&nbsp;CNN BrasilEscoliose: cirurgia é indicada a partir de 45 graus da curva&nbsp;&nbsp;Jornal de BrasíliaEscoliose em crianças e adolescentes exige atenção para diagnóstico precoce&nbsp;&nbsp;G1Como identificar a escoliose e os impactos na vida de crianças e adolescentes&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "Portal Drauzio Varella",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1RZcUJvMU5USkxSZ25KaUFGRGkzMUhYbnVPUzFuVUctTlg4TUthV2pFN080bDJ0OExueTNDUFNuTFc2bUsxVkRPam9Mc3FNVVNxaDZTS1hMdVJ3MkNRTTJ3WDgzZGxIN0hIWWczQjlwOGo3UWJqekQ1bXBIblVtNkxleE5ETjlMZUxvbllaODN6czNDRUZEM1ZOVGdsMWRBdHd3UVhhaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "89eb1d449506",
-      "title": "Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas - Assine Abril",
-      "published": "2026-12-10T13:54:00+00:00",
-      "summary": "Nova onda de covid causa dor de garganta mais intensa? Entenda os sintomas&nbsp;&nbsp;Assine AbrilNova onda de Covid-19 tem sintomas mais intensos? Entenda&nbsp;&nbsp;Folha VitóriaInfectologista do HSRC alerta para avanço da Covid-19 e reforça cuidados de prevenção&nbsp;&nbsp;Grafitti NewsCom aumento dos casos de Covid-19, otorrinolaringologista orienta sobre cuidados com a saúde respiratória&nbsp;&nbsp;Hojemais.com.brOs cuidados contra a covid-19 continuam&nbsp;&nbsp;Prefeitura de Casimiro de A",
-      "sources": [
-        {
-          "name": "Assine Abril",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS2pXMUFuZXFBRWVFZnpOWXltQzg1amNMOWRNYUE2eFZCc3haVG5fd0FKMmhkWVBkdGotQXV5TmZSbk9SYWVncE5BRGczZC1adnN6M2FLZnp3bkliZjdUbFpuUmhOanRUQjN0dDE0OTZuam5EUXFFMENrS3ZYZjd4OGpaSDg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b28dec478721",
-      "title": "Estudo investiga caracóis marinhos que escolhem itens específicos para colar em conchas - CNN Brasil",
-      "published": "2026-12-09T21:17:39+00:00",
-      "summary": "Estudo investiga caracóis marinhos que escolhem itens específicos para colar em conchas&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTQ4MlRiQkFBUHo5TXM5NnhxNC1zc3FlZ1R6bHRDbUI0T2t2NkVVaG90WjQ4TkdUc3M5bDhtWW9ZRXdmc21kYkR3TUp3MHJES1N0cWlqUjhKbjltQzE1RTJFX1hacjZCUlBHM1lHTk1YUGJGOHBFZk5oVTNGaVhGWEg2Qjg0SkhyQUtwdlhEb1Vsb3RkY2NUcmN5d3dDWUFUS1RtYm45YVM5V29iZlRsRGpFNXo3eldTQlpvQ1B3Q3hyeTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e47c6b75886e",
-      "title": "Um novo estudo sugere que o colapso das correntes oceânicas não mergulhará partes do planeta em um congelamento profundo. Pelo menos, não ainda - CNN Brasil",
-      "published": "2026-12-09T18:02:07+00:00",
-      "summary": "Um novo estudo sugere que o colapso das correntes oceânicas não mergulhará partes do planeta em um congelamento profundo. Pelo menos, não ainda&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTTIzaVhQOEZXWHRhZjgzR29xUDBnUmk1R01NYjZRTVVENmN0MkttQ3pvdk5OS3dGX2hQeVJKMlpEc1FCV2hXbXlDalVsdWxrS2QtUmpEbk03M3hvUFJfenQycFFiTnNLQWd6SWtKcndRcUpxdlJDZ2ZfaXJOTFVWbTM2WHU5TWo4eFhIU1E2TjdnU2p4LVh6Y0k0NVNzNXpwVEdMVTIzajNIbkc0MGNkYTY0RmZxbTk4UTRKTHdVNkt3M2ZRcWZ4dXZGVm1PdlZmUEhMOVhMWm5paXpvYnI4blVMc09pdEI0a1ZGYlRyQXRHUXVDeG9mUE1xMVZhc3ZySmJWZ3ZWeHdPZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fe58ce241beb",
-      "title": "Calor de hoje já condena parte do gelo do planeta e vai elevar nível do mar, dizem relatórios - Revista Pesquisa FAPESP",
-      "published": "2026-12-09T12:03:00+00:00",
-      "summary": "Calor de hoje já condena parte do gelo do planeta e vai elevar nível do mar, dizem relatórios&nbsp;&nbsp;Revista Pesquisa FAPESP",
-      "sources": [
-        {
-          "name": "Revista Pesquisa FAPESP",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1FjQ2dpMzB5Si0yWHFEb1NVeEUzX1p3RnpNVWhPWW9KNEtkdlRYVk4zRXVpdFIxT2pvQ1ZJX05aOVVEMERvaXdGVUo5aG9EZzA4V0FSZkJuZDI0T1oyTGRzTmJkRFc1ZUNzajNIVHNXWVdIYVB1SnpJQ042UjRDZ0ZTcFg0YmxPenVlQlI1c3hzakhNdVhETTR5aU1sU0hzWkM5RWVKTmVqQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a298d62b9be6",
-      "title": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las) - O GLOBO",
-      "published": "2026-12-09T07:49:15+00:00",
-      "summary": "Sarna, micose, conjuntivite: as doenças mais comuns transmitidas dentro das academias (e como preveni-las)&nbsp;&nbsp;O GLOBODe micose a furúnculo: as doenças comuns que você pode pegar na academia&nbsp;&nbsp;UOLEspecialistas alertam que aparelhos de academia podem transmitir doenças #shorts #falabrasil&nbsp;&nbsp;R7",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "474404d4da48",
-      "title": "Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS - G1",
-      "published": "2026-12-07T13:11:11+00:00",
-      "summary": "Fumar maconha passa a ser considerado provavelmente cancerígeno pela OMS&nbsp;&nbsp;G1Anita Krepp | Regular a cannabis pode ser mais uma forma de proibir&nbsp;&nbsp;Poder360Maconha pode aumentar risco de câncer nos testículos, aponta análise ligada à OMS&nbsp;&nbsp;O TempoMaconha e câncer: OMS classifica fumar cannabis como \"provavelmente cancerígeno\"&nbsp;&nbsp;TerraO risco cancerígeno do fumo de cannabis avaliado pela IARC e a situação do consumo no Brasil&nbsp;&nbsp;www.jornalcruzeiro.com.br",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lsN0Iwenk0V2NvMjJSRWdOUTBKM3Fpc2JpSlNVYVNMcElVOWM0b2s2bkZmZ2dqSG9MZHpSbXhOMjNHdlVyN0g4TEdvS211emczRnA4MzN2OEQtMUlFU0NIemxvSXN5NFNpYU5KNG9CNENVaFJpWDd6TnBGVjh5eTBJeTEwWU5RWmJTWDdOZUtwdUdMU0RQNk9VVlIzU3hiemJ4d1htcDFwdUFDM0NJcEpxc20tQjIyRHh1d09WNlhtQdIB0AFBVV95cUxNN3E5LXcwcVFvQ1NrZDMwczJZb3k0Z0h0TGQxcFhGbkJkcEppT2RrNDNCS3pUcE45NExmcHpPUjRkOGh5bUNTTThGN21iOFNfUWh3SXJyaENIOVdieFJHQjRFcjlkUHpIUks5OTVfUDNvc0puMXBrX2MydmVaUmstRVVUMnJpcXF1WnlPaTN3RkZTUmt5M3EycENQUjhLNFE2VXd5VWlxdGQxa2c3VGVyNGhFWVU4TmlTejFPYk5lSHFpMmZKdTNpNTI2S2RwVW1x?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "572af9d5fee7",
-      "title": "'Tenho 22 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença' - BBC",
-      "published": "2026-12-07T11:19:16+00:00",
-      "summary": "'Tenho 22 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença'&nbsp;&nbsp;BBCVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UzdzNWpDSjA5MjBrTm1ueUdiYlREMktxZ2FpQ19HTUlySnBUNjc2dlV2WUU1Q0ItZnhyRVZBNXNyODgwWElPT0ZsSXJKc3JYaHhobXJlVjBuU3hrVlNNNGRsQdIBaEFVX3lxTE1ReU1MSmh2LXA5ZHhDQUg0QWw2UnJZZ0xFRTNpd1ZwR0tKc0R2UDkzMXh3eTlhTUZTMjlUdmtqMXlOSzVYcmktSFNZMlJRMjZna0ItVHFHd3puOF9WamFIZkIyY1NUc191?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b37f4182038d",
-      "title": "Índia emite alerta para vírus Nipah após pessoas passarem mal com bebida - CNN Brasil",
-      "published": "2026-12-07T05:02:15+00:00",
-      "summary": "Índia emite alerta para vírus Nipah após pessoas passarem mal com bebida&nbsp;&nbsp;CNN BrasilNúmero de mortes causadas pelo vírus Nipah na Índia sobe para 5&nbsp;&nbsp;CNN BrasilÍndia alerta para vírus Nipah após consumo de vinho de palma contaminado&nbsp;&nbsp;Valor EconômicoNipah: Índia investiga novas infecções por vírus com letalidade de até 75%&nbsp;&nbsp;Portal Mie'Toddy de palma' pode ter provocado surto de vírus Nipah na Índia, que já deixou 5 mortos&nbsp;&nbsp;UOL Notícias",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHN4Q19hSjBuWXloUmVlcU8zemc0aEpVUVE2NDhnQzNNZUVlQXpzTnR1ejBsZWZjSm9VREh3eEVoTXpzNnRuakVEVWx3MXVoNmktb19QV1hncng1OWVqM1lqdUFoVTBoczlGajBMc1J0emFTM0FfUWZKVkVVX25pUlNNSGRRWGhILW4wYjUtSGVnUHprWTRCam5IUGVqMlM1X0RsZkVLZ2VXekRvX2pRYjFVTUhZYjg?oc=5"
         }
       ]
     }

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Propofol. 5 indicações previstas."
 permalink: /news/propofol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Propofol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Propofol?">
-<strong>Propofol</strong> tem atualmente <strong>5 notícias</strong> e 5 indicações previstas.
+<strong>Propofol</strong> tem atualmente <strong>16 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,77 @@ Esta página combina as indicações previstas por IA para Propofol com as notí
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (16)
+
+### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Pessoas com Tourette podem não ser reconhecidas como PCD; neurologista explica critérios - JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
+
+---
+
+### [Por trás dos tiques: o que acontece no cérebro de quem tem síndrome de Tourette - JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
+
+---
+
+### [O influenciador Samuel Santos, conhecido como "Repórter Tourette", fez um apelo ao presidente Luiz Inácio Lula da Silva (PT) após o veto integral ao projeto de lei que reconheceria todas as pessoas com síndrome de Tourette como pessoas com deficiênci](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zeWl2N0dsTTZqX0RjNG5laF9La3BEbjNVNGNYZ2hNQU1PUUFYQ1hGOHlHdTBQb053Q3NlTlBtaFpvVzd4ZGdwWVRzbHRURTNpWnRjUGdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zeWl2N0dsTTZqX0RjNG5laF9La3BEbjNVNGNYZ2hNQU1PUUFYQ1hGOHlHdTBQb053Q3NlTlBtaFpvVzd4ZGdwWVRzbHRURTNpWnRjUGdB?oc=5)
+
+---
+
+### [Governo Lula veta lei que dava direitos de pessoa com deficiência para quem tem síndrome de Tourette; entenda - Agência GBC](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWGRrbXFBSm1hQTBwMk9LeFpPOXdXMVdObGlDYk1Tb2E3RnBTWFY3enlvZ3pneTJtX0pTT21YcWcyR0xLaTQyemRXOFNpY3hjYm1US3cyNTZDNkYxb1BGWF9oX2pNZUxGQk1QQlM2NWk3VmUybEcyWXdMcWhRc01RV05oM0pJWThObDZycVlaRnNHSGtqUWtFeXVERDNxYTJYZnJUdFBWYXRoY2MyZlhmSXl4Y2x6RGh0U3RuZlVscTdrY0dZaFZISHBodEhhS1QzcUpCOEdPOGdSODQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Agência GBC](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWGRrbXFBSm1hQTBwMk9LeFpPOXdXMVdObGlDYk1Tb2E3RnBTWFY3enlvZ3pneTJtX0pTT21YcWcyR0xLaTQyemRXOFNpY3hjYm1US3cyNTZDNkYxb1BGWF9oX2pNZUxGQk1QQlM2NWk3VmUybEcyWXdMcWhRc01RV05oM0pJWThObDZycVlaRnNHSGtqUWtFeXVERDNxYTJYZnJUdFBWYXRoY2MyZlhmSXl4Y2x6RGh0U3RuZlVscTdrY0dZaFZISHBodEhhS1QzcUpCOEdPOGdSODQ?oc=5)
+
+---
+
+### [Lula veta integralmente projeto que reconhece síndrome de Tourette como deficiência - ICL Notícias](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUJpM2JpN09TNFpUZmV6aC1ON2NjeFFqSGpjck53M2RBQjZCNFhnY1RDQUpQVXltSTc5ckdDdV95ejNGQ2lJeHhsdF9wMDBQbE1uM1lMaFJjNzdxaDRKdVdHdlJ2RFhZazhDSnVNYnpmeVhwZmVnX0QwTzQ5ZXZvcw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUJpM2JpN09TNFpUZmV6aC1ON2NjeFFqSGpjck53M2RBQjZCNFhnY1RDQUpQVXltSTc5ckdDdV95ejNGQ2lJeHhsdF9wMDBQbE1uM1lMaFJjNzdxaDRKdVdHdlJ2RFhZazhDSnVNYnpmeVhwZmVnX0QwTzQ5ZXZvcw?oc=5)
+
+---
+
+### [O que é síndrome de Tourette e por que Lula vetou equiparação a deficiência](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnVxU3lwS09tWnFCbTJKWExiSldsRFlwMl84aW5aZWhOa0k5R0F6Y0YzMTVKQ2dNMmp5bXhBLUZnUks2b1pjSzh0Q0FZdjNodGRKSnozOXloNFhXZnJwMnZDaEl4VElhNHV1anpYaGQ3blhsaE0tOTBXV3RoUi1MR0p3Yk5FVTFPU0FfaDNGVTdmUDZVMG51UElhX2hlc0c5ZDU5RFRFNHJ6aFR4SWgtVVB3UUsxd3EtcENlc2lDbF9Zc2Nla1lTUW9CZmVDdXZEUjZiZU93?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnVxU3lwS09tWnFCbTJKWExiSldsRFlwMl84aW5aZWhOa0k5R0F6Y0YzMTVKQ2dNMmp5bXhBLUZnUks2b1pjSzh0Q0FZdjNodGRKSnozOXloNFhXZnJwMnZDaEl4VElhNHV1anpYaGQ3blhsaE0tOTBXV3RoUi1MR0p3Yk5FVTFPU0FfaDNGVTdmUDZVMG51UElhX2hlc0c5ZDU5RFRFNHJ6aFR4SWgtVVB3UUsxd3EtcENlc2lDbF9Zc2Nla1lTUW9CZmVDdXZEUjZiZU93?oc=5)
+
+---
 
 ### [O que é a síndrome de Tourette? Entenda por que Lula vetou o projeto que a reconhecia como deficiência - O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
 
@@ -46,6 +116,46 @@ Esta página combina as indicações previstas por IA para Propofol com as notí
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
+
+---
+
+### [Decisão sobre síndrome de Tourette passa pelos 16 deputados e 3 senadores de SC após veto de Lula e mantém avaliação no SUS - ND Mais](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMlhIX2F0c2pQUjNnUXlZWWh4RDlxZk5jM2hGZU14TE5iN1ltVUxRSVh0bFdRS1ZSNnlDOHNKTzlZczItUnpUT193b3BXTnFrTk12U0JzMzNBYTV2NzRnMjBKTWo3YkFSWGlXTGdEMmVON3VBVjZ4dzNjS0ZheGFZeVphaDduSm43U01oOWt4TEcxS2k3Wk1xRnNDcVJUWFdpWGpMbE1DdDJUdVExQ2JQUVhvQ1F3SjFJaVlBNVBaOWx6NWtmYUtjSG00VHJ2MTZReW9Gc2poWWdIRHdDQVA3cEtkeWc5TEdOUjVR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMlhIX2F0c2pQUjNnUXlZWWh4RDlxZk5jM2hGZU14TE5iN1ltVUxRSVh0bFdRS1ZSNnlDOHNKTzlZczItUnpUT193b3BXTnFrTk12U0JzMzNBYTV2NzRnMjBKTWo3YkFSWGlXTGdEMmVON3VBVjZ4dzNjS0ZheGFZeVphaDduSm43U01oOWt4TEcxS2k3Wk1xRnNDcVJUWFdpWGpMbE1DdDJUdVExQ2JQUVhvQ1F3SjFJaVlBNVBaOWx6NWtmYUtjSG00VHJ2MTZReW9Gc2poWWdIRHdDQVA3cEtkeWc5TEdOUjVR?oc=5)
+
+---
+
+### [O que é a síndrome de Tourette e por que Lula vetou o projeto que a reconhecia como deficiência - ND Mais](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlVrWlNFRjlHRkVyYjhwN19aUUpiaUpBSEhrLWJTWktSOG1qMWNoMU03LWw4OG1yblBsNjY0SXgzUTN3aEVKeDhQb2o3NUpUOXZmS1lRejZvOVJvcU95MG9TWUNvcUYzSTAycGZhRnI1M0YtcGFNTHpmcWJXY0dTNXRLTC0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlVrWlNFRjlHRkVyYjhwN19aUUpiaUpBSEhrLWJTWktSOG1qMWNoMU03LWw4OG1yblBsNjY0SXgzUTN3aEVKeDhQb2o3NUpUOXZmS1lRejZvOVJvcU95MG9TWUNvcUYzSTAycGZhRnI1M0YtcGFNTHpmcWJXY0dTNXRLTC0?oc=5)
+
+---
+
+### [Lula veta reconhecimento da síndrome de Tourette como PCD](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kMkVfYkJPNkNiS2Y0eTA0dkNVcWVVdFRpeW5pSTBoaG9KYldrbEtXQzdIZ29PWHVDMVRxUVVsX3l3NFVwRTh3Q1ZIR3JCb09IZUZfcnQwX3hYYkthUHJZbi11U0d3X2hOZWZ3aXZtYnJ4WjN4d3BpUGR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [40graus.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kMkVfYkJPNkNiS2Y0eTA0dkNVcWVVdFRpeW5pSTBoaG9KYldrbEtXQzdIZ29PWHVDMVRxUVVsX3l3NFVwRTh3Q1ZIR3JCb09IZUZfcnQwX3hYYkthUHJZbi11U0d3X2hOZWZ3aXZtYnJ4WjN4d3BpUGR3?oc=5) · [sentidohorario.com.br](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVlfanZJVEtIa2xIMDNZRGtaLXVoZkZEYXJIbHlPNjc1aFF0WW0xVDFuNHJxLTdVXzhJQnpscG5JTG44UnBxbDRUU0R1N1IwOWljM3Z2SF9JUzVOQ3RySllFeV9hZk01SlZVdmhSLXNldmtJakUtSmJzczRiNElPeWxIem5KYUJvR3BPVWJsWFJVaWpmYkpsOXd1dnhNRFR0ak9UVk9fRWVGRzg?oc=5)
+
+---
+
+### [Lula barra projeto que reconheceria Tourette como deficiência - Diário do Poder](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUZxX3dhYlRlRWR0RnpVUEVWYnZoTDlWem1MY3JYUzNwM29PZUNES2d0TUFGMHRlcXhneTA3U01WeFdHQjM4aTNYblZ3S2x2MUg5c2daanh2Z1ZNSzI2YUZWY2o0UXVwMzdkM3ZGTjNBWFZNTlJZLWtzeGNXellvYTk0RzlKc3JVYklsTXdfaVVUT0lnaUx3UV9DbzIwTkpjTUdKN2tBVjJLSEJHc2hpSlVWUFVhLVlPcUHSAb8BQVVfeXFMTlJjVnh5dHRyNEEwdi1iQjJkQTlhV3QtSnFuenFuYUFmVU5zTFZoSnZvdVlRUjRKY3lnbVFmaWcweUNaZWExbG96WVhoTDM2czNZc2NibWRlUDc3UThsZ0JZUTAwQ1lTbFJUMmFqY0dKLS1zdXhiNmJBb3lHS080dWJXMUpxeTMtckh6SjhucFVnSU9LSXRDU3BtcExINExzLUZIUGlpQWI1aVRnMGpQdXFGWURpT2RPcUxaT1NjRWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Diário do Poder](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUZxX3dhYlRlRWR0RnpVUEVWYnZoTDlWem1MY3JYUzNwM29PZUNES2d0TUFGMHRlcXhneTA3U01WeFdHQjM4aTNYblZ3S2x2MUg5c2daanh2Z1ZNSzI2YUZWY2o0UXVwMzdkM3ZGTjNBWFZNTlJZLWtzeGNXellvYTk0RzlKc3JVYklsTXdfaVVUT0lnaUx3UV9DbzIwTkpjTUdKN2tBVjJLSEJHc2hpSlVWUFVhLVlPcUHSAb8BQVVfeXFMTlJjVnh5dHRyNEEwdi1iQjJkQTlhV3QtSnFuenFuYUFmVU5zTFZoSnZvdVlRUjRKY3lnbVFmaWcweUNaZWExbG96WVhoTDM2czNZc2NibWRlUDc3UThsZ0JZUTAwQ1lTbFJUMmFqY0dKLS1zdXhiNmJBb3lHS080dWJXMUpxeTMtckh6SjhucFVnSU9LSXRDU3BtcExINExzLUZIUGlpQWI1aVRnMGpQdXFGWURpT2RPcUxaT1NjRWM?oc=5)
 
 ---
 

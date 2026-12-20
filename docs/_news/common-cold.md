@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre resfriado comum (common cold)"
+title: "Notícias sobre gripe comum (common cold)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre resfriado comum (common cold). 4 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe comum (common cold). 5 notícias, 3 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# Notícias sobre resfriado comum (common cold)
+# Notícias sobre gripe comum (common cold)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre resfriado comum (common cold)?">
-<strong>resfriado comum (common cold)</strong> tem atualmente <strong>4 notícias</strong> e 3 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre gripe comum (common cold)?">
+<strong>gripe comum (common cold)</strong> tem atualmente <strong>5 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «resfriado comum» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «gripe comum» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «resfriado comum
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
+
+---
 
 ### [O rinovírus causa o resfriado comum: mesmo crianças saudáveis ​​não estão imunes ao risco de ficarem doentes.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDVBSHN3V2dwSmdhOGJ0TTdmQjQ4RnJiZGMtMlFfd1ZNN19EWlAwX3ZxTFd6eWNYUmRmMjZHOVRqQjhoZDZjRVpCbldvSDlyNkNRQ1oxdVZ4RW1uWmxqaC16VDdxV192WU05OTRGaXNMOFdnTjAyQklWd3Y1aG93bGp1ZnBvZlM2a2xsWDZTRklYSVFVWm94d25COHU1TnNzcmRjTw?oc=5)
 

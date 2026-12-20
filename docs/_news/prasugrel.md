@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prasugrel. 9 indicações previstas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prasugrel?">
-<strong>Prasugrel</strong> tem atualmente <strong>14 notícias</strong> e 9 indicações previstas.
+<strong>Prasugrel</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina as indicações previstas por IA para Prasugrel com as not�
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (18)
+
+### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+---
+
+### [TCE-MT destaca redução do abandono da hanseníase](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+---
+
+### [Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
+
+---
+
+### [MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
+
+---
+
+### [Capacitação da Força Estadual do SUS reforça diagnóstico precoce da hanseníase e da doença de Chagas na região de Divinópolis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRlpBXzBfcDNzNXVHWV9DbFhSZ2YwOUstT0xYVWkyT3RhUHVaZ0hKOEJvalo3V2MxZlpraEdadHE2aTJoSEJKOERLTVJiMW5VZHh2d0VQRnFGVmUwS0JNM3BYNGl5RklJWmtHNm9SZ2pfVVlCX3AzOUhrTEpGR1VLS2RldnFHTFl6NXEzWkw3eWlOOUpzSkU0U1Z3bHZidWlESEQyYmV4NFBqSHB3ZkdHUjY2Si1DOVE4YzJsQTU5VXJsWDIxMnRDbDRieTgzRG1fbG5qblFPU1FUSGxldUJPQmF4eS12VzkybzRsNklQTF94TEZCQ1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hanseníase</span>
+
+<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
+
+Fonte: [Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRlpBXzBfcDNzNXVHWV9DbFhSZ2YwOUstT0xYVWkyT3RhUHVaZ0hKOEJvalo3V2MxZlpraEdadHE2aTJoSEJKOERLTVJiMW5VZHh2d0VQRnFGVmUwS0JNM3BYNGl5RklJWmtHNm9SZ2pfVVlCX3AzOUhrTEpGR1VLS2RldnFHTFl6NXEzWkw3eWlOOUpzSkU0U1Z3bHZidWlESEQyYmV4NFBqSHB3ZkdHUjY2Si1DOVE4YzJsQTU5VXJsWDIxMnRDbDRieTgzRG1fbG5qblFPU1FUSGxldUJPQmF4eS12VzkybzRsNklQTF94TEZCQ1E?oc=5)
+
+---
+
+### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+---
 
 ### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
 
@@ -160,26 +220,6 @@ Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
 
 Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
-
----
-
-### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
-2026-11-18 <span class="news-indication-tag">artrite</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
----
-
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
 
 ---
 

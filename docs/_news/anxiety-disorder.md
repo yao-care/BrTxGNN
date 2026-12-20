@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 27 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 30 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>27 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>30 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,39 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (30)
+
+### [Natal: como lidar com a ansiedade social — 'Entro em pânico em festas'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTEZ3dWpCRlVCQUdHbDFIZWY0ZEdOdWpmNWhkaWI5blZsUTZpRFdxV1llSXV2STVWYnRxSk81RjVBSW9EaENjVlNwYktBd196Y3FnNS1mNGpkRdIBaEFVX3lxTFBLSnh1cWt3N2liazRKUzZYNlFaTWJjb2xZZlJKWGRtTV9JVmowdTU0eWlwT2lWaG5lZUdfM3RtTnMxRENpSXR2alh0by1XeURIeHhSZHplcVFnRjhKV0ZWTV9WV2djTW52?oc=5)
+
+2026-12-17
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UV25GR1JQb3VfTEZ3dWpCRlVCQUdHbDFIZWY0ZEdOdWpmNWhkaWI5blZsUTZpRFdxV1llSXV2STVWYnRxSk81RjVBSW9EaENjVlNwYktBd196Y3FnNS1mNGpkRdIBaEFVX3lxTFBLSnh1cWt3N2liazRKUzZYNlFaTWJjb2xZZlJKWGRtTV9JVmowdTU0eWlwT2lWaG5lZUdfM3RtTnMxRENpSXR2alh0by1XeURIeHhSZHplcVFnRjhKV0ZWTV9WV2djTW52?oc=5)
+
+---
+
+### [Jovem de Tarauacá com deficiência intelectual leve, TDAH e ansiedade conquista dois diplomas pelo Ifac - Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+2026-12-16
+
+Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdGMTJObjFTV09rZEUyd3JkLW14TU15SmozX29DNzR5WGlkeVZSNW5VT1RZU09DbmZiZHNZd0RrR1czTGpSZV9DSlZLUUFxcllaTlo0OFFUV2xoRXhPcWo3UHZuQm85NXAwSXZVLUstTjYyaXdYcGwwSlE4Yk5yZ1BMc1c0R1hFVEhWdTBCUEh2NldmMFprc3ZPVkpRZ0F3M3F6MEVBazlLQWkzSE53SE52bjkzTTJhNldoSzE3dGZqRGZMLU9NbQ?oc=5)
+
+---
+
+### [Ansiedade com IA passa de preocupações com demissões para medos existenciais - Money Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVzazg5MWlBd0trNFZwSEw5RDJ1azdsemU3QjN1MXU1dE9id2hHeTR3OHV6T3BnNzZuc2c2eDhaLTVIcm1SNjFJYUU4NGJoeFdGQ3FCdlA0cDZWUDhSMUZ0MkM2TXBlYWpWVWVMb1hMNVVyVER0cmpiQVh3cDJocjFsMVVQdmRaQW5JcmIySzJncUhuU0FSclkyc2t5d2hNR3NlZ0RrYm15cjRDWmxtbkZvQUthb28?oc=5)
+
+2026-12-16
+
+Fonte: [Money Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVzazg5MWlBd0trNFZwSEw5RDJ1azdsemU3QjN1MXU1dE9id2hHeTR3OHV6T3BnNzZuc2c2eDhaLTVIcm1SNjFJYUU4NGJoeFdGQ3FCdlA0cDZWUDhSMUZ0MkM2TXBlYWpWVWVMb1hMNVVyVER0cmpiQVh3cDJocjFsMVVQdmRaQW5JcmIySzJncUhuU0FSclkyc2t5d2hNR3NlZ0RrYm15cjRDWmxtbkZvQUthb28?oc=5)
+
+---
+
+### [Ansiedade ou problema cardíaco? Veja como diferenciar os sintomas e quando buscar ajuda - Jornal Correio](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUy1iNWpHLXNFcFBDcG5JUERRUTNzRmNhd21GSGNyZmVZWDRfZ1U3blNwdi1kZlJqWC1MZXRXdTcwZUVMYWxseWJEcHdrcjZ0WTh5MGRNXzhMcTFTNHFNcGJPUDRkUnl0VldNSmxQYUR6Snc3SGFPMTBEUkJFQTNhS3pvUFB5NFVRNG1fbUJEdUVfbXh0UjAtQlFxR25VRDJfMWhpRnZ5QkZCVlJBLXV0cFJZRmc4RWcwaHFlZHFNUmw5MElrdHZSMzd0SQ?oc=5)
+
+2026-12-16
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUy1iNWpHLXNFcFBDcG5JUERRUTNzRmNhd21GSGNyZmVZWDRfZ1U3blNwdi1kZlJqWC1MZXRXdTcwZUVMYWxseWJEcHdrcjZ0WTh5MGRNXzhMcTFTNHFNcGJPUDRkUnl0VldNSmxQYUR6Snc3SGFPMTBEUkJFQTNhS3pvUFB5NFVRNG1fbUJEdUVfbXh0UjAtQlFxR25VRDJfMWhpRnZ5QkZCVlJBLXV0cFJZRmc4RWcwaHFlZHFNUmw5MElrdHZSMzd0SQ?oc=5)
+
+---
 
 ### [Jejum Prolongado Pode Aumentar Sintomas de Ansiedade e Depressão, Revela Estudo Inédito da Universidade de Münster na Alemanha - Repórter Maceió](https://news.google.com/rss/articles/CBMi7AFBVV95cUxObEEzdXA2WGlDTHlXaEJHSE02bWNXTmJ2VmQ5Wl9qMmRtR2oxSDdfN0tkOTZjZngyaUFSdW9zWk15VWJCdnhPbHZUOHY4UlVGdzF6QVJ2YWtmWUx4T1Fmb2Z1N0hxeGxoRTFRSlI5RTcwM2RnenBjYWpacW9mcDlNQS1WRFl6WDI1UVVVdU05dFZHeTJkRmVzNl9jeTNpOV8tbG1xZ0lvblI4UDhfWFIyUTk5RnR3MHNqREw4QU5lNlAycldhblVrNWFzY2FLS1Y0cGRPWDhvTGNaNzVfU2VyRFE4OUp3ZnVJMmR3MQ?oc=5)
 
@@ -245,14 +277,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2
 2026-11-23
 
 Fonte: [Jornal da USP](https://news.google.com/rss/articles/CBMisgFBVV95cUxORjBzV0gtTEhzbVMtNkdGa213Nkl2UV9oWGJOQUYyekNDdDVnSEN0bXdpN1BRcW9XY0tvVDFhampSOC12cE52WGIxc1ZYTmpVMkxoUTUyTU10RXNneVJGS1Q4UE9RUUkxTVlUbXNiQzdoTUlTMFNtWTkwQ3czblZReV9OSjhVdGIwb1VjWndpNUN0U3F6Rl9lU1RqRmNsM0t1bDF0dmlhNjZuMFFsVGVLWDhn?oc=5)
-
----
-
-### [Estresse e ansiedade: conheça 5 alimentos que podem ajudar a melhorar o bem-estar - ICL Notícias](https://news.google.com/rss/articles/CBMid0FVX3lxTE1LVkR6U1RNX0FNN2g3a0lJZVBmam53eHBLRlhFYU5iVjlYdmEyNUk1djlwczd5enItZ180UXdvZV80WkpldWRoRDhITWs0eHZ0eWtGcW51RVBZUTVvOXQ4M1RjcnlNMnZsSFVxSHB1NS1oUVE0Rk9R?oc=5)
-
-2026-11-14
-
-Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMid0FVX3lxTE1LVkR6U1RNX0FNN2g3a0lJZVBmam53eHBLRlhFYU5iVjlYdmEyNUk1djlwczd5enItZ180UXdvZV80WkpldWRoRDhITWs0eHZ0eWtGcW51RVBZUTVvOXQ4M1RjcnlNMnZsSFVxSHB1NS1oUVE0Rk9R?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>10 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>14 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,54 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Sarcoma de Ewing (Ewing sarcoma)</li>
 <li>Linfoma Folicular (follicular lymphoma)</li>
-<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metástase</span></li>
+<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 câncer metastático</span></li>
 <li>malignant spiradenoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (14)
+
+### [Operação Metástase mira liderança de organização criminosa no Rio Grande do Sul - Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
+
+---
+
+### [Operação Metástase prende 34 pessoas e cumpre mandados em Torres contra organização criminosa](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1MOW02VlpCSGlycEc0dTQwakNhdzlLTmR2eVhSTkdKaUVYWWxtVWJia1JMQkRhdUo3ZDJkbFdsOE1kV09mSlk3TkVNdWVodzBrc2pZR1FYWmk3d0V1dHJzWk9RaHptRmdoLUZ2d3hxZVhlMklKaEoyUkY2bl8wdVpBWlRfM2J6NjcyVFlQRkM2MUV2WG9MMG9IbGc1UERLaXBKczRrVWRpWjJQQUpmM19wcjl2X1BULXhWeldUZmM5NFZONlIzd21YSjhXcGE2QlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [www.radiomaristela.com.br](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1MOW02VlpCSGlycEc0dTQwakNhdzlLTmR2eVhSTkdKaUVYWWxtVWJia1JMQkRhdUo3ZDJkbFdsOE1kV09mSlk3TkVNdWVodzBrc2pZR1FYWmk3d0V1dHJzWk9RaHptRmdoLUZ2d3hxZVhlMklKaEoyUkY2bl8wdVpBWlRfM2J6NjcyVFlQRkM2MUV2WG9MMG9IbGc1UERLaXBKczRrVWRpWjJQQUpmM19wcjl2X1BULXhWeldUZmM5NFZONlIzd21YSjhXcGE2QlE?oc=5)
+
+---
+
+### [Operação Metástase prende 34 pessoas em ação contra grupo investigado por tráfico e comércio ilegal de armas - Studio Notícias](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY0ZZVUVhZHpuam02QmxqZy1IUGxIY21Ga0Q5QjdBbVg3WlZ0LXBwOGZvdVZZSnhpMEdEZzl3Yng0c0dvS1BOc2l3bFVoc2hxZWxRNDlFWjZmZkZldXRJWEVWdDZiZFU1VFBRTllMbVVUR2trTzVNaXdKeDBSNzJXd0ZXNU9WbE5LQXNyUkRhNFZOUFY2OUZjM212X0xKVTl4MWVnaS1UczEteDVNX25NU1ZnN2dySEVpcF8yU29RREtWdHZrd2p1T0E2blhZbEVaT0NQSi1xajJOQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Studio Notícias](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY0ZZVUVhZHpuam02QmxqZy1IUGxIY21Ga0Q5QjdBbVg3WlZ0LXBwOGZvdVZZSnhpMEdEZzl3Yng0c0dvS1BOc2l3bFVoc2hxZWxRNDlFWjZmZkZldXRJWEVWdDZiZFU1VFBRTllMbVVUR2trTzVNaXdKeDBSNzJXd0ZXNU9WbE5LQXNyUkRhNFZOUFY2OUZjM212X0xKVTl4MWVnaS1UczEteDVNX25NU1ZnN2dySEVpcF8yU29RREtWdHZrd2p1T0E2blhZbEVaT0NQSi1xajJOQQ?oc=5)
+
+---
+
+### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
+
+<span class="news-basis">Relação: “leucemia mieloide crônica” → indicação prevista «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fonte: [Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
+
+---
 
 ### [Quando o cansaço é sinal de leucemia mieloide crônica? - Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
 
@@ -47,6 +87,16 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <span class="news-basis">Relação: “leucemia mieloide crônica” → indicação prevista «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 
 Fonte: [Colatina em Ação](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpPMVB5WnJtNTFQZTVhbV95MGJlMXVaWWhwSjFkbko3WVA3cldiX3loS0d6eks4enF4Z1diTTlaZVJaSkdnczZBaTFaaXJmYUhodlc5ZUJyMFRkcXNjekViZk55YXdTOHIydFlJNHRsNTcwSkc5U2xUblExckxpNFdkME9XMXR5d0dSNEZkYUtlSDdkRHhyLU9yOA?oc=5)
+
+---
+
+### [Maratonista confunde coceira com alergia e descobre linfoma de Hodgkin - Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">linfoma</span> <span class="news-indication-tag">linfoma de Hodgkin</span>
+
+<span class="news-basis">Relação: “linfoma de Hodgkin” → indicação prevista «Hodgkins lymphoma» (L5)</span>
+
+Fonte: [Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
 
 ---
 
@@ -127,16 +177,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNm
 <span class="news-basis">Relação: “câncer metastático” → indicação prevista «metastatic neoplasm» (L5)</span>
 
 Fonte: [Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
-
----
-
-### [Metástase desaparece no primeiro paciente tratado com nova vacina russa contra o câncer - Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
-
-2026-11-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span> <span class="news-indication-tag">metástase</span>
-
-<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
-
-Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
 
 ---
 

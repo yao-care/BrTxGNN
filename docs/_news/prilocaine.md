@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prilocaine. 10 indicações previstas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notícias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prilocaine?">
-<strong>Prilocaine</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Prilocaine</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ Esta página combina as indicações previstas por IA para Prilocaine com as not
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
-
-### [A gripe passou, mas a tosse e o nariz entupido continuam? Veja o que fazer e quando os sintomas vão embora - O GLOBO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5)
-
-2026-12-12 <span class="news-indication-tag">gripe</span> <span class="news-indication-tag">rinite</span>
-
-<span class="news-basis">Relação: “rinite” → indicação prevista «rhinitis» (L5)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOei1sWkVxR0x5eHBBTlZEOHFheTRQSXdZOEI0UFVJLVpYMkEzVlVrVi0tTmluYzhsQkdzUTRuUTg5VzBNNDZUdURYOWdXd0lic2hkVGZsdXJ1dk1ZbHNhODd4MlJBQXpTWkY4X0F3YzFJZ0k5dEZkb3AtaFVmekxmX2dSc2pCZ2ljaUw1NjFjNldvdVRZazNRZnZQZmxwb1JZU0Z5U2txcV9YUERqMTRhNnZvZmpyRi0yNlNTSkg3ekFnLVZ5ZTAyV0V6U1ozRjNoa3piSVlCY3FxVVpLVG1ZN21VdVAxdDl2dDdmSHRwMGJ4d9IBgAJBVV95cUxOXzVFVVJqazB5UWtIMmVJSlV3QzhvX2h0TkhwUXZxcDhRV1p4dXp3NUtfTkNlSkRVZWdIVVJCYkNNdUYwSzVnaDlBWklMdlkwbWFfSHhRVFEycHl2R1AxUzVJUzBsX05lX1NRYlhSUHZxSXBDUC1XUkQzZDVXR3UzYmVZVWNscWl4NTVEVVFMdGQzTDEyVlViQmRqZUc4WHo4X1l1WU1EMlhxaTlJV3JnTzhOMXFWM1RpRW52UTFTRVlPSF9rWWt1ZVhUcV9fZC1zY1J2WW5YN3ZQUW9odURuZVhMYTMxME16cnZDb1pEeWM1Mk1uREhhSUM0NHVMOHI2?oc=5)
-
----
+## Notícias relacionadas (8)
 
 ### [Lívia Andrade relata internação por neuralgia do trigêmeo - Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3k2eUEtdlhwdTUtdGM3VHBTYVJCWVVBcWNmTVRQQWJjVGRjaDFheVBoNzQ0U296VXJNNEdGYU9DdWNHRDdHVjQyYV9Kd2UxNmgxU1dNMXNhZTk5VUVHQl9GMnhJVV9NVFhrRnNJMkMybXdQWFB4UnZWSkhseUlzTDhFUTU0b1NkZ2RRNzhzajJXa0RPVzZzVTJtaw?oc=5)
 

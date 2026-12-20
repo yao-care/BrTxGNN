@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 14 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 31 notícias, 7 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>14 notícias</strong> e 7 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,143 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (31)
+
+### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+2026-12-18
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae se reúne com trabalhadores do SAAE de Bom Jesus da Lapa](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae visita servidores do SAAE de Macaúbas para debater concurso público e avanços na pauta de reivindicações da categoria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+---
+
+### [Gota D'água - Câmara aprova projeto de Joseildo que reconhece água e saneamento como direitos humanos](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+---
+
+### [Gota D'água - Água é direito avança com aprovação na Câmara dos Deputados](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+2026-12-17
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+---
+
+### [O Departamento de Construção da província de An Giang está participando da campanha de doação voluntária de sangue durante o Tet (Ano Novo Lunar) e o Festival da Primavera de 2027, com o tema "Doar uma gota de sangue durante o Tet - Adicionand](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
+
+---
+
+### [Combinação da medicina tradicional e moderna no tratamento da gota e do AVC.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+---
+
+### [PCJ de Pirassununga deflagra "Operação Colombian Bank" contra agiotagem “gota a gota” e prende suspeito em flagrante por lavagem de dinheiro - Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+2026-12-17
+
+Fonte: [Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+---
+
+### [Pacientes com gota desenvolvem deformidades articulares e insuficiência adrenal devido ao uso de medicamentos não regulamentados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+---
+
+### [Zé Gota homenageia policial militar e empresário com título de Cidadão Barra-garcense VEJA VÍDEO - Araguaia Notícia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODN0Q2tOQTZXWUNmcmNBcXBKU0VkY3B2RVctRWNDRzc5Z1IteWZiTFNSM1N0aVdMUzVIWEJaZEJXckdRdEo3d05aT1ZTVUhMeHpkSDlzaS1IVmlxX3cwWmtjbFNpbm1XNXVIZzlSUU5uaFBscTE1d1o1NzRrU3hINk9MX2I5TFNTd1pYVnhaT2ZxWmVnazVDeFVMWW1aYWg3YVVzYTEtaWZXamIyTWhYRGhBU293XzdhV1NfeTk1Q0kwLVd4ZDJrampVeU0?oc=5)
+
+2026-12-16
+
+Fonte: [Araguaia Notícia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODN0Q2tOQTZXWUNmcmNBcXBKU0VkY3B2RVctRWNDRzc5Z1IteWZiTFNSM1N0aVdMUzVIWEJaZEJXckdRdEo3d05aT1ZTVUhMeHpkSDlzaS1IVmlxX3cwWmtjbFNpbm1XNXVIZzlSUU5uaFBscTE1d1o1NzRrU3hINk9MX2I5TFNTd1pYVnhaT2ZxWmVnazVDeFVMWW1aYWg3YVVzYTEtaWZXamIyTWhYRGhBU293XzdhV1NfeTk1Q0kwLVd4ZDJrampVeU0?oc=5)
+
+---
+
+### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+2026-12-15
+
+Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+---
+
+### [Declarações públicas de Hamilton foram gota d’água para decisão de Vasseur na Ferrari - Grande Prêmio](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2FQa3VLNnpvMGVyend5WHV0UEFCTTB3bm93Uk96RXBlYXBZRWE2YXpBVFJueGFlcDZMT0J5dkNRNzZmNG1lSEFjQ1oxUE9jemFTNjFlSVl4dUZjNVBYMnNiWTR0dEo1UzgzTjVRc05hUm5fczZvMk1zZ0NscnplV2JULVlXOTE0ZDZub3pWVFItdzlzS3QyS1NzaHQ4cll0akpqQ01GRVFLamYwMGs2Mnh6cXhPcFU?oc=5)
+
+2026-12-15
+
+Fonte: [Grande Prêmio](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2FQa3VLNnpvMGVyend5WHV0UEFCTTB3bm93Uk96RXBlYXBZRWE2YXpBVFJueGFlcDZMT0J5dkNRNzZmNG1lSEFjQ1oxUE9jemFTNjFlSVl4dUZjNVBYMnNiWTR0dEo1UzgzTjVRc05hUm5fczZvMk1zZ0NscnplV2JULVlXOTE0ZDZub3pWVFItdzlzS3QyS1NzaHQ4cll0akpqQ01GRVFLamYwMGs2Mnh6cXhPcFU?oc=5)
+
+---
+
+### [Gota D'água - Um resgate histórico à luta do companheiro Raimundo Coutinho](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkVvYlFvTHFkbmp1Yi1FcS1VTDJkSkxtNjk0aVZqRWlVY2dxUS0tdXVuakNqT2Q5VGU2VkZMUUx2dmlVQ1d5NVNnMnl5YXQyVWZ2eF9uem1QNGdYMTY0RTFLNXNsSUhmOHRyQ2o1dVFCd0V6a2NnWXFFSXRweFlxVmo3T0JGWkVDbUxHNngwSHlJVjRCUGI2Ujk5NFZFdm9HejNtOU1Haw?oc=5)
+
+2026-12-15
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkVvYlFvTHFkbmp1Yi1FcS1VTDJkSkxtNjk0aVZqRWlVY2dxUS0tdXVuakNqT2Q5VGU2VkZMUUx2dmlVQ1d5NVNnMnl5YXQyVWZ2eF9uem1QNGdYMTY0RTFLNXNsSUhmOHRyQ2o1dVFCd0V6a2NnWXFFSXRweFlxVmo3T0JGWkVDbUxHNngwSHlJVjRCUGI2Ujk5NFZFdm9HejNtOU1Haw?oc=5)
+
+---
+
+### [CAVE Summer anuncia Lu & Robertinho, DJ Porps e Gota Elétrica - Tribuna do Norte](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldpMFVoNHprZDNQaWF1ejUxZmxhZmh4SXhGa3BuMjZFdlVLZ0hES2lucVNCVDdtWnpzYWNTRVVfSFBNaWdiSWRCNm1nXzVBd3AtOXdLU1BUMFFvY0VVQXJDV0xTTDEwUWsyeW5PaVhkeGJmU3ZxWXNFSnJNNG5BZURSUWpEMU50dGdXM3FRUUhKUjZhVkNnNW9yY0JPVC1UOFJEN0hBRUlaVWZVRTgw?oc=5)
+
+2026-12-15
+
+Fonte: [Tribuna do Norte](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldpMFVoNHprZDNQaWF1ejUxZmxhZmh4SXhGa3BuMjZFdlVLZ0hES2lucVNCVDdtWnpzYWNTRVVfSFBNaWdiSWRCNm1nXzVBd3AtOXdLU1BUMFFvY0VVQXJDV0xTTDEwUWsyeW5PaVhkeGJmU3ZxWXNFSnJNNG5BZURSUWpEMU50dGdXM3FRUUhKUjZhVkNnNW9yY0JPVC1UOFJEN0hBRUlaVWZVRTgw?oc=5)
+
+---
+
+### [O avião deu a volta ao mundo sem uma gota de combustível e voava de noite com o sol guardado durante o dia - Portal UAI](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFE3b21ib1RTYnBKZTZHS29CX2tISEVnaWtKVlZweElxV3poY3BwRjJyUTd1TWdFeWhMNThBZzZJZ0pQcVZ6R1JzdnBHZGxVV1BfbzVwZl9vb2V4TEFhMklSdjNBV3NlWDY3VE5sbWJvRm9WRE53UjhtSDhSejJrQm53SEw4LXdpQi1qR0xRVlE4VlVQRTBaLWYyeUp1dmJKMG5WY2Z4R2dCUmV2Wm12ZE9RSmhNc0hYY2NidVZJb2tIVnJVS1hGT0hoT3g1OThsQ1dOMUY4b3FBWGFYMUpHeUNYUzF2NHJkSkE?oc=5)
+
+2026-12-15
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFE3b21ib1RTYnBKZTZHS29CX2tISEVnaWtKVlZweElxV3poY3BwRjJyUTd1TWdFeWhMNThBZzZJZ0pQcVZ6R1JzdnBHZGxVV1BfbzVwZl9vb2V4TEFhMklSdjNBV3NlWDY3VE5sbWJvRm9WRE53UjhtSDhSejJrQm53SEw4LXdpQi1qR0xRVlE4VlVQRTBaLWYyeUp1dmJKMG5WY2Z4R2dCUmV2Wm12ZE9RSmhNc0hYY2NidVZJb2tIVnJVS1hGT0hoT3g1OThsQ1dOMUY4b3FBWGFYMUpHeUNYUzF2NHJkSkE?oc=5)
+
+---
+
+### [O que o ácido úrico alto revela sobre a saúde - Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+2026-12-15
+
+Fonte: [Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+---
+
+### [Netafim lança Prêmio Gota de Ouro e mobiliza rede de 300 fornecedores de irrigação no Brasil - Brasil Inovador](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlFEdi1YQ0p2aVNxNnRSTWZtV2ZlaVgwd3drc3AtaTBvWHRwVUxkYmJESUR3X3VWNHZ0WFgzZlVMa1VjaDNmdjhkMGFWWTd4Q2RPNlMya1ViaGZNNGt0RHJYS1Nnd1VDdGZySUktSURzeE9xcnB0OXhHMDZYbnlYZVNNM3Q4eWhTNkRQTzdqSVZ5bmpYamZUWVIwMTZCNm9uMzRXZXlnazVrSmtDbk9XNldZQXpNQXRxVS16dHhGcng?oc=5)
+
+2026-12-15
+
+Fonte: [Brasil Inovador](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlFEdi1YQ0p2aVNxNnRSTWZtV2ZlaVgwd3drc3AtaTBvWHRwVUxkYmJESUR3X3VWNHZ0WFgzZlVMa1VjaDNmdjhkMGFWWTd4Q2RPNlMya1ViaGZNNGt0RHJYS1Nnd1VDdGZySUktSURzeE9xcnB0OXhHMDZYbnlYZVNNM3Q4eWhTNkRQTzdqSVZ5bmpYamZUWVIwMTZCNm9uMzRXZXlnazVrSmtDbk9XNldZQXpNQXRxVS16dHhGcng?oc=5)
+
+---
 
 ### ['Última gota de suor': o que palmeirenses falaram após vitória sobre Toluca](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmhlN0VuNWZvdnpYOEVaQWxwaWcwVlBuSU02ODJyaTQ0VEN2WloyX0dTOHgzd3l4N3pEWktvV1JZVXFiM2dCdl96MmdFcTRoSDVzNEdfTUgyRXF1OVRnVEQ3T05mV2lMN2xDcHJXVnRrUzRjbHpJb1JNRkZqSjZ0Z3hMOXpqTlZZUkZDUjAwcGVTYzBlWUE4ck9WUHBBUlBNQmR1bUNTaGJ1SEd6eW5wb0VSNEdUMmRWYjlPc0tKWUlja3F0T2owVHU3VlNrb1BITmNBcTI4TmtrQjQ?oc=5)
 

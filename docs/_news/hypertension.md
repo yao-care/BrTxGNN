@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre pressão alta (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pressão alta (hypertension). 8 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre pressão alta (hypertension). 10 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre pressão alta (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
-<strong>pressão alta (hypertension)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
+<strong>pressão alta (hypertension)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «pressão alta»
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+2026-12-18
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
+
+---
+
+### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+---
 
 ### [Atualização sobre saúde, 11 de dezembro: Fique atento ao risco de acidente vascular cerebral (AVC) devido à pressão alta durante a estação fria.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTlRRlZWTUtjRmpmVmpsQjRTTmp2cElTcTh4eWpWak1DYTVJWnZxc2lmbkpCY2c3M1U0aGJfSDFOS0liSVRuZFZyLU5DR2xWQWZvYTZLd1RMMU81Q253VzNmTjA1YURHWUQ2UFZxNkRFM2FTU1RnWWpqVktGS0F6QzFPVDNaQXpoREZSUVQyMXE0azItYnpIb25idm5KSG9GbVlXWklWbkdJTTZzWEVGcw?oc=5)
 

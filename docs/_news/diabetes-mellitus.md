@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 6 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 12 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>12 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (12)
+
+### [Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina - Ceará Agora](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5)
+
+2026-12-16
+
+Fonte: [Ceará Agora](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5)
+
+---
+
+### [Os pacientes com hipertensão e diabetes em Can Tho serão atendidos nos postos de saúde locais.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTG5lRHg3dFAyVEM1bGZrQjd3NTVJTTQtOXhPVDZUVnhXOFJXNjVmbTI2ODFjTURRSVVMQWdZNGE1UHhFYy1zeUNvTFd5bjZrbXZ0TEpDblRlQnctTnYzTmVWcHhScl9OT2ZmUUxmWE5JX2pJV1phdk5lak54S2lLZTRiTVM4TVFJV0ZLdGhtclRWUnZ2a0hLTnlFUE5tVzRKNHFJdlVfdzc?oc=5)
+
+---
+
+### [Medicamento para diabetes pode reduzir inflamação vascular em duas semanas](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmkydUt2WDFvemxMMG83SGc4WGtUbmN0QlRvN0FNN3dwQnRBRnVJbHlvdjk2TGpVOTFwR2JlS0JQd05sMkpPZ2Y3UW5weVROSk1tb2hQWGJ4blBmNDgzclMyblE5SFV3MGotb25EOTZPVTVMclgzaXRMSmdJaFljcDlCcTNBRVRhOG5mNWt5SnpVOThMWEs3SC1GLWswQzh2RV9fMllCeW5qaFU?oc=5)
+
+2026-12-15
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmkydUt2WDFvemxMMG83SGc4WGtUbmN0QlRvN0FNN3dwQnRBRnVJbHlvdjk2TGpVOTFwR2JlS0JQd05sMkpPZ2Y3UW5weVROSk1tb2hQWGJ4blBmNDgzclMyblE5SFV3MGotb25EOTZPVTVMclgzaXRMSmdJaFljcDlCcTNBRVRhOG5mNWt5SnpVOThMWEs3SC1GLWswQzh2RV9fMllCeW5qaFU?oc=5)
+
+---
+
+### [Diabetes pode afetar a visão antes dos primeiros sintomas](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW1FZmt1eWlwd0E2SVMtNGdZVDlRQlkxcmh2SXo3Q3d3ei1sdUJ1Qm5DSmo0WUlwSWs3M0pvb05RMTdDQ1ZuQVBrT3dQZEhocHMwWHUwN2R4NWN2NFZNb3pvX0dRSWFWZ2lDeEhhRzhkQzZ3OWx5ZTJyZTU5UUVPNGlDOU9KVEVtdWV3cTJXQmdWMmJvRUE?oc=5)
+
+2026-12-14
+
+Fonte: [diariodenoticias.com.br](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW1FZmt1eWlwd0E2SVMtNGdZVDlRQlkxcmh2SXo3Q3d3ei1sdUJ1Qm5DSmo0WUlwSWs3M0pvb05RMTdDQ1ZuQVBrT3dQZEhocHMwWHUwN2R4NWN2NFZNb3pvX0dRSWFWZ2lDeEhhRzhkQzZ3OWx5ZTJyZTU5UUVPNGlDOU9KVEVtdWV3cTJXQmdWMmJvRUE?oc=5)
+
+---
+
+### [Estudo com pacientes com diabetes aponta que 41% têm alterações renais e 29%, na retina](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjVvVEh2cjM1ZVo1eVhSdnVpUkJMQ0diZmhDaVhXWmtsYUEzdWVUNTVPWVQ3RjIzRTFXSHgwNTJkX1lGZldJOUhvenl4WTZMZUpINnQ5aUl4R1F4LWJIRk1QeWNVWVNMSzcwTVlaWmx3WXRqeUtHOVp6OEhmZmpNbjQzX3V4dEd5cUJGS1NSa3BPOXFmTzNuZ05BTHp2NWRxMlctbS03LTYySi1HWTFJMlptRVIwcldBckZ2a3o4LUlKS2lDRnZXX1M0OHlyQS1yb0VmdTloSUFVd9IB3wFBVV95cUxPRnNfbjdZdTFkdkplbjFhM1dKT1NfSDk2SVBfdWZpZW9kT2Fkd3Z1X3NwMkhrQV9KY1ZBODMxbTFjVlg4dXhrcEh0VU83SlJqc0RUVThGMWZRSGtEQV9HMFdfSzJxNDhTazdjbkdBREo2YmdZX0N3cUJpbEduNXBVN1hwUEM2aEpQWFZMOEhLOXdfQ29yQTI2VkZtbUdtYmJlY285RDg3N0ljZF9YckJMdUtKX3g5b1d6bVlZM242eVJxWGtrNU1Ec2hFaDB3MnBuU3pwZzcwOUJUU0JldW5j?oc=5)
+
+2026-12-14
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjVvVEh2cjM1ZVo1eVhSdnVpUkJMQ0diZmhDaVhXWmtsYUEzdWVUNTVPWVQ3RjIzRTFXSHgwNTJkX1lGZldJOUhvenl4WTZMZUpINnQ5aUl4R1F4LWJIRk1QeWNVWVNMSzcwTVlaWmx3WXRqeUtHOVp6OEhmZmpNbjQzX3V4dEd5cUJGS1NSa3BPOXFmTzNuZ05BTHp2NWRxMlctbS03LTYySi1HWTFJMlptRVIwcldBckZ2a3o4LUlKS2lDRnZXX1M0OHlyQS1yb0VmdTloSUFVd9IB3wFBVV95cUxPRnNfbjdZdTFkdkplbjFhM1dKT1NfSDk2SVBfdWZpZW9kT2Fkd3Z1X3NwMkhrQV9KY1ZBODMxbTFjVlg4dXhrcEh0VU83SlJqc0RUVThGMWZRSGtEQV9HMFdfSzJxNDhTazdjbkdBREo2YmdZX0N3cUJpbEduNXBVN1hwUEM2aEpQWFZMOEhLOXdfQ29yQTI2VkZtbUdtYmJlY285RDg3N0ljZF9YckJMdUtKX3g5b1d6bVlZM242eVJxWGtrNU1Ec2hFaDB3MnBuU3pwZzcwOUJUU0JldW5j?oc=5)
+
+---
+
+### [Dia Nacional do Cego: uma em cada três pessoas com diabetes pode desenvolver retinopatia diabética ao longo da vida - Bom Dia SC](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXlONTFOcUc1MDdrekF4S29ETjhQSEhOYkUzTV9aS05aTDlsTGJGb0cyTkt0SUYya3gtakVsMk9NRTNQdl9KdEJnaHV2MUlaZDV1dXFrLUVlQVZFM0E2QTdZZm4tM1BjNFlVWGttblRkRlVubUIwYXdlWTlDQ1F3TGJ1UC1HVHdycElJTFhXTlhJdGp0THlMUVMtelh4YVZVMWM0V0xRSmhwYVF6QWdyS1hULVFELTVGTm9DUHlTYnpzc1VDaXljd1dlenFVcGkyQ0VGQmp3?oc=5)
+
+2026-12-13
+
+Fonte: [Bom Dia SC](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXlONTFOcUc1MDdrekF4S29ETjhQSEhOYkUzTV9aS05aTDlsTGJGb0cyTkt0SUYya3gtakVsMk9NRTNQdl9KdEJnaHV2MUlaZDV1dXFrLUVlQVZFM0E2QTdZZm4tM1BjNFlVWGttblRkRlVubUIwYXdlWTlDQ1F3TGJ1UC1HVHdycElJTFhXTlhJdGp0THlMUVMtelh4YVZVMWM0V0xRSmhwYVF6QWdyS1hULVFELTVGTm9DUHlTYnpzc1VDaXljd1dlenFVcGkyQ0VGQmp3?oc=5)
+
+---
 
 ### [Internações por diabetes tipo 2 saltam 33% no SUS, e tipo 1 lidera hospitalizações sob alerta de falta de insulina - O GLOBO](https://news.google.com/rss/articles/CBMihgJBVV95cUxNR1FLcnlFMmp1dm9NVGVFdjlpMm0wWWZLOW9jWUFCZG9SNmxydnY2b2E1TzhQY2N5am5ETWtvZ0JrUS1WSUVwV2tEQjFFekFPRWJna0NrYVU0V2xLaDZyRHEwOXRSNFlGbkxjeGJhRWU4RDhjY1ptcm5sOUVlUEJHVk83N19YTmh3YnNCZVhxemZTRHlSU1R4VTZQOWhPZkY1NFhyY3BhNmdIbzE5UG5ucDBrMlpnR0poTXBFM1dPOEpjTHFqZDBScTk3ejEzLXJNTWhPM3B2MUdVUVh0eURnMURzbGs0Q2o0bDM5NmNOWHkwV1Zacm1qV1ppaHRHbkNEOGZvVTB30gGUAkFVX3lxTE9LVGROc1hWNVNRdmFRT0V3QkhFMk45UGlxOTM5T2tlTU5fbTI3QmdJTTVRQ3V0cm1XUDRIQUJ1R3RNOXVITGRPejBocGVOOWYzWU90a1p2bWRqNDZCNlZmaWwtX3hPcGFTNHBQMnI4T3dDc05qSzVvcUlueWFQYkJoVlBheXQwdTFOMkZNMEw1bHBhNkdULVlIZFVrdjZKUHZFTnZYS21ZZ29FYzJZMTBCRVBEaGs5ekM3dWg2MzlmVjZPQ1JsbXBwOHBTZkVQbzIzNzY0T1NhNG9BbzNQVGpJYVJ5eG5jQlBHd01val9uVzZtWDl5RmJCaUFBaTVrNDVyN3pUTTNQN0YzTGNOeldwSV9iSA?oc=5)
 

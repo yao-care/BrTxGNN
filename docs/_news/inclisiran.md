@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Inclisiran. 9 indicações previstas."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Inclisiran?">
-<strong>Inclisiran</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+<strong>Inclisiran</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Inclisiran com as not
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Dedos que ficam brancos e depois roxos no frio ou no ar-condicionado: o que é o fenômeno de Raynaud - Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fenômeno de Raynaud</span>
+
+<span class="news-basis">Relação: “fenômeno de Raynaud” → indicação prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
+
+---
 
 ### [HU-UFJF oferece exame de alta precisão para diagnosticar doenças do esôfago pelo SUS - Folha JF](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hVkVFZ0VoYmRpTXpLb09xT2ZMVGhzQ0lwYnhub3hHRjVKdkdoX2l6QmtWVmVRN1g2VGU1TmxxNENNZUk2dzZKVU13ZzVDZWw4cEFDUEFEa0E2VjdlNEN5dHZZbm5lUXpfQVJ6UnFXTDV2T2NPVHZreDFR?oc=5)
 

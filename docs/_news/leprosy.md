@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hanseníase (leprosy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hanseníase (leprosy). 7 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre Hanseníase (leprosy). 12 notícias, 6 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Hanseníase (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
-<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>7 notícias</strong> e 6 medicamentos relacionados.
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>12 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hanseníase» e
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (12)
+
+### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+2026-12-18
+
+Fonte: [Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
+
+---
+
+### [TCE-MT destaca redução do abandono da hanseníase](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+2026-12-18
+
+Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1TVFYNXJMSVlIVEhxUm56OUlseVB6ekZOZUUtTnV2YXNObjMzM3RqVXVqY0RualpaeG5YTEdjQ2ZQd2NNMUhFUDVUZTFNSFdyclhldHNGZEJRZVNOaHJmZWktb3ZfWmxhSGlIQ1N4cldSeWViVFNFU1JoNEhwN0t2QXpfZUlsTXY3eVU3UQ?oc=5)
+
+---
+
+### [Várzea Grande autoriza R$ 2,1 milhões para busca ativa de hanseníase](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
+
+2026-12-18
+
+Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
+
+---
+
+### [MDHC abre edital para contratar pessoa jurídica responsável por acervo histórico-visual de antigas colônias de hanseníase — Ministério dos Direitos Humanos e da Cidadania - Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
+
+2026-12-16
+
+Fonte: [Governo Federal](https://news.google.com/rss/articles/CBMijwJBVV95cUxQdmpJcWpTUndORC1RWlpWaWswX0lCWHNUaGs3ZmdxeWJnVXhJN3Fta2RBRHZJeUdKQTdMMmk0Z1Q3WGlfdXNfRE9jSkp0TkRFQnIxTWY4NG85SzJBemdVVFVYWC1GT3NmOURTYUtTQlZHZG1KSGVleWoxRWl5cnNCajBQOGNjMzdJTUl0RzN5QlVDSUZzcjRJUld0QjFGa0JWb3EyMGtJQ3ZXSG1zbEtEdmU1Y1o1SERSZDRlSTRpZ0VxNmhEb2c3VFhSTFA3WEpwZ2N5M29Va3VGbkNSY0hlWDBPUGFGbDJvS1Jic2MtREhrNG1rVkt0aVFsM2V0akpKUGhHOGxiWmwxSHlkX0xz?oc=5)
+
+---
+
+### [Capacitação da Força Estadual do SUS reforça diagnóstico precoce da hanseníase e da doença de Chagas na região de Divinópolis - Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRlpBXzBfcDNzNXVHWV9DbFhSZ2YwOUstT0xYVWkyT3RhUHVaZ0hKOEJvalo3V2MxZlpraEdadHE2aTJoSEJKOERLTVJiMW5VZHh2d0VQRnFGVmUwS0JNM3BYNGl5RklJWmtHNm9SZ2pfVVlCX3AzOUhrTEpGR1VLS2RldnFHTFl6NXEzWkw3eWlOOUpzSkU0U1Z3bHZidWlESEQyYmV4NFBqSHB3ZkdHUjY2Si1DOVE4YzJsQTU5VXJsWDIxMnRDbDRieTgzRG1fbG5qblFPU1FUSGxldUJPQmF4eS12VzkybzRsNklQTF94TEZCQ1E?oc=5)
+
+2026-12-16
+
+Fonte: [Secretaria de Estado de Saúde de Minas Gerais](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRlpBXzBfcDNzNXVHWV9DbFhSZ2YwOUstT0xYVWkyT3RhUHVaZ0hKOEJvalo3V2MxZlpraEdadHE2aTJoSEJKOERLTVJiMW5VZHh2d0VQRnFGVmUwS0JNM3BYNGl5RklJWmtHNm9SZ2pfVVlCX3AzOUhrTEpGR1VLS2RldnFHTFl6NXEzWkw3eWlOOUpzSkU0U1Z3bHZidWlESEQyYmV4NFBqSHB3ZkdHUjY2Si1DOVE4YzJsQTU5VXJsWDIxMnRDbDRieTgzRG1fbG5qblFPU1FUSGxldUJPQmF4eS12VzkybzRsNklQTF94TEZCQ1E?oc=5)
+
+---
 
 ### [Laboratório Central do Paraná atesta qualidade dos exames de hanseníase realizados pela Unicentro - G+ Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ19oclRkLTJzMWthNHBNdXY3akEyZXJnSnNmS2o0UlVRaEpGSFdUdFF1b0N5TFByVUJjcUlsQlBjaklQOUV3Z2lCeUVBamt0VFVVWWJwalJOczFZaXoxT0QtNkVEQXotVldWa1ZoQldqT0t6QnVGVFZWT3p3SFM0NGJFSktFVGZnR1Z3dy0ydzVudnpBVGJhY2ZXS2hXM0tkY0ZVY1NxenBTak5QTmxVdElkOXctQllaOXN4MHk0ZTE?oc=5)
 

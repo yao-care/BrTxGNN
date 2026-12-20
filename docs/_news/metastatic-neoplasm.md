@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre metástase (metastatic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre metástase (metastatic neoplasm). 8 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre metástase (metastatic neoplasm). 10 notícias, 1 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre metástase (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre metástase (metastatic neoplasm)?">
-<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
+<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «metástase» e 
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (10)
+
+### [Operação Metástase mira liderança de organização criminosa no Rio Grande do Sul - Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
+
+2026-12-15
+
+Fonte: [Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
+
+---
+
+### [Operação Metástase prende 34 pessoas e cumpre mandados em Torres contra organização criminosa](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1MOW02VlpCSGlycEc0dTQwakNhdzlLTmR2eVhSTkdKaUVYWWxtVWJia1JMQkRhdUo3ZDJkbFdsOE1kV09mSlk3TkVNdWVodzBrc2pZR1FYWmk3d0V1dHJzWk9RaHptRmdoLUZ2d3hxZVhlMklKaEoyUkY2bl8wdVpBWlRfM2J6NjcyVFlQRkM2MUV2WG9MMG9IbGc1UERLaXBKczRrVWRpWjJQQUpmM19wcjl2X1BULXhWeldUZmM5NFZONlIzd21YSjhXcGE2QlE?oc=5)
+
+2026-12-15
+
+Fonte: [www.radiomaristela.com.br](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1MOW02VlpCSGlycEc0dTQwakNhdzlLTmR2eVhSTkdKaUVYWWxtVWJia1JMQkRhdUo3ZDJkbFdsOE1kV09mSlk3TkVNdWVodzBrc2pZR1FYWmk3d0V1dHJzWk9RaHptRmdoLUZ2d3hxZVhlMklKaEoyUkY2bl8wdVpBWlRfM2J6NjcyVFlQRkM2MUV2WG9MMG9IbGc1UERLaXBKczRrVWRpWjJQQUpmM19wcjl2X1BULXhWeldUZmM5NFZONlIzd21YSjhXcGE2QlE?oc=5)
+
+---
+
+### [Operação Metástase prende 34 pessoas em ação contra grupo investigado por tráfico e comércio ilegal de armas - Studio Notícias](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY0ZZVUVhZHpuam02QmxqZy1IUGxIY21Ga0Q5QjdBbVg3WlZ0LXBwOGZvdVZZSnhpMEdEZzl3Yng0c0dvS1BOc2l3bFVoc2hxZWxRNDlFWjZmZkZldXRJWEVWdDZiZFU1VFBRTllMbVVUR2trTzVNaXdKeDBSNzJXd0ZXNU9WbE5LQXNyUkRhNFZOUFY2OUZjM212X0xKVTl4MWVnaS1UczEteDVNX25NU1ZnN2dySEVpcF8yU29RREtWdHZrd2p1T0E2blhZbEVaT0NQSi1xajJOQQ?oc=5)
+
+2026-12-15
+
+Fonte: [Studio Notícias](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY0ZZVUVhZHpuam02QmxqZy1IUGxIY21Ga0Q5QjdBbVg3WlZ0LXBwOGZvdVZZSnhpMEdEZzl3Yng0c0dvS1BOc2l3bFVoc2hxZWxRNDlFWjZmZkZldXRJWEVWdDZiZFU1VFBRTllMbVVUR2trTzVNaXdKeDBSNzJXd0ZXNU9WbE5LQXNyUkRhNFZOUFY2OUZjM212X0xKVTl4MWVnaS1UczEteDVNX25NU1ZnN2dySEVpcF8yU29RREtWdHZrd2p1T0E2blhZbEVaT0NQSi1xajJOQQ?oc=5)
+
+---
 
 ### [Triatleta descobre câncer com metástase um dia após Ironman e lança livro sobre a jornada](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHVoLVExSFRPendBVWlNbTh2OHRoRDJQalQ0LWJaMnNYXzkzOFNRN2owbXpzV1FZXzdzY1NxUHJUYS0zOHZlOTdxQ2ZTTVNycE1YcGRyaGp4cVlWUmF1VUMxaDdGeUlvdlNER1dCbTk3cU5qNGdMZ0NrbV9sLUlMbkQwSHJvVnE1TFRkMS02SjdPNjZLeG90T3piaWhxbHRzaUxQbTlnTWFwM1M1cllibnBJcHNvcFVzRi13LWlXbllYWXItYXJsOQ?oc=5)
 
@@ -85,14 +109,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNm
 2026-11-28
 
 Fonte: [Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
-
----
-
-### [Metástase desaparece no primeiro paciente tratado com nova vacina russa contra o câncer - Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
-
-2026-11-15
-
-Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2ljTWtZUmZCNXpXcGkyV3VaTUlJcTV0S1pUbTAyTy01YXFKVGdUd1V6ZGlkTWVNWU5TSm9hMEh3d0lNYzdmUHJRd29iMEN0c0hmbG53NGNFd251SEkzbkdiX0lobkE1b0w2U2lSMTYwQWNTMkNPanFIN2Fvbko5aUpDbTFaeUZ2SUlQRmFYanhYbjVGZVBabUxQTTFQMlVpTGl4bThWd19mb2dhMC1pUkprYmRxSTdEdXdobw?oc=5)
 
 ---
 

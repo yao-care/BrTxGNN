@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre mieloma múltiplo (plasma cell myeloma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 5 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 7 notícias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Notícias sobre mieloma múltiplo (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre mieloma múltiplo (plasma cell myeloma)?">
-<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
+<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «mieloma múltip
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+2026-12-14
+
+Fonte: [Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+---
+
+### [Vidente Val Couto revela diagnóstico de mieloma múltiplo e emociona seguidores durante live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnpIVjZDSTBYenNfelcwZlVsSG14aHdqVndoUFVheENKbS03aHBVcU9hY05rdVF4OF9sQmxZSlZsVDNqcjcwb3MxQ0dzWGtnNEFKTzZVVXdzVFQ5NWh6Z29JUnZxOXdham5vTHI0RTJaNHZxa3M3eWM0ZkpyZHRnOWxJZUNKOVdYS2o3RnBBMnRGN1ZUVzEtdjNKaHF2WWMyRGNZUXJPQXQtZWVLODktOGh4T2NFRXNI?oc=5)
+
+2026-12-08
+
+Fonte: [EGOBrazil](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnpIVjZDSTBYenNfelcwZlVsSG14aHdqVndoUFVheENKbS03aHBVcU9hY05rdVF4OF9sQmxZSlZsVDNqcjcwb3MxQ0dzWGtnNEFKTzZVVXdzVFQ5NWh6Z29JUnZxOXdham5vTHI0RTJaNHZxa3M3eWM0ZkpyZHRnOWxJZUNKOVdYS2o3RnBBMnRGN1ZUVzEtdjNKaHF2WWMyRGNZUXJPQXQtZWVLODktOGh4T2NFRXNI?oc=5)
+
+---
 
 ### [Mieloma múltiplo: entenda o câncer que afeta a medula óssea](https://news.google.com/rss/articles/CBMidkFVX3lxTE55YXo2d2lZaGk1VWZIRHlYMWlBLUVPSjVWUThmYmp1TUl1TjNubDBRRUlTTEdQSzJuVm4yekFIcVpVNTRkTzA0SkJsX3Znb0pWRWE3Vlc3a09lN0Vkck91bkE5VkpvR3gtQ3J0em5qT0d5NWtSV2c?oc=5)
 

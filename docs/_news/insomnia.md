@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre insônia (insomnia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre insônia (insomnia). 3 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre insônia (insomnia). 6 notícias, 10 medicamentos relacionados."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre insônia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre insônia (insomnia)?">
-<strong>insônia (insomnia)</strong> tem atualmente <strong>3 notícias</strong> e 10 medicamentos relacionados.
+<strong>insônia (insomnia)</strong> tem atualmente <strong>6 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «insônia» e li
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (6)
+
+### [Novo medicamento para insônia começa a chegar às farmácias brasileiras - Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
+
+2026-12-18
+
+Fonte: [Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
+
+---
+
+### [Novo remédio para insônia chega às farmácias brasileiras; veja como funciona e quais são os riscos - Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM0eE9yU0JOVmZGWXBfS1ZFS2QzcnRGQ0tMeGFzQmg3RERJZEpMYlhKT3Z3eVpjcncweUdpSy0xNXVUckVyRklRYmhRWnE0Z0s2Y19aU2FaVE15eDFSbXdZSFExbzdid0V0eEZmVlhvMk42VUR4SmZYMGc1by1sMlhzdlpIZjV1eEtSSWdUTnJUd1h2N3FOWUhDUXc2SGlIb2hnNTVaeHNTczVEM2xIZl9rR2RjVUdvVkpBRjY0Q3g1YjJPQ2piYWRNUGI5VDc1VGNUX2R3N2FJUQ?oc=5)
+
+2026-12-18
+
+Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM0eE9yU0JOVmZGWXBfS1ZFS2QzcnRGQ0tMeGFzQmg3RERJZEpMYlhKT3Z3eVpjcncweUdpSy0xNXVUckVyRklRYmhRWnE0Z0s2Y19aU2FaVE15eDFSbXdZSFExbzdid0V0eEZmVlhvMk42VUR4SmZYMGc1by1sMlhzdlpIZjV1eEtSSWdUTnJUd1h2N3FOWUhDUXc2SGlIb2hnNTVaeHNTczVEM2xIZl9rR2RjVUdvVkpBRjY0Q3g1YjJPQ2piYWRNUGI5VDc1VGNUX2R3N2FJUQ?oc=5)
+
+---
+
+### [Ronald Araújo abre o jogo sobre depressão, insônia e sua recuperação](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+2026-12-18
+
+Fonte: [ogol.com.br](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+---
 
 ### [Ortossonia: por que monitorar o sono com relógios e anéis inteligentes pode atrapalhar o descanso](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYV9sc0cwOTJuVWlpTlNvb1BmUVRCMUpnYTV6c3FhWGNHUDN6Z0taQlNPbjlOVXBWVkF3SEJLRUNzRUNSSEp4Y3pCQnI4V19nSkd6QzB6d2tWLVJnQXJkRWtlS2VIUENMTlNmX0hwME1mVDVDSjdVVzhjWGRRMzRQZk1BSzR4X2gyZ3ktRmx3YkpSaldwX2I5WnJtVlN4Qk5fLVh6Yi1GZ19VQnhheUVMdWRfalZsNEo0cFcwVUd6aG8xc3BTNWtnMmxZLU0xUzUyOVhfeVhKdldmd3VCcVl1R1NDQmJvdW9rSUZVMDNBSVJoaGPSAYICQVVfeXFMT2dKUXFsSE5XellzR1hxa3VGSTI5dDRVWjdFbGQ4cWRyd0VvbUJfQzBybTcyd1U1clhSaUpqUThMemFMOUQ1aXJiVk9OQ2VYWUtxN0d6NkJiV1l1UzJZYkNzQXNMdjFhSjh6cXhJejFqallHZGtxYVNVc083VElvMlppR2daQWM0aWNVdjd1TzcwYXZSUDlMWlVsLUN3bkR1X0o0a1o3T3FoZWRmbG15SGxkLWgzUHZUWGp2Sk41eUpZMEt0djliOXQwakw3SkxnZHM1djdDZFc3cTk4cm4tWlFuTEp1RksxOVZHSFZIN08zcDk5X1BlQ3ZjY0tOMWVFVXJB?oc=5)
 

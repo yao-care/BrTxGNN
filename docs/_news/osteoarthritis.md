@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre artrose (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrose (osteoarthritis). 7 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre artrose (osteoarthritis). 10 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre artrose (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrose (osteoarthritis)?">
-<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>7 notícias</strong> e 5 medicamentos relacionados.
+<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>10 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrose» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (10)
+
+### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
+
+2026-12-17
+
+Fonte: [TNH1](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
+
+---
+
+### [Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
+
+2026-12-15
+
+Fonte: [Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
+
+---
+
+### [Por que a proteína TRPM3 pode ser a chave para tratar a dor intensa na artrose](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
+
+2026-12-13
+
+Fonte: [www.jornalcruzeiro.com.br](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
+
+---
 
 ### [Artrose: pesquisa identifica proteína do próprio organismo que pode reduzir danos à cartilagem e abre uma nova frente na busca por tratamentos para a doença - Estado de Minas](https://news.google.com/rss/articles/CBMisgJBVV95cUxNZjNxbEM3bkp3TFBONlU5RnNhX0VseTZ0eXRZUDBabTVuRW1Fckh1MC1sWlVCVE54NGhERU5DM0JEWkxCTERzT296b1E4TVBGMFkteFFNMHlXMEdLXzFQWVhhVktuRjhDcGhtV05GVkYzWXNqM0E3VFNMS3N1aUEwS2NacF9pRFRVemloSDdhUUlDeHI3anVSWWFSM2c3SjREbW1PNjEtRjNTTVk2T3loX0xpOU5nc1ZKSm5hejM4VFV0dlh1MHp2R0NQZ1J5QXFnbV9xdmlDM09Jd2JuNG9GSHJ6bGZQSS15LUFtelUxbFFLM09uYUtzNHBfUkNGM0p6Mll1VF9YZFgyRW1qcGE0Q0xKdGFXeWxqNndwNHNmUEtXdHNZLUtYQjBLX1lDdFJpYmfSAbcCQVVfeXFMTWx4RjNRZmZfM3ZnS0E5R2I4UERadzA4dEtwWGMxc1RONXhOcVlJLUhjU3Q0dWlKYlE5X3JUVTMwVVdXSzZoQmY1MzM2VDM0eUUyVWNTS3NkQ1hXMjc2LVIyR2ZQMUg2bVdYVUhVZTgwV3BzNzNoaHJtOV9mLWlTWjhMWWd2Zm5oRkIybkt3WEN4M2JoZkFQZWJKMUVIYnd4YlRndF9NWlQyVUktX1ZreWdjckJ4MVc3b1hOelUxTnIzUTlsRTQ5RlhxUDY5Uk5ORUtjdmpmNEdaeWVKbmFhdHZJQ3JaQTJKNE5vSGZjY01icFIwYk9xcEREcUM4dkpCTm52enpQdklJbWtvamVNUWRwTmJGVGJHSmROX242ZEEwV0VIMXdxRTNsY19jSnBTSHFBekJmUG8?oc=5)
 

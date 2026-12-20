@@ -87,9 +87,9 @@
       "date": "2026-11-19"
     },
     "apixaban": {
-      "tail": "No Brasil, registros na ANVISA: 36 (ativos: 29)",
+      "tail": "No Brasil, registros na ANVISA: 37 (ativos: 30)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-25"
+      "date": "2026-12-14"
     },
     "aspartic_acid": {
       "tail": "No Brasil, registros na ANVISA: 9 (ativos: 9)",
@@ -457,9 +457,9 @@
       "date": "2026-11-19"
     },
     "ketorolac": {
-      "tail": "No Brasil, registros na ANVISA: 77 (ativos: 52)",
+      "tail": "No Brasil, registros na ANVISA: 78 (ativos: 53)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-07"
+      "date": "2026-12-14"
     },
     "lactulose": {
       "tail": "No Brasil, registros na ANVISA: 18 (ativos: 7)",
@@ -482,9 +482,9 @@
       "date": "2026-11-19"
     },
     "leflunomida": {
-      "tail": "No Brasil, registros na ANVISA: 19 (ativos: 7)",
+      "tail": "No Brasil, registros na ANVISA: 20 (ativos: 8)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "lenalidomida": {
       "tail": "No Brasil, registros na ANVISA: 12 (ativos: 10)",
@@ -2267,6 +2267,27 @@
       "date": "2026-12-07",
       "from": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 55 (ativos: 50)\"",
       "to": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 56 (ativos: 51)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/apixaban.md",
+      "date": "2026-12-14",
+      "from": "\"Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 36 (ativos: 29)\"",
+      "to": "\"Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 30)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac.md",
+      "date": "2026-12-14",
+      "from": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)\"",
+      "to": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 78 (ativos: 53)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/leflunomida.md",
+      "date": "2026-12-14",
+      "from": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 7)\"",
+      "to": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 8)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

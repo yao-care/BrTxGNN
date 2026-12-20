@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Bosentan. 8 indicações previstas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Notícias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Bosentan?">
-<strong>Bosentan</strong> tem atualmente <strong>20 notícias</strong> e 8 indicações previstas.
+<strong>Bosentan</strong> tem atualmente <strong>35 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,177 @@ Esta página combina as indicações previstas por IA para Bosentan com as notí
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (35)
+
+### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae se reúne com trabalhadores do SAAE de Bom Jesus da Lapa](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHNzVndRSEhwa1owTjB5Y21JWTFhQ1pmNWZyZ0o3UkowSVc5c2JLY2ZHQ1RuMWo4R1lIQ3BiR2VsNGhIdHNGYVk1bFRSQ2U0VXVPX05JWldSZVpKUF9SeUtHVDJIWVhZR0FvSDJYVTl0eklYMlF5UWpIOUI4VUFJRTRMMWYyYW5SdndlVGluUm1VR3BBeXFWTVgwZ0JPUzFqdGFMemhNcVZOUQ?oc=5)
+
+---
+
+### [Gota D'água - Sindae visita servidores do SAAE de Macaúbas para debater concurso público e avanços na pauta de reivindicações da categoria](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUzY4U3A0a2lyTERYRmJKWERrd0NKSUlGbVFDOWp0OGJQa0k4QUN1QXlOODRjTFlobUZjNmNrYTVVRlhMLUdrVnhWODViS1Zncmw0WVBqNWloakVQRm0zUlVSSC1kZmQ5UzNaLTY1X1p4WGVFbmxtMGlhVmZpZ3pPcVBPVk5nT2doY2htWDlPZVZzemRJU3N2UFNSYkRkNnVCZnJ4dVlIR1NsOWJhOTlnWElxSjE5cUZ3UGtVNGVTUkpyRGYtNklfc0xnQUhFcll5aWJtQU42M3N3b1ZvMHRySmFrUnZBMVdQQVoxRk0wUEdFUzZrZEJ3ZDZJMEI?oc=5)
+
+---
+
+### [Gota D'água - Câmara aprova projeto de Joseildo que reconhece água e saneamento como direitos humanos](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW9zUGxfUm85RUpscE41aFFCSlJfVC1taGhzX3lZb1hlSFh0NXR1MXo3UTFTN2ZfajhpdzE3R3JJdVFsbElnSGNib19KOEFVUVV2OTJmcTVpWDNRcFdOQTF6eXh6a2h6SVJvSEhJbFo3UEsxWEFJYVAwYm1tYV9HeWpma2JObkU5Smpwck9MTkJtSTlHNGNycFhDUnVNY3VGVXdPR0pMdlBDc3JVZEJBUGhpaTdfZmxoT29YbGc2c1Z4bWVsM0Y1Y2x2NA?oc=5)
+
+---
+
+### [Gota D'água - Água é direito avança com aprovação na Câmara dos Deputados](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2hKODBTQlEyQTZzN3J3bkFlVFhNcEQ0a3BRaE1mcVlXWkJuVUFHTmJqa2VlRm5qVnpDMXgyYVpLc2ZxV1RFRHdIY3QzNjIwLUw4VDdrSWtydnZzUlQ0R0FZYnhLR2NfdUF1SXpMUGx2Ti1YRG9LUmxxT1NjenVMM3VLbEFPcUZWWFdPR2FOWGtrWmNENzdGWWJFTHJhU2V5dVhRaUNR?oc=5)
+
+---
+
+### [O Departamento de Construção da província de An Giang está participando da campanha de doação voluntária de sangue durante o Tet (Ano Novo Lunar) e o Festival da Primavera de 2027, com o tema "Doar uma gota de sangue durante o Tet - Adicionand](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjNCcGZzRF9MNXlkcVEzZnVNUTZoVURXaW9IOVlKYWV5UHBvLW9yY2JBc3UyenZ1MDYzTHlGSE1HdHZPYzFPazhkc2dIOXBqTk1MVWlyRVhJZ1FhZk5HTG51WE8xNmt5V1ViWEgxLUxvRUgtaExxeDN5VW9vTjNUdlZId3pSVS0wemt6OG56TDN2SHp2RWRxalZjaTE0M2xIcHM1Zi12WGRWbktuSHJYX2R6UWV4UV9qZ0JRQ2pEYU5lMkxWWm1NWVNEcXR5UDRIVUdkTDhkVGZRWVIwbENXSzUwQl96d0RHc0J5SFFTUGI1alZvbXQ5aWpOMA?oc=5)
+
+---
+
+### [Combinação da medicina tradicional e moderna no tratamento da gota e do AVC.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa19RaUx4ZFR2X2Y2R2NPYkxHRnlCb3ZTX0V2MFB4NTBCbFBJQVpHeTY2RGk5NFFfRGN3ek5QR2lPVXh1M1RtUjJZcTBjLXBORTYwTVBpRThYMlpMcy1WV2Y2THN4WnpYdUJHOGVaLUdOYUVrbGdTcTF2dktJWjRhSWFSOEN1RnhFaHUwdWlySzlCUDQ?oc=5)
+
+---
+
+### [PCJ de Pirassununga deflagra "Operação Colombian Bank" contra agiotagem “gota a gota” e prende suspeito em flagrante por lavagem de dinheiro - Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxNQzZER1lzR2hhYVJNM3hrVnJfaFJhN1V0a1lrazhmSVRaTnNsMFpuQ0FUWks4NDdJZXNPTkNTem5LcmdaUjliV0RYU1drTE9JLUVWN2ZxZGNLaE9IcHhTVVZ3X3Zfd3R1OU55U0VwOHNNZTVhNGFsREx4MHg0empvNXRrdm52TW1ibS1vUW50OVVOT3FEN0ZBbkdCcnl4UXJFLXo4UTNvTzMyT0o4NnRNdTBFQ0tWRWN6ZGpDYUhtMzY1OXRhdGxsN1hxWnBCeVQ0aXhCWGExQTBQNldNSll0MEI5eVU2bjN4Q0Y0d3pkQk92SDJkaWNoR2l4b3VkdDlVQndVekI2Q2RYSWZibEJSV2kwcw?oc=5)
+
+---
+
+### [Pacientes com gota desenvolvem deformidades articulares e insuficiência adrenal devido ao uso de medicamentos não regulamentados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+---
+
+### [Zé Gota homenageia policial militar e empresário com título de Cidadão Barra-garcense VEJA VÍDEO - Araguaia Notícia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODN0Q2tOQTZXWUNmcmNBcXBKU0VkY3B2RVctRWNDRzc5Z1IteWZiTFNSM1N0aVdMUzVIWEJaZEJXckdRdEo3d05aT1ZTVUhMeHpkSDlzaS1IVmlxX3cwWmtjbFNpbm1XNXVIZzlSUU5uaFBscTE1d1o1NzRrU3hINk9MX2I5TFNTd1pYVnhaT2ZxWmVnazVDeFVMWW1aYWg3YVVzYTEtaWZXamIyTWhYRGhBU293XzdhV1NfeTk1Q0kwLVd4ZDJrampVeU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Araguaia Notícia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODN0Q2tOQTZXWUNmcmNBcXBKU0VkY3B2RVctRWNDRzc5Z1IteWZiTFNSM1N0aVdMUzVIWEJaZEJXckdRdEo3d05aT1ZTVUhMeHpkSDlzaS1IVmlxX3cwWmtjbFNpbm1XNXVIZzlSUU5uaFBscTE1d1o1NzRrU3hINk9MX2I5TFNTd1pYVnhaT2ZxWmVnazVDeFVMWW1aYWg3YVVzYTEtaWZXamIyTWhYRGhBU293XzdhV1NfeTk1Q0kwLVd4ZDJrampVeU0?oc=5)
+
+---
+
+### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L4); “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
+
+---
+
+### [Declarações públicas de Hamilton foram gota d’água para decisão de Vasseur na Ferrari - Grande Prêmio](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2FQa3VLNnpvMGVyend5WHV0UEFCTTB3bm93Uk96RXBlYXBZRWE2YXpBVFJueGFlcDZMT0J5dkNRNzZmNG1lSEFjQ1oxUE9jemFTNjFlSVl4dUZjNVBYMnNiWTR0dEo1UzgzTjVRc05hUm5fczZvMk1zZ0NscnplV2JULVlXOTE0ZDZub3pWVFItdzlzS3QyS1NzaHQ4cll0akpqQ01GRVFLamYwMGs2Mnh6cXhPcFU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Grande Prêmio](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2FQa3VLNnpvMGVyend5WHV0UEFCTTB3bm93Uk96RXBlYXBZRWE2YXpBVFJueGFlcDZMT0J5dkNRNzZmNG1lSEFjQ1oxUE9jemFTNjFlSVl4dUZjNVBYMnNiWTR0dEo1UzgzTjVRc05hUm5fczZvMk1zZ0NscnplV2JULVlXOTE0ZDZub3pWVFItdzlzS3QyS1NzaHQ4cll0akpqQ01GRVFLamYwMGs2Mnh6cXhPcFU?oc=5)
+
+---
+
+### [Gota D'água - Um resgate histórico à luta do companheiro Raimundo Coutinho](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkVvYlFvTHFkbmp1Yi1FcS1VTDJkSkxtNjk0aVZqRWlVY2dxUS0tdXVuakNqT2Q5VGU2VkZMUUx2dmlVQ1d5NVNnMnl5YXQyVWZ2eF9uem1QNGdYMTY0RTFLNXNsSUhmOHRyQ2o1dVFCd0V6a2NnWXFFSXRweFlxVmo3T0JGWkVDbUxHNngwSHlJVjRCUGI2Ujk5NFZFdm9HejNtOU1Haw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SINDAE-BA](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkVvYlFvTHFkbmp1Yi1FcS1VTDJkSkxtNjk0aVZqRWlVY2dxUS0tdXVuakNqT2Q5VGU2VkZMUUx2dmlVQ1d5NVNnMnl5YXQyVWZ2eF9uem1QNGdYMTY0RTFLNXNsSUhmOHRyQ2o1dVFCd0V6a2NnWXFFSXRweFlxVmo3T0JGWkVDbUxHNngwSHlJVjRCUGI2Ujk5NFZFdm9HejNtOU1Haw?oc=5)
+
+---
+
+### [CAVE Summer anuncia Lu & Robertinho, DJ Porps e Gota Elétrica - Tribuna do Norte](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldpMFVoNHprZDNQaWF1ejUxZmxhZmh4SXhGa3BuMjZFdlVLZ0hES2lucVNCVDdtWnpzYWNTRVVfSFBNaWdiSWRCNm1nXzVBd3AtOXdLU1BUMFFvY0VVQXJDV0xTTDEwUWsyeW5PaVhkeGJmU3ZxWXNFSnJNNG5BZURSUWpEMU50dGdXM3FRUUhKUjZhVkNnNW9yY0JPVC1UOFJEN0hBRUlaVWZVRTgw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Tribuna do Norte](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldpMFVoNHprZDNQaWF1ejUxZmxhZmh4SXhGa3BuMjZFdlVLZ0hES2lucVNCVDdtWnpzYWNTRVVfSFBNaWdiSWRCNm1nXzVBd3AtOXdLU1BUMFFvY0VVQXJDV0xTTDEwUWsyeW5PaVhkeGJmU3ZxWXNFSnJNNG5BZURSUWpEMU50dGdXM3FRUUhKUjZhVkNnNW9yY0JPVC1UOFJEN0hBRUlaVWZVRTgw?oc=5)
+
+---
+
+### [O avião deu a volta ao mundo sem uma gota de combustível e voava de noite com o sol guardado durante o dia - Portal UAI](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFE3b21ib1RTYnBKZTZHS29CX2tISEVnaWtKVlZweElxV3poY3BwRjJyUTd1TWdFeWhMNThBZzZJZ0pQcVZ6R1JzdnBHZGxVV1BfbzVwZl9vb2V4TEFhMklSdjNBV3NlWDY3VE5sbWJvRm9WRE53UjhtSDhSejJrQm53SEw4LXdpQi1qR0xRVlE4VlVQRTBaLWYyeUp1dmJKMG5WY2Z4R2dCUmV2Wm12ZE9RSmhNc0hYY2NidVZJb2tIVnJVS1hGT0hoT3g1OThsQ1dOMUY4b3FBWGFYMUpHeUNYUzF2NHJkSkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFE3b21ib1RTYnBKZTZHS29CX2tISEVnaWtKVlZweElxV3poY3BwRjJyUTd1TWdFeWhMNThBZzZJZ0pQcVZ6R1JzdnBHZGxVV1BfbzVwZl9vb2V4TEFhMklSdjNBV3NlWDY3VE5sbWJvRm9WRE53UjhtSDhSejJrQm53SEw4LXdpQi1qR0xRVlE4VlVQRTBaLWYyeUp1dmJKMG5WY2Z4R2dCUmV2Wm12ZE9RSmhNc0hYY2NidVZJb2tIVnJVS1hGT0hoT3g1OThsQ1dOMUY4b3FBWGFYMUpHeUNYUzF2NHJkSkE?oc=5)
+
+---
+
+### [O que o ácido úrico alto revela sobre a saúde - Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ácido úrico alto</span>
+
+<span class="news-basis">Relação: “ácido úrico alto” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Jovem Pan](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjJmdDF1RXhuUmhVaVl5NE93LTFrdDB3R2hDSkxUMXRudnN2X0xEbnZ2emQxTjczQjdCNURVV1V3Z2h3bHZuSk5XcUtidHIxNXYwSnFEdjZYNWxXaGhROTdlaGVSSmY0R215LWJHd3N2dUtUQlpBMXNLdGhSQXFwUXNn?oc=5)
+
+---
+
+### [Netafim lança Prêmio Gota de Ouro e mobiliza rede de 300 fornecedores de irrigação no Brasil - Brasil Inovador](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlFEdi1YQ0p2aVNxNnRSTWZtV2ZlaVgwd3drc3AtaTBvWHRwVUxkYmJESUR3X3VWNHZ0WFgzZlVMa1VjaDNmdjhkMGFWWTd4Q2RPNlMya1ViaGZNNGt0RHJYS1Nnd1VDdGZySUktSURzeE9xcnB0OXhHMDZYbnlYZVNNM3Q4eWhTNkRQTzdqSVZ5bmpYamZUWVIwMTZCNm9uMzRXZXlnazVrSmtDbk9XNldZQXpNQXRxVS16dHhGcng?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Brasil Inovador](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlFEdi1YQ0p2aVNxNnRSTWZtV2ZlaVgwd3drc3AtaTBvWHRwVUxkYmJESUR3X3VWNHZ0WFgzZlVMa1VjaDNmdjhkMGFWWTd4Q2RPNlMya1ViaGZNNGt0RHJYS1Nnd1VDdGZySUktSURzeE9xcnB0OXhHMDZYbnlYZVNNM3Q4eWhTNkRQTzdqSVZ5bmpYamZUWVIwMTZCNm9uMzRXZXlnazVrSmtDbk9XNldZQXpNQXRxVS16dHhGcng?oc=5)
+
+---
 
 ### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
 
@@ -219,26 +389,6 @@ Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.
 <span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L4)</span>
 
 Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### [Exame na cabeça centenária de Jeremy Bentham revela artrite na mandíbula e problemas dentários - CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
-2026-11-18 <span class="news-indication-tag">artrite</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L4)</span>
-
-Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWV0NzFKajN1T29CT1FQZ2k3cUFUTFJ1cVpsR0J5Zk44bW00TzVIWTFpTkNFd2RjWmFCS21hdkhydTdBTmF3c0REakJtaXlaZnFXSEE5SV9TNldnbURRcWdvTklwNXdZSzFhV2FWYkQ0SVU1Q3dEOFpJV2s3cVNYWWVZVS1yNE15a19oZVVHSXhDRFNoMkE0clUzY3VIRW0xZU5yMkFtWXRzUTlvelFWVW8zTEVzdlAtb3YtNFoxQUt3T1ZkQ1FBdV9uTTU?oc=5)
-
----
-
-### [Além da dor: avanços no tratamento da artrite reumatoide ajudam milhões de brasileiros a recuperar qualidade de vida - Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L4)</span>
-
-Fonte: [Diário PcD](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUdCT2JNeVpuUGFZa1pTa0JZZTlWWEFLWVZEUTA0Rnl1Qy1UZDhzZ0EyMG5NZlRJNEVzUzFHdjF1RVJHSDkwU1c0cUgwakFUWlI0VVl6M1FpLS1sdTJ3dFN6djVnRE5BOUdhTDlkbnNhY1V6Z2xxQ0pTUlEwVHlqTk5CRVlDZmpKR0ZBbUl1bnk0S1IzZHk5Z2g4SG1kYlNCdG03ZkJTajFvUTUxNFgtMUdUVUNxLTZacUh3UHFiNzk5anppb2FXeC05eUl3RkhTbkZCQllPSmE?oc=5)
 
 ---
 

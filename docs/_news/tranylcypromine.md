@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tranylcypromine. 7 indicações previstas."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # Notícias sobre Tranylcypromine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tranylcypromine?">
-<strong>Tranylcypromine</strong> tem atualmente <strong>1 notícias</strong> e 7 indicações previstas.
+<strong>Tranylcypromine</strong> tem atualmente <strong>2 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Tranylcypromine com a
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [O Natal em Praga é isto? É perigoso para quem tem agorafobia - ZAP Notícias](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zRVlrNGFHSHFEcjlLS19qVWVkbVI0b3RqNGJaMjZ4OXBVYkV3UUREYzJuX0NkUWkxOFNsRVpTMHc3RUdIcU9veFY5SDFKeUt4Zk5KdEF2ZVFZb3dK?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Agorafobia</span>
+
+<span class="news-basis">Relação: “Agorafobia” → indicação prevista «Agorafobia (agoraphobia)» (L5)</span>
+
+Fonte: [ZAP Notícias](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zRVlrNGFHSHFEcjlLS19qVWVkbVI0b3RqNGJaMjZ4OXBVYkV3UUREYzJuX0NkUWkxOFNsRVpTMHc3RUdIcU9veFY5SDFKeUt4Zk5KdEF2ZVFZb3dK?oc=5)
+
+---
 
 ### [Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWHlIWUJvYzRWNnRiaV8zekdycXNleXk4elVvZDZ2WWdTS3RJZ0ZkUXJpOFhQdmltVWJKX2lDa2dVbXdBOEJNQ1BDYk1OWVV4MzBrTjZ5Y01wcV9JOW5ieFBVd1ZtOVphNV84UzE2QzJ5eG0yZzloU0xCNW9xVWdmdzhCbDc4LUpqUFppakU5eGpCQXI4cHFLdFh3eUkyYW0yN3JuZFV2NUlGRkVzekZEYUg5eWxfWC1sSWhYT041RG9jbWJzRkJ2aE5vOVVTYXpQdHJDbkk3SHBnRUR1UFNFZTNZQ2h6dXdhcEI1Nzk0UzUyb0Fm?oc=5)
 

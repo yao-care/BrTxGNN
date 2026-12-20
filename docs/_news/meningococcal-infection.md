@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre meningite meningocócica (meningococcal infection)"
+title: "Notícias sobre doença meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 14 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 21 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# Notícias sobre meningite meningocócica (meningococcal infection)
+# Notícias sobre doença meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
-<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
+<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>21 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «meningite meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,63 @@ Esta página reúne as notícias de saúde mais recentes sobre «meningite menin
 </ul>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (21)
+
+### [A doença meningocócica é perigosa porque seus sintomas, como febre e dor de cabeça, são facilmente ignorados.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
+
+---
+
+### [Prevenção e controle proativos do risco de disseminação da doença meningocócica.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXRMdVBJX1UtOHFnR2VBUzVCSFRHQ2hpcTljbng1bnFQc3B2TTVJaUpwY2RBU05kQURPdnN0cjJ0Nnh4UG1mbGR4aF9pMVhQaTdETlVXeGtTSTZndXB1YUdnWW44RFlwbnNPN2lLNHRtX2hjMjNJR2FkMDBzY3hRU1Q2NEV4M1FRc0ZPY2VJUUE?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXRMdVBJX1UtOHFnR2VBUzVCSFRHQ2hpcTljbng1bnFQc3B2TTVJaUpwY2RBU05kQURPdnN0cjJ0Nnh4UG1mbGR4aF9pMVhQaTdETlVXeGtTSTZndXB1YUdnWW44RFlwbnNPN2lLNHRtX2hjMjNJR2FkMDBzY3hRU1Q2NEV4M1FRc0ZPY2VJUUE?oc=5)
+
+---
+
+### [Vacinação proativa: Criar um "escudo" contra a doença e minimizar as consequências negativas da infecção meningocócica.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpqT3JEMVQzNFJCOVZNSVR5SFpnbkJvcGt2MkEwRENMVDg2c29rVzJmMEVsbnBjOWpPUGF5YkpWaHFVNkx5a0NiNmpqS2hvTWNadWZ1M1hJcDZEM2pVZm9jempYem1SMzRpQkZTa1FiM1lrcXliTUluLWhLY2gwb3g1QXVCN3hqNEh6aTdzSEFoQWl2T2lwLWdJVWx6VE5GNVJBTmpmdnZpb3FWM1lxUzJjMA?oc=5)
+
+---
+
+### [Por que os especialistas alertam que 'mesmo um único caso de doença meningocócica é demais'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
+
+2026-12-15
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkRvNFYwVzVmOWtZbnF1NFlLMm44OXdfeFVDX1JQb0h6R1k3VEdMX0dMRXJ3U3pJZW1YNmFLSkYxb2oxU0o2c0pJcHJqY0RnaWRqVEpRbGFFMGpSdWxYaC1fSk5ybElIQVktZW1PcjYwMnhHbjNYQXg3ekk2aG0xQkVDblRUVE5laFJpcTJIbEtoYXRmR2hYdUJn?oc=5)
+
+---
+
+### [Doença meningocócica: Não subestime o risco de contrair esta doença em qualquer idade.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZklEY1ptbkh0V1ZKbW10WkJDNDlQX2tRZ2xUM1RmS213RHNkaXVDM0M2ZHRmNUxuWGNKRHJtUGhuamsxTW5kcGZTTkxMS0RNQUJudkZLYnNkbnRkWGRVUU9nMzBJQWxrZ3M0RUx1YTlvelVhNURuam16NXRZckVmQ04yelZNSm9wS2tfd0phNUtkTUU?oc=5)
+
+2026-12-15
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZklEY1ptbkh0V1ZKbW10WkJDNDlQX2tRZ2xUM1RmS213RHNkaXVDM0M2ZHRmNUxuWGNKRHJtUGhuamsxTW5kcGZTTkxMS0RNQUJudkZLYnNkbnRkWGRVUU9nMzBJQWxrZ3M0RUx1YTlvelVhNURuam16NXRZckVmQ04yelZNSm9wS2tfd0phNUtkTUU?oc=5)
+
+---
+
+### [Mais de 400 pessoas que tiveram contato com um caso de meningite meningocócica em Ca Mau serão liberadas em breve do monitoramento.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdLV0VrVFR0R1M1b1pGajRwUkNhQUtvOU8ybUVkbDhfb0g0RVNBQWlaSGhNT29Nc202Zjl3alA5cDZhMGJGelZ5X253STdYQXVEZ19UNjA2YnV0NVVHaTEwQ1dWUm84aThhX0w2cndmd0tqcENWTWJ3S0Z5Qm1Ub25IbWFSV093WkJOd3hTM3BDUDVOMkNpVWprV2dMQQ?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdLV0VrVFR0R1M1b1pGajRwUkNhQUtvOU8ybUVkbDhfb0g0RVNBQWlaSGhNT29Nc202Zjl3alA5cDZhMGJGelZ5X253STdYQXVEZ19UNjA2YnV0NVVHaTEwQ1dWUm84aThhX0w2cndmd0tqcENWTWJ3S0Z5Qm1Ub25IbWFSV093WkJOd3hTM3BDUDVOMkNpVWprV2dMQQ?oc=5)
+
+---
+
+### [Santa Catarina registra 50 casos de doença meningocócica e Saúde emite alerta - Portal Engeplus](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU9mMzd0WF9POVhMdVdWcGtoSWxPd3dSUU9HYmUzZEI0SzZLQXlDOW9wSE5maVBvMWpzSXJmczBRcEotblpIV25ETEFwdzlRSzAyMndubmU0YTdvcEN3WHE2S1BGU3BBcGliOVRTM2pjQWZzY0dSS0M4Qldjd0lhWC03R1VydHRQMlM4NnVUY2NiQ2d2N2pBT01tUXFpVHgwQ19aQVBtM3gzNkx6d0E?oc=5)
+
+2026-12-10
+
+Fonte: [Portal Engeplus](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU9mMzd0WF9POVhMdVdWcGtoSWxPd3dSUU9HYmUzZEI0SzZLQXlDOW9wSE5maVBvMWpzSXJmczBRcEotblpIV25ETEFwdzlRSzAyMndubmU0YTdvcEN3WHE2S1BGU3BBcGliOVRTM2pjQWZzY0dSS0M4Qldjd0lhWC03R1VydHRQMlM4NnVUY2NiQ2d2N2pBT01tUXFpVHgwQ19aQVBtM3gzNkx6d0E?oc=5)
+
+---
 
 ### [Estudantes da província de Ca Mau foram diagnosticados com meningite meningocócica; 307 pessoas tiveram contato próximo com eles.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdC1xX0dkTkljMEs1aDhCNU94NE5EVGlRY2VSejBOakhhWnNmekFjVU01dXZfcUx5VFA4UVpvWUo4cHpwZGJiZERyU0wwZUx6cV9MWkt5VC1BMlV1bllLckZkQVlfSldNZWNnWGk5cXAwSHFRUlNxdm5laW9hT3A4ZUdHNFZsbk9JdkpsRGNUZ3JlWDRpRzFmeElyNA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ivermectin. 9 indicações previstas."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-17
 ---
 
 # Notícias sobre Ivermectin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Ivermectin?">
-<strong>Ivermectin</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+<strong>Ivermectin</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Ivermectin com as not
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Surtos de sarna reacendem alerta sobre uso indiscriminado de ivermectina - Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlhXdzBZaFlvVU1RZEhVeE9jdlpwY3ZmaEJWR2JVTUtLYVoxVTU2dzdISUZudmZwRklVVkszZWQxUE1NRTFPUGNVWmxscUJ1Wnh0SmM5SkdYV0VwakwtajNTbVdmclRHbjlKbkpHR2FOOUhXeUdpN3BtMlNRMkFfNXJqaFhRR2RhNGhoS3BpLUlWNTdhZWhQNFN0aTB0c2dOb0JUT1Y5ZUVVd3pXcTBWaHExV1IxdHZlRUR4XzJhSWROVE0?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Ivermectin</span>
+
+<span class="news-basis">Relação: “IVERMECTINA” → a notícia menciona este medicamento</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlhXdzBZaFlvVU1RZEhVeE9jdlpwY3ZmaEJWR2JVTUtLYVoxVTU2dzdISUZudmZwRklVVkszZWQxUE1NRTFPUGNVWmxscUJ1Wnh0SmM5SkdYV0VwakwtajNTbVdmclRHbjlKbkpHR2FOOUhXeUdpN3BtMlNRMkFfNXJqaFhRR2RhNGhoS3BpLUlWNTdhZWhQNFN0aTB0c2dOb0JUT1Y5ZUVVd3pXcTBWaHExV1IxdHZlRUR4XzJhSWROVE0?oc=5)
+
+---
 
 ### [Estudo compara opções na síndrome geniturinária da menopausa - Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
 
