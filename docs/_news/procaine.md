@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>41 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (41)
+
+### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [OFuxico](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
+
+---
+
+### [SESAU promove encontro de acolhimento e valorização dos direitos das pessoas com fibromialgia - São Francisco do Conde](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnUwVWJRbmV3RHBmOGlWblJ1UkRoc0ROZkZ4Mm0tSUktd2JaT2NHVmlvTGRkbjFFQWhreXFsdjB1SUd4NTVLSzJ6OFpQWm5obEpRYnJ0ZlRPTFZ2b1NJM21qT2pIMWJObGF0a2JNQUJaald0TFNKOGVnMUdiYzVOUlViMHl3Z1RYdVpXVDdhR1I0ZlFCc1E4a0p1NjV0NHVQdEJzcFdQT1FBdTdadFVqWjNfZHJFbFlyM2owRkMwcjJubEVBXzFYQ3YtUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [São Francisco do Conde](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnUwVWJRbmV3RHBmOGlWblJ1UkRoc0ROZkZ4Mm0tSUktd2JaT2NHVmlvTGRkbjFFQWhreXFsdjB1SUd4NTVLSzJ6OFpQWm5obEpRYnJ0ZlRPTFZ2b1NJM21qT2pIMWJObGF0a2JNQUJaald0TFNKOGVnMUdiYzVOUlViMHl3Z1RYdVpXVDdhR1I0ZlFCc1E4a0p1NjV0NHVQdEJzcFdQT1FBdTdadFVqWjNfZHJFbFlyM2owRkMwcjJubEVBXzFYQ3YtUQ?oc=5)
+
+---
+
+### [Barra de São Francisco entrega 90 carteirinhas de identificação para pessoas com autismo e fibromialgia - Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMy1IQjFlZXVpMFJXaFZOdENGU1pVU2JJNHQ2Zzh2S2lCZ2tnbTdLbU9kWUhNY215U3BncHluSXdaMkFBYTNEc19KNm1sQms4X19nb0pRY2J4dnd5YWNtSzJtMGVLX3BMbURaMXhtM3l0S2J6aHhJUUREaW9SRHVPNDAxRjVkbHE5M3phaDBVb1JlOF9vX1dEbmgwd1RYMW9uSXM2VEZ3a0tqV0lxNkpWNkhVVlMzMjJUVGdCOUhDZmJrbFQzazVQQy14ZERyN3ZRWmxr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMy1IQjFlZXVpMFJXaFZOdENGU1pVU2JJNHQ2Zzh2S2lCZ2tnbTdLbU9kWUhNY215U3BncHluSXdaMkFBYTNEc19KNm1sQms4X19nb0pRY2J4dnd5YWNtSzJtMGVLX3BMbURaMXhtM3l0S2J6aHhJUUREaW9SRHVPNDAxRjVkbHE5M3phaDBVb1JlOF9vX1dEbmgwd1RYMW9uSXM2VEZ3a0tqV0lxNkpWNkhVVlMzMjJUVGdCOUhDZmJrbFQzazVQQy14ZERyN3ZRWmxr?oc=5)
+
+---
 
 ### [Secretário de Timon anuncia apoio à criação de instituto para pessoas com fibromialgia - Elias Lacerda](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmF3d1pXbi1HQVZIWXZ4Z0ZQVENjZGwxMU9IbFBmT0hXWEhRY2hXY3lyNDNORjhBY2FCYm9KNVlxWjlmdVRmcXJzM1VCaWlSaHRwalFZWk5Vc1JMM2ZIc3pqWTlQVm1YYms2N3g1RUhOWFVZd0pCb09pS2J1bDNYVmRESUJ4YlU0cDdONlBQa0llZEpaR2J5bFk1ZFZ1MHJaMmtVS2dRcW90eU55eU1SRnh2MHhBNjhCdDRsRUFn?oc=5)
 
@@ -54,13 +84,13 @@ Fonte: [Elias Lacerda](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmF3
 
 ---
 
-### [Gabriela Barros é criticada por falar em «fibromialgia pontual» no «Alta Definição» e Sónia Tavares reage - Tá Bonito](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTNlcF9HT0xKZ2s0aHZCR0ZseEd3SS1namp6eVRZc05VS0VMXzZGS2pSOXdSSGYxNUhZTkpmR3NpOTROSXc4QUJtWUo2NVFqZjBSMmZOVElnNl8xM3JFVWw1WW1idzM2V0ZNR3ozaHhvUGVSb0tVdFByVU9nOXFGcW84d1FmTm12VF9HX1VlZ3FGMTk5NHI3STR2aXRjekdKX2kyOU02LTd2cVNZdTR2Sl9jU2Y3VW9VT0F3Zkg1MkU?oc=5)
+### [Gabriela Barros é criticada por falar em «fibromialgia pontual» no «Alta Definição» e Sónia Tavares reage - Tá Bonito](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUjVtYms5S2RaeDlLSy10SmNodDRYQzNtM2pDZE5sdDdseW5hclVZbTNqeGdXZHVBajJwQ3JiOTFuNTluYl9mM3R5V2lFa1Z1MEg5a3lhU2tBQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">fibromialgia</span>
 
 <span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
 
-Fonte: [Tá Bonito](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTNlcF9HT0xKZ2s0aHZCR0ZseEd3SS1namp6eVRZc05VS0VMXzZGS2pSOXdSSGYxNUhZTkpmR3NpOTROSXc4QUJtWUo2NVFqZjBSMmZOVElnNl8xM3JFVWw1WW1idzM2V0ZNR3ozaHhvUGVSb0tVdFByVU9nOXFGcW84d1FmTm12VF9HX1VlZ3FGMTk5NHI3STR2aXRjekdKX2kyOU02LTd2cVNZdTR2Sl9jU2Y3VW9VT0F3Zkg1MkU?oc=5)
+Fonte: [Tá Bonito](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUjVtYms5S2RaeDlLSy10SmNodDRYQzNtM2pDZE5sdDdseW5hclVZbTNqeGdXZHVBajJwQ3JiOTFuNTluYl9mM3R5V2lFa1Z1MEg5a3lhU2tBQQ?oc=5) · [Tá Bonito](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTNlcF9HT0xKZ2s0aHZCR0ZseEd3SS1namp6eVRZc05VS0VMXzZGS2pSOXdSSGYxNUhZTkpmR3NpOTROSXc4QUJtWUo2NVFqZjBSMmZOVElnNl8xM3JFVWw1WW1idzM2V0ZNR3ozaHhvUGVSb0tVdFByVU9nOXFGcW84d1FmTm12VF9HX1VlZ3FGMTk5NHI3STR2aXRjekdKX2kyOU02LTd2cVNZdTR2Sl9jU2Y3VW9VT0F3Zkg1MkU?oc=5)
 
 ---
 
@@ -74,13 +104,23 @@ Fonte: [Jornal de Notícias](https://news.google.com/rss/articles/CBMi0gFBVV95cU
 
 ---
 
+### [Festas de fim de ano exigem atenção redobrada de pessoas com fibromialgia - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTgxQTNBTXZrWU9ILU15c1J0V2dSVFg5cUZWYlRpSWdaM1N0N19OcjRfWkRpVlItQWViNkVyVlMtdENDdFJxcEVFa1VDLUhJdG51bzRmRGlWdTlIMEJNRnhwakxhaFkxTGhHRThoYzBxT2lZbzBlMGJ3dGs2Y245MTcyZzdjLVowejZJWGd4WERWeVI4VXgwanZDcHBDRkJ6RFR4aFMzWndMY3lXZU9BYTQxSmo1RU14UUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTgxQTNBTXZrWU9ILU15c1J0V2dSVFg5cUZWYlRpSWdaM1N0N19OcjRfWkRpVlItQWViNkVyVlMtdENDdFJxcEVFa1VDLUhJdG51bzRmRGlWdTlIMEJNRnhwakxhaFkxTGhHRThoYzBxT2lZbzBlMGJ3dGs2Y245MTcyZzdjLVowejZJWGd4WERWeVI4VXgwanZDcHBDRkJ6RFR4aFMzWndMY3lXZU9BYTQxSmo1RU14UUE?oc=5)
+
+---
+
 ### [Barra de São Francisco entrega 90 carteirinhas de identificação para pessoas com TEA e fibromialgia - Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5)
 
 2026-12-17 <span class="news-indication-tag">fibromialgia</span>
 
 <span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
 
-Fonte: [Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5) · [PREFEITURA DE BARRA DE SÃO FRANCISCO - ES](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeGh1X3VHbWNQT0tEcHpySHZ1U0NSWVhjWVFsb01NdVpseEtSZEZzUHdPWEtGOTMzWk5rUEVmS2pkVjJhdDJpMzIxUkxzTURkbzRTLXZGM1RFUDV6WEhod2l1eVJOdG5WSmt5dm9YUkZvanQyV3pXbG5qaTBFVURJcjlTVTRZNFotTG1kNDMySlJjdlgwUmV2Wl9tcTZOVWl6WFF2WXV5bFZCQmQ5ZnVuTWdQV3EtOW5rQ0JmTG5UeG93N2VWM25jVF9vejM4a2pVMEhMQzlHd2liejNE?oc=5)
+Fonte: [Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5)
 
 ---
 

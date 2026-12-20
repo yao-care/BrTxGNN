@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Risdiplam. 1 indicações previstas."
 permalink: /news/risdiplam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre Risdiplam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Risdiplam?">
-<strong>Risdiplam</strong> tem atualmente <strong>10 notícias</strong> e 1 indicações previstas.
+<strong>Risdiplam</strong> tem atualmente <strong>15 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ Esta página combina as indicações previstas por IA para Risdiplam com as not�
 <p><a href="{{ '/drugs/risdiplam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (15)
+
+### [Top - 10 mais Sem Espinhas (Semanal) Episódio 49 - de 20 dez 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE53ekQwNlJpVmtMaGtoME1GREJvN1BRTjNWYmN1b0F2S2t2NU81el9Jai12eW5IWkE1Q0tlQUY2X09kZGV4TVBENUhSeDd3ZHVDRW5rd3ZGQnJMM3U5ZFhaR2NJRDBiTVNyQVNIMENKSXd5alM0dWY0dGhB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE53ekQwNlJpVmtMaGtoME1GREJvN1BRTjNWYmN1b0F2S2t2NU81el9Jai12eW5IWkE1Q0tlQUY2X09kZGV4TVBENUhSeDd3ZHVDRW5rd3ZGQnJMM3U5ZFhaR2NJRDBiTVNyQVNIMENKSXd5alM0dWY0dGhB?oc=5)
+
+---
+
+### [Spray facial de Paige DeSorbo que combate espinhas custa apenas 8 dólares na Amazon](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2kwTWZyd2Q0RExMUkdubDV4YUVaS254cldkWWY2T1FzRWFqYWFqemw2dW9MRGhncmVzaG9LTHdidDVZUW5xaElmU0haXzFOSUJ4dmJlOTM2cE54dmJ3c3ctT3VUQ2ZSMlJocG5scXN0NUtRZGVpOFV1YjZUX0VYa29vT3owZ1Q2ajR4UHlGVUJvRkFVcEpzUTRTams2WUlLVDNFMi05U1BvQ3Z3N0ZtNlB0RlRyWmE3V2RaS0tmUjIyVkU1UjVj?oc=5)
+
+2026-12-19 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2kwTWZyd2Q0RExMUkdubDV4YUVaS254cldkWWY2T1FzRWFqYWFqemw2dW9MRGhncmVzaG9LTHdidDVZUW5xaElmU0haXzFOSUJ4dmJlOTM2cE54dmJ3c3ctT3VUQ2ZSMlJocG5scXN0NUtRZGVpOFV1YjZUX0VYa29vT3owZ1Q2ajR4UHlGVUJvRkFVcEpzUTRTams2WUlLVDNFMi05U1BvQ3Z3N0ZtNlB0RlRyWmE3V2RaS0tmUjIyVkU1UjVj?oc=5)
+
+---
+
+### [Fim da crise? Golaço de Luis Díaz na vitória sem espinhas do Bayern (resumo) - A Bola](https://news.google.com/rss/articles/CBMivAFBVV95cUxNazc0ZFg5UU9XV1J5cnBXNDRDc0VhSk5JNTFuYkZKc0NVc1hVSU1kR3VJSTI3LUx6OE94eFg3b0V1WW5ORUowUklJMnQ4dzBTdlU2aC01Z0dCZ1lwNFMxZ180LWRGTXBGOFYxbjF3RmhKSVJVYl8tcmZSckVNSWVwZXlwSXhxVktqeTFnc0hSYVNuWEpJV1hORnotTVdDOUctUmhqVV9mVlB6OVkzeGp5MUxIWE9xLW5rc3ZiOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [A Bola](https://news.google.com/rss/articles/CBMivAFBVV95cUxNazc0ZFg5UU9XV1J5cnBXNDRDc0VhSk5JNTFuYkZKc0NVc1hVSU1kR3VJSTI3LUx6OE94eFg3b0V1WW5ORUowUklJMnQ4dzBTdlU2aC01Z0dCZ1lwNFMxZ180LWRGTXBGOFYxbjF3RmhKSVJVYl8tcmZSckVNSWVwZXlwSXhxVktqeTFnc0hSYVNuWEpJV1hORnotTVdDOUctUmhqVV9mVlB6OVkzeGp5MUxIWE9xLW5rc3ZiOA?oc=5)
+
+---
+
+### [Musica sem Espinhas de 18 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyb01kdEk2c1JrZ2lkZDNzWVpJbmtJRGMyT01uT2pBaFFaLS1DRmZKY01UaHE5eUdVS1hBUmJ0X0o3aWtmdmxQV01NcVdqdHFBNkhhR3pydVFHREU4Vll0SW9uRE52RE9j?oc=5)
+
+2026-12-18 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [RTP](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyb01kdEk2c1JrZ2lkZDNzWVpJbmtJRGMyT01uT2pBaFFaLS1DRmZKY01UaHE5eUdVS1hBUmJ0X0o3aWtmdmxQV01NcVdqdHFBNkhhR3pydVFHREU4Vll0SW9uRE52RE9j?oc=5)
+
+---
+
+### [Acne solar surge com suor, sol e filtro inadequado, e sardas brancas com o dano solar acumulado, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNODhYS3lMdjNWekFxUE5rMWd6eXdnOEpWSU5hQUVYQjRvV09NdjJ3VjhmYjVUblVXZEF4RC1XNExjNDFGWDNmNmExTnVteS1UUTBfbzBwLXVLZndFejJTenU1RUp6MWZfb1BfTVJoelNkYmRsd3ljSERQN0x4a1Z2S0hRd1JveVFTMEFGeDlTWXdRYzR4eW83UXJpamRhYWNneHlTNmExWmpHQ1FEU0FrZk9xNVpZUUpvTXlUU053ZEVxcjFobVJEYXlmTVFwT3hlc0NiSlBRSFdtaDZqU1JueUFFZWE0MHpCZDF0Xw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Relação: “acne” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNODhYS3lMdjNWekFxUE5rMWd6eXdnOEpWSU5hQUVYQjRvV09NdjJ3VjhmYjVUblVXZEF4RC1XNExjNDFGWDNmNmExTnVteS1UUTBfbzBwLXVLZndFejJTenU1RUp6MWZfb1BfTVJoelNkYmRsd3ljSERQN0x4a1Z2S0hRd1JveVFTMEFGeDlTWXdRYzR4eW83UXJpamRhYWNneHlTNmExWmpHQ1FEU0FrZk9xNVpZUUpvTXlUU053ZEVxcjFobVJEYXlmTVFwT3hlc0NiSlBRSFdtaDZqU1JueUFFZWE0MHpCZDF0Xw?oc=5)
+
+---
 
 ### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
 
