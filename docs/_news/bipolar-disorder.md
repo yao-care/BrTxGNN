@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transtorno bipolar (bipolar disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 5 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 7 notícias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre transtorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transtorno bipolar (bipolar disorder)?">
-<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>5 notícias</strong> e 2 medicamentos relacionados.
+<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipo
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [Renata Del Bianco revela transtorno bipolar, e Fran Almeida revê cena em que chama Duda de ‘submissa’: ‘Errei, admito!’](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
+
+2026-12-16
+
+Fonte: [R7](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
+
+---
+
+### [Unesp de Rio Claro busca voluntários com transtorno bipolar para estudo - Jornal Cidade](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU9KVHNzbUZ4b25Scl9ka2w2dzEzaWF6QnR0WklRU29TQ2xVUHpWOWRLeXFPNGtudTNtVjBzZHZ6cEwtZGItTmVxUEhhQkNkVFc5dE1NaGVZOTZpMVM2NlFBNG9tNTVLb0t6c0E2U2tzb3p4Z0tKWFhaaE5qVEhVV3MxcTFCbllheGhrR1JQLUZLV2lYQnRTTDBjR0JTUnBjcjJ5ckQtbWttUFhDaU91WdIBtgFBVV95cUxPWVp4akRXMF81ekVWdXpMQ1NtcUJHYmJ2cjVqNldjZ1l3LTkxMURJWi1iZDB2MS13X0RYTzVCREhYVW9JYkhGZ3E1TURSMzZ5bVFfeUpOV205M1JOdm5XX3lrZzl2cW9Fd0ZWVWNLTjhEc0djSk85SDZLSWdIMGF5Qll0bmtRTjZlazRyZ0VxLXVFTzl0Nzc0TnRmMnJkdTVDVl8wbXRDQ2d4NGxmS3puVmVHM3lXdw?oc=5)
+
+2026-12-15
+
+Fonte: [Jornal Cidade](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU9KVHNzbUZ4b25Scl9ka2w2dzEzaWF6QnR0WklRU29TQ2xVUHpWOWRLeXFPNGtudTNtVjBzZHZ6cEwtZGItTmVxUEhhQkNkVFc5dE1NaGVZOTZpMVM2NlFBNG9tNTVLb0t6c0E2U2tzb3p4Z0tKWFhaaE5qVEhVV3MxcTFCbllheGhrR1JQLUZLV2lYQnRTTDBjR0JTUnBjcjJ5ckQtbWttUFhDaU91WdIBtgFBVV95cUxPWVp4akRXMF81ekVWdXpMQ1NtcUJHYmJ2cjVqNldjZ1l3LTkxMURJWi1iZDB2MS13X0RYTzVCREhYVW9JYkhGZ3E1TURSMzZ5bVFfeUpOV205M1JOdm5XX3lrZzl2cW9Fd0ZWVWNLTjhEc0djSk85SDZLSWdIMGF5Qll0bmtRTjZlazRyZ0VxLXVFTzl0Nzc0TnRmMnJkdTVDVl8wbXRDQ2d4NGxmS3puVmVHM3lXdw?oc=5)
+
+---
 
 ### [Estudo aponta possível relação entre creatina e transtorno bipolar - Diário da Guanabara](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1B2UkczZGU5RDZsdzF4WWdvVkRjSXlLYnY5T0c1RXNuT3pMb252MEpzU0pEemduVldVendReTY1dU5JVlh3WjJHQjY1ZTJMaUJTYTFrZ3lRS2RNTDBTa21GQkRuVXFNNlFTSEdTVTJEc3ZfZ0lPaTdpR2dxSEhaS01KUVBpellaWWVjMWtDVTk0SFN0SGhV?oc=5)
 

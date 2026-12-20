@@ -1,16 +1,161 @@
 ---
-layout: id_redirect
-permalink: /news/teprotumumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Teprotumumab"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Teprotumumab. 10 indicações previstas."
+permalink: /news/teprotumumab/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/teprotumumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/teprotumumab/">
-<script>location="/drugs/teprotumumab/"</script>
-<a href="/drugs/teprotumumab/">/drugs/teprotumumab/</a>
-</html>
+
+# Notícias sobre Teprotumumab
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Teprotumumab?">
+<strong>Teprotumumab</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Teprotumumab com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (10)</strong>:<ul>
+<li>monossomia do X (monosomy X)</li>
+<li>Varizes esofágicas com sangramento (esophageal varices with bleeding)</li>
+<li>esophageal varices without bleeding</li>
+<li>mixed gonadal dysgenesis</li>
+<li>Transtorno mitocondrial da fosforilação oxidativa por anomalias do DNA nuclear (mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies)</li>
+<li>Turner syndrome due to structural X chromosome anomalies</li>
+<li>mosaic monosomy X</li>
+<li>sex chromosome disorder of sex development</li>
+<li class="indication-matched">varicose disease<span class="indication-tag">📰 varizes</span></li>
+<li>X chromosome number anomaly</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (7)
+
+### [Mutirão de Varizes realiza primeiro dia de atendimentos em Piripiri](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmFmLTRVSFUtZmZ2WF8zdXUwNEM0eVZHdE1rZm9TUlFQRkEwQ2VHX3ZIZ2NEUUhlUWxTS0lvT2xDV2JQZzc1bDJLci1ndDFQSnN4cUZYS3p5ZkxhcUQ3NGJBRllObkgwblpVZ2VGSmdJdlRKVmFoWVdQaENXVnc4azNNME9ZZTFGM0l4cEVKZkFYTDBKQzcwUVlIc194cXFaaUJ4S2JRMUQzai1KcW9oa3lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [www.ipiaui.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmFmLTRVSFUtZmZ2WF8zdXUwNEM0eVZHdE1rZm9TUlFQRkEwQ2VHX3ZIZ2NEUUhlUWxTS0lvT2xDV2JQZzc1bDJLci1ndDFQSnN4cUZYS3p5ZkxhcUQ3NGJBRllObkgwblpVZ2VGSmdJdlRKVmFoWVdQaENXVnc4azNNME9ZZTFGM0l4cEVKZkFYTDBKQzcwUVlIc194cXFaaUJ4S2JRMUQzai1KcW9oa3lR?oc=5)
+
+---
+
+### [Mais de 200 moradores recebem atendimento especializado para varizes em Ladainha](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTR2WkRlUkl4c0pmaWpFeV94dmtmcng0X19tOU1DM3VfUEJ3Z05qaXNWdU1oZ19fSjFCX0VOZTU1ZmZ6b2dXNlRyS0JVZ0FMY25sV1dfSW5UcjFNeU5nNm9zLTVtNWZaZWRJV20zUVpCRUZjbHNTMDlmd3NxRlMzeEpqWExCWEJURkRIaTBqRlJUbFJUbHpTUXRpZkRteWVxQ1J2MTFGUWlIT1J0ZVROdERKa3J4clRLTmQwamdSWDhFYkNYbnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [csastudiowebradio.com.br](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTR2WkRlUkl4c0pmaWpFeV94dmtmcng0X19tOU1DM3VfUEJ3Z05qaXNWdU1oZ19fSjFCX0VOZTU1ZmZ6b2dXNlRyS0JVZ0FMY25sV1dfSW5UcjFNeU5nNm9zLTVtNWZaZWRJV20zUVpCRUZjbHNTMDlmd3NxRlMzeEpqWExCWEJURkRIaTBqRlJUbFJUbHpTUXRpZkRteWVxQ1J2MTFGUWlIT1J0ZVROdERKa3J4clRLTmQwamdSWDhFYkNYbnc?oc=5)
+
+---
+
+### [Riacho das Almas terá tratamento de varizes pelo SUS; saiba mais](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmExSDNvakNGdWF3dlFNVER0d1E3UVJMSmZhRUFWdTVLRzZyS3NZX2dzTmNrbm5pUzBfSFlTUHZGRF9jeWtxc2w0NUNQOG43Q2RSZGtSMzZQOGc0azZyNUZiZ0VFeE9pNHYtbXVJdmdyUTJwNFlPQnZpRWpZOE9BUTBYajl1QWVBS0RRdjA4VWNFemRzcnZGVGtBQ2N5eFJEelplTGVIRGstZzRWSGcydzM0MlRyb3lzX2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [BR104](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmExSDNvakNGdWF3dlFNVER0d1E3UVJMSmZhRUFWdTVLRzZyS3NZX2dzTmNrbm5pUzBfSFlTUHZGRF9jeWtxc2w0NUNQOG43Q2RSZGtSMzZQOGc0azZyNUZiZ0VFeE9pNHYtbXVJdmdyUTJwNFlPQnZpRWpZOE9BUTBYajl1QWVBS0RRdjA4VWNFemRzcnZGVGtBQ2N5eFJEelplTGVIRGstZzRWSGcydzM0MlRyb3lzX2c?oc=5)
+
+---
+
+### [Chã Grande abre credenciamento para oferecer tratamento de varizes pelo SUS - Pernambuco Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1pNYVNFdXJRMmR2bGlfdThNZlpjdWFWNi1XR2IyUU45Q2lXQ09jZHd5b0F4YVpCMHQwMlVYaXd0TS13c1pUS0x5QWlKbmZIcXphLVRMRlhzSXZRbFFSUEczRGlmQ3pPcENBLThEeC1Vc2VlWFdwdDlQTVpFcTJub3d5M3NCWGRsQzVLTmF1OFFmVlM3N0lXb2F1QWtScHRiYXFfWHVwazdUSUJGM19Z?oc=5)
+
+2026-12-17 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Pernambuco Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1pNYVNFdXJRMmR2bGlfdThNZlpjdWFWNi1XR2IyUU45Q2lXQ09jZHd5b0F4YVpCMHQwMlVYaXd0TS13c1pUS0x5QWlKbmZIcXphLVRMRlhzSXZRbFFSUEczRGlmQ3pPcENBLThEeC1Vc2VlWFdwdDlQTVpFcTJub3d5M3NCWGRsQzVLTmF1OFFmVlM3N0lXb2F1QWtScHRiYXFfWHVwazdUSUJGM19Z?oc=5)
+
+---
+
+### [A Fundación Jiménez Díaz, líder entre os grandes hospitais madrileños em cirurgia de varizes - Consumidor Global](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDE4cWNqWlQxWXRZLThmTDFXTmNTczNvbjhob3F6ZnpSM0FGVXluZk5iSjRBcXhEWjZKZTBSaS1XckoxV1hieEwzTFJ0dU9RTUlncHRsdC03b0lEVEJJbm0xNkR1eGRyelJCcG1zbkZXX0VGaThRbHZEeVhsYkRGMjE5bGFlYmtCOGgtSndmRmZIZGVPWWhxbURqbkF3WHFDM01YdTg0VFJCSFltUVVmZjZmVzdoeEtxbFhUUmhNUF9EVUNqVlBtU2VUaFltREtMNDh6TU8teXpWSmg1ZE1pQ1YzTU9ZaEhM0gHuAUFVX3lxTE5mVnlSbU1ZSlZWZDFpdDFvUk5qYVZLUmN1SmVRQlJyYk5aNlF0MlFtT0dXYVBQWks1a3dhMzY3RW51NzBwd3N4djJsbUZpb0UzVE1aanlxZ1NfV1QxcWtrSkFsUHJ4LU5CbVdwTkRxcmZra1M0c1lyaVRGMFVjU1o1Y0ZadUpaTlVRcUVHYUxYVW9PSk5JZmRXYVBZWUdTQnU2YVlrbnVsNzBhay1JV1o1blYtcFdXS2s0dTFZRTVGTFJDeDFzclhha0JxWWJYZVR2NUxPeUg2dGhqR2V0Q25SZk9LZ2doRTBhNGlPX0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Consumidor Global](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDE4cWNqWlQxWXRZLThmTDFXTmNTczNvbjhob3F6ZnpSM0FGVXluZk5iSjRBcXhEWjZKZTBSaS1XckoxV1hieEwzTFJ0dU9RTUlncHRsdC03b0lEVEJJbm0xNkR1eGRyelJCcG1zbkZXX0VGaThRbHZEeVhsYkRGMjE5bGFlYmtCOGgtSndmRmZIZGVPWWhxbURqbkF3WHFDM01YdTg0VFJCSFltUVVmZjZmVzdoeEtxbFhUUmhNUF9EVUNqVlBtU2VUaFltREtMNDh6TU8teXpWSmg1ZE1pQ1YzTU9ZaEhM0gHuAUFVX3lxTE5mVnlSbU1ZSlZWZDFpdDFvUk5qYVZLUmN1SmVRQlJyYk5aNlF0MlFtT0dXYVBQWks1a3dhMzY3RW51NzBwd3N4djJsbUZpb0UzVE1aanlxZ1NfV1QxcWtrSkFsUHJ4LU5CbVdwTkRxcmZra1M0c1lyaVRGMFVjU1o1Y0ZadUpaTlVRcUVHYUxYVW9PSk5JZmRXYVBZWUdTQnU2YVlrbnVsNzBhay1JV1o1blYtcFdXS2s0dTFZRTVGTFJDeDFzclhha0JxWWJYZVR2NUxPeUg2dGhqR2V0Q25SZk9LZ2doRTBhNGlPX0E?oc=5)
+
+---
+
+### [Varizes: Médico revela sinais de alerta e tratamentos - Fala Você Notícias](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1VmdW52VUViOEpXMDlNUTQ1Rm5iWDZkOWI1U0s3QXg0WUlncDRGblUzVWZhNDJYVS1kWFQ4b2M4VkoxM3VMbjFfcTVBTjVrb1hpU1lRMEhsTXBXVXF4cHN5ZjJ4U1lWNThNN0dGTEpWRkdxREJQekxRVkstVXVISEVleUZSSUhHSEhCVFdOTTBXZk9RSjRDVDBDTW9FX2xKRVR2Uml6OFR0MEk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Fala Você Notícias](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1VmdW52VUViOEpXMDlNUTQ1Rm5iWDZkOWI1U0s3QXg0WUlncDRGblUzVWZhNDJYVS1kWFQ4b2M4VkoxM3VMbjFfcTVBTjVrb1hpU1lRMEhsTXBXVXF4cHN5ZjJ4U1lWNThNN0dGTEpWRkdxREJQekxRVkstVXVISEVleUZSSUhHSEhCVFdOTTBXZk9RSjRDVDBDTW9FX2xKRVR2Uml6OFR0MEk?oc=5)
+
+---
+
+### [Meia de compressão não é só para quem tem varizes: quando ela ajuda em viagens longas, no trabalho em pé e na gravidez - Super Rádio Tupi](https://news.google.com/rss/articles/CBMifkFVX3lxTE1wMGVFbkYtUUpvc2V6RDFaYnY4UkQxUnIwRl96bXhPejdlTC1aSnp0M0dpd0dKRTU5ZXpOcXZta3Zid0FNT2F2UWl0a3cyWnZfZVNDamg2V00xS09tY3F0aG1rM2JHNmtRdEFfejlIWlJPY2h6M3lWVEU5WkY5dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Super Rádio Tupi](https://news.google.com/rss/articles/CBMifkFVX3lxTE1wMGVFbkYtUUpvc2V6RDFaYnY4UkQxUnIwRl96bXhPejdlTC1aSnp0M0dpd0dKRTU5ZXpOcXZta3Zid0FNT2F2UWl0a3cyWnZfZVNDamg2V00xS09tY3F0aG1rM2JHNmtRdEFfejlIWlJPY2h6M3lWVEU5WkY5dw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

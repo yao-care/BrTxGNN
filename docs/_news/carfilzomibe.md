@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CARFILZOMIBE. 5 indicações previstas."
 permalink: /news/carfilzomibe/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre CARFILZOMIBE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CARFILZOMIBE?">
-<strong>CARFILZOMIBE</strong> tem atualmente <strong>3 notícias</strong> e 5 indicações previstas.
+<strong>CARFILZOMIBE</strong> tem atualmente <strong>4 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina as indicações previstas por IA para CARFILZOMIBE com as n
 <p><a href="{{ '/drugs/carfilzomibe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Médica percebe pinta nas costas de paciente por acaso e identifica melanoma - PAIPEE -](https://news.google.com/rss/articles/CBMirgFBVV95cUxQamh4MXNfcFQ0S3NneVBjRGRienhnT3JRa1VyZHpTZUNnWHc3empYeTU3WHZjanp2SkloRkkzYWV1aUlyc3cycktkYTBmbG9YTndGN2xWXzFwUE8zOVNWcS1NcXFta0RLWTFOYS16ZTRBNjl6Q0VLaXR5SklmcDNHdFZQNzBETkFqZFJiNWo5bEZlb3JDblN6R2h0bkF6ellHOGVOZWZfbHg2WmVJTHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relação: “melanoma” → indicação prevista «melanoma» (L5)</span>
+
+Fonte: [PAIPEE -](https://news.google.com/rss/articles/CBMirgFBVV95cUxQamh4MXNfcFQ0S3NneVBjRGRienhnT3JRa1VyZHpTZUNnWHc3empYeTU3WHZjanp2SkloRkkzYWV1aUlyc3cycktkYTBmbG9YTndGN2xWXzFwUE8zOVNWcS1NcXFta0RLWTFOYS16ZTRBNjl6Q0VLaXR5SklmcDNHdFZQNzBETkFqZFJiNWo5bEZlb3JDblN6R2h0bkF6ellHOGVOZWZfbHg2WmVJTHc?oc=5)
+
+---
 
 ### [Melanoma pode surgir nos pés, mãos e unhas; veja sinais que costumam passar despercebidos - Jornal Correio](https://news.google.com/rss/articles/CBMizAFBVV95cUxQd0pTR2k1ZWo0d1hLSVNxWjRKVDNiclJHdDJxTTFDWEdreFNPTjVLemxSUTVyU2xBRHdJRnhzMDNydFhybXRwdWdEeWkyM1BkNEZkRWpEVHJMZFNaYm53UHIwYUZSUV93T1daZ2RFYVNhVEFFVzJKeHJJbHk0c3diSUxCN0xBZmJDbXczR0pLNXktdGxWLTRnV2ZnVGxSRi1FbTZQMGc2eVpjTkFnNmNJMWxscVNXaW5PNEkxM3VCTmMwUjFRd3h3dS1tTmY?oc=5)
 

@@ -1,10 +1,58 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-20T05:29:30.586811+00:00",
-  "total_fetched": 90,
-  "unique_count": 89,
-  "health_related_count": 31,
+  "fetched_at": "2026-12-20T12:44:35.891192+00:00",
+  "total_fetched": 93,
+  "unique_count": 91,
+  "health_related_count": 32,
   "news": [
+    {
+      "id": "7600b356bd3a",
+      "title": "Isolado e com feridas, professor de SC faz 'diário' da mpox na web para alertar e combater preconceito - G1",
+      "published": "2026-12-20T07:00:00+00:00",
+      "summary": "Isolado e com feridas, professor de SC faz 'diário' da mpox na web para alertar e combater preconceito&nbsp;&nbsp;G1Empresário com mpox apresenta melhora, mas teme passar o Natal isolado&nbsp;&nbsp;Hojemais.com.brIsolamento, feridas e onda de apoio: com mpox, empresário de MS faz vídeos sobre a doença e viraliza nas redes sociais&nbsp;&nbsp;TerraPaciente com Mpox mostra antes e depois das lesões após 15 dias&nbsp;&nbsp;Estado do Pará OnlineMpox soma 44 casos em MS, com 100% dos registros entre h",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzlMbHVjaTlLX0RyZUFCU2RnZUZORWNYRmx1MzhPLUdEOGE0MEM2bk5lTHZWcTN5QnplVGp4RXNWNDZsNElyVzQ5YjFTcS1FeXlTOHhtMWEtNG5tbHhHMzhOWWs5bEdscWoyWk1VWU1ZT00tcUc4X1RpNXZtSmh1LVhidmdpNXdYMVJ0UkM1ZjUtME16RVJYdDd4Q0dXcHpXNE91QmRuLWxXZEtBQnV5TTJVekdKUktIRUFLSWxBdWpiU2PSAdIBQVVfeXFMUGlRdGdXUnlsV3pmUy1BNjFsMVFXVEctV2JaZGpET2VNdWZnM3R5cVJBdHM3SmhSN0pBb2Q0ZmFVQ2lYZDYwSWdMWnNlS05kSlg3ck1Nb2ZoQ29tcDg2blM0SzN1S0thMU16bnVMMTdnX2toRXFYVTdYRHRFcndCNkxhWWxXdDNSMGx6TG5wUHpFamdsRm4wRVJ6dFRWS1NIUk9yV3R2MURrWEIzZWc4THJWM0RmTmxmMDBNbWZHOWR6M2ItNExXNVI0V0gzZHB0bU1n?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "44dd21db3f98",
+      "title": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento - R7 Esportes",
+      "published": "2026-12-20T05:00:00+00:00",
+      "summary": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento&nbsp;&nbsp;R7 Esportes",
+      "sources": [
+        {
+          "name": "R7 Esportes",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTBaQlFYVlNPV0JoZ2VkRElmRGxCeGtKT0l3WVZoYm5BV1RjMFB0SFlsS0oyODgtUkw2XzJ0OFQwZUY0SnRNTm5EeFhTRi1YVGVmR0NXTWxfRmxMdkp3NDlFSWtHWGd0NFV5SnhHbTY2NjAzOEZvTVNBelEwTHp4eU4zS2NPdFRmNmRIM2lZYVNzakYwalRtZE5JTlVOMzVXRmxxTmZEcUFPT0wwUGg0RUUxMS13Vk0xd0M1d2M1SFF4bEt1NlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7f00adaeeb97",
+      "title": "Padilha rebate Zanatta por fala sobre vacinação contra covid-19 - Poder360",
+      "published": "2026-12-20T02:53:26+00:00",
+      "summary": "Padilha rebate Zanatta por fala sobre vacinação contra covid-19&nbsp;&nbsp;Poder360Padilha desmonta fake news de Julia Zanatta sobre vacinação&nbsp;&nbsp;Revista Fórum9 em cada 10 crianças de 2 a 4 anos hospitalizadas por covid-19 não estavam vacinadas&nbsp;&nbsp;CrescerPadilha defende vacina da covid em crianças e cita dados de internação; MS está em nível de alerta&nbsp;&nbsp;A Crítica de Campo GrandeAlexandre Padilha rebate críticas de Julia Zanatta sobre vacinação infantil&nbsp;&nbsp;Sobral ",
+      "sources": [
+        {
+          "name": "Poder360",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTJfUWJtRnpmNHhkLVlVeUVobi1ELW4tb0dBZU1YQmtVbV82YWpVQmZ6X3dnZlVjbml5WnNSNWg2M2VKRFVNcTRibUtEQjY1Tk93TE80d3hQekhRQTBJUDBaakYtNGVVTkRzNHQxTks5SWJzX2liTnI5YnVUQW81WGZGelJsN1pFNm5xUW1hRkdPNkttUlVGelFkcVduWG4zMEdNcjBzRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7704a3177977",
+      "title": "Primeiro caso de Mpox é confirmado em Teresópolis; paciente está isolado - G1",
+      "published": "2026-12-19T21:21:39+00:00",
+      "summary": "Primeiro caso de Mpox é confirmado em Teresópolis; paciente está isolado&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3Q5cl9YMS0yTWNsMTduMjBOTVlqajUtVERRNWplRnR1dk1aRk9pdDNPN0RhZUdqa2N0TERnQTRsNC1pUzlobjAtQjN3MXJCR0dUVm5qajFSNGZjSktDbmVtazB5VS1uQ1U1TVdNbjFrU2I0bmpZTVhPOElocmtnLXVFREtWT3ZocGtueUhDanllYVFXUXR0OWNfaXRPeWtiSzk1aENhSFpyWUVNbmcwSjZBR2F4SVA0b29Ba1VPODVLZW10NkhFNlFiRzFKMEdS0gHfAUFVX3lxTE81TU1mRFUtNmhLcEtoSkYxM2xRZTd0Z1d2R3pZTlR3NWdkZ0lERWtTMTJ5d3gtLTZTQ0k3WURSUUlDY0xtRjlsV0JkdnNxOTJNS3BSNnlPUWowaTdJYXpNcGdqRm9RdGpDMlRveHlvQUtTWFBVci1vSExsOWhwTEc5YXFiYTN6b1FwZHpCZ25KWWZ3RFFrRjU1M3FnbGhCQXA5dkF0bWpjYTk3NE5XN01EN3dnVVdLX3RuUk92YjBZRUJJZkVGVE1YUE16ZWZWc0xlby1HSTl6UmdjR25BRVU?oc=5"
+        }
+      ]
+    },
     {
       "id": "7295c12a4158",
       "title": "Não é filme de terror: O fungo ligado a infecção cerebral que mata até 70% dos infectados - abc+",
@@ -30,26 +78,38 @@
       ]
     },
     {
-      "id": "b31a8222add0",
-      "title": "Padilha desmonta fake news de Julia Zanatta sobre vacinação - Revista Fórum",
-      "published": "2026-12-19T19:03:04+00:00",
-      "summary": "Padilha desmonta fake news de Julia Zanatta sobre vacinação&nbsp;&nbsp;Revista FórumPadilha rebate Zanatta por fala sobre vacinação contra covid-19&nbsp;&nbsp;Poder3609 em cada 10 crianças de 2 a 4 anos hospitalizadas por covid-19 não estavam vacinadas&nbsp;&nbsp;CrescerAlexandre Padilha rebate críticas de Julia Zanatta sobre vacinação infantil&nbsp;&nbsp;Sobral Online",
+      "id": "28a6a48f4bb3",
+      "title": "Mpox: doença confirmada na região é transmitida pelo contato próximo - G1",
+      "published": "2026-12-19T16:58:23+00:00",
+      "summary": "Mpox: doença confirmada na região é transmitida pelo contato próximo&nbsp;&nbsp;G1Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado&nbsp;&nbsp;G1Rio Claro confirma três casos de Mpox em adultos; um paciente está internado&nbsp;&nbsp;portaldacidade.comItapira confirma segundo caso de mpox e investiga outros dois casos suspeitos ‹&nbsp;&nbsp;O Regional.netItapetininga confirma caso de Mpox após dois anos sem registros&nbsp;&nbsp;TVS+ SBT",
       "sources": [
         {
-          "name": "Revista Fórum",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2eGNHSmdqeWJtRGY4OG1nNnNIQzBZc0o3R212ZHdWQ1hYamRnVEJIYmx3Z3lSTnpHWmExbDVFbXdBbkdRdGx4bnd6UHFuZndYWDBMNzk0ZFUtQUVjd1paTmlaOEw1blZhVkZHQVdsQnFCUEti?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGYwUjhYYkR0R1UweGtlcG1kRFltV1lIcWVWb3lUc1pTWXI5OV9CbmN0NmlTZ0VSUTg0amZIZl9wTFJVd3B3QlNVdmtmQ3FoX2FHNUpIUmlzaUFLS1pJdkJhWWYtSERIMzl5YjN3RUlJWlNEMDNFTzl5U000S3NBZTYzVk1tV2RsTzhiZGswVVA3TVhYbFh5SW9GekU0bFZoSkVhS1hsSmdPa0xCbTh1ZjZ3MHFsTDFrOVRfNWZvbzFFS05oeFZjTlEydS1xZjTSAd4BQVVfeXFMTWFnY041alRLTkt6akc2dUZWbnZ1V2VqQUhQNUd4Znp5cmFobWRINWJfMmlDQ3E5elZYTjlpRUdFVHFrcWpnTnE4RWRrRVZjQnlmbGtEMS0wUHFtY01rS2xmbFNudkk4OVRhdmJuUzJTTjhjdDh6VUlUSFJQeDNQampvNHJnLTg0OU5COFEtdllSQTFXTXhRU1FYb0JrMVpSNGRySjFEMkZvTGdIR2pkMmVfMjBwXzU4ZWFVc3c3TnVkVW5jLWJlanlVLVBpMHQzQlFfRlFIcXgwRHB4Vm9R?oc=5"
         }
       ]
     },
     {
-      "id": "dafeab562972",
-      "title": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão - G1",
-      "published": "2026-12-19T15:15:15+00:00",
-      "summary": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão&nbsp;&nbsp;G1Pressão por vacina, medo e estigma: mpox e comunidade LGBTI+&nbsp;&nbsp;Nexo JornalDe uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox&nbsp;&nbsp;CNN BrasilOMS recomenda não fazer sexo com novos parceiros durante surtos de mpox&nbsp;&nbsp;MetrópolesVacinação contra mpox: escassez de doses e alta de casos desafiam o país&nbsp;&nbsp;VEJA",
+      "id": "219d2487fa21",
+      "title": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença - G1",
+      "published": "2026-12-19T15:13:32+00:00",
+      "summary": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença&nbsp;&nbsp;G1Rio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro&nbsp;&nbsp;O GLOBO‘Desde o ano passado na fila’: pacientes relatam falta de informação e doses de vacina contra mpox&nbsp;&nbsp;EstadãoMinistério da Saúde entrega a SP 3 mil frascos de vacina contra mpox&nbsp;&nbsp;Agência BrasilQuem pode se vacinar contra mpox em São Paulo?&nbsp;&nbsp;Poder360",
       "sources": [
         {
           "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSlNBNlh1WGNsRklTMlZoa3VHV0tJTkE0RzYzVnZNX18tQ19DdHRYOUxDSWw0TndpbDIweFh1Um1Mdmw4YmVnUDl1OUJTR3JBQ2ZYRUZURU1PRFd3RENoT1d5bW5tRUJDcW1QZWZBNXFjM0ZUNkYyd3Z6M3h2V2tqUGl6OHlSWWlwd0hPOXQzTmtYZ1pXYllIU0hmTlRlTVgxYUlPTnhUeEtuTXNOeE04d0ZGLWZKLWdHcW9PSHNsbHFqU1FMSS1fWUhzc1hCZFhYMGVibHhn0gHkAUFVX3lxTE5IVUdLR1JiUVdWVlNYLUc2aE5UY05tTENxbm9Mem96aEcxczI0Tl9ja0pJMmVDTWQ5MmNiaDNQcUhIaTlPY3JibUx3U2VBMFdma3o1QXJQLVhjQ1VRZ1Q0aHVhR1hScW9wYTV0YkJ5dlh6QzUtVVIwU1d0SVNCQUx5SGRGR2lLZnBqVVFJV0J6VmJ4bFA3Nk9fNEpiYlZnbndZMEJlbkhsNGJaY2NQbmxHd1N0NlpzbWQ0UlV1MnhYeE5faExhSVp0SVZSNmF2Qk9vaDgzVnlhRnFDOV81OS1nWEJuaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fbfe30185b2c",
+      "title": "OMS recomenda não fazer sexo com novos parceiros durante surtos de mpox - Metrópoles",
+      "published": "2026-12-19T15:10:00+00:00",
+      "summary": "OMS recomenda não fazer sexo com novos parceiros durante surtos de mpox&nbsp;&nbsp;MetrópolesMpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão&nbsp;&nbsp;G1De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox&nbsp;&nbsp;CNN BrasilPressão por vacina, medo e estigma: mpox e comunidade LGBTI+&nbsp;&nbsp;Nexo JornalVacinação contra mpox: escassez de doses e alta de casos desafiam o país&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVRTMXp5THZuT18xNGhIaTU0NmVfZEdWQllweXhKa1Vic0R5c050ekZsMU9ScGJTaFVrTVJzUTFyVWhuVkY5ZERSWU1mVWdOU2JmcEpPLWl1ZTV2V3YxdlM5V0NhRnN4dU5XZDZPYzdEZF9XdVlVYkVINFJlOWtleWFCb0xXMFEwTE9SWXN0YzRrWFFJNFh5ZElMYlBHM1dNT0NTTjZIRQ?oc=5"
         }
       ]
     },
@@ -66,18 +126,6 @@
       ]
     },
     {
-      "id": "c58e9acbabe0",
-      "title": "ES receberá doses de vacina contra a mpox; veja quem pode se imunizar - A Gazeta",
-      "published": "2026-12-19T13:40:00+00:00",
-      "summary": "ES receberá doses de vacina contra a mpox; veja quem pode se imunizar&nbsp;&nbsp;A GazetaRio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro&nbsp;&nbsp;O GLOBO‘Desde o ano passado na fila’: pacientes relatam falta de informação e doses de vacina contra mpox&nbsp;&nbsp;EstadãoQuem pode se vacinar contra mpox em São Paulo?&nbsp;&nbsp;Poder360Em vídeo, Luana Araújo esclarece avanço da mpox, novas regras de vacinação e rebate boatos&nbsp;&nbsp;Jornal GGN",
-      "sources": [
-        {
-          "name": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU18zZTlXVHZkaVFYOTJtNHpScjBER1RoOEdZZlBMLXlvWTI3X1FNYWM2NWhPeUZ3QjlnTkdqQmk4YkRIejNnRU1KVWg4VVV5S1YwOGhFeWpYZjU5SlhVTjdnTDNrVW54dm85LUk2VDgtYmJWQm1oelhUc2NQNFVMRHh3TWp4N2U2SmFQZ2VCSEUtQ1RpYzZMaUh6dXBhS29GR2kyOEJ1S3JPeGd2aV9DTnRjVQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d2982b53f97a",
       "title": "Menina de 3 anos é internada com suspeita de Mpox em Maceió; outras 4 pessoas realizam exames - TNH1",
       "published": "2026-12-19T13:40:00+00:00",
@@ -86,6 +134,18 @@
         {
           "name": "TNH1",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGc0WndHcmVoX2E3ZF9QdVZJZDVyQnBHNnYzbDBSVmVBQ0FhNFlIN3k0MHhFS0psZzAyZUs5dzFMR284RTM0aGpKY3pjMkdLeDZDNTNKSWxESXdXd3I2ZTVMYjBPRlVRS1dlMFI4bTlySTdRT1N1SzJCSXJjeVUzNXRFVU5kTHVRU2RDeXoxRkRyOUQzV3YyTzBKaE1zREhkNk1tazdSUzlXcUYxMzlJNzNtTjFoRlE1aUxWTk9tY013Y0JwdERLT9IBwwFBVV95cUxNbWFQVUxvZ1YxalBlSlZGcHd6bi1kZFFXSUxYVnd2VVprbVQzd29TcTlZaHdqZGxqOGcxZ20xMmR0M0luT2Jjak5HNnFmbndyUU1oakRkaHdkbWYyME1SekVxdy00bGdYcHVFVXNhdVc5dlhnRTQwdGRJU1FCNDgtUGZ6cE5OMi1lbmhpZWVhZkFrRzZycW9JcXZaZmlCa3JaV0dRUnMycXRFS1gxdnlTTFVaLVBkNG81MHhQVF9JTkktOFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1aee7b5fb27",
+      "title": "Fundações de amparo à pesquisa: não basta ter projeto, é preciso ter propósito - Poder360",
+      "published": "2026-12-19T12:43:41+00:00",
+      "summary": "Fundações de amparo à pesquisa: não basta ter projeto, é preciso ter propósito&nbsp;&nbsp;Poder360",
+      "sources": [
+        {
+          "name": "Poder360",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdER2QTJqN1ZGbFR6b01uVERTel9TNXhaLXZqZDV1NjFDZVNfVXpFWkVlcXZYTnRoVy1OeFdiMFY5YmNzQ3BhMGVfaG5lYXVidHh0SXA1VWRqa2ZsclZ4N0g2Zl9WV0c4eGhTYWJCRXQ5NFhiQUZla3pQTmlpaFBjVEZ1UzhFLUdJTUZUTnJmdndObFlZV193d1lXV2xTTF9KV2dFeTVKaXlrTUFXQk9MTUxTYnhETXpHY2c?oc=5"
         }
       ]
     },
@@ -174,14 +234,14 @@
       ]
     },
     {
-      "id": "e910d397ddae",
-      "title": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado - G1",
-      "published": "2026-12-18T22:04:37+00:00",
-      "summary": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado&nbsp;&nbsp;G1Rio Claro confirma três casos de Mpox em adultos; um paciente está internado&nbsp;&nbsp;portaldacidade.comItapira confirma segundo caso de mpox e investiga outros dois casos suspeitos ‹&nbsp;&nbsp;O Regional.netItapetininga confirma caso de Mpox após dois anos sem registros&nbsp;&nbsp;TVS+ SBTTeresópolis confirma primeiro caso de mpox e amplia prevenção&nbsp;&nbsp;O Dia",
+      "id": "4488225f2f55",
+      "title": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz - CartaCapital",
+      "published": "2026-12-18T22:57:00+00:00",
+      "summary": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz&nbsp;&nbsp;CartaCapitalCasos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz&nbsp;&nbsp;Agência BrasilCasos de Síndrome Respiratória Aguda Grave avançam no Maranhão, aponta Fiocruz&nbsp;&nbsp;G1Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?&nbsp;&nbsp;InfoMoneyA covid voltou mais branda – mas está acelerando&nbsp;&nbsp;Brazil Journal",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVdNZHBndUdWdE92elhvcFRtLVJ1eDJNbUVWd0Vka0RmMkl4eXlZV0ctVU5QN1hxd0tWYk9ydWg2N1NlYlpQczh3T1dPdUJiZnlfdTBrUFVWR05BMWFNdXRSbEF1NEJMNXYzZkpTV3diSlcwOEhkN1lFdTJEV05zX1VFYm5SNVFWQjlNZ3ItTExaLWNXQ2dhdkpnbE9ILVVPcFFsbHdLanBsV21fN0NUUXk5MGwwVWxHMnRwczVRLWtaVXFGcjNoUWNXZTlrQ0hJQkY1dFBtVGdJSlVHZzRzRjRXS2VBSXhqUnlretIB-wFBVV95cUxNSVg4Y2ZfT0ZwRE5kQTJMYmhTbU1EVUhnNnp6bGkxS1pXc3YySU8tX0xKdURiWHZDNG1LNFZkci12WndOM1dvZnpPVWYwRzlCVW5qcVk2UFAtMmFBT1lpb0RvbnJuY3pKc2JuRzVoLUtHVk15Wmg4V1Z0NjRqNXZaVGk3UnBRSUhoQS02OVdlTzh4MzNSeFBQbVdBeHBZT2VMaU5ja0M3VnlGclJ6OHAzZ01DSHc0ay1IUWtoUXA1ZE0zeGtKaUJHTkpieEp2OTJSRFpDVzd3aUhERThENzNtTm1JOW1McnpYYzhlbmxJUVVHQ1NxWDZFdThQSQ?oc=5"
+          "name": "CartaCapital",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWsxLWtOMHRQeEF5Xy0wZjlnUGFZWmpqOHhoQm5vbTVZelJYWGVvcGVQUlBNS3lkcVFWNzVaTWw1UWtGc2xCaWJyd3NTaWF2NHlHbFk2aXdKRFl2UTZ2UzUxMjhWeVpuY2k4WGFhX0NjYVk5SHhRaE5xMWJ5VWRNTmlDOXhldzVVNFhaUjVDbkxLVUpRU3pXWWdjRVRTckhuRG16Qw?oc=5"
         }
       ]
     },
@@ -194,18 +254,6 @@
         {
           "name": "CNN Brasil",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUZrXzNtbVBXR0J4R2wta3NiSVRuQkVhRDVrNU1pVXU2czdXSFlROERxdnNMNVhjclhORDhPT1R0NElYa2hfWnBzT2Q5UElZZVNaMVBWdzVVSXpMTEVfNHgyb1o4WUtrbExJZEZ6XzJjdEFEQkJ6czZwX0E5SlQ0Yml2QVRGbjYtX185RDhuMmZaY25xX1VwY2RIdFdrYzFTV1h6bE05b3M2eE5rVVFtY0c2ZWc5NlZDakxBOWdqUVJJZ2dpaTRGZ25OY0JzbVAxaDRXQmNpWkQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0387dcbe5b39",
-      "title": "James Webb pode ter encontrado as primeiras estrelas do Universo - Olhar Digital",
-      "published": "2026-12-18T19:20:00+00:00",
-      "summary": "James Webb pode ter encontrado as primeiras estrelas do Universo&nbsp;&nbsp;Olhar Digital",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXJQWmg1QWpqNGNPX0E4ZXlPTkFRME1qTXVTRll4ZWZZaXR1akU5OTBPNURETHhwRUhCMkpCWXVMVHpRUEtUXzYtbjdUN2hUUmVBN2dLUThJM3hDVXNWMW1PcjVnTTNndWxEM3VkbXdrcWJKSHkyT1pncW95TkJJYUE3YmpGeFZrNHRvNnEtLWhUNUNxT0M4NjhDTWFnT0dxNUdFNm1JUWMxZ0YxV01nYmI4Q0lPTWcwQk0tT0RB?oc=5"
         }
       ]
     },
@@ -230,18 +278,6 @@
         {
           "name": "Governo Federal",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1RzMGFscjZ4QW9JNXNyS2YwNW9FaXhzZmpiODgxUFdSWFZzcldEV04zem9WVDFQbmQ0a0dybWFLLVdDYkozTDZ0YkRrNGdEUkt3WEUzclZUZWZDUDBJbjViWDBoTFRJbjRBLWo4d0x0YndMdEp2TzRfeHdXZzZDbFI4QkFCTXF6ajZ4MHdteTJVUVRINlhLU1RkSFJ5anFZdms2amFKR0FXUW9GNmJDN3pNa0hBbUpLb29nQzB3UjJvZHcyM1ZUMWh3T3JZRVpQTXpJT2N4QjNZc0VUWlE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a0bae323ede5",
-      "title": "Choque térmico pode acontecer fora do banho; veja como se prevenir - Portal Mie",
-      "published": "2026-12-18T16:10:27+00:00",
-      "summary": "Choque térmico pode acontecer fora do banho; veja como se prevenir&nbsp;&nbsp;Portal MieFrio causa resfriado? Entenda a relação entre temperatura baixa e propagação de doenças respiratórias&nbsp;&nbsp;Assine AbrilFique atento a doenças perigosas durante períodos prolongados de frio intenso.&nbsp;&nbsp;Vietnam.vnDoenças respiratórias aumentam com o calor&nbsp;&nbsp;G1Após sofrer um AVC em um clima frio, o homem ficou em casa por 3 dias e aplicou pomada de mentol no corpo.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Portal Mie",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXFyUXc0OEtuUUxnRlByUVRDZmdxajhoNnkxVFJfdG9hSFZQaTZnbWwxTUdZbTVSNVJ3b25veHJPbzNITjZLOTFCYTl6eFlzX3V6T1N2NXV2a3FkZUx6MjJkeVdzc0U2R2diZVBrYkhxeU5Hd1J4VXBLVVpLTjZjbkZoMkVGeTN0Mk9BajdXNk1sSzBqLXRVRjVadGF0aUdjVHhLLV9vR2UzM0U?oc=5"
         }
       ]
     },
@@ -282,18 +318,6 @@
       ]
     },
     {
-      "id": "ca4504109cf0",
-      "title": "Opinião - Martha Nowill: Ionara Rabelo leva cuidado em saúde mental a zonas de guerra e crises - Folha de S.Paulo",
-      "published": "2026-12-18T13:00:00+00:00",
-      "summary": "Opinião - Martha Nowill: Ionara Rabelo leva cuidado em saúde mental a zonas de guerra e crises&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSi1Rck5WWjlNWlgwcmFjVWVyWllvMENkMkRKS2E5bG55WkVBNUhlZWRwb25oNFZjb3FXUG9hQXg2SGZMWjZSWmxNLTRiendoTUFGcDhHRjhnUVNxQUxsQmtvOE9Xb3B2aVhNbzBpcU1DM1FNNDJRVUlJcFUxd2p2YnpZMXNUSXEyNVd2OTJLYnNXcEphQm40NFpQNTVqUTdJdmRYbGNRSWhvb1NDVGcwQ3ZtM3pfN2d1RTNibzJ5LTc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "9dea07ca07dc",
       "title": "Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias",
       "published": "2026-12-18T12:30:28+00:00",
@@ -318,26 +342,26 @@
       ]
     },
     {
-      "id": "87a48d9e0ce7",
-      "title": "Adotada ainda bebê, filha localiza mãe biológica 37 anos depois com ajuda da internet - Primeira Página",
-      "published": "2026-12-17T14:57:53+00:00",
-      "summary": "Adotada ainda bebê, filha localiza mãe biológica 37 anos depois com ajuda da internet&nbsp;&nbsp;Primeira Página",
+      "id": "8c7bb3aaa68b",
+      "title": "José A. Obeso, neurologista: 'Um sinal muito frequente da doença de Parkinson, e no qual ninguém repara, é que um braço deixa de balançar ao caminhar' - Rádio Itatiaia",
+      "published": "2026-12-17T13:39:42+00:00",
+      "summary": "José A. Obeso, neurologista: 'Um sinal muito frequente da doença de Parkinson, e no qual ninguém repara, é que um braço deixa de balançar ao caminhar'&nbsp;&nbsp;Rádio Itatiaia",
       "sources": [
         {
-          "name": "Primeira Página",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDhYWFhoNG5wUHF6R1kxWkpjLTEwdE9jYWdMSGRxQVQ0V2NZVDY2SDcxc0JZTHdSVEdfS20yZzNvb3ZITmZVTXpYanpSODJEcnBoVmQ2WmMzVnRTN2F0U1JxRDlXWEtUYzRzSm8wZHdPOUJwck5rZGRna1RkeHRGdkVkdjRXRElWV1lTMkh2N0JLWGpvYjRIdE5tOUEyYklQU2IwdTF5allpY2FWLUNrRlo3dFJNaS1rRDdZRGQ1V0drSmM5bnp6Q3lTUUFjUjhHWUlmc0ViRUlIRUNNazE5Nw?oc=5"
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdTlENmhQcm9aZlFzSDdXWDVYTVc2N2pCUFh6a21GckZyclNmUWFsVWFySWlDTlQxcENORlRFSnNUamlEaUFqRUJwQUh2b0drVzJTa2g0Y1FVdDJyNWFCYWZYejR1MjFqMXgwX3g3ZFFuY2tiQ2VMajdJZjdHRFR0VmlJUzhFYmY5Mm9KR2RxcHlZbkppT3N2dTF4MTNZMnJoc3BRM09xcnMxWi1WSFhidmFSNlh0Y3NDTV9EcTl4MFE5NnB4ZVVOV3YtLWJ6QXV3ano1UEZyNFc3VGdvc01IQU56SF9seTZ2TmwwUzlsWWdXaHZGU01LdGRMRU1YdDFkMDJBZEN5c1NBMk0?oc=5"
         }
       ]
     },
     {
-      "id": "675b4d08443f",
-      "title": "O risco da terapia com Inteligência Artificial no universo do adoecimento mental - Partido dos Trabalhadores",
-      "published": "2026-12-17T13:37:00+00:00",
-      "summary": "O risco da terapia com Inteligência Artificial no universo do adoecimento mental&nbsp;&nbsp;Partido dos Trabalhadores",
+      "id": "fb83494e3c8e",
+      "title": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas - BBC",
+      "published": "2026-12-17T08:53:38+00:00",
+      "summary": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas&nbsp;&nbsp;BBCVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
-          "name": "Partido dos Trabalhadores",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzk0a1J6eFZZVFlSSUxWc1FOVVc4TFBWNllqeFdtTmpkSWRHbEw2RHNtQTJzVjVSTV9mQmRtVzNLYTRFdEhwNjdHOEVzcXpqYldMbjZjM1YtVml6OXlveVRuaXF3UkFJdzIwMktSOXBUT2cya2dXeTVybVVTUnVfeUJqNEh5YUM5dGt6OXJvd0VqN0prVDBoNnpwSk9mUlpI0gGoAUFVX3lxTE11NnIxbnhKRWdwc0xHeHROQzVYcTI5aHlJX2N5ellBWmt6N2ZKTXpBUGxNdHJmblRYSVVMQzV3bU5hU0tPeVZRcWZ4cWIyT0lzSm1Bcm1TcDlxNnRjX3AxX2hFbDJ2R0FCN1gtZnl3UWdGbVZjOFc1aFFZTlEtQktTYmQ0ejZBSmtNbFVGOFdkcktYYW5NQ25Oa3NGejFXakxxSktQRWhjVg?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2RDM4OFFuSDM0VWs0ZU9qUmpyZVFCZU5JcmpiNVo3a1p3MTNnLVNYQ1NKZHhOOGZBYng1V0xfbUlOdnYxUWNUeWUxTFp2Mno3WG92aDkxSFR0Y0ZzakxIRHJzMNIBaEFVX3lxTE5DdjMyQlRlcVE1Znl6QVpHbnkxOXJuVnFDTGJiTmtSZ1dCZ2oyVDFMNERwZ0tWbUY1YWdsQzdhT0VOcWlQNlZLS1JEbmJ2M1RkZlRJTW9YdjByNlpFY0FwNUxXQktTQUdw?oc=5"
         }
       ]
     },
@@ -357,23 +381,11 @@
       "id": "c183faedc835",
       "title": "Creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios, mostra novo estudo - O GLOBO",
       "published": "2026-12-14T13:29:12+00:00",
-      "summary": "Creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios, mostra novo estudo&nbsp;&nbsp;O GLOBOEstudo pequeno sugere que creatina traz força e massa magra sem treino&nbsp;&nbsp;UOLEstudo descobre que creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios&nbsp;&nbsp;TerraO que acontece no cérebro e nos músculos quando você toma creatina todos os dias&nbsp;&nbsp;BandCreatina e músculos: o que o novo estudo mostra sobre ganho de força mesmo sem exercício&nbsp;&nbsp",
+      "summary": "Creatina pode ajudar a desenvolver músculos e força mesmo sem exercícios, mostra novo estudo&nbsp;&nbsp;O GLOBOEstudo pequeno sugere que creatina traz força e massa magra sem treino&nbsp;&nbsp;UOLCreatina pode aumentar massa magra mesmo sem exercícios, aponta estudo&nbsp;&nbsp;ExameO que acontece no cérebro e nos músculos quando você toma creatina todos os dias&nbsp;&nbsp;BandO que a creatina faz no corpo? Estudo revela efeitos nos músculos mesmo sem treinar&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "O GLOBO",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeXJsejRoWHFXTXVQdTVRWkE5eG1hcjRMNDFJOUFyWkJiNGp3Y3h3Q2lxcXlHbm03MkxfU1VKUEM1OEhJXzRCOGI0YmswelMzZ0g5VTBsbzVqbGluWm43cVItSnNoNFFwOC05UlRuYm4tWjRDZEZoS0Z5NGNiS3FDcElMT2lVOFZUQ0psUGdUQnFNY3ZLeEdCUVlsREFUeF8xVndObUNIcjJpSGttY3UzdU1RUTdZTEw1Qkh0b0ltYVUxdnZSc3dpWTFmMzYtSzF3ZEotVFdRSDBBRnB4OGtMUdIB7wFBVV95cUxONnE4dWVWSDNRUW9GeFVzRm1FZnBpYk1yRHFTSTdGVUk0QjRLNFdPN0k4R3hkZnVwTW02NHZHbEJ3M3lYOWFwVzY3cHJzWHZRV2Z4QUFHakR3NnhIbTE5elV5TUF1cXVQeDB2N3V4WVhXajJvYjR0dDAzZW1xSUhuS1gyaWpfUzExZUNnREh2ZXhYWVVkWFh0cVRlRmU3OXlnVFRRZmhtZ0JKamVydG1nek1EN1h1NHNqUXRvdVZHeXJud0Rtd0ZzM2tmeHVNSTV5UGlmb1gyemVBemZnRVN2TTNRZjRWZFdOSFNoVnplaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5485105edf63",
-      "title": "Por que aceitar a solidão pode melhorar nossa saúde mental - BBC",
-      "published": "2026-12-13T11:27:31+00:00",
-      "summary": "Por que aceitar a solidão pode melhorar nossa saúde mental&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lenFHcHlDbVlseFMtVE0wLWdzWmZsOEdpaGRBNzViYUd5aXkyTHo4NDJRcG94VnlTNXpTWWprdUlHbXZzcTVrYU9uUWVTRGFPcWptSEZTQ1p3RW5jckRpczlxTdIBaEFVX3lxTFBjOHRIWE9zUnBPLVROTXNFQ3VmZ21yZjZjTEZSMjVCeDBuaDJJSzRTUlprVzAyRkFiNjM1QmV3eHBtSG1wd0lUQUdIelNZMGJ6MzlVU1dyR3JNaUxfQmgzM0RMQkI4WTZH?oc=5"
         }
       ]
     }
