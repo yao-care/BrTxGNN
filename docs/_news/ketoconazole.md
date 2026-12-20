@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre KETOCONAZOLE?">
-<strong>KETOCONAZOLE</strong> tem atualmente <strong>15 notícias</strong> e 1 indicações previstas.
+<strong>KETOCONAZOLE</strong> tem atualmente <strong>17 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Esta página combina as indicações previstas por IA para KETOCONAZOLE com as n
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (17)
+
+### [Sem espinhas: Brighton esmaga Ipswich e consolida lugar no pódio (resumo) - A Bola](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb21FUUEtY0g4WnY4dHc3eVlXNURqUzAwdEVXaW9rZ3FnRWFsZnRBQmRRQnVLRGJSU3BnOS1NcFAxeXlzdWtLZDcta3lHaVFyOTExdWhXZmJQRVoxU05VR3dYZDVnZDVpdmVOQkhHYVVHOXM1cFpXX0NZMEFQTGRwY1l4X0lrNVRBWjhoeVEyUW9teXN0R0l0NEVXd3NQbnVTT1lCOEVBbUEtcFloZjdULTVwQ0dyMlM3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L4)</span>
+
+Fonte: [A Bola](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb21FUUEtY0g4WnY4dHc3eVlXNURqUzAwdEVXaW9rZ3FnRWFsZnRBQmRRQnVLRGJSU3BnOS1NcFAxeXlzdWtLZDcta3lHaVFyOTExdWhXZmJQRVoxU05VR3dYZDVnZDVpdmVOQkhHYVVHOXM1cFpXX0NZMEFQTGRwY1l4X0lrNVRBWjhoeVEyUW9teXN0R0l0NEVXd3NQbnVTT1lCOEVBbUEtcFloZjdULTVwQ0dyMlM3?oc=5)
+
+---
+
+### [Há espinhas difíceis de engolir - O Mirante](https://news.google.com/rss/articles/CBMikwFBVV95cUxON0tONVo1U0JtdTZ3Wi02QVYtaWswbVFfTHRnT084bXNaWXA3ekV6R3hobzBfMDAzcGFLbnpWckpzTExZUTBtX2lZdU92bkd6azVYOTM5RmpNUHFBaWUzaFAzaGNUQm9mV1hqaVE3QlZWZlFOUVQ3ekkySzZkM2xVeEtBbE1EeERBSGw2Ynl5VzdJNkU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L4)</span>
+
+Fonte: [O Mirante](https://news.google.com/rss/articles/CBMikwFBVV95cUxON0tONVo1U0JtdTZ3Wi02QVYtaWswbVFfTHRnT084bXNaWXA3ekV6R3hobzBfMDAzcGFLbnpWckpzTExZUTBtX2lZdU92bkd6azVYOTM5RmpNUHFBaWUzaFAzaGNUQm9mV1hqaVE3QlZWZlFOUVQ3ekkySzZkM2xVeEtBbE1EeERBSGw2Ynl5VzdJNkU?oc=5)
+
+---
 
 ### [Top - 10 mais Sem Espinhas (Semanal) Episódio 49 - de 20 dez 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE53ekQwNlJpVmtMaGtoME1GREJvN1BRTjNWYmN1b0F2S2t2NU81el9Jai12eW5IWkE1Q0tlQUY2X09kZGV4TVBENUhSeDd3ZHVDRW5rd3ZGQnJMM3U5ZFhaR2NJRDBiTVNyQVNIMENKSXd5alM0dWY0dGhB?oc=5)
 
@@ -41,7 +61,7 @@ Esta página combina as indicações previstas por IA para KETOCONAZOLE com as n
 
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L4)</span>
 
-Fonte: [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE53ekQwNlJpVmtMaGtoME1GREJvN1BRTjNWYmN1b0F2S2t2NU81el9Jai12eW5IWkE1Q0tlQUY2X09kZGV4TVBENUhSeDd3ZHVDRW5rd3ZGQnJMM3U5ZFhaR2NJRDBiTVNyQVNIMENKSXd5alM0dWY0dGhB?oc=5)
+Fonte: [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE53ekQwNlJpVmtMaGtoME1GREJvN1BRTjNWYmN1b0F2S2t2NU81el9Jai12eW5IWkE1Q0tlQUY2X09kZGV4TVBENUhSeDd3ZHVDRW5rd3ZGQnJMM3U5ZFhaR2NJRDBiTVNyQVNIMENKSXd5alM0dWY0dGhB?oc=5) · [RTP](https://news.google.com/rss/articles/CBMia0FVX3lxTE5Yd1U1bGxnZzdscUJ5S2ZwcHhLOElkQkdGdGdqNlh6Z2twaGNZTFRMNEV6UXJnYnpYaXhRVUxHelpoV29OQ2k3RzJYQjQ3LTYyVlRIRjRTOUVybWhONDM2clZ0Rnp4cjVROEpJ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>12 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>13 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [CAPSi celebra conquistas das crianças e emociona famílias no encerramento dos grupos terapêuticos - Estação Livre MT](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFTbnUzNnM2RVNFMUZnMnMzQl9IajIwYkJwUWxGclZ5bWg1d2F6YWVUTHMzVE1hcXJHT0hUSTg2eWZQVTEwZHBDRVhMeWJiMWVfQkRpLXNfV1ZHNkZ6T1luc0xuUXVQdndMZFVTbjdvRXZJUzh4RWVBUm9BZWJKOFFZeWhUT2J4dmlrRmJoUlYxZENPR3NVcWU1Zm8xVVdrcWtoWFd4Z3Q2UG5MaUtxSkwzWnlHWE50NzQ2TzZhSjNOTWZnXzg4?oc=5)
+
+2026-12-20 <span class="news-drug-tag">CELECOXIB</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Estação Livre MT](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFTbnUzNnM2RVNFMUZnMnMzQl9IajIwYkJwUWxGclZ5bWg1d2F6YWVUTHMzVE1hcXJHT0hUSTg2eWZQVTEwZHBDRVhMeWJiMWVfQkRpLXNfV1ZHNkZ6T1luc0xuUXVQdndMZFVTbjdvRXZJUzh4RWVBUm9BZWJKOFFZeWhUT2J4dmlrRmJoUlYxZENPR3NVcWU1Zm8xVVdrcWtoWFd4Z3Q2UG5MaUtxSkwzWnlHWE50NzQ2TzZhSjNOTWZnXzg4?oc=5)
+
+---
 
 ### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
 
