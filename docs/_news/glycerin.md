@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Glycerin. 10 indicações previstas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Glycerin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Glycerin?">
-<strong>Glycerin</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>Glycerin</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Glycerin com as notí
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
+
+### [Uso repetido de antibióticos na infância pode aumentar risco de síndrome do intestino irritável na idade adulta](https://news.google.com/rss/articles/CBMihAJBVV95cUxNa1lmWEotVTRucU1tWnNxcWM3WmxfT3ZtbEJpODFoeGlNZEJpYUpqdTRRRUd4WWU3MWNNLS1lc1R4ZXZUVWdvdlN3TDFiN05oSmhPVm4yRy1oanVkZkpMS1ljMWl5NVhrTjE1c3hwdC1wTms4Z1ZiV1hmc3BJY1NDTmk3RERlR252YXNPRjAzZmFWektlNkNXT1FmWjY4T1ZTQzQtUWJfZ1lHQm1jODhESWZ2bHgxeVFYcUJDa3FUc01weWxDWVktbGxPNndVcm9XbzZ5ZnRTS3hOcldPa2w1NkFNY0pnUXFlLXBzZ25RMURMcHI0OUU1ekhoaEFLdlRzeklXZdIBigJBVV95cUxQM1pFeDJ5c1JGX21jcmdlNzhnTU1XS1RjLXBNYUZZbHNsbmp2MWNDRDlEMzljOS1YSi1pVWFoZUszbkhXYXQ4TGVvYy05TV9LdWNxdTNCWUhVM0hUMDJxMWNYQzZPbnoyM1pDUDZWQnNyUnFnWGJDZlJRWjdwMktoNHhEeHFhV0ZlT0R5NDMyN1NjVmNxTkJ3MjdMb3drZ3kyMkJTT2hOcWhiVlV4amNmMlByTXdRYkM1MFplQ1RFWDFfV3NETlIwUlM4dXBXTTVBeWtRUFpsTXozQXowM2I0WXNYc01tTEpEcHhlakZJMHVCWXUzZVBESGo4R0JadjdaM1hIaW1vOV9sQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Síndrome do intestino irritável</span>
+
+<span class="news-basis">Relação: “Síndrome do intestino irritável” → indicação prevista «Síndrome do intestino irritável (irritable bowel syndrome)» (L5)</span>
+
+Fonte: [E-Global](https://news.google.com/rss/articles/CBMihAJBVV95cUxNa1lmWEotVTRucU1tWnNxcWM3WmxfT3ZtbEJpODFoeGlNZEJpYUpqdTRRRUd4WWU3MWNNLS1lc1R4ZXZUVWdvdlN3TDFiN05oSmhPVm4yRy1oanVkZkpMS1ljMWl5NVhrTjE1c3hwdC1wTms4Z1ZiV1hmc3BJY1NDTmk3RERlR252YXNPRjAzZmFWektlNkNXT1FmWjY4T1ZTQzQtUWJfZ1lHQm1jODhESWZ2bHgxeVFYcUJDa3FUc01weWxDWVktbGxPNndVcm9XbzZ5ZnRTS3hOcldPa2w1NkFNY0pnUXFlLXBzZ25RMURMcHI0OUU1ekhoaEFLdlRzeklXZdIBigJBVV95cUxQM1pFeDJ5c1JGX21jcmdlNzhnTU1XS1RjLXBNYUZZbHNsbmp2MWNDRDlEMzljOS1YSi1pVWFoZUszbkhXYXQ4TGVvYy05TV9LdWNxdTNCWUhVM0hUMDJxMWNYQzZPbnoyM1pDUDZWQnNyUnFnWGJDZlJRWjdwMktoNHhEeHFhV0ZlT0R5NDMyN1NjVmNxTkJ3MjdMb3drZ3kyMkJTT2hOcWhiVlV4amNmMlByTXdRYkM1MFplQ1RFWDFfV3NETlIwUlM4dXBXTTVBeWtRUFpsTXozQXowM2I0WXNYc01tTEpEcHhlakZJMHVCWXUzZVBESGo4R0JadjdaM1hIaW1vOV9sQQ?oc=5)
+
+---
 
 ### [Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clobutinol. 10 indicações previstas."
 permalink: /news/clobutinol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Clobutinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clobutinol?">
-<strong>Clobutinol</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
+<strong>Clobutinol</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Clobutinol com as not
 <p><a href="{{ '/drugs/clobutinol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (18)
+
+### [Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
+
+---
+
+### [Com pneumonia e infecção urinária, José Sarney segue na UTI e estável - Meio News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmx5bW1xUkYteVBvdmtIa0FLemJ3V3hBZUd3MURDMTdkUGtTcDVnQ0haM3d3OFlZX2lCbVd2aG5HaTVsVXFaY1JPZ1VDVjdackszdk9Nb1pTVVFCZzM1MXl6ZXZKaTVaOExqNU9TUG9laVVCRml2UG5ia3J2SmcwSWx6RnA2RFFWa19taUJodFl1NW5qZ09JYTQ3VVM3Vk5YcFRySFNsSDN0b2pjQ2fSAa4BQVVfeXFMTWZseW1tcVJGLXlQb3ZrSGtBS3pid1d4QWVHdzFEQzE3ZFBrU3A1Z0NIWjN3dzhZWV9pQm1XdmhuR2k1bFVxWmNST2dVQ1Y3WnJLM3ZPTW9aU1VRQmczNTF5emV2Smk1WjhMajVPU1BvZWlVQkZpdlBuYmtydkpnMElsekZwNkRRVmtfbWlCaHRZdTVuamdPSWE0N1VTN1ZOWHBUckhTbEgzdG9qY0Nn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [Meio News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmx5bW1xUkYteVBvdmtIa0FLemJ3V3hBZUd3MURDMTdkUGtTcDVnQ0haM3d3OFlZX2lCbVd2aG5HaTVsVXFaY1JPZ1VDVjdackszdk9Nb1pTVVFCZzM1MXl6ZXZKaTVaOExqNU9TUG9laVVCRml2UG5ia3J2SmcwSWx6RnA2RFFWa19taUJodFl1NW5qZ09JYTQ3VVM3Vk5YcFRySFNsSDN0b2pjQ2fSAa4BQVVfeXFMTWZseW1tcVJGLXlQb3ZrSGtBS3pid1d4QWVHdzFEQzE3ZFBrU3A1Z0NIWjN3dzhZWV9pQm1XdmhuR2k1bFVxWmNST2dVQ1Y3WnJLM3ZPTW9aU1VRQmczNTF5emV2Smk1WjhMajVPU1BvZWlVQkZpdlBuYmtydkpnMElsekZwNkRRVmtfbWlCaHRZdTVuamdPSWE0N1VTN1ZOWHBUckhTbEgzdG9qY0Nn?oc=5)
+
+---
 
 ### [Sarney tem quadro estável enquanto trata pneumonia e infecção urinária, dizem médicos](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjEtU1RUZGZfV2lRZlhlN1lKMExXbHY2X1hfMGxOUFNwWU9VaGVZMHRlZ1ZvUUxzblUySlZuekFmUWFGbDlmSjlJYk9za3dUbmdQaWZCZmFVVkNkQkFFa0p5OHNHMFRSRTVyWE9zQ05YRzB4dVNnYnd2bjNVVkxuRHRVU1pxaTd6dXF3YnJCZDFuajZMWTI0SF9CT0Eya203ektvTnhOdktmUURjSWhKQzZFZ2p6UWFGd2c?oc=5)
 

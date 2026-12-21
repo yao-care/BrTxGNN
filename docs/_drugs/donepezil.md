@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "DONEPEZIL"
 predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "benign shuddering attacks", "extrapyramidal and movement disease", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "lingual-facial-buccal dyskinesia"]
-last_modified_at: 2026-11-24
-description: "Donepezil: nova indicação prevista, Transtornos de movimento psicogênicos (psychogenic movement disorders) (nível de evidência L5). No Brasil, registros na ANVISA: 66 (ativos: 50)"
+last_modified_at: 2026-12-21
+description: "Donepezil: nova indicação prevista, Transtornos de movimento psicogênicos (psychogenic movement disorders) (nível de evidência L5). No Brasil, registros na ANVISA: 67 (ativos: 51)"
 ---
 
 # Donepezil
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Transtornos de movimento psicogênicos (psychogenic movement disorders) |
 | Pontuação de Previsão TxGNN | 0,9923 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 50 de 66) |
-| Número de Registros | 66 (ativos: 50) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 51 de 67) |
+| Número de Registros | 67 (ativos: 51) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -95,11 +95,11 @@ Assim, a previsão deve ser tratada apenas como um sinal gerado pelo modelo, a s
 | 105730467 | DONILA DUO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730668 | CLORIDRATO DE DONEPEZILA | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730736 | CLORIDRATO DE DONEPEZILA + CLORIDRATO DE MEMANTINA | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
+| 106470002 | CLORIDRATO DE DONEPEZILA | NOVAMED FABRICAÇÃO DE PRODUTOS FARMACEUTICOS LTDA | Ativo |
 | 109170142 | CLORIDRATO DE DONEPEZILA | MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | Ativo |
 | 109740351 | CLORIDRATO DE DONEPEZILA | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
-| 110390162 | FURP-DONEPEZILA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 66 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 67 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

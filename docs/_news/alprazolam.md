@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ALPRAZOLAM. 2 indicações previstas."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre ALPRAZOLAM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>35 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>38 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (35)
+## Notícias relacionadas (38)
+
+### [Tela, insônia e zolpidem: por que a Gen Z sonha dormir em 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L4)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5) · [UOL](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1JjZFZCa0o0aEQ0NU5UT0RteXJOcDBHTUlUMXY3SXAzREZYeVpjM2REYXdFQXZjNmVEM3AxWTgzUnM2bEFfYVhZOEQ3VVFWQ1dHZHV4QzRyM2d0aVRxa3VndzJpSk12SG5CMlkxVERHLXNKS0IwODBaS1lxeE9yV2gwVE9sckN6U05Za2FWeG1nU0gzZ1BHQ0NoeTJnUUl2Z3JQX2JZY1pvNnNUMFlmcnpybi1uOVZJTU9qamR2TFdRdw?oc=5)
+
+---
+
+### [Autismo e ansiedade social têm sinais parecidos, mas causas diferentes - Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
+
+---
 
 ### [Novo medicamento para insônia começa a chegar às farmácias brasileiras - Fala Você Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdLOXJXUEl1RWpSYUxkaGtTcUxucDRZMVlYQWhsdWJDSDBpWVBnNVRJRlVpTlJwS054b1dhbVZfSFVrZFI0VTFlbTNsb1hYS245MHc5cnNsYWxzQzFwa2JpVWJTOEc5UjhmYmNPbGxVMkRQeldvZWdDT2xiWG1DaXR0M3hQWTBPU0NmUTRPX0tlbnBfVlYzcmJJTUxBQnlzaTdNZHJfX0RGakdkLTZVdWRIRzVab3Rsa3hnbFhKNkEzQQ?oc=5)
 
@@ -63,6 +83,16 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWM
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L4)</span>
 
 Fonte: [ogol.com.br](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWMxNV9fNFdUYXhsQjhfMElKTWYwYko3UzAycVpqYUpmb25wX0duanRBSkNXbzhpV1llOGJfYkJBY3pEM0dUazRsdUZNLUdoNVdVdE5BeFEzR2JMSXIzelU1WTBrYUVRaE80V25lajNIcDY1ZnNScU0zSkpuZ05mZGt0X2lzSlZRNEc5X2Jmem53SnRXTmo1dlc2a2hZT1o2RTdnR1RuR0JKN0tEb25NaWpRSQ?oc=5)
+
+---
+
+### [Uma mulher de 49 anos, que sofria de ansiedade persistente e palpitações, descobre que tinha um problema cardíaco desde a infância.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
 
 ---
 

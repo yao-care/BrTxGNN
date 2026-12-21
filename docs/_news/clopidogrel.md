@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clopidogrel. 7 indicações previstas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>16 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>15 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (15)
 
 ### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
 
@@ -188,16 +188,6 @@ Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQU
 <span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### ['É a reta?' Como caneta emagrecedora virou 'queridinha' se ainda nem existe](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
-
-2026-11-21 <span class="news-indication-tag">osteoartrite</span>
-
-<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
 
 ---
 

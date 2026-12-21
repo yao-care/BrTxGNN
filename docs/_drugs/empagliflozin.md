@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "EMPAGLIFLOZIN"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia"]
-last_modified_at: 2026-11-30
-description: "Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 32)"
+last_modified_at: 2026-12-21
+description: "Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 34 (ativos: 34)"
 ---
 
 # Empagliflozin
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Síndrome do membro rígido focal (focal stiff limb syndrome) |
 | Pontuação de Previsão TxGNN | 0.9906 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 32 de 32) |
-| Número de Registros | 32 (ativos: 32) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 34 de 34) |
+| Número de Registros | 34 (ativos: 34) |
 | Decisão Recomendada | Hold |
 
 Outras previsões do modelo, também sem qualquer evidência: síndrome da pessoa rígida clássica (0.9906) e opsismodisplasia (0.9903).
@@ -80,6 +80,8 @@ A pontuação alta (0,9903) vem do modelo TxGNN (deep learning) e pode refletir 
 | 103670172 | JARDIANCE | BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUT | Ativo |
 | 103670176 | GLYXAMBI | BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUT | Ativo |
 | 103670178 | JARDIANCE DUO | BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUT | Ativo |
+| 104971585 | EMPAGLIFLOZINA | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
+| 104971586 | ZAEMP | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105250136 | EMPAGLIFLOZINA | TORRENT DO BRASIL LTDA | Ativo |
 | 105250137 | EPAG | TORRENT DO BRASIL LTDA | Ativo |
 | 105350259 | EMPAGLIFLOZINA | LABORATÓRIO GLOBO SA | Ativo |
@@ -98,10 +100,8 @@ A pontuação alta (0,9903) vem do modelo TxGNN (deep learning) e pode refletir 
 | 154230372 | EMPAGLIFLOZINA | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 155730076 | DIAXEMP | TEVA FARMACÊUTICA LTDA. | Ativo |
 | 155840730 | EMPAGLIFLOZINA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
-| 165070051 | AMPOLDO | CAMBER FARMACEUTICA LTDA | Ativo |
-| 165070061 | FLOEMP | CAMBER FARMACEUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 34 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

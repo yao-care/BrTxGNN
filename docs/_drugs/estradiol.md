@@ -7,7 +7,7 @@ title: ESTRADIOL
 drugbank_id: DB00783
 permalink: /drugs/estradiol/
 search_exclude: true
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 64 de 182) |
-| Número de Registros | 182 (ativos: 64) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 63 de 182) |
+| Número de Registros | 182 (ativos: 63) |
 | DrugBank ID | [DB00783](https://go.drugbank.com/drugs/DB00783) |
 | Novas indicações previstas | Nenhuma |
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre artrose (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrose (osteoarthritis). 10 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre artrose (osteoarthritis). 9 notícias, 5 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre artrose (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrose (osteoarthritis)?">
-<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>10 notícias</strong> e 5 medicamentos relacionados.
+<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>9 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrose» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (9)
 
 ### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
 
@@ -104,14 +104,6 @@ Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMivwFBVV95cUxQ
 2026-12-04
 
 Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
-
----
-
-### ['É a reta?' Como caneta emagrecedora virou 'queridinha' se ainda nem existe](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
-
-2026-11-21
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1dhZkJ3dXdMTlM2SktrZmlyWVNVRFUwZUhfYWZrQlJOUDBwSmZIeG9mbXR3ZGNhcmw0Q2Z5aFNTNE9PbHBJNVBTLU0xSkp5NTZjNnJwVXFSVnFqV3VEUmlWeDMwZUhjYTM3cUdYS1RIYm9jbGZrMk1QNm56czBpYU11U2pmWUlkdHBZaDdNajNGclgzSmstNmpEeDBZTHFHUnNKSVJiSnA0Zm0tN2xIbnNDbjd0QkJRclo5WGdVQUdmQ3BxdUZ3SzF0R0VyOVk?oc=5)
 
 ---
 

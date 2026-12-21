@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>37 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>39 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (39)
 
 ### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 
@@ -83,6 +83,16 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTU
 
 ---
 
+### [Renata Del Bianco revela transtorno bipolar, e Fran Almeida revê cena em que chama Duda de ‘submissa’: ‘Errei, admito!’](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [R7](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
+
+---
+
 ### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Tourette</span>
@@ -110,6 +120,16 @@ Fonte: [Universidade Federal de Alagoas](https://news.google.com/rss/articles/CB
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [VG Notícias](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHBXV3FfUlA1blI2bmtpM2VVYWFMWFQ5RTF4Q2Rid1BweTZxYndKYkFUNzQtSEd0RDFKMzRpSUxwWkpsZUlaams4UWc2NlpwdEphS0hEa0Y0ZzV3RXE3WV8wMndyaC1yWkU1NjNXUkFjbWpRajZrdDFXNllBQUxNbW5hd2NIbjRoaE1XVFRjbm9hd0p6Nnl0WXVPRjdYZ1FVN1d1UnEzMmgzWlIxNjU2ekIxa2I?oc=5)
+
+---
+
+### [Unesp de Rio Claro busca voluntários com transtorno bipolar para estudo - Jornal Cidade](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU9KVHNzbUZ4b25Scl9ka2w2dzEzaWF6QnR0WklRU29TQ2xVUHpWOWRLeXFPNGtudTNtVjBzZHZ6cEwtZGItTmVxUEhhQkNkVFc5dE1NaGVZOTZpMVM2NlFBNG9tNTVLb0t6c0E2U2tzb3p4Z0tKWFhaaE5qVEhVV3MxcTFCbllheGhrR1JQLUZLV2lYQnRTTDBjR0JTUnBjcjJ5ckQtbWttUFhDaU91WdIBtgFBVV95cUxPWVp4akRXMF81ekVWdXpMQ1NtcUJHYmJ2cjVqNldjZ1l3LTkxMURJWi1iZDB2MS13X0RYTzVCREhYVW9JYkhGZ3E1TURSMzZ5bVFfeUpOV205M1JOdm5XX3lrZzl2cW9Fd0ZWVWNLTjhEc0djSk85SDZLSWdIMGF5Qll0bmtRTjZlazRyZ0VxLXVFTzl0Nzc0TnRmMnJkdTVDVl8wbXRDQ2d4NGxmS3puVmVHM3lXdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Jornal Cidade](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU9KVHNzbUZ4b25Scl9ka2w2dzEzaWF6QnR0WklRU29TQ2xVUHpWOWRLeXFPNGtudTNtVjBzZHZ6cEwtZGItTmVxUEhhQkNkVFc5dE1NaGVZOTZpMVM2NlFBNG9tNTVLb0t6c0E2U2tzb3p4Z0tKWFhaaE5qVEhVV3MxcTFCbllheGhrR1JQLUZLV2lYQnRTTDBjR0JTUnBjcjJ5ckQtbWttUFhDaU91WdIBtgFBVV95cUxPWVp4akRXMF81ekVWdXpMQ1NtcUJHYmJ2cjVqNldjZ1l3LTkxMURJWi1iZDB2MS13X0RYTzVCREhYVW9JYkhGZ3E1TURSMzZ5bVFfeUpOV205M1JOdm5XX3lrZzl2cW9Fd0ZWVWNLTjhEc0djSk85SDZLSWdIMGF5Qll0bmtRTjZlazRyZ0VxLXVFTzl0Nzc0TnRmMnJkdTVDVl8wbXRDQ2d4NGxmS3puVmVHM3lXdw?oc=5)
 
 ---
 

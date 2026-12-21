@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 455
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Metronidazole: nova indicação prevista, Pneumocistose (Pneumocystosis) (nível de evidência L5). Indicação original: Amebicidas, giardicidas e tricomonicidas"
 monitor_inn: "Metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **pneumocistose (Pneumocystosis)*
 | Nova Indicação Prevista | Pneumocistose (Pneumocystosis) |
 | Pontuação de Previsão TxGNN | 0,9999 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 41 de 141) |
-| Número de Registros | 141 (ativos: 41) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 43 de 143) |
+| Número de Registros | 143 (ativos: 43) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -135,9 +135,9 @@ O medicamento está comercializado.
 | 129160007 | ROZEX | GALDERMA BRASIL LTDA | Ativo |
 | 135640005 | GYNOTRAN | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
 | 135640013 | METRONIDAZOL + NITRATO DE MICONAZOL | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
-| 143810134 | METRONIDAZOL | CIMED INDUSTRIA S.A | Ativo |
+| 135640014 | GYNOGUARD | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 141 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

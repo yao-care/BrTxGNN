@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 446
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 description: "Metamizole: nova indicação prevista, Artrite Reumatoide (Rheumatoid Arthritis) (nível de evidência L5). Indicação original: Analgésicos não narcóticos"
 monitor_inn: "Metamizole"
 predicted_indications: ["rheumatoid arthritis", "migraine disorder", "exostosis", "migraine with brainstem aura", "gout", "antithrombin deficiency type 2", "brachydactyly-syndactyly syndrome", "tendinitis", "factor 5 excess with spontaneous thrombosis"]
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Artrite Reumatoide (Rheumatoid 
 | Nova Indicação Prevista | Artrite Reumatoide (Rheumatoid Arthritis) |
 | Pontuação de Previsão TxGNN | 0,9978 |
 | Nível de Evidência | L5 (apenas previsão do modelo, sem estudos de eficácia reais) |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 172 de 497) |
-| Número de Registros | 497 (ativos: 172) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 171 de 497) |
+| Número de Registros | 497 (ativos: 171) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

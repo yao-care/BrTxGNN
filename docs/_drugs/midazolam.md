@@ -5,10 +5,10 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 458
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
-description: "Midazolam: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L3). No Brasil, registros na ANVISA: 32 (ativos: 11)"
+description: "Midazolam: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L3). No Brasil, registros na ANVISA: 32 (ativos: 10)"
 ---
 
 # Midazolam
@@ -50,8 +50,8 @@ atualmente com **2 ensaios clínicos** (ambos de relevância indireta) e **10 pu
 | Nova Indicação Prevista | Insônia (insomnia (disease)) |
 | Pontuação de Previsão TxGNN | 0.9974 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 32) |
-| Número de Registros | 32 (ativos: 11) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 32) |
+| Número de Registros | 32 (ativos: 10) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -91,7 +91,6 @@ Os demais resultados recuperados (zolpidem em modelo pré-clínico, relatos de c
 
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
-| 100850150 | PRONTOMID | LABORATORIOS B. BRAUN S/A | Ativo |
 | 102980143 | DORMIRE | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 103700636 | MIDAZOLAM | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700750 | TELOZAM | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
@@ -106,6 +105,7 @@ Os demais resultados recuperados (zolpidem em modelo pré-clínico, relatos de c
 | 100430791 | MIDAZOLAM | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100430903 | MALEATO DE MIDAZOLAM - PORT 344/98 - LISTA B1 | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100630203 | MIDADORM | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 100850150 | PRONTOMID | LABORATORIOS B. BRAUN S/A | Cancelado |
 | 101000135 | DORMONID | PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. | Cancelado |
 | 101810575 | ZODEL | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 101810577 | MALEATO DE MIDAZOLAM | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |

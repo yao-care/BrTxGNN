@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com PLERIXAFOR. 6 indicações previstas."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre PLERIXAFOR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre PLERIXAFOR?">
-<strong>PLERIXAFOR</strong> tem atualmente <strong>28 notícias</strong> e 6 indicações previstas.
+<strong>PLERIXAFOR</strong> tem atualmente <strong>42 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,127 @@ Esta página combina as indicações previstas por IA para PLERIXAFOR com as not
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (42)
+
+### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
+
+---
+
+### [Câmara de Feira de Santana aprova política municipal de conscientização e apoio sobre leucemia, lúpus e Alzheimer - Caldeirão do Paulão](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVBwcUw2QTNyVm9NNHdHdWFLbmx6YnY5UzJoTF9uSkgweDNMOUZsalRTX0JEVVc0ZlhEdXRVeFpIaERmN0oyUkdCdmtEb3NYRFZlR0YzN1phb3dybHc1aTFWY3d3V0UtcE93R1p3clVxcmkxenI3aElEUmE1ajMtT3gtTFJTc1EyT1pEOTNqaVlYMHhMZENscllDNHNKa2RBS0FPd1hOVEw1WDktZ3A0SjlqZnpKNmYzV3V4VDdMN0QwYng2STktTm5Sa3VFelNnOTNQMzZYQ2ZmV1Z6VmlkWmxtdjg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Caldeirão do Paulão](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVBwcUw2QTNyVm9NNHdHdWFLbmx6YnY5UzJoTF9uSkgweDNMOUZsalRTX0JEVVc0ZlhEdXRVeFpIaERmN0oyUkdCdmtEb3NYRFZlR0YzN1phb3dybHc1aTFWY3d3V0UtcE93R1p3clVxcmkxenI3aElEUmE1ajMtT3gtTFJTc1EyT1pEOTNqaVlYMHhMZENscllDNHNKa2RBS0FPd1hOVEw1WDktZ3A0SjlqZnpKNmYzV3V4VDdMN0QwYng2STktTm5Sa3VFelNnOTNQMzZYQ2ZmV1Z6VmlkWmxtdjg?oc=5)
+
+---
+
+### [Aprovada Política Municipal de Conscientização, Informação e Apoio sobre leucemia, lúpus e alzheimer - Câmara Municipal de Feira de Santana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzJ4R29MbXdUUDZ5MlR6ZVJPNU55T05HTEFmTF9BbFJTTzZQcl9rNWh2ZHBZa0xWcm1uY2FDdzhqYUJGcnFfcWZSdkxGbXgxdnAxNFV4bk9Eei1pMEQwNlVCaGNOS0hfc0p5R29zVzNnSnVsdnplejM2QjY3R0dDM1p0NXN4bnlFcjE5YU13TWZKR0xtTWpLcE9JRGhPOUNuYVAxU29hdW5oTTVfanJ3UElhcENCa0VuSjU3dlU0WVNqVkJ1UTd3dlkyMlpMOHA0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Câmara Municipal de Feira de Santana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzJ4R29MbXdUUDZ5MlR6ZVJPNU55T05HTEFmTF9BbFJTTzZQcl9rNWh2ZHBZa0xWcm1uY2FDdzhqYUJGcnFfcWZSdkxGbXgxdnAxNFV4bk9Eei1pMEQwNlVCaGNOS0hfc0p5R29zVzNnSnVsdnplejM2QjY3R0dDM1p0NXN4bnlFcjE5YU13TWZKR0xtTWpLcE9JRGhPOUNuYVAxU29hdW5oTTVfanJ3UElhcENCa0VuSjU3dlU0WVNqVkJ1UTd3dlkyMlpMOHA0?oc=5)
+
+---
+
+### [Chef Lorena Dayse reforça pedido de doação de plaquetas para filha de 15 anos com leucemia: 'pode fazer uma enorme diferença na luta'](https://news.google.com/rss/articles/CBMifkFVX3lxTE8wUGZ5Mm8wQ3c1Zk9IczRPZkNFRko5cXBjeHk4RVo3WHFLWXo4Z2E2am45NkhEVVVQOWN1WFVjTUlkNXp5VEhrb1JYU0ZMTWJPT1RzRWRyM21BQnFLZGxHdzlMdV9SNTdWQ2JSdDNmQkdxclhvM243dTA3cVROUdIBjAFBVV95cUxNUXN1SFVaSjREejZpbjVobWY5MzJtWm4xS3o1aUtEX3JvY3lWQWRwb0RsWWVoQVNCamI3bmRBUzlIVVA2NUpmby1nRjJ0MWExSExXckJEYmd0MEVjbkxYeGRUdG1JMkNaaHBMa294cjlOZUd2enNXQ2EzQ3J4a3ZWT1NUbndxUGFNTDdfcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMifkFVX3lxTE8wUGZ5Mm8wQ3c1Zk9IczRPZkNFRko5cXBjeHk4RVo3WHFLWXo4Z2E2am45NkhEVVVQOWN1WFVjTUlkNXp5VEhrb1JYU0ZMTWJPT1RzRWRyM21BQnFLZGxHdzlMdV9SNTdWQ2JSdDNmQkdxclhvM243dTA3cVROUdIBjAFBVV95cUxNUXN1SFVaSjREejZpbjVobWY5MzJtWm4xS3o1aUtEX3JvY3lWQWRwb0RsWWVoQVNCamI3bmRBUzlIVVA2NUpmby1nRjJ0MWExSExXckJEYmd0MEVjbkxYeGRUdG1JMkNaaHBMa294cjlOZUd2enNXQ2EzQ3J4a3ZWT1NUbndxUGFNTDdfcw?oc=5)
+
+---
+
+### [O estudante de medicina com a melhor nota optou por estudar Pediatria após conhecer uma criança com leucemia.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0VFMmJtQ1BCTk4wSDNOanZWUzJVLXdKSTQwdzBXbHF2M0dkWnlrMlc1aUo0RXgzSV9lU0R1MFhzMURaRnd2a0cyTVc4WW9FTnYyYnFMNE1oWWRGMjRfVjlENDZfRFI5dFYxcWxWX2I5SE5LdFR4T280Z281VTg3YU9jeXZmSkd4dTZBOU1rTF9IVXB3enl4Mw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0VFMmJtQ1BCTk4wSDNOanZWUzJVLXdKSTQwdzBXbHF2M0dkWnlrMlc1aUo0RXgzSV9lU0R1MFhzMURaRnd2a0cyTVc4WW9FTnYyYnFMNE1oWWRGMjRfVjlENDZfRFI5dFYxcWxWX2I5SE5LdFR4T280Z281VTg3YU9jeXZmSkd4dTZBOU1rTF9IVXB3enl4Mw?oc=5)
+
+---
+
+### [Lorena Dayse compartilha lembranças com filha de 15 anos em tratamento contra leucemia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjI2ZHU0V1hteXpvcVpMSS02TU02U1ZpWWxHVFhqU3I0LXRBeUtENXVDZjBNUkVPZDNsMzIzeVpQZGlVNV9GTS1nVzREemZ3RC1FRzZWdmlhM0dTMjg5anZ3MU4wcHNaQjNTLVNiUzFTZUoyMUhoZzZGUDhoZkFHUkhUcEZRR3REM3J1WXkzQjhGc0xfa0dRV1lnbEd0blVjTkEtRVpyYlNsTG9nN001dFloTDRYTld3QV9tRDgzWmU4WnZEcTcyUzluRURodXFyQklLbUpSTjNUN1pYeVNn0gHkAUFVX3lxTE5UYVhOWFRKZnRrRmhFVm5wWUZIdGtZWmYwRUlmT0g5alB0YzdPeE8tLUZfQlY5YjdkNE5ZTHNyRXVFb3E0SDNqbUNHMEtLblBpZDY3anZJb0dJX0xjcEdDVmxndnRaeEttcUlHdm52SjVNVFYtV19VVURGUElkWEd2RndvNzdzemw0MXIxX2JCMzNuMmJvUVZyWWJPQThKOG5LQUVGUDQ0VXE1RzlKUURjYUF1RzFkWFgxZHRha0hrNlJRWEtEMEFCSFFVbkRYazJOS0p0NHp5OWJUQjVKRHJUbElOag?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjI2ZHU0V1hteXpvcVpMSS02TU02U1ZpWWxHVFhqU3I0LXRBeUtENXVDZjBNUkVPZDNsMzIzeVpQZGlVNV9GTS1nVzREemZ3RC1FRzZWdmlhM0dTMjg5anZ3MU4wcHNaQjNTLVNiUzFTZUoyMUhoZzZGUDhoZkFHUkhUcEZRR3REM3J1WXkzQjhGc0xfa0dRV1lnbEd0blVjTkEtRVpyYlNsTG9nN001dFloTDRYTld3QV9tRDgzWmU4WnZEcTcyUzluRURodXFyQklLbUpSTjNUN1pYeVNn0gHkAUFVX3lxTE5UYVhOWFRKZnRrRmhFVm5wWUZIdGtZWmYwRUlmT0g5alB0YzdPeE8tLUZfQlY5YjdkNE5ZTHNyRXVFb3E0SDNqbUNHMEtLblBpZDY3anZJb0dJX0xjcEdDVmxndnRaeEttcUlHdm52SjVNVFYtV19VVURGUElkWEd2RndvNzdzemw0MXIxX2JCMzNuMmJvUVZyWWJPQThKOG5LQUVGUDQ0VXE1RzlKUURjYUF1RzFkWFgxZHRha0hrNlJRWEtEMEFCSFFVbkRYazJOS0p0NHp5OWJUQjVKRHJUbElOag?oc=5)
+
+---
+
+### [Ex-MasterChef, Lorena Dayse faz apelo pela filha de 15 anos com leucemia](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5)
+
+---
+
+### [Será que os pacientes com leucemia simplesmente 'vivem um dia de cada vez'?](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UE8zMlkxTm13QmxSa25VNEtZUUJwcTY3eXE2TGVBY204eHppMWY3c0tvSzBHbm92NEdadFNWV0tsNy1hVU5LZVgyUk1FejFwcW9EdWFheEQyXzhWU0tTVUJfdkY2WnZ6V1k0SXVjSUhKTDk3WklFLTFWNHItdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UE8zMlkxTm13QmxSa25VNEtZUUJwcTY3eXE2TGVBY204eHppMWY3c0tvSzBHbm92NEdadFNWV0tsNy1hVU5LZVgyUk1FejFwcW9EdWFheEQyXzhWU0tTVUJfdkY2WnZ6V1k0SXVjSUhKTDk3WklFLTFWNHItdw?oc=5)
+
+---
+
+### [Pacientes com câncer no sangue relatam os sintomas que os ajudaram a detectar a doença.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+---
+
+### [Os exames de sangue de rotina são suficientes para detectar leucemia?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJtRWVtdHprcDliT2h5UUdIYXA5OFNNRFlxMjUtUWd1a2lMZkFrdWlFdTI2NHcxMTJ0akpkLVg3aTV2ZVJHSXJyQzBYWE9ISGJvS2ZQRlRJeHA4SEpIaV9yMlBNRkpZNXROQ21SZlZxa29lVXpWWVF3OVVXcEx1VG5QQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJtRWVtdHprcDliT2h5UUdIYXA5OFNNRFlxMjUtUWd1a2lMZkFrdWlFdTI2NHcxMTJ0akpkLVg3aTV2ZVJHSXJyQzBYWE9ISGJvS2ZQRlRJeHA4SEpIaV9yMlBNRkpZNXROQ21SZlZxa29lVXpWWVF3OVVXcEx1VG5QQQ?oc=5)
+
+---
+
+### [O câncer no sangue pode progredir rapidamente, então por que ele costuma ser detectado tardiamente?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+---
+
+### [Seis grupos de pessoas apresentam maior risco de desenvolver leucemia.](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uQkRsX2U1TmtVU1JfaHBETkI4TGJIMEFHb0c2QUExbFNfdUN1QWFqVm14TVJiampLVGU2SVJoTWs2X1BxdE94ZHdLcktVM0R0bkFFTFNYVmozZGtqTXBaTnlHQW9DcGRCbzFuOHRvZUpNNTI3MUgwY2pwaWV5Zw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uQkRsX2U1TmtVU1JfaHBETkI4TGJIMEFHb0c2QUExbFNfdUN1QWFqVm14TVJiampLVGU2SVJoTWs2X1BxdE94ZHdLcktVM0R0bkFFTFNYVmozZGtqTXBaTnlHQW9DcGRCbzFuOHRvZUpNNTI3MUgwY2pwaWV5Zw?oc=5)
+
+---
 
 ### [O que o diagnóstico de leucemia viral felina significa para o seu gato?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
 
@@ -47,6 +167,26 @@ Esta página combina as indicações previstas por IA para PLERIXAFOR com as not
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
 
 Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2ZNbVBiVVEySzc3YjV5YWt2ZzVJMnJBQTlid09BNmFNZTNjd20yYXVSX3lGTDg2cHJMWmxJOXI4VExnMW9vRi1zNVVUUmpUMTJxYUtjNjc0ZzBXQVNtRHVqeGlUdVZnTWljbjRuT2lYMXBURnJMSDVWTDZvSTNZY0NPMDFXcEVrNzMxUGRSRHdaaW5B?oc=5)
+
+---
+
+### [Erastinho apresenta pesquisa sobre leucemia infantil em congresso internacional](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTFdQUkR0UlpqcDBnLUFFYzdhSDc4aVRhd0xJdUtWdDdVdU1hTzBSM2dsZGkzdDg2dXQycWJodzFsQS03MWpidUJhM1U2V2hSVURrYWdMa2dfYnEtT1ItU0JVa1RjS2FoTkxRLVdyN1BVTng5SGhsSWx5WVJzM2UxLVJEXzNPSC1hRXM2VjlOVXlQQ2JjeXJoRkFaRXhic0ZER2NKU3lyYV9zRHRrWlQzM3RQNUJEa05qU2dFU1RuNncwTC1uWjhzT2FySG1namR2X1hHb0I5c1ctdi1ndThPdzZBckdIQ3BIV2lZNEwxWUdzeGFHZzJpT1pYMEcyMnV6UzVxV2dHWmxON1BoQl9ySTRZV0d4eTRXdkk1UDFQT1NvT1J4VWhic0ZRM2I2emdzQjIwRXZxT2lFXzTSAcoCQVVfeXFMUHV2ZUZucWRVUjlqaGd2Y3dlbXNGZTVNQ0VVMHJSNW1BTzVCdXNMZjlNN0xPcFlfTTJpQkROYzZuZEh4TVRLckljVTFZNl9YNkw0YXJiWVJhT0d0UVU5cTRiVUdGNThybENqN3FfUE5WLWZiQmt3TzJVNzdhbDBfOXRjRmdmbjFjNTdYejRrMC1McG1ucmdUN1VfTzRsenU4YVlGRHMtNjk1Tl9NMzh0dGh4cmFKcHMyRHNZNGhqbnpLRWRLUUZCdU9YUGZFOUhRdk9ULW1fY2dKMXRfUmdNaUppVndHNnZhNll3SU8zWGFQQ0tuY2RnTmcyTDNGX2g0d1BuVVRwNkpkamxXTjlQTXJUTUE4a0FXSWpzR0J6b0wyWXNFWHpnMFBMQlNyVlpBUHduMzAyNHd5SEtTeDhpczBjYVktN3dYNXVR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTFdQUkR0UlpqcDBnLUFFYzdhSDc4aVRhd0xJdUtWdDdVdU1hTzBSM2dsZGkzdDg2dXQycWJodzFsQS03MWpidUJhM1U2V2hSVURrYWdMa2dfYnEtT1ItU0JVa1RjS2FoTkxRLVdyN1BVTng5SGhsSWx5WVJzM2UxLVJEXzNPSC1hRXM2VjlOVXlQQ2JjeXJoRkFaRXhic0ZER2NKU3lyYV9zRHRrWlQzM3RQNUJEa05qU2dFU1RuNncwTC1uWjhzT2FySG1namR2X1hHb0I5c1ctdi1ndThPdzZBckdIQ3BIV2lZNEwxWUdzeGFHZzJpT1pYMEcyMnV6UzVxV2dHWmxON1BoQl9ySTRZV0d4eTRXdkk1UDFQT1NvT1J4VWhic0ZRM2I2emdzQjIwRXZxT2lFXzTSAcoCQVVfeXFMUHV2ZUZucWRVUjlqaGd2Y3dlbXNGZTVNQ0VVMHJSNW1BTzVCdXNMZjlNN0xPcFlfTTJpQkROYzZuZEh4TVRLckljVTFZNl9YNkw0YXJiWVJhT0d0UVU5cTRiVUdGNThybENqN3FfUE5WLWZiQmt3TzJVNzdhbDBfOXRjRmdmbjFjNTdYejRrMC1McG1ucmdUN1VfTzRsenU4YVlGRHMtNjk1Tl9NMzh0dGh4cmFKcHMyRHNZNGhqbnpLRWRLUUZCdU9YUGZFOUhRdk9ULW1fY2dKMXRfUmdNaUppVndHNnZhNll3SU8zWGFQQ0tuY2RnTmcyTDNGX2g0d1BuVVRwNkpkamxXTjlQTXJUTUE4a0FXSWpzR0J6b0wyWXNFWHpnMFBMQlNyVlpBUHduMzAyNHd5SEtTeDhpczBjYVktN3dYNXVR?oc=5)
+
+---
+
+### [Cientistas descobrem regiões do genoma ligadas ao risco de câncer no sangue - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
 
 ---
 
@@ -87,6 +227,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2U5Y2V
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2Y2Sm5nZ3ZUTW9zclpDODFRMVFCMlJZV2RJYzRHQ1NCZDV5Q0l3dTZtX21sTUc0MmRuNVJLNkc1VGxjbDRYUU1QblhYV1ZnMnFFZ2N6WkVaWU9reUhRNkZZclpoQjlDNDEwZnpMUVNTNVRuNFNkYXBMVVVJR3JWOHNmbW9RdlN4M0xydmpJQkJRdFFkQ2RRdWZxUDNRSnNnQVJNV2txT1g4NGZnbUtyTEZKZ9IBuAFBVV95cUxQOEV3c3hiMmZPZkJhVmQ3M000dEluT3dMZVFPWFljR01YaW5sZ2ZkTkYzUFJUcXBqS2c2MlkxR09LMmh3TWQ0bWt0ZUZKZTcwOTZXSUQ5S0gtLWR3cnVpc1ZwWWxjR0ZLbk1uNzhEV0UwYUtXOGJuVWEzMnhXeXkyQnZNbGZ2VE5jZTZGR1ZxX3RSTmRsRmxOcXlUSlhOWE9JN01CdnEyYndWWDNBRTJIb0VYeWxxTy02?oc=5)
+
+---
+
+### [Estudo investiga perfil imune e como suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
 
 ---
 
@@ -177,16 +327,6 @@ Fonte: [Mesorregional](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0Ja
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
 
 Fonte: [Banda B](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSHQwZjcxejEwZE1sQmJHTThKcU1XQkFnMGQwbVRMQ3RETDdVSFlTYkVyMWptdDVBVEdvQXhiQWZKZkpsby1yYkRJNERvVGJVdFVzN1JTWkNCQUpZZ3hza05pcWpSTFpqWGNudURsbXExelNFYTJmTkV1RXZHcjhnOWhVakY1bmZkX3BPU3BkSEVtMUVGUkdLeDRtNXhMb2hFZ3kxVXBjc2x3QmZ0cjRDRjA1eWZpOC1tZTJVRUhGRDJxUzRiSl9rM3pzM0xiS05nVEZz0gHYAUFVX3lxTFBoY1NaUFQzelI5NW9yV1E1WEkta2lyTmplMWFDWVhzMWYwUmU2MklLZVlrdHN3SjJDRkphLVRuckJCUHR3elZPbVlGc1ViREtROHg0TGRkRV9kZkIyT3U5ZjAwSFJUeHByZUFmZVdSNlVrb0haakw0dkUzT3pYTHNvQXNFbTdvV1g4QW80OGdOOGhOdmxiLW9yZGNrbHVudm4zZ2tFSlFTc2NOR3VtTnB3eUtfZVBGVTlySzlsdTJfZzgtaWR0S2hmTzQ1NlRGdk5NZUFnYWdxYw?oc=5)
-
----
-
-### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
-
-Fonte: [Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
 
 ---
 

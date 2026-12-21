@@ -12,13 +12,13 @@
  "public_pages": 924,
  "licence_snapshot": "br_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 834,
-  "drugs_with_current": 827,
-  "drugs_none_current": 7,
-  "drugs_without_data": 90,
+  "drugs_with_data": 552,
+  "drugs_with_current": 546,
+  "drugs_none_current": 6,
+  "drugs_without_data": 372,
   "drugs_partial": 0,
-  "items_total": 21653,
-  "items_current": 8206
+  "items_total": 18703,
+  "items_current": 6521
  },
  "reviews": {
   "records": 1794,
@@ -40,7 +40,7 @@
    "u": "/drugs/betamethasone/",
    "l": "L4",
    "lt": 497,
-   "lv": 172,
+   "lv": 171,
    "r": 1,
    "i": "Mucinose folicular"
   },
@@ -49,7 +49,7 @@
    "u": "/drugs/metamizole/",
    "l": "L5",
    "lt": 497,
-   "lv": 172,
+   "lv": 171,
    "r": 4,
    "i": "rheumatoid arthritis"
   },
@@ -146,15 +146,6 @@
    "i": "16q24.1 microdeletion syndrome"
   },
   {
-   "t": "Piperidolato Hydrochloride",
-   "u": "/drugs/piperidolato-hydrochloride/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 0,
-   "i": "Insônia"
-  },
-  {
    "t": "Selenium",
    "u": "/drugs/selenium/",
    "l": "L4",
@@ -216,7 +207,7 @@
    "u": "/drugs/estradiol-cypionate/",
    "l": "L5",
    "lt": 4,
-   "lv": 4,
+   "lv": 3,
    "r": 7,
    "i": "symptomatic form of fragile X syndrome in female carrier"
   },
@@ -234,8 +225,8 @@
   "t": "Ketorolac",
   "u": "/drugs/ketorolac/",
   "l": "L1",
-  "lt": 77,
-  "lv": 52,
+  "lt": 78,
+  "lv": 53,
   "r": 2,
   "i": "Transtorno de cefaleia"
  },
@@ -442,23 +433,23 @@
  "by_level": {
   "L1": {
    "n": 15,
-   "current": 15
+   "current": 7
   },
   "L2": {
    "n": 39,
-   "current": 38
+   "current": 21
   },
   "L3": {
    "n": 36,
-   "current": 36
+   "current": 24
   },
   "L4": {
    "n": 38,
-   "current": 37
+   "current": 30
   },
   "L5": {
    "n": 741,
-   "current": 734
+   "current": 434
   }
  },
  "cross": {

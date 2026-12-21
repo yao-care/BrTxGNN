@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre SPOT (postural orthostatic tachycardia syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre SPOT (postural orthostatic tachycardia syndrome). 13 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre SPOT (postural orthostatic tachycardia syndrome). 14 notícias, 2 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre SPOT (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SPOT (postural orthostatic tachycardia syndrome)?">
-<strong>SPOT (postural orthostatic tachycardia syndrome)</strong> tem atualmente <strong>13 notícias</strong> e 2 medicamentos relacionados.
+<strong>SPOT (postural orthostatic tachycardia syndrome)</strong> tem atualmente <strong>14 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «SPOT» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
+
+### [NIFTY Spot: Do You Know TWAP? [TWC] para NSE:NIFTY de ARGunaSundar](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGpLekFSRVNmaThRSHFmbUY0dGMxN3R6T20yblVLNE5PbWZxUnAzaDhLaHdpN3ZTUHRva0RBOVhZOElqZ3hRV0dfWjZndFE1c19pX0E1VVJ3eXZtYmZWM2dpcGtCNmgxaE1iam1DY1JtdmZhM3NiVnNoUGtCejFVYzhTUkVMbjQ?oc=5)
+
+2026-12-18
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGpLekFSRVNmaThRSHFmbUY0dGMxN3R6T20yblVLNE5PbWZxUnAzaDhLaHdpN3ZTUHRva0RBOVhZOElqZ3hRV0dfWjZndFE1c19pX0E1VVJ3eXZtYmZWM2dpcGtCNmgxaE1iam1DY1JtdmZhM3NiVnNoUGtCejFVYzhTUkVMbjQ?oc=5)
+
+---
 
 ### [Leite spot tem movimentos mistos nos estados e indica estabilidade na segunda quinzena de dezembro](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTm9EbG85d3ZqVWJod0dmMFpUVFd0bTZhQUc4bmtlMXF6T0JWTnl0aWVoZV9aS2twN3FSdElxZk9kMENGQThtam9CVlJHOWFteVNsRWVfLUxydjAxdUpSTWVCdmE3WHNTbHloZVFFSHIzTmdIeVN4MlctUW0zdGw3T1ZXdUZVTVluVmUwQ0w0dFVwblZVd1pNc1FXRlB3V1ZjVmFqS3llRWJYeXdIOXFQMEdYTFQ2RXVYbzRKaTY3elhaREh1QWV4QXo2MmpySVVjaGtvU0ZVUUwxRE54TDVrS0gtbG45aEsyLUw1TklvaEpydzJzOTBlYVZfRTY?oc=5)
 

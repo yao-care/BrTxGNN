@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 512
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Pegfilgrastim: nova indicação prevista, Retinopatia diabética não proliferativa grave (severe nonproliferativ… (nível de evidência L5). Indicação original: Não disponível nos dados compilados"
 monitor_inn: "Pegfilgrastim"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **retinopatia diabética não pro
 | Nova Indicação Prevista | Retinopatia diabética não proliferativa grave (severe nonproliferative diabetic retinopathy) |
 | Pontuação de Previsão TxGNN | 0,9989 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 11) |
-| Número de Registros | 11 (ativos: 8) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 9 de 12) |
+| Número de Registros | 12 (ativos: 9) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -73,6 +73,7 @@ A pontuação muito alta do TxGNN (0,9989) é apenas uma previsão do modelo e n
 | 103700781 | PEGNEUCYTE | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 105730107 | BIOCE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 116640002 | FULPHILA | BIOCON BIOLOGICS DO BRASIL LTDA | Ativo |
+| 133480007 | PEGFIL | BIOMM SA | Ativo |
 | 145310001 | PEGTIMA | BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLO | Ativo |
 | 155370090 | PELGRAZ | ACCORD FARMACÊUTICA LTDA | Ativo |
 | 101000652 | NEULASTIM | PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. | Cancelado |

@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 548
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 monitor_inn: "PREGABALIN"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
-description: "Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 61)"
+description: "Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 60)"
 ---
 
 # Pregabalin
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **tendinite (tendinitis)**, mas, 
 | Nova Indicação Prevista | Tendinite (tendinitis) |
 | Pontuação de Previsão TxGNN | 0.9971 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 61 de 87) |
-| Número de Registros | 87 (ativos: 61) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 60 de 87) |
+| Número de Registros | 87 (ativos: 60) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

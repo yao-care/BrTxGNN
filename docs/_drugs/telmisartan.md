@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 609
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "Telmisartan"
 predicted_indications: ["Prinzmetal angina", "brain stem infarction", "ABri amyloidosis", "cerebral artery occlusion", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "intracerebral hemorrhage", "Braddock syndrome"]
-description: "Telmisartan: nova indicação prevista, Prinzmetal angina (nível de evidência L5). No Brasil, registros na ANVISA: 49 (ativos: 24)"
+description: "Telmisartan: nova indicação prevista, Prinzmetal angina (nível de evidência L5). No Brasil, registros na ANVISA: 49 (ativos: 23)"
 ---
 
 # Telmisartan
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Oclusão de Artéria Cerebral (
 | Nova Indicação Prevista | Prinzmetal angina |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 (atribuído de forma conservadora; apoio majoritariamente pré-clínico e indireto) |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 24 de 49) |
-| Número de Registros | 49 (ativos: 24) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 23 de 49) |
+| Número de Registros | 49 (ativos: 23) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -96,7 +96,6 @@ Todas as publicações abaixo são estudos pré-clínicos em animais, sem ensaio
 |------|------|------|------|
 | 100431544 | TELMISARTANA + HIDROCLOROTIAZIDA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 102351074 | TELMISARTANA | EMS S/A | Ativo |
-| 102351220 | TELMISART | EMS S/A | Ativo |
 | 102351228 | TELMISARTANA+HIDROCLOROTIAZIDA | EMS S/A | Ativo |
 | 103670110 | MICARDIS | BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUT | Ativo |
 | 103670134 | MICARDIS HCT | BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUT | Ativo |
@@ -123,6 +122,7 @@ Todas as publicações abaixo são estudos pré-clínicos em animais, sem ensaio
 | 101070180 | PRITOR HCT | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
 | 101070184 | PRITOR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
 | 102351090 | TELMISART | EMS S/A | Cancelado |
+| 102351220 | TELMISART | EMS S/A | Cancelado |
 | 104920236 | TELMISARTANA + HIDROCLOROTIAZIDA | BIOLAB FARMA GENERICOS LTDA | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
