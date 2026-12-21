@@ -17,7 +17,7 @@
   "drugs_none_current": 6,
   "drugs_without_data": 13,
   "drugs_partial": 0,
-  "items_total": 18692,
+  "items_total": 18703,
   "items_current": 6521
  },
  "reviews": {
@@ -40,7 +40,7 @@
    "u": "/drugs/betamethasone/",
    "l": "L4",
    "lt": 497,
-   "lv": 172,
+   "lv": 171,
    "r": 1,
    "i": "Mucinose folicular"
   },
@@ -49,7 +49,7 @@
    "u": "/drugs/metamizole/",
    "l": "L5",
    "lt": 497,
-   "lv": 172,
+   "lv": 171,
    "r": 4,
    "i": "rheumatoid arthritis"
   },
@@ -207,7 +207,7 @@
    "u": "/drugs/estradiol-cypionate/",
    "l": "L5",
    "lt": 4,
-   "lv": 4,
+   "lv": 3,
    "r": 7,
    "i": "symptomatic form of fragile X syndrome in female carrier"
   },

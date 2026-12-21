@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 457
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Miconazole: nova indicação prevista, Acne (acne vulgaris) (nível de evidência L4). Indicação original: Antimicótico"
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **acne (acne vulgaris)**, mas atu
 | Nova Indicação Prevista | Acne (acne vulgaris) |
 | Pontuação de Previsão TxGNN | 0,9954 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 131) |
-| Número de Registros | 131 (ativos: 14) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 133) |
+| Número de Registros | 133 (ativos: 16) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -95,9 +95,11 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 125680386 | TINIDAZOL + NITRATO DE MICONAZOL | PRATI DONADUZZI & CIA LTDA | Ativo |
 | 135640005 | GYNOTRAN | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
 | 135640013 | METRONIDAZOL + NITRATO DE MICONAZOL | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
+| 135640014 | GYNOGUARD | EXELTIS LABORATORIO FARMACEUTICO LTDA | Ativo |
 | 154230112 | GINO-COLON | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 154230115 | TINIDAZOL + NITRATO DE MICONAZOL | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 156510132 | METRONIDAZOL + NITRATO DE MICONAZOL | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
+| 156510139 | KOLPODUO | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
 | 178170068 | TINIDAZOL + NITRATO DE MICONAZOL | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
 | 178170806 | AMPLIUM G | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
 | 100920060 | MICOTICS | LABORATORIO INDUSTRIAL FARMACÊUTICO LIFAR LTDA | Cancelado |
@@ -114,10 +116,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 102350543 | DAKGRAN | EMS S/A | Cancelado |
 | 102350620 | NITRATO DE MICONAZOL | EMS S/A | Cancelado |
 | 102350622 | NITRATO DE MICONAZOL | EMS S/A | Cancelado |
-| 102350706 | TINIDAZOL + NITRATO DE MICONAZOL | EMS S/A | Cancelado |
-| 102350746 | NITRATO DE MICONAZOL | EMS S/A | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 131 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 133 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

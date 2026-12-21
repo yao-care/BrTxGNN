@@ -137,9 +137,9 @@
       "date": "2026-12-01"
     },
     "betamethasone": {
-      "tail": "No Brasil, registros na ANVISA: 497 (ativos: 172)",
+      "tail": "No Brasil, registros na ANVISA: 497 (ativos: 171)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "bevacizumab": {
       "tail": "No Brasil, registros na ANVISA: 12 (ativos: 10)",
@@ -217,9 +217,9 @@
       "date": "2026-11-25"
     },
     "carvedilol": {
-      "tail": "No Brasil, registros na ANVISA: 46 (ativos: 21)",
+      "tail": "No Brasil, registros na ANVISA: 46 (ativos: 20)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "cefazolin": {
       "tail": "No Brasil, registros na ANVISA: 32 (ativos: 8)",
@@ -342,9 +342,9 @@
       "date": "2026-11-19"
     },
     "donepezil": {
-      "tail": "No Brasil, registros na ANVISA: 66 (ativos: 50)",
+      "tail": "No Brasil, registros na ANVISA: 67 (ativos: 51)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "droperidol": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
@@ -362,9 +362,9 @@
       "date": "2026-11-19"
     },
     "empagliflozin": {
-      "tail": "No Brasil, registros na ANVISA: 32 (ativos: 32)",
+      "tail": "No Brasil, registros na ANVISA: 34 (ativos: 34)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-30"
+      "date": "2026-12-21"
     },
     "etonogestrel": {
       "tail": "No Brasil, registros na ANVISA: 8 (ativos: 5)",
@@ -502,9 +502,9 @@
       "date": "2026-11-19"
     },
     "levetiracetam": {
-      "tail": "No Brasil, registros na ANVISA: 56 (ativos: 51)",
+      "tail": "No Brasil, registros na ANVISA: 57 (ativos: 52)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-07"
+      "date": "2026-12-21"
     },
     "levodopa": {
       "tail": "No Brasil, registros na ANVISA: 27 (ativos: 13)",
@@ -562,9 +562,9 @@
       "date": "2026-11-19"
     },
     "midazolam": {
-      "tail": "No Brasil, registros na ANVISA: 32 (ativos: 11)",
+      "tail": "No Brasil, registros na ANVISA: 32 (ativos: 10)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "minoxidil": {
       "tail": "No Brasil, registros na ANVISA: 34 (ativos: 23)",
@@ -682,9 +682,9 @@
       "date": "2026-11-25"
     },
     "pregabalin": {
-      "tail": "No Brasil, registros na ANVISA: 87 (ativos: 61)",
+      "tail": "No Brasil, registros na ANVISA: 87 (ativos: 60)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-25"
+      "date": "2026-12-21"
     },
     "progesterone": {
       "tail": "No Brasil, registros na ANVISA: 16 (ativos: 7)",
@@ -767,9 +767,9 @@
       "date": "2026-11-19"
     },
     "telmisartan": {
-      "tail": "No Brasil, registros na ANVISA: 49 (ativos: 24)",
+      "tail": "No Brasil, registros na ANVISA: 49 (ativos: 23)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2026-12-21"
     },
     "tenecteplase": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
@@ -2288,6 +2288,62 @@
       "date": "2026-12-14",
       "from": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 7)\"",
       "to": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/betamethasone.md",
+      "date": "2026-12-21",
+      "from": "\"Betamethasone: nova indicação prevista, Mucinose folicular (alopecia mucinosa) (nível de evidência L4). No Brasil, registros na ANVISA: 497 (ativos: 172)\"",
+      "to": "\"Betamethasone: nova indicação prevista, Mucinose folicular (alopecia mucinosa) (nível de evidência L4). No Brasil, registros na ANVISA: 497 (ativos: 171)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/carvedilol.md",
+      "date": "2026-12-21",
+      "from": "\"Carvedilol: nova indicação prevista, doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 46 (ativos: 21)\"",
+      "to": "\"Carvedilol: nova indicação prevista, doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 46 (ativos: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/donepezil.md",
+      "date": "2026-12-21",
+      "from": "\"Donepezil: nova indicação prevista, Transtornos de movimento psicogênicos (psychogenic movement disorders) (nível de evidência L5). No Brasil, registros na ANVISA: 66 (ativos: 50)\"",
+      "to": "\"Donepezil: nova indicação prevista, Transtornos de movimento psicogênicos (psychogenic movement disorders) (nível de evidência L5). No Brasil, registros na ANVISA: 67 (ativos: 51)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/empagliflozin.md",
+      "date": "2026-12-21",
+      "from": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 32 (ativos: 32)\"",
+      "to": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 34 (ativos: 34)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levetiracetam.md",
+      "date": "2026-12-21",
+      "from": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 56 (ativos: 51)\"",
+      "to": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 57 (ativos: 52)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midazolam.md",
+      "date": "2026-12-21",
+      "from": "\"Midazolam: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L3). No Brasil, registros na ANVISA: 32 (ativos: 11)\"",
+      "to": "\"Midazolam: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L3). No Brasil, registros na ANVISA: 32 (ativos: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pregabalin.md",
+      "date": "2026-12-21",
+      "from": "\"Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 61)\"",
+      "to": "\"Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 60)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/telmisartan.md",
+      "date": "2026-12-21",
+      "from": "\"Telmisartan: nova indicação prevista, Prinzmetal angina (nível de evidência L5). No Brasil, registros na ANVISA: 49 (ativos: 24)\"",
+      "to": "\"Telmisartan: nova indicação prevista, Prinzmetal angina (nível de evidência L5). No Brasil, registros na ANVISA: 49 (ativos: 23)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

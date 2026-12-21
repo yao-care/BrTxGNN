@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 437
 evidence_level: L3
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "Medroxyprogesterone acetate"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
 description: "Medroxyprogesterone Acetate: nova indicação prevista, Doença fibrocística da mama (breast fibrocystic disease) (nível de evidência L3). Indicação original: PROGESTAGENOS SIMPLES"
@@ -50,8 +50,8 @@ atualmente com **0 ensaios clínicos registrados** e **9 publicações** relacio
 | Nova Indicação Prevista | Doença fibrocística da mama (breast fibrocystic disease) |
 | Pontuação de Previsão TxGNN | 0.9995 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 8) |
-| Número de Registros | 8 (ativos: 8) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 8) |
+| Número de Registros | 8 (ativos: 7) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -82,7 +82,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Informações de Comercialização no Brasil
 
-Há 8 registros válidos, todos de produtos de ingrediente único.
+Há 7 registros válidos, todos de produtos de ingrediente único.
 
 <!-- licenses:begin -->
 
@@ -92,10 +92,10 @@ Há 8 registros válidos, todos de produtos de ingrediente único.
 | 105830220 | CONTRACEP | Ativo |
 | 110360266 | CYCLOFEMINA | Ativo |
 | 110360267 | LYNDAVELUNO | Ativo |
-| 110360270 | ACETATO DE MEDROXIPROGESTERONA +CIPIONATO DE ESTRADIOL | Ativo |
 | 110360271 | NAOMI | Ativo |
 | 121100367 | DEPO-PROVERA | Ativo |
 | 121100400 | PROVERA | Ativo |
+| 110360270 | ACETATO DE MEDROXIPROGESTERONA +CIPIONATO DE ESTRADIOL | Cancelado |
 
 <!-- licenses:end -->
 

@@ -506,7 +506,7 @@
     "l": "L3",
     "i": "Doença fibrocística da mama",
     "lt": 8,
-    "lv": 8,
+    "lv": 7,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
@@ -528,7 +528,7 @@
     "l": "L3",
     "i": "Insônia",
     "lt": 32,
-    "lv": 11,
+    "lv": 10,
     "r": 2,
     "rs": "Removido: “o fármaco não tem registro no Brasil e faltam dados de bula e de mecanismo, o que impede a triagem…",
     "x": 0
@@ -561,7 +561,7 @@
     "l": "L3",
     "i": "peptic ulcer perforation",
     "lt": 140,
-    "lv": 15,
+    "lv": 14,
     "r": 4,
     "rs": "„O fármaco está sem registro válido no Brasil por questões de impureza (NDMA) e foi superad“ → „O fármaco…",
     "x": 0
@@ -671,7 +671,7 @@
     "l": "L4",
     "i": "Mucinose folicular",
     "lt": 497,
-    "lv": 172,
+    "lv": 171,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
@@ -802,8 +802,8 @@
     "u": "/drugs/miconazole/",
     "l": "L4",
     "i": "acne (disease)",
-    "lt": 131,
-    "lv": 14,
+    "lt": 133,
+    "lv": 16,
     "r": 4,
     "rs": "Removido: “Além disso, o miconazol está comercializado no Brasil, com 16 registros válidos de 16, e não há…",
     "x": 0
@@ -994,7 +994,7 @@
     "l": "L5",
     "i": "rheumatoid arthritis",
     "lt": 497,
-    "lv": 172,
+    "lv": 171,
     "r": 4,
     "rs": "Removido: “Abaixo, os 5 principais:”",
     "x": 0
@@ -1104,7 +1104,7 @@
     "l": "L5",
     "i": "Tendinite",
     "lt": 87,
-    "lv": 61,
+    "lv": 60,
     "r": 2,
     "rs": "Removido: “já que o fármaco não tem registro no Brasil”",
     "x": 0
@@ -1158,8 +1158,8 @@
     "u": "/drugs/levetiracetam/",
     "l": "L5",
     "i": "beta-ketothiolase deficiency",
-    "lt": 56,
-    "lv": 51,
+    "lt": 57,
+    "lv": 52,
     "r": 1,
     "rs": "“Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser…",
     "x": 0
@@ -1169,10 +1169,21 @@
     "u": "/drugs/donepezil/",
     "l": "L5",
     "i": "Transtornos de movimento psicogênicos",
-    "lt": 66,
-    "lv": 50,
+    "lt": 67,
+    "lv": 51,
     "r": 3,
     "rs": "Removido: “A lista de registros pode estar incompleta (registros parciais), e o detalhamento por registro não…",
+    "x": 0
+   },
+   {
+    "t": "Ketoprofen",
+    "u": "/drugs/ketoprofen/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 96,
+    "lv": 49,
+    "r": 4,
+    "rs": "“O medicamento está comercializado, com 20 registros válidos. Principais registros (5 de 20):” → “Principais…",
     "x": 0
    },
    {
@@ -1195,17 +1206,6 @@
     "lv": 49,
     "r": 1,
     "rs": "Removido: “A lista abaixo mostra 5 dos pelo menos 20 registros; a lista completa pode estar incompleta.”",
-    "x": 0
-   },
-   {
-    "t": "Ketoprofen",
-    "u": "/drugs/ketoprofen/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 95,
-    "lv": 48,
-    "r": 4,
-    "rs": "“O medicamento está comercializado, com 20 registros válidos. Principais registros (5 de 20):” → “Principais…",
     "x": 0
    },
    {
@@ -1242,6 +1242,17 @@
     "x": 0
    },
    {
+    "t": "Metronidazole",
+    "u": "/drugs/metronidazole/",
+    "l": "L5",
+    "i": "pneumocystosis",
+    "lt": 143,
+    "lv": 43,
+    "r": 5,
+    "rs": "Removido: “Listados os cinco principais:”",
+    "x": 0
+   },
+   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1250,17 +1261,6 @@
     "lv": 41,
     "r": 5,
     "rs": "“Principais registros (5 de 20):” → “Principais registros:”",
-    "x": 0
-   },
-   {
-    "t": "Metronidazole",
-    "u": "/drugs/metronidazole/",
-    "l": "L5",
-    "i": "pneumocystosis",
-    "lt": 141,
-    "lv": 41,
-    "r": 5,
-    "rs": "Removido: “Listados os cinco principais:”",
     "x": 0
    },
    {
@@ -1385,6 +1385,17 @@
     "x": 0
    },
    {
+    "t": "Empagliflozin",
+    "u": "/drugs/empagliflozin/",
+    "l": "L5",
+    "i": "Síndrome do membro rígido focal",
+    "lt": 34,
+    "lv": 34,
+    "r": 2,
+    "rs": "Removido: “Há 8 registros válidos no total; são listados os 5 principais.”",
+    "x": 0
+   },
+   {
     "t": "Captopril",
     "u": "/drugs/captopril/",
     "l": "L5",
@@ -1404,17 +1415,6 @@
     "lv": 32,
     "r": 3,
     "rs": "Removido: “Foram encontrados 20 registros válidos no Brasil. Os cinco principais estão listados abaixo.”",
-    "x": 0
-   },
-   {
-    "t": "Empagliflozin",
-    "u": "/drugs/empagliflozin/",
-    "l": "L5",
-    "i": "Síndrome do membro rígido focal",
-    "lt": 32,
-    "lv": 32,
-    "r": 2,
-    "rs": "Removido: “Há 8 registros válidos no total; são listados os 5 principais.”",
     "x": 0
    },
    {
@@ -1682,17 +1682,6 @@
     "x": 0
    },
    {
-    "t": "Telmisartan",
-    "u": "/drugs/telmisartan/",
-    "l": "L5",
-    "i": "Prinzmetal angina",
-    "lt": 49,
-    "lv": 24,
-    "r": 2,
-    "rs": "Removido: “já que não há registro vigente nos dados compilados”",
-    "x": 0
-   },
-   {
     "t": "Sulfamethoxazole",
     "u": "/drugs/sulfamethoxazole/",
     "l": "L5",
@@ -1701,6 +1690,17 @@
     "lv": 23,
     "r": 4,
     "rs": "Removido: “Abaixo, os 5 principais:”",
+    "x": 0
+   },
+   {
+    "t": "Telmisartan",
+    "u": "/drugs/telmisartan/",
+    "l": "L5",
+    "i": "Prinzmetal angina",
+    "lt": 49,
+    "lv": 23,
+    "r": 2,
+    "rs": "Removido: “já que não há registro vigente nos dados compilados”",
     "x": 0
    },
    {
@@ -1723,17 +1723,6 @@
     "lv": 22,
     "r": 4,
     "rs": "Removido: “já que não há registro válido”",
-    "x": 0
-   },
-   {
-    "t": "Carvedilol",
-    "u": "/drugs/carvedilol/",
-    "l": "L5",
-    "i": "doença renal hipertensiva maligna",
-    "lt": 46,
-    "lv": 21,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
    },
    {
@@ -1800,6 +1789,17 @@
     "lv": 20,
     "r": 3,
     "rs": "Removido: “Os registros são parciais (a lista pode estar incompleta), e os detalhes de cada registro não…",
+    "x": 0
+   },
+   {
+    "t": "Carvedilol",
+    "u": "/drugs/carvedilol/",
+    "l": "L5",
+    "i": "doença renal hipertensiva maligna",
+    "lt": 46,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
    },
    {
@@ -1946,6 +1946,17 @@
     "x": 0
    },
    {
+    "t": "Mecobalamin",
+    "u": "/drugs/mecobalamin/",
+    "l": "L5",
+    "i": "sclerosing cholangitis",
+    "lt": 20,
+    "lv": 19,
+    "r": 3,
+    "rs": "Removido: “dado que não há registro válido no Brasil”",
+    "x": 0
+   },
+   {
     "t": "Anastrozole",
     "u": "/drugs/anastrozole/",
     "l": "L5",
@@ -1965,17 +1976,6 @@
     "lv": 18,
     "r": 3,
     "rs": "“no Brasil, já que não há registros.” → “no Brasil.”",
-    "x": 0
-   },
-   {
-    "t": "Mecobalamin",
-    "u": "/drugs/mecobalamin/",
-    "l": "L5",
-    "i": "sclerosing cholangitis",
-    "lt": 19,
-    "lv": 18,
-    "r": 3,
-    "rs": "Removido: “dado que não há registro válido no Brasil”",
     "x": 0
    },
    {
@@ -2364,17 +2364,6 @@
     "x": 0
    },
    {
-    "t": "Glimepiride",
-    "u": "/drugs/glimepiride/",
-    "l": "L5",
-    "i": "Síndrome do membro rígido focal",
-    "lt": 63,
-    "lv": 13,
-    "r": 4,
-    "rs": "„O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).“ → „O medicamento tem…",
-    "x": 0
-   },
-   {
     "t": "Isotretinoin",
     "u": "/drugs/isotretinoin/",
     "l": "L5",
@@ -2537,6 +2526,17 @@
     "lv": 11,
     "r": 5,
     "rs": "description: «ANTICONVULSIVANTES» → «Não consta nos dados locais»",
+    "x": 0
+   },
+   {
+    "t": "Glimepiride",
+    "u": "/drugs/glimepiride/",
+    "l": "L5",
+    "i": "Síndrome do membro rígido focal",
+    "lt": 63,
+    "lv": 11,
+    "r": 4,
+    "rs": "„O medicamento está comercializado no Brasil (13 dos 13 registros são válidos).“ → „O medicamento tem…",
     "x": 0
    },
    {
@@ -2771,6 +2771,17 @@
     "x": 0
    },
    {
+    "t": "Pegfilgrastim",
+    "u": "/drugs/pegfilgrastim/",
+    "l": "L5",
+    "i": "severe nonproliferative diabetic retinopathy",
+    "lt": 12,
+    "lv": 9,
+    "r": 2,
+    "rs": "Removido: “O fármaco também não possui registro comercializado no Brasil, e a”",
+    "x": 0
+   },
+   {
     "t": "Ticagrelor",
     "u": "/drugs/ticagrelor/",
     "l": "L5",
@@ -2900,17 +2911,6 @@
     "lv": 8,
     "r": 3,
     "rs": "„e o medicamento é comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros…",
-    "x": 0
-   },
-   {
-    "t": "Pegfilgrastim",
-    "u": "/drugs/pegfilgrastim/",
-    "l": "L5",
-    "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 11,
-    "lv": 8,
-    "r": 2,
-    "rs": "Removido: “O fármaco também não possui registro comercializado no Brasil, e a”",
     "x": 0
    },
    {
@@ -3563,17 +3563,6 @@
     "x": 0
    },
    {
-    "t": "Estradiol Cypionate",
-    "u": "/drugs/estradiol-cypionate/",
-    "l": "L5",
-    "i": "symptomatic form of fragile X syndrome in female carrier",
-    "lt": 4,
-    "lv": 4,
-    "r": 7,
-    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
-    "x": 0
-   },
-   {
     "t": "Indacaterol",
     "u": "/drugs/indacaterol/",
     "l": "L5",
@@ -3736,6 +3725,17 @@
     "lv": 3,
     "r": 3,
     "rs": "Removido: “os 3 registros estão válidos e”",
+    "x": 0
+   },
+   {
+    "t": "Estradiol Cypionate",
+    "u": "/drugs/estradiol-cypionate/",
+    "l": "L5",
+    "i": "symptomatic form of fragile X syndrome in female carrier",
+    "lt": 4,
+    "lv": 3,
+    "r": 7,
+    "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o…",
     "x": 0
    },
    {

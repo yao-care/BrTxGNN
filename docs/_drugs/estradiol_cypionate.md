@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 300
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Estradiol Cypionate: nova indicação prevista, Forma sintomática da síndrome do X frágil em mulheres portadoras (sym… (nível de evidência L5). Indicação original: Anticoncepcionais"
 monitor_inn: "Estradiol cypionate"
 predicted_indications: ["symptomatic form of fragile X syndrome in female carrier", "partial trisomy/tetrasomy of the short arm of chromosome 12", "partial trisomy/tetrasomy of the short arm of chromosome 5", "partial trisomy/tetrasomy of the short arm of chromosome 18", "ovarian remnant syndrome", "anovulation", "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome", "blepharophimosis-epicanthus inversus-ptosis", "partial autosomal trisomy/tetrasomy", "luteoma of pregnancy"]
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **forma sintomática da síndrome
 | Nova Indicação Prevista | Forma sintomática da síndrome do X frágil em mulheres portadoras (symptomatic form of fragile X syndrome in female carrier) |
 | Pontuação de Previsão TxGNN | 0,9969 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
-| Número de Registros | 4 (ativos: 4) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 4) |
+| Número de Registros | 4 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -79,8 +79,8 @@ Atualmente não há literatura relacionada para a indicação principal (síndro
 |------|------|------|
 | 110360266 | CYCLOFEMINA | Ativo |
 | 110360267 | LYNDAVELUNO | Ativo |
-| 110360270 | ACETATO DE MEDROXIPROGESTERONA +CIPIONATO DE ESTRADIOL | Ativo |
 | 110360271 | NAOMI | Ativo |
+| 110360270 | ACETATO DE MEDROXIPROGESTERONA +CIPIONATO DE ESTRADIOL | Cancelado |
 
 <!-- licenses:end -->
 

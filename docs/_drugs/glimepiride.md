@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 344
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Glimepiride: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). Indicação original: Antidiabéticos"
 monitor_inn: "GLIMEPIRIDE"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Síndrome do membro rígido focal (focal stiff limb syndrome) |
 | Pontuação de Previsão TxGNN | 0,9975 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 13 de 63) |
-| Número de Registros | 63 (ativos: 13) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 63) |
+| Número de Registros | 63 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -80,7 +80,6 @@ Os registros estão na tabela abaixo (os ativos primeiro); os números atualizad
 |------|------|------|------|
 | 100430965 | BETES | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431143 | GLIMEPIRIDA | EUROFARMA LABORATORIOS S.A. | Ativo |
-| 100470420 | GLIMEPIRIDA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 102350967 | GLIMEPIRIDA | EMS S/A | Ativo |
 | 102351379 | GLIMEPIRIDA + CLORIDRATO DE METFORMINA | EMS S/A | Ativo |
 | 103900130 | GLIMEPIL | FARMOQUÍMICA S/A | Ativo |
@@ -90,9 +89,9 @@ Os registros estão na tabela abaixo (os ativos primeiro); os números atualizad
 | 125680297 | GLIMEPIRIDA | PRATI DONADUZZI & CIA LTDA | Ativo |
 | 143810146 | GLIMEPIRIDA | CIMED INDUSTRIA S.A | Ativo |
 | 154230236 | GLIMEPIRIDA | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
-| 155370007 | GLIMEPIRIDA | ACCORD FARMACÊUTICA LTDA | Ativo |
 | 100430042 | GLIMEPIRIDA | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100470294 | GLIMEPRID | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 100470420 | GLIMEPIRIDA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100470539 | GLIPRYD | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100681019 | GLIMEPIRIDA | NOVARTIS BIOCIENCIAS S.A | Cancelado |
 | 100890316 | GLIMEPIRIDA | MERCK S/A | Cancelado |
@@ -108,6 +107,7 @@ Os registros estão na tabela abaixo (os ativos primeiro); os números atualizad
 | 104810115 | GLIMEPIRIDA | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Cancelado |
 | 105250020 | AZULIX | TORRENT DO BRASIL LTDA | Cancelado |
 | 105250070 | AZULIX MF | TORRENT DO BRASIL LTDA | Cancelado |
+| 105250071 | GLIMEPIRIDA | TORRENT DO BRASIL LTDA | Cancelado |
 
 A tabela mostra até 30 registros (os ativos primeiro), de 63 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 

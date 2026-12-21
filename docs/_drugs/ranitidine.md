@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 559
 evidence_level: L3
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "Ranitidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
 description: "Ranitidine: nova indicação prevista, Peptic ulcer perforation (nível de evidência L3). Indicação original: ANTIULCEROSOS"
@@ -50,8 +50,8 @@ Atualmente há **0 ensaios clínicos** vinculados a esta indicação e **20 publ
 | Nova Indicação Prevista | Peptic ulcer perforation |
 | Pontuação de Previsão TxGNN | 0.9988 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 140) |
-| Número de Registros | 140 (ativos: 15) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 140) |
+| Número de Registros | 140 (ativos: 14) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -101,7 +101,6 @@ Principais registros:
 
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
-| 100431215 | CLORIDRATO DE RANITIDINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 102350430 | CLORIDRATO DE RANITIDINA | EMS S/A | Ativo |
 | 103700385 | CLORIDRATO DE RANITIDINA | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700449 | CLORIDRATO DE RANITIDINA | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
@@ -124,6 +123,7 @@ Principais registros:
 | 100430007 | CLORIDRATO DE RANITIDINA | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100430592 | RANITAN | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100430801 | CLORIDRATO DE RANITIDINA | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100431215 | CLORIDRATO DE RANITIDINA | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100470242 | RANIBLOK | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100470332 | CLORIDRATO DE RANITIDINA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100680908 | CLORIDRATO DE RANITIDINA | NOVARTIS BIOCIENCIAS S.A | Cancelado |

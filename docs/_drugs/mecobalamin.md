@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 436
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-21
 description: "Mecobalamin: nova indicação prevista, Colangite Esclerosante (Sclerosing Cholangitis) (nível de evidência L5). Indicação original: Monovitaminas, exceto vitamina K"
 monitor_inn: "mecobalamin"
 predicted_indications: ["sclerosing cholangitis", "multiple endocrine neoplasia", "bone Paget disease"]
@@ -52,8 +52,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Colangite Esclerosante (Sclerosing Cholangitis) |
 | Pontuação de Previsão TxGNN | 0,9950 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 19) |
-| Número de Registros | 19 (ativos: 18) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 20) |
+| Número de Registros | 20 (ativos: 19) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -89,6 +89,7 @@ Principais registros:
 | 101550248 | DOZEMAST | MARJAN INDÚSTRIA E COMÉRCIO LTDA | Ativo |
 | 101550253 | DOZEMAST TRIO | MARJAN INDÚSTRIA E COMÉRCIO LTDA | Ativo |
 | 102351475 | MECODOZZE | EMS S/A | Ativo |
+| 102351506 | VITAMINA BL2 | EMS S/A | Ativo |
 | 105730116 | DODIBE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 109740360 | ATIVB | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
 | 109740365 | DEFB | BIOLAB SANUS FARMACÊUTICA LTDA | Ativo |
