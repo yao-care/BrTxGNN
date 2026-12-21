@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Venetoclax
@@ -70,9 +70,9 @@ Fonte: [Studio Notícias](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY
 
 ---
 
-### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
+### [Estudo investiga perfil imune e como suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
 
-2026-12-09 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
+2026-12-15 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
 
 <span class="news-basis">Relação: “leucemia mieloide crônica” → indicação prevista «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 

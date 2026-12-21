@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre tumor"
+title: "Notícias sobre câncer"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tumor. 50 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer. 50 notícias, 14 medicamentos relacionados."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Notícias sobre tumor
+# Notícias sobre câncer
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre tumor?">
-<strong>tumor</strong> tem atualmente <strong>50 notícias</strong> e 14 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre câncer?">
+<strong>câncer</strong> tem atualmente <strong>50 notícias</strong> e 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «tumor» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «câncer» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -42,6 +42,14 @@ Esta página reúne as notícias de saúde mais recentes sobre «tumor» e lista
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse - O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+2026-12-20
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+---
 
 ### [Filha de Cristiana Oliveira exalta a mãe após retirar tumor no cérebro: 'Pensa em um amor grande?!'](https://news.google.com/rss/articles/CBMihAJBVV95cUxQSGJHQ3lDMV9wN0NRVi02eFdnSV9kc0lLaWxIVEwzZTBvd3pZYzB5N1B1N2syOVI5RkRrVjl2Y3BGLWtvUHRKeGZSR2w0VFVSNVZoNGtpWVpKOS1GNmZoV3JXc2wzWjhKMGJLOUlLV2M3ak1QS0pkWk5JczJFN2JHSnFHMnZKd2U4Q1B3NzZobXpkYm42eEw3ME0xV0RVb2Vtazd0WkFLa08zbW8yYkh1NHFmdzRUTXk2dDlkYW5ZNmRqRUxELUJidFRVYnAtYzhZTm9sWE1nd21qQm81ZWJVMHlJYUZnNlB5VVlOUGRxZDdhS3RJUmMyeFk3cDJTYm5CNW4xdNIBkwJBVV95cUxPU1ZReGZYcVRLWXNwby1EQmc5bUhyZTh0TlNPcTBlakxVMEtQenJvdzlLd1dtMFo1U1RKX2JkQ2JSNzJkT3gxenQzQ0dDcjQyRExFZUdwZzZRcFQwc0t1anZlNzFqRUlCQll4WDBROUxmQWJGb2dmNy13SkgyZ0VfMHc4TS1ETVlQaUtyeTJYelJoSHo3TTN6ZG9zWjZiVDdoYTdLSG5sZWRRTndySmxMODJUckZxUEFaTmVhUE9WMFlDOS1oTU9oNko3OEkwQnpwdFN6TXgtajFGMVJFVDJwN2ExX0ZtUFk3LTNhM01HNmFQcXhVMmY1eEN0clhVWUF2cWx4Zk1UX1kzbnJTY2NSM2pUYw?oc=5)
 
@@ -128,6 +136,14 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivwFBVV95cUxNe
 2026-12-18
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjRkV2dEY2phNzZKM2VWSzhZWnlmaU5acDEwTUdQUE5INS1WZUE4SUpDX1cwMmZIekRMWWRpQXJWenNNYUlUYU1pdTM4SlhGLUd5eTRrR1J4WkxEcEQ4TVZRRWF4Yi1vaUpKWHVEUzg4V1gzZVR2Z2hZOUZvNTRYZ00xX1dYbkpUbnVma3dBRmNNZ04wU1NpbkFYeGFqajhzYmduWm54LW1nam5SQkdzS3pXaTFaVVl6R2J3eXlZcU1wTnNZNDNyVjFiTTBPM0E4aHduVGtaV0lGZk3SAeoBQVVfeXFMTnVSem5KdTZSUFlOUWJnUWRVY21QbVFfak9najZzS3Ayb1NUYTBjYzl3ZVRVYzRIdzlVbjJ4d2ZEU3d6UzFPLURRSXJCSDJHVGhwUFRwYl9xaHhWVjBxNE5kMWdrMUxTa0JiTnZoOXhCVEd3V0YtTFN2aEVfejZ4OW1GRDdzRUlLdXhrcndadjItZGRQSzZkN0hMMGlwU1dhMy1qdktDS3hWVXprZkU1UEZDSlNpNlNXWFd2TGNjOEtram1yTUliMTFpOUc4bzFMMEFSd245eWcwUHFXbjgwbUhnTjhCQk9OOHh3?oc=5)
+
+---
+
+### [O câncer no sangue pode progredir rapidamente, então por que ele costuma ser detectado tardiamente?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
 
 ---
 
@@ -291,6 +307,14 @@ Fonte: [Vakinha](https://news.google.com/rss/articles/CBMinwFBVV95cUxOanNPdEI4cl
 
 ---
 
+### [Professor da Unoeste compartilha experiência com câncer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZoY2F4aE81X3FEeklvaW9YWWxUTVpzUEl5bm83dHZMamdNZTFYX2FqNTJQd0NELS00SEdsYzVNenVCamY2eURGUjF2NkY2OXNETmpDWFBjazJvU2FNNUljMzc3bkVYdEUwQm1oXy05aUdVU3hUTFlscndpbGNnWDNSQUdwRk1lSXdR?oc=5)
+
+2026-12-14
+
+Fonte: [Unoeste](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZoY2F4aE81X3FEeklvaW9YWWxUTVpzUEl5bm83dHZMamdNZTFYX2FqNTJQd0NELS00SEdsYzVNenVCamY2eURGUjF2NkY2OXNETmpDWFBjazJvU2FNNUljMzc3bkVYdEUwQm1oXy05aUdVU3hUTFlscndpbGNnWDNSQUdwRk1lSXdR?oc=5)
+
+---
+
 ### [Medicamento contra o câncer da AbbVie e Genmab reduz risco em linfoma - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlJoU2dXODFSVFdDOFFWbHp6NXpocVVRMXY4Z0FCbDY4WS1sMXpnVS1ObVAwUGNTMU5GQnlreUNqYmtBNUV2U0tWeHNCVnl0b1JZVUx4OVVIVjd4SGhUZm1xZVFpdWdqTk9yclY1RU84LXdObFRwUVRmVXhQeFpGN3dVbFEzOWlJdndDZ1l0RjJrLW16dDZyMXZ2cmU1Z2s1dGRpT1ExRnV2X2ktNEU0aUpqRGtHOW5xdlE2ZXVrc3dLQi1uUGY5aEFB?oc=5)
 
 2026-12-14
@@ -416,30 +440,6 @@ Fonte: [Portal Tempo Novo](https://news.google.com/rss/articles/CBMilwFBVV95cUxO
 2026-12-10
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNemZBMGRKYWl6QkVZdm1nOHJJTTNlN015WVNjbWhaM2YxRllzN1dWVFhVR2lHSV8tMUItRjVmWVI4ZGE1cEJtT0pnTXBLek5nck5FbXR5M2gzMmJwU2kwREc4eEZpYnE0NEpjalpHZTdEREhJZGZ5c05kN1QyMGpUcWJ1TUJBeW1DUVZmOEw2QU9EanpPZmprU2RrWW5Wdw?oc=5)
-
----
-
-### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
-
-2026-12-09
-
-Fonte: [Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
-
----
-
-### [Atualização de notícias sobre saúde, 9 de dezembro: Alerta sobre o risco de câncer de fígado em pessoas com hepatite B crônica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
-
-2026-12-09
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
-
----
-
-### [Conceitos errôneos sobre o jejum para curar o câncer](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5)
-
-2026-12-09
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlRaMGZSUkhPdFE5REtES3JET3BXRDljdFlZUEpUQVVvUkl5Q3BNd0lqa2FxUDBTakhFODRsRU0yazVIV3hqNDdTQjJNQUZlbDdrTmRhdi1zLW5OUWxrclZPb1RZWEtFekl2Wl90bXBhTDMxWjZSZk4yQjM1dEpxTkxKc3k?oc=5)
 
 ---
 

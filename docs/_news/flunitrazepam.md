@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>32 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>33 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (33)
 
 ### [Autismo e ansiedade social têm sinais parecidos, mas causas diferentes - Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
 
 Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
+
+---
+
+### [Uma mulher de 49 anos, que sofria de ansiedade persistente e palpitações, descobre que tinha um problema cardíaco desde a infância.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
 
 ---
 

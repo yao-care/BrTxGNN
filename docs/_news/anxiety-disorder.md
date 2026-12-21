@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 31 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 32 notícias, 2 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>31 notícias</strong> e 2 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>32 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (32)
 
 ### [Autismo e ansiedade social têm sinais parecidos, mas causas diferentes - Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
 
 2026-12-19
 
 Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
+
+---
+
+### [Uma mulher de 49 anos, que sofria de ansiedade persistente e palpitações, descobre que tinha um problema cardíaco desde a infância.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLV9NdFlSdTREbUdsSDQtdlFhQkdpY1EzcFB6dTR4cUxUNFI1eXE5VWt1eXRVZmpDd1hfT0t4RVJEakRxcGlvTjBaRG5VX2U0MVlpb2p2bTZlT0gtay1uZmk1cWZmMHRWQ0JWREFzX21QeVRZU2RfRDgtbUJUUzV4U1lvZHhjOEx3LWZJSll5RE1PaUQ1VVdSSTlLNFhHOXNONHZv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Urofollitropin. 9 indicações previstas."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Urofollitropin?">
-<strong>Urofollitropin</strong> tem atualmente <strong>14 notícias</strong> e 9 indicações previstas.
+<strong>Urofollitropin</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Urofollitropin com as
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [NIFTY Spot: Do You Know TWAP? [TWC] para NSE:NIFTY de ARGunaSundar](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGpLekFSRVNmaThRSHFmbUY0dGMxN3R6T20yblVLNE5PbWZxUnAzaDhLaHdpN3ZTUHRva0RBOVhZOElqZ3hRV0dfWjZndFE1c19pX0E1VVJ3eXZtYmZWM2dpcGtCNmgxaE1iam1DY1JtdmZhM3NiVnNoUGtCejFVYzhTUkVMbjQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SPOT</span>
+
+<span class="news-basis">Relação: “SPOT” → indicação prevista «Síndrome da Taquicardia Postural Ortostática (postural orthostatic tachycardia syndrome)» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGpLekFSRVNmaThRSHFmbUY0dGMxN3R6T20yblVLNE5PbWZxUnAzaDhLaHdpN3ZTUHRva0RBOVhZOElqZ3hRV0dfWjZndFE1c19pX0E1VVJ3eXZtYmZWM2dpcGtCNmgxaE1iam1DY1JtdmZhM3NiVnNoUGtCejFVYzhTUkVMbjQ?oc=5)
+
+---
 
 ### [Leite spot tem movimentos mistos nos estados e indica estabilidade na segunda quinzena de dezembro](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTm9EbG85d3ZqVWJod0dmMFpUVFd0bTZhQUc4bmtlMXF6T0JWTnl0aWVoZV9aS2twN3FSdElxZk9kMENGQThtam9CVlJHOWFteVNsRWVfLUxydjAxdUpSTWVCdmE3WHNTbHloZVFFSHIzTmdIeVN4MlctUW0zdGw3T1ZXdUZVTVluVmUwQ0w0dFVwblZVd1pNc1FXRlB3V1ZjVmFqS3llRWJYeXdIOXFQMEdYTFQ2RXVYbzRKaTY3elhaREh1QWV4QXo2MmpySVVjaGtvU0ZVUUwxRE54TDVrS0gtbG45aEsyLUw1TklvaEpydzJzOTBlYVZfRTY?oc=5)
 

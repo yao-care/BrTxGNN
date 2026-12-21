@@ -1,10 +1,34 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-20T21:50:59.309402+00:00",
+  "fetched_at": "2026-12-21T06:01:47.195389+00:00",
   "total_fetched": 70,
   "unique_count": 70,
-  "health_related_count": 16,
+  "health_related_count": 17,
   "news": [
+    {
+      "id": "cf083d8c48db",
+      "title": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial - BBC",
+      "published": "2026-12-20T21:22:05+00:00",
+      "summary": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2cWZoTEpLVzRHOVZmSWdxeDI0OUp1QXhHLVh1YTl1OFRIMTRHR0NCNTliaFowYW96V3hzTjRubENlcnR4dTlqLTJMYnRUMGtjdDl6VnJVWEo5MGRQQlJMLUVDQdIBaEFVX3lxTE9NWWlLaGNsZERscTVKckZ1VGlTOFRHYkM4bVI2N1FHdkhTM2t2X2JSemdjRzRZYkQyZXo4TEJYVEJCQ3RYV00zbWNicXB4N0plTWw3M2thOGV5dk1fTW41ZlpUSHN4RFhF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "984c8c7247d9",
+      "title": "Pesquisa revela: indígenas faziam pães na Amazônia antes de 1500 - iG Último Segundo",
+      "published": "2026-12-20T17:02:00+00:00",
+      "summary": "Pesquisa revela: indígenas faziam pães na Amazônia antes de 1500&nbsp;&nbsp;iG Último Segundo",
+      "sources": [
+        {
+          "name": "iG Último Segundo",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1RMNk1xdkI3RDVsUWRxdU1JeXo2SzJYODNCYnRURVhHMW9McWJmWmlUTVd1cVBIRVNlYW42RG12UFpQSHlfUFItWlFIM1hmUHE0bUxmSHJUNlo1dWwwcEZ3U3JWSGoxUmdiOHZmdjFzc095VWwzM3ItUkJpdEQ3OHIxNWNVSHBiN2FPd05jR0hVRnBBWGlDYVpRekUtNHpTdVF2UldNdmdZdFJpYVQzbXFLamVacVR3NFdXWF9oSndYUTRfY2xTdlphQW5Cb3h10gHWAUFVX3lxTE9vN2pvWFA0ZXFsSkx4UWpfdEx6bTlEOUMyRi1KbkladThSVFZFV1Q3d0pRdmdHLWRnSVZTbndlcmVLMVdpQTFKRDlaSk9URUcwRGxaNjYyNHF5VExVbXVOLTFkdS12MGp4cDhTSDRSeVFoaTRnSmdWU1VVcFBBNWFhQjlFTnlrRFNCU1lWZjVDUENHOE9ycnRVVENRSHI5alVGMGQyWUpUYWpnWjBKMm13STlIb25UN0VrZ2N1ZEVXUF96S1IzODhhRXltNW55UFo0RkRrZWc?oc=5"
+        }
+      ]
+    },
     {
       "id": "202ddbccbfc5",
       "title": "Atividade física na adolescência: estudo global traz dados que merecem atenção - Globo",
@@ -14,18 +38,6 @@
         {
           "name": "Globo",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN29uajl1UWNTclR3NVQyVmJ4dHUtNm1HSFY5RUllc3J4WjFlbThSOTJOOEdJZFV0THhoYWNfOGQzajh1clhTRkNWX0RXYWV5dGtHNGs4VU1DZG1ldUk3Qkg1VWVuZjVyTXVqX056Rk0zcDNzbjh5YjhEa0Nwd3A0TDJ5RUNXcEFSYkdJRTNLYmplaF92MWxnYXF3OVdxYmt3dS00UzNVWE80cTZJTTFlRHlVVURkYW9yeUV3YlJPei1feGg3bTJuekxMSFJKdWMwUUphZlNlZktRZW1xeFhQUkd0VmpORmZENXdMc9IB-wFBVV95cUxOQzZiemtvTVk5UnNCOXBHX2tYRElYd2NnVTlsXzdHUGJfVF9ZUUh3Z05fd2tMQ29Xd1JPUGVqdG9MaW9UTlRMX0R5TVZIU1ozQTl4dVdXRi1TU09BM3llQTZaSzFTQlhVRmRBZHV3ZEZ5OE14Z1lsTHU2cFdpRGswbmtLOTRTZXRPOVdFaVB6SDdWTGkyT05xUVc1dG9CdnRXT2o1dS1CQXp2QmQzSUNuOWthdjZrOXRWT0ZwblZ1UDZJeWZRYXVTZXVHNUo5d2JhU014NHA3Mk40ZDlmSlE4MHVEcTlHLThfNVNKdktMbEJSZTFpSmRxSnlNRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "44dd21db3f98",
-      "title": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento - R7 Esportes",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento&nbsp;&nbsp;R7 Esportes",
-      "sources": [
-        {
-          "name": "R7 Esportes",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTBaQlFYVlNPV0JoZ2VkRElmRGxCeGtKT0l3WVZoYm5BV1RjMFB0SFlsS0oyODgtUkw2XzJ0OFQwZUY0SnRNTm5EeFhTRi1YVGVmR0NXTWxfRmxMdkp3NDlFSWtHWGd0NFV5SnhHbTY2NjAzOEZvTVNBelEwTHp4eU4zS2NPdFRmNmRIM2lZYVNzakYwalRtZE5JTlVOMzVXRmxxTmZEcUFPT0wwUGg0RUUxMS13Vk0xd0M1d2M1SFF4bEt1NlE?oc=5"
         }
       ]
     },
@@ -42,14 +54,14 @@
       ]
     },
     {
-      "id": "86bf0fcfe4d6",
-      "title": "Sadia dá kit de Natal por pesquisa? Não; oferta documentada é golpe - GazetaWeb",
-      "published": "2026-12-20T00:39:37+00:00",
-      "summary": "Sadia dá kit de Natal por pesquisa? Não; oferta documentada é golpe&nbsp;&nbsp;GazetaWeb",
+      "id": "44dd21db3f98",
+      "title": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento - R7 Esportes",
+      "published": "2026-12-20T05:00:00+00:00",
+      "summary": "Estudo revela que exercícios físicos em excesso podem acelerar o envelhecimento&nbsp;&nbsp;R7 Esportes",
       "sources": [
         {
-          "name": "GazetaWeb",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa211TGtFWFFwcDhIcF9pdEFMd3I2aWtjU2poa3BOU3Z1SXM2RUNyYmhrX1dfTzFyb2RaTUdESWoxaGIwSUtyZ3lra1Z6bmRmUWJVaUVva2VVWk5vVTJPWVpNYUpOVTRiNnZSS2V0VkhlR0JTWWJwVjNLNzdCemFzM2FXMFE4MTBWeUV6RTVLVjVIcFhVc196bmMwbkJySHFqQTZXNHBpTWJjQXlWSHpTUWJzLTXSAbwBQVVfeXFMUE0ySjF3RmdIdENRcS16RzNad3dTV3lRT1E3WTNMbGE0RDdVMnd2U25fdDB3cl9XVkRfbVNZNUNpTzU2Mi1vdTMyOERSTnB1OUFIbmpPNlZuamF6Y0R5ZTFYNEx1RHRoWnl2Q1dVNjhhWXRGZmZDNGw5b1M5ZTFrU19BNWdTakN3eU15MnlxVVJBWFI5c3dtdzFnZktpWmUwWmNqOTVxNWlvUUlxcEtNUHNOV0oxcEk3MXhUZGk?oc=5"
+          "name": "R7 Esportes",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTBaQlFYVlNPV0JoZ2VkRElmRGxCeGtKT0l3WVZoYm5BV1RjMFB0SFlsS0oyODgtUkw2XzJ0OFQwZUY0SnRNTm5EeFhTRi1YVGVmR0NXTWxfRmxMdkp3NDlFSWtHWGd0NFV5SnhHbTY2NjAzOEZvTVNBelEwTHp4eU4zS2NPdFRmNmRIM2lZYVNzakYwalRtZE5JTlVOMzVXRmxxTmZEcUFPT0wwUGg0RUUxMS13Vk0xd0M1d2M1SFF4bEt1NlE?oc=5"
         }
       ]
     },
@@ -126,18 +138,6 @@
       ]
     },
     {
-      "id": "3e3fae941eac",
-      "title": "'Estrela de Belém' citada na Bíblia não pode ser explicada por movimento de corpo celeste natural, conclui estudo - Globo",
-      "published": "2026-12-18T15:13:50+00:00",
-      "summary": "'Estrela de Belém' citada na Bíblia não pode ser explicada por movimento de corpo celeste natural, conclui estudo&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcUhkMjlETS1pQTY2NlJuMDVxWlZLTkMtbHFaR0EtZVRtRlI5WDllci1BcUNPNDVyZVl5VjZWQWRqUXQ4bDhSTGQ3YUE4dHVFTjJVRmJzMzRJcVlVNEhkT01PVktFT0FlVi1QZ1FndDN3dUx1SVhoNWlNdUlmSnppLTVJNDZlME00SjFsTXp2RmVJSm5hN3paNDZNVGJDWjBZc2ZOcTZmQlhnT1N2WHJLdUsxNlZ0Q3V4ckFBclkwdGdqaGk5bkRZLXBCVE5OX2hlS3l3a0puYjVrZjFqekZsd0hQQnF5R01BcmRudDVJbWdWSlhDZjA3UHdycUh1SU1EQVQ00gGSAkFVX3lxTE42d0NlaVNOV3BUcDhtT1Y5T1lNN2NFQWZZSHIydm51X1BGREc0eTFtcTZJTlU4eXVYUXdvSXZnZ1FJN1hpYWtMVzdmT0VxTE10SEY1MmtWYUFqQy1WX1ZibFZjLVRqcmFNd0pUQkV2Y2ZZbmpwMWl5ZXJGTXpxdmtpTzh4UXJSSXhLd3NuVFVRNjJka2hwaDFkblNBYm52RHlJYjh6VTZ5aVpRcHp5YTNUc3lYVHU0Y1Y2dnA0djhJdGlxcVhET04tY25JZVdnSUdhbXhiVlhiVFc0YVZfYkVrUEVUSkFsRXMyM0dNclhJdUczS25rQmowdHpCRXN4dWdVbG1oUk5VMkpCLVBTcFdpdHc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4a08f0fb7d57",
       "title": "José Antonio Marina, filósofo de 87 anos: \"A inteligência não se mede por um teste; ser inteligente tem a ver com perseverança, flexibilidade e resiliência diante da frustração.\" - Minha Vida Saúde",
       "published": "2026-12-18T14:09:15+00:00",
@@ -146,18 +146,6 @@
         {
           "name": "Minha Vida Saúde",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZzZ5UllYSDlNME82ZmZWT0ZxV1BlRG9OT09QczQ2NjJybEFNenFpWk1nQWk1WTZkYWYtcW4xTk01Sy0wZFF0b3B3MHNWZUl5ZnRzM29tR19SbkxLVFIzZ9IBZkFVX3lxTE1hRHotS29jLW1GNEp1dkZnc2Y4c0tlT3NnNW1DQUZfcDU1TjlGSDVCV1hRZW5xWkJGdnhOcXVlNWJjSXFXeC0xV3lNM01rdDdIMU5LdUJIVFRFWEZsNy1MS0JRTUpNZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cb475e12668d",
-      "title": "'Caos' é a palavra que melhor define 2026, dizem brasileiros em pesquisa - O GLOBO",
-      "published": "2026-12-18T12:12:22+00:00",
-      "summary": "'Caos' é a palavra que melhor define 2026, dizem brasileiros em pesquisa&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWG1DY2hlVGpNVkhybDh6eGV1OWdQbElFWDdJM1FwYUZCUWtpdmo5SmFta3pYaXlWQjhac0FfVXJqUXR0NkVXaXI1VlowQm5WX0hVaTFfLXVjamJzYlo3SWdqTzdrbnB5cXRqNUIwb3BWOEluNEhDYWlPNkhsXzFOWFlMRWRUZmZJM3cxU000MEY5T2dfcG43dU1URm8yLVRTN09INEUycVRLdFlLdjR0UGNvNGZKemc4S2V6cVdpbUl1ek1r0gHTAUFVX3lxTE13LVZiN2RwVVVCZUwtSmZ2aFhsMTZWSS1obFZmalBxV2hkZ1dWVlhSMUotMFdVREtpT3JKN3Z0a0IzT2M3WGdHMGVJQjBTQzBMalRkWDF5c1RTTERWWjhGTWNDYTlSUmdwLWZrNXBhY0lZU2hXTHpLTlBCWWFWcnZ3Y3dhVE02VGNPenRRYmVjY1VyVmZsd3VMWm1CLUliZGpzVlVkQjBuY1JQVEhkUS1yb2tLWkxUcEUtY1ozcTUzQkNNb1Q3ODRacmJISldCeGM0d2M?oc=5"
         }
       ]
     },
@@ -174,6 +162,18 @@
       ]
     },
     {
+      "id": "28b7e9a1d36e",
+      "title": "Estrela de Belém não poderia existir como descrita na Bíblia, diz estudo do MIT - G1",
+      "published": "2026-12-17T16:00:00+00:00",
+      "summary": "Estrela de Belém não poderia existir como descrita na Bíblia, diz estudo do MIT&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjlLSnJQU0NOSmkwQUExbndiMkFRaHZjd0lXUmJtVEQ2OUxmX2RVQ1hyakl2czcwLVdFb2JHWUFpNWNSZTk5QmpKbXpqd3FpWXdCay1td3d3dVNpOWFtWGF4UjVuU01QWlBEVlNUTldXZnVfTlp6TGlLb0JiMTAxWjRTRTBXYlhnY2JDOTJvNFhCUnBqdkJESVBiM2E5eV9Ud0FidUtPN0Z2YTItWEU5U2pzdXRiTkhBcmVSdTktbm1BVFdkWTZwb1lfR2XSAdsBQVVfeXFMTW9vdWJ4OUlMeXlhVXZNS21qZW5sa2d4NTlKR215VmhudTd5b2JEQWhTR1NzMzFNV3NPazRVNGtMZ1hjdlRTRG9ueDBuV3Y0cEZSVENaSndWLVpDRmpGbnZBZVNTZzRYMmxMTUpueFByVGd4d293RHhDVlZpbFU4aEk3aTBOREVzUVpoY3NadlpjaS1HaHktcUpxY0NpSWRTcVI2ZEY1dmJTN2d1Y1dJbzZ5U0UxalRScEVwUmhYd3VnbGZyX180bk9Vc0FlOVF1Q3JxNHRoaHZkVzhr?oc=5"
+        }
+      ]
+    },
+    {
       "id": "8c7bb3aaa68b",
       "title": "José A. Obeso, neurologista: 'Um sinal muito frequente da doença de Parkinson, e no qual ninguém repara, é que um braço deixa de balançar ao caminhar' - Rádio Itatiaia",
       "published": "2026-12-17T13:39:42+00:00",
@@ -182,6 +182,18 @@
         {
           "name": "Rádio Itatiaia",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdTlENmhQcm9aZlFzSDdXWDVYTVc2N2pCUFh6a21GckZyclNmUWFsVWFySWlDTlQxcENORlRFSnNUamlEaUFqRUJwQUh2b0drVzJTa2g0Y1FVdDJyNWFCYWZYejR1MjFqMXgwX3g3ZFFuY2tiQ2VMajdJZjdHRFR0VmlJUzhFYmY5Mm9KR2RxcHlZbkppT3N2dTF4MTNZMnJoc3BRM09xcnMxWi1WSFhidmFSNlh0Y3NDTV9EcTl4MFE5NnB4ZVVOV3YtLWJ6QXV3ano1UEZyNFc3VGdvc01IQU56SF9seTZ2TmwwUzlsWWdXaHZGU01LdGRMRU1YdDFkMDJBZEN5c1NBMk0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2ff4a97725c5",
+      "title": "Mpox: quais sintomas indicam gravidade? Doença pode afetar o cérebro? Tire dúvidas - G1",
+      "published": "2026-12-15T17:40:37+00:00",
+      "summary": "Mpox: quais sintomas indicam gravidade? Doença pode afetar o cérebro? Tire dúvidas&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMG5GV21YTWQxWXYxVDMwZ1Y0amt6ZkM1ZFAyVGQ4eTgyODRCVmVtUjZVVVFRUTd6cV9IUldzVDI2VXh6N1hGS2FMT0RjbE5SQnlaaWZwenRhNGVDc3NZR3NWdjdaRkdHWFI1a012eUhIdFJNM2FuWnByOXhOZy1NMTZlSlVBOGlnRFNKZXFpYUV1Z19Kc0hnVGVwQjRhS0Nxb1ZNeGsyZzNlVGtjQjE3M2xfTUJUdnluWFE5dXFEV0RkQ0R1aXFoYmxsRdIB2gFBVV95cUxOV24tWWV4WnBTS2pwQ1FTZXliM1lmUEdFOEV6WUZDcU01dW5MX3ZLQmJlY044NnRzOXl1XzhOS1cwRjdFbFJrVWg2U3B0VDFGcHBsLUxMMUhxa0hxMXQwZjItU1I0UjF3WWIwQzZGdzVOUHMyemFQTGN1eWx2Z3haTlF1c3lQSnlGT3prdzhyRWM0V2lnMkZsT3A2N2dkdkR4VHZfeHNMZXI1M3VwRWFSanNNQUxOc0I4QXA2RXdDYU82bjVRaDlaR3NZRkNfZDhoS0dISXVBdEU5UQ?oc=5"
         }
       ]
     },

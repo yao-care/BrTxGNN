@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hanseníase (leprosy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hanseníase (leprosy). 12 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre Hanseníase (leprosy). 13 notícias, 6 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre Hanseníase (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
-<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>12 notícias</strong> e 6 medicamentos relacionados.
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>13 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hanseníase» e
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
 
 ### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
 
@@ -57,6 +57,14 @@ Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTNGQkd1T
 2026-12-18
 
 Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWktJaE1KLWNUZ1U3cEhKRFJteWIyOWx2RXp4b29lOE1pZ21pR3g3S0hDNUtSREJtdDV5Ti0xcnlMUHVVdUJSSHg5eUdGR19zUGNYRHFLb1RFWnBmdjhrMnZLT3U5ckJLdWc3YmV5M0VPYXBySWxWTkszbEtKTHJJZ2dkdWQ1WUJYMVRwQ0d6VXM3MERl?oc=5)
+
+---
+
+### [Flórida registra recorde de hanseníase em 2025 - Gazeta Brazilian News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1hQNWZkeGJ1MWpNSHNQMHR6eFhITGRaRkFqSkxXMXVyQURHOUJFT0FPMjl1aXpNOV9MQ1E1ZDMyd2l6a2R6Mmg3QWpaNHFuNFkyeUZOSFRhNVY3aUNRTjNua212VlFLeUNrUnhGMm1zdU03NVR2SVRZeDJiMWxGOHZoSFhvV25vX3R2Yng0QlI3dmc3bVlxbjYyTkFYQ1d1VDNMWGN3VGlNNV9CdElZ?oc=5)
+
+2026-12-17
+
+Fonte: [Gazeta Brazilian News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1hQNWZkeGJ1MWpNSHNQMHR6eFhITGRaRkFqSkxXMXVyQURHOUJFT0FPMjl1aXpNOV9MQ1E1ZDMyd2l6a2R6Mmg3QWpaNHFuNFkyeUZOSFRhNVY3aUNRTjNua212VlFLeUNrUnhGMm1zdU03NVR2SVRZeDJiMWxGOHZoSFhvV25vX3R2Yng0QlI3dmc3bVlxbjYyTkFYQ1d1VDNMWGN3VGlNNV9CdElZ?oc=5)
 
 ---
 
