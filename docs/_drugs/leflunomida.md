@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para a **Síndrome de braquidactilia-s
 | Nova Indicação Prevista | Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) |
 | Pontuação de Previsão TxGNN | 0.9993 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 19) |
-| Número de Registros | 19 (ativos: 7) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 20) |
+| Número de Registros | 20 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -74,6 +74,7 @@ Esse elo, porém, é frágil. Inibir a DHODH não deveria corrigir uma malforma�
 | 102980457 | LEFLUN | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 126250098 | LEFLUNOMIDA | LABORATÓRIO FARMACÊUTICO DA MARINHA | Ativo |
 | 126250105 | LFM-LEFLUNOMIDA | LABORATÓRIO FARMACÊUTICO DA MARINHA | Ativo |
+| 174650030 | LEFLUNOMIDA | FARMA VISION IMPORTAÇÃO E EXPORTAÇÃO DE MEDICAMENT | Ativo |
 | 183260442 | ARAVA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
 | 102980397 | LEFLUN | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Cancelado |
 | 105730416 | REUMIAN | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |

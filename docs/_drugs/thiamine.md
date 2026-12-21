@@ -52,8 +52,8 @@ Duas outras previsões do modelo foram avaliadas de forma complementar: glaucoma
 | Nova Indicação Prevista | Resistência ao hormônio tireoidiano por mutação no receptor beta do hormônio tireoidiano |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 48 de 436) |
-| Número de Registros | 436 (ativos: 48) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 49 de 437) |
+| Número de Registros | 437 (ativos: 49) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -123,13 +123,13 @@ Para a indicação principal (resistência ao hormônio tireoidiano) não há li
 | 104440053 | ORGANONEURO CEREBRAL | LABORATÓRIO GROSS S. A. | Ativo |
 | 104971351 | DEXANEURIN | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 104971567 | TRIRUBIN | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
+| 104971584 | NEO CEBETIL NEURIN 5000 | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105730157 | NOCIP | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730173 | LYVABE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730367 | COMBIRON FÓLICO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106890207 | NEOPLEXUS | KLEY HERTZ FARMACEUTICA S.A | Ativo |
-| 107150062 | NEURIVIT | CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTD | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 436 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 437 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

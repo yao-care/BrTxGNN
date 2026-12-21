@@ -50,8 +50,8 @@ atualmente com **0 ensaios clínicos** e **9 publicações** relacionadas, em su
 | Nova Indicação Prevista | Eczema atópico (atopic eczema) |
 | Pontuação de Previsão TxGNN | 0,9941 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 12 de 13) |
-| Número de Registros | 13 (ativos: 12) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 13 de 14) |
+| Número de Registros | 14 (ativos: 13) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -106,6 +106,7 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 | 110130277 | DIPROPIONATO DE BECLOMETASONA | Ativo |
 | 110130293 | AILUK | Ativo |
 | 110130294 | DIPROPIONATO DE BECLOMETASONA | Ativo |
+| 154230373 | DIPROPIONATO DE BECLOMETASONA | Ativo |
 | 110130296 | AILUK | Cancelado |
 
 <!-- licenses:end -->

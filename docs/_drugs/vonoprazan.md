@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **perfuração de úlcera péptic
 | Nova Indicação Prevista | Peptic ulcer perforation |
 | Pontuação de Previsão TxGNN | 0.9997 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 3) |
-| Número de Registros | 3 (ativos: 3) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 5) |
+| Número de Registros | 5 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -97,7 +97,9 @@ Esses estudos têm caráter indireto e não substituem evidência específica da
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
 | 101180683 | RELIFY | APSEN FARMACEUTICA S/A | Ativo |
+| 105730222 | VONOCAB | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 106390282 | INZELM | TAKEDA PHARMA LTDA. | Ativo |
+| 151430113 | FUMARATO DE VONOPRAZANA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 178171012 | VOPA | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
 
 <!-- licenses:end -->

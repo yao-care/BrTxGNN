@@ -49,8 +49,8 @@ O modelo TxGNN prevê que ela pode ser eficaz para **doença metabólica da biot
 | Nova Indicação Prevista | Doença metabólica da biotina (biotin metabolic disease) |
 | Pontuação de Previsão TxGNN | 0,9960 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 31 de 358) |
-| Número de Registros | 358 (ativos: 31) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 32 de 359) |
+| Número de Registros | 359 (ativos: 32) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -92,6 +92,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 104971153 | NEO CEBETIL COMPLEXO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 104971351 | DEXANEURIN | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 104971567 | TRIRUBIN | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
+| 104971584 | NEO CEBETIL NEURIN 5000 | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
 | 105730157 | NOCIP | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730173 | LYVABE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730367 | COMBIRON FÓLICO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
@@ -106,9 +107,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 154230370 | CIONYN | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 158190002 | NEVRIX IM | ARESE PHARMA LTDA. | Ativo |
 | 158190015 | DEXADOR | ARESE PHARMA LTDA. | Ativo |
-| 164000007 | AMICORED | VASCONCELOS INDUSTRIA FARMACEUTICA E COMERCIO LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 358 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 359 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
