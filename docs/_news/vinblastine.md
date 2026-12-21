@@ -44,6 +44,76 @@ Esta página combina as indicações previstas por IA para Vinblastine com as no
 
 ## Notícias relacionadas (50)
 
+### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
+
+---
+
+### [Menina de 8 anos que emocionou Luan Pereira durante tratamento contra câncer vence doença e anuncia cura em dia especial: ‘Eu tô curada’ - ND Mais](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPczh0M3JRNDQxMGcwQ2N2WHBtdFM0NE9fYjIwT0hncVFnUTVGMFB1MnpWQjVxYjJ2VUJJLVlwbnkyVG5aTV9BNmV5by10cXh0cVN0cGVwcEtORmhwSjF3NkxiaGgzc2dDVUdldnVzUmZKV1duQ00zSm1xN2lwVzlVdjl4MEZlSnpaUWJCN1JNQW4xMkRHUUFPTFZXdUUwbFZNaUhfN2xKQXBINzhfNTZRanBmUmt5Q0RsaHM5WDRTVVlBR1VzQ09NbXUxMUpqU0F0ek0wUm8yUlQtaVQzSVlVWWYxM1l0VXBRTGI1WFhLV2oyTndu?oc=5)
+
+2026-12-21 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPczh0M3JRNDQxMGcwQ2N2WHBtdFM0NE9fYjIwT0hncVFnUTVGMFB1MnpWQjVxYjJ2VUJJLVlwbnkyVG5aTV9BNmV5by10cXh0cVN0cGVwcEtORmhwSjF3NkxiaGgzc2dDVUdldnVzUmZKV1duQ00zSm1xN2lwVzlVdjl4MEZlSnpaUWJCN1JNQW4xMkRHUUFPTFZXdUUwbFZNaUhfN2xKQXBINzhfNTZRanBmUmt5Q0RsaHM5WDRTVVlBR1VzQ09NbXUxMUpqU0F0ek0wUm8yUlQtaVQzSVlVWWYxM1l0VXBRTGI1WFhLV2oyTndu?oc=5)
+
+---
+
+### [Câmara de Feira de Santana aprova política municipal de conscientização e apoio sobre leucemia, lúpus e Alzheimer - Caldeirão do Paulão](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVBwcUw2QTNyVm9NNHdHdWFLbmx6YnY5UzJoTF9uSkgweDNMOUZsalRTX0JEVVc0ZlhEdXRVeFpIaERmN0oyUkdCdmtEb3NYRFZlR0YzN1phb3dybHc1aTFWY3d3V0UtcE93R1p3clVxcmkxenI3aElEUmE1ajMtT3gtTFJTc1EyT1pEOTNqaVlYMHhMZENscllDNHNKa2RBS0FPd1hOVEw1WDktZ3A0SjlqZnpKNmYzV3V4VDdMN0QwYng2STktTm5Sa3VFelNnOTNQMzZYQ2ZmV1Z6VmlkWmxtdjg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Caldeirão do Paulão](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVBwcUw2QTNyVm9NNHdHdWFLbmx6YnY5UzJoTF9uSkgweDNMOUZsalRTX0JEVVc0ZlhEdXRVeFpIaERmN0oyUkdCdmtEb3NYRFZlR0YzN1phb3dybHc1aTFWY3d3V0UtcE93R1p3clVxcmkxenI3aElEUmE1ajMtT3gtTFJTc1EyT1pEOTNqaVlYMHhMZENscllDNHNKa2RBS0FPd1hOVEw1WDktZ3A0SjlqZnpKNmYzV3V4VDdMN0QwYng2STktTm5Sa3VFelNnOTNQMzZYQ2ZmV1Z6VmlkWmxtdjg?oc=5)
+
+---
+
+### [Aprovada Política Municipal de Conscientização, Informação e Apoio sobre leucemia, lúpus e alzheimer - Câmara Municipal de Feira de Santana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzJ4R29MbXdUUDZ5MlR6ZVJPNU55T05HTEFmTF9BbFJTTzZQcl9rNWh2ZHBZa0xWcm1uY2FDdzhqYUJGcnFfcWZSdkxGbXgxdnAxNFV4bk9Eei1pMEQwNlVCaGNOS0hfc0p5R29zVzNnSnVsdnplejM2QjY3R0dDM1p0NXN4bnlFcjE5YU13TWZKR0xtTWpLcE9JRGhPOUNuYVAxU29hdW5oTTVfanJ3UElhcENCa0VuSjU3dlU0WVNqVkJ1UTd3dlkyMlpMOHA0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Câmara Municipal de Feira de Santana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzJ4R29MbXdUUDZ5MlR6ZVJPNU55T05HTEFmTF9BbFJTTzZQcl9rNWh2ZHBZa0xWcm1uY2FDdzhqYUJGcnFfcWZSdkxGbXgxdnAxNFV4bk9Eei1pMEQwNlVCaGNOS0hfc0p5R29zVzNnSnVsdnplejM2QjY3R0dDM1p0NXN4bnlFcjE5YU13TWZKR0xtTWpLcE9JRGhPOUNuYVAxU29hdW5oTTVfanJ3UElhcENCa0VuSjU3dlU0WVNqVkJ1UTd3dlkyMlpMOHA0?oc=5)
+
+---
+
+### [Chef Lorena Dayse reforça pedido de doação de plaquetas para filha de 15 anos com leucemia: 'pode fazer uma enorme diferença na luta'](https://news.google.com/rss/articles/CBMifkFVX3lxTE8wUGZ5Mm8wQ3c1Zk9IczRPZkNFRko5cXBjeHk4RVo3WHFLWXo4Z2E2am45NkhEVVVQOWN1WFVjTUlkNXp5VEhrb1JYU0ZMTWJPT1RzRWRyM21BQnFLZGxHdzlMdV9SNTdWQ2JSdDNmQkdxclhvM243dTA3cVROUdIBjAFBVV95cUxNUXN1SFVaSjREejZpbjVobWY5MzJtWm4xS3o1aUtEX3JvY3lWQWRwb0RsWWVoQVNCamI3bmRBUzlIVVA2NUpmby1nRjJ0MWExSExXckJEYmd0MEVjbkxYeGRUdG1JMkNaaHBMa294cjlOZUd2enNXQ2EzQ3J4a3ZWT1NUbndxUGFNTDdfcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMifkFVX3lxTE8wUGZ5Mm8wQ3c1Zk9IczRPZkNFRko5cXBjeHk4RVo3WHFLWXo4Z2E2am45NkhEVVVQOWN1WFVjTUlkNXp5VEhrb1JYU0ZMTWJPT1RzRWRyM21BQnFLZGxHdzlMdV9SNTdWQ2JSdDNmQkdxclhvM243dTA3cVROUdIBjAFBVV95cUxNUXN1SFVaSjREejZpbjVobWY5MzJtWm4xS3o1aUtEX3JvY3lWQWRwb0RsWWVoQVNCamI3bmRBUzlIVVA2NUpmby1nRjJ0MWExSExXckJEYmd0MEVjbkxYeGRUdG1JMkNaaHBMa294cjlOZUd2enNXQ2EzQ3J4a3ZWT1NUbndxUGFNTDdfcw?oc=5)
+
+---
+
+### [O estudante de medicina com a melhor nota optou por estudar Pediatria após conhecer uma criança com leucemia.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0VFMmJtQ1BCTk4wSDNOanZWUzJVLXdKSTQwdzBXbHF2M0dkWnlrMlc1aUo0RXgzSV9lU0R1MFhzMURaRnd2a0cyTVc4WW9FTnYyYnFMNE1oWWRGMjRfVjlENDZfRFI5dFYxcWxWX2I5SE5LdFR4T280Z281VTg3YU9jeXZmSkd4dTZBOU1rTF9IVXB3enl4Mw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0VFMmJtQ1BCTk4wSDNOanZWUzJVLXdKSTQwdzBXbHF2M0dkWnlrMlc1aUo0RXgzSV9lU0R1MFhzMURaRnd2a0cyTVc4WW9FTnYyYnFMNE1oWWRGMjRfVjlENDZfRFI5dFYxcWxWX2I5SE5LdFR4T280Z281VTg3YU9jeXZmSkd4dTZBOU1rTF9IVXB3enl4Mw?oc=5)
+
+---
+
+### [Lorena Dayse compartilha lembranças com filha de 15 anos em tratamento contra leucemia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjI2ZHU0V1hteXpvcVpMSS02TU02U1ZpWWxHVFhqU3I0LXRBeUtENXVDZjBNUkVPZDNsMzIzeVpQZGlVNV9GTS1nVzREemZ3RC1FRzZWdmlhM0dTMjg5anZ3MU4wcHNaQjNTLVNiUzFTZUoyMUhoZzZGUDhoZkFHUkhUcEZRR3REM3J1WXkzQjhGc0xfa0dRV1lnbEd0blVjTkEtRVpyYlNsTG9nN001dFloTDRYTld3QV9tRDgzWmU4WnZEcTcyUzluRURodXFyQklLbUpSTjNUN1pYeVNn0gHkAUFVX3lxTE5UYVhOWFRKZnRrRmhFVm5wWUZIdGtZWmYwRUlmT0g5alB0YzdPeE8tLUZfQlY5YjdkNE5ZTHNyRXVFb3E0SDNqbUNHMEtLblBpZDY3anZJb0dJX0xjcEdDVmxndnRaeEttcUlHdm52SjVNVFYtV19VVURGUElkWEd2RndvNzdzemw0MXIxX2JCMzNuMmJvUVZyWWJPQThKOG5LQUVGUDQ0VXE1RzlKUURjYUF1RzFkWFgxZHRha0hrNlJRWEtEMEFCSFFVbkRYazJOS0p0NHp5OWJUQjVKRHJUbElOag?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjI2ZHU0V1hteXpvcVpMSS02TU02U1ZpWWxHVFhqU3I0LXRBeUtENXVDZjBNUkVPZDNsMzIzeVpQZGlVNV9GTS1nVzREemZ3RC1FRzZWdmlhM0dTMjg5anZ3MU4wcHNaQjNTLVNiUzFTZUoyMUhoZzZGUDhoZkFHUkhUcEZRR3REM3J1WXkzQjhGc0xfa0dRV1lnbEd0blVjTkEtRVpyYlNsTG9nN001dFloTDRYTld3QV9tRDgzWmU4WnZEcTcyUzluRURodXFyQklLbUpSTjNUN1pYeVNn0gHkAUFVX3lxTE5UYVhOWFRKZnRrRmhFVm5wWUZIdGtZWmYwRUlmT0g5alB0YzdPeE8tLUZfQlY5YjdkNE5ZTHNyRXVFb3E0SDNqbUNHMEtLblBpZDY3anZJb0dJX0xjcEdDVmxndnRaeEttcUlHdm52SjVNVFYtV19VVURGUElkWEd2RndvNzdzemw0MXIxX2JCMzNuMmJvUVZyWWJPQThKOG5LQUVGUDQ0VXE1RzlKUURjYUF1RzFkWFgxZHRha0hrNlJRWEtEMEFCSFFVbkRYazJOS0p0NHp5OWJUQjVKRHJUbElOag?oc=5)
+
+---
+
 ### [Ex-MasterChef, Lorena Dayse faz apelo pela filha de 15 anos com leucemia](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5)
 
 2026-12-20 <span class="news-indication-tag">leucemia</span>
@@ -51,6 +121,16 @@ Esta página combina as indicações previstas por IA para Vinblastine com as no
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5)
+
+---
+
+### [Será que os pacientes com leucemia simplesmente 'vivem um dia de cada vez'?](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UE8zMlkxTm13QmxSa25VNEtZUUJwcTY3eXE2TGVBY204eHppMWY3c0tvSzBHbm92NEdadFNWV0tsNy1hVU5LZVgyUk1FejFwcW9EdWFheEQyXzhWU0tTVUJfdkY2WnZ6V1k0SXVjSUhKTDk3WklFLTFWNHItdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UE8zMlkxTm13QmxSa25VNEtZUUJwcTY3eXE2TGVBY204eHppMWY3c0tvSzBHbm92NEdadFNWV0tsNy1hVU5LZVgyUk1FejFwcW9EdWFheEQyXzhWU0tTVUJfdkY2WnZ6V1k0SXVjSUhKTDk3WklFLTFWNHItdw?oc=5)
 
 ---
 
@@ -94,6 +174,16 @@ Fonte: [Crescer](https://news.google.com/rss/articles/CBMikwJBVV95cUxNellfQTIxQW
 
 ---
 
+### [Pacientes com câncer no sangue relatam os sintomas que os ajudaram a detectar a doença.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4); “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+---
+
 ### [Vacina russa contra o câncer: metástases deixam de ser detectadas no primeiro paciente tratado](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHJmbUV5YWtuc3liWjhEZGZiTVBZMzhlY3o3MWZEQk5tX1hFbnZjWE4tRWh3TTUtc1IxWERObnN0azAzYkd4Q3Bod1NmemVYMjFKOWNXX1NCRmJHSE5zZkpSWlp1SGVxZENuV1NkcU1ZaEM2R0diSENwODhYeHE1VUt3M0ZFd3JRbDVzQWl5dXNwa1d2cDhDNDQwcW5iNDlWbEdXYnNMT213aW5GcjdlN2lraGlObDBQcEg1VzJYYXNqS2JRSVJNWnVBcnduM0tBZERZQmRn?oc=5)
 
 2026-12-20 <span class="news-indication-tag">câncer</span>
@@ -111,6 +201,16 @@ Fonte: [TopElegance](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHJmbU
 <span class="news-basis">Relação: “tumor” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fonte: [RTP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZDBURmVGRFh2aTByWlFlbmpqTHp6WVlSUU5kaEcyX1dGMF8zenE5enNTT040MHFyRklXc19wT01lTktvdXhUck5LM0dqTXpHNmsxTVpRYTB6YmtvNFJxLTNkMmU4NEM2SW1pRmNyRHFNQ0FMNFZQVGJrU1p0bGlZTXc3bm1WY2JnMmd4RkhFc3hUZ29fTHRDVGZIRWNZUlBFcWFOZk1GdndVQQ?oc=5)
+
+---
+
+### [Os exames de sangue de rotina são suficientes para detectar leucemia?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJtRWVtdHprcDliT2h5UUdIYXA5OFNNRFlxMjUtUWd1a2lMZkFrdWlFdTI2NHcxMTJ0akpkLVg3aTV2ZVJHSXJyQzBYWE9ISGJvS2ZQRlRJeHA4SEpIaV9yMlBNRkpZNXROQ21SZlZxa29lVXpWWVF3OVVXcEx1VG5QQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJtRWVtdHprcDliT2h5UUdIYXA5OFNNRFlxMjUtUWd1a2lMZkFrdWlFdTI2NHcxMTJ0akpkLVg3aTV2ZVJHSXJyQzBYWE9ISGJvS2ZQRlRJeHA4SEpIaV9yMlBNRkpZNXROQ21SZlZxa29lVXpWWVF3OVVXcEx1VG5QQQ?oc=5)
 
 ---
 
@@ -161,6 +261,16 @@ Fonte: [Blog de Daltro Emerenciano](https://news.google.com/rss/articles/CBMi0gF
 <span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDZqSFhhQVBoazRuSWdMUVRMeGVuMTFmYWIza00yVXl0Q1ptUDAwaE5QY3BUNWtENmo3QzZuSkNIbC1ZZVo2LXlJdGo3dkEyTVlZNEg2MnFuYjdOamtFTXBvR2R1em5jSE03WW9YakJtOWJnUUd1Qy13OGZnY3I1bmF4QlBWWmpEXzZYdVRIRGpBRTFuamFnbk81eG1CVC1PRW9aQ3p3STU4RDA5cG9ja3lSb3FPa2tOUHlHVnhRSQ?oc=5)
+
+---
+
+### [Mesmo após receber todas as vacinas contra o HPV, exames regulares de rastreio do câncer do colo do útero ainda são necessários.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
 
 ---
 
@@ -224,6 +334,16 @@ Fonte: [Folha de Pernambuco](https://news.google.com/rss/articles/CBMitAFBVV95cU
 
 ---
 
+### [Ela perdeu a mãe para o câncer aos seis anos e agora vai erguer uma fábrica de remédios em Tijucas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [CLICSC](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
+
+---
+
 ### [Ações da Moderna disparam 27% após progresso positivo em estudo de Fase 2 de vacina contra câncer de bexiga](https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3pqdS1BekFybWU0aExxbTJmSzVrd0VNQTUtNjhoaE9aTU5sM2ZHU3I1b3kwT20xREsyWnFWUWpOMFNqNjBfbWg2OEJNVHN1YzByQXN1NWVrRjNSb2ZPQmxlSWVXblVieVczdzdVOWRmRmNJb0ozemk3VmxGZmNxaWotU1YzTlI3am8zZl8yeG9aR05BOEh6aGdaWFp0MUU1MXBwWXlja1hKMUpmeVh4a1R1VTdFLXIydXdPeVVB?oc=5)
 
 2026-12-17 <span class="news-indication-tag">câncer</span>
@@ -274,6 +394,16 @@ Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFW
 
 ---
 
+### [Empresária que aos 6 anos perdeu a mãe vítima de câncer investe em remédios para tratar a doença - NSC Total](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEVwcHFGNURfY29IaE1mN1dqTjlJSGV0dC1hOHVQbERjcTV0bkVGQ0ROZ0d2N3d6V3hscENwTldYNk91OEw1aE44TFJWdnNERUJUTEJNb2RJYzVXTHZ0amRtRWJjVVl1aTNYTDg0cU5vSGd3LWpyaEt3VXI3aTVfTVhmNFVYb0xvN2diMldiSl93LU9LbHNla3YxMkRXTkRvV3ZaNmdscnpsYVV4RF94R1hrUDhHWmI5UDl2LUdma3VlWnYtbWFBRlBadmgwVWU4MnZ2YWZpblNORzl0T3Q4MFpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [NSC Total](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEVwcHFGNURfY29IaE1mN1dqTjlJSGV0dC1hOHVQbERjcTV0bkVGQ0ROZ0d2N3d6V3hscENwTldYNk91OEw1aE44TFJWdnNERUJUTEJNb2RJYzVXTHZ0amRtRWJjVVl1aTNYTDg0cU5vSGd3LWpyaEt3VXI3aTVfTVhmNFVYb0xvN2diMldiSl93LU9LbHNla3YxMkRXTkRvV3ZaNmdscnpsYVV4RF94R1hrUDhHWmI5UDl2LUdma3VlWnYtbWFBRlBadmgwVWU4MnZ2YWZpblNORzl0T3Q4MFpB?oc=5)
+
+---
+
 ### [FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUhsOHdBaU5KNGc2TVNjR0tKekdheFFjUmJSbHp1RUtES0hteWZ4TWQwc203VHhDbk5YUl9ycW1qMlU1OUNoallwX1o3OEtJUGMyTExDZTE4dGtSbjVvTjBSNkxPS0hPUDZqVXkwY2dnQWZzcHNURXJuQi1Yc1JueEt6Qm1zWVZYd2ZRejdjUjZqYzIyOGRFR25hY0R0VFp3TW10RmlvSC1CdVE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">câncer</span>
@@ -311,6 +441,16 @@ Fonte: [AgitoSP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25zOHBLZ2
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTFdQUkR0UlpqcDBnLUFFYzdhSDc4aVRhd0xJdUtWdDdVdU1hTzBSM2dsZGkzdDg2dXQycWJodzFsQS03MWpidUJhM1U2V2hSVURrYWdMa2dfYnEtT1ItU0JVa1RjS2FoTkxRLVdyN1BVTng5SGhsSWx5WVJzM2UxLVJEXzNPSC1hRXM2VjlOVXlQQ2JjeXJoRkFaRXhic0ZER2NKU3lyYV9zRHRrWlQzM3RQNUJEa05qU2dFU1RuNncwTC1uWjhzT2FySG1namR2X1hHb0I5c1ctdi1ndThPdzZBckdIQ3BIV2lZNEwxWUdzeGFHZzJpT1pYMEcyMnV6UzVxV2dHWmxON1BoQl9ySTRZV0d4eTRXdkk1UDFQT1NvT1J4VWhic0ZRM2I2emdzQjIwRXZxT2lFXzTSAcoCQVVfeXFMUHV2ZUZucWRVUjlqaGd2Y3dlbXNGZTVNQ0VVMHJSNW1BTzVCdXNMZjlNN0xPcFlfTTJpQkROYzZuZEh4TVRLckljVTFZNl9YNkw0YXJiWVJhT0d0UVU5cTRiVUdGNThybENqN3FfUE5WLWZiQmt3TzJVNzdhbDBfOXRjRmdmbjFjNTdYejRrMC1McG1ucmdUN1VfTzRsenU4YVlGRHMtNjk1Tl9NMzh0dGh4cmFKcHMyRHNZNGhqbnpLRWRLUUZCdU9YUGZFOUhRdk9ULW1fY2dKMXRfUmdNaUppVndHNnZhNll3SU8zWGFQQ0tuY2RnTmcyTDNGX2g0d1BuVVRwNkpkamxXTjlQTXJUTUE4a0FXSWpzR0J6b0wyWXNFWHpnMFBMQlNyVlpBUHduMzAyNHd5SEtTeDhpczBjYVktN3dYNXVR?oc=5)
+
+---
+
+### [Cientistas descobrem regiões do genoma ligadas ao risco de câncer no sangue - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4); “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
 
 ---
 
@@ -401,146 +541,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2U5Y2V
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2Y2Sm5nZ3ZUTW9zclpDODFRMVFCMlJZV2RJYzRHQ1NCZDV5Q0l3dTZtX21sTUc0MmRuNVJLNkc1VGxjbDRYUU1QblhYV1ZnMnFFZ2N6WkVaWU9reUhRNkZZclpoQjlDNDEwZnpMUVNTNVRuNFNkYXBMVVVJR3JWOHNmbW9RdlN4M0xydmpJQkJRdFFkQ2RRdWZxUDNRSnNnQVJNV2txT1g4NGZnbUtyTEZKZ9IBuAFBVV95cUxQOEV3c3hiMmZPZkJhVmQ3M000dEluT3dMZVFPWFljR01YaW5sZ2ZkTkYzUFJUcXBqS2c2MlkxR09LMmh3TWQ0bWt0ZUZKZTcwOTZXSUQ5S0gtLWR3cnVpc1ZwWWxjR0ZLbk1uNzhEV0UwYUtXOGJuVWEzMnhXeXkyQnZNbGZ2VE5jZTZGR1ZxX3RSTmRsRmxOcXlUSlhOWE9JN01CdnEyYndWWDNBRTJIb0VYeWxxTy02?oc=5)
-
----
-
-### [Anvisa amplia uso de remédios contra vírus sincicial, dermatite e câncer - Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">Dermatite</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
-
----
-
-### [Avanços no tratamento do câncer](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xclFQWm5aSDNfRWVYQy1MZzQ3MG9WN0M3dG1KM20ydjlKaUVZWEp1eGNPRTFVQ0hTVEc0ZzQwbUpzTWR6eWhDZXlXU0didi0zZV9ob0JFYms0UDFwd2NLM1BWZUtWdWdEX1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xclFQWm5aSDNfRWVYQy1MZzQ3MG9WN0M3dG1KM20ydjlKaUVZWEp1eGNPRTFVQ0hTVEc0ZzQwbUpzTWR6eWhDZXlXU0didi0zZV9ob0JFYms0UDFwd2NLM1BWZUtWdWdEX1E?oc=5)
-
----
-
-### [Estudo investiga perfil imune e como suspender tratamento da leucemia mieloide crônica - Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Medicina S/A](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZ19WSWtvNEp2SVM5VWtPNjlxSld4RHROdmxxcldNZXA1bktlSEpubVU2S1Q5UGd4NnpkcmNJT0pTTUo1eXNCTkwzWVVYblNZS2RMRjdxN0hCXzFE?oc=5)
-
----
-
-### [Infertilidade masculina pode elevar risco de câncer e morte precoce - Correio Braziliense](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVVseFl0SGo0VFIyUm56RTdxQzJmTWNnZlBMdVJzWUxKWWNZLTJ6NXVpVWpwRVFFaXdGVU9JZUN0Y3cwem9oZndRdnE4RnNEb3ExOEZxeml6bmVtcXFJV1BtZkp0eTVvUkRVb0RBSURtd0d3bkdyMnFUUmItRHZrN0hyZEZ5VXBuXzJDNko2ZGFwWXBydERTNVVQRUhyMmpOR2FCTzB3VlBTTDJINzhjNWZwR1hLcmtpTVNLcWRvQjVaRnV2RXFib0c5ODFNUl9vbWxUckpjMkJUQdIB3wFBVV95cUxPdEExYUdPdFRJQWhhRlYyTVdvcUMybklIbzFDWHp2TXRfSnQ3T2RvUXlnaWNGaFRRVmltSkdNci14RWtBeVVRLVkxLWRUNDd6eWphRk9MSXlsQzJBT3ZnaUhoWHlfQU0yRjBaWmRuVzNwWWFMRjdNeFE3N1hMbUNSRmY3VXBoV2FRUHRVNjNTc1VMRHFZSmF3U2RsTDVYUnNwSmpZOThiZHJMUG9fNGppUTNtQWkzb2JtaTduUC1fV0c1bHJZRDlpcmZkUUlaRFRiT19uN3hjUlJaSDh1RDJr?oc=5)
-
-2026-12-15 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVVseFl0SGo0VFIyUm56RTdxQzJmTWNnZlBMdVJzWUxKWWNZLTJ6NXVpVWpwRVFFaXdGVU9JZUN0Y3cwem9oZndRdnE4RnNEb3ExOEZxeml6bmVtcXFJV1BtZkp0eTVvUkRVb0RBSURtd0d3bkdyMnFUUmItRHZrN0hyZEZ5VXBuXzJDNko2ZGFwWXBydERTNVVQRUhyMmpOR2FCTzB3VlBTTDJINzhjNWZwR1hLcmtpTVNLcWRvQjVaRnV2RXFib0c5ODFNUl9vbWxUckpjMkJUQdIB3wFBVV95cUxPdEExYUdPdFRJQWhhRlYyTVdvcUMybklIbzFDWHp2TXRfSnQ3T2RvUXlnaWNGaFRRVmltSkdNci14RWtBeVVRLVkxLWRUNDd6eWphRk9MSXlsQzJBT3ZnaUhoWHlfQU0yRjBaWmRuVzNwWWFMRjdNeFE3N1hMbUNSRmY3VXBoV2FRUHRVNjNTc1VMRHFZSmF3U2RsTDVYUnNwSmpZOThiZHJMUG9fNGppUTNtQWkzb2JtaTduUC1fV0c1bHJZRDlpcmZkUUlaRFRiT19uN3hjUlJaSDh1RDJr?oc=5)
-
----
-
-### [5 grupos de pessoas que devem fazer exames de rastreio de câncer de pulmão.](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5)
-
----
-
-### [Em Sousa, estudante de 12 anos morre vítima de leucemia e causa comoção na comunidade escolar - Notícia Já](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeXdHMXRPLV9wUE8tUVBDeHJ3cmMtS2VtZVNhSDNLNGhjS19DdVZQLU5mSHlZWFpYTlYwbFRRVDRKUXR6WmRiYkpreWpjR1NWM3Y2aV90dHN0VUIzXy03SkF0YXIxelhSUVBaaDdVYmxXUUpMNDJyOWY0RFRPOWdoOXk1cS1CTGFQRHA0R1gzeDZSc2I5U0ROaV91UjY0WHJuM0FMYWtMU3BVeXNNYVdmdTE0QkFUQXNnZUNqdVBPeGVWTVFIczZzYzg2WEJmbWpjZFpSc3pHQVhVeVFVNUxmNnd0V25ReWVPZ3E1U1NmVWFldmc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Notícia Já](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeXdHMXRPLV9wUE8tUVBDeHJ3cmMtS2VtZVNhSDNLNGhjS19DdVZQLU5mSHlZWFpYTlYwbFRRVDRKUXR6WmRiYkpreWpjR1NWM3Y2aV90dHN0VUIzXy03SkF0YXIxelhSUVBaaDdVYmxXUUpMNDJyOWY0RFRPOWdoOXk1cS1CTGFQRHA0R1gzeDZSc2I5U0ROaV91UjY0WHJuM0FMYWtMU3BVeXNNYVdmdTE0QkFUQXNnZUNqdVBPeGVWTVFIczZzYzg2WEJmbWpjZFpSc3pHQVhVeVFVNUxmNnd0V25ReWVPZ3E1U1NmVWFldmc?oc=5)
-
----
-
-### [Apoie o Diogo Shigeharu na batalha contra o Câncer de Pâncreas](https://news.google.com/rss/articles/CBMinwFBVV95cUxOanNPdEI4clp2dTNLX3JHa3h6SEFMVTB4WE1DbmtDMzh0QW0wT1pSUF9YZG1qUHBocTVJVkRNRExoOFhTbDNOZS1VMEN4WVBEVUdpT2dPM3lNaEhZSmZySXdXeVFEXzRHMXpwQ2Z1UjJnejl1Mm9yMzNrb3FkMkRka19ESW9rSWFBRnBTNmZXTmxGM2dtTXlaNVJEallfZlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Vakinha](https://news.google.com/rss/articles/CBMinwFBVV95cUxOanNPdEI4clp2dTNLX3JHa3h6SEFMVTB4WE1DbmtDMzh0QW0wT1pSUF9YZG1qUHBocTVJVkRNRExoOFhTbDNOZS1VMEN4WVBEVUdpT2dPM3lNaEhZSmZySXdXeVFEXzRHMXpwQ2Z1UjJnejl1Mm9yMzNrb3FkMkRka19ESW9rSWFBRnBTNmZXTmxGM2dtTXlaNVJEallfZlE?oc=5)
-
----
-
-### [Criança de 5 anos, natural da Lapa, morre após enfrentar leucemia agressiva - Portal RDX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDNTMUpDREV1ZnV4RGtpZ3BabTZKbmNkakE4U2ZBcXFpdk1fNzhVLW1RZFNvM0t3WXUtYVU0Q0Mza09EQmt2V2hTS0ZidWUwTUxaU1ExZ1hRdnF5MGtDNVFJVzFoT0hjUUdPQ0haWHJteWJFVzh6elpuVFgzNW9ueGFONks2YndLN0hLbm5hZXZNdXRNcGROUmZZbUtXSGIzOGRMWGhMd0t1dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Portal RDX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDNTMUpDREV1ZnV4RGtpZ3BabTZKbmNkakE4U2ZBcXFpdk1fNzhVLW1RZFNvM0t3WXUtYVU0Q0Mza09EQmt2V2hTS0ZidWUwTUxaU1ExZ1hRdnF5MGtDNVFJVzFoT0hjUUdPQ0haWHJteWJFVzh6elpuVFgzNW9ueGFONks2YndLN0hLbm5hZXZNdXRNcGROUmZZbUtXSGIzOGRMWGhMd0t1dw?oc=5)
-
----
-
-### [Professor da Unoeste compartilha experiência com câncer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZoY2F4aE81X3FEeklvaW9YWWxUTVpzUEl5bm83dHZMamdNZTFYX2FqNTJQd0NELS00SEdsYzVNenVCamY2eURGUjF2NkY2OXNETmpDWFBjazJvU2FNNUljMzc3bkVYdEUwQm1oXy05aUdVU3hUTFlscndpbGNnWDNSQUdwRk1lSXdR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Unoeste](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXZoY2F4aE81X3FEeklvaW9YWWxUTVpzUEl5bm83dHZMamdNZTFYX2FqNTJQd0NELS00SEdsYzVNenVCamY2eURGUjF2NkY2OXNETmpDWFBjazJvU2FNNUljMzc3bkVYdEUwQm1oXy05aUdVU3hUTFlscndpbGNnWDNSQUdwRk1lSXdR?oc=5)
-
----
-
-### [Linfomas e leucemia linfocítica crónica em debate: novos tratamentos e o que muda no percurso do doente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNERvejhSZThBc2NTWVFHd0wtRGtXUG5ZZ05fS3EzTEkxU2dRUjZNWElENFhBVWdMbGxoTHBCc2ozMVdoQ1hUelpxaURqUHdLaDh3Q01IU2s3a0FqYVg2RkpZU1Zjd1hQSmtBa0pTakpkajFRWnAwc0FlcjJiYVpsb0gtMl9XNDBRNjhSWDFtQnppZkZPRzI0RUJJa2R2ak1vdTZvSzJPTkFvMm5NNnRlVGttS21lS2t0Z19Sekw1ajZmM2lVTWZsMkVScV9veWREY2c?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [HealthNews](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNERvejhSZThBc2NTWVFHd0wtRGtXUG5ZZ05fS3EzTEkxU2dRUjZNWElENFhBVWdMbGxoTHBCc2ozMVdoQ1hUelpxaURqUHdLaDh3Q01IU2s3a0FqYVg2RkpZU1Zjd1hQSmtBa0pTakpkajFRWnAwc0FlcjJiYVpsb0gtMl9XNDBRNjhSWDFtQnppZkZPRzI0RUJJa2R2ak1vdTZvSzJPTkFvMm5NNnRlVGttS21lS2t0Z19Sekw1ajZmM2lVTWZsMkVScV9veWREY2c?oc=5)
-
----
-
-### [Medicamento contra o câncer da AbbVie e Genmab reduz risco em linfoma - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlJoU2dXODFSVFdDOFFWbHp6NXpocVVRMXY4Z0FCbDY4WS1sMXpnVS1ObVAwUGNTMU5GQnlreUNqYmtBNUV2U0tWeHNCVnl0b1JZVUx4OVVIVjd4SGhUZm1xZVFpdWdqTk9yclY1RU84LXdObFRwUVRmVXhQeFpGN3dVbFEzOWlJdndDZ1l0RjJrLW16dDZyMXZ2cmU1Z2s1dGRpT1ExRnV2X2ktNEU0aUpqRGtHOW5xdlE2ZXVrc3dLQi1uUGY5aEFB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">linfoma</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlJoU2dXODFSVFdDOFFWbHp6NXpocVVRMXY4Z0FCbDY4WS1sMXpnVS1ObVAwUGNTMU5GQnlreUNqYmtBNUV2U0tWeHNCVnl0b1JZVUx4OVVIVjd4SGhUZm1xZVFpdWdqTk9yclY1RU84LXdObFRwUVRmVXhQeFpGN3dVbFEzOWlJdndDZ1l0RjJrLW16dDZyMXZ2cmU1Z2s1dGRpT1ExRnV2X2ktNEU0aUpqRGtHOW5xdlE2ZXVrc3dLQi1uUGY5aEFB?oc=5)
-
----
-
-### [Oryzon sobe 4,9% em Bolsa após apresentar dados da iadademstat para a leucemia mieloide](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHJoWFlIWVpwLVlMdjlkZzJWamg4eUJ0WEFhVnRxWC1Rek9oRk5TZS00RnpuMlQxMGY2M3k1ZnFlekdoYW9FWXo0ZW12X1BNLUtnN2t0SFM0d21EVXhsX3pfQkdvUmtiQTN3Y0JKbjFzNk9RZ0VFR0xMb01yNjRpazNIbWFEb1E1OGx0U0RkREViWlJVY2NNbmJ5YjRhdDcza2ZtNkEzajY2VWVrQnliTWo0NmR5MGRjWlV3WFhKcVB3cFkzNXIw0gHHAUFVX3lxTE9QcmhYWUhZWnAtWUx2OWRnMlZqaDh5QnRYQWFWdHFYLVF6T2hGTlNlLTRGem4yVDEwZjYzeTVmcWV6R2hhb0VZejRlbXZfUE0tS2c3a3RIUzR3bURVeGxfel9CR29Sa2JBM3djQkpuMXM2T1FnRUVHTExvTXI2NGlrM0htYURvUTU4bHRTRGRERWJaUlVjY01uYnliNGF0NzNrZm02QTNqNjZVZWtCeWJNajQ2ZHkwZGNaVXdYWEpxUHdwWTM1cjA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHJoWFlIWVpwLVlMdjlkZzJWamg4eUJ0WEFhVnRxWC1Rek9oRk5TZS00RnpuMlQxMGY2M3k1ZnFlekdoYW9FWXo0ZW12X1BNLUtnN2t0SFM0d21EVXhsX3pfQkdvUmtiQTN3Y0JKbjFzNk9RZ0VFR0xMb01yNjRpazNIbWFEb1E1OGx0U0RkREViWlJVY2NNbmJ5YjRhdDcza2ZtNkEzajY2VWVrQnliTWo0NmR5MGRjWlV3WFhKcVB3cFkzNXIw0gHHAUFVX3lxTE9QcmhYWUhZWnAtWUx2OWRnMlZqaDh5QnRYQWFWdHFYLVF6T2hGTlNlLTRGem4yVDEwZjYzeTVmcWV6R2hhb0VZejRlbXZfUE0tS2c3a3RIUzR3bURVeGxfel9CR29Sa2JBM3djQkpuMXM2T1FnRUVHTExvTXI2NGlrM0htYURvUTU4bHRTRGRERWJaUlVjY01uYnliNGF0NzNrZm02QTNqNjZVZWtCeWJNajQ2ZHkwZGNaVXdYWEpxUHdwWTM1cjA?oc=5) · [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFFRVmRiWmNDWDF6cXp0VjA2V3Rmek9ZS3A5ajJLZFR5RkNhVldrdVhyUVBaMFVZVGlpeURldnZ2LU0ycTRzWGxqRmxHZ2RpX1lXQ2dzSlVNVVNWSDNoZmNQTFZ5aHR1NEtsWXdGTnNvRnRuU3lUNFhuMXYzdTZpRVJkQUlYMUYwZzhKVEtGNU03ZG04V3FHTHQ5Y1hBbTU0V3M0N3dXRGI0YXI2RjJkQTMtcWNMRFZLd0FZcHhsZnk5Z9IBxwFBVV95cUxPUHJoWFlIWVpwLVlMdjlkZzJWamg4eUJ0WEFhVnRxWC1Rek9oRk5TZS00RnpuMlQxMGY2M3k1ZnFlekdoYW9FWXo0ZW12X1BNLUtnN2t0SFM0d21EVXhsX3pfQkdvUmtiQTN3Y0JKbjFzNk9RZ0VFR0xMb01yNjRpazNIbWFEb1E1OGx0U0RkREViWlJVY2NNbmJ5YjRhdDcza2ZtNkEzajY2VWVrQnliTWo0NmR5MGRjWlV3WFhKcVB3cFkzNXIw?oc=5)
-
----
-
-### [Pacientes com câncer vão à Justiça por acesso à terapia CAR-T](https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0hIOTJ3eVhwNTMwa0YtWUoteXEzOG9CWkl5SmY1c1k1X0J0M0lOSzJXVUk4QzFTSWxUeWZuUEpER0hMejY4dU5VZDF6NC1zaWV1WXJqTkhXX0dBSXZyTTJlU3pwbXJNWmY1MS12MmNka1kyUHQzSksxLTgxbVlwNGhtYzM0ckQyMnBVdA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [redeutv.com.br](https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0hIOTJ3eVhwNTMwa0YtWUoteXEzOG9CWkl5SmY1c1k1X0J0M0lOSzJXVUk4QzFTSWxUeWZuUEpER0hMejY4dU5VZDF6NC1zaWV1WXJqTkhXX0dBSXZyTTJlU3pwbXJNWmY1MS12MmNka1kyUHQzSksxLTgxbVlwNGhtYzM0ckQyMnBVdA?oc=5)
-
----
-
-### [Oito dias após receber uma medalha de prata na competição mundial, o jovem descobriu que tinha leucemia.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmNXNEVhclpRT0RMUEZST0ZkS29oMC1sSDZZRTdCLUw5cmZyTjZoLXNKZXRSdVhWYkxsaXdwSjBPaVlqcWJ6UFVRZS12aW5rblEtMUMxVE56M05lZlVFVWt6bkRHMF9hemtlUkJtYzVVdWdSZUx2eHl5U0xaRVFnV3hTczlKbnkzVUhHaE82Q0MwNk5kaDhrQU94dWhGT2JMTzRkcVJn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmNXNEVhclpRT0RMUEZST0ZkS29oMC1sSDZZRTdCLUw5cmZyTjZoLXNKZXRSdVhWYkxsaXdwSjBPaVlqcWJ6UFVRZS12aW5rblEtMUMxVE56M05lZlVFVWt6bkRHMF9hemtlUkJtYzVVdWdSZUx2eHl5U0xaRVFnV3hTczlKbnkzVUhHaE82Q0MwNk5kaDhrQU94dWhGT2JMTzRkcVJn?oc=5)
 
 ---
 

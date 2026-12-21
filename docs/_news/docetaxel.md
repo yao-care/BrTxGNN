@@ -41,6 +41,16 @@ Esta página combina as indicações previstas por IA para Docetaxel com as not�
 
 ## Notícias relacionadas (50)
 
+### [Menina de 8 anos que emocionou Luan Pereira durante tratamento contra câncer vence doença e anuncia cura em dia especial: ‘Eu tô curada’ - ND Mais](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPczh0M3JRNDQxMGcwQ2N2WHBtdFM0NE9fYjIwT0hncVFnUTVGMFB1MnpWQjVxYjJ2VUJJLVlwbnkyVG5aTV9BNmV5by10cXh0cVN0cGVwcEtORmhwSjF3NkxiaGgzc2dDVUdldnVzUmZKV1duQ00zSm1xN2lwVzlVdjl4MEZlSnpaUWJCN1JNQW4xMkRHUUFPTFZXdUUwbFZNaUhfN2xKQXBINzhfNTZRanBmUmt5Q0RsaHM5WDRTVVlBR1VzQ09NbXUxMUpqU0F0ek0wUm8yUlQtaVQzSVlVWWYxM1l0VXBRTGI1WFhLV2oyTndu?oc=5)
+
+2026-12-21 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPczh0M3JRNDQxMGcwQ2N2WHBtdFM0NE9fYjIwT0hncVFnUTVGMFB1MnpWQjVxYjJ2VUJJLVlwbnkyVG5aTV9BNmV5by10cXh0cVN0cGVwcEtORmhwSjF3NkxiaGgzc2dDVUdldnVzUmZKV1duQ00zSm1xN2lwVzlVdjl4MEZlSnpaUWJCN1JNQW4xMkRHUUFPTFZXdUUwbFZNaUhfN2xKQXBINzhfNTZRanBmUmt5Q0RsaHM5WDRTVVlBR1VzQ09NbXUxMUpqU0F0ek0wUm8yUlQtaVQzSVlVWWYxM1l0VXBRTGI1WFhLV2oyTndu?oc=5)
+
+---
+
 ### [Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse - O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">câncer</span>
@@ -78,6 +88,16 @@ Fonte: [Campos 24Horas | Seu jornal na internet!](https://news.google.com/rss/ar
 <span class="news-basis">Relação: “tumor” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Crescer](https://news.google.com/rss/articles/CBMikwJBVV95cUxNellfQTIxQWQ1MVBRUFhLUEJOSFBobzIzZVhSX1YyQzV4aGo2VzlDVG5DTUNXOFdhb2N6UmsyMlB4YWY5YmlHeDlHUXBYOWlKalk5NUJJR3ZyUkk4ekdLQXZUaGgtQ3JXZGlEcVFnTWkwUDhjWndNb3paUFUxbHhmTnBDdzBucXpsNlRmSFN0RDlwTlh6amFSVVRZTVg3Q1NFZmhINHZpVmdUYnQ0N2tTdFQyUnk4LXZJR1hKTmF3cWZPSEU5al95M1hBSnlGSWJHZUNmWlFtN0IwM3dQLWN1LVBhanJtVGJiWWZMUV80QVVERG52UmRjbE5WemR2Y1ExX0RBUWhGSDM2VFVUREtVSEMtONIBogJBVV95cUxNa1RIaDdVdkw4c0p5THltS3pocFBPOXVPenZBTEJWbDAxNWctWHlaMG05WEdpRXFtVlhKQy1lbWJWX2ZQQVY5cUExdkozRnlrb2RpcFAzX1JwNUhJVldsNzRrZGRjVDQtWk5JOXY5dXE3dHlIdWYwQWlXbFFOcUFKNGQ3V0NpQV9uTERtMFVnQ2QzSTBtSkxWbFIzWndLSnhDUzRYOElGN0JSWGh5ZnBxTW5oOUVlUzVOVVV4dGtfQk0xaUZsWmhrMHV5WENfY3FjdmFjTXYxMmsyRkJfVjRxcjFNNVltMGctLVZvYTlQd2lLdDVFd2xhU1ZmX1JMUVFKeUs3UVdnVXZ1azZQUGFPUXdQSVZrR1d5X2E3eW4zbi01Zw?oc=5)
+
+---
+
+### [Pacientes com câncer no sangue relatam os sintomas que os ajudaram a detectar a doença.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
 
 ---
 
@@ -151,6 +171,16 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivwFBVV95cUxNe
 
 ---
 
+### [Mesmo após receber todas as vacinas contra o HPV, exames regulares de rastreio do câncer do colo do útero ainda são necessários.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
+
+---
+
 ### [Consumir menos açúcar na infância pode reduzir risco de câncer décadas depois, aponta estudo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjRkV2dEY2phNzZKM2VWSzhZWnlmaU5acDEwTUdQUE5INS1WZUE4SUpDX1cwMmZIekRMWWRpQXJWenNNYUlUYU1pdTM4SlhGLUd5eTRrR1J4WkxEcEQ4TVZRRWF4Yi1vaUpKWHVEUzg4V1gzZVR2Z2hZOUZvNTRYZ00xX1dYbkpUbnVma3dBRmNNZ04wU1NpbkFYeGFqajhzYmduWm54LW1nam5SQkdzS3pXaTFaVVl6R2J3eXlZcU1wTnNZNDNyVjFiTTBPM0E4aHduVGtaV0lGZk3SAeoBQVVfeXFMTnVSem5KdTZSUFlOUWJnUWRVY21QbVFfak9najZzS3Ayb1NUYTBjYzl3ZVRVYzRIdzlVbjJ4d2ZEU3d6UzFPLURRSXJCSDJHVGhwUFRwYl9xaHhWVjBxNE5kMWdrMUxTa0JiTnZoOXhCVEd3V0YtTFN2aEVfejZ4OW1GRDdzRUlLdXhrcndadjItZGRQSzZkN0hMMGlwU1dhMy1qdktDS3hWVXprZkU1UEZDSlNpNlNXWFd2TGNjOEtram1yTUliMTFpOUc4bzFMMEFSd245eWcwUHFXbjgwbUhnTjhCQk9OOHh3?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span>
@@ -198,6 +228,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHR
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Folha de Pernambuco](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnBmb3hsVjdSVzZCXzN6N0ZyMGdjUmVXVDdEOFVmbHp4Z0ZDc0h5TUVWQlRodFVYeHNtMTJ4T08xNm90eXIteHBkTHN0a3Z5U3RRS09lVXlyMmtKU1l2OEs0bktScjlfUjRCbW5VVEdGV0tTOFotRC16Nl9sNUlfLXNZYWFwUE02bFZIX1g3NXVuN0NoVEFXWVVnYldnbTZkdUZQeG45VUJrRTZYNjhZcVBvQ2_SAbgBQVVfeXFMTm9QZkFScU00Y0RFaWRCaGhXaTFUbFFQa1Nid0MyRmJwaXhFWmdXQnE4VjNjb2VLYmVBZGZFa2VxX001WGtIdHd3a2lveC1hUFZOVjBoTU5VZTBwUEVsWXlpQ29QRnlEaXJQNkJtT1JVaTRFSW5kQzVWZF82eXJlWFA3cmtyLWd0Y0J1Q3hVai05d181b3hseHNFRzRNQUROZ0xDQkhkXzhVOG1MVXJNbXhBWGgzM0lnTg?oc=5)
+
+---
+
+### [Ela perdeu a mãe para o câncer aos seis anos e agora vai erguer uma fábrica de remédios em Tijucas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [CLICSC](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
 
 ---
 
@@ -251,6 +291,16 @@ Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUHFW
 
 ---
 
+### [Empresária que aos 6 anos perdeu a mãe vítima de câncer investe em remédios para tratar a doença - NSC Total](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEVwcHFGNURfY29IaE1mN1dqTjlJSGV0dC1hOHVQbERjcTV0bkVGQ0ROZ0d2N3d6V3hscENwTldYNk91OEw1aE44TFJWdnNERUJUTEJNb2RJYzVXTHZ0amRtRWJjVVl1aTNYTDg0cU5vSGd3LWpyaEt3VXI3aTVfTVhmNFVYb0xvN2diMldiSl93LU9LbHNla3YxMkRXTkRvV3ZaNmdscnpsYVV4RF94R1hrUDhHWmI5UDl2LUdma3VlWnYtbWFBRlBadmgwVWU4MnZ2YWZpblNORzl0T3Q4MFpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [NSC Total](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOEVwcHFGNURfY29IaE1mN1dqTjlJSGV0dC1hOHVQbERjcTV0bkVGQ0ROZ0d2N3d6V3hscENwTldYNk91OEw1aE44TFJWdnNERUJUTEJNb2RJYzVXTHZ0amRtRWJjVVl1aTNYTDg0cU5vSGd3LWpyaEt3VXI3aTVfTVhmNFVYb0xvN2diMldiSl93LU9LbHNla3YxMkRXTkRvV3ZaNmdscnpsYVV4RF94R1hrUDhHWmI5UDl2LUdma3VlWnYtbWFBRlBadmgwVWU4MnZ2YWZpblNORzl0T3Q4MFpB?oc=5)
+
+---
+
 ### [FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer - CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUhsOHdBaU5KNGc2TVNjR0tKekdheFFjUmJSbHp1RUtES0hteWZ4TWQwc203VHhDbk5YUl9ycW1qMlU1OUNoallwX1o3OEtJUGMyTExDZTE4dGtSbjVvTjBSNkxPS0hPUDZqVXkwY2dnQWZzcHNURXJuQi1Yc1JueEt6Qm1zWVZYd2ZRejdjUjZqYzIyOGRFR25hY0R0VFp3TW10RmlvSC1CdVE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">câncer</span>
@@ -268,6 +318,16 @@ Fonte: [CNN Brasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdxeUh
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [ND Mais](https://news.google.com/rss/articles/CBMie0FVX3lxTE5hd0phRWFXTjExanFfWWVVQzBkS0dGdndSM2pVUUItWHhQX2JNS1V5S043SzVYd1gzWlZObXZ2di0yeUdGWlBLV2JZbFZrX1lNXzdCeDZ5elFZNlBvYWZ2dXpxdlhYQ1RBZTdoQjdWN0NId0lpZzEzT0hiRQ?oc=5)
+
+---
+
+### [Cientistas descobrem regiões do genoma ligadas ao risco de câncer no sangue - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Fonte: [Tribuna de Jundiaí](https://news.google.com/rss/articles/CBMikgFBVV95cU
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeE5TNG84d3pLMGZKbG1fVF8xdG5QSWN1MWJ6Zks4cHZJODdQWjVxSUNaNXZNYzVBZUVrSnNFMWd0azgyaVkyUzlzRnN0RUVSRW5oNUtWYURKWnJrWWYtMlVPMExmN1RVNmp2RDBxaGdWbEZuZVlvcVR0ZzVDSmdRUWlwSlVOWE5DTlpBcVAxb0tPN2ZIZ2R2UVM2V2RJcjV3UU5zZVZfb1BRT2c?oc=5)
-
----
-
-### [Uma mãe e sua filha: a emocionante campanha para salvar Sophia do câncer](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYWNpZXhrODVvTFEyWEl4dVctMnJDSWMtUlc0aVVVWTV0V08xSHpSVTkxeUd1WmhOQVBtMG8wVkpOdHJ1UjVEWTVSZGxJSmtqN2NfWkpFMUZhb2JYZW41Ym54OFNnMTBqN2Q0Um0zanNOM3pBRGtOa0V0eFJzanBxY1E5eF9xQUU2Q0gyWGpPR2pzSHRYUktpSFJIeUdKQmxoWHpsbV9PNE15VlRHQ0xrQ3BLWEE0VGVxSnA2TGlWRU1VTlZVUUNtQlQwdUpZU20wSzYwS0x0b1ByY3d1VTZTMERidURNZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYWNpZXhrODVvTFEyWEl4dVctMnJDSWMtUlc0aVVVWTV0V08xSHpSVTkxeUd1WmhOQVBtMG8wVkpOdHJ1UjVEWTVSZGxJSmtqN2NfWkpFMUZhb2JYZW41Ym54OFNnMTBqN2Q0Um0zanNOM3pBRGtOa0V0eFJzanBxY1E5eF9xQUU2Q0gyWGpPR2pzSHRYUktpSFJIeUdKQmxoWHpsbV9PNE15VlRHQ0xrQ3BLWEE0VGVxSnA2TGlWRU1VTlZVUUNtQlQwdUpZU20wSzYwS0x0b1ByY3d1VTZTMERidURNZw?oc=5)
-
----
-
-### [Câncer de pulmão: exame de sangue pode ajudar no diagnóstico precoce?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [BandNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc3Z3cXZJZmJuT1pBb3JLWDNfbXdyRHVtX0FELUw0aTV6UVRnSjllLWEtbzNFM2hmejZaVHVvZ2JXYUNyeWIzRUQyTGVGczg4c0NqZS1OLUg1ejd5WkZXczlSVW5iYlhpNk5jZXNlbkRWRVRxWHVDZjZYd25lN0d5cWhPUGM0eHgtWFZ3STFySjhUN28ySFJqcURVTG1lX3RB?oc=5)
-
----
-
-### [Atriz vai ao médico com dor nas costas que não passava e descobre câncer; entenda sintomas da doença - TNOnline](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0lWb09JbkJOTHRmaWs5M3Q3NzI3MlRMdVdLcy1nOFdPbF9CcFFVdmxUYkFSbWIybzlVd2JRN3QzdEhQLUNheHFmWEtESjJYV0F3clktQjhTbmhPaThCUkktODZvd1l3MlpuQWRlN2U3Ry0zakdXYi1TdUR6SUVJdUV5VTNWUEw1czJtdldfS1RnaUN1RmF0b3lJRUVKSEFKUU93TGtIZ1Vpd0J4dlk2cGZZUk5SazZnVlZZUkZkQzlUck8xTzRTVHM2aTBVY29ZNm1CMExZUzdOZmpWbFFtM01IblcydDdxVjkwM9IB9wFBVV95cUxPd3FvNG5CQVpGTkMwd1FYSU5vN2tMOVo2bkZ0bFVsWkUwSXRKRWZib2k0QzRwUW9VVzlGRjVtNFFkbkxFTkhZVHFnNXdRUzd5VTZaWng4eUt2N1lQeEtoWGNsM1JJcHFQdTJVTVFnNkVVNHRXUGNEVVRIQ20wZ0k5UjVDSG5pbzY2Z1RYUUFnZmgyNHY2YXdKaGM2UzJDb0g1czhhTzlqOVlxRFhrZjluQ3VOUmhQUXdHbmhoRFY3SUdzekdlZ2sxR3RCdlliWkFTc3VqOGduYzUtaGFlNk1fcENrTFZtX1U2bVE0aHNiaXM5aHJhQ0xZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [TNOnline](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0lWb09JbkJOTHRmaWs5M3Q3NzI3MlRMdVdLcy1nOFdPbF9CcFFVdmxUYkFSbWIybzlVd2JRN3QzdEhQLUNheHFmWEtESjJYV0F3clktQjhTbmhPaThCUkktODZvd1l3MlpuQWRlN2U3Ry0zakdXYi1TdUR6SUVJdUV5VTNWUEw1czJtdldfS1RnaUN1RmF0b3lJRUVKSEFKUU93TGtIZ1Vpd0J4dlk2cGZZUk5SazZnVlZZUkZkQzlUck8xTzRTVHM2aTBVY29ZNm1CMExZUzdOZmpWbFFtM01IblcydDdxVjkwM9IB9wFBVV95cUxPd3FvNG5CQVpGTkMwd1FYSU5vN2tMOVo2bkZ0bFVsWkUwSXRKRWZib2k0QzRwUW9VVzlGRjVtNFFkbkxFTkhZVHFnNXdRUzd5VTZaWng4eUt2N1lQeEtoWGNsM1JJcHFQdTJVTVFnNkVVNHRXUGNEVVRIQ20wZ0k5UjVDSG5pbzY2Z1RYUUFnZmgyNHY2YXdKaGM2UzJDb0g1czhhTzlqOVlxRFhrZjluQ3VOUmhQUXdHbmhoRFY3SUdzekdlZ2sxR3RCdlliWkFTc3VqOGduYzUtaGFlNk1fcENrTFZtX1U2bVE0aHNiaXM5aHJhQ0xZ?oc=5)
-
----
-
-### [Metanálise avalia doses de imunoterapia no câncer de pulmão - Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl83OUxzOWNndkpVY3hkcEFuVmVNZ1pRNmprVUZRVnpOT2g3WTZDUkRtMm5DdjRYbWJpY1JyU2huQVNpOGVXRGduMmhyWFVwSUppV3hfTHZ5eEZoaDZHb1daczFCMjNhUUlSOWZjQXF0a2xNaURRcTRpTjU3RERJMm02Z2hwNUxBbkNTNGdzTkdBWWpJ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl83OUxzOWNndkpVY3hkcEFuVmVNZ1pRNmprVUZRVnpOT2g3WTZDUkRtMm5DdjRYbWJpY1JyU2huQVNpOGVXRGduMmhyWFVwSUppV3hfTHZ5eEZoaDZHb1daczFCMjNhUUlSOWZjQXF0a2xNaURRcTRpTjU3RERJMm02Z2hwNUxBbkNTNGdzTkdBWWpJ?oc=5)
-
----
-
-### [Dor nas costas levou atriz da Globo a descobrir câncer; médico capixaba alerta para sintomas - Portal Tempo Novo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOODNYa1RsZ1NIelBua1BHRWJZQS1xUHpVRVp2bjN1NlpMeTFtMFJDN0VWTmdCRGxEc0I2QThkMFA3WVNTTHZ3cXdtQmgzNTU1aVZ5c21jSzVVOTVPandoUTdIV0hRWEphX2lxR2VoU29sTjg2M0duU25TRUxvVzdKVlZ2X0RyMWlmRnhSamRTbFd6LTlFSmhR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Portal Tempo Novo](https://news.google.com/rss/articles/CBMilwFBVV95cUxOODNYa1RsZ1NIelBua1BHRWJZQS1xUHpVRVp2bjN1NlpMeTFtMFJDN0VWTmdCRGxEc0I2QThkMFA3WVNTTHZ3cXdtQmgzNTU1aVZ5c21jSzVVOTVPandoUTdIV0hRWEphX2lxR2VoU29sTjg2M0duU25TRUxvVzdKVlZ2X0RyMWlmRnhSamRTbFd6LTlFSmhR?oc=5)
-
----
-
-### [Estudo associa cepa do EBV a risco de carcinoma nasofaríngeo - Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNemZBMGRKYWl6QkVZdm1nOHJJTTNlN015WVNjbWhaM2YxRllzN1dWVFhVR2lHSV8tMUItRjVmWVI4ZGE1cEJtT0pnTXBLek5nck5FbXR5M2gzMmJwU2kwREc4eEZpYnE0NEpjalpHZTdEREhJZGZ5c05kN1QyMGpUcWJ1TUJBeW1DUVZmOEw2QU9EanpPZmprU2RrWW5Wdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Relação: “carcinoma” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMingFBVV95cUxNemZBMGRKYWl6QkVZdm1nOHJJTTNlN015WVNjbWhaM2YxRllzN1dWVFhVR2lHSV8tMUItRjVmWVI4ZGE1cEJtT0pnTXBLek5nck5FbXR5M2gzMmJwU2kwREc4eEZpYnE0NEpjalpHZTdEREhJZGZ5c05kN1QyMGpUcWJ1TUJBeW1DUVZmOEw2QU9EanpPZmprU2RrWW5Wdw?oc=5)
 
 ---
 

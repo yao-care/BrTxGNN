@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre infecção urinária (urinary tract infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre infecção urinária (urinary tract infection). 7 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção urinária (urinary tract infection). 12 notícias, 6 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre infecção urinária (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre infecção urinária (urinary tract infection)?">
-<strong>infecção urinária (urinary tract infection)</strong> tem atualmente <strong>7 notícias</strong> e 6 medicamentos relacionados.
+<strong>infecção urinária (urinary tract infection)</strong> tem atualmente <strong>12 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «infecção urin
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (12)
+
+### [Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
+
+2026-12-21
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
+
+---
+
+### [Médico explica que ardência ao urinar após o sexo nem sempre é infecção urinária - PAIPEE -](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWpDdXVCaXktZjJheEFuRzY2aDE2YU1yTExHb1BfTkVVRDE2THZqMmwya2Z0a08wc1VFYVRHdjN2a2pPWmxib09nVnlMUEVyY1YtNkhaYVBzdWdOdy1jQUZlZFNwQjFHMmxrYS1MOUt2UG94eXN6N0JXWmFRXzlYYzhyS2RFNFhJR3pILUVvLTFCLWd4Z09XdVBkLU1oUDBtV3hSSW44ampWQ3JTV29QbU85T0I?oc=5)
+
+2026-12-21
+
+Fonte: [PAIPEE -](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWpDdXVCaXktZjJheEFuRzY2aDE2YU1yTExHb1BfTkVVRDE2THZqMmwya2Z0a08wc1VFYVRHdjN2a2pPWmxib09nVnlMUEVyY1YtNkhaYVBzdWdOdy1jQUZlZFNwQjFHMmxrYS1MOUt2UG94eXN6N0JXWmFRXzlYYzhyS2RFNFhJR3pILUVvLTFCLWd4Z09XdVBkLU1oUDBtV3hSSW44ampWQ3JTV29QbU85T0I?oc=5)
+
+---
+
+### [Ardência ao urinar após o sexo nem sempre é infecção urinária, afirma médico - BossaNews Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTZTRnZVR0s1TGl6eFRaTXl4VHBwMHlSNUxXZEVsQUtHS2owczFXb2NPTGt3YV9Ea3VTY21SVVJCME0wazBqNlQ4WHZXbVN3bDZESGNrMDlGMXptUU92OTFmWWhPRzd6VlF0OEM4LXdSdWJqMUFLVzhVck54U1hMeEFXTjFSQ0wzRHhoN2o4SFNxUE1GU3pDb1lwTVpDNUpsUkNn?oc=5)
+
+2026-12-21
+
+Fonte: [BossaNews Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTZTRnZVR0s1TGl6eFRaTXl4VHBwMHlSNUxXZEVsQUtHS2owczFXb2NPTGt3YV9Ea3VTY21SVVJCME0wazBqNlQ4WHZXbVN3bDZESGNrMDlGMXptUU92OTFmWWhPRzd6VlF0OEM4LXdSdWJqMUFLVzhVck54U1hMeEFXTjFSQ0wzRHhoN2o4SFNxUE1GU3pDb1lwTVpDNUpsUkNn?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5)
+
+---
+
+### [Com pneumonia e infecção urinária, José Sarney segue na UTI e estável - Meio News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmx5bW1xUkYteVBvdmtIa0FLemJ3V3hBZUd3MURDMTdkUGtTcDVnQ0haM3d3OFlZX2lCbVd2aG5HaTVsVXFaY1JPZ1VDVjdackszdk9Nb1pTVVFCZzM1MXl6ZXZKaTVaOExqNU9TUG9laVVCRml2UG5ia3J2SmcwSWx6RnA2RFFWa19taUJodFl1NW5qZ09JYTQ3VVM3Vk5YcFRySFNsSDN0b2pjQ2fSAa4BQVVfeXFMTWZseW1tcVJGLXlQb3ZrSGtBS3pid1d4QWVHdzFEQzE3ZFBrU3A1Z0NIWjN3dzhZWV9pQm1XdmhuR2k1bFVxWmNST2dVQ1Y3WnJLM3ZPTW9aU1VRQmczNTF5emV2Smk1WjhMajVPU1BvZWlVQkZpdlBuYmtydkpnMElsekZwNkRRVmtfbWlCaHRZdTVuamdPSWE0N1VTN1ZOWHBUckhTbEgzdG9qY0Nn?oc=5)
+
+2026-12-19
+
+Fonte: [Meio News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmx5bW1xUkYteVBvdmtIa0FLemJ3V3hBZUd3MURDMTdkUGtTcDVnQ0haM3d3OFlZX2lCbVd2aG5HaTVsVXFaY1JPZ1VDVjdackszdk9Nb1pTVVFCZzM1MXl6ZXZKaTVaOExqNU9TUG9laVVCRml2UG5ia3J2SmcwSWx6RnA2RFFWa19taUJodFl1NW5qZ09JYTQ3VVM3Vk5YcFRySFNsSDN0b2pjQ2fSAa4BQVVfeXFMTWZseW1tcVJGLXlQb3ZrSGtBS3pid1d4QWVHdzFEQzE3ZFBrU3A1Z0NIWjN3dzhZWV9pQm1XdmhuR2k1bFVxWmNST2dVQ1Y3WnJLM3ZPTW9aU1VRQmczNTF5emV2Smk1WjhMajVPU1BvZWlVQkZpdlBuYmtydkpnMElsekZwNkRRVmtfbWlCaHRZdTVuamdPSWE0N1VTN1ZOWHBUckhTbEgzdG9qY0Nn?oc=5)
+
+---
+
+### [José Sarney permanece na UTI em São Paulo para tratar broncopneumonia e infecção urinária - Fato Amazônico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkJkcHd3b2UzekR0UUFpcklIeWRya0NlZEY3NmhaNmhITGZWRllySldCb2ktYVNKd09aTXRNVnMybUdFSEllYnp1a1F3UUFvLTFmTENCTmRnc2x5aXc3Y2tVUWRiT052QmZwby1rOEhiNGFFajFJRXpfWW11TWljVkJ4bXM1Y0NZTmp0cDdQLWlmMWxVdFVrZW1UN3B2WkhtWllpaEE5UHI0OExRT0hhR1h1cmhuenBtcFdR?oc=5)
+
+2026-12-19
+
+Fonte: [Fato Amazônico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkJkcHd3b2UzekR0UUFpcklIeWRya0NlZEY3NmhaNmhITGZWRllySldCb2ktYVNKd09aTXRNVnMybUdFSEllYnp1a1F3UUFvLTFmTENCTmRnc2x5aXc3Y2tVUWRiT052QmZwby1rOEhiNGFFajFJRXpfWW11TWljVkJ4bXM1Y0NZTmp0cDdQLWlmMWxVdFVrZW1UN3B2WkhtWllpaEE5UHI0OExRT0hhR1h1cmhuenBtcFdR?oc=5)
+
+---
 
 ### [Veja o momento da chega de Sarney a hospital em São Paulo; Ex-presidente é diagnosticado com broncopneumonia e infecção urinária - John Cutrim](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNXJhd0xSVDlIdnN3eHN0NVU3YjdGQVJ2SVlGT0Z3UXd1QjlnQmNiSXFaMmkzYUZ0NS1pcE1Yb1lTTDlqSFNvR2s3VkZiYnpBTnlxM2RJNnJXQUNwdGJ4dXREZFhwcGR5Q1U1cHhjeFJBTXh1SDV0dWxhQ2laaXptR3Z0REZXaXpSSm1VZlNfZEZkc0tmSmhDZU9lMGxvby1mM2l6Q2ZydDhERWl1U1hSRFhlRUZPQzVUZUFOWXl6bG9rRTczcWlIQTJjLWNRQUpDcE5NRzAwODd0bk1nWmNDZVdFcFIzZw?oc=5)
 

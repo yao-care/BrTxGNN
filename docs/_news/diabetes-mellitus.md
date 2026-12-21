@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 12 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 13 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>12 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [O Hospital Geral Tam Minh Duc atualiza seus conhecimentos em diagnóstico por imagem, doenças cardiovasculares e diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOend1OVZzSUtnSmJZaFR0Q1V4eFQ3S0p0azYwTDc3YXZLVFdSRERFSWxGRmxuNHFrZ3BKZ3FidVFHQmN0cnRPU3cycHdHdmNFVm1mS2Q3YWpxTERPMEJlX1ZqMHF5TnhoX2hUZi1fdG5TM1RQUG1oVzZhaV9RcWxSaVJZYXRMQVRDdXlxVzhoTFhKVDN4ZlBndS1EQWhhZ1dnTEQzbU8yRnBMNkdIS3N5cHVocmluMTdCN01nNFdkX0ZhbWdVMkg1Qw?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOend1OVZzSUtnSmJZaFR0Q1V4eFQ3S0p0azYwTDc3YXZLVFdSRERFSWxGRmxuNHFrZ3BKZ3FidVFHQmN0cnRPU3cycHdHdmNFVm1mS2Q3YWpxTERPMEJlX1ZqMHF5TnhoX2hUZi1fdG5TM1RQUG1oVzZhaV9RcWxSaVJZYXRMQVRDdXlxVzhoTFhKVDN4ZlBndS1EQWhhZ1dnTEQzbU8yRnBMNkdIS3N5cHVocmluMTdCN01nNFdkX0ZhbWdVMkg1Qw?oc=5)
+
+---
 
 ### [Estudo acende alerta: 41% dos pacientes com diabetes apresentam sinais de comprometimento dos rins e 29,5% têm lesões na retina - Ceará Agora](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT29GNkNWOVZsa1o5cDFyWkJRMGw0VS1ILXFyamJxU3luLVVSRENjRjUxZ3FUVFdYY3VFNW5LRUJLTEZCVVo3QjRVX29DWERZQkNaYk8wTjRNaGRESE1fWk5XbVBNVXU4Z2tvY01QaC1QXzczdDZxNVhCNlR0UFBMYVI4WFlFc2tVNm1NWnJHVE9Sd2Z5OHFvWEE3aldVOHFGY0MtUjBvaVA0UmI1OUlCbXdpWFRxZmxuZTZib3k0R1NVbFNKSzFSRVBKcW9NeWhtbllwQkY2TjhUeGRFRmpMSm0wTXo?oc=5)
 

@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Notícias sobre ACARBOSE",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notícias sobre diabetes (diabetes mellitus)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -189,12 +189,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Notícias sobre Anastrozole",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/armodafinil/": [
@@ -249,12 +249,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Notícias sobre AZATHIOPRINE",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/baclofen/": [
@@ -288,7 +288,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -638,12 +638,12 @@
     {
       "url": "/news/clobutinol/",
       "title": "Notícias sobre Clobutinol",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notícias sobre infecção pulmonar (pneumonia)",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/clonazepam/": [
@@ -662,12 +662,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Notícias sobre Clopidogrel",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -873,7 +873,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/droperidol/": [
@@ -1120,16 +1120,33 @@
       "count": 2
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Notícias sobre GLUCAGON",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Notícias sobre Síndrome do intestino irritável (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
       "title": "Notícias sobre queda de cabelo (alopecia)",
       "count": 22
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Notícias sobre Síndrome do intestino irritável (irritable bowel syndrome)",
+      "count": 1
     }
   ],
   "/drugs/hemin/": [
@@ -1148,12 +1165,12 @@
     {
       "url": "/news/hesperidin/",
       "title": "Notícias sobre Hesperidin",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -1213,12 +1230,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "Notícias sobre Iodixanol",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1230,7 +1247,7 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
@@ -1240,7 +1257,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre artrose (osteoarthritis)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1378,7 +1395,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/lenvatinib/": [
@@ -1605,12 +1622,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Notícias sobre Micafungin",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notícias sobre infecção urinária (urinary tract infection)",
-      "count": 7
+      "count": 12
     }
   ],
   "/drugs/miconazole/": [
@@ -1713,12 +1730,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Notícias sobre Norfloxacin",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notícias sobre infecção urinária (urinary tract infection)",
-      "count": 7
+      "count": 12
     }
   ],
   "/drugs/nystatin/": [
@@ -1773,12 +1790,12 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notícias sobre Oxacillin",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notícias sobre infecção urinária (urinary tract infection)",
-      "count": 7
+      "count": 12
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -1915,12 +1932,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Notícias sobre PLERIXAFOR",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/prasugrel/": [
@@ -2046,12 +2063,12 @@
     {
       "url": "/news/relebactam/",
       "title": "Notícias sobre Relebactam",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notícias sobre infecção urinária (urinary tract infection)",
-      "count": 7
+      "count": 12
     }
   ],
   "/drugs/rifampicin/": [
@@ -2376,6 +2393,18 @@
       "count": 1
     }
   ],
+  "/drugs/tetracaine/": [
+    {
+      "url": "/news/tetracaine/",
+      "title": "Notícias sobre TETRACAINE",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Notícias sobre Síndrome do intestino irritável (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/tezacaftor/": [
     {
       "url": "/news/tezacaftor/",
@@ -2651,7 +2680,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/liver-sarcoma/",
@@ -2714,12 +2743,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Notícias sobre Zanubrutinib",
-      "count": 32
+      "count": 42
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
-      "count": 32
+      "count": 42
     }
   ],
   "/drugs/zolmitriptan/": [
