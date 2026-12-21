@@ -1,0 +1,128 @@
+---
+layout: default
+title: Omalizumabe
+parent: Apenas Predição do Modelo (L5)
+nav_order: 690
+evidence_level: L5
+indication_count: 9
+drugbank_id: DB00043
+monitor_inn: "Omalizumab"
+predicted_indications: ["bronchitis", "atopic eczema", "dermatitis", "bronchial neoplasm (disease)", "acne keloid", "acrodermatitis chronica atrophicans", "hydroa vacciniforme, familial", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"]
+last_modified_at: 2026-12-22
+description: "Omalizumabe: nova indicação prevista, bronquite (bronchitis) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 2)"
+---
+
+# Omalizumabe
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **9** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Omalizumabe: bronquite (bronchitis)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Omalizumabe é um anticorpo monoclonal que bloqueia a imunoglobulina E (IgE), usado principalmente em doenças alérgicas.
+O modelo TxGNN prevê que pode ser eficaz para **bronquite (bronchitis)**, mas a sustentação é fraca: há **2 ensaios clínicos** registrados, ambos de relevância apenas indireta, e **7 publicações**, em sua maioria revisões sobre asma.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | bronquite (bronchitis) |
+| Pontuação de Previsão TxGNN | 1.0000 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Omalizumabe (tradução não oficial): “Asma, Rinossinusite Crônica com Pólipos Nasais e Alergia Alimentar Mediada por IgE O omalizumabe inibe a ligação da IgE ao receptor de IgE de alta afinidade (FcεRI) na superfície de mastócitos, basófilos e células dendríticas, resultando na regulação negativa do FcεRI nessas células. Em asmáticos alérgicos, o tratamento com omalizumabe inibe a inflamação mediada por IgE, conforme evidenciado pela redução de eosinófilos no sangue e nos tecidos e pela redução de mediadores inflamatórios, incluindo IL-4, IL-5 e IL-13.” Texto original em inglês: "Asthma, Chronic Rhinosinusitis with Nasal Polyps, and IgE-Mediated Food Allergy Omalizumab inhibits the binding of IgE to the high-affinity IgE receptor (FcεRI) on the surface of mast cells, basophils, and dendritic cells, resulting in FcεRI down-regulation on these cells. In allergic asthmatics, treatment with omalizumab inhibits IgE-mediated inflammation, as evidenced by reduced blood and tissue eosinophils and reduced inflammatory mediators, including IL-4, IL-5, and IL-13." ([DailyMed: Xolair (omalizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d), versão de 2026-11-13; acessado em 2026-12-21). Segundo informações conhecidas, o omalizumabe é um anticorpo monoclonal humanizado que se liga à IgE livre, reduzindo a inflamação alérgica das vias aéreas.
+
+Qualquer benefício na bronquite viria, de forma plausível, da sobreposição com a inflamação alérgica ou eosinofílica das vias aéreas, observada na asma e na sobreposição asma-DPOC. Essa hipótese é apenas indireta: não há evidência direta em bronquite infecciosa ou crônica como tal.
+
+Um dos ensaios listados envolve bronquite eosinofílica persistente associada à asma, mas é muito pequeno (11 participantes) e a relevância para bronquite em geral é incerta. Por isso, o nível de evidência é L5: nenhum estudo citado avalia diretamente a bronquite como doença-alvo de forma conclusiva.
+
+## Evidências de Ensaios Clínicos
+
+| Número do Ensaio | Fase | Status | Participantes | Principais Achados |
+|---------|------|------|------|---------|
+| [NCT02049294](https://clinicaltrials.gov/study/NCT02049294) | Phase 2/3 | Concluído | 11 | Estudo duplo-cego controlado por placebo sobre o efeito poupador de corticoide do omalizumabe (redução da dose de prednisona) em pacientes com asma e bronquite eosinofílica. Muito pequeno; resultados não detalhados nos dados. |
+| [NCT02477332](https://clinicaltrials.gov/study/NCT02477332) | Phase 2 | Concluído | 382 | Estudo de busca de dose de QGE031 (composto anti-IgE) como terapia adicional em urticária crônica espontânea. Sem ligação confirmada com bronquite. |
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [35369622](https://pubmed.ncbi.nlm.nih.gov/35369622/) | 2022 | Coorte | Postepy Dermatol Alergol | Terapias biológicas, incluindo omalizumabe, podem ser úteis em pacientes de meia-idade ou idosos com asma alérgica grave e sobreposição com DPOC. |
+| [21121874](https://pubmed.ncbi.nlm.nih.gov/21121874/) | 2011 | Análise de segurança | Curr Med Res Opin | Análise agrupada da segurança do omalizumabe em crianças com asma alérgica. |
+| [16222080](https://pubmed.ncbi.nlm.nih.gov/16222080/) | 2005 | Revisão | Clin Rev Allergy Immunol | Omalizumabe reduz IgE livre e a inflamação das vias aéreas, sendo eficaz em asma persistente moderada a grave. |
+| [30196731](https://pubmed.ncbi.nlm.nih.gov/30196731/) | 2018 | Revisão | Expert Opin Pharmacother | Desafios no manejo da asma associada a doenças das vias aéreas induzidas pelo tabagismo, incluindo bronquite crônica. |
+| [26466493](https://pubmed.ncbi.nlm.nih.gov/26466493/) | 2015 | Revisão | Masui | Manejo pré-operatório de pacientes com asma brônquica ou bronquite crônica; menciona o omalizumabe para asma alérgica grave. |
+| [17663923](https://pubmed.ncbi.nlm.nih.gov/17663923/) | 2007 | Revisão | Allergol Immunopathol | Atualização sobre anticorpos monoclonais em pediatria. |
+| [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | Relato de caso | J Investig Allergol Clin Immunol | Caso raro de bronquite plástica após termoplastia brônquica. |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100680983 | XOLAIR | NOVARTIS BIOCIENCIAS S.A | Ativo |
+| 192160006 | OMLYCLO | CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARM | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- A previsão para bronquite não tem estudo que avalie diretamente a doença: os dados são indiretos (asma, sobreposição asma-DPOC) e os dois ensaios listados têm relevância limitada. Com isso, o nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Ensaios ou estudos observacionais em populações com bronquite bem definida (por exemplo, bronquite eosinofílica), com desfechos claros.
+- Detalhamento dos resultados do ensaio NCT02049294.
+- Dados de mecanismo de ação e de segurança (advertências e contraindicações da bula na ANVISA).
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xolair (omalizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

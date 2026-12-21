@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 23 de 23) |
-| Número de Registros | 23 (ativos: 23) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 21 de 21) |
+| Número de Registros | 21 (ativos: 21) |
 | DrugBank ID | [DB13928](https://go.drugbank.com/drugs/DB13928) |
 | Novas indicações previstas | Nenhuma |
 

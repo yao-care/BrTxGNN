@@ -1,0 +1,156 @@
+---
+layout: default
+title: Lamivudina
+parent: Apenas Predição do Modelo (L5)
+nav_order: 535
+evidence_level: L5
+indication_count: 5
+drugbank_id: DB00709
+monitor_inn: "Lamivudine"
+predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
+last_modified_at: 2026-12-22
+description: "Lamivudina: nova indicação prevista, Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 48 (ativos: 19)"
+---
+
+# Lamivudina
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **5** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Lamivudina: Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Lamivudina é um inibidor nucleosídico da transcriptase reversa (INTR), usado em medicamentos antivirais registrados no Brasil.
+O modelo TxGNN prevê que pode ser eficaz para a **síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome)**, atualmente com **0 ensaios clínicos** e **3 publicações** (estudos veterinários e pré-clínicos) apoiando esta direção.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) |
+| Pontuação de Previsão TxGNN | 0.9993 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 48) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Lamivudina (tradução não oficial): “A lamivudina é um agente antirretroviral. […] A lamivudina é um análogo de nucleosídeo sintético. Intracelularmente, a lamivudina é fosforilada em seu metabólito ativo 5′-trifosfato, o trifosfato de lamivudina (3TC-TP). O principal modo de ação do 3TC-TP é a inibição da transcriptase reversa (RT) do HIV-1 por meio da terminação da cadeia de DNA após a incorporação do análogo de nucleotídeo.” Texto original em inglês: "Lamivudine is an antiretroviral agent. […] Lamivudine is a synthetic nucleoside analogue. Intracellularly, lamivudine is phosphorylated to its active 5′-triphosphate metabolite, lamivudine triphosphate (3TC-TP). The principal mode of action of 3TC-TP is inhibition of HIV-1 reverse transcriptase (RT) via DNA chain termination after incorporation of the nucleotide analogue." ([DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8), versão de 2024-08-15; acessado em 2026-12-21). Segundo informações conhecidas, a lamivudina é um análogo nucleosídico que, após ser fosforilado à forma trifosfato ativa, termina a elongação do DNA viral ao ser incorporado pela transcriptase reversa.
+
+O vírus da imunodeficiência felina (FIV) é um lentivírus que se replica por transcriptase reversa, de modo semelhante ao HIV. Por isso, existe uma base mecanística plausível: diversos antirretrovirais ativos contra o HIV também atuam contra o FIV, e o gato é usado como modelo animal da infecção pelo HIV.
+
+Ressalva importante: a evidência disponível vem de estudos veterinários de combinações de antirretrovirais, em geral incluindo outros INTR (zidovudina, abacavir). A contribuição isolada da lamivudina não foi separada. Além disso, um dos estudos (2002) é um trabalho *in vitro* sobre replicação do FIV, e não um ensaio clínico em gatos.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [22816032](https://pubmed.ncbi.nlm.nih.gov/22816032/) | 2012 | Coorte | Viruses | Comparou zidovudina isolada, zidovudina + interferon-α humano recombinante, zidovudina + lamivudina e zidovudina + ácido valproico em gatos naturalmente infectados pelo FIV na fase assintomática tardia, com acompanhamento de 1 ano (clínica, carga viral, relação CD4+/CD8+) |
+| [25855689](https://pubmed.ncbi.nlm.nih.gov/25855689/) | 2016 | Coorte | Journal of Feline Medicine and Surgery | Acompanhamento de longo prazo (5 a 6 anos) de gatos infectados pelo FIV tratados com terapia antirretroviral iniciada com zidovudina |
+| [11684314](https://pubmed.ncbi.nlm.nih.gov/11684314/) | 2002 | Estudo pré-clínico (combinação antirretroviral) | Antiviral Research | Efeito combinado de zidovudina, lamivudina e abacavir na supressão da replicação *in vitro* do FIV |
+
+## Informações de Comercialização no Brasil
+
+Há registros válidos para lamivudina isolada (por exemplo, EPIVIR, LAMI, IQUEGO-LAMIVUDINA, FURP-LAMIVUDINA e FARMANGUINHOS-LAMIVUDINA) e para associações em doses fixas. Os registros de associações não descrevem a situação regulatória da lamivudina isolada. O texto de indicação aprovada não consta dos dados locais.
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 101070236 | EPIVIR | GLAXOSMITHKLINE BRASIL LTDA | Ativo |
+| 101070326 | TRIUMEQ | GLAXOSMITHKLINE BRASIL LTDA | Ativo |
+| 101070353 | DOVATO | GLAXOSMITHKLINE BRASIL LTDA | Ativo |
+| 101830155 | LAFEPE FUMARATO DE TENOFOVIR DESOPROXILA + LAMIVUDINA | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Ativo |
+| 101830157 | LAMIVUDINA + DOLUTEGRAVIR SÓDICO | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Ativo |
+| 102980245 | LAMI | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 102980517 | DUPLA | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 108840357 | IQUEGO-LAMIVUDINA | INDÚSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A - IQUEGO | Ativo |
+| 110390146 | FURP-LAMIVUDINA + ZIDOVUDINA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
+| 110390147 | FURP-LAMIVUDINA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
+| 110390233 | FUMARATO DE TENOFOVIR DESOPROXILA + LAMIVUDINA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
+| 110630056 | FARMANGUINHOS -LAMIVUDINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 110630057 | FAR-MANGUINHOS-LAMIVUDINA+ZIDOVUDINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 110630135 | FUMARATO DE TENOFOVIR DESOPROXILA+LAMIVUDINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 110630161 | LAMIVUDINA + DOLUTEGRAVIR SÓDICO | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 115240002 | DUPLIVIR | BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | Ativo |
+| 115240025 | LAMIVUDINA + DOLUTEGRAVIR SÓDICO | BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | Ativo |
+| 115240026 | TRIPLIVIR | BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | Ativo |
+| 124610002 | LAFEPE -ZIDOVUDINA + LAMIVUDINA | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Ativo |
+| 100250090 | EPIVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100250092 | BIOVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100250104 | ZEFFIX | GLAXO WELLCOME S/A | Cancelado |
+| 100250112 | TRIOVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100430025 | LAMIVUDINA (PORTARIA 344/98 LISTA C4) | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100430638 | LAMIDEN | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100430657 | ZIDOLAM | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 101070177 | TRIOVIR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101070214 | BIOVIR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101070255 | ZEFFIX | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101070261 | KIVEXA | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+
+A tabela mostra até 30 registros (os ativos primeiro), de 48 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+
+<!-- licenses:end -->
+
+Foram listados apenas os registros válidos de lamivudina isolada.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- A previsão tem pontuação alta (0,9993) e base mecanística plausível, mas as evidências se limitam a estudos veterinários e pré-clínicos em que a lamivudina aparece em combinação com outros antirretrovirais. Não há ensaios clínicos registrados. Trata-se de uma indicação veterinária, fora do escopo da regulação de medicamentos de uso humano da ANVISA.
+
+**Para prosseguir, é necessário:**
+- Estudos que isolem a contribuição da lamivudina no FIV, com desfechos clínicos e virológicos em gatos.
+- Dados de segurança e farmacocinética em felinos.
+- Dados de mecanismo de ação detalhados e as advertências e contraindicações da bula aprovada pela ANVISA.
+- Avaliação do enquadramento regulatório para uso veterinário.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

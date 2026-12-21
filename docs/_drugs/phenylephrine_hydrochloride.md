@@ -1,0 +1,148 @@
+---
+layout: default
+title: Phenylephrine Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 743
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB00388
+monitor_inn: "Phenylephrine"
+predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
+last_modified_at: 2026-12-22
+description: "Phenylephrine Hydrochloride: nova indicação prevista, doença da cavidade nasal (nasal cavity disease) (nível de evidência L5). Indicação original: VASOCONSTRITORES E HIPERTENSORES"
+---
+
+# Phenylephrine Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Phenylephrine Hydrochloride: doença da cavidade nasal (nasal cavity disease)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Fenilefrina (cloridrato de fenilefrina) é um agonista alfa-1 adrenérgico seletivo, com registros locais ligados a vasoconstritores e a produtos para sintomas de gripe e congestão.
+O modelo TxGNN prevê que pode ser eficaz para **doença da cavidade nasal (nasal cavity disease)**, atualmente com **nenhum ensaio clínico registrado** e **5 publicações** associadas a esta direção, nenhuma delas um estudo que avalie diretamente a fenilefrina como tratamento dessa condição.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | VASOCONSTRITORES E HIPERTENSORES; ANALGESICOS NAO NARCOTICOS; PRODUTO P.TERAPIA SINTOMATICA DA GRIPE; DESCONGESTIONANTES E ANTIALÉRGICOS |
+| Nova Indicação Prevista | doença da cavidade nasal (nasal cavity disease) |
+| Pontuação de Previsão TxGNN | 0.9997 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Phenylephrine Hydrochloride (tradução não oficial): “O cloridrato de fenilefrina é um agonista do receptor adrenérgico α-1.” Texto original em inglês: "Phenylephrine hydrochloride is an α-1 adrenergic receptor agonist." ([DailyMed: phenylephrine hydrochloride prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb7af81-62ec-4ae7-8055-89453f7a161d), versão de 2023-12-30; acessado em 2026-12-21). Segundo o conhecimento farmacológico geral, a fenilefrina estimula receptores alfa-1 adrenérgicos da vasculatura da mucosa nasal, causando vasoconstrição. Isso reduz edema e congestão da mucosa e pode diminuir o sangramento no campo cirúrgico.
+
+Esse mecanismo é plausível para doenças da cavidade nasal e já é amplamente conhecido (descongestionante tópico, preparo vasoconstritor em cirurgia endoscópica de seios paranasais). A pontuação muito alta é coerente com essa farmacologia, mas reflete em grande parte um uso já existente, e não um sinal realmente novo de reposicionamento.
+
+As publicações reunidas são indiretas: um relato de caso sobre toxicidade de cocaína e fenilefrina intranasais, um ensaio randomizado sobre ácido tranexâmico (não sobre fenilefrina), uma revisão sobre doenças inflamatórias do nariz, e estudos com um spray combinado (dexametasona + neomicina + polimixina B + fenilefrina). Como nenhum estudo avalia a fenilefrina isolada para esta doença, o nível de evidência é L5.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [25133491](https://pubmed.ncbi.nlm.nih.gov/25133491/) | 2014 | RCT | PloS one | Ensaio triplo-cego sobre ácido tranexâmico tópico no sangramento e na qualidade do campo cirúrgico em cirurgia endoscópica de seios paranasais por rinossinusite crônica; não avalia a fenilefrina diretamente |
+| [40899890](https://pubmed.ncbi.nlm.nih.gov/40899890/) | 2025 | Estudo experimental/clínico | Vestnik otorinolaringologii | Avaliação de segurança e eficácia do spray Polydexa com fenilefrina (produto combinado) na rinossinusite aguda |
+| [37970776](https://pubmed.ncbi.nlm.nih.gov/37970776/) | 2023 | Revisão | Vestnik otorinolaringologii | Abordagem patogenética das doenças inflamatórias do nariz e dos seios paranasais, com foco em reduzir hiperemia e edema da mucosa |
+| [37184554](https://pubmed.ncbi.nlm.nih.gov/37184554/) | 2023 | Observacional/diagnóstico | Vestnik otorinolaringologii | Estado endoscópico da mucosa nasal após terapia local com spray Polydexa com fenilefrina (combinação) em doenças crônicas da cavidade nasal |
+| [7378007](https://pubmed.ncbi.nlm.nih.gov/7378007/) | 1980 | Relato de caso | Archives of Ophthalmology | Toxicidade da cocaína intranasal durante dacriocistorrinostomia, com reação adicional à fenilefrina intranasal em um paciente |
+
+## Informações de Comercialização no Brasil
+
+Foram compilados 20 registros, podendo a lista ser parcial. Principais registros:
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102351462 | MALEATO DE BRONFENIRAMINA + CLORIDRATO DE FENILEFRINA | Ativo |
+| 102980169 | FENILEFRIN | Ativo |
+| 103850005 | BIALERGE | Ativo |
+| 118190203 | MULTIGRIP MAX | Ativo |
+| 143810096 | CIMEGRIPE DIA | Ativo |
+| 155840543 | NEOLEFRIN DIA | Ativo |
+| 155840646 | MALEATO DE BRONFENIRAMINA + CLORIDRATO DE FENILEFRINA | Ativo |
+| 155840651 | MALEATO DE BRONFENIRAMINA + CLORIDRATO DE FENILEFRINA | Ativo |
+| 155840659 | HISCONGEX | Ativo |
+| 173900006 | NALDECON DIA | Ativo |
+| 173900012 | NALDECON MULTI | Ativo |
+| 178170864 | FLUVIRAL DIA | Ativo |
+| 178170866 | CORISTINA DIA | Ativo |
+| 178170944 | DESCON | Ativo |
+| 178170945 | CORISTINA D CONGEST | Ativo |
+| 178170950 | CORISTINA D CONGEST | Ativo |
+| 178170955 | CORISTINA D CONGEST | Ativo |
+| 178170957 | BENEDESC PLUS | Ativo |
+| 178170961 | DESCON | Ativo |
+| 155840563 | RESFRYNEO DUO | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+Observação da literatura compilada: um relato de caso descreveu reação adversa à fenilefrina intranasal, associada ao uso concomitante de cocaína intranasal.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão é farmacologicamente plausível, mas não há ensaios clínicos registrados nem estudo que avalie diretamente a fenilefrina isolada na doença da cavidade nasal. A pontuação alta reflete sobretudo um uso já conhecido, e os dados de segurança da bula não estão disponíveis.
+
+**Para prosseguir, é necessário:**
+- Obter e analisar a bula na ANVISA (advertências e contraindicações)
+- Complementar os dados de mecanismo de ação
+- Buscar estudos clínicos que avaliem diretamente a fenilefrina (isolada) em doenças específicas da cavidade nasal
+- Definir qual condição nasal e qual via de administração seriam o foco de um eventual reposicionamento
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: phenylephrine hydrochloride prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb7af81-62ec-4ae7-8055-89453f7a161d) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

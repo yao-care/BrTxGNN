@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 57) |
-| Número de Registros | 57 (ativos: 53) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 52 de 56) |
+| Número de Registros | 56 (ativos: 52) |
 | DrugBank ID | [DB06292](https://go.drugbank.com/drugs/DB06292) |
 | Novas indicações previstas | Nenhuma |
 

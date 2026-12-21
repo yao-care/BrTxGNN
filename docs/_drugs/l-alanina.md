@@ -1,0 +1,128 @@
+---
+layout: default
+title: L-Alanina
+parent: Apenas Predição do Modelo (L5)
+nav_order: 516
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB00160
+monitor_inn: "Alanine"
+predicted_indications: ["gastroparesis (disease)"]
+last_modified_at: 2026-12-22
+description: "L-Alanina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 21 (ativos: 5)"
+---
+
+# L-Alanina
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## L-Alanina: gastroparesia (gastroparesis (disease))
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+L-alanina é um aminoácido não essencial, presente em Brasil apenas em produtos combinados de nutrição parenteral e suplementação de aminoácidos.
+O modelo TxGNN prevê que pode ser eficaz para **gastroparesia (gastroparesis)**, mas atualmente há **0 ensaios clínicos** e **3 publicações** apenas indiretamente relacionadas, sem estudo que avalie o fármaco nessa condição.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | gastroparesia (gastroparesis (disease)) |
+| Pontuação de Previsão TxGNN | 0.9937 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 21) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Atualmente, não há dados detalhados sobre o mecanismo de ação da L-alanina. Os dados compilados para este relatório não sustentam nenhum vínculo mecanístico crível entre o fármaco e a motilidade gástrica ou a neuropatia autonômica diabética.
+
+Sabe-se que a L-alanina participa do ciclo glicose-alanina e da gliconeogênese, o que poderia, em tese, ter alguma relação com o controle glicêmico no diabetes, fator associado à gastroparesia. Trata-se, porém, de uma hipótese especulativa, não de um mecanismo validado para esta condição. A pontuação elevada do TxGNN é apenas uma previsão do modelo.
+
+As três publicações recuperadas tratam de complicações hepáticas do diabetes e de distúrbios gastrointestinais e hepáticos na doença renal terminal. Nenhuma avalia a L-alanina nem o tratamento da gastroparesia; parecem ter sido encontradas pela coocorrência de diabetes e problemas gastrointestinais, e não por evidência da relação entre fármaco e doença.
+
+## Evidências da Literatura
+
+Estas publicações mencionam a gastroparesia apenas como condição associada e não estudam a L-alanina.
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [33763324](https://pubmed.ncbi.nlm.nih.gov/33763324/) | 2021 | Relato de caso/Revisão | Cureus | Hepatopatia glicogênica em adulta com diabetes tipo 1 complicado por gastroparesia; não avalia L-alanina |
+| [26315331](https://pubmed.ncbi.nlm.nih.gov/26315331/) | 2016 | Revisão | Diabetic Medicine | Hepatosclerose diabética como possível complicação microvascular do diabetes |
+| [10926110](https://pubmed.ncbi.nlm.nih.gov/10926110/) | 2000 | Revisão | Advances in Renal Replacement Therapy | Distúrbios gastrointestinais e hepáticos na doença renal terminal, incluindo maior frequência de gastroparesia |
+
+## Informações de Comercialização no Brasil
+
+Há 21 registros nos dados locais, dos quais 5 válidos e 16 cancelados. Todos são produtos combinados (soluções de aminoácidos para nutrição parenteral); nenhum é de L-alanina isolada. Os registros válidos são:
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100410131 | NEPHROTECT | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100410133 | AMINOSTERIL N-HEPA 8% | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100419935 | AMINOVEN | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100419938 | KABIVEN | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 106830098 | PRIMENE | BAXTER HOSPITALAR LTDA | Ativo |
+| 100410027 | AMINOSTERIL 800 | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410036 | AMINOPED 10% | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410040 | AMINOSTERIL 10% SS + GLICOSE | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410042 | AMINOSTERIL 10% COM ELETRÓLITOS E SEM CARBOIDRATOS + GLICOSE | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100850075 | HEPAMINO | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 100850136 | AMINOPLASMAL | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 101620113 | SORAMIN | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 106830157 | OLICLINOMEL | BAXTER HOSPITALAR LTDA | Cancelado |
+| 142770012 | CELEMIN TM 10 PLUS | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770014 | PNA TM 16 | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770016 | CELEMIN TM NEPHRO 5% E 7% | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770017 | CELEMIN TM HEPA 5% E 8% | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770018 | TNA | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770019 | CELEMIN TM 5 S | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770026 | CELEMIN TM - 10 POLIAMINOÁCIDOS | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+| 142770031 | CELEMIN TM 5-S-E | CLARIS PRODUTOS FARMACÊUTICOS DO BRASIL LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem estudos que avaliem a L-alanina na gastroparesia, e o mecanismo de ação é desconhecido. A previsão do modelo, apesar da pontuação alta, não tem respaldo em evidências reais (nível L5).
+
+**Para prosseguir, é necessário:**
+- Obter os dados de mecanismo de ação da L-alanina (por exemplo, no DrugBank) e avaliar um vínculo plausível com a motilidade gástrica
+- Baixar e analisar a bula na ANVISA para completar as informações de advertências e contraindicações, hoje ausentes
+- Realizar busca dirigida de estudos pré-clínicos e clínicos sobre L-alanina ou aminoácidos na gastroparesia
+- Avaliar a compatibilidade das vias de administração, já que os produtos locais são combinações de nutrição parenteral
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

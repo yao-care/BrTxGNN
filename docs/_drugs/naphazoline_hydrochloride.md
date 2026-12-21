@@ -1,0 +1,134 @@
+---
+layout: default
+title: Naphazoline Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 647
+evidence_level: L5
+indication_count: 10
+drugbank_id: DB06711
+monitor_inn: "Naphazoline"
+predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "primary hereditary glaucoma", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "open-angle glaucoma", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
+last_modified_at: 2026-12-22
+description: "Naphazoline Hydrochloride: nova indicação prevista, hipotricose simples do couro cabeludo (hypotrichosis simplex of the scalp) (nível de evidência L5)."
+---
+
+# Naphazoline Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **10** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Naphazoline Hydrochloride: hipotricose simples do couro cabeludo (hypotrichosis simplex of the scalp)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Cloridrato de nafazolina é um vasoconstritor tópico, com registros no Brasil como descongestionante nasal e oftálmico.
+O modelo TxGNN prevê que pode ser eficaz para **hipotricose simples do couro cabeludo (hypotrichosis simplex of the scalp)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** que apoiem esta direção: trata-se apenas de uma previsão do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | DESCONGESTIONANTES NASAIS TOPICOS; DESCONGESTIONATES OFTALMICOS |
+| Nova Indicação Prevista | hipotricose simples do couro cabeludo (hypotrichosis simplex of the scalp) |
+| Pontuação de Previsão TxGNN | 0.9983 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Naphazoline Hydrochloride é (tradução não oficial): “Agonista alfa do receptor adrenérgico”. Texto original em inglês: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; acessado em 2026-12-21). Sabe-se que a nafazolina é um agonista alfa-adrenérgico de uso tópico, com efeito vasoconstritor.
+
+Não há mecanismo plausível estabelecido que ligue a vasoconstrição ao crescimento de cabelo. A hipotricose simples é um distúrbio genético do folículo piloso, sem expectativa de resposta à vasoconstrição. Além disso, a vasoconstrição tenderia a reduzir a perfusão do couro cabeludo, o oposto do que ocorre com vasodilatadores como o minoxidil.
+
+A pontuação alta deve ser lida com cautela: o modelo também prevê benefício em condições de fenótipos opostos (hipotricose, alopecia e hipertricose), o que sugere artefatos de rede e não um mecanismo biológico real. A pontuação é apenas um sinal computacional, sem respaldo clínico ou da literatura.
+
+## Informações de Comercialização no Brasil
+
+A lista abaixo pode ser parcial: há pelo menos 20 registros nos dados compilados, dos quais 19 válidos e 1 cancelado.
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102350718 | CLORIDRATO DE NAFAZOLINA | Ativo |
+| 103920240 | FLUIDSORO | Ativo |
+| 104400183 | NOVO RINO | Ativo |
+| 105350147 | CLORIDRATO DE NAFAZOLINA | Ativo |
+| 105350152 | NOVOSORO NF | Ativo |
+| 105710169 | CLORIDRATO DE NAFAZOLINA | Ativo |
+| 105730050 | SORINE | Ativo |
+| 109740247 | SINUSTRAT VASOCONSTRICTOR | Ativo |
+| 115600168 | AD SORO | Ativo |
+| 117170006 | SORINAN | Ativo |
+| 118190225 | MULTISORO ADULTO | Ativo |
+| 143810024 | NARIX | Ativo |
+| 144930065 | CLORIDRATO DE NAFAZOLINA | Ativo |
+| 144930079 | NAFAXYL | Ativo |
+| 154230128 | SONARIN | Ativo |
+| 155840127 | NEOSORO | Ativo |
+| 162410021 | SORISMA N | Ativo |
+| 167730272 | COLÍRIO LEGRAND | Ativo |
+| 186200002 | COLÍRIO MOURA BRASIL | Ativo |
+| 100681090 | CLAROFT | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+Observação baseada nos dados compilados: a nafazolina costuma ser usada com cautela em glaucoma de ângulo estreito, pelo risco de dilatação pupilar e fechamento do ângulo.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem publicações que estudem diretamente a hipotricose simples do couro cabeludo, e o mecanismo conhecido (vasoconstrição) não sustenta benefício. A previsão permanece como hipótese computacional (nível L5).
+
+**Para prosseguir, é necessário:**
+- Obter e analisar a bula na ANVISA (advertências e contraindicações)
+- Levantar dados de mecanismo de ação (por exemplo, no DrugBank)
+- Demonstrar uma hipótese mecanística plausível e evidência pré-clínica para folículo piloso
+- Avaliar a compatibilidade de via de administração e forma farmacêutica para uso no couro cabeludo
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

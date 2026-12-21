@@ -1,0 +1,116 @@
+---
+layout: default
+title: Imipramine Hydrochloride
+parent: Evidência Moderada (L3-L4)
+nav_order: 476
+evidence_level: L3
+indication_count: 7
+drugbank_id: DB00458
+monitor_inn: "Imipramine"
+predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "benign paroxysmal torticollis of infancy", "obsessive-compulsive disorder"]
+last_modified_at: 2026-12-22
+description: "Imipramine Hydrochloride: nova indicação prevista, Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder) (nível de evidência L3)."
+---
+
+# Imipramine Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L3** | Indicações previstas: **7** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Imipramine Hydrochloride: Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Imipramina é um antidepressivo tricíclico que inibe a recaptação de noradrenalina e serotonina.
+O modelo TxGNN prevê que pode ser útil para o **Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)**,
+atualmente com **0 ensaios clínicos registrados** e **19 publicações** relacionadas (principalmente revisões e estudos pequenos), sem estudo robusto que confirme a eficácia.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIDEPRESSIVOS |
+| Nova Indicação Prevista | Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder) |
+| Pontuação de Previsão TxGNN | 0.9990 |
+| Nível de Evidência | L3 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Decisão Recomendada | Proceed with Guardrails |
+
+## Por que Esta Previsão é Razoável?
+
+Os dados compilados para este relatório não trazem o mecanismo de ação registrado. Segundo o conhecimento farmacológico geral, a imipramina inibe a recaptação de noradrenalina e serotonina. O reforço da transmissão noradrenérgica em circuitos pré-frontais é um mecanismo plausível para o controle dos sintomas de TDAH, compartilhado com a atomoxetina e outros agentes noradrenérgicos. Esse vínculo é inferido da farmacologia geral, não do registro fornecido.
+
+Os antidepressivos tricíclicos são historicamente descritos como tratamento de segunda linha no TDAH, sobretudo após falha dos estimulantes. A literatura reunida cita imipramina e desipramina como opções, e há estudo sobre o efeito da imipramina no EEG de crianças com TDAH que não responderam a estimulantes. Contudo, preocupações cardiovasculares e anticolinérgicas limitam o uso.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Há 19 publicações associadas. Predominam revisões e relatos antigos; os mais relevantes:
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [34002501](https://pubmed.ncbi.nlm.nih.gov/34002501/) | 2021 | Meta-análise em rede (revisão guarda-chuva) | World Psychiatry | Eficácia e aceitabilidade de intervenções farmacológicas, psicossociais e de estimulação cerebral em transtornos mentais de crianças e adolescentes |
+| [32982805](https://pubmed.ncbi.nlm.nih.gov/32982805/) | 2020 | Meta-revisão | Frontiers in Psychiatry | Eficácia, tolerabilidade e suicidalidade de antidepressivos em crianças e adolescentes, incluindo TDAH |
+| [10790990](https://pubmed.ncbi.nlm.nih.gov/10790990/) | 1999 | Revisão | Evidence Report/Technology Assessment | Eficácia e segurança de tratamentos farmacológicos e não farmacológicos do TDAH |
+| [12270803](https://pubmed.ncbi.nlm.nih.gov/12270803/) | 2002 | Revisão | Adolescent Medicine | Revisão da psicofarmacologia do TDAH em adolescentes; cita imipramina, desipramina e nortriptilina entre os antidepressivos tricíclicos |
+| [17078784](https://pubmed.ncbi.nlm.nih.gov/17078784/) | 2006 | Coorte | Expert Review of Neurotherapeutics | Topografia de P300 para escolher o tratamento; inibidores não seletivos de noradrenalina (desipramina, imipramina) podem ser eficazes |
+| [18304665](https://pubmed.ncbi.nlm.nih.gov/18304665/) | 2008 | Estudo clínico | Int J Psychophysiology | Efeitos da imipramina no EEG de crianças com TDAH não responsivas a estimulantes |
+| [6487858](https://pubmed.ncbi.nlm.nih.gov/6487858/) | 1984 | Estudo experimental | Br J Clin Psychology | Crianças hiperativas em uso de imipramina ou metilfenidato em tarefa de aprendizado dependente de estado |
+| [6849467](https://pubmed.ncbi.nlm.nih.gov/6849467/) | 1983 | Não classificado | Am J Psychiatry | Publicação sobre imipramina no transtorno de déficit de atenção (sem resumo disponível) |
+| [1938802](https://pubmed.ncbi.nlm.nih.gov/1938802/) | 1991 | Relato de caso | J Am Acad Child Adolesc Psychiatry | Tratamento com imipramina de TDAH em criança com síndrome do X frágil |
+| [31776871](https://pubmed.ncbi.nlm.nih.gov/31776871/) | 2019 | Revisão | CNS Drugs | Interações medicamentosas farmacocinéticas de agentes usados no TDAH |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102980023 | IMIPRA | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança. Como observação geral, o uso de tricíclicos em TDAH é limitado por preocupações cardiovasculares e anticolinérgicas. Não foram encontradas interações medicamentosas nos dados compilados.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Proceed with Guardrails**
+
+**Justificativa:**
+- A previsão tem pontuação alta e mecanismo plausível, com literatura que descreve o uso histórico de imipramina em TDAH, mas sem ensaios clínicos registrados e com evidência baseada em revisões e estudos pequenos e antigos. Não há dados de segurança da bula, o que exige cautela.
+
+**Para prosseguir, é necessário:**
+- Obter e analisar a bula da ANVISA (advertências e contraindicações)
+- Complementar os dados do mecanismo de ação
+- Avaliar a segurança cardiovascular e anticolinérgica, sobretudo em crianças
+- Realizar revisão sistemática dos estudos controlados de imipramina em TDAH e comparar com alternativas estabelecidas (estimulantes, atomoxetina)
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

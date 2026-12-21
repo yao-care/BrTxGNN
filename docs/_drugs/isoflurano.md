@@ -1,0 +1,118 @@
+---
+layout: default
+title: Isoflurano
+parent: Apenas Predição do Modelo (L5)
+nav_order: 502
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00753
+monitor_inn: "Isoflurane"
+predicted_indications: ["Prinzmetal angina", "Tourette syndrome", "manic bipolar affective disorder", "trichotillomania", "dysthymic disorder", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder"]
+last_modified_at: 2026-12-22
+description: "Isoflurano: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). No Brasil, registros na ANVISA: 7 (ativos: 2)"
+---
+
+# Isoflurano
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **7** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Isoflurano: Angina de Prinzmetal (Prinzmetal angina)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Isoflurano é um anestésico geral inalatório volátil, registrado no Brasil por meio de licenças de produtos de ingrediente único.
+O modelo TxGNN prevê que pode ser eficaz para **Angina de Prinzmetal (Prinzmetal angina)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se de uma previsão exclusivamente do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Angina de Prinzmetal (Prinzmetal angina) |
+| Pontuação de Previsão TxGNN | 0.9967 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 7) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Isoflurano é (tradução não oficial): “Modulador positivo do receptor de glicina (alfa-1/beta); modulador alostérico positivo do receptor GABA-A; canal aniônico; Abridor do membro 10 da subfamília K de canais de potássio; Abridor do membro 18 da subfamília K de canais de potássio”. Texto original em inglês: "Glycine receptor (alpha-1/beta) positive modulator; GABA-A receptor; anion channel positive allosteric modulator; Potassium channel subfamily K member 10 opener; Potassium channel subfamily K member 18 opener" ([ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256), CC BY-SA 3.0; acessado em 2026-12-21). Sabe-se, de forma geral, que anestésicos voláteis têm efeitos vasodilatadores e modulam o fluxo de cálcio no músculo liso vascular.
+
+Essa propriedade poderia, em teoria, se relacionar ao vasoespasmo coronariano, que é a base da angina de Prinzmetal. O isoflurano também causa vasodilatação coronariana, e o debate sobre o "roubo coronariano" é uma preocupação de segurança em cardiopatia isquêmica, o que sugere que o fármaco interage com a circulação coronariana.
+
+Ainda assim, este vínculo é especulativo. Não há ensaios clínicos nem publicações que estudem o isoflurano nesta doença, e o fármaco é de uso agudo, inalatório e restrito ao ambiente hospitalar, o que o torna pouco adequado a uma condição vasospástica recorrente.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100630222 | ISOFLURANO | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 102980130 | ISOFORINE | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 100630216 | ISORAN | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 100630248 | ISOIHN | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 105530156 | FORANE | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Cancelado |
+| 106460182 | ISOFLURANO | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Cancelado |
+| 106830113 | ISOTHANE | BAXTER HOSPITALAR LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+Dos 7 registros de ingrediente único, 2 estão válidos e 5 cancelados.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão para angina de Prinzmetal baseia-se apenas na pontuação do modelo, sem nenhum ensaio clínico ou publicação, o que corresponde ao nível L5. Além disso, o efeito vasodilatador do isoflurano e a discussão sobre roubo coronariano geram preocupação de segurança em doença cardíaca isquêmica.
+
+**Para prosseguir, é necessário:**
+- Estudos pré-clínicos que testem o isoflurano em modelos de vasoespasmo coronariano
+- Dados do mecanismo de ação do fármaco
+- Advertências e contraindicações da bula aprovada pela ANVISA, ainda não disponíveis nos dados compilados
+- Avaliação da viabilidade de uma via de administração inalatória hospitalar para uma condição recorrente
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

@@ -1,0 +1,165 @@
+---
+layout: default
+title: Zidovudina
+parent: Apenas Predição do Modelo (L5)
+nav_order: 1000
+evidence_level: L5
+indication_count: 4
+drugbank_id: DB00495
+monitor_inn: "Zidovudine"
+predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
+last_modified_at: 2026-12-22
+description: "Zidovudina: nova indicação prevista, Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 5)"
+---
+
+# Zidovudina
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **4** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Zidovudina: Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Zidovudina é um inibidor nucleosídico da transcriptase reversa (ITRN), conhecido como antirretroviral.
+O modelo TxGNN prevê que pode ser eficaz para **infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection)**,
+atualmente com **0 ensaios clínicos** e **20 publicações** associadas a esta direção, quase todas em modelos animais ou in vitro.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) |
+| Pontuação de Previsão TxGNN | 0.9996 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 37) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Zidovudina (tradução não oficial): “A zidovudina é um agente antirretroviral. […] A zidovudina é um análogo de nucleosídeo sintético. Intracelularmente, a zidovudina é fosforilada em seu metabólito ativo 5′-trifosfato, o trifosfato de zidovudina (ZDV-TP). O principal modo de ação do ZDV-TP é a inibição da transcriptase reversa (RT) por meio da terminação da cadeia de DNA após a incorporação do análogo de nucleotídeo.” Texto original em inglês: "Zidovudine is an antiretroviral agent. […] Zidovudine is a synthetic nucleoside analogue. Intracellularly, zidovudine is phosphorylated to its active 5′-triphosphate metabolite, zidovudine triphosphate (ZDV-TP). The principal mode of action of ZDV-TP is inhibition of reverse transcriptase (RT) via DNA chain termination after incorporation of the nucleotide analogue." ([DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84), versão de 2024-11-13; acessado em 2026-12-21). Segundo informações conhecidas, a zidovudina é um análogo da timidina que, depois de fosforilado, é incorporado ao DNA proviral e interrompe o alongamento da cadeia, bloqueando a transcriptase reversa.
+
+O vírus da imunodeficiência símia (SIV) e o HIV são lentivírus que compartilham uma transcriptase reversa semelhante. Por isso, é mecanisticamente plausível que a zidovudina iniba a replicação do SIV, o que é refletido em estudos com macacos.
+
+Ressalva importante: o SIV é um modelo animal de uma doença (HIV) que já é tratada com zidovudina em humanos. Trata-se, portanto, de uma ferramenta de pesquisa pré-clínica, e não de uma nova indicação humana a ser desenvolvida.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Os estudos abaixo são os mais relevantes entre os disponíveis. Todos são pré-clínicos (macacos) ou revisões; não há ensaios clínicos randomizados em humanos para esta doença.
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [7690823](https://pubmed.ncbi.nlm.nih.gov/7690823/) | 1993 | Estudo animal | J Infect Dis | Zidovudina iniciada 1 a 72 h após inoculação de SIV em macacos rhesus, por 28 dias, comparada a controles com solução salina |
+| [7695293](https://pubmed.ncbi.nlm.nih.gov/7695293/) | 1995 | Estudo animal | Antimicrob Agents Chemother | Zidovudina oral imediata em filhotes de macaco infectados preveniu a infecção ou reduziu a carga viral e o início rápido da AIDS |
+| [19240457](https://pubmed.ncbi.nlm.nih.gov/19240457/) | 2009 | Estudo animal | AIDS | Profilaxia pós-exposição com zidovudina, lamivudina e indinavir após exposição vaginal ao vírus em macacos |
+| [7848683](https://pubmed.ncbi.nlm.nih.gov/7848683/) | 1994 | Estudo animal | AIDS Res Hum Retroviruses | Efeito da zidovudina na carga viral durante a infecção aguda em macacos cynomolgus expostos ao SIVmac251 |
+| [2016686](https://pubmed.ncbi.nlm.nih.gov/2016686/) | 1991 | Estudo animal | J Acquir Immune Defic Syndr | Zidovudina e 3'-fluorotimidina não preveniram a infecção por SIV em macacos; a fluorotimidina foi cerca de dez vezes mais potente em atrasar o antígeno viral |
+| [9021180](https://pubmed.ncbi.nlm.nih.gov/9021180/) | 1997 | Estudo animal | Antimicrob Agents Chemother | Mutante de SIV resistente à zidovudina (Q151M) causou AIDS em macacos recém-nascidos |
+| [14610172](https://pubmed.ncbi.nlm.nih.gov/14610172/) | 2003 | Estudo animal | J Virol | Efeito da profilaxia antirretroviral precoce na proliferação de linfócitos na infecção primária de macacos |
+| [16973590](https://pubmed.ncbi.nlm.nih.gov/16973590/) | 2006 | Estudo animal | J Virol | Queda viral rápida em macacos infectados por SIV com terapia antirretroviral quádrupla |
+| [24777106](https://pubmed.ncbi.nlm.nih.gov/24777106/) | 2014 | Estudo animal | Antimicrob Agents Chemother | Terapia antirretroviral intensificada melhorou a cinética de queda viral em macacos infectados com RT-SHIV |
+| [11020686](https://pubmed.ncbi.nlm.nih.gov/11020686/) | 2000 | Revisão | Ann Emerg Med | Profilaxia pós-exposição ao HIV, com apoio indireto de estudos em animais |
+
+## Informações de Comercialização no Brasil
+
+Há registros válidos de zidovudina isolada e em combinação com lamivudina. Os registros locais compilados não trazem texto de indicação aprovada nem forma farmacêutica. A lista abaixo mostra apenas os registros válidos de produtos de componente único.
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 102980127 | ZIDOVIR | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 110390146 | FURP-LAMIVUDINA + ZIDOVUDINA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
+| 110630048 | FAR-MANGUINHOS ZIDOVUDINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 110630057 | FAR-MANGUINHOS-LAMIVUDINA+ZIDOVUDINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
+| 124610002 | LAFEPE -ZIDOVUDINA + LAMIVUDINA | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Ativo |
+| 100250077 | RETROVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100250092 | BIOVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100250112 | TRIOVIR | GLAXO WELLCOME S/A | Cancelado |
+| 100430575 | ZIDIX | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100430657 | ZIDOLAM | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 101070177 | TRIOVIR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101070192 | RETROVIR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101070214 | BIOVIR | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 101830091 | LAFEPE LAMIVUDINA | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Cancelado |
+| 101830143 | LAFEPE ZIDOVUDINA | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO G | Cancelado |
+| 101910260 | ZIDOVUDINA (PORT 344/98 L-C4) | THERASKIN FARMACEUTICA LTDA. | Cancelado |
+| 102980228 | VIR-COMPLEX | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Cancelado |
+| 103700165 | VIROZID | LABORATÓRIO TEUTO BRASILEIRO S/A | Cancelado |
+| 104970161 | UNIZIDOVUDAX | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Cancelado |
+| 104971172 | LAZID | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Cancelado |
+| 107150146 | ZIVUDIN | CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTD | Cancelado |
+| 108580095 | PROVUDIR | PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA. | Cancelado |
+| 108580174 | PROZIDOLAM | PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA. | Cancelado |
+| 108840308 | IQUEGO-ZIDOVUDINA | INDÚSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A - IQUEGO | Cancelado |
+| 108840365 | IQUEGO-LAMIVUDINA + ZIDOVUDINA | INDÚSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A - IQUEGO | Cancelado |
+| 109860033 | ZIDOVIRAL | IBFARMA INDUSTRIA DE BIOTECNOLOGIA FTCA LTDA. | Cancelado |
+| 110390121 | FURP - ZIDOVUDINA | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Cancelado |
+| 110500043 | LIFAL- ZIDOVUDINA | LAB INDL FTCO ALAGOAS SA - LIFAL | Cancelado |
+| 112090106 | FUNED-ZIDOVUDINA | FUNDAÇÃO EZEQUIEL DIAS - FUNED | Cancelado |
+| 112090111 | FUNED - LAMIVUDINA + ZIDOVUDINA | FUNDAÇÃO EZEQUIEL DIAS - FUNED | Cancelado |
+
+A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+Observação dos dados compilados: não foram encontradas interações medicamentosas registradas. Em gatos infectados pelo vírus da leucemia felina, a zidovudina mostrou toxicidade (anemia), o que sugere atenção à toxicidade hematológica.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- A previsão se apoia apenas em estudos pré-clínicos em macacos, sem ensaios clínicos e sem estudo que represente uma nova indicação humana. O SIV é um modelo de pesquisa de uma doença já tratada com zidovudina, e o nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Esclarecer se a previsão tem algum valor como alvo de reposicionamento humano, ou se serve apenas como modelo de pesquisa
+- Obter dados de mecanismo de ação (MOA) em fonte como o DrugBank
+- Baixar e analisar a bula da ANVISA para advertências e contraindicações, atualmente ausentes e que bloqueiam a triagem de segurança
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

@@ -1,0 +1,115 @@
+---
+layout: default
+title: Remimazolam Besylate
+parent: Apenas Predição do Modelo (L5)
+nav_order: 814
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB12404
+monitor_inn: "Remimazolam"
+predicted_indications: ["insomnia (disease)", "alcohol withdrawal delirium"]
+last_modified_at: 2026-12-22
+description: "Remimazolam Besylate: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). Indicação original: HIPNÓTICOS E SEDATIVOS"
+---
+
+# Remimazolam Besylate
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Remimazolam Besylate: Insônia (insomnia (disease))
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Remimazolam besilato é um sedativo e hipnótico de ação ultracurta, com registro local na categoria "hipnóticos e sedativos".
+O modelo TxGNN prevê que pode ser eficaz para **Insônia (insomnia)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. A previsão se baseia apenas no modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | HIPNÓTICOS E SEDATIVOS |
+| Nova Indicação Prevista | Insônia (insomnia (disease)) |
+| Pontuação de Previsão TxGNN | 0.9991 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Remimazolam Besylate (tradução não oficial): “BYFAVO é um benzodiazepínico. BYFAVO liga-se aos sítios benzodiazepínicos cerebrais (receptores do ácido gama-aminobutírico tipo A [GABA A ]), enquanto seu metabólito ácido carboxílico (CNS7054) tem uma afinidade 300 vezes menor pelo receptor.” Texto original em inglês: "BYFAVO is a benzodiazepine. BYFAVO binds to brain benzodiazepine sites (gamma amino butyric acid type A [GABA A ] receptors), while its carboxylic acid metabolite (CNS7054) has a 300 times lower affinity for the receptor." ([DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f), versão de 2025-02-20; acessado em 2026-12-21). Segundo conhecimento farmacológico geral, o remimazolam é um benzodiazepínico de ação ultracurta que atua como modulador alostérico positivo do receptor GABA-A. É o mesmo mecanismo de hipnóticos já estabelecidos, como outros benzodiazepínicos e os fármacos "Z". Por isso, a pontuação elevada do modelo é biologicamente plausível.
+
+Há, porém, uma limitação importante. O perfil farmacocinético do remimazolam (início muito rápido, depuração rápida por esterases e uso exclusivamente intravenoso) foi desenhado para sedação em procedimentos e anestesia geral, não para a manutenção do sono. O vínculo mecanístico sustenta um efeito sedativo-hipnótico, mas não demonstra adequação ao tratamento crônico da insônia. A compatibilidade de via de administração e a similaridade com a indicação original ainda não foram avaliadas.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102980609 | BYFAVO | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados para este relatório.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão é plausível do ponto de vista do mecanismo, mas não há nenhum ensaio clínico ou publicação sobre insônia, e o fármaco é intravenoso, desenhado para sedação de curta duração. O nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Dados detalhados do mecanismo de ação (por exemplo, DrugBank)
+- Advertências e contraindicações da bula na ANVISA, para triagem de segurança
+- Estudos clínicos ou pré-clínicos que avaliem diretamente o remimazolam na insônia
+- Avaliação da viabilidade de via de administração e de formulação adequadas ao uso crônico no sono
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

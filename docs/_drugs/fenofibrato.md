@@ -1,0 +1,154 @@
+---
+layout: default
+title: Fenofibrato
+parent: Apenas Predição do Modelo (L5)
+nav_order: 396
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB01039
+monitor_inn: "Fenofibrate"
+predicted_indications: ["cholesterol-ester transfer protein deficiency"]
+last_modified_at: 2026-12-22
+description: "Fenofibrato: nova indicação prevista, Deficiência da proteína de transferência de ésteres de colesterol (cholesterol-ester transfer protein deficiency) (nível de evidência L5)."
+---
+
+# Fenofibrato
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Fenofibrato: Deficiência da proteína de transferência de ésteres de colesterol (cholesterol-ester transfer protein deficiency)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Fenofibrato é um medicamento da classe dos fibratos, agonista do receptor PPARα, comercializado no Brasil.
+O modelo TxGNN prevê que pode ser útil para a **deficiência da proteína de transferência de ésteres de colesterol (cholesterol-ester transfer protein deficiency)**.
+Atualmente há **0 ensaios clínicos** e **3 publicações** (todas pré-clínicas ou mecanísticas) ligadas a esta direção, nenhuma delas estudando diretamente a doença prevista.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Deficiência da proteína de transferência de ésteres de colesterol (cholesterol-ester transfer protein deficiency) |
+| Pontuação de Previsão TxGNN | 0.9961 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 17 de 27) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Fenofibrato (tradução não oficial): “A porção ativa de LIPOFEN é o ácido fenofíbrico. Os efeitos farmacológicos do ácido fenofíbrico em animais e em humanos foram estudados por meio da administração oral de fenofibrato. Os efeitos modificadores de lipídios do ácido fenofíbrico observados na prática clínica foram explicados in vivo em camundongos transgênicos e in vitro em culturas de hepatócitos humanos pela ativação do receptor PPAR alfa.” Texto original em inglês: "The active moiety of LIPOFEN is fenofibric acid. The pharmacological effects of fenofibric acid in both animals and humans have been studied through oral administration of fenofibrate. The lipid-modifying effects of fenofibric acid seen in clinical practice have been explained in vivo in transgenic mice and in vitro in human hepatocyte cultures by the activation of PPAR alpha receptor." ([DailyMed: Lipofen (fenofibrate) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=78b789b9-854f-46b9-97f3-a48759a6ff89), versão de 2026-11-03; acessado em 2026-12-21). Sabe-se, porém, que o fenofibrato é um agonista de PPARα, que reduz triglicérides e modula o metabolismo de HDL, por exemplo por meio da regulação de APOA1/APOA2 e da indução da proteína de transferência de fosfolipídios (estudo em camundongos, PMID 11342537).
+
+A deficiência de CETP é uma condição genética caracterizada por HDL-colesterol muito elevado. A ligação com o fenofibrato é indireta: tanto o agonismo de PPARα quanto a inibição de CETP alteram os perfis de HDL e LDL, e um estudo em camundongos transgênicos (PMID 20332533) avaliou a combinação dos dois mecanismos. Esses trabalhos, porém, não estudam a deficiência de CETP em si.
+
+É preciso cautela: como a deficiência de CETP já cursa com HDL elevado, não está claro que o fenofibrato traga benefício terapêutico. A pontuação alta do modelo é apenas uma previsão computacional e pode refletir a proximidade na rede do metabolismo lipídico, e não uma justificativa real de tratamento. Também não há evidência de necessidade clínica não atendida, já que a condição é sobretudo um fenótipo lipídico.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [30271349](https://pubmed.ncbi.nlm.nih.gov/30271349/) | 2018 | Pré-clínico/mecanístico | Frontiers in Physiology | Investigou a correlação entre HDL-C, função do HDL, excreção fecal de colesterol e efluxo de colesterol; sugere que a funcionalidade do HDL, e não apenas seu nível, é importante na atenuação da aterosclerose |
+| [20332533](https://pubmed.ncbi.nlm.nih.gov/20332533/) | 2010 | Pré-clínico (camundongos) | J Cardiovasc Pharmacol Ther | Em camundongos transgênicos para ApoB100/CETP humanas, a inibição seletiva de CETP e o agonismo de PPARα (fenofibrato) aumentaram o HDL-C e reduziram o LDL-C |
+| [11342537](https://pubmed.ncbi.nlm.nih.gov/11342537/) | 2001 | Pré-clínico (camundongos) | J Biol Chem | A indução do gene da proteína de transferência de fosfolipídios explica o aumento de tamanho do HDL em camundongos tratados com fenofibrato |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 102350942 | FENOFIBRATO | EMS S/A | Ativo |
+| 104810161 | FENOFIBRATO | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
+| 105250107 | RIDUZI | TORRENT DO BRASIL LTDA | Ativo |
+| 105250112 | FENOFIBRATO | TORRENT DO BRASIL LTDA | Ativo |
+| 105530358 | LIPIDIL | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Ativo |
+| 105530393 | LANPEXIO | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Ativo |
+| 105830637 | FENOFIBRATO MICRONIZADO | GERMED FARMACEUTICA LTDA | Ativo |
+| 110390173 | FENOFIBRATO | FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | Ativo |
+| 123520296 | FENOFIBRATO | RANBAXY FARMACÊUTICA LTDA | Ativo |
+| 135690528 | FENOFIBRATO MICRONIZADO | EMS SIGMA PHARMA LTDA | Ativo |
+| 143810262 | FENOFIBRATO | CIMED INDUSTRIA S.A | Ativo |
+| 143810268 | SOLOMIA | CIMED INDUSTRIA S.A | Ativo |
+| 146820118 | FENOFIBRATO | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 155840581 | FENOFIBRATO | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
+| 167730086 | FENOFIBRATO MICRONIZADO | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 167730337 | FENOBRATY | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 178170883 | LIPANON | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
+| 100580102 | LIPIDIL | CHIESI FARMACÊUTICA LTDA | Cancelado |
+| 100580113 | LIPIDIL | CHIESI FARMACÊUTICA LTDA | Cancelado |
+| 102351009 | HIPOFITHY | EMS S/A | Cancelado |
+| 105530365 | FENOFIBRATO | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Cancelado |
+| 105530377 | LANPEXIO | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Cancelado |
+| 105830670 | REDUCOFEN | GERMED FARMACEUTICA LTDA | Cancelado |
+| 118190395 | REDUCOFEN | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Cancelado |
+| 126750137 | REDUCOFEN | NOVA QUIMICA FARMACÊUTICA S/A | Cancelado |
+| 135690554 | LIPOBRATO | EMS SIGMA PHARMA LTDA | Cancelado |
+| 146680047 | FENOFIBRATO | APOTEX DO BRASIL LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+Exibidos 5 dos 27 registros (17 válidos e 10 cancelados).
+
+## Citotoxicidade
+
+Esta seção não se aplica, pois o fenofibrato não é um antineoplásico.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- Não há ensaios clínicos nem estudos que avaliem diretamente a deficiência de CETP; as três publicações são pré-clínicas e mecanísticas, de modo que o nível de evidência é L5. A pontuação alta do modelo (0,9961) não basta, e a plausibilidade biológica e a necessidade clínica são incertas.
+
+**Para prosseguir, é necessário:**
+- Dados detalhados do mecanismo de ação e análise da relação mecanística com a deficiência de CETP
+- Estudos que avaliem diretamente o fenofibrato em pessoas com deficiência de CETP
+- Demonstração de necessidade clínica real e de benefício terapêutico em uma condição já marcada por HDL elevado
+- Advertências e contraindicações extraídas das bulas da ANVISA para a triagem de segurança
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lipofen (fenofibrate) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=78b789b9-854f-46b9-97f3-a48759a6ff89) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

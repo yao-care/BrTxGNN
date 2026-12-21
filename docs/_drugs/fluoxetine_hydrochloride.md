@@ -1,0 +1,151 @@
+---
+layout: default
+title: Fluoxetine Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 412
+evidence_level: L5
+indication_count: 8
+drugbank_id: DB00472
+monitor_inn: "Fluoxetine"
+predicted_indications: ["paranoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "schizoid personality disorder", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
+last_modified_at: 2026-12-22
+description: "Fluoxetine Hydrochloride: nova indicação prevista, Transtorno de personalidade paranoide (paranoid personality disorder) (nível de evidência L5). Indicação original: ANTIDEPRESSIVOS"
+---
+
+# Fluoxetine Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **8** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Fluoxetine Hydrochloride: Transtorno de personalidade paranoide (paranoid personality disorder)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A fluoxetina é um antidepressivo da classe dos inibidores seletivos da recaptação de serotonina (ISRS).
+O modelo TxGNN prevê que pode ser eficaz para **transtorno de personalidade paranoide (paranoid personality disorder)**,
+mas, para essa direção, há **0 ensaios clínicos** e nenhuma publicação que estude o fármaco diretamente nessa doença; as sete publicações listadas são, em geral, indiretas (personalidade, depressão e transtornos do cluster A).
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIDEPRESSIVOS |
+| Nova Indicação Prevista | Transtorno de personalidade paranoide (paranoid personality disorder) |
+| Pontuação de Previsão TxGNN | 0.9992 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Fluoxetine Hydrochloride (tradução não oficial): “Embora o mecanismo exato da fluoxetina seja desconhecido, presume-se que esteja ligado à sua inibição da captação neuronal de serotonina no SNC.” Texto original em inglês: "Although the exact mechanism of fluoxetine is unknown, it is presumed to be linked to its inhibition of CNS neuronal uptake of serotonin." ([DailyMed: fluoxetine prescribing information, Unit Dose Solutions, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6239d247-c1f6-0a6f-e063-6394a90a4b91), versão de 2026-12-09; acessado em 2026-12-21). Segundo informações conhecidas, a fluoxetina é um ISRS: aumenta a disponibilidade de serotonina na sinapse, o que pode modular humor, ansiedade e impulsividade.
+
+Mecanisticamente, a modulação serotoninérgica poderia, no máximo, atuar sobre sintomas associados, como depressão, ansiedade ou impulsividade em pessoas com transtornos de personalidade. Não há dados que sustentem efeito sobre as características centrais da personalidade paranoide (desconfiança e suspeita persistentes).
+
+É importante ter cautela com a pontuação. O valor alto (0,9992) é idêntico ao de outros transtornos de personalidade do cluster A (esquizotípico, esquizoide) e do histriônico. Isso sugere um efeito de classe do modelo, e não um sinal específico para esta doença. A pontuação é apenas uma previsão computacional.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Nenhuma das publicações avalia a fluoxetina especificamente no transtorno de personalidade paranoide. Os achados abaixo são indiretos.
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [29955451](https://pubmed.ncbi.nlm.nih.gov/29955451/) | 2016 | Revisão | The Mental Health Clinician | Revisão do tratamento farmacológico nos transtornos de personalidade do cluster A (paranoide, esquizoide e esquizotípico); descreve o impacto funcional e a qualidade de vida reduzida |
+| [36853245](https://pubmed.ncbi.nlm.nih.gov/36853245/) | 2023 | Revisão | JAMA | Revisão sobre transtorno de personalidade borderline (prevalência de 0,7% a 2,7% dos adultos nos EUA); doença diferente da prevista |
+| [12524634](https://pubmed.ncbi.nlm.nih.gov/12524634/) | 2003 | Coorte | Comprehensive Psychiatry | Em 183 pacientes deprimidos de um ensaio randomizado de fluoxetina e nortriptilina, compara-se quem tinha transtorno borderline, outros transtornos de personalidade ou nenhum |
+| [12214786](https://pubmed.ncbi.nlm.nih.gov/12214786/) | 2002 | Revisão | Psychological Medicine | Avalia a estabilidade dos diagnósticos de transtorno de personalidade em pacientes deprimidos antes e depois do tratamento com fluoxetina |
+| [17637578](https://pubmed.ncbi.nlm.nih.gov/17637578/) | 2000 | Coorte | CNS Spectrums | Ansiedade social e transtornos de personalidade pré-mórbidos em esquizofrenia paranoide tratada com clozapina; não envolve fluoxetina |
+| [21371699](https://pubmed.ncbi.nlm.nih.gov/21371699/) | 2011 | Coorte | Comprehensive Psychiatry | Características de depressão iniciada na infância, adolescência ou idade adulta; indireto |
+| [26703328](https://pubmed.ncbi.nlm.nih.gov/26703328/) | 2016 | Revisão | J Dev Behav Pediatr | Caso clínico sobre diagnósticos psiquiátricos e síndrome dos ovários policísticos; indireto |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100431159 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 100681152 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 102350818 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 102980197 | FLUOXETIN | Ativo |
+| 103700177 | PROZEN | Ativo |
+| 103920189 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 104971428 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 105730600 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 105830376 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 105830380 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 105830518 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 109170103 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 117170077 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 135690598 | DAFORIN | Ativo |
+| 151670043 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 154230340 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 155370065 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 156510014 | ZYFLOXIN | Ativo |
+| 167730280 | CLORIDRATO DE FLUOXETINA | Ativo |
+| 170420027 | CLORIDRATO DE FLUOXETINA | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+A lista de registros pode estar incompleta: há pelo menos 20 registros, e os dados compilados mostram 19 válidos e 1 cancelado.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem estudos que avaliem a fluoxetina diretamente no transtorno de personalidade paranoide, e a pontuação alta é compartilhada por doenças semelhantes, o que indica um artefato de classe do modelo. O nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Estudos clínicos ou observacionais que avaliem a fluoxetina especificamente no transtorno de personalidade paranoide
+- Dados de mecanismo de ação consultados em fontes confiáveis (por exemplo, DrugBank)
+- Advertências e contraindicações da bula brasileira, atualmente ausentes (bloqueante para a triagem de segurança)
+- Avaliação do risco em pacientes com características psicóticas ou paranoides, antes de qualquer estudo exploratório
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: fluoxetine prescribing information, Unit Dose Solutions, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6239d247-c1f6-0a6f-e063-6394a90a4b91) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

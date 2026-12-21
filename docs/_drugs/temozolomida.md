@@ -1,0 +1,155 @@
+---
+layout: default
+title: Temozolomida
+parent: Apenas Predição do Modelo (L5)
+nav_order: 903
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB00853
+monitor_inn: "Temozolomide"
+predicted_indications: ["cauda equina neoplasm"]
+last_modified_at: 2026-12-22
+description: "Temozolomida: nova indicação prevista, Neoplasia da cauda equina (cauda equina neoplasm) (nível de evidência L5). No Brasil, registros na ANVISA: 26 (ativos: 18)"
+---
+
+# Temozolomida
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Temozolomida: Neoplasia da cauda equina (cauda equina neoplasm)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Temozolomida é um agente alquilante oral usado em oncologia. O modelo TxGNN prevê que ela pode ser eficaz para **neoplasia da cauda equina (cauda equina neoplasm)**, atualmente com **nenhum ensaio clínico** e **3 publicações** (todas relatos de caso, nenhuma delas estudando diretamente a doença prevista em um desenho controlado) nos dados compilados para este relatório.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Neoplasia da cauda equina (cauda equina neoplasm) |
+| Pontuação de Previsão TxGNN | 0.9930 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 26) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Temozolomida (tradução não oficial): “A temozolomida não é diretamente ativa, mas sofre rápida conversão não enzimática, em pH fisiológico, no composto reativo 5-(3-metiltriazen-1-il)-imidazol-4-carboxamida (MTIC). Acredita-se que a citotoxicidade do MTIC se deva principalmente à alquilação do DNA, sobretudo nas posições O 6 e N 7 da guanina, o que causa quebras da fita dupla do DNA e resulta em morte celular programada.” Texto original em inglês: "Temozolomide is not directly active but undergoes rapid nonenzymatic conversion at physiologic pH to the reactive compound 5-(3-methyltriazen-1-yl)-imidazole-4-carboxamide (MTIC). The cytotoxicity of MTIC is thought to be primarily due to DNA alkylation, mainly at the O 6 and N 7 positions of guanine, which causes DNA double strand breaks and results in programmed cell death." ([DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56), versão de 2026-02-20; acessado em 2026-12-21). Segundo o conhecimento geral de farmacologia, a temozolomida metila o DNA (especialmente na posição O6 da guanina), causando dano ao DNA e apoptose de células tumorais. Sua eficácia costuma depender do estado de metilação do promotor do gene MGMT do tumor, informação que não consta nos dados compilados.
+
+Os tumores da cauda equina são, na maioria, ependimomas mixopapilares. Há relatos isolados de resposta a quimioterapia alquilante em ependimoma espinhal recidivado, o que fornece uma justificativa biológica plausível, embora anedótica.
+
+A pontuação de 0,9930 é um sinal computacional do modelo e, por si só, não estabelece benefício clínico.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [29270703](https://pubmed.ncbi.nlm.nih.gov/29270703/) | 2018 | Relato de caso | European Spine Journal | Resposta notável à temozolomida em ependimoma mixopapilar espinhal recidivado, com recorrências múltiplas e disseminação liquórica |
+| [42760727](https://pubmed.ncbi.nlm.nih.gov/42760727/) | 2026 | Relato de caso | Medicine | Carcinoma NUT nasal com respostas repetidas durante tratamento multimodal com radioterapia; evidência limitada para este cenário |
+| [18706663](https://pubmed.ncbi.nlm.nih.gov/18706663/) | 2009 | Relato de caso | Neuro-Chirurgie | Criptococose neuromeníngea atípica em paciente imunocomprometido tratado por glioma pontino; pouca relação direta com a doença prevista |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100431275 | TEMOZOLOMIDA | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 101710194 | TEMODAL | MERCK SHARP & DOHME FARMACEUTICA LTDA. | Ativo |
+| 102351419 | ZALADUZ | EMS S/A | Ativo |
+| 102351420 | TEMOZOLOMIDA | EMS S/A | Ativo |
+| 102980586 | MELAZTE | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 102980587 | TEMOZOLOMIDA | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 106460202 | TEMOLIDA | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Ativo |
+| 106460232 | TEMOLIDA CÁPSULAS | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Ativo |
+| 106460233 | TEMOLIDA CÁPSULAS | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Ativo |
+| 116370203 | TEMOZOLOMIDA | BLAU FARMACÊUTICA S.A. | Ativo |
+| 116370206 | TEMOZOLOMIDA | BLAU FARMACÊUTICA S.A. | Ativo |
+| 116370224 | TEDHOL | BLAU FARMACÊUTICA S.A. | Ativo |
+| 116370225 | TEDHOL | BLAU FARMACÊUTICA S.A. | Ativo |
+| 116370226 | TEDHOL CÁPSULAS | BLAU FARMACÊUTICA S.A. | Ativo |
+| 146820039 | TEMOZOLOMIDA | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 146820043 | TEMOZOD | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 165070026 | MOZ | CAMBER FARMACEUTICA LTDA | Ativo |
+| 165070038 | TEMOZOLOMIDA | CAMBER FARMACEUTICA LTDA | Ativo |
+| 100930206 | TEMODAL | MANTECORP INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A. | Cancelado |
+| 101710201 | TEMOZOLOMIDA | MERCK SHARP & DOHME FARMACEUTICA LTDA. | Cancelado |
+| 102351458 | TEMOZOLOMIDA | EMS S/A | Cancelado |
+| 106460203 | TEMOZOLOMIDA | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Cancelado |
+| 122140094 | TEMOZOLOMIDA | ADIUM S.A. | Cancelado |
+| 122140097 | ZABRUX | ADIUM S.A. | Cancelado |
+| 123520248 | TELMA | RANBAXY FARMACÊUTICA LTDA | Cancelado |
+| 166140009 | TEMODAL | SCHERING-PLOUGH PRODUTOS FARMACÊUTICOS LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+## Citotoxicidade
+
+| Item | Conteúdo |
+|------|------|
+| Classificação de Citotoxicidade | Citotóxico convencional (agente alquilante) |
+| Risco de Mielossupressão | Consulte as advertências e precauções na bula |
+| Classificação de Emetogenicidade | Consulte as advertências e precauções na bula |
+| Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
+| Proteção no Manuseio | Seguir os regulamentos de manuseio de medicamentos citotóxicos |
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- A previsão tem pontuação alta, mas se apoia apenas em relatos de caso e não há ensaios clínicos; nenhum estudo citado investiga diretamente a neoplasia da cauda equina em desenho controlado, o que resulta em nível de evidência L5.
+
+**Para prosseguir, é necessário:**
+- Revisão sistemática da literatura sobre quimioterapia em ependimoma mixopapilar e tumores da cauda equina
+- Dados de mecanismo de ação e do estado de metilação do MGMT nesses tumores
+- Texto de bula da ANVISA com advertências e contraindicações
+- Estudos observacionais ou ensaios de fase 2 na população-alvo
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

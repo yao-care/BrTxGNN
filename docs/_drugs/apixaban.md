@@ -8,7 +8,7 @@ indication_count: 1
 last_modified_at: 2026-12-15
 monitor_inn: "Apixaban"
 predicted_indications: ["migraine disorder"]
-description: "Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 30)"
+description: "Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 36 (ativos: 29)"
 ---
 
 # Apixaban
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser útil para **transtorno de enxaqueca (migrain
 | Nova Indicação Prevista | transtorno de enxaqueca (migraine disorder) |
 | Pontuação de Previsão TxGNN | 0.9902 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 30 de 37) |
-| Número de Registros | 37 (ativos: 30) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 29 de 36) |
+| Número de Registros | 36 (ativos: 29) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -96,7 +96,6 @@ Os únicos relatos específicos da apixabana apontam em direções que não sust
 | 118190487 | APIXABANA | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
 | 121100464 | ELIQUIS | PFIZER BRASIL LTDA | Ativo |
 | 141070673 | APIXABANA | PHARLAB INDÚSTRIA FARMACÊUTICA S.A. | Ativo |
-| 143810310 | APIXABANA | CIMED INDUSTRIA S.A | Ativo |
 | 151430105 | APIXABANA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 155370091 | APIXABANA | ACCORD FARMACÊUTICA LTDA | Ativo |
 | 155370097 | APIXORD | ACCORD FARMACÊUTICA LTDA | Ativo |
@@ -111,8 +110,9 @@ Os únicos relatos específicos da apixabana apontam em direções que não sust
 | 182610026 | HALLIS | NATCOFARMA DO BRASIL LTDA | Ativo |
 | 183260487 | APIXABANA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
 | 188300099 | EKNUS | VIATRIS FARMACEUTICA DO BRASIL LTDA | Ativo |
+| 100470652 | PIXTEN | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 36 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

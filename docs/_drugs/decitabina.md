@@ -1,0 +1,143 @@
+---
+layout: default
+title: Decitabina
+parent: Apenas Predição do Modelo (L5)
+nav_order: 289
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB01262
+monitor_inn: "Decitabine"
+predicted_indications: ["refractory cytopenia of childhood"]
+last_modified_at: 2026-12-22
+description: "Decitabina: nova indicação prevista, citopenia refratária da infância (refractory cytopenia of childhood) (nível de evidência L5). No Brasil, registros na ANVISA: 9 (ativos: 8)"
+---
+
+# Decitabina
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Decitabina: citopenia refratária da infância (refractory cytopenia of childhood)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Decitabina é um agente hipometilante que inibe a DNA metiltransferase e é utilizado em neoplasias hematológicas.
+O modelo TxGNN prevê que pode ser eficaz para **citopenia refratária da infância (refractory cytopenia of childhood)**,
+atualmente com **0 ensaios clínicos** e **2 publicações** (um estudo de coorte e um relato de caso) apoiando esta direção.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | citopenia refratária da infância (refractory cytopenia of childhood) |
+| Pontuação de Previsão TxGNN | 0.9903 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 9) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Decitabina (tradução não oficial): “Acredita-se que a decitabina exerça seus efeitos antineoplásicos após fosforilação e incorporação direta ao DNA e inibição da DNA metiltransferase, causando hipometilação do DNA e diferenciação celular ou apoptose. A decitabina inibe a metilação do DNA in vitro, o que é alcançado em concentrações que não causam supressão importante da síntese de DNA.” Texto original em inglês: "Decitabine is believed to exert its antineoplastic effects after phosphorylation and direct incorporation into DNA and inhibition of DNA methyltransferase, causing hypomethylation of DNA and cellular differentiation or apoptosis. Decitabine inhibits DNA methylation in vitro, which is achieved at concentrations that do not cause major suppression of DNA synthesis." ([DailyMed: decitabine prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5975fa81-1e29-4d56-e063-6394a90a9cd5), versão de 2026-11-03; acessado em 2026-12-21). Segundo o conhecimento farmacológico geral, a decitabina é um análogo nucleosídico que se incorpora ao DNA e depleta a DNMT1, revertendo a hipermetilação anômala de promotores e favorecendo a diferenciação ou a apoptose de clones displásicos.
+
+A citopenia refratária da infância é o subtipo mais comum de síndrome mielodisplásica (SMD) pediátrica. Como a terapia hipometilante já é consolidada na SMD do adulto, a lógica mecanística é plausível: trata-se de uma doença da mesma família, com biologia epigenética potencialmente semelhante.
+
+A pontuação elevada do modelo é apenas uma previsão computacional. O mecanismo acima foi inferido da farmacologia geral, não de um dado do registro, e deve ser tratado com cautela.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [35624441](https://pubmed.ncbi.nlm.nih.gov/35624441/) | 2022 | Coorte | BMC Pediatrics | Experiência de 10 anos de um único centro com decitabina combinada a regime minimamente mielossupressor como ponte para TCTH alogênico em crianças com SMD pediátrica. |
+| [42125547](https://pubmed.ncbi.nlm.nih.gov/42125547/) | 2026 | Relato de caso | Experimental and Therapeutic Medicine | Monoterapia com decitabina em criança de 8 anos com SMD (apresentação típica de citopenia refratária da infância), inelegível para TCTH ou imunossupressão. |
+
+Os estudos tratam de SMD pediátrica, categoria que inclui a citopenia refratária da infância; são de baixo nível de evidência (coorte de centro único e relato de caso).
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100431421 | ALTRYXEN | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 112363390 | DACOGEN | JANSSEN-CILAG FARMACÊUTICA LTDA | Ativo |
+| 115410012 | DECHIMIA | CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICA | Ativo |
+| 146820069 | DECITABINA | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 146820085 | DECI | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 151430021 | DECITABINA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 151430025 | REDTIBIN | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 155370106 | DECITABINA | ACCORD FARMACÊUTICA LTDA | Ativo |
+| 149320008 | DECITABINA | KEMMI PHARMA LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+## Citotoxicidade
+
+| Item | Conteúdo |
+|------|------|
+| Classificação de Citotoxicidade | Citotóxico convencional em dose alta; agente hipometilante (análogo nucleosídico) |
+| Risco de Mielossupressão | Alto (esperado para esta classe; confirmar na bula) |
+| Classificação de Emetogenicidade | Baixa a média |
+| Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
+| Proteção no Manuseio | Seguir regulamentos de manuseio de citotóxicos |
+
+Consulte as advertências e precauções na bula.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Há apenas dois estudos de baixo nível (uma coorte de centro único e um relato de caso) sobre SMD pediátrica, nenhum ensaio clínico registrado e dados de segurança ausentes. A pontuação do modelo, isoladamente, não sustenta avanço.
+
+**Para prosseguir, é necessário:**
+- Obter e analisar a bula da ANVISA (advertências e contraindicações), hoje uma lacuna bloqueante
+- Complementar os dados do mecanismo de ação (por exemplo, via DrugBank)
+- Revisão sistemática ou ensaios prospectivos em SMD/citopenia refratária da infância, com dados de eficácia e segurança pediátrica
+- Avaliar a viabilidade regulatória e de via de administração em população pediátrica
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: decitabine prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5975fa81-1e29-4d56-e063-6394a90a9cd5) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

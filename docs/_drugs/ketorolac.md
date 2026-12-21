@@ -8,7 +8,7 @@ indication_count: 3
 monitor_inn: "Ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
 last_modified_at: 2026-12-15
-description: "Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 78 (ativos: 53)"
+description: "Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)"
 ---
 
 # Ketorolac
@@ -50,8 +50,8 @@ atualmente com **16 ensaios clínicos** e **18 publicações** apoiando esta dir
 | Nova Indicação Prevista | Transtorno de cefaleia (headache disorder) |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L1 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 78) |
-| Número de Registros | 78 (ativos: 53) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 52 de 77) |
+| Número de Registros | 77 (ativos: 52) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -111,7 +111,6 @@ Dos 16 ensaios compilados, os 10 mais relevantes são:
 | 102980595 | TEROQUATRO | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 102980618 | TEROLAC SL | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 103700818 | TEUZICK | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
-| 103700821 | TROMETAMOL CETOROLACO | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103720313 | ULTROX | SUPERA FARMA LABORATÓRIOS S.A | Ativo |
 | 103900190 | TORADOL | FARMOQUÍMICA S/A | Ativo |
 | 104300032 | DEOCIL | DIFFUCAP - CHEMOBRÁS QUÍMICA E FARMACÊUTICA LTDA | Ativo |
@@ -130,8 +129,9 @@ Dos 16 ensaios compilados, os 10 mais relevantes são:
 | 113430198 | TROMETAMOL CETOROLACO | HIPOLABOR FARMACEUTICA LTDA | Ativo |
 | 114620044 | MYTRO | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 114620050 | TROMETAMOL CETOROLACO | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 115600252 | TOROFAST | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 78 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 77 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

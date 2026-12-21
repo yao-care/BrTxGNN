@@ -52,8 +52,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Ooforite autoimune (autoimmune oophoritis) |
 | Pontuação de Previsão TxGNN | 0,9984 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 12 de 45) |
-| Número de Registros | 45 (ativos: 12) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 44) |
+| Número de Registros | 44 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -96,7 +96,6 @@ O medicamento é comercializado no Brasil.
 
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
-| 110630169 | INSULINA GLARGINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
 | 112080085 | LQFEX - INSULINA HUMANA R | LABORATÓRIO QUÍMICO FARMACÊUTICO DO EXÉRCITO | Ativo |
 | 112090144 | FUNED INSULINA R | FUNDAÇÃO EZEQUIEL DIAS - FUNED | Ativo |
 | 112600057 | HUMULIN N | ELI LILLY DO BRASIL LTDA | Ativo |
@@ -126,8 +125,9 @@ O medicamento é comercializado no Brasil.
 | 110630119 | INSULINA HUMANA RECOMBINANTE NPH | FUNDAÇÃO OSWALDO CRUZ | Cancelado |
 | 110630120 | INSULINA HUMANA RECOMBINANTE R | FUNDAÇÃO OSWALDO CRUZ | Cancelado |
 | 112600178 | HUMULIN 70N/30R | ELI LILLY DO BRASIL LTDA | Cancelado |
+| 113000267 | INSUMAN | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 45 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 44 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

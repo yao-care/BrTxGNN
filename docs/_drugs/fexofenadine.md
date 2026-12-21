@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Conjuntivite da rosácea (rosacea conjunctivitis) |
 | Pontuação de Previsão TxGNN | 0,9985 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 37 de 64) |
-| Número de Registros | 64 (ativos: 37) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 36 de 63) |
+| Número de Registros | 63 (ativos: 36) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -86,7 +86,6 @@ Principais registros:
 | 100431273 | ALTIVA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431305 | CLORIDRATO DE FEXOFENADINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431523 | CLORIDRATO DE FEXOFENADINA | EUROFARMA LABORATORIOS S.A. | Ativo |
-| 100431621 | V-RINELIVRE | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 102350637 | ALLEXOFEDRIN | EMS S/A | Ativo |
 | 102350860 | ALLEXOFEDRIN D | EMS S/A | Ativo |
 | 102351309 | CLORIDRATO DE FEXOFENADINA | EMS S/A | Ativo |
@@ -113,8 +112,9 @@ Principais registros:
 | 155840731 | DESRINITE | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 156490006 | CLORIDRATO DE FEXOFENADINA | UNICHEM FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 167730630 | CLORIDRATO DE FEXOFENADINA | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 167730635 | LEXLER | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 64 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 63 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

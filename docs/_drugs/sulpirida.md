@@ -1,0 +1,122 @@
+---
+layout: default
+title: Sulpirida
+parent: Apenas Predição do Modelo (L5)
+nav_order: 886
+evidence_level: L5
+indication_count: 9
+drugbank_id: DB00391
+monitor_inn: "Sulpiride"
+predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "syndromic myopia", "atypical glycine encephalopathy"]
+last_modified_at: 2026-12-22
+description: "Sulpirida: nova indicação prevista, distrofia retiniana com ou sem anomalias extraoculares (retinal dystrophy with or without extraocular anomalies) (nível de evidência L5)."
+---
+
+# Sulpirida
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **9** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Sulpirida: distrofia retiniana com ou sem anomalias extraoculares (retinal dystrophy with or without extraocular anomalies)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Sulpirida é um antagonista seletivo dos receptores de dopamina D2/D3, com registros ativos no Brasil.
+O modelo TxGNN prevê que pode ser eficaz para **distrofia retiniana com ou sem anomalias extraoculares (retinal dystrophy with or without extraocular anomalies)**,
+atualmente sem ensaios clínicos e com **2 publicações pré-clínicas** relacionadas a esta direção.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | distrofia retiniana com ou sem anomalias extraoculares (retinal dystrophy with or without extraocular anomalies) |
+| Pontuação de Previsão TxGNN | 0.9995 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 13) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+A sulpirida bloqueia seletivamente os receptores de dopamina D2 e D3. Os dados compilados para este relatório não trazem uma descrição detalhada do mecanismo de ação, mas esse bloqueio é a base farmacológica conhecida do fármaco.
+
+Na retina, a dopamina atua por receptores do tipo D2 e modula as respostas à luz das células ganglionares e o acoplamento entre fotorreceptores. Em modelos animais de retinite pigmentosa, o sistema dopaminérgico retiniano parece ser disfuncional. Isso dá alguma plausibilidade biológica à hipótese de que modular esses receptores possa influenciar a função visual.
+
+Essa evidência é apenas indireta. Os dois estudos disponíveis são experimentos pré-clínicos de eletrofisiologia da retina, e um deles testou haloperidol e clozapina, não a sulpirida. Eles mostram que antagonistas D2 alteram as respostas das células ganglionares, mas não demonstram benefício terapêutico. Essas alterações podem ser neutras ou até prejudiciais. Por isso, o uso em doença retiniana é uma hipótese que exige validação pré-clínica de eficácia e segurança.
+
+Como nenhum estudo citado avalia a doença prevista em pacientes, e os trabalhos são em modelos animais de retinite pigmentosa (uma distrofia retiniana específica), o nível de evidência é limitado ao L5, isto é, essencialmente previsão do modelo.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [26717015](https://pubmed.ncbi.nlm.nih.gov/26717015/) | 2015 | Pré-clínico (eletrofisiologia ex vivo da retina) | PloS one | Efeitos de antagonistas de receptores D2 sobre as respostas à luz das células ganglionares da retina em ratos selvagens e P23H (modelo de retinite pigmentosa) |
+| [27788033](https://pubmed.ncbi.nlm.nih.gov/27788033/) | 2016 | Pré-clínico (eletrofisiologia ex vivo da retina) | Journal of Ocular Pharmacology and Therapeutics | Haloperidol e clozapina testados nas respostas visuais das células ganglionares no modelo P23H; o estudo cita que sulpirida e eticloprida pareciam melhorar essas respostas, mas o fármaco avaliado não foi a sulpirida |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 115240022 | EQUILID | BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | Ativo |
+| 178170939 | SULPAN | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Ativo |
+| 113000185 | EQUILID | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 113000989 | DOGMATIL | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 113000992 | SULPAN | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 113001206 | DOGMATIL | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 120330035 | SULPAN | SANOFI - SYNTHELABO FARMACÊUTICA LTDA | Cancelado |
+| 120330276 | DOGMATIL | SANOFI - SYNTHELABO FARMACÊUTICA LTDA | Cancelado |
+| 127250012 | DOGMATIL | SYNTHELABO ESPASIL QUIMICA E FARMACÊUTICA LTDA | Cancelado |
+| 135690010 | BROMOPIRIN | EMS SIGMA PHARMA LTDA | Cancelado |
+| 183260371 | SULPAN | SANOFI MEDLEY FARMACÊUTICA LTDA. | Cancelado |
+| 183260427 | EQUILID | SANOFI MEDLEY FARMACÊUTICA LTDA. | Cancelado |
+| 19101280 | NOVAPIRID | THERASKIN FARMACEUTICA LTDA. | Cancelado |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação alta no modelo, mas se apoia apenas em dois estudos pré-clínicos indiretos, sem ensaios clínicos e sem demonstração de benefício. O efeito de um antagonista D2 na retina pode ser neutro ou prejudicial.
+
+**Para prosseguir, é necessário:**
+- Estudos pré-clínicos de eficácia e segurança da sulpirida em modelos de distrofia retiniana
+- Dados detalhados do mecanismo de ação
+- Informações de segurança da bula aprovada pela ANVISA (advertências e contraindicações)
+- Avaliação da viabilidade de via de administração para uso ocular ou sistêmico nessa condição
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

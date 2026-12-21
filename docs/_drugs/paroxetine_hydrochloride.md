@@ -1,0 +1,133 @@
+---
+layout: default
+title: Paroxetine Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 723
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB00715
+monitor_inn: "Paroxetine"
+predicted_indications: ["Ohdo syndrome and variants"]
+last_modified_at: 2026-12-22
+description: "Paroxetine Hydrochloride: nova indicação prevista, Síndrome de Ohdo e variantes (Ohdo syndrome and variants) (nível de evidência L5). Indicação original: ANTIDEPRESSIVOS"
+---
+
+# Paroxetine Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Paroxetine Hydrochloride: Síndrome de Ohdo e variantes (Ohdo syndrome and variants)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A paroxetina (cloridrato de paroxetina) é um antidepressivo da classe dos inibidores seletivos da recaptação de serotonina.
+O modelo TxGNN prevê que ela possa ser eficaz para a **Síndrome de Ohdo e variantes (Ohdo syndrome and variants)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; a previsão se baseia apenas no modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIDEPRESSIVOS |
+| Nova Indicação Prevista | Síndrome de Ohdo e variantes (Ohdo syndrome and variants) |
+| Pontuação de Previsão TxGNN | 0.9911 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 17) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Paroxetine Hydrochloride (tradução não oficial): “O mecanismo de ação de PAXIL CR no tratamento do transtorno depressivo maior (MDD), do transtorno do pânico (PD), do transtorno de ansiedade social (SAD) e do transtorno disfórico pré-menstrual (PMDD) é desconhecido, mas presume-se que esteja ligado à potencialização da atividade serotoninérgica no sistema nervoso central resultante da inibição da recaptação neuronal de serotonina (5-HT).” Texto original em inglês: "The mechanism of action of PAXIL CR in the treatment of major depressive disorder (MDD), panic disorder (PD), social anxiety disorder (SAD), and premenstrual dysphoric disorder (PMDD) is unknown, but is presumed to be linked to potentiation of serotonergic activity in the central nervous system resulting from inhibition of neuronal reuptake of serotonin (5-HT)." ([DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c), versão de 2026-09-30; acessado em 2026-12-21). Segundo informações conhecidas, a paroxetina pertence à classe dos ISRS, que aumentam a disponibilidade de serotonina na fenda sináptica.
+
+A síndrome de Ohdo e suas variantes (como a síndrome de Say-Barber-Biesecker-Young-Simpson, associada a variantes do gene *KAT6B*) são doenças genéticas raras do neurodesenvolvimento, com deficiência intelectual, blefarofimose e hipotonia. Não há ação conhecida da paroxetina sobre as vias da histona acetiltransferase relacionadas ao *KAT6B*.
+
+Portanto, a previsão se apoia somente na pontuação elevada do modelo (0,9911), sem mecanismo documentado. Qualquer ligação plausível, como modulação de vias serotoninérgicas ou do neurodesenvolvimento, ou alívio sintomático de ansiedade e depressão associadas, é especulativa e não sustentada pelos dados disponíveis.
+
+## Informações de Comercialização no Brasil
+
+Os dados compilados indicam fármaco comercializado, com lista de registros possivelmente parcial (pelo menos 20 registros, dos quais 20 listados: 17 válidos e 3 cancelados). Principais registros:
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100330127 | CEBRILIN | Ativo |
+| 100430947 | PONDERA | Ativo |
+| 100431321 | SINCRO | Ativo |
+| 100431329 | SINCRO | Ativo |
+| 101070073 | AROPAX | Ativo |
+| 102350964 | CLORIDRATO DE PAROXETINA | Ativo |
+| 102980464 | CLORIDRATO DE PAROXETINA | Ativo |
+| 102980518 | ROXETIN | Ativo |
+| 103700359 | PAROX | Ativo |
+| 103700704 | CLORIDRATO DE PAROXETINA | Ativo |
+| 105831057 | CLORIDRATO DE PAROXETINA | Ativo |
+| 118190253 | CLORIDRATO DE PAROXETINA | Ativo |
+| 141070103 | CLORIDRATO DE PAROXETINA | Ativo |
+| 143810247 | CLORIDRATO DE PAROXETINA | Ativo |
+| 151670035 | CLORIDRATO DE PAROXETINA | Ativo |
+| 154230310 | CLORIDRATO DE PAROXETINA | Ativo |
+| 167730696 | CLORIDRATO DE PAROXETINA | Ativo |
+| 105730130 | MORATUS | Cancelado |
+| 105830660 | CLORIDRATO DE PAROXETINA | Cancelado |
+| 167730111 | CLORIDRATO DE PAROXETINA | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+- Não há ensaios clínicos nem literatura sobre a paroxetina na Síndrome de Ohdo e variantes, e o mecanismo não é sustentado por dados; a previsão é apenas do modelo (nível L5).
+
+**Para prosseguir, é necessário:**
+- Dados de mecanismo de ação da paroxetina e avaliação de plausibilidade biológica com as vias relacionadas ao *KAT6B*
+- Estudos pré-clínicos ou observacionais que avaliem diretamente a doença
+- Informações de segurança da bula da ANVISA (advertências e contraindicações)
+- Avaliação de viabilidade da via de administração e da população-alvo (doença rara do neurodesenvolvimento)
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

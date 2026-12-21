@@ -1,0 +1,108 @@
+---
+layout: default
+title: Ziprasidona Monohydrate Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 1005
+evidence_level: L5
+indication_count: 9
+drugbank_id: DB00246
+monitor_inn: "Ziprasidone"
+predicted_indications: ["trichotillomania", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia X-linked", "retinal dystrophy with or without extraocular anomalies", "Tourette syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "syndromic myopia"]
+last_modified_at: 2026-12-22
+description: "Ziprasidona Monohydrate Hydrochloride: nova indicação prevista, Tricotilomania (trichotillomania) (nível de evidência L5). Indicação original: ANTIPSICOTICOS"
+---
+
+# Ziprasidona Monohydrate Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **9** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Ziprasidona Monohydrate Hydrochloride: Tricotilomania (trichotillomania)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Ziprasidona é um medicamento antipsicótico com registros locais no Brasil.
+O modelo TxGNN prevê que pode ser eficaz para **Tricotilomania (trichotillomania)**, mas a previsão se apoia apenas no modelo: não há **nenhum ensaio clínico** nem **nenhuma publicação** nos dados compilados que estudem diretamente essa doença.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIPSICOTICOS; NEUROLEPTICOS |
+| Nova Indicação Prevista | Tricotilomania (trichotillomania) |
+| Pontuação de Previsão TxGNN | 0.9983 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 5) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Os dados compilados para este relatório não trazem uma descrição detalhada do mecanismo de ação da ziprasidona. Segundo informações conhecidas, ela atua como antagonista dos receptores de serotonina 5-HT2A e de dopamina D2, mecanismo típico dos antipsicóticos atípicos.
+
+A modulação dopaminérgica e serotonérgica é uma justificativa plausível para transtornos de hábito e de comportamentos repetitivos, categoria em que se enquadra a tricotilomania. Ainda assim, essa ligação é especulativa: não foram fornecidos ensaios nem literatura que testem a ziprasidona nessa condição.
+
+A pontuação alta do modelo (0,9983) indica apenas que a associação foi bem ranqueada pela previsão computacional. Ela não substitui evidência clínica.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada a esta indicação.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102351095 | CLORIDRATO DE ZIPRASIDONA | Ativo |
+| 110390171 | CLORIDRATO DE ZIPRASIDONA | Ativo |
+| 126250096 | LFM ZIPRASIDONA | Ativo |
+| 126250099 | CLORIDRATO DE ZIPRASIDONA | Ativo |
+| 188300102 | GEODON | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão para tricotilomania é baseada somente no modelo (nível L5), sem ensaios clínicos nem publicações que estudem diretamente a doença. Não há base para avançar além da formulação de hipótese.
+
+**Para prosseguir, é necessário:**
+- Revisão sistemática da literatura sobre ziprasidona (ou antipsicóticos atípicos) em tricotilomania e transtornos de comportamento repetitivo
+- Dados detalhados do mecanismo de ação
+- Informações de segurança da bula aprovada pela ANVISA (advertências e contraindicações), incluindo risco de prolongamento do intervalo QTc
+- Estudos clínicos exploratórios que avaliem eficácia e tolerabilidade na doença prevista
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

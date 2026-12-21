@@ -1,0 +1,144 @@
+---
+layout: default
+title: Denosumabe
+parent: Apenas Predição do Modelo (L5)
+nav_order: 296
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB06643
+monitor_inn: "Denosumab"
+predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
+last_modified_at: 2026-12-22
+description: "Denosumabe: nova indicação prevista, Retinopatia diabética não proliferativa grave (severe nonproliferative diabetic retinopathy) (nível de evidência L5)."
+---
+
+# Denosumabe
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Denosumabe: Retinopatia diabética não proliferativa grave (severe nonproliferative diabetic retinopathy)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Denosumabe é um anticorpo monoclonal comercializado no Brasil por vários titulares de registro, conhecido como inibidor de RANKL e usado em doenças ósseas.
+O modelo TxGNN prevê que ele pode ser eficaz para **Retinopatia diabética não proliferativa grave (severe nonproliferative diabetic retinopathy)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** que estudem diretamente esta doença; trata-se apenas de uma previsão do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Retinopatia diabética não proliferativa grave (severe nonproliferative diabetic retinopathy) |
+| Pontuação de Previsão TxGNN | 0.9963 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 21 de 25) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Denosumabe (tradução não oficial): “Os produtos de denosumabe ligam-se ao RANKL, uma proteína transmembrana ou solúvel essencial para a formação, a função e a sobrevivência dos osteoclastos, as células responsáveis pela reabsorção óssea. Os produtos de denosumabe impedem que o RANKL ative seu receptor, RANK, na superfície dos osteoclastos e de seus precursores.” Texto original em inglês: "Denosumab products bind to RANKL, a transmembrane or soluble protein essential for the formation, function, and survival of osteoclasts, the cells responsible for bone resorption. Denosumab products prevent RANKL from activating its receptor, RANK, on the surface of osteoclasts and their precursors." ([DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd), versão de 2026-11-04; acessado em 2026-12-21). Segundo informações conhecidas, o denosumabe é um anticorpo monoclonal que bloqueia o RANKL, uma via ligada ao metabolismo ósseo.
+
+Um elo plausível, mas não validado, passaria pela sinalização RANKL/RANK/OPG, que tem sido associada a processos inflamatórios, vasculares e metabólicos. Não há, porém, evidência direta de efeito sobre a doença microvascular da retina.
+
+A pontuação do modelo é muito alta (0,9963), mas é uma previsão baseada apenas em padrões computacionais. Deve ser tratada somente como geradora de hipótese.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100410239 | BOMYNTRA | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100410240 | CONEXXENCE | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100431590 | D MOB | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100431591 | SLOT | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100470666 | WYOST | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 100470667 | DENBONLI | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 102440013 | PROLIA | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Ativo |
+| 102440014 | XGEVA | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Ativo |
+| 102440028 | KEVVY | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Ativo |
+| 105530402 | DNOCLAST | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Ativo |
+| 105530403 | RESYNIV | ABBOTT LABORATÓRIOS DO BRASIL LTDA | Ativo |
+| 116640010 | BOSAYA | BIOCON BIOLOGICS DO BRASIL LTDA | Ativo |
+| 116640012 | VEVZUO | BIOCON BIOLOGICS DO BRASIL LTDA | Ativo |
+| 145310007 | NOCLAR | BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLO | Ativo |
+| 145310008 | XDENO | BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLO | Ativo |
+| 155370146 | JUBEREQ | ACCORD FARMACÊUTICA LTDA | Ativo |
+| 155370147 | OSVYRTI | ACCORD FARMACÊUTICA LTDA | Ativo |
+| 159210009 | OBODENCE | SAMSUNG BIOEPIS BR PHARMACEUTICAL LTDA. | Ativo |
+| 159210010 | XBRYK | SAMSUNG BIOEPIS BR PHARMACEUTICAL LTDA. | Ativo |
+| 192160010 | OSENVELT | CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARM | Ativo |
+| 192160011 | STOBOCLO | CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARM | Ativo |
+| 101070288 | PROLIA | GLAXOSMITHKLINE BRASIL LTDA | Cancelado |
+| 102440008 | PROLIA | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Cancelado |
+| 102440009 | XGEVA | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Cancelado |
+| 106750158 | XGEVA (DENOSUMABE) | LABORATÓRIOS STIEFEL LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+Há 25 registros no total (21 válidos e 4 cancelados); a tabela mostra apenas 5.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação alta, mas não conta com nenhum ensaio clínico ou publicação que estude diretamente a retinopatia diabética não proliferativa grave. O mecanismo de ação também não está documentado nos dados compilados e não há dados de segurança da bula.
+
+**Para prosseguir, é necessário:**
+- Obter e analisar a bula na ANVISA (advertências e contraindicações)
+- Complementar os dados de mecanismo de ação (por exemplo, via DrugBank)
+- Realizar estudos pré-clínicos ou clínicos que avaliem o efeito do denosumabe na retina diabética
+- Avaliar o perfil de segurança do uso em população diabética, incluindo possível administração intraocular ou sistêmica
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

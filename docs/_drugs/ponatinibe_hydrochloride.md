@@ -1,0 +1,127 @@
+---
+layout: default
+title: Ponatinibe Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 763
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB08901
+monitor_inn: "Ponatinib"
+predicted_indications: ["fibromatosis, gingival", "liposarcoma"]
+last_modified_at: 2026-12-22
+description: "Ponatinibe Hydrochloride: nova indicação prevista, Fibromatose gengival (fibromatosis, gingival) (nível de evidência L5). Indicação original: AGENTES ANTINEOPLÁSICOS"
+---
+
+# Ponatinibe Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Ponatinibe Hydrochloride: Fibromatose gengival (fibromatosis, gingival)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Ponatinibe (cloridrato de ponatinibe) é um inibidor de tirosina quinases de múltiplos alvos (BCR-ABL, FGFR, PDGFR, VEGFR, SRC, KIT), registrado no Brasil na classe dos agentes antineoplásicos.
+O modelo TxGNN prevê que pode ser eficaz para **Fibromatose gengival (fibromatosis, gingival)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | AGENTES ANTINEOPLÁSICOS |
+| Nova Indicação Prevista | Fibromatose gengival (fibromatosis, gingival) |
+| Pontuação de Previsão TxGNN | 0.9904 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Ponatinibe Hydrochloride (tradução não oficial): “O ponatinibe é um inibidor de quinase. O ponatinibe inibiu a atividade de tirosina quinase in vitro de ABL e de ABL com a mutação T315I, com concentrações de IC 50 de 0.4 nM e 2.0 nM, respectivamente. O ponatinibe inibiu a atividade in vitro de quinases adicionais com concentrações de IC 50 entre 0.1 nM e 20 nM, incluindo membros das famílias de quinases VEGFR, PDGFR, FGFR, receptores EPH e SRC, e KIT, RET, TIE2 e FLT3.” Texto original em inglês: "Ponatinib is a kinase inhibitor. Ponatinib inhibited the in vitro tyrosine kinase activity of ABL and T315I mutant ABL with IC 50 concentrations of 0.4 nM and 2.0 nM, respectively. Ponatinib inhibited the in vitro activity of additional kinases with IC 50 concentrations between 0.1 nM and 20 nM, including members of the VEGFR, PDGFR, FGFR, EPH receptors and SRC families of kinases, and KIT, RET, TIE2, and FLT3." ([DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac), versão de 2026-08-14; acessado em 2026-12-21). Segundo informações conhecidas, o ponatinibe é um inibidor de tirosina quinases que atua sobre diversas vias, entre elas BCR-ABL, FGFR, PDGFR, VEGFR, SRC e KIT.
+
+As vias de PDGFR e FGFR participam da proliferação de fibroblastos e de processos fibróticos, o que poderia, em tese, relacionar-se ao crescimento excessivo do tecido gengival. Trata-se, porém, de uma inferência especulativa, sem respaldo em estudos ou ensaios fornecidos, e não pôde ser verificada contra dados de mecanismo registrados.
+
+A fibromatose gengival é uma condição rara, frequentemente hereditária e benigna. A toxicidade cardiovascular, trombótica e hepática conhecida do ponatinibe torna a relação risco-benefício desfavorável na ausência de evidências de apoio. A pontuação do modelo é alta, mas representa apenas uma previsão computacional.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 139000001 | ICLUSIG | Ativo |
+
+<!-- licenses:end -->
+
+## Citotoxicidade
+
+| Item | Conteúdo |
+|------|------|
+| Classificação de Citotoxicidade | Terapia alvo (inibidor de tirosina quinases) |
+| Risco de Mielossupressão | Consulte as advertências e precauções na bula |
+| Classificação de Emetogenicidade | Consulte as advertências e precauções na bula |
+| Itens de Monitoramento | Consulte a bula; em geral, hemograma completo, função hepática e monitoramento cardiovascular |
+| Proteção no Manuseio | Consulte as advertências e precauções na bula |
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados. Como contexto geral, o perfil conhecido do ponatinibe inclui toxicidade cardiovascular, trombótica e hepática.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação alta (0,9904), mas não há ensaios clínicos nem publicações que estudem a fibromatose gengival, o que corresponde ao nível L5. Com o perfil de toxicidade do ponatinibe, não é possível justificar avanço neste momento.
+
+**Para prosseguir, é necessário:**
+- Dados de mecanismo de ação verificados (por exemplo, via DrugBank)
+- Estudos pré-clínicos que avaliem o ponatinibe em fibroblastos gengivais ou modelos de fibromatose gengival
+- Advertências e contraindicações da bula da ANVISA para a triagem de segurança
+- Avaliação da relação risco-benefício, considerando a natureza benigna da condição e as alternativas terapêuticas existentes
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

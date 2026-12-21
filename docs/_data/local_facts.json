@@ -1,38 +1,38 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 565,
+ "drugs_total": 924,
  "level_counts": {
-  "L1": 7,
-  "L2": 22,
-  "L3": 24,
-  "L4": 31,
-  "L5": 437
+  "L1": 15,
+  "L2": 39,
+  "L3": 36,
+  "L4": 38,
+  "L5": 741
  },
- "level_na": 44,
- "public_pages": 565,
+ "level_na": 55,
+ "public_pages": 924,
  "licence_snapshot": "br_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 552,
-  "drugs_with_current": 546,
-  "drugs_none_current": 6,
-  "drugs_without_data": 13,
+  "drugs_with_data": 834,
+  "drugs_with_current": 827,
+  "drugs_none_current": 7,
+  "drugs_without_data": 90,
   "drugs_partial": 0,
-  "items_total": 18692,
-  "items_current": 6521
+  "items_total": 21653,
+  "items_current": 8206
  },
  "reviews": {
-  "records": 1480,
-  "pages": 557,
-  "public_pages_with_records": 517,
+  "records": 1794,
+  "pages": 799,
+  "public_pages_with_records": 770,
   "by_action": {
    "annotate": 7,
    "correct": 1036,
-   "mechanism": 437
+   "mechanism": 751
   }
  },
  "fhir": {
-  "medication_knowledge": 565,
-  "clinical_use_definition": 2949
+  "medication_knowledge": 924,
+  "clinical_use_definition": 5087
  },
  "top_licensed": [
   {
@@ -146,6 +146,15 @@
    "i": "16q24.1 microdeletion syndrome"
   },
   {
+   "t": "Piperidolato Hydrochloride",
+   "u": "/drugs/piperidolato-hydrochloride/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "Insônia"
+  },
+  {
    "t": "Selenium",
    "u": "/drugs/selenium/",
    "l": "L4",
@@ -225,8 +234,8 @@
   "t": "Ketorolac",
   "u": "/drugs/ketorolac/",
   "l": "L1",
-  "lt": 78,
-  "lv": 53,
+  "lt": 77,
+  "lv": 52,
   "r": 2,
   "i": "Transtorno de cefaleia"
  },
@@ -427,29 +436,29 @@
   }
  ],
  "files": {
-  "search_index": 565,
-  "drugs_json": 565
+  "search_index": 924,
+  "drugs_json": 924
  },
  "by_level": {
   "L1": {
-   "n": 7,
-   "current": 7
+   "n": 15,
+   "current": 15
   },
   "L2": {
-   "n": 22,
-   "current": 21
+   "n": 39,
+   "current": 38
   },
   "L3": {
-   "n": 24,
-   "current": 24
+   "n": 36,
+   "current": 36
   },
   "L4": {
-   "n": 31,
-   "current": 30
+   "n": 38,
+   "current": 37
   },
   "L5": {
-   "n": 437,
-   "current": 434
+   "n": 741,
+   "current": 734
   }
  },
  "cross": {

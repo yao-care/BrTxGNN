@@ -1,0 +1,155 @@
+---
+layout: default
+title: Clopidogrel Bisulfate
+parent: Apenas Predição do Modelo (L5)
+nav_order: 255
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00758
+monitor_inn: "Clopidogrel"
+predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis"]
+last_modified_at: 2026-12-22
+description: "Clopidogrel Bisulfate: nova indicação prevista, Enxaqueca com aura do tronco encefálico (migraine with brainstem aura) (nível de evidência L5)."
+---
+
+# Clopidogrel Bisulfate
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **7** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Clopidogrel Bisulfate: Enxaqueca com aura do tronco encefálico (migraine with brainstem aura)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+O bissulfato de clopidogrel é um antiagregante plaquetário que atua no sistema cardiovascular.
+O modelo TxGNN prevê que pode ser eficaz para **enxaqueca com aura do tronco encefálico (migraine with brainstem aura)**.
+Para essa doença específica, não há ensaios clínicos registrados e nenhum estudo isola esse subtipo; a previsão se apoia em literatura sobre enxaqueca com aura associada a forame oval patente (FOP), com **0 ensaios clínicos** e **18 publicações** recuperadas, a maioria indireta.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | OUTROS MEDICAMENTOS DE ACAO NO APARELHO CARDIOVASCULAR; OUTROS PRODUTOS COM ACAO NO APARELHO CARDIOVASCULAR |
+| Nova Indicação Prevista | Enxaqueca com aura do tronco encefálico (migraine with brainstem aura) |
+| Pontuação de Previsão TxGNN | 0.9944 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Clopidogrel Bisulfate (tradução não oficial): “O clopidogrel é um inibidor da ativação e da agregação plaquetárias por meio da ligação irreversível de seu metabólito ativo à classe P2Y 12 de receptores de ADP nas plaquetas.” Texto original em inglês: "Clopidogrel is an inhibitor of platelet activation and aggregation through the irreversible binding of its active metabolite to the P2Y 12 class of ADP receptors on platelets." ([DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227), versão de 2025-05-30; acessado em 2026-12-21). Segundo informações conhecidas, o clopidogrel é um antagonista irreversível do receptor plaquetário P2Y12, o que reduz a ativação e a agregação das plaquetas.
+
+A hipótese que liga o fármaco à enxaqueca com aura é que, em pessoas com FOP, microêmbolos paradoxais e mecanismos mediados por plaquetas poderiam desencadear a aura. Ao inibir o P2Y12, o clopidogrel poderia reduzir esses gatilhos. Essa lógica vem da literatura sobre enxaqueca com aura em geral, e não de estudos sobre o subtipo com aura do tronco encefálico.
+
+Ressalte-se que a pontuação do TxGNN é apenas uma previsão computacional e não constitui evidência clínica. Nenhum estudo recuperado trata especificamente da enxaqueca com aura do tronco encefálico; por isso, o nível de evidência é L5, apesar de haver literatura relacionada de enxaqueca com aura e FOP.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados para esta indicação.
+
+## Evidências da Literatura
+
+Os estudos abaixo tratam de enxaqueca com aura/FOP em geral (evidência indireta).
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [24836213](https://pubmed.ncbi.nlm.nih.gov/24836213/) | 2014 | RCT piloto | Cephalalgia | Estudo piloto randomizado do clopidogrel como profilaxia da enxaqueca |
+| [39989443](https://pubmed.ncbi.nlm.nih.gov/39989443/) | 2025 | Revisão sistemática | Headache | Revisão do papel dos antitrombóticos na prevenção da enxaqueca |
+| [26908949](https://pubmed.ncbi.nlm.nih.gov/26908949/) | 2016 | RCT (fechamento de FOP) | European Heart Journal | Ensaio PRIMA: fechamento percutâneo do FOP em enxaqueca com aura refratária ao tratamento clínico |
+| [32848048](https://pubmed.ncbi.nlm.nih.gov/32848048/) | 2020 | Coorte | J Investig Med | Clopidogrel 75 mg/dia como profilaxia complementar em enxaqueca refratária com FOP |
+| [16103551](https://pubmed.ncbi.nlm.nih.gov/16103551/) | 2005 | Coorte | Heart | Clopidogrel reduziu a enxaqueca com aura após fechamento de FOP e comunicação interatrial |
+| [30478066](https://pubmed.ncbi.nlm.nih.gov/30478066/) | 2018 | Coorte retrospectiva | Neurology | Revisão retrospectiva de tienopiridinas em pacientes com enxaqueca e FOP |
+| [30478067](https://pubmed.ncbi.nlm.nih.gov/30478067/) | 2018 | Piloto aberto | Neurology | Ticagrelor (outro inibidor de P2Y12) em enxaqueca refratária com FOP |
+| [24770421](https://pubmed.ncbi.nlm.nih.gov/24770421/) | 2014 | Revisão retrospectiva | Cephalalgia | Clopidogrel como terapia primária em enxaqueca com shunt direita-esquerda |
+| [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | Série de casos | J Interv Cardiol | Alívio rápido da enxaqueca intensa após fechamento de comunicação interatrial com clopidogrel 300 mg |
+| [22992406](https://pubmed.ncbi.nlm.nih.gov/22992406/) | 2012 | Relato de caso | Cephalalgia | Enxaqueca de novo após fechamento de comunicação interatrial; eficácia exclusiva da ticlopidina |
+
+## Informações de Comercialização no Brasil
+
+A lista pode estar parcial: há pelo menos 20 registros e a lista pode não estar completa.
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100431133 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 100470424 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 100681134 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 102351196 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 102351202 | PLAQUEVIX | Ativo |
+| 103700723 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 105730049 | BISSULFATO DE CLOPIDROGREL | Ativo |
+| 105830718 | CLOPIPLAX | Ativo |
+| 105830929 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 110390170 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 123520207 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 151430013 | CLOPIVIX | Ativo |
+| 151670046 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 154230226 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 154230244 | VIXGREL | Ativo |
+| 155370057 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 155840501 | PLAVINEO | Ativo |
+| 167730534 | BISSULFATO DE CLOPIDOGREL | Ativo |
+| 167730539 | CLOPIDO-GRAN | Ativo |
+| 183260045 | BISSULFATO DE CLOPIDOGREL | Ativo |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Nenhum estudo recuperado investiga a enxaqueca com aura do tronco encefálico, e não há ensaios clínicos para essa doença. O suporte vem de estudos indiretos sobre enxaqueca com aura e FOP, de modo que a previsão permanece uma hipótese de pesquisa.
+
+**Para prosseguir, é necessário:**
+- Estudos que avaliem especificamente o subtipo com aura do tronco encefálico, idealmente ensaios randomizados.
+- Dados detalhados do mecanismo de ação (MOA).
+- Bula completa da ANVISA com advertências e contraindicações, para a triagem de segurança.
+- Avaliação do risco de sangramento em pacientes com enxaqueca, população diferente da cardiovascular.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

@@ -1,0 +1,107 @@
+---
+layout: default
+title: Mepivacaína Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 600
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB00961
+monitor_inn: "Mepivacaine"
+predicted_indications: ["gastroduodenitis", "peptic ulcer disease"]
+last_modified_at: 2026-12-22
+description: "Mepivacaína Hydrochloride: nova indicação prevista, Gastroduodenite (gastroduodenitis) (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
+---
+
+# Mepivacaína Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Mepivacaína Hydrochloride: Gastroduodenite (gastroduodenitis)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A mepivacaína (cloridrato de mepivacaína) é um anestésico local do tipo amida.
+O modelo TxGNN prevê que ela possa ser eficaz para **Gastroduodenite (gastroduodenitis)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão computacional.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANESTESICOS LOCAIS |
+| Nova Indicação Prevista | Gastroduodenite (gastroduodenitis) |
+| Pontuação de Previsão TxGNN | 0.9949 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 6) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Os dados compilados para este relatório não trazem uma descrição detalhada do mecanismo de ação. Em termos gerais, a mepivacaína é um anestésico local do tipo amida, classe que atua bloqueando canais de sódio dependentes de voltagem e, assim, reduz a condução do sinal nervoso sensorial.
+
+Uma ligação plausível, porém não comprovada, seria o alívio da dor visceral ou a redução da sinalização de nervos sensoriais na mucosa gastroduodenal inflamada. Não há qualquer evidência de efeito modificador da doença, como supressão ácida, cicatrização da mucosa ou erradicação de *H. pylori*. Por isso, a lógica mecanística não pode ser verificada com os dados disponíveis, e a pontuação alta reflete apenas um cálculo do modelo.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 101770022 | MEPIADRE | Ativo |
+| 101770030 | MEPISV | Ativo |
+| 102980407 | MEPICAIN 3% | Ativo |
+| 102980451 | CLORIDRATO DE MEPIVACAÍNA | Ativo |
+| 109930001 | MEPIVALEM AD | Ativo |
+| 109930008 | MEPIVALEM 3 % SV | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão se baseia apenas na pontuação do modelo, sem ensaios clínicos nem literatura que estudem a gastroduodenite com a mepivacaína. Não há evidência de benefício além de um possível efeito sintomático.
+
+**Para prosseguir, é necessário:**
+- Dados de mecanismo de ação confirmados em fonte confiável
+- Estudos pré-clínicos ou clínicos que avaliem a mepivacaína na gastroduodenite
+- Avaliação da compatibilidade de vias de administração com o uso proposto
+- Informações de advertências e contraindicações extraídas da bula da ANVISA
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

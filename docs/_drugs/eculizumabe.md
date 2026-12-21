@@ -1,0 +1,111 @@
+---
+layout: default
+title: Eculizumabe
+parent: Apenas Predição do Modelo (L5)
+nav_order: 349
+evidence_level: L5
+indication_count: 10
+drugbank_id: DB01257
+monitor_inn: "Eculizumab"
+predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
+last_modified_at: 2026-12-22
+description: "Eculizumabe: nova indicação prevista, Hematopoese cíclica (cyclic hematopoiesis) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 4)"
+---
+
+# Eculizumabe
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **10** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Eculizumabe: Hematopoese cíclica (cyclic hematopoiesis)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Eculizumabe é um anticorpo monoclonal inibidor da proteína C5 do complemento, comercializado no Brasil sob diferentes marcas.
+O modelo TxGNN prevê que pode ser eficaz para **Hematopoese cíclica (cyclic hematopoiesis)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** que estudem diretamente essa doença; a previsão se apoia apenas no modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Hematopoese cíclica (cyclic hematopoiesis) |
+| Pontuação de Previsão TxGNN | 0.9997 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 6) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Eculizumabe bloqueia a proteína C5 do complemento, impedindo a formação do complexo de ataque à membrana. Os dados compilados para este relatório não trazem uma descrição detalhada do mecanismo de ação; a informação aqui apresentada sobre a classe do fármaco é de conhecimento geral.
+
+A hematopoese cíclica (neutropenia cíclica) costuma ser causada por mutações no gene ELANE, que prejudicam a maturação dos precursores de neutrófilos. Não há mecanismo mediado por complemento estabelecido nessa doença, e, portanto, não existe uma ligação mecanística plausível com a inibição de C5.
+
+Assim, a previsão é um sinal puramente computacional. Além disso, o bloqueio de C5 aumenta o risco de infecção meningocócica, preocupação relevante em pacientes com neutropenia.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 102440024 | BEKEMV | AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | Ativo |
+| 116180304 | SOLIRIS | ASTRAZENECA DO BRASIL LTDA | Ativo |
+| 145310006 | HERCULIZ | BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLO | Ativo |
+| 159210007 | EPYSQLI | SAMSUNG BIOEPIS BR PHARMACEUTICAL LTDA. | Ativo |
+| 145310004 | HERCULIZ | BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLO | Cancelado |
+| 198110001 | SOLIRIS | ALEXION SERVICOS E FARMACEUTICA DO BRASIL LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+- **Risco de infecção**: o bloqueio de C5 eleva o risco de infecção meningocócica, o que é particularmente preocupante em pacientes neutropênicos.
+
+Para as demais informações de segurança, consulte a bula.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação alta no modelo, mas não há ensaios clínicos, literatura direta nem mecanismo plausível, e o perfil de risco de infecção é desfavorável nessa população. O nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Dados detalhados do mecanismo de ação e racional biológico que ligue o complemento C5 à hematopoese cíclica
+- Estudos pré-clínicos ou relatos de caso que avaliem diretamente a doença
+- Informações de bula (advertências e contraindicações) da ANVISA para a triagem de segurança
+- Avaliação de benefício-risco, incluindo estratégia de vacinação e profilaxia antimeningocócica
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

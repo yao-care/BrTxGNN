@@ -87,9 +87,9 @@
       "date": "2026-11-19"
     },
     "apixaban": {
-      "tail": "No Brasil, registros na ANVISA: 37 (ativos: 30)",
+      "tail": "No Brasil, registros na ANVISA: 36 (ativos: 29)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-14"
+      "date": "2026-12-21"
     },
     "aspartic_acid": {
       "tail": "No Brasil, registros na ANVISA: 9 (ativos: 9)",
@@ -226,6 +226,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "ceftazidima": {
+      "tail": "No Brasil, registros na ANVISA: 29 (ativos: 8)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "ceftriaxone": {
       "tail": "No Brasil, registros na ANVISA: 54 (ativos: 15)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -241,10 +246,20 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "cetuximabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "chlorambucil": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "cimetidina": {
+      "tail": "No Brasil, registros na ANVISA: 59 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "ciprofloxacin": {
       "tail": "No Brasil, registros na ANVISA: 188 (ativos: 61)",
@@ -256,10 +271,20 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-25"
     },
+    "citarabina": {
+      "tail": "No Brasil, registros na ANVISA: 20 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "citric_acid": {
       "tail": "No Brasil, registros na ANVISA: 11 (ativos: 11)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-12-01"
+    },
+    "cladribina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "clioquinol": {
       "tail": "No Brasil, registros na ANVISA: 96 (ativos: 30)",
@@ -286,30 +311,85 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "clordiazepóxido": {
+      "tail": "No Brasil, registros na ANVISA: 8 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "clozapine": {
       "tail": "No Brasil, registros na ANVISA: 13 (ativos: 5)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "crizotinibe": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "cysteine": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 3)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-12-01"
     },
+    "dacarbazina": {
+      "tail": "No Brasil, registros na ANVISA: 19 (ativos: 6)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "danazol": {
       "tail": "No Brasil, registros na ANVISA: 4 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "dapsona": {
+      "tail": "No Brasil, registros na ANVISA: 10 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "daptomicina": {
+      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 9)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "darolutamida": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "dasatinibe": {
+      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 12)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "decitabina": {
+      "tail": "No Brasil, registros na ANVISA: 9 (ativos: 8)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "deferasirox": {
       "tail": "No Brasil, registros na ANVISA: 10 (ativos: 6)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "deferiprona": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "defibrotida": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "degarelix": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "desonida": {
+      "tail": "No Brasil, registros na ANVISA: 40 (ativos: 11)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "dexamethasone": {
       "tail": "No Brasil, registros na ANVISA: 263 (ativos: 83)",
@@ -336,6 +416,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "dl-metionina": {
+      "tail": "No Brasil, registros na ANVISA: 20 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "docetaxel": {
       "tail": "No Brasil, registros na ANVISA: 29 (ativos: 15)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -346,10 +431,30 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "doravirina": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "droperidol": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "durvalumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "ebastina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "eculizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "efavirenz": {
       "tail": "No Brasil, registros na ANVISA: 6 (ativos: 3)",
@@ -361,10 +466,25 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "emicizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "empagliflozin": {
       "tail": "No Brasil, registros na ANVISA: 32 (ativos: 32)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-30"
+    },
+    "enzalutamida": {
+      "tail": "No Brasil, registros na ANVISA: 7 (ativos: 7)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "etanercepte": {
+      "tail": "No Brasil, registros na ANVISA: 11 (ativos: 6)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "etonogestrel": {
       "tail": "No Brasil, registros na ANVISA: 8 (ativos: 5)",
@@ -376,6 +496,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-30"
     },
+    "etravirina": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "fenticonazole": {
       "tail": "No Brasil, registros na ANVISA: 18 (ativos: 6)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -386,10 +511,35 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "flutamida": {
+      "tail": "No Brasil, registros na ANVISA: 15 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "fulvestranto": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 18)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "gadodiamida": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "gefitinib": {
       "tail": "No Brasil, registros na ANVISA: 11 (ativos: 9)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-25"
+    },
+    "genfibrozila": {
+      "tail": "No Brasil, registros na ANVISA: 16 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "glecaprevir_hidratado": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "glucagon": {
       "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
@@ -406,15 +556,30 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-25"
     },
+    "golimumabe": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "guaifenesin": {
       "tail": "No Brasil, registros na ANVISA: 128 (ativos: 30)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "guselcumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "hesperidin": {
       "tail": "No Brasil, registros na ANVISA: 51 (ativos: 35)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "hidroxiureia": {
+      "tail": "No Brasil, registros na ANVISA: 16 (ativos: 8)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "histidine": {
       "tail": "No Brasil, registros na ANVISA: 32 (ativos: 15)",
@@ -426,6 +591,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "ifosfamida": {
+      "tail": "No Brasil, registros na ANVISA: 16 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "imatinib": {
       "tail": "No Brasil, registros na ANVISA: 29 (ativos: 17)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -436,10 +606,55 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "imiquimode": {
+      "tail": "No Brasil, registros na ANVISA: 13 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "insulina_asparte": {
+      "tail": "No Brasil, registros na ANVISA: 8 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "insulina_degludeca": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "insulina_detemir": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "insulina_glargina": {
+      "tail": "No Brasil, registros na ANVISA: 14 (ativos: 7)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "insulina_lispro": {
+      "tail": "No Brasil, registros na ANVISA: 5 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "iopromida": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "ipilimumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "irbesartan": {
       "tail": "No Brasil, registros na ANVISA: 28 (ativos: 4)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "isoflurano": {
+      "tail": "No Brasil, registros na ANVISA: 7 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "isoleucine": {
       "tail": "No Brasil, registros na ANVISA: 31 (ativos: 14)",
@@ -457,14 +672,89 @@
       "date": "2026-11-19"
     },
     "ketorolac": {
-      "tail": "No Brasil, registros na ANVISA: 78 (ativos: 53)",
+      "tail": "No Brasil, registros na ANVISA: 77 (ativos: 52)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-14"
+      "date": "2026-12-21"
+    },
+    "ketorolac_tromethamine": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-alanina": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-arginina": {
+      "tail": "No Brasil, registros na ANVISA: 25 (ativos: 6)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-carbocisteína": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-cisteína": {
+      "tail": "No Brasil, registros na ANVISA: 5 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-fenilalanina": {
+      "tail": "No Brasil, registros na ANVISA: 22 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-histidina": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-isoleucina": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-metionina": {
+      "tail": "No Brasil, registros na ANVISA: 22 (ativos: 6)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-serina": {
+      "tail": "No Brasil, registros na ANVISA: 17 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-tirosina": {
+      "tail": "No Brasil, registros na ANVISA: 9 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-treonina": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "l-triptofano": {
+      "tail": "No Brasil, registros na ANVISA: 23 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "lacosamida": {
+      "tail": "No Brasil, registros na ANVISA: 21 (ativos: 20)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "lactulose": {
       "tail": "No Brasil, registros na ANVISA: 18 (ativos: 7)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "lamivudina": {
+      "tail": "No Brasil, registros na ANVISA: 48 (ativos: 19)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "laronidase": {
       "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
@@ -482,9 +772,9 @@
       "date": "2026-11-19"
     },
     "leflunomida": {
-      "tail": "No Brasil, registros na ANVISA: 20 (ativos: 8)",
+      "tail": "No Brasil, registros na ANVISA: 19 (ativos: 7)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-14"
+      "date": "2026-12-21"
     },
     "lenalidomida": {
       "tail": "No Brasil, registros na ANVISA: 12 (ativos: 10)",
@@ -526,6 +816,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-25"
     },
+    "lindano": {
+      "tail": "No Brasil, registros na ANVISA: 4 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "lipegfilgrastim": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -556,6 +851,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-12-01"
     },
+    "mercaptopurina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "meropenem": {
       "tail": "No Brasil, registros na ANVISA: 23 (ativos: 10)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -581,20 +881,80 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-25"
     },
+    "natalizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "nepafenaco": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "nevirapina": {
+      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "nicergolina": {
+      "tail": "No Brasil, registros na ANVISA: 7 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "nilotinibe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "nitrazepam": {
       "tail": "No Brasil, registros na ANVISA: 13 (ativos: 3)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "nitrofurantoína": {
+      "tail": "No Brasil, registros na ANVISA: 11 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "nitrogen": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 0)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "nitroglicerina": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "nonivamida": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "nystatin": {
       "tail": "No Brasil, registros na ANVISA: 235 (ativos: 67)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "ofatumumabe": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "olmesartan_medoxomil": {
+      "tail": "No Brasil, registros na ANVISA: 85 (ativos: 56)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "olopatadina": {
+      "tail": "No Brasil, registros na ANVISA: 16 (ativos: 11)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "omalizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "omeprazole": {
       "tail": "No Brasil, registros na ANVISA: 128 (ativos: 39)",
@@ -621,6 +981,16 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "panitumumabe": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "pantoprazole_sódico_sesquihydrate": {
+      "tail": "No Brasil, registros na ANVISA: 67 (ativos: 36)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "pegaspargase": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -630,6 +1000,11 @@
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "pembrolizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "penciclovir": {
       "tail": "No Brasil, registros na ANVISA: 4 (ativos: 1)",
@@ -641,6 +1016,16 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "periciazina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "pertuzumabe": {
+      "tail": "No Brasil, registros na ANVISA: 5 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "phenylalanine": {
       "tail": "No Brasil, registros na ANVISA: 15 (ativos: 15)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -650,6 +1035,11 @@
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "pimecrolimo": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "piroxicam": {
       "tail": "No Brasil, registros na ANVISA: 70 (ativos: 10)",
@@ -691,10 +1081,55 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "propiltiouracila": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "prucaloprida": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "ramucirumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "ranibizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 4 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "rasburicase": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "regorafenibe": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "retinol": {
+      "tail": "No Brasil, registros na ANVISA: 221 (ativos: 13)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "ribavirina": {
+      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "rilpivirina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "risanquizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "risdiplam": {
       "tail": "No Brasil, registros na ANVISA: 2 (ativos: 2)",
@@ -710,6 +1145,11 @@
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "rufinamida": {
+      "tail": "No Brasil, registros na ANVISA: 2 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "sacituzumab_govitecan": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
@@ -731,6 +1171,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-12-01"
     },
+    "sevoflurano": {
+      "tail": "No Brasil, registros na ANVISA: 10 (ativos: 6)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "sirolimus": {
       "tail": "No Brasil, registros na ANVISA: 4 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -751,6 +1196,26 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "sucralfato": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "sulfadiazina": {
+      "tail": "No Brasil, registros na ANVISA: 33 (ativos: 10)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "sulfassalazina": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "sulfato_ferrous": {
+      "tail": "No Brasil, registros na ANVISA: 126 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "tacrolimus": {
       "tail": "No Brasil, registros na ANVISA: 30 (ativos: 15)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -770,6 +1235,11 @@
       "tail": "No Brasil, registros na ANVISA: 49 (ativos: 24)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "temozolomida": {
+      "tail": "No Brasil, registros na ANVISA: 26 (ativos: 18)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "tenecteplase": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
@@ -816,6 +1286,11 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "tocilizumabe": {
+      "tail": "No Brasil, registros na ANVISA: 3 (ativos: 3)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "trastuzumab": {
       "tail": "No Brasil, registros na ANVISA: 15 (ativos: 14)",
       "original": "Indicação original: Não consta nos dados locais",
@@ -826,10 +1301,25 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "tretinoína": {
+      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 11)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "triamcinolone_acetonida": {
+      "tail": "No Brasil, registros na ANVISA: 48 (ativos: 18)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "triptorelin": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 3)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "tropicamida": {
+      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 2)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "tryptophan": {
       "tail": "No Brasil, registros na ANVISA: 17 (ativos: 17)",
@@ -840,6 +1330,11 @@
       "tail": "No Brasil, registros na ANVISA: 10 (ativos: 10)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-12-01"
+    },
+    "ustequinumabe": {
+      "tail": "No Brasil, registros na ANVISA: 9 (ativos: 9)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "valine": {
       "tail": "No Brasil, registros na ANVISA: 15 (ativos: 15)",
@@ -871,10 +1366,35 @@
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
     },
+    "vinorelbina": {
+      "tail": "No Brasil, registros na ANVISA: 20 (ativos: 4)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "vitamina_a": {
+      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "vitamina_b1": {
+      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 1)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
+    "vitamina_e": {
+      "tail": "No Brasil, registros na ANVISA: pelo menos 20",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
+    },
     "voxilaprevir": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2026-11-19"
+    },
+    "zidovudina": {
+      "tail": "No Brasil, registros na ANVISA: 37 (ativos: 5)",
+      "original": "Indicação original: Não consta nos dados locais",
+      "date": "2026-12-21"
     },
     "zinc_chloride": {
       "tail": "No Brasil, registros na ANVISA: 1 (ativos: 1)",
@@ -2288,6 +2808,755 @@
       "date": "2026-12-14",
       "from": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 7)\"",
       "to": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/apixaban.md",
+      "date": "2026-12-21",
+      "from": "\"Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 30)\"",
+      "to": "\"Apixaban: nova indicação prevista, transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 36 (ativos: 29)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftazidima.md",
+      "date": "2026-12-21",
+      "from": "\"Ceftazidima: nova indicação prevista, síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ceftazidima: nova indicação prevista, síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 29 (ativos: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cetuximabe.md",
+      "date": "2026-12-21",
+      "from": "\"Cetuximabe: nova indicação prevista, Proliferação ductal ou ductular (ductal or ductular proliferation) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Cetuximabe: nova indicação prevista, Proliferação ductal ou ductular (ductal or ductular proliferation) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cimetidina.md",
+      "date": "2026-12-21",
+      "from": "\"Cimetidina: nova indicação prevista, Perfuração de úlcera péptica (peptic ulcer perforation) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Cimetidina: nova indicação prevista, Perfuração de úlcera péptica (peptic ulcer perforation) (nível de evidência L5). No Brasil, registros na ANVISA: 59 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citarabina.md",
+      "date": "2026-12-21",
+      "from": "\"Citarabina: nova indicação prevista, Carcinoma pulmonar de pequenas células (small cell lung carcinoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Citarabina: nova indicação prevista, Carcinoma pulmonar de pequenas células (small cell lung carcinoma) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cladribina.md",
+      "date": "2026-12-21",
+      "from": "\"Cladribina: nova indicação prevista, Rabdomiossarcoma embrionário parameníngeo (parameningeal embryonal rhabdomyosarcoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Cladribina: nova indicação prevista, Rabdomiossarcoma embrionário parameníngeo (parameningeal embryonal rhabdomyosarcoma) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clordiazepóxido.md",
+      "date": "2026-12-21",
+      "from": "\"Clordiazepóxido: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Clordiazepóxido: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 8 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/crizotinibe.md",
+      "date": "2026-12-21",
+      "from": "\"Crizotinibe: nova indicação prevista, Fibromatose gengival (fibromatosis, gingival) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Crizotinibe: nova indicação prevista, Fibromatose gengival (fibromatosis, gingival) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dacarbazina.md",
+      "date": "2026-12-21",
+      "from": "\"Dacarbazina: nova indicação prevista, Neoplasia do trato aerodigestivo superior (upper aerodigestive tract neoplasm) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Dacarbazina: nova indicação prevista, Neoplasia do trato aerodigestivo superior (upper aerodigestive tract neoplasm) (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dapsona.md",
+      "date": "2026-12-21",
+      "from": "\"Dapsona: nova indicação prevista, pneumocistose (pneumocystosis) (nível de evidência L1). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Dapsona: nova indicação prevista, pneumocistose (pneumocystosis) (nível de evidência L1). No Brasil, registros na ANVISA: 10 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daptomicina.md",
+      "date": "2026-12-21",
+      "from": "\"Daptomicina: nova indicação prevista, Osteoartrite (osteoarthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Daptomicina: nova indicação prevista, Osteoartrite (osteoarthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 12 (ativos: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/darolutamida.md",
+      "date": "2026-12-21",
+      "from": "\"Darolutamida: nova indicação prevista, hipercolesterolemia familiar homozigótica (homozygous familial hypercholesterolemia) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Darolutamida: nova indicação prevista, hipercolesterolemia familiar homozigótica (homozygous familial hypercholesterolemia) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dasatinibe.md",
+      "date": "2026-12-21",
+      "from": "\"Dasatinibe: nova indicação prevista, Sarcoma de Ewing (Ewing sarcoma) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Dasatinibe: nova indicação prevista, Sarcoma de Ewing (Ewing sarcoma) (nível de evidência L2). No Brasil, registros na ANVISA: 12 (ativos: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/decitabina.md",
+      "date": "2026-12-21",
+      "from": "\"Decitabina: nova indicação prevista, citopenia refratária da infância (refractory cytopenia of childhood) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Decitabina: nova indicação prevista, citopenia refratária da infância (refractory cytopenia of childhood) (nível de evidência L5). No Brasil, registros na ANVISA: 9 (ativos: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/deferiprona.md",
+      "date": "2026-12-21",
+      "from": "\"Deferiprona: nova indicação prevista, porfiria hepática (hepatic porphyria) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Deferiprona: nova indicação prevista, porfiria hepática (hepatic porphyria) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/defibrotida.md",
+      "date": "2026-12-21",
+      "from": "\"Defibrotida: nova indicação prevista, Pseudo-doença de von Willebrand (pseudo-von Willebrand disease) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Defibrotida: nova indicação prevista, Pseudo-doença de von Willebrand (pseudo-von Willebrand disease) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desonida.md",
+      "date": "2026-12-21",
+      "from": "\"Desonida: nova indicação prevista, Pólipo de prega vocal (polyp of vocal cord) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Desonida: nova indicação prevista, Pólipo de prega vocal (polyp of vocal cord) (nível de evidência L5). No Brasil, registros na ANVISA: 40 (ativos: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dl-metionina.md",
+      "date": "2026-12-21",
+      "from": "\"Dl-Metionina: nova indicação prevista, Acne (acne (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Dl-Metionina: nova indicação prevista, Acne (acne (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doravirina.md",
+      "date": "2026-12-21",
+      "from": "\"Doravirina: nova indicação prevista, síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Doravirina: nova indicação prevista, síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/durvalumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Durvalumabe: nova indicação prevista, Adenocarcinoma do ligamento uterino (uterine ligament adenocarcinoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Durvalumabe: nova indicação prevista, Adenocarcinoma do ligamento uterino (uterine ligament adenocarcinoma) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ebastina.md",
+      "date": "2026-12-21",
+      "from": "\"Ebastina: nova indicação prevista, Doença arterial coronariana (coronary artery disease) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ebastina: nova indicação prevista, Doença arterial coronariana (coronary artery disease) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/eculizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Eculizumabe: nova indicação prevista, Hematopoese cíclica (cyclic hematopoiesis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Eculizumabe: nova indicação prevista, Hematopoese cíclica (cyclic hematopoiesis) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/emicizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Emicizumabe: nova indicação prevista, Pseudo-von Willebrand disease (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Emicizumabe: nova indicação prevista, Pseudo-von Willebrand disease (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/enzalutamida.md",
+      "date": "2026-12-21",
+      "from": "\"Enzalutamida: nova indicação prevista, Leiomioma de próstata (prostate leiomyoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Enzalutamida: nova indicação prevista, Leiomioma de próstata (prostate leiomyoma) (nível de evidência L5). No Brasil, registros na ANVISA: 7 (ativos: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/etanercepte.md",
+      "date": "2026-12-21",
+      "from": "\"Etanercepte: nova indicação prevista, Hipermobilidade do cóccix (hypermobility of coccyx) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Etanercepte: nova indicação prevista, Hipermobilidade do cóccix (hypermobility of coccyx) (nível de evidência L5). No Brasil, registros na ANVISA: 11 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/etravirina.md",
+      "date": "2026-12-21",
+      "from": "\"Etravirina: nova indicação prevista, Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Etravirina: nova indicação prevista, Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/flutamida.md",
+      "date": "2026-12-21",
+      "from": "\"Flutamida: nova indicação prevista, fibroma da próstata (fibroma of prostate) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Flutamida: nova indicação prevista, fibroma da próstata (fibroma of prostate) (nível de evidência L5). No Brasil, registros na ANVISA: 15 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fulvestranto.md",
+      "date": "2026-12-21",
+      "from": "\"Fulvestranto: nova indicação prevista, Infecção por HIV (HIV infectious disease) (nível de evidência L4). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Fulvestranto: nova indicação prevista, Infecção por HIV (HIV infectious disease) (nível de evidência L4). No Brasil, registros na ANVISA: 21 (ativos: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/gadodiamida.md",
+      "date": "2026-12-21",
+      "from": "\"Gadodiamida: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Gadodiamida: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/genfibrozila.md",
+      "date": "2026-12-21",
+      "from": "\"Genfibrozila: nova indicação prevista, artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Genfibrozila: nova indicação prevista, artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 16 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glecaprevir_hidratado.md",
+      "date": "2026-12-21",
+      "from": "\"Glecaprevir Hidratado: nova indicação prevista, Infecção pelo HIV (HIV infectious disease) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Glecaprevir Hidratado: nova indicação prevista, Infecção pelo HIV (HIV infectious disease) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/golimumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Golimumabe: nova indicação prevista, Hipermobilidade do cóccix (hypermobility of coccyx) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Golimumabe: nova indicação prevista, Hipermobilidade do cóccix (hypermobility of coccyx) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/guselcumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Guselcumabe: nova indicação prevista, Osteoporose induzida por fármacos (drug-induced osteoporosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Guselcumabe: nova indicação prevista, Osteoporose induzida por fármacos (drug-induced osteoporosis) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hidroxiureia.md",
+      "date": "2026-12-21",
+      "from": "\"Hidroxiureia: nova indicação prevista, carcinoma de mama feminino (female breast carcinoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Hidroxiureia: nova indicação prevista, carcinoma de mama feminino (female breast carcinoma) (nível de evidência L5). No Brasil, registros na ANVISA: 16 (ativos: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ifosfamida.md",
+      "date": "2026-12-21",
+      "from": "\"Ifosfamida: nova indicação prevista, Carcinoma de mama feminina (female breast carcinoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ifosfamida: nova indicação prevista, Carcinoma de mama feminina (female breast carcinoma) (nível de evidência L5). No Brasil, registros na ANVISA: 16 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imiquimode.md",
+      "date": "2026-12-21",
+      "from": "\"Imiquimode: nova indicação prevista, Neoplasia pré-maligna (pre-malignant neoplasm) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Imiquimode: nova indicação prevista, Neoplasia pré-maligna (pre-malignant neoplasm) (nível de evidência L5). No Brasil, registros na ANVISA: 13 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulina_asparte.md",
+      "date": "2026-12-21",
+      "from": "\"Insulina Asparte: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Insulina Asparte: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 8 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulina_degludeca.md",
+      "date": "2026-12-21",
+      "from": "\"Insulina Degludeca: nova indicação prevista, ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Insulina Degludeca: nova indicação prevista, ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulina_detemir.md",
+      "date": "2026-12-21",
+      "from": "\"Insulina Detemir: nova indicação prevista, ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Insulina Detemir: nova indicação prevista, ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulina_glargina.md",
+      "date": "2026-12-21",
+      "from": "\"Insulina Glargina: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Insulina Glargina: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 14 (ativos: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulina_lispro.md",
+      "date": "2026-12-21",
+      "from": "\"Insulina Lispro: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Insulina Lispro: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 5 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/iopromida.md",
+      "date": "2026-12-21",
+      "from": "\"Iopromida: nova indicação prevista, Osteoartrite (osteoarthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Iopromida: nova indicação prevista, Osteoartrite (osteoarthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ipilimumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Ipilimumabe: nova indicação prevista, coroideremia (choroideremia) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ipilimumabe: nova indicação prevista, coroideremia (choroideremia) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/isoflurano.md",
+      "date": "2026-12-21",
+      "from": "\"Isoflurano: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Isoflurano: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). No Brasil, registros na ANVISA: 7 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac.md",
+      "date": "2026-12-21",
+      "from": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 78 (ativos: 53)\"",
+      "to": "\"Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac_tromethamine.md",
+      "date": "2026-12-21",
+      "from": "\"Ketorolac Tromethamine: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ketorolac Tromethamine: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 6 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Alanina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Alanina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 21 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Arginina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 25 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-carbocisteína.md",
+      "date": "2026-12-21",
+      "from": "\"L-Carbocisteína: nova indicação prevista, Gota (gout) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Carbocisteína: nova indicação prevista, Gota (gout) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-cisteína.md",
+      "date": "2026-12-21",
+      "from": "\"L-Cisteína: nova indicação prevista, Síndrome do olho seco (dry eye syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Cisteína: nova indicação prevista, Síndrome do olho seco (dry eye syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 5 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-fenilalanina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Fenilalanina: nova indicação prevista, colangite esclerosante (sclerosing cholangitis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Fenilalanina: nova indicação prevista, colangite esclerosante (sclerosing cholangitis) (nível de evidência L5). No Brasil, registros na ANVISA: 22 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-histidina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Histidina: nova indicação prevista, Gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Histidina: nova indicação prevista, Gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 21 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Isoleucina: nova indicação prevista, Gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Isoleucina: nova indicação prevista, Gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 21 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-metionina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Metionina: nova indicação prevista, Acne (acne (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Metionina: nova indicação prevista, Acne (acne (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 22 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-serina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Serina: nova indicação prevista, Miopatia visceral familiar (familial visceral myopathy) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Serina: nova indicação prevista, Miopatia visceral familiar (familial visceral myopathy) (nível de evidência L5). No Brasil, registros na ANVISA: 17 (ativos: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tirosina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Tirosina: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Tirosina: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 9 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-treonina.md",
+      "date": "2026-12-21",
+      "from": "\"L-Treonina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Treonina: nova indicação prevista, gastroparesia (gastroparesis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 21 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-triptofano.md",
+      "date": "2026-12-21",
+      "from": "\"L-Triptofano: nova indicação prevista, Síndrome das pernas inquietas (restless legs syndrome) (nível de evidência L3). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Triptofano: nova indicação prevista, Síndrome das pernas inquietas (restless legs syndrome) (nível de evidência L3). No Brasil, registros na ANVISA: 23 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lacosamida.md",
+      "date": "2026-12-21",
+      "from": "\"Lacosamida: nova indicação prevista, transtorno afetivo bipolar maníaco (manic bipolar affective disorder) (nível de evidência L3). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Lacosamida: nova indicação prevista, transtorno afetivo bipolar maníaco (manic bipolar affective disorder) (nível de evidência L3). No Brasil, registros na ANVISA: 21 (ativos: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lamivudina.md",
+      "date": "2026-12-21",
+      "from": "\"Lamivudina: nova indicação prevista, Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Lamivudina: nova indicação prevista, Síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 48 (ativos: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/leflunomida.md",
+      "date": "2026-12-21",
+      "from": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 8)\"",
+      "to": "\"Leflunomida: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 19 (ativos: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lindano.md",
+      "date": "2026-12-21",
+      "from": "\"Lindano: nova indicação prevista, Neuroblastoma cervical (cervical neuroblastoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Lindano: nova indicação prevista, Neuroblastoma cervical (cervical neuroblastoma) (nível de evidência L5). No Brasil, registros na ANVISA: 4 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mercaptopurina.md",
+      "date": "2026-12-21",
+      "from": "\"Mercaptopurina: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Mercaptopurina: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/natalizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Natalizumabe: nova indicação prevista, Bronquite (bronchitis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Natalizumabe: nova indicação prevista, Bronquite (bronchitis) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nepafenaco.md",
+      "date": "2026-12-21",
+      "from": "\"Nepafenaco: nova indicação prevista, doença ocular (eye disease) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nepafenaco: nova indicação prevista, doença ocular (eye disease) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nevirapina.md",
+      "date": "2026-12-21",
+      "from": "\"Nevirapina: nova indicação prevista, síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nevirapina: nova indicação prevista, síndrome da imunodeficiência adquirida felina (feline acquired immunodeficiency syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 12 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nicergolina.md",
+      "date": "2026-12-21",
+      "from": "\"Nicergolina: nova indicação prevista, Hipertricose (hypertrichosis (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nicergolina: nova indicação prevista, Hipertricose (hypertrichosis (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 7 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nilotinibe.md",
+      "date": "2026-12-21",
+      "from": "\"Nilotinibe: nova indicação prevista, dermatofibrossarcoma protuberante (dermatofibrosarcoma protuberans) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nilotinibe: nova indicação prevista, dermatofibrossarcoma protuberante (dermatofibrosarcoma protuberans) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nitrofurantoína.md",
+      "date": "2026-12-21",
+      "from": "\"Nitrofurantoína: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nitrofurantoína: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 11 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nitroglicerina.md",
+      "date": "2026-12-21",
+      "from": "\"Nitroglicerina: nova indicação prevista, hipertensão pulmonar (pulmonary hypertension) (nível de evidência L3). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nitroglicerina: nova indicação prevista, hipertensão pulmonar (pulmonary hypertension) (nível de evidência L3). No Brasil, registros na ANVISA: 6 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nonivamida.md",
+      "date": "2026-12-21",
+      "from": "\"Nonivamida: nova indicação prevista, Hipertensão pulmonar (pulmonary hypertension) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nonivamida: nova indicação prevista, Hipertensão pulmonar (pulmonary hypertension) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ofatumumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Ofatumumabe: nova indicação prevista, Linfoma folicular (follicular lymphoma) (nível de evidência L1). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ofatumumabe: nova indicação prevista, Linfoma folicular (follicular lymphoma) (nível de evidência L1). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olmesartan_medoxomil.md",
+      "date": "2026-12-21",
+      "from": "\"Olmesartan Medoxomil: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Olmesartan Medoxomil: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). No Brasil, registros na ANVISA: 85 (ativos: 56)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olopatadina.md",
+      "date": "2026-12-21",
+      "from": "\"Olopatadina: nova indicação prevista, conjuntivite da rosácea (rosacea conjunctivitis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Olopatadina: nova indicação prevista, conjuntivite da rosácea (rosacea conjunctivitis) (nível de evidência L5). No Brasil, registros na ANVISA: 16 (ativos: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/omalizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Omalizumabe: nova indicação prevista, bronquite (bronchitis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Omalizumabe: nova indicação prevista, bronquite (bronchitis) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/panitumumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Panitumumabe: nova indicação prevista, Osteoporose induzida por fármacos (drug-induced osteoporosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Panitumumabe: nova indicação prevista, Osteoporose induzida por fármacos (drug-induced osteoporosis) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pantoprazole_sódico_sesquihydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Pantoprazole Sódico Sesquihydrate: nova indicação prevista, obstrução duodenal (duodenal obstruction) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Pantoprazole Sódico Sesquihydrate: nova indicação prevista, obstrução duodenal (duodenal obstruction) (nível de evidência L5). No Brasil, registros na ANVISA: 67 (ativos: 36)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pembrolizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Pembrolizumabe: nova indicação prevista, Fibromatose gengival (fibromatosis, gingival) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Pembrolizumabe: nova indicação prevista, Fibromatose gengival (fibromatosis, gingival) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/periciazina.md",
+      "date": "2026-12-21",
+      "from": "\"Periciazina: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Periciazina: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pertuzumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Pertuzumabe: nova indicação prevista, ectomesenquimoma (ectomesenchymoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Pertuzumabe: nova indicação prevista, ectomesenquimoma (ectomesenchymoma) (nível de evidência L5). No Brasil, registros na ANVISA: 5 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pimecrolimo.md",
+      "date": "2026-12-21",
+      "from": "\"Pimecrolimo: nova indicação prevista, Dermatite seborreica (seborrheic dermatitis) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Pimecrolimo: nova indicação prevista, Dermatite seborreica (seborrheic dermatitis) (nível de evidência L2). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/propiltiouracila.md",
+      "date": "2026-12-21",
+      "from": "\"Propiltiouracila: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Propiltiouracila: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prucaloprida.md",
+      "date": "2026-12-21",
+      "from": "\"Prucaloprida: nova indicação prevista, Hipoalfalipoproteinemia (hypoalphalipoproteinemia) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Prucaloprida: nova indicação prevista, Hipoalfalipoproteinemia (hypoalphalipoproteinemia) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ramucirumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Ramucirumabe: nova indicação prevista, adenocarcinoma do ligamento uterino (uterine ligament adenocarcinoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ramucirumabe: nova indicação prevista, adenocarcinoma do ligamento uterino (uterine ligament adenocarcinoma) (nível de evidência L5). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ranibizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Ranibizumabe: nova indicação prevista, craniossinostose com catarata (craniostenosis cataract) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ranibizumabe: nova indicação prevista, craniossinostose com catarata (craniostenosis cataract) (nível de evidência L5). No Brasil, registros na ANVISA: 4 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/regorafenibe.md",
+      "date": "2026-12-21",
+      "from": "\"Regorafenibe: nova indicação prevista, lipossarcoma (liposarcoma) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Regorafenibe: nova indicação prevista, lipossarcoma (liposarcoma) (nível de evidência L2). No Brasil, registros na ANVISA: 2 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/retinol.md",
+      "date": "2026-12-21",
+      "from": "\"Retinol: nova indicação prevista, Deficiência congênita de protrombina (congenital prothrombin deficiency) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Retinol: nova indicação prevista, Deficiência congênita de protrombina (congenital prothrombin deficiency) (nível de evidência L5). No Brasil, registros na ANVISA: 221 (ativos: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ribavirina.md",
+      "date": "2026-12-21",
+      "from": "\"Ribavirina: nova indicação prevista, infecção crônica pelo vírus da hepatite B (chronic hepatitis B virus infection) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ribavirina: nova indicação prevista, infecção crônica pelo vírus da hepatite B (chronic hepatitis B virus infection) (nível de evidência L2). No Brasil, registros na ANVISA: 12 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rilpivirina.md",
+      "date": "2026-12-21",
+      "from": "\"Rilpivirina: nova indicação prevista, Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) (nível de evidência L4). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Rilpivirina: nova indicação prevista, Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) (nível de evidência L4). No Brasil, registros na ANVISA: 3 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/risanquizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Risanquizumabe: nova indicação prevista, dermatite (dermatitis) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Risanquizumabe: nova indicação prevista, dermatite (dermatitis) (nível de evidência L2). No Brasil, registros na ANVISA: 1 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rufinamida.md",
+      "date": "2026-12-21",
+      "from": "\"Rufinamida: nova indicação prevista, Mioclonia perioral com ausências (perioral myoclonia with absences) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Rufinamida: nova indicação prevista, Mioclonia perioral com ausências (perioral myoclonia with absences) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sevoflurano.md",
+      "date": "2026-12-21",
+      "from": "\"Sevoflurano: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Sevoflurano: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). No Brasil, registros na ANVISA: 10 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sucralfato.md",
+      "date": "2026-12-21",
+      "from": "\"Sucralfato: nova indicação prevista, Refluxo duodenogástrico (duodenogastric reflux) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Sucralfato: nova indicação prevista, Refluxo duodenogástrico (duodenogastric reflux) (nível de evidência L2). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sulfadiazina.md",
+      "date": "2026-12-21",
+      "from": "\"Sulfadiazina: nova indicação prevista, pneumocistose (pneumocystosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Sulfadiazina: nova indicação prevista, pneumocistose (pneumocystosis) (nível de evidência L5). No Brasil, registros na ANVISA: 33 (ativos: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sulfassalazina.md",
+      "date": "2026-12-21",
+      "from": "\"Sulfassalazina: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Sulfassalazina: nova indicação prevista, Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sulfato_ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Sulfato Ferrous: nova indicação prevista, Vitamin B12- and folate-independent constitutional megaloblastic anemia (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Sulfato Ferrous: nova indicação prevista, Vitamin B12- and folate-independent constitutional megaloblastic anemia (nível de evidência L5). No Brasil, registros na ANVISA: 126 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/temozolomida.md",
+      "date": "2026-12-21",
+      "from": "\"Temozolomida: nova indicação prevista, Neoplasia da cauda equina (cauda equina neoplasm) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Temozolomida: nova indicação prevista, Neoplasia da cauda equina (cauda equina neoplasm) (nível de evidência L5). No Brasil, registros na ANVISA: 26 (ativos: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tocilizumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Tocilizumabe: nova indicação prevista, Espondilite anquilosante (ankylosing spondylitis) (nível de evidência L1). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Tocilizumabe: nova indicação prevista, Espondilite anquilosante (ankylosing spondylitis) (nível de evidência L1). No Brasil, registros na ANVISA: 3 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tretinoína.md",
+      "date": "2026-12-21",
+      "from": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triamcinolone_acetonida.md",
+      "date": "2026-12-21",
+      "from": "\"Triamcinolone Acetonida: nova indicação prevista, Alopecia mucinosa (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Triamcinolone Acetonida: nova indicação prevista, Alopecia mucinosa (nível de evidência L5). No Brasil, registros na ANVISA: 48 (ativos: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tropicamida.md",
+      "date": "2026-12-21",
+      "from": "\"Tropicamida: nova indicação prevista, síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Tropicamida: nova indicação prevista, síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ustequinumabe.md",
+      "date": "2026-12-21",
+      "from": "\"Ustequinumabe: nova indicação prevista, dermatite (dermatitis) (nível de evidência L2). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Ustequinumabe: nova indicação prevista, dermatite (dermatitis) (nível de evidência L2). No Brasil, registros na ANVISA: 9 (ativos: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vinorelbina.md",
+      "date": "2026-12-21",
+      "from": "\"Vinorelbina: nova indicação prevista, Sarcoma de Ewing (Ewing sarcoma) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Vinorelbina: nova indicação prevista, Sarcoma de Ewing (Ewing sarcoma) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamina_a.md",
+      "date": "2026-12-21",
+      "from": "\"Vitamina A: nova indicação prevista, Doença congênita de deficiência de protrombina (congenital prothrombin deficiency) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Vitamina A: nova indicação prevista, Doença congênita de deficiência de protrombina (congenital prothrombin deficiency) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamina_b1.md",
+      "date": "2026-12-21",
+      "from": "\"Vitamina B1: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Vitamina B1: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamina_e.md",
+      "date": "2026-12-21",
+      "from": "\"Vitamina E: nova indicação prevista, Distúrbio inato do metabolismo da bilirrubina (inborn disorder of bilirubin metabolism) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Vitamina E: nova indicação prevista, Distúrbio inato do metabolismo da bilirrubina (inborn disorder of bilirubin metabolism) (nível de evidência L5). No Brasil, registros na ANVISA: pelo menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zidovudina.md",
+      "date": "2026-12-21",
+      "from": "\"Zidovudina: nova indicação prevista, Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Zidovudina: nova indicação prevista, Infecção pelo vírus da imunodeficiência símia (simian immunodeficiency virus infection) (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 5)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

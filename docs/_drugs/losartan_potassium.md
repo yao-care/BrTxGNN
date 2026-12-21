@@ -1,0 +1,142 @@
+---
+layout: default
+title: Losartan Potassium
+parent: Apenas Predição do Modelo (L5)
+nav_order: 582
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00678
+monitor_inn: "Losartan"
+predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "Prinzmetal angina", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies"]
+last_modified_at: 2026-12-22
+description: "Losartan Potassium: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). Indicação original: ANTI-HIPERTENSIVOS"
+---
+
+# Losartan Potassium
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **7** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Losartan Potassium: Doença renal hipertensiva maligna (malignant hypertensive renal disease)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Losartana potássica é um medicamento anti-hipertensivo com registro vigente no Brasil.
+O modelo TxGNN prevê que pode ser eficaz para **doença renal hipertensiva maligna (malignant hypertensive renal disease)**, mas até o momento há **0 ensaios clínicos** e apenas **1 publicação** (um estudo pré-clínico em animais) apoiando esta direção.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTI-HIPERTENSIVOS; ANTI-HIPERTENSIVOS SIMPLES |
+| Nova Indicação Prevista | Doença renal hipertensiva maligna (malignant hypertensive renal disease) |
+| Pontuação de Previsão TxGNN | 0.9973 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Losartan Potassium (tradução não oficial): “A angiotensina II [formada a partir da angiotensina I em uma reação catalisada pela enzima conversora de angiotensina (ACE, cininase II)] é um potente vasoconstritor, o principal hormônio vasoativo do sistema renina-angiotensina e um componente importante na fisiopatologia da hipertensão. Ela também estimula a secreção de aldosterona pelo córtex adrenal. […] A losartana e seu principal metabólito ativo bloqueiam os efeitos vasoconstritores e secretores de aldosterona da angiotensina II ao bloquear seletivamente a ligação da angiotensina II ao receptor AT 1 encontrado em muitos tecidos (p. ex., músculo liso vascular, glândula adrenal).” Texto original em inglês: "Angiotensin II [formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II)] is a potent vasoconstrictor, the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. It also stimulates aldosterone secretion by the adrenal cortex. […] Losartan and its principal active metabolite block the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor found in many tissues, (e.g., vascular smooth muscle, adrenal gland)." ([DailyMed: Losartan Potassium 25 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=372ba4ad-26ca-4675-8475-4b664fbecba9), versão de 2026-11-24; acessado em 2026-12-21). Segundo informações conhecidas, a losartana é um bloqueador do receptor AT1 da angiotensina II. Esse receptor medeia a vasoconstrição, a ativação da via NF-κB e a inflamação associadas à angiotensina II.
+
+A nefroesclerose hipertensiva maligna é uma lesão renal provocada por pressão arterial muito elevada, na qual a angiotensina II e a inflamação têm papel descrito. Por isso, bloquear o receptor AT1 é, em tese, coerente com essa doença.
+
+Esse vínculo, porém, é indireto e não clínico. O único estudo disponível é um modelo experimental em ratos, que implica a angiotensina II e o NF-κB na doença, mas não testa a losartana em pacientes. Como não há estudos que avaliem diretamente a losartana nesta doença em humanos, o nível de evidência é L5 (apenas previsão do modelo e estudo pré-clínico indireto).
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [30809002](https://pubmed.ncbi.nlm.nih.gov/30809002/) | 2019 | Modelo animal pré-clínico | Hypertension Research | Em ratos com hipertensão induzida por inibidor de NF-κB na lactação, uninefrectomia somada a sobrecarga de sal serviu de modelo de nefroesclerose hipertensiva maligna, implicando a angiotensina II e o sistema NF-κB. Não testa a losartana em humanos. |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100290007 | COZAAR | Ativo |
+| 100430911 | LOSARTANA POTÁSSICA | Ativo |
+| 100431169 | ZART | Ativo |
+| 100470542 | LOSARTANA POTÁSSICA | Ativo |
+| 102350810 | LOSARTANA POTÁSSICA | Ativo |
+| 103700505 | LOSARTANA POTÁSSICA | Ativo |
+| 103920178 | LOSARTANA POTÁSSICA | Ativo |
+| 103920218 | LOSACORON | Ativo |
+| 104810146 | LOSARTANA POTÁSSICA | Ativo |
+| 105350214 | LOSARTANA POTÁSSICA | Ativo |
+| 118190215 | LOSARTANA POTÁSSICA | Ativo |
+| 125680202 | LOSARTANA POTÁSSICA | Ativo |
+| 141070627 | COZALESS | Ativo |
+| 141070632 | LOSARTANA POTÁSSICA | Ativo |
+| 154230173 | LOSARTANA POTÁSSICA | Ativo |
+| 154230177 | ARARTAN | Ativo |
+| 156490011 | LOSARTANA POTASSICA | Ativo |
+| 156510015 | LOSARTANA POTÁSSICA | Ativo |
+| 167730461 | LOSARTANA POTÁSSICA | Ativo |
+| 183260155 | LOSARTANA POTÁSSICA | Ativo |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+A lista é parcial: há pelo menos 20 registros, todos vigentes, e estes são apenas cinco deles.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação TxGNN alta (0,9973), mas não há ensaios clínicos nem estudos em humanos sobre a losartana nesta doença. A única publicação é um modelo animal indireto, o que mantém a evidência no nível L5.
+
+**Para prosseguir, é necessário:**
+- Obter os dados de mecanismo de ação a partir de fonte complementar (por exemplo, DrugBank)
+- Baixar e analisar a bula da ANVISA para completar advertências e contraindicações, hoje ausentes
+- Realizar revisão sistemática ou estudos observacionais sobre ARBs na nefroesclerose hipertensiva maligna em humanos
+- Se houver evidência clínica favorável, planejar um estudo clínico específico, com monitoramento de função renal e potássio
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Losartan Potassium 25 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=372ba4ad-26ca-4675-8475-4b664fbecba9) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

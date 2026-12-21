@@ -1,0 +1,113 @@
+---
+layout: default
+title: Cefuroxima Sodium
+parent: Apenas Predição do Modelo (L5)
+nav_order: 213
+evidence_level: L5
+indication_count: 8
+drugbank_id: DB01112
+monitor_inn: "Cefuroxime"
+predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "Peptostreptococcus infectious disease", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy"]
+last_modified_at: 2026-12-22
+description: "Cefuroxima Sodium: nova indicação prevista, hiperamilasemia (hyperamylasemia) (nível de evidência L5). Indicação original: ANTIBIOTICOS SISTEMICOS SIMPLES"
+---
+
+# Cefuroxima Sodium
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **8** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Cefuroxima Sodium: hiperamilasemia (hyperamylasemia)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A cefuroxima sódica é um antibiótico cefalosporínico de uso sistêmico.
+O modelo TxGNN prevê que pode ser eficaz para **hiperamilasemia (hyperamylasemia)**, mas atualmente **não há ensaios clínicos nem publicações** que apoiem essa direção; trata-se apenas de uma previsão computacional.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIBIOTICOS SISTEMICOS SIMPLES; CEFALOSPORINAS |
+| Nova Indicação Prevista | hiperamilasemia (hyperamylasemia) |
+| Pontuação de Previsão TxGNN | 0.9976 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Cefuroxima Sodium (tradução não oficial): “A cefuroxima é um agente bactericida que atua por inibição da síntese da parede celular bacteriana. A cefuroxima tem atividade na presença de algumas beta-lactamases, tanto penicilinases quanto cefalosporinases, de bactérias Gram-negativas e Gram-positivas.” Texto original em inglês: "Cefuroxime is a bactericidal agent that acts by inhibition of bacterial cell wall synthesis. Cefuroxime has activity in the presence of some beta-lactamases, both penicillinases and cephalosporinases, of Gram-negative and Gram-positive bacteria." ([DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c), versão de 2025-03-27; acessado em 2026-12-21). Segundo informações conhecidas, a cefuroxima é uma cefalosporina de segunda geração que inibe a síntese da parede celular bacteriana.
+
+A hiperamilasemia é um achado laboratorial, com causas não infecciosas (pancreatite, doenças das glândulas salivares, insuficiência renal). Um antibacteriano não atua sobre essas causas, portanto não há mecanismo plausível que ligue o fármaco a essa condição.
+
+A pontuação alta provavelmente reflete um artefato da modelagem computacional, sem respaldo biológico. A previsão não deve ser interpretada como indicação terapêutica.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100630218 | MONOCEF | Ativo |
+| 100630236 | CEFUROXIMA SÓDICA | Ativo |
+| 155620011 | KEROXIME | Ativo |
+| 155840599 | CEFUROXIMA SÓDICA | Ativo |
+| 174200015 | CEFUROXIMA SÓDICA | Ativo |
+| 100470646 | ZINACEF | Cancelado |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem literatura que estudem a hiperamilasemia, e não existe mecanismo plausível que sustente o uso de um antibacteriano nessa condição. O nível de evidência é L5.
+
+**Para prosseguir, é necessário:**
+- Dados de bula (advertências e contraindicações) da ANVISA
+- Dados do mecanismo de ação
+- Qualquer evidência clínica ou pré-clínica que estude diretamente a hiperamilasemia, antes de qualquer reconsideração
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

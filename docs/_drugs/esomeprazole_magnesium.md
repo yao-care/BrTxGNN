@@ -1,0 +1,127 @@
+---
+layout: default
+title: Esomeprazole Magnesium
+parent: Apenas Predição do Modelo (L5)
+nav_order: 374
+evidence_level: L5
+indication_count: 1
+drugbank_id: DB00736
+monitor_inn: "Esomeprazole"
+predicted_indications: ["duodenal obstruction"]
+last_modified_at: 2026-12-22
+description: "Esomeprazole Magnesium: nova indicação prevista, Obstrução duodenal (duodenal obstruction) (nível de evidência L5). Indicação original: ANTIULCEROSOS"
+---
+
+# Esomeprazole Magnesium
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **1** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Esomeprazole Magnesium: Obstrução duodenal (duodenal obstruction)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Esomeprazol magnésico é um inibidor da bomba de prótons, usado para reduzir a acidez gástrica.
+O modelo TxGNN prevê que pode ser eficaz para **obstrução duodenal (duodenal obstruction)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; a previsão se baseia apenas no modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIULCEROSOS; OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO |
+| Nova Indicação Prevista | Obstrução duodenal (duodenal obstruction) |
+| Pontuação de Previsão TxGNN | 0.9945 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 15) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Esomeprazole Magnesium (tradução não oficial): “O esomeprazol pertence a uma classe de compostos antissecretores, os benzimidazóis substituídos, que suprimem a secreção de ácido gástrico por meio da inibição específica do sistema enzimático H+/K+ ATPase na superfície secretora da célula parietal gástrica. O esomeprazol é protonado e convertido no compartimento ácido da célula parietal, formando o inibidor ativo, a sulfenamida aquiral.” Texto original em inglês: "Esomeprazole belongs to a class of antisecretory compounds, the substituted benzimidazoles, that suppress gastric acid secretion by specific inhibition of the H+/K+ ATPase enzyme system at the secretory surface of the gastric parietal cell. Esomeprazole is protonated and converted in the acidic compartment of the parietal cell forming the active inhibitor, the achiral sulphenamide." ([DailyMed: esomeprazole magnesium prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92676a-6c59-796d-e063-6294a90aaab4), versão de 2026-11-25; acessado em 2026-12-21). Segundo informações conhecidas, o esomeprazol é um inibidor da bomba de prótons (inibição irreversível da H+/K+ ATPase) que suprime a secreção de ácido gástrico.
+
+Uma possível ligação seria o manejo de doenças pépticas ou relacionadas ao ácido que podem acompanhar ou causar estreitamento duodenal, como a úlcera duodenal com edema ou cicatrização. Nesse cenário, a supressão ácida atuaria apenas sobre o componente ácido, e não sobre a obstrução em si.
+
+É preciso cautela: a obstrução duodenal costuma ser uma condição mecânica (neoplasia, pâncreas anular, estenose, síndrome da artéria mesentérica superior) que exige tratamento endoscópico ou cirúrgico, e não se espera que a supressão ácida a resolva. A pontuação alta pode refletir proximidade com outros distúrbios gastrointestinais relacionados ao ácido, e não um efeito terapêutico real.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100431061 | ÉSIO | Ativo |
+| 100431217 | ÉSIO | Ativo |
+| 102980528 | MEZP | Ativo |
+| 102980548 | ESOMEPRAZOL SÓDICO | Ativo |
+| 105730119 | ESOMEPRAZOL MAGNÉSICO | Ativo |
+| 105730531 | GAESO | Ativo |
+| 116180105 | NEXIUM | Ativo |
+| 123520219 | ESOMEPRAZOL MAGNÉSICO | Ativo |
+| 143810277 | ESOMEPRAZOL MAGNÉSICO | Ativo |
+| 146820027 | ESOMEPRAZOL SODICO | Ativo |
+| 155370082 | ESOMEPRAZOL SÓDICO | Ativo |
+| 155840652 | EZHYUM | Ativo |
+| 165070002 | ESOMEPRAZOL SÓDICO | Ativo |
+| 165070003 | YESOM | Ativo |
+| 100431182 | ESOMEPRAZOL SÓDICO | Cancelado |
+
+<!-- licenses:end -->
+
+Dos registros compilados, 14 estão válidos e 1 está cancelado; a tabela lista apenas os cinco principais.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+A previsão tem pontuação alta no modelo, mas não conta com ensaios clínicos nem publicações, e a plausibilidade mecanística é fraca, pois a obstrução duodenal é em geral mecânica e não responde à supressão ácida.
+
+**Para prosseguir, é necessário:**
+- Revisão da literatura para verificar se existe algum estudo direto de inibidores da bomba de prótons em obstrução duodenal
+- Dados de mecanismo de ação e justificativa clínica de qual subgrupo (por exemplo, estenose péptica) poderia se beneficiar
+- Obtenção e análise da bula na ANVISA (advertências e contraindicações) para triagem de segurança
+- Avaliação de compatibilidade de vias de administração e formas farmacêuticas
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: esomeprazole magnesium prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92676a-6c59-796d-e063-6294a90aaab4) |
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: esomeprazole magnesium prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e92676a-6c59-796d-e063-6294a90aaab4) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

@@ -1,0 +1,144 @@
+---
+layout: default
+title: Formoterol Dihydrate Fumarate
+parent: Apenas Predição do Modelo (L5)
+nav_order: 419
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB00983
+monitor_inn: "Formoterol"
+predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
+last_modified_at: 2026-12-22
+description: "Formoterol Dihydrate Fumarate: nova indicação prevista, malformação respiratória (respiratory malformation) (nível de evidência L5). Indicação original: BRONCODILATADORES"
+---
+
+# Formoterol Dihydrate Fumarate
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **2** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Formoterol Dihydrate Fumarate: malformação respiratória (respiratory malformation)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Formoterol é um broncodilatador agonista beta-2 de longa duração, usado em doenças obstrutivas das vias aéreas, como asma e DPOC.
+O modelo TxGNN prevê que pode ser eficaz para **malformação respiratória (respiratory malformation)**, mas atualmente há **0 ensaios clínicos** e **nenhuma publicação** que estude diretamente essa condição; a previsão se apoia apenas na pontuação do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | BRONCODILATADORES; ANTIASMATICOS; ADRENÉRGICOS, PARA INALAÇÃO; OUTROS MEDICAMENTOS ANTIASMATICOS; ADRENÉRGICOS E OUTROS AGENTES PARA DOENÇA OBSTRUTIVA DAS VIAS AÉREAS; OUTROS PRODUTOS PARA O APARELHO RESPIRATORIO |
+| Nova Indicação Prevista | malformação respiratória (respiratory malformation) |
+| Pontuação de Previsão TxGNN | 0.9992 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 16) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Formoterol Dihydrate Fumarate (tradução não oficial): “O fumarato de formoterol é um agonista de longa ação dos receptores beta 2-adrenérgicos (beta 2-agonista). O fumarato de formoterol inalado atua localmente no pulmão como broncodilatador. Estudos in vitro demonstraram que o formoterol tem atividade agonista mais de 200 vezes maior nos receptores beta 2 do que nos receptores beta 1.” Texto original em inglês: "Formoterol fumarate is a long-acting, beta 2 -adrenergic receptor agonist (beta 2 -agonist). Inhaled formoterol fumarate acts locally in the lung as a bronchodilator. In vitro studies have shown that formoterol has more than 200-fold greater agonist activity at beta 2 -receptors than at beta 1 -receptors." ([DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79), versão de 2025-12-10; acessado em 2026-12-21). Segundo informações conhecidas, o formoterol é um agonista beta-2 adrenérgico de longa duração, que relaxa a musculatura lisa das vias aéreas, e aparece em produtos isolados e em associações com corticoides ou outros broncodilatadores.
+
+A pontuação alta (0,9992) provavelmente reflete a proximidade da molécula com doenças respiratórias no modelo. Porém, a literatura recuperada trata de doenças respiratórias adquiridas (asma, DPOC, doença das pequenas vias aéreas pós-COVID, micose broncopulmonar alérgica), e não de malformações respiratórias congênitas.
+
+Mecanisticamente, a broncodilatação poderia, no máximo, aliviar obstrução ao fluxo de ar ou sibilância secundárias. Não há evidência de que o fármaco modifique o defeito estrutural subjacente. Por isso, a plausibilidade biológica é limitada.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Nenhuma das publicações recuperadas estuda diretamente a malformação respiratória. As mais relevantes tratam do formoterol em outras condições:
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [35115339](https://pubmed.ncbi.nlm.nih.gov/35115339/) | 2022 | RCT | Eur Respir J | Estudo cruzado em asma adulta comparando budesonida/formoterol repetido com salbutamol quanto a broncodilatação, efeitos beta-2 sistêmicos, cardiovasculares e adversos |
+| [14738234](https://pubmed.ncbi.nlm.nih.gov/14738234/) | 2004 | RCT | Eur Respir J | Formoterol e proteção contra os efeitos do fator ativador de plaquetas em pacientes com asma |
+| [22541245](https://pubmed.ncbi.nlm.nih.gov/22541245/) | 2012 | RCT | J Allergy Clin Immunol | Segurança de longo prazo e controle da asma com budesonida/formoterol em pMDI em pacientes afro-americanos |
+| [40840693](https://pubmed.ncbi.nlm.nih.gov/40840693/) | 2026 | Revisão sistemática/meta-análise | J Am Pharm Assoc | Segurança e eficácia de budesonida/glicopirrolato/formoterol versus glicopirrolato/formoterol na DPOC |
+| [20528601](https://pubmed.ncbi.nlm.nih.gov/20528601/) | 2010 | Review | J Asthma | Revisão da eficácia e segurança de budesonida/formoterol em pMDI na asma persistente |
+| [35034195](https://pubmed.ncbi.nlm.nih.gov/35034195/) | 2022 | Coorte | Eur J Appl Physiol | Respostas compensatórias à sobrecarga mecânica na DPOC durante o sono |
+| [37691104](https://pubmed.ncbi.nlm.nih.gov/37691104/) | 2023 | Relato de caso | J Med Case Rep | Doença das pequenas vias aéreas na síndrome pós-COVID-19 |
+| [24842803](https://pubmed.ncbi.nlm.nih.gov/24842803/) | 2014 | Review | Prog Neuropsychopharmacol Biol Psychiatry | Estratégias baseadas em neurotransmissores para disfunção cognitiva na síndrome de Down (relação indireta com o tema) |
+| [41686546](https://pubmed.ncbi.nlm.nih.gov/41686546/) | 2026 | Relato de caso | Medicine | Micose broncopulmonar alérgica associada a *Schizophyllum commune* em paciente pós-cirurgia de pulmão |
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100431173 | LUGANO | Ativo |
+| 100431448 | FUMARATO DE FORMOTEROL DI-HIDRATADO + PROPIONATO DE FLUTICAS | Ativo |
+| 100470658 | FORASEQ | Ativo |
+| 100580114 | FOSTAIR | Ativo |
+| 100580120 | TRIMBOW | Ativo |
+| 105730498 | BRONX | Ativo |
+| 105730555 | FORMOCAPS | Ativo |
+| 105730566 | ALENIA | Ativo |
+| 105730652 | FUMARATO DE FORMOTEROL DI-HIDRATADO + BUDESONIDA | Ativo |
+| 110130302 | DUAKLIR GENUAIR | Ativo |
+| 116180106 | SYMBICORT TURBUHALER | Ativo |
+| 116180234 | VANNAIR | Ativo |
+| 116180250 | SYMBICORT | Ativo |
+| 116180283 | BEVESPI AEROSPHERE® | Ativo |
+| 116180302 | BREZTRI AEROSPHERE | Ativo |
+| 178170791 | FLUIR | Ativo |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem publicações que estudem diretamente a malformação respiratória, e o mecanismo (broncodilatação) não atua sobre o defeito estrutural. A previsão do modelo, sozinha, não sustenta avanço (nível de evidência L5).
+
+**Para prosseguir, é necessário:**
+- Dados detalhados do mecanismo de ação (MOA)
+- Revisão das advertências e contraindicações da bula aprovada pela ANVISA
+- Estudos pré-clínicos ou clínicos que avaliem diretamente o efeito em malformações respiratórias específicas
+- Definição do subtipo de malformação e do benefício clínico esperado (por exemplo, alívio de sintomas obstrutivos secundários)
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

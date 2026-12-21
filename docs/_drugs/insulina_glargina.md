@@ -1,0 +1,129 @@
+---
+layout: default
+title: Insulina Glargina
+parent: Apenas Predição do Modelo (L5)
+nav_order: 488
+evidence_level: L5
+indication_count: 10
+drugbank_id: DB00047
+monitor_inn: "Insulin glargine"
+predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
+last_modified_at: 2026-12-22
+description: "Insulina Glargina: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 14 (ativos: 7)"
+---
+
+# Insulina Glargina
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **10** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Insulina Glargina: Ooforite autoimune (autoimmune oophoritis)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A insulina glargina é um análogo de insulina de ação prolongada (basal), com vários registros ativos no Brasil.
+O modelo TxGNN prevê que ela pode ser eficaz para **Ooforite autoimune (autoimmune oophoritis)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | Não consta nos dados locais |
+| Nova Indicação Prevista | Ooforite autoimune (autoimmune oophoritis) |
+| Pontuação de Previsão TxGNN | 0.9988 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 14) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Insulina Glargina (tradução não oficial): “A atividade primária da insulina, incluindo a insulina glargina, é a regulação do metabolismo da glicose. A insulina e seus análogos reduzem a glicemia ao estimular a captação periférica de glicose, especialmente pelo músculo esquelético e pela gordura, e ao inibir a produção hepática de glicose.” Texto original em inglês: "The primary activity of insulin, including insulin glargine, is regulation of glucose metabolism. Insulin and its analogs lower blood glucose by stimulating peripheral glucose uptake, especially by skeletal muscle and fat, and by inhibiting hepatic glucose production." ([DailyMed: Lantus Solostar (insulin glargine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a), versão de 2026-11-23; acessado em 2026-12-21). Segundo informações conhecidas, a insulina glargina é um análogo de insulina basal que atua no receptor de insulina para controlar a glicemia de forma prolongada.
+
+A ooforite autoimune é uma condição ovariana de origem imunomediada, que frequentemente ocorre junto com outras doenças autoimunes endócrinas (poliendocrinopatia autoimune), inclusive diabetes tipo 1. É provável que a pontuação alta reflita essa proximidade com doenças endócrinas autoimunes, e não um mecanismo terapêutico real.
+
+Portanto, a ligação mecanística é pouco clara. Não há indícios de que a insulina glargina trate a inflamação autoimune do ovário. A pontuação elevada (0,9988) deve ser lida apenas como um sinal do modelo, sem confirmação clínica.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 112600194 | BASAGLAR | ELI LILLY DO BRASIL LTDA | Ativo |
+| 116640005 | SEMGLEE | BIOCON BIOLOGICS DO BRASIL LTDA | Ativo |
+| 133480001 | GLARGILIN | BIOMM SA | Ativo |
+| 137640181 | GLATUS | ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 183260334 | TOUJEO | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
+| 183260348 | LANTUS | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
+| 183260393 | SOLIQUA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
+| 101810600 | VELUXUS | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 113000285 | LANTUS | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 113001154 | TOUJEO | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 113001164 | SOLIQUA | SANOFI-AVENTIS FARMACÊUTICA LTDA | Cancelado |
+| 167130003 | SEMGLEE | EQUILIBRIO COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | Cancelado |
+| 183260001 | VELUXUS | SANOFI MEDLEY FARMACÊUTICA LTDA. | Cancelado |
+| 188300095 | SEMGLEE | VIATRIS FARMACEUTICA DO BRASIL LTDA | Cancelado |
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem publicações que estudem a ooforite autoimune com insulina glargina, e a ligação mecanística é pouco plausível. A previsão se baseia apenas na pontuação do modelo (nível L5).
+
+**Para prosseguir, é necessário:**
+- Dados de mecanismo de ação (por exemplo, via DrugBank) e análise de plausibilidade biológica para a ooforite autoimune
+- Estudos pré-clínicos ou observacionais que avaliem diretamente esta doença
+- Bula do ANVISA com advertências e contraindicações para a triagem de segurança
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lantus Solostar (insulin glargine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

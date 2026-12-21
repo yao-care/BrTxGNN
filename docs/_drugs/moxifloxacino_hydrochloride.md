@@ -1,0 +1,142 @@
+---
+layout: default
+title: Moxifloxacino Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 641
+evidence_level: L5
+indication_count: 9
+drugbank_id: DB00218
+monitor_inn: "Moxifloxacin"
+predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder", "hematopoietic and lymphoid system neoplasm"]
+last_modified_at: 2026-12-22
+description: "Moxifloxacino Hydrochloride: nova indicação prevista, Hiperamilasemia (hyperamylasemia) (nível de evidência L5). Indicação original: ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO"
+---
+
+# Moxifloxacino Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **9** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Moxifloxacino Hydrochloride: Hiperamilasemia (hyperamylasemia)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+Moxifloxacino (cloridrato) é um antibiótico da classe das fluoroquinolonas, com registros no Brasil para uso sistêmico e oftálmico.
+O modelo TxGNN prevê que pode ser eficaz para **Hiperamilasemia (hyperamylasemia)**, mas **não há ensaios clínicos nem publicações** que apoiem essa direção; trata-se apenas de uma previsão do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO; ANTIBIOTICOS SISTEMICOS SIMPLES; ANTI-INFECCIOSOS; ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS |
+| Nova Indicação Prevista | Hiperamilasemia (hyperamylasemia) |
+| Pontuação de Previsão TxGNN | 0.9998 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 18) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Moxifloxacino Hydrochloride (tradução não oficial): “O cloridrato de moxifloxacino é um membro da classe das fluoroquinolonas de agentes antibacterianos. […] A ação bactericida do moxifloxacino resulta da inibição da topoisomerase II (DNA girase) e da topoisomerase IV, necessárias para a replicação, a transcrição, o reparo e a recombinação do DNA bacteriano.” Texto original em inglês: "Moxifloxacin hydrochloride is a member of the fluoroquinolone class of antibacterial agents. […] The bactericidal action of moxifloxacin results from inhibition of the topoisomerase II (DNA gyrase) and topoisomerase IV required for bacterial DNA replication, transcription, repair, and recombination." ([DailyMed: moxifloxacin hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06), versão de 2026-11-20; acessado em 2026-12-21). Pelo conhecimento geral, o moxifloxacino é uma fluoroquinolona antibacteriana que inibe a DNA girase e a topoisomerase IV bacterianas.
+
+A hiperamilasemia é um achado laboratorial, com causas pancreáticas, salivares ou renais. Não foi identificado nenhum vínculo mecanístico plausível entre um antibacteriano e a elevação da amilase sérica. A pontuação alta do TxGNN reflete uma previsão computacional sem respaldo de dados clínicos, e deve ser interpretada com cautela.
+
+Portanto, esta previsão **não** é considerada razoável do ponto de vista mecanístico com as informações disponíveis. Ela serve, no máximo, como hipótese a ser investigada.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+A lista abaixo pode ser parcial (pelo menos 20 registros identificados; 18 válidos e 2 cancelados entre os listados).
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100431141 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 100431183 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 100431187 | PRAIVA | Ativo |
+| 100681102 | VIGADEXA | Ativo |
+| 100681112 | VIGAMOX | Ativo |
+| 102351054 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 102351457 | CLORIDRATO DE MOXIFLOXACINO + FOSFATO DISSÓDICO DE DEXAMETAS | Ativo |
+| 102980444 | MOXICRIS | Ativo |
+| 103460026 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 103720274 | NEUMOSIN | Ativo |
+| 103870066 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 104971561 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 125680284 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 125680355 | MADUN | Ativo |
+| 154230295 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 154230324 | CLORIDRATO DE MOXIFLOXACINO | Ativo |
+| 154230348 | OFTALMOX | Ativo |
+| 170560031 | AVALOX | Ativo |
+| 105830744 | CLORIDRATO DE MOXIFLOXACINO | Cancelado |
+| 118190382 | CLORIDRATO DE MOXIFLOXACINO | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+Observação: os dados de interações medicamentosas não retornaram resultados nesta consulta. Como classe, as fluoroquinolonas têm sido associadas a neuropatia periférica e alterações da glicemia, o que reforça a cautela diante de qualquer uso fora das indicações registradas.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem literatura sobre moxifloxacino em hiperamilasemia, e não existe vínculo mecanístico plausível. A pontuação elevada (0,9998) é apenas uma previsão computacional (nível L5).
+
+**Para prosseguir, é necessário:**
+- Dados de mecanismo de ação (consulta ao DrugBank)
+- Advertências e contraindicações extraídas das bulas da ANVISA
+- Uma hipótese biológica justificável que ligue o fármaco à elevação da amilase
+- Estudos pré-clínicos ou observacionais que avaliem diretamente essa associação
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: moxifloxacin hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+

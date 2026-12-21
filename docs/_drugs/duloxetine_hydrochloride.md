@@ -1,0 +1,140 @@
+---
+layout: default
+title: Duloxetine Hydrochloride
+parent: Apenas Predição do Modelo (L5)
+nav_order: 344
+evidence_level: L5
+indication_count: 10
+drugbank_id: DB00476
+monitor_inn: "Duloxetine"
+predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
+last_modified_at: 2026-12-22
+description: "Duloxetine Hydrochloride: nova indicação prevista, Torcicolo paroxístico benigno da infância (benign paroxysmal torticollis of infancy) (nível de evidência L5). Indicação original: ANTIDEPRESSIVOS"
+---
+
+# Duloxetine Hydrochloride
+{: .fs-9 }
+
+Nível de evidência: **L5** | Indicações previstas: **10** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Índice
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Relatório de avaliação farmacêutica
+
+</div>
+
+## Duloxetine Hydrochloride: Torcicolo paroxístico benigno da infância (benign paroxysmal torticollis of infancy)
+{: .text-alpha }
+
+## Resumo em Uma Frase
+
+A duloxetina é um inibidor da recaptação de serotonina e noradrenalina (IRSN), registrado no Brasil como antidepressivo.
+O modelo TxGNN prevê que ela possa ser eficaz para o **torcicolo paroxístico benigno da infância (benign paroxysmal torticollis of infancy)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se de uma previsão exclusivamente do modelo.
+
+## Visão Geral Rápida
+
+| Item | Conteúdo |
+|------|------|
+| Indicação Original | ANTIDEPRESSIVOS |
+| Nova Indicação Prevista | Torcicolo paroxístico benigno da infância (benign paroxysmal torticollis of infancy) |
+| Pontuação de Previsão TxGNN | 0.9985 |
+| Nível de Evidência | L5 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
+| Decisão Recomendada | Hold |
+
+## Por que Esta Previsão é Razoável?
+
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Duloxetine Hydrochloride (tradução não oficial): “Embora os mecanismos exatos das ações antidepressiva, inibitória da dor central e ansiolítica da duloxetina em humanos sejam desconhecidos, acredita-se que essas ações estejam relacionadas à sua potencialização da atividade serotoninérgica e noradrenérgica no SNC.” Texto original em inglês: "Although the exact mechanisms of the antidepressant, central pain inhibitory and anxiolytic actions of duloxetine in humans are unknown, these actions are believed to be related to its potentiation of serotonergic and noradrenergic activity in the CNS." ([DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b), versão de 2026-08-20; acessado em 2026-12-21). Segundo informações conhecidas, a duloxetina pertence à classe dos inibidores da recaptação de serotonina e noradrenalina, que modulam a neurotransmissão serotoninérgica e noradrenérgica.
+
+O torcicolo paroxístico benigno da infância é uma condição de início na primeira infância, considerada um equivalente migranoso e possivelmente relacionada a canalopatias (associação com o gene CACNA1A). Um vínculo plausível com a ação da duloxetina sobre a recaptação de serotonina e noradrenalina é apenas especulativo.
+
+Além disso, o uso de um IRSN em lactentes levanta preocupações adicionais de segurança, como o alerta de risco de ideação suicida em pacientes pediátricos que acompanha antidepressivos. A pontuação alta do modelo, por si só, não constitui evidência clínica.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
+
+## Informações de Comercialização no Brasil
+
+Os dados compilados indicam situação de comercialização "Comercializado", com 19 registros válidos de medicamentos de ingrediente único e 1 cancelado. A lista pode estar incompleta (há pelo menos 20 registros). Principais registros:
+
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100330167 | VELIJA | Ativo |
+| 100431240 | DEP | Ativo |
+| 100431419 | SYMPTA | Ativo |
+| 102351264 | NEULOX | Ativo |
+| 103720283 | DUATLO | Ativo |
+| 104971529 | LEDUO | Ativo |
+| 105730110 | CLORIDRATO DE DULOXETINA | Ativo |
+| 105730603 | CLORIDRATO DE DULOXETINA | Ativo |
+| 105830973 | CLORIDRATO DE DULOXETINA | Ativo |
+| 105830985 | MYDULO | Ativo |
+| 109740298 | CLORIDRATO DE DULOXETINA | Ativo |
+| 109740302 | SOZZ | Ativo |
+| 135690738 | CYMBI | Ativo |
+| 146820092 | DULLO | Ativo |
+| 151430033 | DEPRASIL | Ativo |
+| 154230353 | CLORIDRATO DE DULOXETINA | Ativo |
+| 155840674 | CLORIDRATO DE DULOXETINA | Ativo |
+| 167730639 | CLORIDRATO DE DULOXETINA | Ativo |
+| 178170966 | DUXXEN | Ativo |
+| 103900192 | ABRETIA | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
+## Conclusão e Próximos Passos
+
+**Decisão: Hold**
+
+**Justificativa:**
+Não há ensaios clínicos nem publicações para esta indicação, e a plausibilidade mecanística é especulativa. O uso de um IRSN em lactentes soma preocupações de segurança, de modo que a previsão permanece apenas como hipótese do modelo (nível L5).
+
+**Para prosseguir, é necessário:**
+- Dados detalhados do mecanismo de ação (MOA)
+- Informações de segurança da bula (advertências e contraindicações), especialmente para a população pediátrica
+- Estudos pré-clínicos ou de mecanismo que conectem a duloxetina à fisiopatologia do torcicolo paroxístico benigno da infância (por exemplo, canalopatias)
+- Evidência clínica direta (relatos de caso ou estudos observacionais) antes de qualquer avaliação de viabilidade
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+
+<!-- review:end log -->
+
+## Aviso de isenção de responsabilidade
+
+Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
+É necessária validação clínica antes de qualquer aplicação clínica.
+
+---
+
