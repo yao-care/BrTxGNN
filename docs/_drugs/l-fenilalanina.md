@@ -1,21 +1,21 @@
 ---
 layout: default
 title: L-Fenilalanina
-parent: Apenas Predição do Modelo (L5)
-nav_order: 522
-evidence_level: L5
+parent: Evidência Moderada (L3-L4)
+nav_order: 523
+evidence_level: L4
 indication_count: 2
 drugbank_id: DB00120
 monitor_inn: "Phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
-last_modified_at: 2026-12-22
-description: "L-Fenilalanina: nova indicação prevista, colangite esclerosante (sclerosing cholangitis) (nível de evidência L5). No Brasil, registros na ANVISA: 22 (ativos: 5)"
+last_modified_at: 2026-12-23
+description: "L-Fenilalanina: nova indicação prevista, Colangite esclerosante (sclerosing cholangitis) (nível de evidência L4). No Brasil, registros na ANVISA: 22 (ativos: 5)"
 ---
 
 # L-Fenilalanina
 {: .fs-9 }
 
-Nível de evidência: **L5** | Indicações previstas: **2** 
+Nível de evidência: **L4** | Indicações previstas: **2** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,33 +34,34 @@ Nível de evidência: **L5** | Indicações previstas: **2**
 
 </div>
 
-## L-Fenilalanina: colangite esclerosante (sclerosing cholangitis)
+## L-Fenilalanina: Colangite esclerosante (sclerosing cholangitis)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-L-Fenilalanina é um aminoácido essencial, presente principalmente em soluções de nutrição parenteral com múltiplos aminoácidos comercializadas no Brasil.
-O modelo TxGNN prevê que pode ser eficaz para **colangite esclerosante (sclerosing cholangitis)**, mas atualmente há **0 ensaios clínicos** e apenas **3 publicações indiretas** relacionadas, sem estudo que avalie o fármaco como tratamento dessa doença.
+L-Fenilalanina é um aminoácido essencial, presente no Brasil em produtos combinados de nutrição parenteral com aminoácidos. A indicação aprovada não está registrada nos dados locais.
+O modelo TxGNN prevê que pode ser eficaz para **Colangite esclerosante (sclerosing cholangitis)**.
+Não há **nenhum ensaio clínico** registrado e há **3 publicações** recuperadas, das quais apenas uma estuda diretamente a doença, sem testar o fármaco como tratamento.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | Não consta nos dados locais |
-| Nova Indicação Prevista | colangite esclerosante (sclerosing cholangitis) |
+| Nova Indicação Prevista | Colangite esclerosante (sclerosing cholangitis) |
 | Pontuação de Previsão TxGNN | 0.9943 |
-| Nível de Evidência | L5 |
+| Nível de Evidência | L4 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 22) |
 | Número de Registros | 22 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação. A L-fenilalanina é um aminoácido essencial, usado em misturas de aminoácidos para nutrição parenteral, e não há mecanismo estabelecido que a relacione à colangite esclerosante.
+Atualmente, não há dados detalhados sobre o mecanismo de ação da L-fenilalanina nos dados compilados para este relatório. Sabe-se que é um aminoácido essencial aromático, precursor da tirosina e das catecolaminas, e que no Brasil aparece em soluções combinadas de aminoácidos.
 
-A pontuação alta (0,9943) é resultado de uma previsão computacional baseada em rede e não representa, por si só, evidência de benefício terapêutico. A literatura recuperada é indireta: um estudo de 2005 avaliou a tirosina plasmática (metabólito da fenilalanina) em relação à fadiga em pacientes com colangite biliar primária e colangite esclerosante primária, uma associação de sintoma, não de modificação da doença. Os demais trabalhos tratam de perfil metabólico sérico em colangiocarcinoma e de um peptídeo que contém fenilalanina, sem ligação com o uso terapêutico do aminoácido.
+Não há uma justificativa mecanística direta para a colangite esclerosante. A literatura recuperada toca o tema apenas de forma indireta. Há um estudo que descreve alterações nos padrões de aminoácidos plasmáticos (tirosina) em pacientes com colangite biliar primária e colangite esclerosante primária, em relação à fadiga. Há também um estudo de perfil metabolômico sérico em doenças biliares. São observações associativas de metabolismo alterado de aminoácidos. Não mostram que a suplementação de fenilalanina trate a doença.
 
-Assim, a plausibilidade mecanística é fraca e precisa ser investigada antes de qualquer avanço.
+A pontuação de 0,9943 é uma previsão computacional do modelo e não constitui apoio clínico. A plausibilidade da previsão permanece hipotética até que haja dados experimentais ou clínicos diretos.
 
 ## Evidências de Ensaios Clínicos
 
@@ -68,13 +69,11 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Evidências da Literatura
 
-Nenhum dos estudos abaixo avalia a L-fenilalanina como tratamento da colangite esclerosante; por isso o nível de evidência permanece em L5.
-
 | PMID | Ano | Tipo | Periódico | Principais Achados |
 |------|-----|------|------|---------|
-| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Coorte observacional | BMC Gastroenterology | Avaliou a relação entre tirosina plasmática e fadiga em colangite biliar primária e colangite esclerosante primária; associação de sintoma, não de efeito sobre a doença |
-| [32025163](https://pubmed.ncbi.nlm.nih.gov/32025163/) | 2020 | Coorte (biomarcadores metabolômicos) | Journal of Clinical and Experimental Hepatology | Perfil metabólico sérico em colangiocarcinoma e doenças hepatobiliares benignas, em busca de biomarcadores precoces; contexto diagnóstico, não terapêutico |
-| [2103382](https://pubmed.ncbi.nlm.nih.gov/2103382/) | 1990 | Pré-clínico/método | Journal of Gastroenterology and Hepatology | Radioimunoensaio de peptídeo quimiotático bacteriano com fenilalanina e sua circulação êntero-hepática; não se refere à L-fenilalanina como fármaco |
+| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Coorte | BMC Gastroenterology | Investigou anormalidades nos padrões de aminoácidos e a relação da tirosina plasmática com a fadiga em colangite biliar primária e colangite esclerosante primária. É o único estudo que aborda diretamente a doença prevista, mas não avalia a fenilalanina como tratamento. |
+| [32025163](https://pubmed.ncbi.nlm.nih.gov/32025163/) | 2020 | Coorte | Journal of Clinical and Experimental Hepatology | Perfil metabolômico sérico por espectrometria de massa em colangiocarcinoma e doenças hepatobiliares benignas, buscando biomarcadores de diagnóstico precoce. Relação apenas indireta com a doença prevista. |
+| [2103382](https://pubmed.ncbi.nlm.nih.gov/2103382/) | 1990 | Ensaio analítico básico | Journal of Gastroenterology and Hepatology | Radioimunoensaio de um peptídeo quimiotático bacteriano contendo fenilalanina e circulação êntero-hepática. Não se refere ao aminoácido isolado nem à doença prevista. |
 
 ## Informações de Comercialização no Brasil
 
@@ -107,7 +106,7 @@ Nenhum dos estudos abaixo avalia a L-fenilalanina como tratamento da colangite e
 
 <!-- licenses:end -->
 
-Os registros listados são os cinco atualmente válidos, todos de produtos em combinação (misturas de aminoácidos); não há registro válido de produto com um único componente. Os demais 17 registros estão cancelados.
+Segundo os dados regulatórios locais, a situação é de comercialização, mas apenas por produtos combinados. Cinco registros combinados estão válidos e 17 estão cancelados. Os registros combinados não descrevem a situação regulatória do fármaco isolado.
 
 ## Considerações de Segurança
 
@@ -118,13 +117,13 @@ Consulte a bula para informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos nem estudos que avaliem diretamente a L-fenilalanina na colangite esclerosante, e não há mecanismo plausível identificado; a pontuação do modelo, isoladamente, não sustenta o avanço.
+- A previsão se apoia apenas em pontuação computacional e em um estudo observacional sobre aminoácidos em colangite esclerosante, sem ensaios clínicos nem evidência de efeito terapêutico da fenilalanina. Faltam também dados de mecanismo e de segurança.
 
 **Para prosseguir, é necessário:**
-- Obter os dados de mecanismo de ação do fármaco.
-- Obter e analisar as advertências e contraindicações da bula na ANVISA, hoje ausentes, o que bloqueia a triagem de segurança.
-- Realizar revisão sistemática e estudos pré-clínicos que testem uma hipótese biológica ligando a fenilalanina às vias da colangite esclerosante.
-- Avaliar a compatibilidade de vias de administração e formulações, dado que os produtos existentes são nutrição parenteral em combinação.
+- Obter e analisar a bula na ANVISA (advertências e contraindicações).
+- Levantar dados do mecanismo de ação, por exemplo no DrugBank.
+- Buscar estudos pré-clínicos ou clínicos que testem diretamente a fenilalanina em colangite esclerosante.
+- Avaliar se existe via de administração compatível com a nova indicação, já que não há produto de ingrediente único válido no Brasil.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

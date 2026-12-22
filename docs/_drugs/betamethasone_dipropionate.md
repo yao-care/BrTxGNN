@@ -1,21 +1,21 @@
 ---
 layout: default
 title: Betamethasone Dipropionate
-parent: Apenas Predição do Modelo (L5)
+parent: Evidência Moderada (L3-L4)
 nav_order: 128
-evidence_level: L5
+evidence_level: L3
 indication_count: 7
 drugbank_id: DB00443
 monitor_inn: "Betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-12-22
-description: "Betamethasone Dipropionate: nova indicação prevista, Alopecia mucinosa (nível de evidência L5). Indicação original: GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM"
+last_modified_at: 2026-12-23
+description: "Betamethasone Dipropionate: nova indicação prevista, mucinose folicular (alopecia mucinosa) (nível de evidência L3). Indicação original: GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM"
 ---
 
 # Betamethasone Dipropionate
 {: .fs-9 }
 
-Nível de evidência: **L5** | Indicações previstas: **7** 
+Nível de evidência: **L3** | Indicações previstas: **7** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,42 +34,46 @@ Nível de evidência: **L5** | Indicações previstas: **7**
 
 </div>
 
-## Betamethasone Dipropionate: Alopecia mucinosa
+## Betamethasone Dipropionate: mucinose folicular (alopecia mucinosa)
 {: .text-alpha }
 
----
+## Resumo em Uma Frase
 
-## Resumo
-
-Betamethasone dipropionate é um corticosteroide sintético de alta potência, classicamente utilizado no tratamento de condições inflamatórias da pele, como dermatites, eczemas e psoríase.
-O modelo TxGNN **não gerou nenhuma previsão de reposicionamento** para este fármaco nesta rodada de análise, impossibilitando a avaliação de novas indicações.
-A ausência de dados regulatórios, de segurança e de mecanismo de ação no sistema impede a condução de uma avaliação completa neste momento.
-
----
+O dipropionato de betametasona é um corticosteroide de uso predominantemente tópico, com ação anti-inflamatória e imunossupressora.
+O modelo TxGNN prevê que pode ser útil para **mucinose folicular (alopecia mucinosa)**, com pontuação de 0,9997.
+As evidências reais são muito limitadas: **nenhum ensaio clínico** e **1 publicação** (série de casos de 1964).
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
-| Indicação Original | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM.; CORTICOSTEROIDES TOPICOS; GLICOCORTICOIDES SISTEMICOS; ANTI-HISTAMINICOS SISTEMICOS; GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA; GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS |
-| Nova Indicação Prevista | Alopecia mucinosa |
+| Indicação Original | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM.; CORTICOSTEROIDES TOPICOS; GLICOCORTICOIDES SISTEMICOS; ANTI-HISTAMINICOS SISTEMICOS; GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS |
+| Nova Indicação Prevista | mucinose folicular (alopecia mucinosa) |
 | Pontuação de Previsão TxGNN | 0.9997 |
-| Nível de Evidência | N/A (abaixo de L5 — sem previsão do modelo) |
+| Nível de Evidência | L3 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
----
+**Observação sobre o nível de evidência:** a única publicação (série de três casos com revisão de terapias, 1964) estuda diretamente a doença prevista, o que permite classificá-la acima de L5. Por ser uma série de casos antiga, sem resumo disponível e sem ensaios, o nível L3 é o máximo defensável e deve ser lido como evidência fraca.
 
-## Por que Esta Avaliação Está Incompleta?
+## Por que Esta Previsão é Razoável?
 
-A consulta à base regulatória brasileira para "BETAMETHASONE DIPROPIONATE" não retornou nenhum registro ativo. Isso pode decorrer de variação de nomenclatura no sistema (ex.: "Betametasona Dipropionato"), de limitação técnica na consulta, ou de ausência efetiva de registros vigentes. Nota-se que a consulta ao DrugBank retornou 1 resultado, sugerindo que o fármaco existe na base global, mas os dados estruturados ainda não foram integrados ao Evidence Pack.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Betamethasone Dipropionate (tradução não oficial): “Os corticosteroides desempenham um papel na sinalização celular, na função imunológica, na inflamação e na regulação de proteínas; no entanto, o mecanismo de ação preciso de SERNIVO Spray no tratamento de adultos com psoríase em placas leve a moderada é desconhecido.” Texto original em inglês: "Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown." ([DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66), versão de 2026-12-11; acessado em 2026-12-22). Com base na farmacologia geral dos corticosteroides tópicos de alta potência, o dipropionato de betametasona reduz a inflamação local e suprime a resposta imune.
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Betamethasone Dipropionate (tradução não oficial): “Os corticosteroides desempenham um papel na sinalização celular, na função imunológica, na inflamação e na regulação de proteínas; no entanto, o mecanismo de ação preciso de SERNIVO Spray no tratamento de adultos com psoríase em placas leve a moderada é desconhecido.” Texto original em inglês: "Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown." ([DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66), versão de 2026-12-11; acessado em 2026-12-21). Sem esses elementos, não é possível avaliar a plausibilidade mecanística nem o perfil de risco do fármaco.
+A mucinose folicular é caracterizada por infiltrado linfocitário perifolicular com depósito de mucina. Um vínculo plausível é a supressão desse infiltrado inflamatório pelo corticosteroide, e os corticosteroides tópicos são historicamente descritos como uma das terapias usadas nessa condição.
 
-Por fim, sem previsões do modelo TxGNN, não há indicação candidata para analisar. O pipeline de predição precisará ser re-executado após a resolução das lacunas de dados para que uma avaliação de reposicionamento possa ser conduzida.
+Essa ligação, porém, se apoia em farmacologia geral de classe, e não em dados específicos deste fármaco. A similaridade com a indicação original não foi avaliada.
 
----
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [14164963](https://pubmed.ncbi.nlm.nih.gov/14164963/) | 1964 | Série de casos / revisão de terapias | Archives of Dermatology | Relato de três casos de mucinose folicular (alopecia mucinosa) com revisão das terapias da época; resumo não disponível |
 
 ## Informações de Comercialização no Brasil
 
@@ -102,25 +106,25 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
+Há pelo menos 20 registros; a lista pode estar incompleta.
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
----
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-O Evidence Pack não contém previsões de reposicionamento nem dados regulatórios ou de segurança suficientes para emitir qualquer recomendação. A avaliação está bloqueada por lacunas de dados estruturais que precisam ser resolvidas antes de qualquer análise.
+- A previsão tem pontuação alta e mecanismo plausível, mas as evidências se limitam a uma série de casos de 1964, sem ensaios clínicos e sem dados de mecanismo específicos do fármaco.
 
 **Para prosseguir, é necessário:**
-- Verificar nomenclatura do fármaco no sistema ANVISA (possíveis variantes: "Betametasona Dipropionato", "Betamethasone 17,21-dipropionate")
-- Extrair dados de MOA via DrugBank API (a consulta retornou 1 resultado — recuperar e estruturar)
-- Baixar e analisar a bula oficial (PDF) para extrair advertências, contraindicações e interações
-- Resolver as lacunas DG001 (Bloqueante) e DG002 (Alta) listadas no meta do Evidence Pack
-- Re-executar o pipeline TxGNN para obter previsões de reposicionamento com os dados completos
+- Obter e analisar o texto completo da série de casos de 1964 e buscar literatura mais recente sobre corticosteroides tópicos na mucinose folicular.
+- Completar os dados de mecanismo de ação do fármaco.
+- Obter e analisar a bula na ANVISA (advertências e contraindicações), pois esses dados de segurança estão ausentes.
+- Definir a via de administração e a forma farmacêutica adequadas à indicação.
+- Avaliar, se houver interesse, um estudo clínico exploratório controlado.
 
 <!-- review:begin log -->
 

@@ -2,13 +2,13 @@
 layout: default
 title: L-Cisteína
 parent: Apenas Predição do Modelo (L5)
-nav_order: 521
+nav_order: 522
 evidence_level: L5
 indication_count: 7
 drugbank_id: DB00151
 monitor_inn: "Cysteine"
 predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "L-Cisteína: nova indicação prevista, Síndrome do olho seco (dry eye syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 5 (ativos: 1)"
 ---
 

@@ -2,13 +2,13 @@
 layout: default
 title: L-Carbocisteína
 parent: Apenas Predição do Modelo (L5)
-nav_order: 519
+nav_order: 520
 evidence_level: L5
 indication_count: 1
 drugbank_id: DB04339
 monitor_inn: "Carbocisteine"
 predicted_indications: ["gout"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "L-Carbocisteína: nova indicação prevista, Gota (gout) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 1)"
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: Evidência Moderada (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "74 medicamentos com nível de evidência L3–L4 neste site (Brasil), p. ex. Abatacepte, Acitretin, Beclomethasone Dipropionate, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
+description: "77 medicamentos com nível de evidência L3–L4 neste site (Brasil), p. ex. Abatacepte, Acitretin, Beclomethasone Dipropionate, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
 ---
 
 # Evidência Moderada (L3-L4)

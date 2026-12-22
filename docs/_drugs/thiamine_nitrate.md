@@ -2,13 +2,13 @@
 layout: default
 title: Thiamine Nitrate
 parent: Apenas Predição do Modelo (L5)
-nav_order: 926
+nav_order: 927
 evidence_level: L5
 indication_count: 3
 drugbank_id: DB00152
 monitor_inn: "Thiamine"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Thiamine Nitrate: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5)."
 ---
 
@@ -39,9 +39,9 @@ Nível de evidência: **L5** | Indicações previstas: **3**
 
 ## Resumo em Uma Frase
 
-Tiamina Nitrato (THIAMINE NITRATE) é a forma nitrato da vitamina B1, classicamente utilizada no tratamento de deficiências de tiamina (beribéri, encefalopatia de Wernicke). O modelo TxGNN **não gerou nenhuma previsão de reposicionamento** para este composto neste ciclo de análise, possivelmente por ausência de mapeamento no DrugBank. Portanto, **não há ensaios clínicos nem publicações** associados a novas indicações neste Evidence Pack.
-
----
+O nitrato de tiamina é uma forma estável da vitamina B1, comercializada no Brasil em produtos de vitaminas isoladas e associadas.
+O modelo TxGNN prevê possível utilidade em **Resistência ao hormônio tireoidiano por mutação no receptor beta do hormônio tireoidiano (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)**, com pontuação de 0,9943.
+Até o momento, há **0 ensaios clínicos** e **0 publicações** nos dados compilados que estudem diretamente essa doença, e a previsão é puramente computacional.
 
 ## Visão Geral Rápida
 
@@ -50,22 +50,26 @@ Tiamina Nitrato (THIAMINE NITRATE) é a forma nitrato da vitamina B1, classicame
 | Indicação Original | VITAMINAS E SUPLEMENTOS MINERAIS; MONOVITAMINAS EXCETO VITAMINA K; VITAMINA B1 (MONODROGA); VITAMINA B1 EM ASSOCIAÇÃO COM VITAMINAS B6 E/OU B12; PRODUTOS A BASE DE VIT B 12-ASSOCIACOES MEDICAMENTOSAS |
 | Nova Indicação Prevista | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | Pontuação de Previsão TxGNN | 0.9943 |
-| Nível de Evidência | L5 (sem previsões ou estudos associados) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 15) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Não Há Previsões?
+Atualmente, não há dados detalhados sobre o mecanismo de ação do nitrato de tiamina nos dados compilados. Pelo conhecimento geral, a tiamina é convertida no organismo em pirofosfato de tiamina, cofator de enzimas centrais do metabolismo energético, como as que atuam no metabolismo da glicose. Esse papel é bem estabelecido, mas não está ligado a nenhum mecanismo específico da doença prevista.
 
-Tiamina Nitrato não possui `drugbank_id` registrado neste Evidence Pack. A consulta ao DrugBank retornou 1 resultado (conforme `query_log`), mas o ID não foi mapeado com sucesso para os campos do sistema — o que indica uma falha de integração a ser corrigida antes de nova execução.
+A condição prevista é um defeito monogênico do receptor beta do hormônio tireoidiano (mutação no gene THRB), que reduz a resposta dos tecidos ao hormônio. Os dados compilados não sustentam nenhuma ligação mecanística entre a tiamina e esse defeito do receptor. Um cofator nutricional dificilmente corrigiria uma alteração estrutural do receptor.
 
-Do ponto de vista científico, a tiamina (vitamina B1) é um micronutriente essencial que atua como cofator de enzimas-chave do metabolismo energético — piruvato desidrogenase, alfa-cetoglutarato desidrogenase e transcetolase. Por ser uma molécula endógena com papel metabólico fundamental, existe interesse na literatura sobre seu potencial terapêutico em doenças neurológicas, metabólicas e cardiovasculares.
+A pontuação do modelo é muito alta, mas deve ser tratada apenas como um sinal computacional, sem validação experimental ou clínica. Sem dados de mecanismo e sem estudos diretos, não é possível construir um raciocínio biológico consistente para essa indicação.
 
----
+## Evidências
+
+Atualmente não há ensaios clínicos nem literatura relacionados registrados para esta previsão.
 
 ## Informações de Comercialização no Brasil
+
+Abaixo estão alguns dos registros de produtos com tiamina como único princípio ativo na lista compilada, que pode ser parcial.
 
 <!-- licenses:begin -->
 
@@ -96,32 +100,22 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
-O fármaco **não possui registros ativos na ANVISA** conforme a base de dados consultada em 2026-03-26. Nenhuma licença de comercialização foi localizada para THIAMINE NITRATE com esse nome exato.
-
-> **Nota:** É possível que o composto esteja registrado sob nomenclatura distinta — por exemplo, "Tiamina", "Cloridrato de Tiamina" ou "Vitamina B1" — e que uma nova consulta com termos alternativos revele registros existentes.
-
----
-
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
-> A consulta a bases de DDI não retornou interações registradas para este composto. Advertências e contraindicações específicas não estavam disponíveis neste Evidence Pack.
-
----
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-O pipeline TxGNN não pôde processar este composto por ausência de DrugBank ID válido, resultando em zero previsões de reposicionamento. Sem previsões, não há base para avaliação de nova indicação neste ciclo.
+- A previsão não tem nenhum estudo clínico ou publicação que investigue diretamente a doença (nível L5), e não há mecanismo plausível que ligue a tiamina a um defeito genético do receptor beta do hormônio tireoidiano.
 
 **Para prosseguir, é necessário:**
-- Identificar o DrugBank ID correto para THIAMINE NITRATE — provavelmente **DB00161** (Tiamina/Thiamine), confirmando se a forma nitrato corresponde ao mesmo nó no grafo ou requer entrada separada
-- Reexecutar o pipeline de mapeamento e predição com o ID correto
-- Repetir a consulta ANVISA utilizando termos alternativos: "Tiamina", "Cloridrato de Tiamina", "Vitamina B1", "B1"
-- Após obter previsões, gerar novo Evidence Pack completo para avaliação formal de reposicionamento
+- Obter os dados de mecanismo de ação do fármaco em fonte de referência.
+- Realizar busca sistemática da literatura sobre tiamina e resistência ao hormônio tireoidiano, incluindo estudos pré-clínicos.
+- Obter e analisar as advertências e contraindicações das bulas registradas na ANVISA.
+- Avaliar, com especialistas em endocrinologia e genética, se há hipótese biológica que justifique um estudo exploratório.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

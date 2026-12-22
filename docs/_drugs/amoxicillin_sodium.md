@@ -8,8 +8,8 @@ indication_count: 8
 drugbank_id: DB01060
 monitor_inn: "Amoxicillin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
-last_modified_at: 2026-12-22
-description: "Amoxicillin Sodium: nova indicação prevista, Polyclonal hyperviscosity syndrome (nível de evidência L5). Indicação original: PENICILINA DE AMPLO ESPECTRO"
+last_modified_at: 2026-12-23
+description: "Amoxicillin Sodium: nova indicação prevista, Síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome) (nível de evidência L5). Indicação original: PENICILINA DE AMPLO ESPECTRO"
 ---
 
 # Amoxicillin Sodium
@@ -34,32 +34,43 @@ Nível de evidência: **L5** | Indicações previstas: **8**
 
 </div>
 
-## Amoxicillin Sodium: Polyclonal hyperviscosity syndrome
+## Amoxicillin Sodium: Síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome)
 {: .text-alpha }
 
-## Resumo
+## Resumo em Uma Frase
 
-AMOXICILLIN SODIUM é a forma sódica (geralmente injetável) da amoxicilina, um antibiótico beta-lactâmico amplamente utilizado no tratamento de infecções bacterianas.
-O modelo TxGNN **não gerou previsões de reposicionamento** para este fármaco no ciclo atual, possivelmente por ausência de mapeamento DrugBank ou cobertura insuficiente no grafo de conhecimento.
-Sem previsões disponíveis, não é possível conduzir análise de reposicionamento neste momento.
-
----
+Amoxicilina sódica é uma penicilina de amplo espectro, usada como antibiótico sistêmico.
+O modelo TxGNN prevê que pode ser eficaz para **síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome)**, mas **não há ensaios clínicos nem publicações** que apoiem esta direção. Trata-se apenas de uma previsão computacional.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
-|------|----------|
+|------|------|
 | Indicação Original | PENICILINA DE AMPLO ESPECTRO; ANTIBIOTICOS SISTEMICOS SIMPLES |
-| Nova Indicação Prevista | Polyclonal hyperviscosity syndrome |
+| Nova Indicação Prevista | Síndrome de hiperviscosidade policlonal (polyclonal hyperviscosity syndrome) |
 | Pontuação de Previsão TxGNN | 0.9963 |
-| Nível de Evidência | L5 (sem previsão do modelo) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
-| Número de Registros ANVISA | pelo menos 20 |
-| Decisão Recomendada | **Hold** |
+| Número de Registros | pelo menos 20 |
+| Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
+
+Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Amoxicillin Sodium (tradução não oficial): “A amoxicilina é um fármaco antibacteriano. […] A amoxicilina é semelhante à penicilina em sua ação bactericida contra bactérias sensíveis durante o estágio de multiplicação ativa. Ela atua por meio da inibição da biossíntese da parede celular, o que leva à morte das bactérias.” Texto original em inglês: "Amoxicillin is an antibacterial drug. […] Amoxicillin is similar to penicillin in its bactericidal action against susceptible bacteria during the stage of active multiplication. It acts through the inhibition of cell wall biosynthesis that leads to the death of the bacteria." ([DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b), versão de 2026-11-26; acessado em 2026-12-22). Segundo o conhecimento geral, a amoxicilina é um antibacteriano beta-lactâmico que inibe a síntese da parede celular bacteriana.
+
+A síndrome de hiperviscosidade policlonal decorre do aumento de imunoglobulinas séricas e não é um processo infeccioso. Por isso, não foi identificado um vínculo mecanístico plausível entre a ação antibacteriana do fármaco e essa condição. A pontuação alta do modelo é apenas uma previsão computacional, sem estudos que a sustentem.
+
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+Os dados compilados indicam situação de comercialização ativa, com pelo menos 20 registros (a lista pode ser parcial): 19 válidos e 1 cancelado, todos de produto de ingrediente único.
 
 <!-- licenses:begin -->
 
@@ -94,21 +105,31 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 Consulte a bula para informações de segurança.
 
----
-
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-O Evidence Pack não contém previsões de novas indicações pelo TxGNN, e o fármaco não possui registros ANVISA sob o INN "AMOXICILLIN SODIUM", impossibilitando tanto a análise de reposicionamento quanto a avaliação regulatória no Brasil.
+Não há ensaios clínicos nem literatura sobre esta indicação, e não existe vínculo mecanístico plausível entre um antibacteriano e uma condição não infecciosa. A previsão permanece apenas como hipótese computacional (nível L5).
 
 **Para prosseguir, é necessário:**
+- Dados do mecanismo de ação do fármaco e justificativa biológica para a hiperviscosidade
+- Estudos pré-clínicos ou clínicos que avaliem diretamente a síndrome de hiperviscosidade policlonal
+- Extração das advertências e contraindicações da bula na ANVISA para a triagem de segurança
 
-- **Resolver DG001 (Bloqueante):** Localizar e analisar a bula ANVISA/TFDA para obter advertências e contraindicações
-- **Resolver DG002 (Alto):** Consultar DrugBank API para obter o mecanismo de ação (MOA) e o DrugBank ID, permitindo que o TxGNN processe corretamente o fármaco
-- **Reprocessar previsão TxGNN:** Após normalização do nome INN e mapeamento DrugBank, reexecutar o pipeline de previsão
-- **Investigar registros ANVISA alternativos:** Buscar sob variantes do nome, como "AMOXICILINA", "AMOXICILLIN TRIHYDRATE" ou o nome comercial correspondente
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b) |
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amoxicillin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

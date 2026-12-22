@@ -2,13 +2,13 @@
 layout: default
 title: Levobupivacaína Hydrochloride
 parent: Apenas Predição do Modelo (L5)
-nav_order: 406
+nav_order: 557
 evidence_level: L5
 indication_count: 1
 drugbank_id: DB01002
 monitor_inn: "Levobupivacaine"
 predicted_indications: ["gastroduodenitis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Levobupivacaína Hydrochloride: nova indicação prevista, gastroduodenite (gastroduodenitis) (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
 ---
 

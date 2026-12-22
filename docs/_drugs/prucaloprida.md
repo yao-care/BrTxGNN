@@ -2,13 +2,13 @@
 layout: default
 title: Prucaloprida
 parent: Apenas Predição do Modelo (L5)
-nav_order: 794
+nav_order: 795
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB06480
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Prucaloprida: nova indicação prevista, Hipoalfalipoproteinemia (hypoalphalipoproteinemia) (nível de evidência L5). No Brasil, registros na ANVISA: 2 (ativos: 1)"
 ---
 
@@ -39,8 +39,8 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Prucaloprida é um agonista seletivo do receptor 5-HT4, que atua na motilidade gastrointestinal.
-O modelo TxGNN prevê que pode ser eficaz para **Hipoalfalipoproteinemia (hypoalphalipoproteinemia)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão do modelo.
+Prucaloprida é um fármaco procinético gastrointestinal, agonista seletivo do receptor 5-HT4.
+O modelo TxGNN prevê que pode ser eficaz para **hipoalfalipoproteinemia (hypoalphalipoproteinemia)**, mas **não há ensaios clínicos nem publicações** que apoiem esta direção; trata-se apenas de uma previsão do modelo.
 
 ## Visão Geral Rápida
 
@@ -56,11 +56,11 @@ O modelo TxGNN prevê que pode ser eficaz para **Hipoalfalipoproteinemia (hypoal
 
 ## Por que Esta Previsão é Razoável?
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Prucaloprida (tradução não oficial): “A prucaloprida, um agonista seletivo do receptor de serotonina tipo 4 (5-HT 4 ), é um agente procinético gastrointestinal (GI) que estimula o peristaltismo colônico (contrações propagadas de alta amplitude [HAPCs]), o que aumenta a motilidade intestinal. A prucaloprida foi desprovida de efeitos mediados pelos receptores 5-HT 2A, 5-HT 2B, 5-HT 3, de motilina ou CCK-A in vitro em concentrações que excederam a afinidade pelo receptor 5-HT 4 em 150 vezes ou mais.” Texto original em inglês: "Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater." ([DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b), versão de 2025-07-17; acessado em 2026-12-21). Segundo informações conhecidas, a prucaloprida é um agonista seletivo do receptor 5-HT4 que estimula a motilidade gastrointestinal.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Prucaloprida (tradução não oficial): “A prucaloprida, um agonista seletivo do receptor de serotonina tipo 4 (5-HT 4 ), é um agente procinético gastrointestinal (GI) que estimula o peristaltismo colônico (contrações propagadas de alta amplitude [HAPCs]), o que aumenta a motilidade intestinal. A prucaloprida foi desprovida de efeitos mediados pelos receptores 5-HT 2A, 5-HT 2B, 5-HT 3, de motilina ou CCK-A in vitro em concentrações que excederam a afinidade pelo receptor 5-HT 4 em 150 vezes ou mais.” Texto original em inglês: "Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater." ([DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b), versão de 2025-07-17; acessado em 2026-12-22). Segundo o conhecimento farmacológico geral, a prucaloprida é um agonista seletivo do receptor 5-HT4 que aumenta a motilidade gastrointestinal.
 
-Não foi identificado nenhum vínculo mecanístico plausível entre a ativação do receptor 5-HT4 e o metabolismo do HDL (lipoproteína de alta densidade). A pontuação elevada do TxGNN é apenas uma previsão do modelo e provavelmente reflete artefatos da rede de dados, não uma relação biológica real.
+Não foi estabelecida nenhuma ligação mecanística entre esse efeito e a hipoalfalipoproteinemia, condição caracterizada por níveis baixos de colesterol HDL. A prucaloprida não tem papel conhecido no metabolismo do HDL nem na regulação de lipoproteínas.
 
-Por isso, esta previsão deve ser tratada com cautela: sem ensaios, sem literatura e sem racional mecanístico, ela não justifica, por si só, investimento em desenvolvimento clínico.
+Portanto, a pontuação elevada do TxGNN deve ser interpretada com cautela: é um resultado do modelo, sem respaldo em estudos clínicos ou na literatura. A previsão é, neste momento, uma hipótese sem fundamentação biológica evidente.
 
 ## Evidências de Ensaios Clínicos
 
@@ -81,24 +81,21 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
-Dos dois registros, um está válido (Laboratórios Bagó do Brasil) e um foi cancelado (Janssen-Cilag Farmacêutica).
-
 ## Considerações de Segurança
 
-Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados para este relatório.
+Consulte a bula para informações de segurança.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos nem publicações sobre prucaloprida em hipoalfalipoproteinemia, e não existe vínculo mecanístico plausível. A pontuação alta (0,9982) reflete apenas a previsão do modelo.
+Não há ensaios clínicos nem literatura para hipoalfalipoproteinemia, e não existe ligação mecanística plausível com a ação da prucaloprida. A previsão permanece apenas como resultado do modelo (nível L5).
 
 **Para prosseguir, é necessário:**
-- Dados do mecanismo de ação (MOA) do fármaco
-- Texto da bula da ANVISA com advertências e contraindicações
-- Evidência biológica ou pré-clínica que ligue a via 5-HT4 ao metabolismo de HDL
-- Estudos clínicos ou observacionais que avaliem diretamente a doença prevista
+- Dados de mecanismo de ação (por exemplo, via DrugBank) e análise de eventual relação com o metabolismo de lipoproteínas
+- Estudos pré-clínicos que testem efeito da prucaloprida sobre HDL/ApoA-I
+- Texto da bula na ANVISA, com advertências e contraindicações, para a triagem de segurança
 
 <!-- review:begin log -->
 

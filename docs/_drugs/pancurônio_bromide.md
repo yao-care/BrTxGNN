@@ -2,13 +2,13 @@
 layout: default
 title: Pancurônio Bromide
 parent: Apenas Predição do Modelo (L5)
-nav_order: 716
+nav_order: 717
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB01337
 monitor_inn: "Pancuronium"
 predicted_indications: ["cauda equina syndrome", "irritable bowel syndrome", "obsolete neurogenic bladder (disease)", "neurocirculatory asthenia", "migraine disorder", "migraine with brainstem aura", "familial mitral valve prolapse", "mitral valve prolapse (disease)", "autonomic nervous system disease", "MVP1"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Pancurônio Bromide: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). Indicação original: BLOQUEADOR NEUROMUSCULAR"
 ---
 

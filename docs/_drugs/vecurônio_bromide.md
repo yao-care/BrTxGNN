@@ -2,13 +2,13 @@
 layout: default
 title: Vecurônio Bromide
 parent: Apenas Predição do Modelo (L5)
-nav_order: 979
+nav_order: 980
 evidence_level: L5
 indication_count: 2
 drugbank_id: DB01339
 monitor_inn: "Vecuronium"
 predicted_indications: ["insomnia (disease)", "irritable bowel syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Vecurônio Bromide: nova indicação prevista, insônia (insomnia (disease)) (nível de evidência L5). Indicação original: BLOQUEADOR NEUROMUSCULAR"
 ---
 

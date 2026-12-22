@@ -2,13 +2,13 @@
 layout: default
 title: Pinavério Bromide
 parent: Apenas Predição do Modelo (L5)
-nav_order: 749
+nav_order: 750
 evidence_level: L5
 indication_count: 1
 drugbank_id: DB09090
 monitor_inn: "Pinaverium"
 predicted_indications: ["benign prostatic hyperplasia (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Pinavério Bromide: nova indicação prevista, Hiperplasia Prostática Benigna (benign prostatic hyperplasia (disease)) (nível de evidência L5). Indicação original: ANTIESPASMODICOS"
 ---
 

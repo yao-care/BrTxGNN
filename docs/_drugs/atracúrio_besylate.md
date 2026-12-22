@@ -1,14 +1,14 @@
 ---
-noindex: true
-sitemap: false
 layout: default
 title: Atracúrio Besylate
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 90
+nav_order: 89
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
-last_modified_at: 2026-11-25
 ---
 
 # Atracúrio Besylate

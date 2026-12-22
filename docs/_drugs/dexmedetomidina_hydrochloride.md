@@ -2,14 +2,14 @@
 layout: default
 title: Dexmedetomidina Hydrochloride
 parent: Apenas Predição do Modelo (L5)
-nav_order: 307
+nav_order: 308
 evidence_level: L5
 indication_count: 5
 drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
-description: "Dexmedetomidina Hydrochloride: nova indicação prevista, Síndrome de antidiurese inapropriada nefrogênica (nephrogenic syndrome of inappropriate antidiuresis) (nível de evidência L5)."
+last_modified_at: 2026-12-23
+description: "Dexmedetomidina Hydrochloride: nova indicação prevista, Síndrome nefrogênica de antidiurese inapropriada (nephrogenic syndrome of inappropriate antidiuresis) (nível de evidência L5)."
 ---
 
 # Dexmedetomidina Hydrochloride
@@ -34,21 +34,19 @@ Nível de evidência: **L5** | Indicações previstas: **5**
 
 </div>
 
-## Dexmedetomidina Hydrochloride: Síndrome de antidiurese inapropriada nefrogênica (nephrogenic syndrome of inappropriate antidiuresis)
+## Dexmedetomidina Hydrochloride: Síndrome nefrogênica de antidiurese inapropriada (nephrogenic syndrome of inappropriate antidiuresis)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-A dexmedetomidina (cloridrato) é um medicamento comercializado no Brasil com registros classificados na categoria de hipnóticos.
-O modelo TxGNN prevê que pode ser eficaz para a **síndrome de antidiurese inapropriada nefrogênica (nephrogenic syndrome of inappropriate antidiuresis)**,
-mas **não há nenhum ensaio clínico nem publicação** apoiando esta direção específica; trata-se apenas de uma previsão computacional.
+A dexmedetomidina (cloridrato) é um sedativo/hipnótico com registros válidos no Brasil. O modelo TxGNN prevê que ela possa ser eficaz para a **síndrome nefrogênica de antidiurese inapropriada (nephrogenic syndrome of inappropriate antidiuresis)**, com pontuação de 0,9960. Não há nenhum ensaio clínico nem publicação nos dados compilados que apoiem essa previsão específica: trata-se de uma previsão exclusivamente computacional.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | HIPNOTICOS |
-| Nova Indicação Prevista | Síndrome de antidiurese inapropriada nefrogênica (nephrogenic syndrome of inappropriate antidiuresis) |
+| Nova Indicação Prevista | Síndrome nefrogênica de antidiurese inapropriada (nephrogenic syndrome of inappropriate antidiuresis) |
 | Pontuação de Previsão TxGNN | 0.9960 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 19) |
@@ -57,23 +55,13 @@ mas **não há nenhum ensaio clínico nem publicação** apoiando esta direção
 
 ## Por que Esta Previsão é Razoável?
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Dexmedetomidina Hydrochloride (tradução não oficial): “A dexmedetomidina é um agonista central do receptor alfa-2 adrenérgico. Acredita-se que o mecanismo de ação de IGALMI no tratamento agudo da agitação associada à esquizofrenia, ao transtorno esquizoafetivo ou ao transtorno bipolar I ou II se deva à ativação de receptores alfa-2 adrenérgicos pré-sinápticos.” Texto original em inglês: "Dexmedetomidine is a central alpha-2 adrenergic receptor agonist. The mechanism of action of IGALMI in the acute treatment of agitation associated with schizophrenia, schizoaffective disorder, or bipolar I or II disorder is thought to be due to activation of presynaptic alpha-2 adrenergic receptors." ([DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6), versão de 2026-11-13; acessado em 2026-12-21). Segundo informações conhecidas, a dexmedetomidina é um agonista alfa-2 adrenérgico, e um vínculo plausível, porém não comprovado, seria a modulação do tônus simpático e da sinalização relacionada à vasopressina.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Dexmedetomidina Hydrochloride (tradução não oficial): “A dexmedetomidina é um agonista central do receptor alfa-2 adrenérgico. Acredita-se que o mecanismo de ação de IGALMI no tratamento agudo da agitação associada à esquizofrenia, ao transtorno esquizoafetivo ou ao transtorno bipolar I ou II se deva à ativação de receptores alfa-2 adrenérgicos pré-sinápticos.” Texto original em inglês: "Dexmedetomidine is a central alpha-2 adrenergic receptor agonist. The mechanism of action of IGALMI in the acute treatment of agitation associated with schizophrenia, schizoaffective disorder, or bipolar I or II disorder is thought to be due to activation of presynaptic alpha-2 adrenergic receptors." ([DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6), versão de 2026-11-13; acessado em 2026-12-22). Segundo o conhecimento farmacológico geral, a dexmedetomidina é um agonista alfa-2 adrenérgico, capaz de modular a saída simpática e a liberação de vasopressina.
 
-Na prática, a fundamentação biológica é fraca. A síndrome de antidiurese inapropriada nefrogênica é causada por mutações ativadoras do receptor V2 da vasopressina (AVPR2), cujo efeito ocorre a jusante de qualquer ação alfa-2 central. Assim, um efeito sobre a doença é pouco provável do ponto de vista mecanístico.
-
-Trata-se de uma doença genética muito rara, e não há um caminho viável evidente para testes clínicos. A pontuação alta (0,9960) reflete apenas a previsão computacional.
-
-## Evidências de Ensaios Clínicos
-
-Atualmente não há ensaios clínicos relacionados registrados para esta indicação.
-
-## Evidências da Literatura
-
-Atualmente não há literatura relacionada.
+A síndrome nefrogênica de antidiurese inapropriada, porém, decorre de mutações de ganho de função no receptor V2 da vasopressina (AVPR2). Esse receptor atua a jusante da secreção de vasopressina. Reduzir a liberação do hormônio, portanto, não deveria corrigir um receptor constitutivamente ativo. O vínculo mecanístico plausível é fraco, e a pontuação alta do modelo não é corroborada por dados clínicos ou da literatura.
 
 ## Informações de Comercialização no Brasil
 
-Os dados compilados indicam 19 registros válidos de produtos isolados (nenhum cancelado ou não comercializado). Principais registros:
+Os dados compilados indicam situação de comercialização "Comercializado", com todos os registros válidos e todos de medicamentos de princípio ativo único. Principais registros (lista limitada a 5):
 
 <!-- licenses:begin -->
 
@@ -103,19 +91,22 @@ Os dados compilados indicam 19 registros válidos de produtos isolados (nenhum c
 
 ## Considerações de Segurança
 
-Consulte a bula para informações de segurança.
+Consulte a bula para informações de segurança. Os dados compilados não trazem advertências, contraindicações nem interações medicamentosas registradas para este fármaco.
+
+Como observação de cautela geral, a dexmedetomidina pode causar bradicardia e hipotensão.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Não há ensaios clínicos nem literatura para esta doença, o racional mecanístico é fraco (a alteração está no receptor V2, a jusante da ação alfa-2) e a doença é extremamente rara. O nível de evidência é L5.
+A previsão para a síndrome nefrogênica de antidiurese inapropriada se baseia apenas na pontuação computacional, sem ensaios clínicos ou literatura, e o vínculo mecanístico é fraco, pois o defeito está no receptor V2, a jusante da vasopressina.
 
 **Para prosseguir, é necessário:**
-- Dados de mecanismo de ação detalhados e estudos pré-clínicos que sustentem a hipótese em modelos de ativação do AVPR2
-- Avaliação da viabilidade de um estudo clínico em uma população tão rara
-- Informações de segurança extraídas da bula da ANVISA (advertências e contraindicações)
+- Dados de mecanismo de ação do fármaco, obtidos de fonte curada.
+- Evidência pré-clínica ou clínica que estude diretamente essa síndrome.
+- Análise das advertências e contraindicações da bula aprovada na ANVISA.
+- Avaliação da compatibilidade de vias de administração e formas farmacêuticas.
 
 <!-- review:begin log -->
 

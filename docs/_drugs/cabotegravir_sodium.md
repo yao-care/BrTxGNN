@@ -8,8 +8,8 @@ indication_count: 5
 drugbank_id: DB11751
 monitor_inn: "Cabotegravir"
 predicted_indications: ["rheumatoid arthritis", "sclerosing cholangitis", "bronchitis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "severe nonproliferative diabetic retinopathy"]
-last_modified_at: 2026-12-22
-description: "Cabotegravir Sodium: nova indicação prevista, Rheumatoid arthritis (nível de evidência L5). Indicação original: ANTIRETROVIRAL"
+last_modified_at: 2026-12-23
+description: "Cabotegravir Sodium: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). Indicação original: ANTIRETROVIRAL"
 ---
 
 # Cabotegravir Sodium
@@ -34,42 +34,46 @@ Nível de evidência: **L5** | Indicações previstas: **5**
 
 </div>
 
-## Cabotegravir Sodium: Rheumatoid arthritis
+## Cabotegravir Sodium: Artrite reumatoide (rheumatoid arthritis)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-Cabotegravir sódico é um inibidor de integrase do HIV (INSTI) de ação prolongada, utilizado no tratamento e na profilaxia pré-exposição (PrEP) do HIV-1.
-O modelo TxGNN **não gerou previsões de reposicionamento** para este fármaco neste ciclo de análise,
-pois os dados regulatórios e de segurança necessários para a avaliação ainda não foram integrados ao pipeline.
-
----
+Cabotegravir sódico é um inibidor da transferência de fita da integrase do HIV-1, que bloqueia a integração do DNA viral ao genoma da célula hospedeira.
+O modelo TxGNN prevê que ele possa ser eficaz para **Artrite reumatoide (rheumatoid arthritis)**.
+Até o momento, há **0 ensaios clínicos** e **0 publicações** nos dados compilados para este relatório que apoiem essa direção.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | ANTIRETROVIRAL |
-| Nova Indicação Prevista | Rheumatoid arthritis |
+| Nova Indicação Prevista | Artrite reumatoide (rheumatoid arthritis) |
 | Pontuação de Previsão TxGNN | 0.9945 |
-| Nível de Evidência | — |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
-| Número de Registros ANVISA | 4 (ativos: 4) |
-| Decisão Recomendada | **Hold** |
+| Número de Registros | 4 (ativos: 4) |
+| Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Esta Previsão Não Foi Gerada?
+Os dados compilados para este relatório não trazem uma descrição detalhada do mecanismo de ação do cabotegravir. Sabe-se, porém, que ele atua como inibidor da integrase do HIV-1, ou seja, interfere em uma etapa do ciclo de replicação viral.
 
-O pipeline TxGNN exige, no mínimo, que o fármaco esteja mapeado no grafo de conhecimento (Knowledge Graph) com um `drugbank_id` válido e que haja dados regulatórios locais para ancoragem da análise. Para o cabotegravir sódico, foram identificadas duas lacunas bloqueantes:
+Não foi identificado um vínculo mecanístico crível com a nova indicação. A artrite reumatoide é uma doença autoimune e inflamatória, impulsionada por vias como TNF, IL-6, JAK/STAT e ativação de linfócitos B e T. Nenhuma dessas vias é alvo conhecido da inibição da integrase.
 
-2. **Dados regulatórios brasileiros ausentes** — o fármaco não possui registro na ANVISA, e a bula/monografia local (fonte primária de MOA, advertências e contraindicações) não foi carregada no Evidence Pack.
+A pontuação 0,9945 é uma previsão computacional e, isoladamente, não substitui uma justificativa farmacológica. Sem estudos reais que avaliem o cabotegravir diretamente nessa doença, a previsão permanece como hipótese, classificada como nível de evidência L5.
 
-Enquanto essas lacunas não forem resolvidas, nenhuma previsão pode ser considerada confiável e nenhuma tabela de evidências pode ser gerada.
+## Evidências de Ensaios Clínicos
 
----
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+Todos os registros abaixo são de produtos de fármaco único e estão válidos.
 
 <!-- licenses:begin -->
 
@@ -82,33 +86,24 @@ Enquanto essas lacunas não forem resolvidas, nenhuma previsão pode ser conside
 
 <!-- licenses:end -->
 
-Cabotegravir sódico **não possui registro ativo na ANVISA** até a data de corte deste relatório (2026-04-19).
-
-> O fármaco é comercializado em outros países sob os nomes Vocabria® (oral) e Apretude® (injetável de longa ação) e, em combinação com rilpivirina, como Cabenuva®. Uma solicitação de registro junto à ANVISA pode estar em andamento; recomenda-se verificar o portal DATAVISA.
-
----
+A forma farmacêutica não está registrada nos dados locais compilados.
 
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
-> Dados de advertências, contraindicações e interações medicamentosas não foram carregados neste Evidence Pack. A obtenção da monografia ANVISA (ou equivalente FDA/EMA) é etapa bloqueante antes de qualquer análise clínica.
-
----
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Não há previsões TxGNN para este fármaco neste ciclo, e os dados mínimos exigidos para a análise de reposicionamento (DrugBank ID, MOA, dados regulatórios brasileiros) estão ausentes. Sem essas informações, qualquer recomendação clínica seria especulativa.
+- A previsão se apoia apenas na pontuação do modelo, sem ensaios clínicos, sem publicações e sem vínculo mecanístico plausível entre a inibição da integrase e a patogênese da artrite reumatoide.
 
 **Para prosseguir, é necessário:**
-
-- [ ] **Resolver DG001 (Bloqueante):** Localizar e parsear a bula/monografia no portal ANVISA ou na FDA/EMA, extraindo advertências, contraindicações e indicações aprovadas
-- [ ] **Resolver DG002 (Alta prioridade):** Consultar a API do DrugBank para obter o `drugbank_id` de Cabotegravir (forma base: DB11753) e confirmar se o sal sódico está mapeado separadamente ou como sinônimo
-- [ ] **Reprocessar o pipeline TxGNN** após inserção do DrugBank ID para que o modelo gere scores de reposicionamento
-- [ ] **Avaliar viabilidade regulatória:** Verificar se há registro em andamento na ANVISA (DATAVISA) ou se será necessário protocolar pedido de importação/registro antes de qualquer estudo clínico brasileiro
+- Obter dados detalhados do mecanismo de ação e investigar se existe alguma hipótese biológica plausível para a artrite reumatoide.
+- Realizar estudos pré-clínicos ou observacionais que avaliem diretamente o cabotegravir nessa doença.
+- Obter e analisar a bula aprovada pela ANVISA (advertências e contraindicações), etapa indispensável para qualquer triagem de segurança.
+- Avaliar a compatibilidade das vias de administração disponíveis com as exigidas para a nova indicação, ainda pendente.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

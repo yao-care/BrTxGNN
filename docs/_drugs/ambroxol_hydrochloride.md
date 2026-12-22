@@ -8,8 +8,8 @@ indication_count: 4
 drugbank_id: DB06742
 monitor_inn: "Ambroxol"
 predicted_indications: ["nasal cavity disease", "vulvovaginal candidiasis", "faucial diphtheria", "cervical disc degenerative disorder"]
-last_modified_at: 2026-12-22
-description: "Ambroxol Hydrochloride: nova indicação prevista, Nasal cavity disease (nível de evidência L5). Indicação original: EXPECTORANTES BALSAMICOS E MUCOLITICO"
+last_modified_at: 2026-12-23
+description: "Ambroxol Hydrochloride: nova indicação prevista, Doença da cavidade nasal (nasal cavity disease) (nível de evidência L5). Indicação original: EXPECTORANTES BALSAMICOS E MUCOLITICO"
 ---
 
 # Ambroxol Hydrochloride
@@ -34,43 +34,47 @@ Nível de evidência: **L5** | Indicações previstas: **4**
 
 </div>
 
-## Ambroxol Hydrochloride: Nasal cavity disease
+## Ambroxol Hydrochloride: Doença da cavidade nasal (nasal cavity disease)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-Ambroxol Hydrochloride é um agente mucolítico e secretolítico amplamente utilizado no tratamento de doenças respiratórias em todo o mundo.
-Sem previsões disponíveis, não é possível realizar a análise de evidências padrão.
-
----
+O ambroxol é um fármaco de uso respiratório, registrado no Brasil na categoria de expectorantes e mucolíticos.
+O modelo TxGNN prevê que pode ser eficaz para **doença da cavidade nasal (nasal cavity disease)**, atualmente com **0 ensaios clínicos** e **1 publicação** relacionada, que trata de tosse aguda e não estuda diretamente essa doença.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | EXPECTORANTES BALSAMICOS E MUCOLITICO; EXPECTORANTES; EXPECTORANTES SIMPLES |
-| Nova Indicação Prevista | Nasal cavity disease |
+| Nova Indicação Prevista | Doença da cavidade nasal (nasal cavity disease) |
 | Pontuação de Previsão TxGNN | 0.9991 |
-| Nível de Evidência | L5 — sem resultados de predição |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Não Há Previsão Disponível?
+Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Sabe-se apenas que o ambroxol é um fármaco de ação sobre as secreções das vias aéreas, e que os registros brasileiros o classificam como expectorante e mucolítico.
 
-O Evidence Pack retornou `predicted_indications: []` — ou seja, o pipeline TxGNN não produziu nenhuma candidatura de reposicionamento para este fármaco neste ciclo. Há duas causas prováveis:
+A cavidade nasal faz parte das vias aéreas superiores, onde a produção e a depuração de muco também são relevantes. Essa proximidade funcional pode explicar por que o modelo associa o fármaco a essa doença. Trata-se, porém, de uma hipótese: não há análise mecanística nos dados disponíveis.
 
-**1. Falha de mapeamento no grafo de conhecimento:** O campo `drugbank_id` está ausente (`null`). O pipeline depende do DrugBank ID para localizar o nó do fármaco no grafo. Embora a consulta ao DrugBank tenha retornado 1 resultado (`result_status: success`), o ID não foi propagado para os campos do Evidence Pack — bloqueando as etapas de predição KG e DL.
+A única publicação encontrada (2015) discute o tratamento da tosse aguda associada a infecções respiratórias virais. Ela se refere a uma condição relacionada, e não à doença da cavidade nasal em si. Por isso, a previsão permanece sem estudo direto que a sustente.
 
-**2. A normalização do nome precisa mapear a forma de sal para o INN base antes da predição.
+## Evidências de Ensaios Clínicos
 
-> Ambroxol é o metabólito ativo da bromexina. Fora deste Evidence Pack, a literatura científica reporta potencial terapêutico em condições como Doença de Gaucher (variante GBA), síndromes de dor neuropática e distúrbios lisossomais — mas essas observações **não integram o Evidence Pack atual** e não devem fundamentar decisões formais de reposicionamento sem dados estruturados.
+Atualmente não há ensaios clínicos relacionados registrados.
 
----
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [26525480](https://pubmed.ncbi.nlm.nih.gov/26525480/) | 2015 | Não classificado | Vestnik otorinolaringologii | Discute a tosse aguda associada a gripe e infecções respiratórias virais agudas, que costuma ser seca e se resolve em 2 a 3 semanas, mas pode ser produtiva com expectoração evidente em alguns casos. O resumo disponível está incompleto. |
 
 ## Informações de Comercialização no Brasil
+
+A lista abaixo pode ser parcial: há pelo menos 20 registros, e todos os 20 listados estão válidos. Forma farmacêutica não consta nos dados disponíveis.
 
 <!-- licenses:begin -->
 
@@ -101,29 +105,22 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
-Nenhum registro encontrado na base de dados regulatória consultada (0 licenças).
-
-> **Nota importante:** Ambroxol Hydrochloride é amplamente comercializado em países da América Latina sob marcas como Mucosolvan, Ambroxil e outras. A ausência de registros pode refletir uma falha na consulta ou uma incompatibilidade de nomenclatura com a base ANVISA. Recomenda-se verificação direta em [consulta.anvisa.gov.br](https://consulta.anvisa.gov.br/).
-
----
-
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
----
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-O Evidence Pack não contém previsões de reposicionamento, dados de segurança estruturados ou registros regulatórios verificáveis, tornando inviável qualquer avaliação de viabilidade clínica neste momento.
+A previsão tem pontuação alta (0,9991), mas não há ensaios clínicos e a única publicação não estuda diretamente a doença da cavidade nasal. O nível de evidência é L5, e faltam dados de mecanismo e de segurança.
 
 **Para prosseguir, é necessário:**
-- 🔴 **[DG001 — Bloqueante]** Obter advertências e contraindicações via bula ANVISA: baixar PDF do produto e extrair seções de segurança
-- 🟠 **[DG002 — Alta]** Resolver DrugBank ID via API DrugBank (a consulta já retornou 1 resultado — propagar o ID para o campo `drug.drugbank_id`)
-- ✅ **Verificar status ANVISA** diretamente para confirmar se o fármaco está comercializado no Brasil com outra denominação ou como componente de associação
+- Obter os dados de advertências e contraindicações da bula na ANVISA
+- Obter os dados de mecanismo de ação do fármaco
+- Realizar busca de literatura e de ensaios clínicos que estudem diretamente a doença da cavidade nasal
+- Avaliar a compatibilidade de via de administração e forma farmacêutica com essa nova indicação
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

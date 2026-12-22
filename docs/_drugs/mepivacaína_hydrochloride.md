@@ -2,13 +2,13 @@
 layout: default
 title: Mepivacaína Hydrochloride
 parent: Apenas Predição do Modelo (L5)
-nav_order: 600
+nav_order: 601
 evidence_level: L5
 indication_count: 2
 drugbank_id: DB00961
 monitor_inn: "Mepivacaine"
 predicted_indications: ["gastroduodenitis", "peptic ulcer disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Mepivacaína Hydrochloride: nova indicação prevista, Gastroduodenite (gastroduodenitis) (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
 ---
 

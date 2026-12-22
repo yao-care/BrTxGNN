@@ -8,8 +8,8 @@ indication_count: 8
 drugbank_id: DB01327
 monitor_inn: "Cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
-last_modified_at: 2026-12-22
-description: "Cefazolin Sodium: nova indicação prevista, Infectious otitis media (nível de evidência L5). Indicação original: CEFALOSPORINAS"
+last_modified_at: 2026-12-23
+description: "Cefazolin Sodium: nova indicação prevista, Otite média infecciosa (infectious otitis media) (nível de evidência L5). Indicação original: CEFALOSPORINAS"
 ---
 
 # Cefazolin Sodium
@@ -34,40 +34,48 @@ Nível de evidência: **L5** | Indicações previstas: **8**
 
 </div>
 
-## Cefazolin Sodium: Infectious otitis media
+## Cefazolin Sodium: Otite média infecciosa (infectious otitis media)
 {: .text-alpha }
 
-## Resumo
+## Resumo em Uma Frase
 
-Cefazolin sódica é um antibiótico cefalosporínico de primeira geração, classicamente utilizado na profilaxia cirúrgica e no tratamento de infecções bacterianas por germes Gram-positivos e alguns Gram-negativos. O modelo TxGNN **não gerou nenhuma previsão de reposicionamento** para este fármaco com os dados disponíveis neste Evidence Pack. Não há indicações previstas, ensaios clínicos vinculados nem literatura associada para avaliação — o que inviabiliza a análise de reposicionamento neste ciclo.
-
----
+A cefazolina sódica é um antibiótico de uso sistêmico da classe das cefalosporinas de primeira geração.
+O modelo TxGNN prevê que pode ser eficaz para **Otite média infecciosa (infectious otitis media)**.
+A busca específica para essa condição não encontrou **nenhum ensaio clínico** e encontrou apenas **2 publicações**, nenhuma das quais demonstra eficácia do fármaco na otite média.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
-|------|----------|
+|------|------|
 | Indicação Original | CEFALOSPORINAS; ANTIBIOTICOS SISTEMICOS SIMPLES |
-| Nova Indicação Prevista | Infectious otitis media |
+| Nova Indicação Prevista | Otite média infecciosa (infectious otitis media) |
 | Pontuação de Previsão TxGNN | 0.9944 |
-| Nível de Evidência | L5 — sem previsão de modelo ou estudos vinculados |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 9) |
 | Número de Registros | 9 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Não Há Previsão?
+Os dados compilados para este relatório não trazem informações detalhadas sobre o mecanismo de ação. Pelo conhecimento estabelecido sobre a classe, a cefazolina é um betalactâmico que inibe a síntese da parede celular bacteriana. É, portanto, plausível que atue em infecções do ouvido médio causadas por bactérias sensíveis, como estreptococos sensíveis e *Staphylococcus aureus* sensível à meticilina.
 
-Cefazolin sódica é uma cefalosporina de primeira geração cujo mecanismo de ação envolve a inibição da síntese da parede celular bacteriana por ligação às proteínas de ligação à penicilina (PBPs). Apesar de ser um fármaco amplamente conhecido e utilizado em todo o mundo, o Evidence Pack retornou **zero registros regulatórios** e **zero indicações previstas pelo TxGNN**.
+Essa plausibilidade tem limites importantes:
 
-As causas mais prováveis para a ausência de previsões são:
+- **Cobertura insuficiente:** a cefazolina não cobre adequadamente patógenos relevantes da otite média, como *Haemophilus influenzae*, *Moraxella catarrhalis* e pneumococos resistentes.
+- **Via de administração:** o uso parenteral (injetável) restringe sua aplicação em casos não complicados.
 
-1. **Falha no mapeamento DrugBank**: A consulta ao DrugBank retornou 1 resultado, mas o campo `drugbank_id` permaneceu nulo.
-2. **Divergência de nomenclatura na busca regulatória**: A busca utilizou "CEFAZOLIN SODIUM" (inglês), mas a ANVISA registra o fármaco como **"cefazolina sódica"** (português). Essa discrepância provavelmente causou o retorno de 0 resultados.
-3. **Dados de segurança ausentes**: Sem advertências e contraindicações da bula oficial, a etapa de triagem de segurança (S1) está bloqueada, conforme sinalizado pelo gap DG001 classificado como *Blocking*.
+O dado clínico mais próximo é um [estudo comparativo de 1982](https://pubmed.ncbi.nlm.nih.gov/6752467/) entre cefmetazol e cefazolina na otite média supurativa, uma forma da otite média infecciosa. Ele foi identificado na busca referente à otite média supurativa. A análise de eficácia incluiu 172 pacientes, 90 deles tratados com cefazolina. O desenho do estudo não foi verificado e os resultados não estão disponíveis no trecho do resumo analisado. Por isso, o nível de evidência foi mantido em L4.
 
----
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+| PMID | Ano | Tipo | Periódico | Principais Achados |
+|------|-----|------|------|---------|
+| [39567876](https://pubmed.ncbi.nlm.nih.gov/39567876/) | 2025 | Relato ou série de casos (classificação inferida) | The Annals of Otology, Rhinology, and Laryngology | Trata da terapia empírica com ceftazidima e cefazolina na síndrome de Gradenigo pediátrica, complicação rara da otite média aguda. Por envolver associação de antibióticos e uma complicação específica, é evidência apenas indireta. |
+| [3742953](https://pubmed.ncbi.nlm.nih.gov/3742953/) | 1986 | Relato de caso com revisão | Clinical Pharmacy | Aborda o manejo da síndrome de Stevens-Johnson em uma criança que havia recebido antibióticos, entre outros medicamentos, por infecção respiratória e otite média. Não é evidência de eficácia da cefazolina. |
 
 ## Informações de Comercialização no Brasil
 
@@ -87,24 +95,25 @@ As causas mais prováveis para a ausência de previsões são:
 
 <!-- licenses:end -->
 
+A cefazolina sódica é comercializada no Brasil, com registros válidos na ANVISA para produtos de princípio ativo único.
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
----
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-O Evidence Pack não contém dados suficientes para avaliar o potencial de reposicionamento da cefazolin sódica. A ausência de `drugbank_id`, de registros regulatórios válidos e de previsões TxGNN impede qualquer análise de reposicionamento neste ciclo.
+A pontuação do modelo é alta, mas a evidência clínica é escassa, antiga ou indireta. Além disso, o espectro antibacteriano e a via parenteral limitam o uso da cefazolina na otite média.
 
 **Para prosseguir, é necessário:**
-- Repetir a busca regulatória com nomenclatura em português: **"cefazolina sódica"** ou pelo código ATC **J01DB04**
-- Resolver o mapeamento DrugBank (verificar se o ID correto é **DB01327**) e reexecutar o pipeline TxGNN com o ID confirmado
-- Baixar a bula ANVISA/TFDA para extrair advertências, contraindicações e MOA oficial (gap DG001 — bloqueante)
-- Após correção de nomenclatura e mapeamento, gerar novo Evidence Pack e reavaliar
+- Obter e analisar a bula aprovada pela ANVISA, especialmente advertências e contraindicações. Essa lacuna impede a triagem de segurança.
+- Complementar os dados detalhados do mecanismo de ação.
+- Obter o texto completo do estudo de 1982 para verificar o desenho, os resultados de eficácia e a segurança.
+- Revisar os dados atuais de sensibilidade dos patógenos da otite média no Brasil.
+- Definir a população em que um antibiótico injetável faria sentido, como casos com infecção confirmada por cultura e causada por microrganismo sensível.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

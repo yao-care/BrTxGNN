@@ -2,13 +2,13 @@
 layout: default
 title: Rocurônio Bromide
 parent: Apenas Predição do Modelo (L5)
-nav_order: 834
+nav_order: 835
 evidence_level: L5
 indication_count: 9
 drugbank_id: DB00728
 monitor_inn: "Rocuronium"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Rocurônio Bromide: nova indicação prevista, Transtorno de enxaqueca (migraine disorder) (nível de evidência L5). Indicação original: BLOQUEADOR NEUROMUSCULAR"
 ---
 

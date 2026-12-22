@@ -2,14 +2,14 @@
 layout: default
 title: Levothyroxine Sodium
 parent: Apenas Predição do Modelo (L5)
-nav_order: 566
+nav_order: 567
 evidence_level: L5
 indication_count: 4
 drugbank_id: DB00451
 monitor_inn: "Levothyroxine"
 predicted_indications: ["renal hypodysplasia/aplasia", "bilateral renal agenesis", "Potter sequence", "Carney complex"]
-last_modified_at: 2026-12-22
-description: "Levothyroxine Sodium: nova indicação prevista, Renal hypodysplasia/aplasia (nível de evidência L5). Indicação original: HORMONIOS TIREOIDEANOS SIMPLES OU ASSOCIADOS ENTRE SI"
+last_modified_at: 2026-12-23
+description: "Levothyroxine Sodium: nova indicação prevista, hipodisplasia/aplasia renal (renal hypodysplasia/aplasia) (nível de evidência L5)."
 ---
 
 # Levothyroxine Sodium
@@ -34,45 +34,43 @@ Nível de evidência: **L5** | Indicações previstas: **4**
 
 </div>
 
-## Levothyroxine Sodium: Renal hypodysplasia/aplasia
+## Levothyroxine Sodium: hipodisplasia/aplasia renal (renal hypodysplasia/aplasia)
 {: .text-alpha }
 
-## Resumo
+## Resumo em Uma Frase
 
-Levotiroxina Sódica é um hormônio tireoidiano sintético, classicamente utilizado no tratamento do hipotireoidismo. O modelo TxGNN **não gerou nenhuma predição de nova indicação** para este fármaco na rodada atual de análise. Adicionalmente, o Evidence Pack apresenta lacunas críticas de dados — incluindo ausência de informações regulatórias, mecanismo de ação e perfil de segurança — que tornam a avaliação de reposicionamento impossível neste momento.
-
----
+A levotiroxina sódica é um hormônio tireoidiano sintético, usado na reposição de hormônios da tireoide.
+O modelo TxGNN prevê que ela poderia ser eficaz para **hipodisplasia/aplasia renal (renal hypodysplasia/aplasia)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se apenas de uma previsão computacional.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | HORMONIOS TIREOIDEANOS SIMPLES OU ASSOCIADOS ENTRE SI |
-| Nova Indicação Prevista | Renal hypodysplasia/aplasia |
+| Nova Indicação Prevista | hipodisplasia/aplasia renal (renal hypodysplasia/aplasia) |
 | Pontuação de Previsão TxGNN | 0.9967 |
-| Nível de Evidência | L5 (sem predição do modelo, sem estudos identificados) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 6) |
 | Número de Registros | 6 (ativos: 6) |
-| Decisão Recomendada | **Hold** |
+| Decisão Recomendada | Hold |
 
-> Levotiroxina é um fármaco amplamente comercializado no Brasil (ex.: Puran T4, Synthroid).
+## Por que Esta Previsão é Razoável?
 
-<!-- review:begin br-lic-20261106-levothyroxine_sodium-1 -->
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Levothyroxine Sodium (tradução não oficial): “Os hormônios tireoidianos exercem suas ações fisiológicas por meio do controle da transcrição do DNA e da síntese proteica. A tri-iodotironina (T3) e a L-tiroxina (T4) difundem-se para o núcleo celular e ligam-se às proteínas receptoras de hormônio tireoidiano ligadas ao DNA.” Texto original em inglês: "Thyroid hormones exert their physiologic actions through control of DNA transcription and protein synthesis. Triiodothyronine (T3) and L-thyroxine (T4) diffuse into the cell nucleus and bind to thyroid receptor proteins attached to DNA." ([DailyMed: Thyquidity (levothyroxine sodium) prescribing information, Oliva Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=028c0d6e-fb4c-4121-a8fb-340a2ef96371), versão de 2026-12-15; acessado em 2026-12-22). Sabe-se, de forma geral, que os hormônios tireoidianos participam do crescimento fetal e da maturação de órgãos, mas isso não basta para sustentar um efeito sobre malformações renais estruturais.
 
-> **Correção de verificação (2026-11-06)**: Texto original: “> ⚠️ **Atenção**: A consulta à base regulatória retornou 0 registros para Levotiroxina Sódica, o que pode indicar uma falha de busca. Levotiroxina é um fármaco amplamente comercializado no Brasil (ex.: Puran T4, Synthroid). Recomenda-se verificação manual na base ANVISA antes de interpretar este resultado como ausência de registro.” Removido: a afirmação de que os registros estariam cancelados, vencidos ou inválidos não correspondia aos dados de registro (dados abertos de medicamentos da ANVISA, em 2026-11-06). Os números atualizados de registros estão no resumo rápido e nas informações de comercialização. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+A hipodisplasia e a aplasia renal são defeitos do desenvolvimento, em grande parte determinados por fatores genéticos (por exemplo, genes associados a anomalias congênitas do rim e do trato urinário). Não há evidência nos dados disponíveis de que a levotiroxina possa reverter ou tratar esse tipo de alteração estrutural.
 
-<!-- review:end br-lic-20261106-levothyroxine_sodium-1 -->
+A pontuação elevada do TxGNN (0,9967) é uma previsão computacional isolada, sem respaldo de ensaios clínicos ou literatura. Por isso, a plausibilidade mecanística é considerada **não sustentada** neste momento.
 
----
+Outras previsões listadas pelo modelo, também sem qualquer evidência de apoio, são: agenesia renal bilateral (0,9960), sequência de Potter (0,9933) e complexo de Carney (0,9918). Todas permanecem no nível L5 e com recomendação Hold.
 
-## Por que Não Há Predição?
+## Evidências de Ensaios Clínicos
 
-O modelo TxGNN retornou a lista de `predicted_indications` vazia para este fármaco. As possíveis causas incluem:
+Atualmente não há ensaios clínicos relacionados registrados.
 
-1. **Mapeamento de DrugBank não resolvido** — o campo `drugbank_id` está nulo, o que pode ter impedido o alinhamento do fármaco ao grafo de conhecimento TxGNN.
-3. **Lacuna de MOA (DG002)** — sem mecanismo de ação disponível, a análise de relacionamento mecanístico foi prejudicada.
+## Evidências da Literatura
 
----
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
@@ -93,20 +91,18 @@ O modelo TxGNN retornou a lista de `predicted_indications` vazia para este fárm
 
 Consulte a bula para informações de segurança.
 
----
-
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Sem predições do modelo e com múltiplas lacunas críticas de dados, não há base suficiente para avaliar o potencial de reposicionamento deste fármaco neste momento.
+Não há ensaios clínicos nem publicações que estudem a hipodisplasia/aplasia renal com a levotiroxina, e não existe mecanismo plausível para que um hormônio de reposição tireoidiana corrija um defeito estrutural do desenvolvimento renal. A previsão se apoia apenas na pontuação do modelo (nível L5).
 
 **Para prosseguir, é necessário:**
-- **[DG001 — Bloqueante]** Baixar e analisar a bula oficial no portal ANVISA para extrair advertências, contraindicações e indicações aprovadas
-- **[DG002 — Alta prioridade]** Consultar a API do DrugBank para obter o `drugbank_id` e o mecanismo de ação (MOA) da Levotiroxina Sódica
-- **Verificação regulatória manual** — confirmar situação de registro na ANVISA (o retorno de 0 registros é provavelmente um falso negativo)
-- **Re-execução do pipeline TxGNN** após resolução das lacunas acima, garantindo que o DrugBank ID esteja preenchido e as indicações originais estruturadas
+- Dados do mecanismo de ação (MOA) do fármaco, para permitir uma análise mecanística
+- Advertências e contraindicações da bula na ANVISA, para a triagem de segurança
+- Qualquer estudo pré-clínico ou clínico que avalie diretamente a levotiroxina em hipodisplasia/aplasia renal
+- Racional biológico que justifique a hipótese, antes de qualquer investimento adicional
 
 <!-- review:begin log -->
 

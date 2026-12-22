@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06769
 monitor_inn: "Bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Bendamustina Hydrochloride: nova indicação prevista, Linfoma de células do manto (mantle cell lymphoma) (nível de evidência L1). Indicação original: ANTINEOPLASICOS CITOTOXICOS"
 ---
 
@@ -39,11 +39,9 @@ Nível de evidência: **L1** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-A bendamustina é um agente antineoplásico citotóxico da classe dos alquilantes, usado no tratamento de neoplasias.
-O modelo TxGNN prevê que ela pode ser eficaz no **linfoma de células do manto (mantle cell lymphoma)**.
-Essa direção é apoiada por **40 ensaios clínicos** e **20 publicações** nos dados compilados para este relatório.
-
----
+Cloridrato de bendamustina é um agente alquilante citotóxico, registrado no Brasil na categoria dos antineoplásicos citotóxicos.
+O modelo TxGNN prevê que pode ser eficaz para **Linfoma de células do manto (mantle cell lymphoma)**,
+com **39 ensaios clínicos** e **20 publicações** compilados para esta direção, incluindo ensaios de Fase 3 concluídos.
 
 ## Visão Geral Rápida
 
@@ -57,65 +55,47 @@ Essa direção é apoiada por **40 ensaios clínicos** e **20 publicações** no
 | Número de Registros | 6 (ativos: 5) |
 | Decisão Recomendada | Proceed with Guardrails |
 
----
-
 ## Por que Esta Previsão é Razoável?
 
-Os dados compilados não trazem uma descrição detalhada do mecanismo de ação. Pela farmacologia geral, a bendamustina é um agente alquilante bifuncional com um anel benzimidazólico semelhante às purinas. Ela provoca ligações cruzadas no DNA e induz apoptose por via independente de p53, além de catástrofe mitótica.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Bendamustina Hydrochloride (tradução não oficial): “A bendamustina é um derivado bifuncional da mecloretamina que contém um anel benzimidazólico semelhante à purina. A mecloretamina e seus derivados formam grupos alquila eletrofílicos. Esses grupos formam ligações covalentes com porções nucleofílicas ricas em elétrons, resultando em ligações cruzadas intercadeias do DNA.” Texto original em inglês: "Bendamustine is a bifunctional mechlorethamine derivative containing a purine-like benzimidazole ring. Mechlorethamine and its derivatives form electrophilic alkyl groups. These groups form covalent bonds with electron-rich nucleophilic moieties, resulting in interstrand DNA crosslinks." ([DailyMed: Gobarden (bendamustine hydrochloride) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=353fdf70-2720-41d3-a6fc-7baf0d793282), versão de 2026-12-07; acessado em 2026-12-22). Segundo informações conhecidas, a bendamustina é um agente alquilante com grupo mostarda nitrogenada e anel benzimidazol semelhante às purinas. Ela provoca ligações cruzadas e quebras na fita de DNA, levando à apoptose e à catástrofe mitótica de células linfomatosas B em proliferação.
 
-O linfoma de células do manto é uma neoplasia de linfócitos B, grupo de tumores sensíveis a agentes alquilantes. Por isso, o mecanismo da bendamustina é aplicável a essa doença.
+O linfoma de células do manto é uma neoplasia de células B agressiva, de divisão rápida e sensível a quimioterapia que lesa o DNA. Por isso, o mecanismo do fármaco é biologicamente aplicável a essa doença. Na prática, a bendamustina costuma ser combinada ao anticorpo anti-CD20 rituximabe (esquema BR).
 
-O apoio clínico é consistente. A combinação bendamustina + rituximabe (BR) é o esqueleto de regimes testados em ensaios randomizados de fase 3 e aparece nas diretrizes europeias para o linfoma de células do manto. Há também muitos estudos que combinam BR com inibidores de BTK, venetoclax, citarabina ou lenalidomida.
-
----
+Observação importante: os dados compilados indicam que este já é um uso estabelecido do fármaco na prática clínica. Portanto, não se trata de reposicionamento no sentido estrito, e a pontuação elevada é coerente com a evidência clínica.
 
 ## Evidências de Ensaios Clínicos
 
-Os dados compilados reúnem 40 ensaios. A tabela mostra os 10 mais relevantes. Vários incluem o linfoma de células do manto dentro de populações mais amplas de linfomas.
+Foram selecionados os ensaios mais relevantes (no máximo 10):
 
 | Número do Ensaio | Fase | Status | Participantes | Principais Achados |
 |---------|------|------|------|---------|
-| [NCT00877006](https://clinicaltrials.gov/study/NCT00877006) | Phase 3 | Concluído | 447 | BR comparado a R-CVP ou R-CHOP no tratamento de primeira linha de linfoma não Hodgkin indolente avançado ou linfoma de células do manto; desfecho primário foi a taxa de resposta completa |
-| [NCT01456351](https://clinicaltrials.gov/study/NCT01456351) | Phase 3 | Concluído | 230 | BR comparado a fludarabina + rituximabe (não inferioridade em sobrevida livre de eventos) em linfomas de baixo grau e de células do manto recidivados |
-| [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | Phase 3 | Ativo, sem recrutamento | 635 | BR com ou sem acalabrutinibe, controlado por placebo, em linfoma de células do manto não tratado |
-| [NCT04002297](https://clinicaltrials.gov/study/NCT04002297) | Phase 3 | Ativo, sem recrutamento | 510 | Zanubrutinibe + rituximabe versus BR em linfoma de células do manto não tratado e inelegível para transplante |
-| [NCT06496308](https://clinicaltrials.gov/study/NCT06496308) | Phase 3 | Recrutando | 78 | Orelabrutinibe + BR versus BR em linfoma de células do manto de risco intermediário a alto, inelegível para transplante |
-| [NCT00891839](https://clinicaltrials.gov/study/NCT00891839) | Phase 2 | Concluído | 45 | Eficácia e segurança de BR em linfoma de células do manto recidivado ou refratário |
-| [NCT01662050](https://clinicaltrials.gov/study/NCT01662050) | Phase 2 | Concluído | 57 | R-BAC (rituximabe, bendamustina, citarabina) como indução em pacientes idosos; toxicidade hematológica relevante em pacientes pré-tratados e mais velhos |
-| [NCT00992134](https://clinicaltrials.gov/study/NCT00992134) | Phase 2 | Concluído | 41 | R-BAC em pacientes com 65 anos ou mais, ou mais jovens inelegíveis para regimes intensivos |
-| [NCT03834688](https://clinicaltrials.gov/study/NCT03834688) | Phase 2 | Concluído | 33 | Venetoclax + BR como indução em pacientes com mais de 60 anos e doença não tratada |
-| [NCT01737177](https://clinicaltrials.gov/study/NCT01737177) | Phase 2 | Concluído | 42 | Bendamustina, lenalidomida e rituximabe (R2-B) em segunda linha, na primeira recidiva ou refratariedade |
-
----
+| [NCT00877006](https://clinicaltrials.gov/study/NCT00877006) | Phase 3 | Concluído | 447 | Estudo BRIGHT: bendamustina + rituximabe vs R-CVP ou R-CHOP em primeira linha de linfoma não Hodgkin indolente ou linfoma do manto; desfecho primário: taxa de resposta completa |
+| [NCT01456351](https://clinicaltrials.gov/study/NCT01456351) | Phase 3 | Concluído | 230 | Bendamustina + rituximabe vs fludarabina + rituximabe (não inferioridade) em linfomas indolentes e do manto recidivantes |
+| [NCT00891839](https://clinicaltrials.gov/study/NCT00891839) | Phase 2 | Concluído | 45 | Bendamustina + rituximabe em linfoma do manto recidivado/refratário |
+| [NCT01662050](https://clinicaltrials.gov/study/NCT01662050) | Phase 2 | Concluído | 57 | R-BAC (rituximabe, bendamustina, citarabina) ajustado por idade como indução em pacientes idosos com linfoma do manto |
+| [NCT00992134](https://clinicaltrials.gov/study/NCT00992134) | Phase 2 | Concluído | 41 | R-BAC em pacientes ≥65 anos ou inelegíveis a esquemas intensivos |
+| [NCT03834688](https://clinicaltrials.gov/study/NCT03834688) | Phase 2 | Concluído | 33 | Venetoclax + bendamustina + rituximabe em linfoma do manto não tratado, acima de 60 anos |
+| [NCT01737177](https://clinicaltrials.gov/study/NCT01737177) | Phase 2 | Concluído | 42 | Bendamustina + lenalidomida + rituximabe (R2-B) em primeira recidiva/refratariedade |
+| [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | Phase 3 | Ativo, sem recrutamento | 635 | Acalabrutinibe + BR vs placebo + BR em linfoma do manto não tratado |
+| [NCT04002297](https://clinicaltrials.gov/study/NCT04002297) | Phase 3 | Ativo, sem recrutamento | 510 | Zanubrutinibe + rituximabe vs BR em linfoma do manto não tratado, inelegível a transplante |
+| [NCT06496308](https://clinicaltrials.gov/study/NCT06496308) | Phase 3 | Recrutando | 78 | Orelabrutinibe + BR vs BR em linfoma do manto de risco intermediário/alto, inelegível a transplante |
 
 ## Evidências da Literatura
 
-Os dados compilados incluem 20 publicações. A tabela mostra as 10 mais relevantes, com prioridade para ensaios randomizados.
-
 | PMID | Ano | Tipo | Periódico | Principais Achados |
 |------|-----|------|------|---------|
-| [40311141](https://pubmed.ncbi.nlm.nih.gov/40311141/) | 2025 | RCT | J Clin Oncol | Acalabrutinibe associado a BR em linfoma de células do manto não tratado. Parte da premissa de que o ibrutinibe + BR prolongou a sobrevida livre de progressão, mas sem ganho de sobrevida global, provavelmente por toxicidade |
-| [23433739](https://pubmed.ncbi.nlm.nih.gov/23433739/) | 2013 | RCT | Lancet | Fase 3 de não inferioridade: BR versus R-CHOP em primeira linha para linfomas indolentes e de células do manto |
-| [35657079](https://pubmed.ncbi.nlm.nih.gov/35657079/) | 2022 | RCT | N Engl J Med | Ibrutinibe + BR seguido de manutenção com rituximabe em pacientes mais velhos com linfoma de células do manto não tratado |
-| [30811293](https://pubmed.ncbi.nlm.nih.gov/30811293/) | 2019 | RCT (seguimento) | J Clin Oncol | Seguimento de 5 anos do estudo BRIGHT: BR versus R-CHOP ou R-CVP em linfoma indolente ou de células do manto |
-| [24591201](https://pubmed.ncbi.nlm.nih.gov/24591201/) | 2014 | RCT | Blood | Estudo BRIGHT, fase 3 de não inferioridade, comparando eficácia e segurança de BR e regimes padrão de rituximabe + quimioterapia |
-| [41052510](https://pubmed.ncbi.nlm.nih.gov/41052510/) | 2025 | RCT | Lancet | Estudo ENRICH: ibrutinibe + rituximabe versus imunoquimioterapia padrão (R-CHOP ou BR) em pacientes com 60 anos ou mais |
-| [32126141](https://pubmed.ncbi.nlm.nih.gov/32126141/) | 2020 | Fase 2 | Blood Adv | Análise agrupada de rituximabe/bendamustina seguida de rituximabe/citarabina em dose alta, antes de transplante autólogo, em pacientes elegíveis |
-| [36456154](https://pubmed.ncbi.nlm.nih.gov/36456154/) | 2022 | Retrospectivo | Anticancer Res | Análise multicêntrica coreana de BR em linfoma de células do manto, em pacientes sem tratamento prévio e em recidivados ou refratários |
-| [41132246](https://pubmed.ncbi.nlm.nih.gov/41132246/) | 2025 | Diretriz | HemaSphere | Diretrizes da rede europeia EHA-EU para diagnóstico e tratamento do linfoma de células do manto |
-| [26755518](https://pubmed.ncbi.nlm.nih.gov/26755518/) | 2016 | Revisão | J Clin Oncol | Revisão do linfoma de células do manto; cita a bendamustina entre os avanços em pacientes mais velhos |
-
----
+| [23433739](https://pubmed.ncbi.nlm.nih.gov/23433739/) | 2013 | RCT (Fase 3) | Lancet | Bendamustina + rituximabe vs R-CHOP em primeira linha de linfomas indolentes e do manto: estudo de não inferioridade |
+| [24591201](https://pubmed.ncbi.nlm.nih.gov/24591201/) | 2014 | RCT (Fase 3) | Blood | Estudo BRIGHT: BR vs R-CHOP/R-CVP em linfoma indolente ou do manto sem tratamento prévio |
+| [30811293](https://pubmed.ncbi.nlm.nih.gov/30811293/) | 2019 | Seguimento de Fase 3 | J Clin Oncol | Seguimento de 5 anos do estudo BRIGHT |
+| [35657079](https://pubmed.ncbi.nlm.nih.gov/35657079/) | 2022 | RCT | N Engl J Med | Ibrutinibe adicionado a BR e seguido de manutenção com rituximabe em linfoma do manto não tratado |
+| [40311141](https://pubmed.ncbi.nlm.nih.gov/40311141/) | 2025 | RCT | J Clin Oncol | Acalabrutinibe + BR em linfoma do manto não tratado |
+| [41052510](https://pubmed.ncbi.nlm.nih.gov/41052510/) | 2025 | RCT (Fase 2/3) | Lancet | Estudo ENRICH: ibrutinibe + rituximabe vs imunoquimioterapia (R-CHOP ou BR) em pacientes ≥60 anos |
+| [32126141](https://pubmed.ncbi.nlm.nih.gov/32126141/) | 2020 | Fase 2 (análise agrupada) | Blood Adv | Indução com rituximabe/bendamustina e rituximabe/citarabina em pacientes elegíveis a transplante |
+| [36456154](https://pubmed.ncbi.nlm.nih.gov/36456154/) | 2022 | Estudo retrospectivo | Anticancer Res | BR é altamente eficaz em linfoma do manto, tanto sem tratamento prévio quanto recidivado/refratário, em coorte coreana |
+| [41132246](https://pubmed.ncbi.nlm.nih.gov/41132246/) | 2025 | Diretriz | HemaSphere | Diretrizes europeias (EHA-EU MCL) para diagnóstico e tratamento |
+| [26755518](https://pubmed.ncbi.nlm.nih.gov/26755518/) | 2016 | Revisão | J Clin Oncol | Revisão sobre linfoma do manto, citando os benefícios de bendamustina e rituximabe de manutenção em pacientes mais velhos |
 
 ## Informações de Comercialização no Brasil
-
-Há registros ativos de medicamentos de ingrediente único contendo cloridrato de bendamustina, e o produto está comercializado no Brasil. O registro RIBOMUSTIN (nº 112363413) está cancelado.
-
-<!-- review:begin br-lic-20261124b-bendamustina_hydrochloride-1 -->
-
-> **Correção de verificação (2026-11-24)**: Texto original: “A lista abaixo mostra 5 dos 6 registros. O sexto, RIBOMUSTIN (nº 112363413), está cancelado.” Removido: a frase descrevia quantos registros a tabela antiga mostrava; a tabela de registros desta seção agora é gerada por programa a partir dos dados abertos de medicamentos da ANVISA (os ativos primeiro), e os números atualizados estão no resumo rápido. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
-
-<!-- review:end br-lic-20261124b-bendamustina_hydrochloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -130,39 +110,32 @@ Há registros ativos de medicamentos de ingrediente único contendo cloridrato d
 
 <!-- licenses:end -->
 
----
-
 ## Citotoxicidade
 
 | Item | Conteúdo |
 |------|------|
-| Classificação de Citotoxicidade | Citotóxico convencional (agente alquilante bifuncional) |
-| Risco de Mielossupressão | Alto a médio. A toxicidade hematológica é relevante, sobretudo em combinações como R-BAC e em pacientes idosos ou pré-tratados |
+| Classificação de Citotoxicidade | Citotóxico convencional (agente alquilante) |
+| Risco de Mielossupressão | Consulte a bula; os ensaios compilados relatam toxicidade hematológica relevante em esquemas combinados |
 | Classificação de Emetogenicidade | Consulte as advertências e precauções na bula |
-| Itens de Monitoramento | Hemograma completo com diferencial, função renal e hepática; vigilância de infecções (inclusive oportunistas) e de reações cutâneas |
-| Proteção no Manuseio | Seguir os regulamentos de manuseio de medicamentos citotóxicos |
-
----
+| Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
+| Proteção no Manuseio | Seguir os regulamentos de manuseio de citotóxicos |
 
 ## Considerações de Segurança
 
-Consulte a bula para informações de segurança. Na prática, a literatura recomenda monitorar mielossupressão, infecções (inclusive oportunistas) e reações cutâneas, além de ajustar a dose conforme idade e função renal.
-
----
+Consulte a bula para informações de segurança.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Proceed with Guardrails**
 
 **Justificativa:**
-- Há pelo menos dois ensaios de fase 3 concluídos que incluem pacientes com linfoma de células do manto (BRIGHT e o estudo de BR versus fludarabina + rituximabe), além de muitos estudos de fase 2 específicos da doença. As publicações em periódicos de alto impacto e as diretrizes europeias sustentam o BR como regime de referência.
-- O principal ponto de cautela é regulatório e de segurança: os ensaios de fase 3 combinam o linfoma de células do manto com linfomas indolentes, e a toxicidade hematológica e infecciosa exige monitoramento.
+Há dois ensaios de Fase 3 concluídos (NCT00877006 e NCT01456351), publicações de Fase 3 e vários estudos de Fase 2 que avaliam a bendamustina diretamente em linfoma do manto, com pontuação TxGNN de 0,9963. Os dados de segurança locais e de mecanismo, porém, estão incompletos.
 
 **Para prosseguir, é necessário:**
-- Confirmar, nos textos de bula dos registros brasileiros, se o linfoma de células do manto consta como uso aprovado ou se seria uso fora da bula.
-- Obter as advertências, contraindicações e interações medicamentosas da bula, que não constam nos dados compilados.
-- Complementar os dados detalhados de mecanismo de ação.
-- Definir um plano de monitoramento hematológico e de infecções, com ajuste de dose para idade e função renal.
+- Obter a bula aprovada pela ANVISA e extrair advertências e contraindicações (lacuna de segurança bloqueante)
+- Obter dados detalhados do mecanismo de ação (por exemplo, DrugBank)
+- Confirmar o texto de indicação aprovado dos registros locais e a forma farmacêutica
+- Plano de monitoramento hematológico e de infecções, com manuseio conforme normas para citotóxicos
 
 <!-- review:begin log -->
 

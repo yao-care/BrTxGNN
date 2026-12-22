@@ -2,13 +2,13 @@
 layout: default
 title: Tretinoína
 parent: Apenas Predição do Modelo (L5)
-nav_order: 956
+nav_order: 957
 evidence_level: L5
 indication_count: 9
 drugbank_id: DB00755
 monitor_inn: "Tretinoin"
 predicted_indications: ["rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "juvenile idiopathic arthritis", "juvenile chronic polyarthritis", "juvenile arthritis due to defect in LACC1", "osteoarthritis", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "Quinquaud's folliculitis decalvans"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)"
 ---
 

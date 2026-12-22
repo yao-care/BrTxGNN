@@ -3,7 +3,7 @@ layout: default
 title: Apenas Predição do Modelo (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "741 medicamentos com nível de evidência L5 neste site (Brasil), p. ex. Metamizole, Amoxicillin, Diclofenac, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
+description: "738 medicamentos com nível de evidência L5 neste site (Brasil), p. ex. Metamizole, Amoxicillin, Diclofenac, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
 ---
 
 # Apenas Predição do Modelo (L5)

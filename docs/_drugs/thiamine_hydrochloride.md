@@ -2,13 +2,13 @@
 layout: default
 title: Thiamine Hydrochloride
 parent: Apenas Predição do Modelo (L5)
-nav_order: 925
+nav_order: 926
 evidence_level: L5
 indication_count: 3
 drugbank_id: DB00152
 monitor_inn: "Thiamine"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Thiamine Hydrochloride: nova indicação prevista, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nível de evidência L5)."
 ---
 
@@ -39,39 +39,41 @@ Nível de evidência: **L5** | Indicações previstas: **3**
 
 ## Resumo em Uma Frase
 
-O Cloridrato de Tiamina (Vitamina B1) é um micronutriente essencial classicamente empregado na prevenção e tratamento da deficiência de tiamina (beribéri, encefalopatia de Wernicke-Korsakoff).
-O modelo TxGNN **não gerou previsões de reposicionamento** para este composto na rodada atual de análise.
-Em decorrência disso, não há ensaios clínicos nem publicações vinculadas a novas indicações previstas para avaliação neste relatório.
-
----
+O cloridrato de tiamina é a vitamina B1, comercializada no Brasil em produtos de registro nacional.
+O modelo TxGNN prevê que pode ser eficaz para **resistência ao hormônio tireoidiano por mutação no receptor beta do hormônio tireoidiano (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)**, com pontuação de 0,9943.
+Essa previsão, porém, não tem respaldo real nos dados compilados: há **0 ensaios clínicos** e **0 publicações** sobre essa doença.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
-|------|----------|
+|------|------|
 | Indicação Original | VITAMINAS E SUPLEMENTOS MINERAIS; MONOVITAMINAS EXCETO VITAMINA K; VITAMINA B1 (MONODROGA); VITAMINA B1 EM ASSOCIAÇÃO COM VITAMINAS B6 E/OU B12; PRODUTOS A BASE DE VIT B 12-ASSOCIACOES MEDICAMENTOSAS |
 | Nova Indicação Prevista | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | Pontuação de Previsão TxGNN | 0.9943 |
-| Nível de Evidência | L5 (sem previsão do modelo) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 15) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Esta Previsão Não Foi Gerada?
+Atualmente, não há dados detalhados sobre o mecanismo de ação nos dados compilados para este relatório. Segundo informações conhecidas, a tiamina atua como cofator de enzimas do metabolismo de carboidratos e da produção de energia celular.
 
-Atualmente, não há dados suficientes para suportar uma análise de reposicionamento via TxGNN para este composto. Três fatores contribuem para esse resultado:
+Nos dados disponíveis, não há ligação mecanística estabelecida entre a tiamina e a sinalização do receptor beta do hormônio tireoidiano. A doença prevista é de origem genética, causada por mutação nesse receptor. Não há dados que indiquem que um cofator vitamínico possa modificar seu curso.
 
-**1. Ausência de DrugBank ID.** O pipeline de previsão TxGNN utiliza o identificador DrugBank para ancorar o fármaco no grafo do conhecimento. Sem esse ID, o modelo não consegue posicionar o Cloridrato de Tiamina na rede de interações droga-doença e, portanto, não produz pontuações de reposicionamento.
+A pontuação alta (0,9943) é uma saída do modelo e não substitui evidência experimental ou clínica. Por isso, a previsão deve ser tratada como hipótese a ser investigada, e não como sinal de eficácia.
 
-**2. Mecanismo de ação não mapeado.** O campo `original_moa` retornou `[Data Gap]`.
+## Evidências de Ensaios Clínicos
 
-**3. Ausência de registro regulatório no Brasil.** A consulta à base ANVISA não localizou nenhum registro ativo de Cloridrato de Tiamina como produto independente, o que elimina a base regulatória necessária para análise de aproveitamento de indicação existente.
+Atualmente não há ensaios clínicos relacionados registrados.
 
----
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+A situação de comercialização no Brasil é **comercializado**. Os dados compilados indicam **pelo menos 20 registros**, e a lista pode ser parcial. Entre os registros listados, 15 estão válidos e 5 estão cancelados. A tabela mostra cinco registros válidos de produtos de tiamina isolada.
 
 <!-- licenses:begin -->
 
@@ -106,20 +108,19 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 Consulte a bula para informações de segurança.
 
----
-
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Não há previsões de reposicionamento disponíveis para o Cloridrato de Tiamina na rodada atual do TxGNN, e o fármaco não possui registro ativo na ANVISA, inviabilizando qualquer análise regulatória ou de evidências clínicas neste momento.
+- A previsão principal é sustentada apenas pelo modelo, sem ensaios clínicos, sem literatura e sem mecanismo plausível identificado, o que corresponde ao nível de evidência L5.
+- As outras duas previsões listadas (glaucoma primário hereditário, 0,9940, e glaucoma de ângulo aberto, 0,9936) são secundárias e não alteram a avaliação da previsão principal.
 
 **Para prosseguir, é necessário:**
-- **Resolver DG001 (Bloqueante):** Obter advertências e contraindicações oficiais da bula (ANVISA/TFDA), pré-requisito para qualquer avaliação de segurança.
-- **Resolver DG002 (Alta prioridade):** Mapear o DrugBank ID correto para Cloridrato de Tiamina (`DB00150` — Thiamine) via API DrugBank, habilitando o posicionamento do composto no grafo TxGNN.
-- **Reexecutar o pipeline TxGNN** após a integração do DrugBank ID para obter candidatos de reposicionamento.
-- **Verificar possível subnotificação regulatória:** O Cloridrato de Tiamina frequentemente aparece como componente de formulações combinadas (polivitamínicos, soluções parenterais). Uma nova busca segmentada por combinação de ingredientes pode revelar registros indiretos na ANVISA.
+- Obter dados do mecanismo de ação da tiamina, para verificar se há alguma relação plausível com a via do receptor beta do hormônio tireoidiano.
+- Realizar estudos pré-clínicos ou de mecanismo que testem a tiamina nessa condição.
+- Fazer uma revisão sistemática da literatura dirigida especificamente a esta doença.
+- Obter as informações de advertências e contraindicações da bula na ANVISA, para a triagem de segurança.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

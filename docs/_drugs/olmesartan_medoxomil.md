@@ -2,13 +2,13 @@
 layout: default
 title: Olmesartan Medoxomil
 parent: Apenas Predição do Modelo (L5)
-nav_order: 686
+nav_order: 687
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00275
 monitor_inn: "Olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Olmesartan Medoxomil: nova indicação prevista, Angina de Prinzmetal (Prinzmetal angina) (nível de evidência L5). No Brasil, registros na ANVISA: 85 (ativos: 56)"
 ---
 
@@ -39,9 +39,8 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Olmesartana medoxomila é um bloqueador do receptor de angiotensina II do tipo 1 (AT1), com registros ativos no Brasil.
-O modelo TxGNN prevê que pode ser eficaz para **Angina de Prinzmetal (Prinzmetal angina)**,
-mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção; trata-se apenas de uma previsão do modelo.
+Olmesartana medoxomila é um fármaco com registros ativos no Brasil, tanto isolado quanto em associações.
+O modelo TxGNN prevê que pode ser eficaz para **angina de Prinzmetal (Prinzmetal angina)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se, portanto, de uma previsão exclusivamente computacional.
 
 ## Visão Geral Rápida
 
@@ -57,11 +56,11 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 
 ## Por que Esta Previsão é Razoável?
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Olmesartan Medoxomil (tradução não oficial): “A angiotensina II é formada a partir da angiotensina I em uma reação catalisada pela enzima conversora de angiotensina (ECA, cininase II). A angiotensina II é o principal agente pressor do sistema renina-angiotensina, com efeitos que incluem vasoconstrição, estimulação da síntese e liberação de aldosterona, estimulação cardíaca e reabsorção renal de sódio. […] A olmesartana bloqueia os efeitos vasoconstritores da angiotensina II ao bloquear seletivamente a ligação da angiotensina II ao receptor AT 1 no músculo liso vascular.” Texto original em inglês: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646), versão de 2023-07-12; acessado em 2026-12-21). Pela classe do fármaco, a olmesartana bloqueia o receptor AT1 da angiotensina II, reduzindo a vasoconstrição mediada por esse peptídeo.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Olmesartan Medoxomil (tradução não oficial): “A angiotensina II é formada a partir da angiotensina I em uma reação catalisada pela enzima conversora de angiotensina (ECA, cininase II). A angiotensina II é o principal agente pressor do sistema renina-angiotensina, com efeitos que incluem vasoconstrição, estimulação da síntese e liberação de aldosterona, estimulação cardíaca e reabsorção renal de sódio. […] A olmesartana bloqueia os efeitos vasoconstritores da angiotensina II ao bloquear seletivamente a ligação da angiotensina II ao receptor AT 1 no músculo liso vascular.” Texto original em inglês: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646), versão de 2023-07-12; acessado em 2026-12-21). Pela classe farmacológica, a olmesartana medoxomila é um bloqueador do receptor tipo 1 da angiotensina II (AT1), o que pode reduzir o tônus vascular.
 
-A angina de Prinzmetal é causada por vasoespasmo das artérias coronárias. Em tese, o bloqueio do receptor AT1 poderia reduzir o tônus vascular e o vasoespasmo, e os efeitos anti-hipertensivos e endoteliais do fármaco poderiam ser relevantes.
+Em tese, essa redução do tônus vascular poderia diminuir o vasoespasmo coronariano que caracteriza a angina de Prinzmetal. No entanto, a fisiopatologia desse vasoespasmo responde principalmente a bloqueadores dos canais de cálcio e a nitratos, de modo que a ligação mecanística é **especulativa**.
 
-Trata-se de uma ligação plausível, porém não comprovada: não há ensaios clínicos nem literatura nos dados compilados que sustentem essa hipótese. A pontuação alta do modelo, por si só, não substitui evidência clínica.
+Não foram fornecidos ensaios clínicos nem literatura sobre esta indicação. A previsão deve ser tratada como hipótese a ser investigada, e não como achado sustentado por estudos.
 
 ## Evidências de Ensaios Clínicos
 
@@ -72,6 +71,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+Os registros abaixo são uma seleção dos principais registros válidos de olmesartana medoxomila isolada. Os registros no Brasil totalizam 85, dos quais 26 são válidos de produto isolado, 30 são válidos de associações e 29 estão cancelados. Os textos de indicação aprovada e as formas farmacêuticas não constam nos dados locais compilados.
 
 <!-- licenses:begin -->
 
@@ -112,8 +113,6 @@ A tabela mostra até 30 registros (os ativos primeiro), de 85 registros nos dado
 
 <!-- licenses:end -->
 
-Os dados compilados indicam situação de comercialização "Comercializado", com 26 registros válidos de produto isolado, 30 registros válidos de associações em dose fixa e 29 registros cancelados. Nenhum dos registros traz texto de indicação aprovada, forma farmacêutica ou outras informações detalhadas nos dados locais. Entre os produtos de olmesartana isolada com registro válido estão, por exemplo, Benicar, Olmetec, Olsar, Holmes e Olmedix.
-
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -123,13 +122,13 @@ Consulte a bula para informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão para angina de Prinzmetal baseia-se apenas no modelo (nível L5), sem ensaios clínicos nem publicações que estudem diretamente essa doença.
+A previsão para angina de Prinzmetal tem pontuação TxGNN alta (0,9984), mas não conta com nenhum ensaio clínico nem publicação, e a plausibilidade mecanística é limitada, já que o vasoespasmo responde principalmente a bloqueadores dos canais de cálcio e nitratos. O nível de evidência é L5.
 
 **Para prosseguir, é necessário:**
 - Revisão sistemática da literatura sobre bloqueadores do receptor AT1 e vasoespasmo coronariano
-- Dados de mecanismo de ação e estudos pré-clínicos de vasoespasmo coronariano com olmesartana
-- Obtenção e análise das advertências e contraindicações da bula na ANVISA
-- Se houver evidência preliminar favorável, desenho de estudo exploratório em pacientes com angina vasoespástica
+- Dados do mecanismo de ação (MOA) do fármaco
+- Estudos pré-clínicos ou clínicos exploratórios que avaliem diretamente a angina de Prinzmetal
+- Informações de segurança da bula aprovada pela ANVISA (advertências e contraindicações), ainda não disponíveis nos dados compilados
 
 <!-- review:begin log -->
 

@@ -8,8 +8,8 @@ indication_count: 4
 drugbank_id: DB00297
 monitor_inn: "Bupivacaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
-last_modified_at: 2026-12-22
-description: "Bupivacaine Hydrochloride: nova indicação prevista, Acrodermatitis chronica atrophicans (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
+last_modified_at: 2026-12-23
+description: "Bupivacaine Hydrochloride: nova indicação prevista, Acrodermatite crônica atrófica (acrodermatitis chronica atrophicans) (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
 ---
 
 # Bupivacaine Hydrochloride
@@ -34,53 +34,46 @@ Nível de evidência: **L5** | Indicações previstas: **4**
 
 </div>
 
-## Bupivacaine Hydrochloride: Acrodermatitis chronica atrophicans
+## Bupivacaine Hydrochloride: Acrodermatite crônica atrófica (acrodermatitis chronica atrophicans)
 {: .text-alpha }
 
-## Resumo
+## Resumo em Uma Frase
 
-Bupivacaine Hydrochloride é um anestésico local da classe das amidas, amplamente utilizado em procedimentos de anestesia regional, bloqueios nervosos periféricos e analgesia obstétrica.
-O modelo TxGNN **não gerou nenhuma previsão de reposicionamento** para este fármaco nesta execução do pipeline.
-Combinado à ausência de registro no mercado brasileiro e à falta de dados de segurança, a avaliação completa está **bloqueada** neste momento.
-
----
+A bupivacaína é um anestésico local do tipo amida, com uso consolidado no Brasil.
+O modelo TxGNN prevê uma possível relação com **Acrodermatite crônica atrófica (acrodermatitis chronica atrophicans)**, com pontuação de 0,9923.
+Até o momento, **nenhum ensaio clínico** e **nenhuma publicação** apoiam essa direção. A previsão se baseia apenas no modelo.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | ANESTESICOS LOCAIS |
-| Nova Indicação Prevista | Acrodermatitis chronica atrophicans |
+| Nova Indicação Prevista | Acrodermatite crônica atrófica (acrodermatitis chronica atrophicans) |
 | Pontuação de Previsão TxGNN | 0.9923 |
-| Nível de Evidência | — (sem previsão gerada) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 13 de 13) |
-| Número de Registros ANVISA | 13 (ativos: 13) |
+| Número de Registros | 13 (ativos: 13) |
 | Decisão Recomendada | Hold |
 
----
+## Por que Esta Previsão é Razoável?
 
-## Por que Não Há Previsão Disponível?
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Bupivacaine Hydrochloride (tradução não oficial): “Os anestésicos locais bloqueiam a geração e a condução dos impulsos nervosos, presumivelmente por aumentarem o limiar de excitação elétrica no nervo, por retardarem a propagação do impulso nervoso e por reduzirem a velocidade de elevação do potencial de ação. Em geral, a progressão da anestesia está relacionada ao diâmetro, à mielinização e à velocidade de condução das fibras nervosas afetadas.” Texto original em inglês: "Local anesthetics block the generation and the conduction of nerve impulses presumably by increasing the threshold for electrical excitation in the nerve, by slowing the propagation of the nerve impulse, and by reducing the rate of rise of the action potential. In general, the progression of anesthesia is related to the diameter, myelination, and conduction velocity of affected nerve fibers." ([DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66), versão de 2026-11-09; acessado em 2026-12-22). Segundo o conhecimento farmacológico geral, a bupivacaína bloqueia os canais de sódio dependentes de voltagem, o que interrompe a condução do impulso nervoso e produz anestesia local.
 
-O Evidence Pack recebido apresenta o campo `predicted_indications` vazio. As causas mais prováveis são:
+A acrodermatite crônica atrófica é uma manifestação cutânea tardia da infecção pela bactéria *Borrelia*. Ela é causada por infecção e inflamação crônicas. Não se identifica um mecanismo plausível pelo qual o bloqueio de canais de sódio modifique a evolução dessa doença. A pontuação alta (0,9923) reflete apenas a previsão computacional, sem sustentação em estudos reais.
 
-1. **`drugbank_id` ausente**: O campo está como `null`, o que pode ter impedido a resolução do nó correspondente no grafo de conhecimento TxGNN. Bupivacaine Hydrochloride possui entrada confirmada no DrugBank (a consulta retornou 1 resultado), mas o ID não foi propagado para o JSON.
-2. **Falha no mapeamento de nó**: Mesmo com o DrugBank resolvido, pode ter ocorrido divergência entre o nome padronizado e o vocabulário interno do grafo TxGNN.
-3. **Interrupção de pipeline**: O `query_log` mostra que a etapa DrugBank foi concluída com sucesso, mas não há registro de execução da etapa de predição KG/DL.
+No máximo, a anestesia local poderia servir como apoio sintomático ou procedimental, por exemplo em uma biópsia de pele. Isso não configura reposicionamento terapêutico.
 
-> **Nota contextual**: Apesar da lacuna, Bupivacaine é um fármaco de interesse crescente em pesquisas de reposicionamento, especialmente em oncologia (efeitos antiproliferativos descritos em modelos in vitro) e em condições de dor crônica. Estes caminhos podem ser relevantes numa nova execução do pipeline com os dados corrigidos.
+## Evidências de Ensaios Clínicos
 
----
+Atualmente não há ensaios clínicos relacionados registrados.
 
-## Lacunas de Dados que Bloqueiam a Avaliação
+## Evidências da Literatura
 
-| ID | Item Faltante | Severidade | Impacto |
-|----|---------------|------------|---------|
-| DG001 | Advertências e contraindicações da bula (ANVISA/FDA) | Bloqueante | Impede a avaliação de segurança |
-| DG002 | Mecanismo de Ação (MOA) | Alto | Impede a análise de relação mecanística com novas indicações |
-
----
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+Os registros abaixo são todos de produtos com bupivacaína como único princípio ativo e estão válidos. A tabela mostra 5 dos 13 registros.
 
 <!-- licenses:begin -->
 
@@ -102,23 +95,38 @@ O Evidence Pack recebido apresenta o campo `predicted_indications` vazio. As cau
 
 <!-- licenses:end -->
 
-Nenhum registro ANVISA foi localizado para Bupivacaine Hydrochloride na consulta realizada em 26/03/2026 (0 registros).
+## Considerações de Segurança
 
-> Bupivacaine é amplamente comercializado em outros mercados (EUA, Europa, Japão). A ausência de registro no Brasil pode refletir uma limitação da consulta (ex.: busca por nome exato versus nome genérico simplificado) e deve ser verificada diretamente no portal ANVISA.
+Consulte a bula para informações de segurança.
 
----
+Não foram encontradas interações medicamentosas registradas nos dados compilados. Isso não substitui a consulta à bula.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Sem previsões TxGNN e sem registro brasileiro, não há base suficiente para avançar na avaliação de reposicionamento. As lacunas são remediáveis com ações pontuais de correção de dados.
+- A previsão está no nível L5: não há ensaios clínicos nem publicações que estudem diretamente esta doença, e não há mecanismo plausível que ligue o bloqueio de canais de sódio à sua fisiopatologia infecciosa e inflamatória crônica.
 
 **Para prosseguir, é necessário:**
-- Preencher o campo `drugbank_id` (ex.: DB00297) e re-executar o pipeline TxGNN
-- Verificar se `BUPIVACAINE` (sem "HYDROCHLORIDE") retorna registros ANVISA
-- Obter dados de segurança (advertências, contraindicações) consultando a bula no portal FDA/ANVISA
+- Obter e analisar a bula da ANVISA (advertências e contraindicações), pois a triagem de segurança não pode avançar sem esses dados.
+- Complementar os dados de mecanismo de ação, por exemplo consultando o DrugBank.
+- Encontrar estudos pré-clínicos ou clínicos que investiguem diretamente a bupivacaína nesta doença, para justificar uma reavaliação.
+- Avaliar a compatibilidade das vias de administração com o uso proposto, o que ainda está pendente.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

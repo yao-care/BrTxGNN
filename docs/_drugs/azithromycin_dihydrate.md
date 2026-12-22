@@ -8,8 +8,8 @@ indication_count: 10
 drugbank_id: DB00207
 monitor_inn: "Azithromycin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder"]
-last_modified_at: 2026-12-22
-description: "Azithromycin Dihydrate: nova indicação prevista, Hyperamylasemia (nível de evidência L5). Indicação original: ANTIBIOTICOS SISTEMICOS SIMPLES"
+last_modified_at: 2026-12-23
+description: "Azithromycin Dihydrate: nova indicação prevista, Hiperamilasemia (hyperamylasemia) (nível de evidência L5). Indicação original: ANTIBIOTICOS SISTEMICOS SIMPLES"
 ---
 
 # Azithromycin Dihydrate
@@ -34,34 +34,40 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 </div>
 
-## Azithromycin Dihydrate: Hyperamylasemia
+## Azithromycin Dihydrate: Hiperamilasemia (hyperamylasemia)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-Azithromycin Dihydrate é a forma di-hidratada da azitromicina, um antibiótico macrolídeo de amplo espectro amplamente utilizado no tratamento de infecções bacterianas do trato respiratório, pele e tecidos moles.
-O modelo TxGNN **não gerou previsões de reposicionamento** para este composto nesta execução do pipeline, possivelmente por ausência de DrugBank ID e falha na correspondência dos registros regulatórios.
-Sem candidatos de reposicionamento disponíveis, esta avaliação não pode ser concluída com os dados atuais.
+A azitromicina di-hidratada é um antibiótico macrolídeo de uso sistêmico.
+O modelo TxGNN prevê que ela poderia ser útil para **Hiperamilasemia (hyperamylasemia)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta previsão.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | ANTIBIOTICOS SISTEMICOS SIMPLES |
-| Nova Indicação Prevista | Hyperamylasemia |
+| Nova Indicação Prevista | Hiperamilasemia (hyperamylasemia) |
 | Pontuação de Previsão TxGNN | 0.9981 |
-| Nível de Evidência | L5 (sem previsão do modelo) |
+| Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 18) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
-## Por que Esta Previsão Não Pôde Ser Gerada?
+## Por que Esta Previsão é Razoável?
 
-A azitromicina é um antibiótico da classe dos macrolídeos que atua inibindo a síntese proteica bacteriana ao se ligar reversivamente à subunidade ribossômica 50S, bloqueando a translocação peptídica. Possui amplo espectro de ação contra patógenos gram-positivos, gram-negativos atípicos e alguns anaeróbios, com meia-vida tecidual longa que permite esquemas de dose única ou curta duração.
+Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Azithromycin Dihydrate (tradução não oficial): “A azitromicina é um medicamento antibacteriano macrolídeo. […] A azitromicina atua ligando-se ao rRNA 23S da subunidade ribossômica 50S de microrganismos sensíveis, inibindo a síntese proteica bacteriana e impedindo a montagem da subunidade ribossômica 50S.” Texto original em inglês: "Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit." ([DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a), versão de 2026-09-09; acessado em 2026-12-22). Segundo informações conhecidas, a azitromicina faz parte da classe dos macrolídeos, que atuam contra bactérias e também têm efeito anti-inflamatório e imunomodulador. Não foi identificado, porém, nenhum mecanismo que ligue o fármaco à hiperamilasemia.
 
-A consulta ao banco de dados regulatório brasileiro foi realizada com o nome exato **"AZITHROMYCIN DIHYDRATE"** e retornou **0 registros**, o que não reflete a realidade do mercado. Medicamentos com azitromicina são amplamente comercializados no Brasil, porém tipicamente registrados sob as grafias **"AZITROMICINA"** (português) ou **"AZITROMICINA DI-HIDRATADA"** — variações que não foram contempladas nesta consulta. Esta é uma limitação de normalização de nomes, não ausência real do produto no mercado.
+A hiperamilasemia é um achado laboratorial (elevação da amilase no sangue) e não uma doença tratável por si só. Na literatura, a azitromicina aparece apenas como causa rara de elevação de enzimas pancreáticas, e não como tratamento. A pontuação alta do modelo (0,9981) não é sustentada por nenhum ensaio ou publicação, e a previsão deve ser vista como uma hipótese computacional sem apoio clínico.
 
-O segundo problema crítico é a ausência de **DrugBank ID**, que é o identificador central para execução do modelo TxGNN. O DrugBank ID correto para azitromicina é **DB00207**.
+## Evidências de Ensaios Clínicos
+
+Atualmente não há ensaios clínicos relacionados registrados.
+
+## Evidências da Literatura
+
+Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
@@ -94,19 +100,39 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
+Segundo os dados compilados, a azitromicina é comercializada no Brasil, com registros válidos na ANVISA. Os registros listados são de produtos de substância única, e a lista disponível pode ser parcial. O detalhamento dos registros (números, nomes comerciais e formas farmacêuticas) é apresentado pela tabela gerada automaticamente pelo site.
+
+## Considerações de Segurança
+
+Consulte a bula para informações de segurança.
+
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-Não há previsões de reposicionamento disponíveis para este composto nesta execução. As duas lacunas de dados identificadas — DrugBank ID ausente e falha na correspondência do nome no banco regulatório — bloqueiam todas as etapas subsequentes da análise.
+- A previsão não tem nenhum ensaio clínico nem publicação que estude a hiperamilasemia, por isso o nível de evidência é L5.
+- Não há mecanismo plausível, e a hiperamilasemia é um achado laboratorial que, no caso da azitromicina, aparece como possível efeito adverso raro.
 
 **Para prosseguir, é necessário:**
-- Vincular o DrugBank ID correto: **DB00207** (azitromicina)
-- Re-executar a consulta ANVISA com o nome normalizado **"AZITROMICINA"** (em português, sem especificação do sal)
-- Após identificação dos registros ANVISA, extrair dados de MOA e advertências da bula para preencher as lacunas de segurança
-- Re-executar o modelo TxGNN com o DrugBank ID correto para gerar candidatos de reposicionamento e seus scores
-- Repetir coleta de evidências (ensaios clínicos, literatura) após definição da nova indicação prevista
+- Definir se há um alvo clínico real, já que a hiperamilasemia é um sinal laboratorial e não uma doença com tratamento específico.
+- Obter dados do mecanismo de ação (por exemplo, consulta ao DrugBank) para analisar qualquer vínculo mecanístico.
+- Baixar e analisar a bula na ANVISA para completar advertências e contraindicações, hoje ausentes.
+- Buscar evidência clínica ou pré-clínica direta sobre o efeito da azitromicina nos níveis de amilase antes de reavaliar a decisão.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

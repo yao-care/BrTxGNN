@@ -2,13 +2,13 @@
 layout: default
 title: Retinol
 parent: Apenas Predição do Modelo (L5)
-nav_order: 816
+nav_order: 817
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00162
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "perinatal disease", "florid cemento-osseous dysplasia", "segmental odontomaxillary dysplasia", "disease by subcellular system affected", "radiation or chemically induced disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Retinol: nova indicação prevista, Deficiência congênita de protrombina (congenital prothrombin deficiency) (nível de evidência L5). No Brasil, registros na ANVISA: 221 (ativos: 13)"
 ---
 
@@ -39,8 +39,8 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Retinol é a forma alcoólica da vitamina A, usada como suplemento vitamínico, isoladamente ou em associações polivitamínicas.
-O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de protrombina (congenital prothrombin deficiency)**, mas **não há nenhum ensaio clínico nem publicação** nos dados compilados que apoiem essa previsão; trata-se apenas de uma previsão do modelo.
+Retinol é a forma alcoólica da vitamina A, com registros no Brasil como medicamento isolado e em associações vitamínicas.
+O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de protrombina (congenital prothrombin deficiency)**, mas **não há ensaios clínicos nem publicações** apoiando essa direção; trata-se apenas de uma previsão do modelo.
 
 ## Visão Geral Rápida
 
@@ -56,9 +56,11 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de prot
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação do retinol nos dados compilados. Sabe-se, em termos gerais, que a vitamina A participa da visão, da diferenciação de tecidos epiteliais, da imunidade e do desenvolvimento embrionário, atuando por meio dos receptores nucleares de ácido retinoico.
+Atualmente, não há dados detalhados sobre o mecanismo de ação do retinol nos dados compilados para este relatório. Sabe-se, de forma geral, que o retinol é o precursor de metabólitos ativos (retinal e ácido retinoico) que atuam em visão, diferenciação epitelial e imunidade.
 
-A análise do mecanismo **não encontra um vínculo plausível** com a nova indicação. A deficiência congênita de protrombina é um defeito monogênico de um fator de coagulação (gene F2). A vitamina envolvida na carboxilação da protrombina é a vitamina K, e não a vitamina A. A pontuação alta parece ser um artefato de proximidade na rede de relações do modelo, sem respaldo clínico ou bibliográfico. A pontuação indica apenas a posição da previsão no modelo e não representa evidência de eficácia.
+Mecanisticamente, a previsão é frágil. O retinol não tem papel estabelecido na correção de uma deficiência genética de protrombina (fator II). A carboxilação da protrombina depende da vitamina K, não da vitamina A. O sinal provavelmente decorre de nós compartilhados (vitaminas ou coagulação) no modelo, e não de uma relação terapêutica real.
+
+Uma deficiência congênita de protrombina é um defeito de produção de uma proteína da coagulação; não há base biológica para que a suplementação de retinol a restaure. A pontuação alta, portanto, não deve ser interpretada como indício clínico.
 
 ## Evidências de Ensaios Clínicos
 
@@ -70,7 +72,7 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-Os dados locais indicam situação **comercializado**: das 221 licenças listadas, 13 estão válidas (1 de produto isolado e 12 de associações), 208 estão canceladas e nenhuma consta como não comercializada. Os registros válidos de produto isolado e de associação não trazem texto de indicação aprovada nem forma farmacêutica nos dados locais.
+Há 221 registros nos dados locais, dos quais 1 é de medicamento isolado válido e 12 são de associações válidas; 208 estão cancelados. Alguns exemplos:
 
 <!-- licenses:begin -->
 
@@ -111,28 +113,24 @@ A tabela mostra até 30 registros (os ativos primeiro), de 221 registros nos dad
 
 <!-- licenses:end -->
 
-As demais licenças válidas (GEROVITAL, FRUTOVITAM, VITADERME, REGENCEL, CERNE-12, AD FURP, PRATIGLÓS, AD-VITAM, BEBEX ADE, NATUS GERIN, POMADERME e AD-TIL) são de produtos em associação e não descrevem o registro do retinol isolado, por isso não são listadas na tabela.
-
-## Citotoxicidade
-
-Não se aplica: o retinol não é um fármaco antineoplásico, e esta seção foi omitida.
+A lista é um recorte; as associações não descrevem a forma de aprovação do retinol isolado.
 
 ## Considerações de Segurança
 
-Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados consultados. Em geral, o excesso de vitamina A (hipervitaminose A) está associado a toxicidade hepática, e a dose deve ser avaliada com cuidado em qualquer nova aplicação.
+Consulte a bula para informações de segurança. Não há dados de interações medicamentosas nos dados compilados.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há estudo clínico nem publicação que avalie o retinol na deficiência congênita de protrombina, e o mecanismo conhecido (carboxilação dependente de vitamina K) não sustenta a hipótese. O nível de evidência é L5.
+A previsão tem pontuação alta, mas nenhum estudo clínico ou publicação a sustenta, e não há mecanismo plausível: a protrombina depende de vitamina K. O nível de evidência é L5.
 
 **Para prosseguir, é necessário:**
-- Demonstrar um vínculo biológico plausível entre retinol e a via da protrombina, com estudos pré-clínicos.
-- Obter e analisar a bula aprovada pela ANVISA (advertências e contraindicações).
-- Complementar os dados de mecanismo de ação do retinol.
-- Reavaliar a previsão após revisão especializada, já que o modelo parece refletir um artefato de rede.
+- Dados de mecanismo de ação do retinol e justificativa biológica para a coagulação
+- Estudos pré-clínicos ou de mecanismo que apoiem qualquer efeito sobre a protrombina
+- Obtenção das advertências e contraindicações da bula na ANVISA
+- Revisão da previsão por especialista em hematologia antes de qualquer investimento adicional
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

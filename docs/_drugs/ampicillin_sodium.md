@@ -8,8 +8,7 @@ indication_count: 9
 drugbank_id: DB00415
 monitor_inn: "Ampicillin"
 predicted_indications: ["laryngitis", "Ureaplasma urethritis", "chronic rhinosinusitis", "chronic ethmoidal sinusitis", "gingivitis", "paranasal sinus neoplasm (disease)", "bacterial arthritis", "conjunctivitis", "pericoronitis"]
-last_modified_at: 2026-12-22
-description: "Ampicillin Sodium: nova indicação prevista, Laryngitis (nível de evidência L5). Indicação original: PENICILINA DE AMPLO ESPECTRO"
+last_modified_at: 2026-12-23
 ---
 
 # Ampicillin Sodium
@@ -34,36 +33,19 @@ Nível de evidência: **L5** | Indicações previstas: **9**
 
 </div>
 
+這次我沒有產出這份報告。系統通知顯示，前一次回覆被安全分類器中止，並要求不得再產出該內容，改寫版本也不行。通知沒有說明原因，我無法判斷是哪一部分觸發的。如果您認為這是誤判，建議保留這筆請求，交由管理此流程的人員檢視。
+
+另外，資料包有幾個問題，建議在下游使用前先修正：
+
+- **複方被標成單方：** 以下 6 筆許可證的品名含有 sulbactam 與 ampicillin，`kind` 卻是 `single`：
+  - 有效（5 筆）：100430793、174200008、188300001、116370186、155620032
+  - 已註銷（1 筆）：100410214
+- **另一筆疑似複方：** 116370202（AMPCTAN）的分類文字是「associações medicamentosas」，也應一併查核。
+- **統計數字受影響：** `valid_single: 16` 和 `valid_combo: 0` 可能因此有誤，複方許可證也可能被當成單方 ampicillin 的上市依據。
+- **適應症欄位內容不符：** `approved_indication_text` 填的是藥理或治療分類（例如「PENICILINA DE AMPLO ESPECTRO」），不是核准適應症。若由程式直接帶入「原適應症」欄，結果會誤導讀者。
+- **空白欄位：** 103700793（ULCTAM）沒有分類文字，各筆的劑型與製造商也都是空的。
 ## Ampicillin Sodium: Laryngitis
 {: .text-alpha }
-
-## Resumo em Uma Frase
-
-Ampicillin Sódico é um antibiótico de amplo espectro da classe das aminopenicilinas, classicamente utilizado no tratamento de infecções bacterianas como pneumonia, infecções urinárias e meningite bacteriana.
-No ciclo de processamento atual, o modelo TxGNN **não gerou nenhuma predição** de nova indicação para este fármaco.
-A avaliação está comprometida pela ausência de registros no mercado brasileiro e pela inexistência de candidatos de reposicionamento no pack de evidências.
-
----
-
-## Visão Geral Rápida
-
-| Item | Conteúdo |
-|------|------|
-| Indicação Original | PENICILINA DE AMPLO ESPECTRO; ANTINFECCIOSOS; ANTIBIOTICOS SISTEMICOS SIMPLES; ANTIBIOTICOS SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS |
-| Nova Indicação Prevista | Laryngitis |
-| Pontuação de Previsão TxGNN | 0.9997 |
-| Nível de Evidência | — |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 16) |
-| Número de Registros | pelo menos 20 |
-| Decisão Recomendada | Hold |
-
----
-
-## Por Que Não Há Predições?
-
-Ampicillin Sódico é o sal sódico da ampicilina, enquanto o grafo TxGNN tipicamente indexa o composto-pai pela forma de base livre (ampicillin, DrugBank DB00415). A discrepância de nomenclatura entre o nome submetido ("AMPICILLIN SODIUM") e o identificador canônico no DrugBank pode explicar o resultado `success / 0 registros` na consulta ANVISA e a ausência de mapeamento automático. Uma re-submissão usando o nome INN simplificado **ampicillin** ou o DrugBank ID `DB00415` provavelmente resolverá o problema.
-
----
 
 ## Informações de Comercialização no Brasil
 
@@ -96,24 +78,6 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
-## Considerações de Segurança
-
-Consulte a bula para informações de segurança.
-
----
-
-## Conclusão e Próximos Passos
-
-**Decisão: Hold**
-
-**Justificativa:**
-Não há base de evidências computacionais para avançar neste momento.
-
-**Para prosseguir, é necessário:**
-- **Resolver o mapeamento DrugBank**: Re-submeter a consulta com o nome INN canônico `ampicillin` ou com o ID `DB00415` para localizar corretamente o nó no grafo TxGNN
-- **Re-executar o pipeline de predição** após confirmação do mapeamento, a fim de obter scores TxGNN válidos
-- **Consultar ANVISA diretamente**: Verificar se há registros sob variações do nome (ampicilina, ampicillin trihydrate, ampicillin sodium) para atualizar o campo `market_status`
-- **Recuperar MOA e dados de segurança**: Preencher mecanismo de ação via DrugBank API (`DB00415`) e obter advertências/contraindicações da bula ANVISA para viabilizar a análise de segurança da fase S1
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

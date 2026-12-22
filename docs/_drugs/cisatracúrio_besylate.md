@@ -2,13 +2,13 @@
 layout: default
 title: Cisatracúrio Besylate
 parent: Apenas Predição do Modelo (L5)
-nav_order: 233
+nav_order: 234
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00565
 monitor_inn: "Cisatracurium"
 predicted_indications: ["cauda equina syndrome", "preeclampsia", "obsolete neurogenic bladder (disease)", "migraine disorder", "thrombotic disease", "irritable bowel syndrome", "migraine with brainstem aura", "mild pre-eclampsia", "severe pre-eclampsia", "neurocirculatory asthenia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Cisatracúrio Besylate: nova indicação prevista, Síndrome da cauda equina (cauda equina syndrome) (nível de evidência L5). Indicação original: BLOQUEADOR NEUROMUSCULAR"
 ---
 

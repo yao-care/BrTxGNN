@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB09009
 monitor_inn: "Articaine"
 predicted_indications: ["gout", "exostosis", "allergic asthma", "intrinsic asthma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Articaína Hydrochloride: nova indicação prevista, gota (gout) (nível de evidência L5). Indicação original: ANESTESICOS LOCAIS"
 ---
 

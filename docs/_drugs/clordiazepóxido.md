@@ -2,13 +2,13 @@
 layout: default
 title: Clordiazepóxido
 parent: Apenas Predição do Modelo (L5)
-nav_order: 256
+nav_order: 257
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00475
 monitor_inn: "Chlordiazepoxide"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "sleep disorder, initiating and maintaining sleep", "barbiturate abuse", "hallucinogen abuse", "antidepressant type abuse", "myofascial pain syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Clordiazepóxido: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 8 (ativos: 1)"
 ---
 
@@ -39,8 +39,8 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Clordiazepóxido é um benzodiazepínico com registros ativos e cancelados no Brasil.
-O modelo TxGNN prevê que pode ser eficaz para **Insônia (insomnia)**, mas não há ensaios clínicos registrados e há apenas **5 publicações** associadas a esta previsão, nenhuma delas um estudo direto do clordiazepóxido na insônia.
+O clordiazepóxido é um benzodiazepínico com registros no Brasil, tanto isolado quanto em combinação.
+O modelo TxGNN prevê que ele pode ser eficaz para **Insônia (insomnia (disease))**, mas, até o momento, não há ensaios clínicos registrados e apenas **5 publicações** foram associadas a esta previsão, todas indiretas (revisões de classe, estudos antigos em ansiedade e estudos em populações idosas).
 
 ## Visão Geral Rápida
 
@@ -56,11 +56,11 @@ O modelo TxGNN prevê que pode ser eficaz para **Insônia (insomnia)**, mas não
 
 ## Por que Esta Previsão é Razoável?
 
-Os dados compilados não trazem uma descrição detalhada do mecanismo de ação. Pelo conhecimento geral da classe, o clordiazepóxido é um benzodiazepínico que potencializa a ação inibitória do GABA no receptor GABA-A, com efeitos sedativo-hipnóticos e ansiolíticos.
+Segundo a seção “Clinical Pharmacology” da bula aprovada pela FDA dos EUA (Prescribing Information) para Clordiazepóxido (tradução não oficial): “O clordiazepóxido HCl tem ações ansiolítica, sedativa, estimulante do apetite e analgésica fraca. O mecanismo de ação preciso não é conhecido. O fármaco bloqueia o despertar no EEG decorrente da estimulação da formação reticular do tronco encefálico.” Texto original em inglês: "Chlordiazepoxide HCl has antianxiety, sedative, appetite-stimulating and weak analgesic actions. The precise mechanism of action is not known. The drug blocks EEG arousal from stimulation of the brain stem reticular formation." ([DailyMed: chlordiazepoxide hydrochloride prescribing information, Couper LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=511264f5-024b-350a-e063-6394a90a51e9), versão de 2026-12-07; acessado em 2026-12-22). Segundo o conhecimento geral da classe, o clordiazepóxido é um benzodiazepínico que potencializa a inibição mediada pelo receptor GABA-A, produzindo efeitos sedativo-hipnóticos e ansiolíticos. Esse é um mecanismo plausível e bem estabelecido para a indução do sono.
 
-Esse mecanismo é plausível para a insônia, pois a modulação GABAérgica pode reduzir a latência do sono e os despertares. Benzodiazepínicos como classe são usados com essa finalidade.
+A coerência biológica da previsão é, portanto, razoável: a sedação central via GABA-A é a base dos hipnóticos benzodiazepínicos. Contudo, os dados compilados não trazem nenhum estudo que avalie o clordiazepóxido isolado especificamente em insônia. As publicações disponíveis são revisões de classe sobre farmacocinética de ansiolíticos e benzodiazepínicos em idosos, além de um estudo antigo de eficácia em ansiedade.
 
-Há, porém, ressalvas importantes: não existem ensaios registrados, e a literatura reunida é indireta ou antiga, com foco em benzodiazepínicos em geral, em idosos e em ansiedade. O clordiazepóxido é de ação prolongada, com risco de acúmulo, quedas e prejuízo cognitivo em idosos.
+Por isso, embora o mecanismo seja plausível, a evidência é indireta. Pelas regras de classificação aplicadas, nenhum estudo citado investiga diretamente o clordiazepóxido na insônia, o que limita o nível de evidência a L5. Preocupações de segurança (uso potencialmente inadequado em idosos, dependência e metabólitos ativos de meia-vida longa) reduzem o entusiasmo.
 
 ## Evidências de Ensaios Clínicos
 
@@ -70,13 +70,11 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 | PMID | Ano | Tipo | Periódico | Principais Achados |
 |------|-----|------|------|---------|
-| [2883822](https://pubmed.ncbi.nlm.nih.gov/2883822/) | 1986 | Revisão | Acta Psychiatr Scand Suppl | Benzodiazepínicos hipnóticos em idosos: resposta aumentada 2 a 3 vezes com o envelhecimento, não explicada apenas por concentrações plasmáticas |
-| [23330992](https://pubmed.ncbi.nlm.nih.gov/23330992/) | 2013 | Revisão | Expert Opin Drug Metab Toxicol | Farmacocinética de fármacos ansiolíticos; contexto geral sobre transtornos de ansiedade |
-| [30680986](https://pubmed.ncbi.nlm.nih.gov/30680986/) | 2019 | Coorte/transversal | Med Glas | Prevalência de medicamentos potencialmente inapropriados em idosos iranianos (critérios de Beers) |
-| [4628683](https://pubmed.ncbi.nlm.nih.gov/4628683/) | 1972 | Ensaio clínico | Curr Ther Res | Avaliação de molindona e clordiazepóxido em pacientes ambulatoriais ansiosos |
-| [14085195](https://pubmed.ncbi.nlm.nih.gov/14085195/) | 1963 | Estudo clínico | Acta Psychiatr Scand | Tratamento de neuroses de ansiedade com um metabólito do Librium |
-
-Nenhum desses estudos avalia diretamente o clordiazepóxido na insônia.
+| [4628683](https://pubmed.ncbi.nlm.nih.gov/4628683/) | 1972 | RCT | Current Therapeutic Research | Avaliação clínica de eficácia de molindona e clordiazepóxido em pacientes ambulatoriais ansiosos (não em insônia); sem resumo disponível |
+| [23330992](https://pubmed.ncbi.nlm.nih.gov/23330992/) | 2013 | Revisão | Expert Opin Drug Metab Toxicol | Farmacocinética de fármacos ansiolíticos; transtornos de ansiedade como condição comum que leva ao amplo uso de ansiolíticos |
+| [2883822](https://pubmed.ncbi.nlm.nih.gov/2883822/) | 1986 | Revisão | Acta Psychiatr Scand Suppl | Hipnóticos benzodiazepínicos em idosos: resposta aumentada de 2 a 3 vezes, não explicada apenas por concentrações plasmáticas |
+| [30680986](https://pubmed.ncbi.nlm.nih.gov/30680986/) | 2019 | Coorte (transversal) | Medicinski Glasnik | Prevalência de medicamentos potencialmente inadequados (critérios de Beers) em idosos iranianos |
+| [14085195](https://pubmed.ncbi.nlm.nih.gov/14085195/) | 1963 | Estudo clínico | Acta Psychiatr Scand | Tratamento de neuroses de ansiedade e síndromes psicossomáticas com um metabólito do Librium; sem resumo disponível |
 
 ## Informações de Comercialização no Brasil
 
@@ -95,26 +93,39 @@ Nenhum desses estudos avalia diretamente o clordiazepóxido na insônia.
 
 <!-- licenses:end -->
 
-Dos 8 registros localizados, 1 está válido (uma associação) e 7 estão cancelados. Não há registro válido de produto com o clordiazepóxido isolado.
+Dos 8 registros, apenas 1 está válido (uma combinação); os demais 7 estão cancelados.
 
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
 
-Pelos dados compilados para a previsão, vale destacar: benzodiazepínicos de ação prolongada oferecem risco em idosos (acúmulo, quedas, comprometimento cognitivo) e têm potencial de abuso, dependência e síndrome de abstinência.
+Os dados compilados para este relatório não incluem advertências nem contraindicações da bula, e não foram encontradas interações medicamentosas registradas. A literatura associada à previsão aponta, de forma geral, preocupações com uso em idosos, dependência, síndrome de abstinência e metabólitos ativos de meia-vida longa.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-- A pontuação do modelo é alta, mas não há ensaios registrados nem estudo que avalie diretamente o clordiazepóxido na insônia, o que limita a evidência ao nível L5. Faltam também as advertências e contraindicações da bula.
+- Além disso, faltam dados de segurança da bula, e os riscos de dependência e de uso em idosos são relevantes.
 
 **Para prosseguir, é necessário:**
-- Obter e analisar a bula na ANVISA (advertências e contraindicações), etapa que bloqueia a triagem de segurança
-- Complementar os dados de mecanismo de ação (por exemplo, via DrugBank)
-- Buscar estudos que avaliem diretamente o clordiazepóxido isolado na insônia
-- Definir salvaguardas para idosos e para risco de dependência, abuso e abstinência
+- Obter e analisar a bula na ANVISA (advertências e contraindicações), uma lacuna bloqueante para a triagem de segurança.
+- Complementar os dados de mecanismo de ação a partir do DrugBank.
+- Identificar ou conduzir estudos clínicos (idealmente ensaios randomizados) do clordiazepóxido isolado em insônia, comparando-o com hipnóticos estabelecidos.
+- Avaliar o balanço risco-benefício em idosos e o potencial de dependência, considerando que o único registro válido no Brasil é de uma combinação.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-22 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: chlordiazepoxide hydrochloride prescribing information, Couper LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=511264f5-024b-350a-e063-6394a90a51e9) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

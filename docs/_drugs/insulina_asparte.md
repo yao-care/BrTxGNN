@@ -2,14 +2,14 @@
 layout: default
 title: Insulina Asparte
 parent: Apenas Predição do Modelo (L5)
-nav_order: 485
+nav_order: 486
 evidence_level: L5
 indication_count: 8
 drugbank_id: DB01306
 monitor_inn: "Insulin aspart"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy"]
-last_modified_at: 2026-12-22
-description: "Insulina Asparte: nova indicação prevista, Ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 8 (ativos: 3)"
+last_modified_at: 2026-12-23
+description: "Insulina Asparte: nova indicação prevista, ooforite autoimune (autoimmune oophoritis) (nível de evidência L5). No Brasil, registros na ANVISA: 10 (ativos: 5)"
 ---
 
 # Insulina Asparte
@@ -34,20 +34,21 @@ Nível de evidência: **L5** | Indicações previstas: **8**
 
 </div>
 
-## Insulina Asparte: Ooforite autoimune (autoimmune oophoritis)
+## Insulina Asparte: ooforite autoimune (autoimmune oophoritis)
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-A insulina asparte é um análogo de insulina de ação rápida, que atua no receptor de insulina para regular o metabolismo da glicose.
-O modelo TxGNN prevê que pode ser eficaz para **Ooforite autoimune (autoimmune oophoritis)**, mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção.
+Insulina asparte é um análogo de insulina de ação rápida, comercializado no Brasil sob diferentes marcas.
+O modelo TxGNN prevê que pode ser eficaz para **ooforite autoimune (autoimmune oophoritis)**,
+mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta direção. Trata-se apenas de uma previsão computacional.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | Não consta nos dados locais |
-| Nova Indicação Prevista | Ooforite autoimune (autoimmune oophoritis) |
+| Nova Indicação Prevista | ooforite autoimune (autoimmune oophoritis) |
 | Pontuação de Previsão TxGNN | 0.9992 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 10) |
@@ -56,11 +57,11 @@ O modelo TxGNN prevê que pode ser eficaz para **Ooforite autoimune (autoimmune 
 
 ## Por que Esta Previsão é Razoável?
 
-Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Insulina Asparte (tradução não oficial): “A atividade primária da insulina, incluindo NOVOLOG MIX 70/30, é a regulação do metabolismo da glicose. A insulina e seu análogo reduzem a glicemia ao estimular a captação periférica de glicose, especialmente pelo músculo esquelético e pela gordura, e ao inibir a produção hepática de glicose.” Texto original em inglês: "The primary activity of insulin, including NOVOLOG MIX 70/30 is the regulation of glucose metabolism. Insulin and its analog lower blood glucose by stimulating peripheral glucose uptake, especially by skeletal muscle and fat, and by inhibiting hepatic glucose production." ([DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ead74453-dd15-4836-8ad6-5b14ac168d02), versão de 2026-12-04; acessado em 2026-12-21). De modo geral, a insulina asparte é um análogo de insulina de ação rápida que age sobre o receptor de insulina e regula o metabolismo da glicose.
+Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (Prescribing Information) para Insulina Asparte (tradução não oficial): “A atividade primária da insulina, incluindo NOVOLOG MIX 70/30, é a regulação do metabolismo da glicose. A insulina e seu análogo reduzem a glicemia ao estimular a captação periférica de glicose, especialmente pelo músculo esquelético e pela gordura, e ao inibir a produção hepática de glicose.” Texto original em inglês: "The primary activity of insulin, including NOVOLOG MIX 70/30 is the regulation of glucose metabolism. Insulin and its analog lower blood glucose by stimulating peripheral glucose uptake, especially by skeletal muscle and fat, and by inhibiting hepatic glucose production." ([DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ead74453-dd15-4836-8ad6-5b14ac168d02), versão de 2026-12-04; acessado em 2026-12-22). Como análogo de insulina, espera-se que atue na via de sinalização da insulina, mas isso não foi confirmado aqui.
 
-A ooforite autoimune é uma doença ovariana de natureza imunomediada. Não se identifica uma via plausível, guiada pela insulina, que ligue o fármaco a essa condição, e não há vínculo mecanístico estabelecido entre os dois.
+Uma hipótese plausível, porém não comprovada, é que a sinalização da insulina influencie a função das células da granulosa ovarianas. Contudo, a insulina asparte não tem papel conhecido no tratamento de um processo autoimune dirigido contra o ovário.
 
-A pontuação alta (0,9992) reflete apenas a previsão do modelo e não é sustentada por nenhum ensaio clínico ou publicação. Por isso, a previsão deve ser tratada como hipótese a ser verificada, não como sinal terapêutico.
+A pontuação alta (0,9992) é uma previsão computacional e não substitui evidência clínica. A similaridade com a indicação original ainda não foi avaliada, e a compatibilidade de vias de administração também está pendente.
 
 ## Evidências de Ensaios Clínicos
 
@@ -71,6 +72,8 @@ Atualmente não há ensaios clínicos relacionados registrados.
 Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
+
+Os registros abaixo correspondem aos produtos de insulina asparte isolada com registro válido. As indicações aprovadas não constam nos dados locais.
 
 <!-- licenses:begin -->
 
@@ -89,8 +92,6 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
-Há 8 registros no total; 3 estão válidos (produtos de princípio ativo único) e 5 estão cancelados. A tabela lista apenas os 5 primeiros.
-
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -100,12 +101,13 @@ Consulte a bula para informações de segurança.
 **Decisão: Hold**
 
 **Justificativa:**
-A previsão para ooforite autoimune não tem nenhum ensaio clínico nem publicação que a sustente, e não há vínculo mecanístico plausível com a ação da insulina. Trata-se de uma previsão exclusivamente do modelo (nível L5).
+Não há ensaios clínicos nem publicações que estudem a ooforite autoimune com insulina asparte, e não existe papel terapêutico conhecido para o fármaco nessa doença. A previsão permanece exclusivamente computacional (nível L5).
 
 **Para prosseguir, é necessário:**
-- Dados detalhados do mecanismo de ação (MOA) e uma hipótese biológica que ligue a sinalização da insulina à ooforite autoimune
-- Estudos pré-clínicos ou observacionais que avaliem diretamente a doença
-- Texto de bula da ANVISA com advertências e contraindicações, para a triagem de segurança
+- Dados do mecanismo de ação (MOA) da insulina asparte
+- Bula da ANVISA com advertências e contraindicações, para triagem de segurança
+- Evidências pré-clínicas ou clínicas que relacionem a insulina asparte à ooforite autoimune
+- Avaliação da similaridade com a indicação original e da compatibilidade de vias de administração
 
 <!-- review:begin log -->
 

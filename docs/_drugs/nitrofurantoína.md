@@ -2,13 +2,13 @@
 layout: default
 title: Nitrofurantoína
 parent: Apenas Predição do Modelo (L5)
-nav_order: 665
+nav_order: 666
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00698
 monitor_inn: "Nitrofurantoin"
 predicted_indications: ["rheumatoid arthritis", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "sclerosing cholangitis", "methemoglobinemia, alpha type", "gout", "methemoglobinemia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Nitrofurantoína: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 11 (ativos: 3)"
 ---
 

@@ -2,14 +2,14 @@
 layout: default
 title: Dl-Metionina
 parent: Apenas Predição do Modelo (L5)
-nav_order: 324
+nav_order: 325
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB00134
 monitor_inn: "Methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "tetanic cataract", "immature cataract", "diabetic cataract"]
-last_modified_at: 2026-12-22
-description: "Dl-Metionina: nova indicação prevista, Acne (acne (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 3)"
+last_modified_at: 2026-12-23
+description: "Dl-Metionina: nova indicação prevista, acne (acne (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 20 (ativos: 3)"
 ---
 
 # Dl-Metionina
@@ -34,20 +34,20 @@ Nível de evidência: **L5** | Indicações previstas: **10**
 
 </div>
 
-## Dl-Metionina: Acne (acne (disease))
+## Dl-Metionina: acne (acne (disease))
 {: .text-alpha }
 
 ## Resumo em Uma Frase
 
-DL-Metionina é um aminoácido essencial que contém enxofre e, no Brasil, aparece apenas em produtos combinados.
-O modelo TxGNN prevê que pode ser eficaz para **Acne (acne (disease))**, mas atualmente há **0 ensaios clínicos** e **2 publicações** relacionadas, sem nenhum estudo que teste a metionina como tratamento da acne.
+DL-Metionina é um aminoácido sulfurado, presente em associações de uso oral registradas no Brasil.
+O modelo TxGNN prevê que pode ser eficaz para **acne (acne (disease))**, mas, nos dados compilados para este relatório, há **0 ensaios clínicos** e apenas **2 publicações** associadas a esta previsão, sem estudo que avalie diretamente a metionina no tratamento da acne.
 
 ## Visão Geral Rápida
 
 | Item | Conteúdo |
 |------|------|
 | Indicação Original | Não consta nos dados locais |
-| Nova Indicação Prevista | Acne (acne (disease)) |
+| Nova Indicação Prevista | acne (acne (disease)) |
 | Pontuação de Previsão TxGNN | 1.0000 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 20) |
@@ -56,11 +56,9 @@ O modelo TxGNN prevê que pode ser eficaz para **Acne (acne (disease))**, mas at
 
 ## Por que Esta Previsão é Razoável?
 
-Atualmente, não há dados detalhados sobre o mecanismo de ação da DL-metionina. Sabe-se que ela é um aminoácido essencial, precursor da homocisteína e participante de vias de metilação e de transsulfuração.
+Atualmente, não há dados detalhados sobre o mecanismo de ação da DL-metionina nos dados compilados. Sabe-se, em termos gerais, que a metionina é um aminoácido sulfurado envolvido no metabolismo da homocisteína e na síntese de cisteína e glutationa, via transsulfuração e remetilação. Essa informação é conhecimento bioquímico geral e não decorre de estudo sobre acne.
 
-Não há suporte nos dados para um vínculo mecanístico direto com a acne. A única literatura relacionada descreve níveis elevados de homocisteína no plasma de pacientes que usam isotretinoína para acne cística. Isso é uma observação de efeito adverso ou de biomarcador, não uma justificativa terapêutica. Como a metionina é precursora da homocisteína, a suplementação poderia, em tese, elevar a homocisteína, o que argumenta contra um benefício.
-
-A pontuação alta do TxGNN é apenas uma previsão do modelo e não é respaldada por evidência clínica nos dados compilados.
+As duas publicações encontradas não testam a metionina como tratamento da acne. Uma descreve níveis elevados de homocisteína em pacientes que usam isotretinoína para acne cística; a outra é um relato de caso de mutação em MTHFR com encefalopatia neonatal, em que a acne neonatal aparece como um dos sinais clínicos. Ambas tocam o metabolismo da homocisteína e da metionina, mas não demonstram benefício terapêutico. A ligação mecanística com a acne permanece, portanto, hipotética.
 
 ## Evidências de Ensaios Clínicos
 
@@ -70,12 +68,10 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 | PMID | Ano | Tipo | Periódico | Principais Achados |
 |------|-----|------|------|---------|
-| [11277950](https://pubmed.ncbi.nlm.nih.gov/11277950/) | 2001 | Coorte | International Journal of Dermatology | Níveis elevados de homocisteína plasmática em pacientes tratados com isotretinoína para acne cística; achado ligado a efeitos adversos, não a benefício da metionina |
-| [39357918](https://pubmed.ncbi.nlm.nih.gov/39357918/) | 2024 | Relato de caso | BMJ Case Reports | Mutação nova de MTHFR em neonato com encefalopatia, queda de cabelo e traços marfanoides; acne neonatal aparece como um dos sinais, sem relação terapêutica com a metionina |
+| [11277950](https://pubmed.ncbi.nlm.nih.gov/11277950/) | 2001 | Estudo clínico/observacional | International Journal of Dermatology | Pacientes em tratamento com isotretinoína para acne cística apresentaram níveis plasmáticos elevados de homocisteína, aminoácido ligado ao metabolismo da metionina. |
+| [39357918](https://pubmed.ncbi.nlm.nih.gov/39357918/) | 2024 | Relato de caso | BMJ Case Reports | Neonato com nova mutação em MTHFR, com encefalopatia, perda de cabelo, traços marfanoides e acne neonatal. |
 
 ## Informações de Comercialização no Brasil
-
-Todos os registros são de produtos combinados (a DL-metionina não possui registro isolado válido). Os três registros válidos são:
 
 <!-- licenses:begin -->
 
@@ -104,26 +100,24 @@ Todos os registros são de produtos combinados (a DL-metionina não possui regis
 
 <!-- licenses:end -->
 
-Os demais 17 registros estão cancelados. Como todos são associações, não descrevem a situação regulatória da DL-metionina isolada.
+Todos os registros com situação válida são de produtos em associação; os demais registros constam como cancelados.
 
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
-
-Como observação de cautela, a literatura compilada indica que a homocisteína elevada está associada a doença vascular oclusiva prematura, e a metionina é precursora da homocisteína.
 
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
 
 **Justificativa:**
-- A previsão não tem nenhum ensaio clínico nem estudo que teste a metionina na acne, e a única literatura sugere um possível efeito desfavorável (elevação da homocisteína). O nível de evidência é L5.
+- Não há ensaios clínicos nem estudo que avalie diretamente a metionina na acne; as duas publicações são apenas indiretas. O nível de evidência é L5, baseado somente na previsão do modelo.
 
 **Para prosseguir, é necessário:**
-- Dados do mecanismo de ação (consulta ao DrugBank)
-- Bulas da ANVISA com advertências e contraindicações
-- Estudos pré-clínicos ou clínicos que avaliem diretamente a metionina na acne
-- Avaliação do risco de elevação da homocisteína com a suplementação
+- Obter e analisar as bulas na ANVISA, com advertências e contraindicações, hoje ausentes.
+- Obter dados do mecanismo de ação (por exemplo, no DrugBank) e avaliar a plausibilidade biológica na acne.
+- Realizar revisão sistemática da literatura e, se houver sinal, estudos pré-clínicos ou clínicos exploratórios.
+- Verificar a viabilidade de uma formulação de metionina isolada, já que os registros válidos atuais são de associações.
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
