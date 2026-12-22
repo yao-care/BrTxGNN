@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sevoflurano?">
-<strong>Sevoflurano</strong> tem atualmente <strong>40 notícias</strong> e 10 indicações previstas.
+<strong>Sevoflurano</strong> tem atualmente <strong>42 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Sevoflurano com as no
 <p><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (40)
+## Notícias relacionadas (42)
 
 ### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [São Francisco do Conde](https://news.google.com/rss/articles/CBMiywFBVV
 <span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
 
 Fonte: [Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMy1IQjFlZXVpMFJXaFZOdENGU1pVU2JJNHQ2Zzh2S2lCZ2tnbTdLbU9kWUhNY215U3BncHluSXdaMkFBYTNEc19KNm1sQms4X19nb0pRY2J4dnd5YWNtSzJtMGVLX3BMbURaMXhtM3l0S2J6aHhJUUREaW9SRHVPNDAxRjVkbHE5M3phaDBVb1JlOF9vX1dEbmgwd1RYMW9uSXM2VEZ3a0tqV0lxNkpWNkhVVlMzMjJUVGdCOUhDZmJrbFQzazVQQy14ZERyN3ZRWmxr?oc=5)
+
+---
+
+### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «tendinitis» (L5)</span>
+
+Fonte: [Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
 
 ---
 
@@ -181,6 +191,16 @@ Fonte: [SIC](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVUxvZEFtcUdaan
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
 
 Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Tendinite pode ser agravada por movimentos repetitivos e postura inadequada](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «tendinitis» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fludrocortisone. 8 indicações previstas."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Fludrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fludrocortisone?">
-<strong>Fludrocortisone</strong> tem atualmente <strong>11 notícias</strong> e 8 indicações previstas.
+<strong>Fludrocortisone</strong> tem atualmente <strong>12 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Fludrocortisone com a
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (12)
+
+### [Com participação da Funed, pesquisa sobre doença ocular é uma das vencedoras do Prêmio Finep de Inovação 2026 - Agência Minas](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjBNMHA3RVNMOFVCTzBvT1FGR0NjMHN4RmxBeUp3Yjc2NGgzZHktWFBfUlFxTmpRN2VVSG9yc1hhNFRGMm1fakdId2IyQTNKelNoY1hoQXU4STZGVkZoaTJILWc3ZnpJVW5weDhtLWpMczR1MEZMYTJiY21UODE4ZFkwMGJKNzczck0tNU1IcWo1N0ZESldzMHp5d3E0bkxlak5qOXU0UFBqai01XzFiV3FkOUQwQlJCeUFZWFpTLVNPTXVzRWNPSFJmNHJGTkZfaFBSMVhRRm1JZkVXVVIyWDlNeG1ndw?oc=5)
+
+2026-12-19 <span class="news-drug-tag">CAPTOPRIL</span> <span class="news-indication-tag">Doença ocular</span>
+
+<span class="news-basis">Relação: “Doença ocular” → indicação prevista «Doença ocular (eye disease)» (L5)</span>
+
+Fonte: [Agência Minas](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjBNMHA3RVNMOFVCTzBvT1FGR0NjMHN4RmxBeUp3Yjc2NGgzZHktWFBfUlFxTmpRN2VVSG9yc1hhNFRGMm1fakdId2IyQTNKelNoY1hoQXU4STZGVkZoaTJILWc3ZnpJVW5weDhtLWpMczR1MEZMYTJiY21UODE4ZFkwMGJKNzczck0tNU1IcWo1N0ZESldzMHp5d3E0bkxlak5qOXU0UFBqai01XzFiV3FkOUQwQlJCeUFZWFpTLVNPTXVzRWNPSFJmNHJGTkZfaFBSMVhRRm1JZkVXVVIyWDlNeG1ndw?oc=5)
+
+---
 
 ### [jovem de 19 anos lutava contra linfoma de hodgkin - AM POST](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWM5LXZHSEJNWVpnbkNKTWlJdldZU1JaV2hEcWNJOE5rX1g0N2JQX0VEcG9CUW1wZVdiZjZKT1ZzSm1vNlNqd09pRWhLZG1zUjJMTlU1WExMbW13clExOWNDZXg0akZpZlo0aGFCcTF0cHZBZVdMekV6eVI5TF94U19YeGIzVTg?oc=5)
 

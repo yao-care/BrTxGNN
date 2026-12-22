@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 22 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 24 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>22 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>24 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (24)
+
+### [Maranhão registra queda de 71,4% nos casos de aids em crianças menores de cinco anos - Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+2026-12-21
+
+Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+---
+
+### [Marília não registra Aids infantil desde 2018, mas alta de HIV em gestantes preocupa - Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+2026-12-20
+
+Fonte: [Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+---
 
 ### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre olho seco (dry eye syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre olho seco (dry eye syndrome). 7 notícias, 9 medicamentos relacionados."
+description: "Notícias de saúde sobre olho seco (dry eye syndrome). 8 notícias, 9 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre olho seco (dry eye syndrome)?">
-<strong>olho seco (dry eye syndrome)</strong> tem atualmente <strong>7 notícias</strong> e 9 medicamentos relacionados.
+<strong>olho seco (dry eye syndrome)</strong> tem atualmente <strong>8 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «olho seco» e l
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+2026-12-19
+
+Fonte: [Paranashop](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+---
 
 ### [Mulheres com olho seco: menopausa (também) afeta visão - ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
 

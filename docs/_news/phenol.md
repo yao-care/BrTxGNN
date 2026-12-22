@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Phenol. 8 indicações previstas."
 permalink: /news/phenol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Phenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Phenol?">
-<strong>Phenol</strong> tem atualmente <strong>7 notícias</strong> e 8 indicações previstas.
+<strong>Phenol</strong> tem atualmente <strong>8 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Phenol com as notíci
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">olho seco</span>
+
+<span class="news-basis">Relação: “olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
+
+Fonte: [Paranashop](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+---
 
 ### [Mulheres com olho seco: menopausa (também) afeta visão - ZAP Notícias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54VFhrenN4UXgzUlZ0WGVTUldyZE40WGNYcGFkX19GQmFLM0V3OWRKdmFNMVVtVEpSbFUwdWJOWU1DQ0lZSVJ4ZV9YVzVEQlY0NVBfcG5HMzJKTW1MZ3JLYVJYMA?oc=5)
 

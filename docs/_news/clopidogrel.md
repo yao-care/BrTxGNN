@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clopidogrel. 7 indicações previstas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>15 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>17 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (17)
+
+### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+---
 
 ### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
 
@@ -48,6 +58,16 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [TNH1](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
+
+---
+
+### [Tendinite pode ser agravada por movimentos repetitivos e postura inadequada](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
 
 ---
 

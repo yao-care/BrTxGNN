@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre covid longa (sequela of covid-19)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre covid longa (sequela of covid-19). 1 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre covid longa (sequela of covid-19). 1 notícias, 1 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre covid longa (sequela of covid-19)?">
-<strong>covid longa (sequela of covid-19)</strong> tem atualmente <strong>1 notícias</strong> e 2 medicamentos relacionados.
+<strong>covid longa (sequela of covid-19)</strong> tem atualmente <strong>1 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

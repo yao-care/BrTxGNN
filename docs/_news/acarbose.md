@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>13 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>14 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
+
+### [Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
+
+---
 
 ### [Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5)
 

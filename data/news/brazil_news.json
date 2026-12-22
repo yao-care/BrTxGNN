@@ -1,19 +1,187 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-22T14:29:02.347176+00:00",
-  "total_fetched": 104,
-  "unique_count": 103,
-  "health_related_count": 38,
+  "fetched_at": "2026-12-22T23:26:57.920905+00:00",
+  "total_fetched": 100,
+  "unique_count": 99,
+  "health_related_count": 43,
   "news": [
     {
-      "id": "43f754dc7e67",
-      "title": "SP distribui 3.000 frascos de vacina contra mpox e prioriza capital - UOL Notícias",
-      "published": "2026-12-22T11:18:38+00:00",
-      "summary": "SP distribui 3.000 frascos de vacina contra mpox e prioriza capital&nbsp;&nbsp;UOL NotíciasGoverno deveria ter comprado antes vacinas contra mpox, diz médico&nbsp;&nbsp;CNN BrasilRio Grande do Sul registra 53 casos de mpox neste ano e reforça o monitoramento da doença&nbsp;&nbsp;PORTAL FARRAPOVacinas contra a mpox começam a ser distribuídas para 23 municípios maranhenses&nbsp;&nbsp;G1Mpox: único laboratório fabricante de vacina se diz aberto a ampliar acesso no Brasil&nbsp;&nbsp;VEJA",
+      "id": "0168973f85ad",
+      "title": "Sistemas de IA abandonam projeto, se 'apaixonam' e têm uma 'filha' durante experimento - Rádio Itatiaia",
+      "published": "2026-12-22T20:09:25+00:00",
+      "summary": "Sistemas de IA abandonam projeto, se 'apaixonam' e têm uma 'filha' durante experimento&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmI1WGZSamE3RVktQkdsUEEyR184RzUwLVNWZ1l4bnVTWUFTdERSVWNGTDRWaDcxZmhVOFhmQ2Y3ZmFyLVVEcm9DT210dGNrSUwtLWpLU2dabzAyTm1SUDZ3OWV5R3Vua2FrWW1wSnNGZWp4S0pxNE1BUEg3MlE1UHJOVEFQbUV0NEpCNTNCeWdTTG9rdmh1S3NkQkpGNTBJQURod3dNWUg5TDdiVEEyRlYwNnROZkVpay04X21jbk9LdzE4YVdpTjJQbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "677ccf70cb3a",
+      "title": "Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias",
+      "published": "2026-12-22T18:19:54+00:00",
+      "summary": "Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina'&nbsp;&nbsp;UOL Notícias",
       "sources": [
         {
           "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSTMtazNDY3phSVhCcTAwOGF4aXllSVI0TTI5dWlqdWJXbHA4bTJWTndGVTRzREFIb3czUEpqbHQ5SlNpT2tjQktzb0lvQnowaEpYb0lBRHRNMEpRUHJMNTJxX2ZDRXYwdXFGUXNmck55M3gwbVV2VE5raUZld051VjJYcDlqZF9DWGlTRWxVUGtwZm0yTFJ3V2Y1TVFSTk9FRUdDWXVSYzQ5MVhLUWVVQ1lrdFNYT3N0dUdTNDJEbHhFZWZ6cGxSRUtOaFlzNUVYOVBpY0sxa1psdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "587c6e0a605d",
+      "title": "Prevenir o câncer de pele vai além do protetor solar; veja cuidados no verão - Portal Drauzio Varella",
+      "published": "2026-12-22T18:04:26+00:00",
+      "summary": "Prevenir o câncer de pele vai além do protetor solar; veja cuidados no verão&nbsp;&nbsp;Portal Drauzio VarellaCampanha alerta para os efeitos da radiação ultravioleta, orienta sobre fotoproteção e reforça a atenção a alterações na pele&nbsp;&nbsp;Portal da AlegoDezembro Laranja: Sesau orienta como buscar atendimento para investigar câncer de pele – CGNotícias&nbsp;&nbsp;Prefeitura de Campo GrandeCâncer de pele no verão: principal forma de prevenção é simples, alerta Anvisa&nbsp;&nbsp;O GLOBO5 pa",
+      "sources": [
+        {
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDVYX1l5NW9FUy1XaVNtSGJYNWxXNlNFNFhLcHdRblhwTnBDMHBUMDd3OFlCMzZtSEJmUkMxSUZJQVNGWWRZSlBOOTRGLUZiRld6Q2tyZ2VmVm43c3VzaVJqSHNHZV9MZWVIWFhtbEJ1bVdzUXlGdjg5TzZ5WG9GanFwU1lRTlFseHlzcWc1RkVqdmFjd2VEbG5JYVFkMXU0MkNrQ3dmaVhweUU5dFE2TGJ5dDdTN3ZPUVpTMg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f16fb44c31bd",
+      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva - G1",
+      "published": "2026-12-22T17:43:57+00:00",
+      "summary": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmxYaDUxeGRxak5GVHJ3TUxwMjFLTGkxUGZRUE5QVmRDeDgtcVVFSmFwaW5Bb3FJc2dlRDRoWVJvcFNjZy1PMzJjTDhuZjRmUGFWVEVaWHY4N3J1eGlJWE04OUpKaEdRbHFZa09RN3A4dEVGY0E0Q1cxYU4wQ1RBSlU0aUhIY0RjU3ZpZk9STjNLN1FvVG1uYTBwTHlkMHpQS2VUNlNZMVNTNjVhQ2huZmlSTDdjZWpZWGR0SzlpMXFmY1nSAdIBQVVfeXFMUEs5U1lsSVlqeTRXYWZNTEVHZ1daTHJoOU9HWTduN0s5VVZRVkpGMjhKdk5fTnlqNUotb05ROUM1djlDSjNFaXg2VUNoVU1fYVpBM04wUFd6azRFWmxHeEFMbDB1RldGVlRKQXRIVDBxSTRnMGZLeHdLa0dNUnFDa1RhZzhLaUd2blZ2bDlWTkJjdFJjdUFGc01TemRuSW1oRkM1d2t1QWx3NDV5aktPeWJOT1JFY2FiSEtlOHNLS29iR0VrMWwyVVkxMWg2Q2FTZ21n?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2bafdd1758d1",
+      "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação - Agência Brasil",
+      "published": "2026-12-22T17:33:00+00:00",
+      "summary": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação&nbsp;&nbsp;Agência BrasilGoiás registra a primeira morte por mpox no estado&nbsp;&nbsp;G1Brasil tem quase 3.380 casos de mpox e Saúde reforça alerta&nbsp;&nbsp;Agência BrasilMpox: Goiás registra primeira morte por mpox em 2026 - 22/12/2026 - Equilíbrio e Saúde&nbsp;&nbsp;Folha de S.PauloMpox: ministro diz que vacinas são suficientes e nega que doença seja IST&nbsp;&nbsp;SBT News",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVGQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2c230f8a8fe2",
+      "title": "Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias",
+      "published": "2026-12-22T16:55:25+00:00",
+      "summary": "Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5&nbsp;&nbsp;UOL NotíciasMetformina deixa de ser primeira escolha contra o diabetes em nova diretriz&nbsp;&nbsp;Assine AbrilADA reposiciona o tratamento farmacológico do diabetes&nbsp;&nbsp;Afya | HomeRemédio barato contra diabetes perde o primeiro lugar nos EUA, mas no SUS a troca esbarra na idade&nbsp;&nbsp;O TempoPor que o comprimido mais usado no tratamento do diabetes foi rebaixado em nova diretriz&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "97de741e21a0",
+      "title": "Após Sesau confirmar 1º caso de mpox, veja quem pode e onde se vacinar em Alagoas - TNH1",
+      "published": "2026-12-22T15:46:00+00:00",
+      "summary": "Após Sesau confirmar 1º caso de mpox, veja quem pode e onde se vacinar em Alagoas&nbsp;&nbsp;TNH1Alagoas confirma primeiro caso de mpox em 2026; paciente está em isolamento domiciliar&nbsp;&nbsp;G1Caso suspeito de Mpox em menina de 3 anos é descartado em Maceió&nbsp;&nbsp;CBN MaceióSesau descarta mais cinco casos suspeitos de mpox em Alagoas; um é confirmado&nbsp;&nbsp;Melhor NotíciaExame descarta suspeita de mpox em criança internada no Hospital Helvio Auto, em Maceió&nbsp;&nbsp;082noticias.com",
+      "sources": [
+        {
+          "name": "TNH1",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVjJVSEJ2M3Zaa2swckhWSlNJWG5xaktwSFh1cGNZak96b01DX0pZR3RZRlZsc05QUUZsU2hmZ1lwY0xMNmRZRkJrdWI2d2J0VHNBc1YyWUZtT2ltVUJJMFl0SHI0cGlVVzZUSGRZVGVqZUtHSVNNemZQWDlSaHU4b3M4WjdDRFJuelREZGNhazJrWEtYSFFMNkt1U3BudjFjOGlGY2FBWm5BeGVwdkc5QXBWZ3lsRzTSAbIBQVVfeXFMTmhLMk9TVTctSkY1Z21EUXpRSU4wZFNkWjNWUTNpY016d0h1TDE4WmxmVml5OHpGSlloUnExOFpxVGN1S2FMdTVrSl9YcGNIUzAwd1JVbUwtWlBwdDFDUUZUc2JCaDIxdnI4d2Z0QzRiNVkwYTRHdEo5QVc3R3ZHcDVPWUVEV3FOS0U5Z2xDZlhZMmYtTHNWdktwQTV1a0VMTGZrSWFmcGx4WmdwQ0JjdjBqdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "10aabc9307af",
+      "title": "Vacinação contra Mpox em 2026 se aproxima do total de 2023, ano com mais doses aplicadas; Ministério aceitou mais 127 mil frascos - CNN Brasil",
+      "published": "2026-12-22T15:27:32+00:00",
+      "summary": "Vacinação contra Mpox em 2026 se aproxima do total de 2023, ano com mais doses aplicadas; Ministério aceitou mais 127 mil frascos&nbsp;&nbsp;CNN BrasilRS tem 53 casos confirmados de mpox; tire suas dúvidas sobre transmissão, prevenção e vacinação&nbsp;&nbsp;GZHMpox atinge apenas grupos específicos? Por que a vacina não é indicada para todos?&nbsp;&nbsp;UOL Notícias‘É um desserviço falar em vacinação em massa contra mpox’, afirma Padilha, ministro da Saúde&nbsp;&nbsp;EstadãoGoverno disponibiliza ",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejRNWk9VZUM5Q1BxTUQ5R2pqLUtUN2Y3b0FYOXBBaVNFRVd0dmVfQTRFLWU2TjFISkY2RHRoS2tlUVVHMGY0VWRqMS0xVTJJMDBxYXlTY09UdkhWRzVBUDNETGQzazQ4dy01U0VIUXNDa0lEaklPRkF4V0RETTJiREtPTjdsRXEwcmVCcHdkUC1SWUt4MGk2c2NqSlFXc3hwU28yTVJZNzhWTE5laVJndnNXTW1GSmIwci1yelVGNXpSd3FjZGJKWmFFR1l1MUlNVmJ4emxjRXRMemxvWW9pVDc3dHlLSm1HVDQ2RDF3eTZyX0p1Wmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0e65d42d8fd8",
+      "title": "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico - G1",
+      "published": "2026-12-22T15:15:54+00:00",
+      "summary": "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico&nbsp;&nbsp;G1Secretaria da Saúde de Porto Alegre reforça cuidados e orientações para prevenir mpox&nbsp;&nbsp;Sul 21SECRETARIA DE SAÚDE ORIENTA POPULAÇÃO SOBRE PREVENÇÃO E SIGILO EM CASOS DE MPOX&nbsp;&nbsp;Governo Municipal de FortimRibeirão Preto registra 14 casos de mpox e reforça medidas de prevenção&nbsp;&nbsp;RevideNova Serrana segue sem casos de mpox e alerta moradores após registros na regi",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU3pTeXJCRlFQUFllc3hXb3llVF8wZ2RkRERjUllnWVhyMnJqazd4eFZ1Z0dGM1BISk16aFZxck1iS0VIeEVtYXBhRThFT1VOcE1iaWV6NzBzTnlISlllRDhWcTVOTlNaX2ZTaE52X0tSSmowd0k0ZmJnVTZPclJVUDJfNzBZR3Q5SzB4dGtiVWF3YXEzczVWa1hrTVQydUV5aWxHcnE0SnZ5OXdWNEtFTkxlRlVLWlpNek03M0tqWDRhUERTMHBYM0kxUHNuemwwZThROS03cTY5dG9IQks0NnlQQlNuVG9SMVVEQWtIT3h1SG9vdlNvUTY5UdIBigJBVV95cUxQYS1IU1A2WUp1YjdjTDF1dC1SWWlqTXZmdHFlZ1JBVHZzQVhqQnBrYmxjQ0lmcmlkOUpucl9OSlNfbmxYVllZWm9GQ2pDb0FnbExRcDBhcDFLMWRoN3VtTGpvRldEOWtJbGJZdU9UVHFlaTVjZjlHaWxtclJoc0lXVHVHRUd1Ym9MYU5yc2N6bEJ4am9uN1VtRzZET2Y5bVBuNE9jUWtIUWRucy1sdS02VUlydm9tamljSE1qYTYxclplN0ZhbDJQdFJEQThFTGtELWZ4cFY3Yk5xaUZUNzdWcENnYVNTTkVUdklISFMxZm1zTUNNSFpwMXNaTW9jeWZKaGd4QzFXd01YZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fc547ea66649",
+      "title": "Sauna pós-treino pode ajudar a metabolizar colesterol ruim, aponta estudo - Metrópoles",
+      "published": "2026-12-22T14:42:00+00:00",
+      "summary": "Sauna pós-treino pode ajudar a metabolizar colesterol ruim, aponta estudo&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUFocldDMXA2aW8wSWlEd0ExXzlzMXlwS0RraUFxak9QbG4zWU1vb2pxOXg0dDNkR1hPanY2WG1jUklWYktLZGZBaGVBTExndjllbDRoT01CM2F1NE5vMTEwQ3d4bUtYdkZzSW5DT2NHZUVsd2dGSDNDclotOWtGakhFYjVaNUdHVHFoa005QlhPVE5uVXlVMnFweThUMGJXREx4Vk9jS1o?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "09c1782671d4",
+      "title": "Fundador dos Mutantes deixa palcos após diagnóstico neurológico - UOL",
+      "published": "2026-12-22T14:32:28+00:00",
+      "summary": "Fundador dos Mutantes deixa palcos após diagnóstico neurológico&nbsp;&nbsp;UOL",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JPY0F6SXMzTktaYjdDbllwVVB0THBLMGNHVUNEQmNGZ3BvQkpKcXdyV1Zid0pQXzlNX3dUNXlIQTltVW5HeDFMSXkwaEZjX2tjZnFYM0Y5RDEyQzd2cGc1dF9UVnNud003d3RlTkYyN0h1TVJ2WGhOUlZKQTBPOHVtZXBTZlZfWl9VbmMtSXRQY0dhRktudlhoeFRzMFJMajFmQnBBemZFWEUwc2N5ZGdvSEE0RVVxZ3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7c0160f55e3e",
+      "title": "Como melhorar a saúde do cérebro com 5 exercícios diários - Globo",
+      "published": "2026-12-22T12:58:38+00:00",
+      "summary": "Como melhorar a saúde do cérebro com 5 exercícios diários&nbsp;&nbsp;Globo10 atividades para estimular o cérebro e preservar a memória&nbsp;&nbsp;UOLVocê está preparando seu cérebro para o envelhecimento? Responda à enquete&nbsp;&nbsp;Assine AbrilPalavras cruzadas ajudam a exercitar o cérebro? Veja o que diz a ciência&nbsp;&nbsp;GZHPalavras cruzadas, jogos de tabuleiro, ioga e tai chi: os hábitos que pesquisas associam a uma memória melhor na velhice, e o papel do estresse&nbsp;&nbsp;Correio Bra",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXU0UFJBRXVFSkZaM1ZPTjMyanJweHZiRjhLaTdxMjF4amdQbXJVMDJQdG1BUmdnWUxlRy1DeE1FRzBuRXRnck8xT3ROeG9TYlBrTkh4eFlHc1BrMnZvYnJmdmVwUFh5Sk1ZaXl2YUhEUjgycHd4YWNwU0FrZGswV1FlOGhOTERtcDBFYnBMUVpCckpPOS1FTmdXbmlua19SZE1iU3Rvb0VQQdIBuAFBVV95cUxQUktscTVkS3ZCcW5ET1c1THlrVUpDNnB6aVNBanMtOHg5UlpuUHI3MS1yY1dJSkMtVi1vS0tWa3didDA5c0NWTjAzbExpMHcteEdvNVcwbThrcG5fTzNHWVRyYU5xTVd1d1R4QzUybi05R3cyN1ZGY3F5U29rVGdCQXZiZVpPX2xHbkt4bllpdzM0cVFuT0hkb3F5RU0xRUY5WkVXYjVRS3BkeTVTS1B6NDdIVW1TTEo2?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5d7b99fa557b",
+      "title": "Egito anuncia descoberta ligada a filho e esposa de Ramsés II, em Saqqara - VEJA",
+      "published": "2026-12-22T12:26:36+00:00",
+      "summary": "Egito anuncia descoberta ligada a filho e esposa de Ramsés II, em Saqqara&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNGFBOWpjb1JCVlNlaWVXS19Vdi1UTFZsWEFnMjM5THNycktfNF9PT3BkUS1WQ0d1cVo5X0pUUGo1cFFDUVgxc2FBc05QdzdSVVRVMU4wd1hQelY3OEx6U2VLZUhGeUlMZllWMk5ubkhoQVdBVUtYWlRVemhDYk9Kc2wyVkFOU2Vaak9haGJmei1LbDZnb1pMY2xad243QS1MNDJ0QzJmay1sQ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "64bd7cd1b792",
+      "title": "China confirma primeiros casos de coronavírus Mers em mais de uma década - VEJA",
+      "published": "2026-12-22T11:35:00+00:00",
+      "summary": "China confirma primeiros casos de coronavírus Mers em mais de uma década&nbsp;&nbsp;VEJA",
+      "sources": [
+        {
+          "name": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTlNOUVTWmhVektWVUZvLW42Rk1XQ2UxUkdNcnpZVjFQOU1rZkVSeFJYQ1dIaU5PaDdzYXdYeW1lemRvN09zNFl5X3ZpbUw4RjF6RHY2dlFoYlI2dDZnQ2tBQ1RrVzBVRTJmWFJTaE1WQnk3ODY5Ym9CdDY2SE5oX0xhek9fT2Q0YW90V1FSbTB0R2ZvOEpvN2dmZE9rVGVqWXBxelZWaDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aa5d258b65ac",
+      "title": "Vacinação contra Mpox na Paraíba é atualizada para atender grupos prioritários; veja quem pode receber - G1",
+      "published": "2026-12-22T10:40:50+00:00",
+      "summary": "Vacinação contra Mpox na Paraíba é atualizada para atender grupos prioritários; veja quem pode receber&nbsp;&nbsp;G1Mpox na Paraíba: sintomas, vacinação e onde se vacinar&nbsp;&nbsp;Diário do SertãoCasos de Mpox aumentam 43,4% na Paraíba e números confirmados chegam a 119&nbsp;&nbsp;R7Paraíba amplia vacinação contra mpox para grupos prioritários&nbsp;&nbsp;ClickPBMpox na PB: veja sintomas, vacinação e o que mudou no acesso à vacina&nbsp;&nbsp;Campina FM 93.1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOF9SeFRCRHl2b013N1llRFhGTGZQclBsZXhoTzJhajJQZU1XYkR5c3VmVXpXdXZiaHFNV29DRG91Y0ZYLVozX2dUZzd3UFVDVVBmcVRVWmlhRXhpUzlKZTNjcjlMQW84NVlvdHpSR19PMzFwLTB4aXN4RmMzNkZkVHMyekdMQ0RlcnlORDdYLXFmaXByb1psQ0ZXeTBnanZCSXZCT0FDQUk5UVQ2c2N2aWszNGpBcDZrV1d5MjYxZ1BfSGl3YnByRzQtRTAwVTVKODhaZ05XUU4xc2VlWnpFdXRTUEN4aHQ2ODlEMGtMc9IB_gFBVV95cUxNam9FODI3c0RZNm1EekgwbFNFQkQyMGxkM1BxdmFCU2wxNENwVldXX1ViLVFSd2pMc2Q3bmtJREtfM3lUanhsNmZ2a3VSNmVZbm9yck1xTmxkckR6SnFWWkc3Yjkwd1JSSW5xY18tUXN2NllDX1ZMRDNGQU1nS0hWSHFkdXJJQlJaeHRFLXE2YlJPNzBCQllheTdLbHh6QWU2OVpoYlZrY2FyY2Y2Z0NURXF2d3VwUFl6emNmTUM1dWdOeTlLdF84aGxQYUQwZFExdFZ5VUpldkFGSTlRaWh5VFYzVmVjQXF4ZERtMERmSm1ZazA5NHJvNWZPUGcxUQ?oc=5"
         }
       ]
     },
@@ -69,7 +237,7 @@
       "id": "adaae48e56cb",
       "title": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas - G1",
       "published": "2026-12-22T07:00:00+00:00",
-      "summary": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas&nbsp;&nbsp;G1Ressaca: alimentos que podem piorar os sintomas&nbsp;&nbsp;Correio do Povo PenedoBeber água entre drinks ajuda, mas não evita ressaca nem embriaguez&nbsp;&nbsp;Diário do Centro do MundoNutricionistas explicam estratégia que ajuda a amenizar sintomas da ressaca&nbsp;&nbsp;MetrópolesRessaca de Natal e Réveillon: o que você come para melhorar pode estar piorando tudo&nbsp;&nbsp;Agência da No",
+      "summary": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas&nbsp;&nbsp;G1Você já ouviu falar em “Ressaca de Noel”?&nbsp;&nbsp;al1.com.brRessaca: alimentos que podem piorar os sintomas&nbsp;&nbsp;Correio do Povo PenedoNutricionistas explicam estratégia que ajuda a amenizar sintomas da ressaca&nbsp;&nbsp;MetrópolesBeber água entre drinks ajuda, mas não evita ressaca nem embriaguez&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
           "name": "G1",
@@ -78,22 +246,10 @@
       ]
     },
     {
-      "id": "665b4a43093f",
-      "title": "Número de casos confirmados de Mpox dobra em um ano no Brasil - R7",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "Número de casos confirmados de Mpox dobra em um ano no Brasil&nbsp;&nbsp;R7Mpox: contato próximo nas festas de fim de ano exige atenção&nbsp;&nbsp;SBT NewsMpox ultrapassa 3 mil casos no Brasil, e vacina chega a grupos prioritários&nbsp;&nbsp;Senado FederalHospital da Cidade alerta para prevenção da Mpox e reforça importância da informação no combate à doença&nbsp;&nbsp;Prefeitura de MaceióDo beijo ao show lotado: O que é verdade e o que é fake sobre a mpox&nbsp;&nbsp;Capricho",
-      "sources": [
-        {
-          "name": "R7",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0E5dU5lMWhXNUxPZGxlWWdDUjIwUUNqTXhyeWlYVlRwVzdRMm9Zay1tNkgyWnBYaFo5dW5fM1lPUFpJa0lPYkFDR3dMMnplSHhoY1U2aGlwODFDdkpsM3FqTW9PMlVCVTZ4S0dmczlnWGtVOEk2MkVoS2pEc2Q5S1pOdkxvZ1ZCejRnSFR6NElFTF9XbmZpSVk5M3lPX0x3Zk1YdFpWemtPdm14S3N0UG1YVGE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "be42cfad4ccf",
       "title": "MG registra 127 casos de mpox em 2026; BH aguarda vacina - Estado de Minas",
       "published": "2026-12-21T23:37:00+00:00",
-      "summary": "MG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasPatos de Minas já contabiliza 5 casos de mpox em 2026&nbsp;&nbsp;Clube Notícia",
+      "summary": "MG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
           "name": "Estado de Minas",
@@ -102,10 +258,22 @@
       ]
     },
     {
+      "id": "f04049cd936c",
+      "title": "Maracanaú registra 117 notificações de mpox, 3º maior índice no Estado - O POVO",
+      "published": "2026-12-21T22:59:00+00:00",
+      "summary": "Maracanaú registra 117 notificações de mpox, 3º maior índice no Estado&nbsp;&nbsp;O POVOPostos de saúde funcionam neste sábado e domingo (19 e 20/12) com testagem para Mpox, vacinação e entrega de medicamentos&nbsp;&nbsp;Prefeitura de FortalezaFortaleza abre 11 postos de saúde neste fim de semana para testagem de mpox e outros atendimentos&nbsp;&nbsp;G1Onze postos de saúde abrem em Fortaleza com testagem para Mpox neste sábado (19) e domingo (20)&nbsp;&nbsp;Diário do NordesteEstado do Ceará ultr",
+      "sources": [
+        {
+          "name": "O POVO",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFBXX25mWUhDU2JncEZqMzdoOFJ6V1NJeGN3cldOckhJMXBWOS1zZ2w0SzZuODF1TTEzdmpOT0U2QjFKcnBneW5xdWFTOFpCUEQ1UEQ0SEl2aVNEUUR4eUJnd1FNRFd0cU0za3dvaGpuSFNNU0tZSzhZNGZna3RJVFBSZ2RydzhYdGZ3Ynl5QW9kRnB3d2ZTeUhUWFk0TTlWWl9iVTNGN3RHM2xXOWc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "eebaa6b2afac",
       "title": "Bahia reforça vigilância contra Mpox para festas de verão - G1",
       "published": "2026-12-21T22:31:46+00:00",
-      "summary": "Bahia reforça vigilância contra Mpox para festas de verão&nbsp;&nbsp;G1Entre os 8 estados com mais casos em 2026, Bahia recebe 1 mil frascos de vacina contra a mpox&nbsp;&nbsp;Jornal CorreioVacina contra a mpox ainda não está aberta ao público geral, diz Sesab&nbsp;&nbsp;bahia.baMpox entra no radar da saúde às vésperas das festas de verão na Bahia&nbsp;&nbsp;A TARDEVacina contra mpox em Salvador é restrita a grupo prioritário&nbsp;&nbsp;Farol da Bahia",
+      "summary": "Bahia reforça vigilância contra Mpox para festas de verão&nbsp;&nbsp;G1Bahia reforça vigilância contra Mpox&nbsp;&nbsp;G1Jerônimo descarta suspensão do Carnaval e anuncia campanha contra mpox antes da festa&nbsp;&nbsp;Rádio MetrópoleEntre os 8 estados com mais casos em 2026, Bahia recebe 1 mil frascos de vacina contra a mpox&nbsp;&nbsp;Jornal CorreioMpox entra no radar da saúde às vésperas das festas de verão na Bahia&nbsp;&nbsp;A TARDE",
       "sources": [
         {
           "name": "G1",
@@ -114,50 +282,38 @@
       ]
     },
     {
+      "id": "330b05039419",
+      "title": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização - JM Online",
+      "published": "2026-12-21T21:34:58+00:00",
+      "summary": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização&nbsp;&nbsp;JM OnlineVacinas contra mpox chegam a Uberlândia e Uberaba&nbsp;&nbsp;G1Minas Gerais recebe vacinas contra MPOX e inicia distribuição&nbsp;&nbsp;R7Uberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha UberabaMinas recebe vacina contra Mpox&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "JM Online",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm14VHM0YjEtUHhKdXlxeGFSQVVwRVZlSkNmZGJhUW5oRk1Ib3JPakFkVVppeU4wNmpBQ19BYmE5UEJ0c2NFajQ2TnZoM01PbFlOeTMzei15T1owYkptZmdJTDlPeHVmM2NrV0hBX1pIU1Zta1Z4LTNway1taE84OXNZTENXal9fVVRZdmZGZy1kRjluZUZpTkwwaFd5cFRWQVpsT2ZwY29zeHRUbFUyVnBvLTlGd9IBvgFBVV95cUxOVlRQYW5DSHl0aWllUi1jMVAwVHNxVS1fTWN5dVhzS1BRa0pTQXBLZGhSY2I1SmloVE9zUVhoa0R3ZFRfOXlSRWVnUHI5dmZLZlZiMTEzdWk5Si1KUFZ0SUdVaW44T2FtYXhEQ21ybVREcmF2MUpUa1pnb0dXUzV4SUZ1cHFKZWYwbkppa2Y2YkExbFlzTGlPbk9rYkxVa1pNRGdaRmxtd1NLakpUa2RJYWFSNTUwRXRWOGdNVlV3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "718bcefe3526",
+      "title": "Agravado pelo El Niño, calor extremo afeta a saúde dos trabalhadores e a economia - dw.com",
+      "published": "2026-12-21T20:51:10+00:00",
+      "summary": "Agravado pelo El Niño, calor extremo afeta a saúde dos trabalhadores e a economia&nbsp;&nbsp;dw.com",
+      "sources": [
+        {
+          "name": "dw.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkJBTlF3MkF3Zng4Q0VJWHN3MFViTU9pdTVNZXlUUE1vU3J1UEo0Umo2cVNNQ3VqZ214bEpsTTltcV9GdlVqNG9Wa0J6bGE5NjJ5bnVjaXA2WFlySEN0SkRjbHgwU0RrLXpNOFdxbnZWX1ZWUHdXZHVlY1NrTkdQTlJKOGN5YXUycV84dDlIZ0pJQ0Zwa2tpZGJ1Y0JicTlPa2tUc2d2bDB1Zw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a173be2bfad3",
       "title": "ONG critica fala de Lula sobre mpox e alerta para estigma - Poder360",
       "published": "2026-12-21T20:38:55+00:00",
-      "summary": "ONG critica fala de Lula sobre mpox e alerta para estigma&nbsp;&nbsp;Poder360Lula descarta cenário semelhante ao da Covid-19 com Mpox e afirma que não faltará vacina&nbsp;&nbsp;O GLOBOLula diz que não faltará vacina contra a mpox e que doença não é covid&nbsp;&nbsp;UOL NotíciasLula descarta pandemia de Mpox e promete vacinas para grupo de risco&nbsp;&nbsp;InfoMoneyJanones nega que Lula tenha relacionado mpox com gays: “Estão distorcendo”&nbsp;&nbsp;Metrópoles",
+      "summary": "ONG critica fala de Lula sobre mpox e alerta para estigma&nbsp;&nbsp;Poder360Lula descarta que haja pandemia de mpox e promete vacinas para todo o grupo de risco&nbsp;&nbsp;EstadãoLula descarta cenário semelhante ao da Covid-19 com Mpox e afirma que não faltará vacina&nbsp;&nbsp;O GLOBOJanones defende Lula após polêmica sobre mpox: \"estão distorcendo sua fala\"&nbsp;&nbsp;Congresso em FocoA mpox e as trevas do Planalto&nbsp;&nbsp;Jornal Opção",
       "sources": [
         {
           "name": "Poder360",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDBBN3B2ZFNSSUFKNGcwZmp3cm1ubTAyVmN5Qm0zMlpHRTlDVWM3NzRwaG4xV195VzN6OGIyYlAzdGVzSnlsZFZJcHZBQWtJWmJWUVFBcFEyeGNLTU5DMXJfLU51YTJwZi1pOFNBTjBRQzdlTDBHWFJaYWpxWjBObjE2bzRxdnhKMmdfZlZlazlVeHA0TFI2ZDM4U21xS0U?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "37a292693ce0",
-      "title": "Mpox na Paraíba: casos confirmados chegam a 119; João Pessoa concentra quase 73% das infecções - G1",
-      "published": "2026-12-21T20:07:46+00:00",
-      "summary": "Mpox na Paraíba: casos confirmados chegam a 119; João Pessoa concentra quase 73% das infecções&nbsp;&nbsp;G1Vacinação contra Mpox na Paraíba é atualizada para atender grupos prioritários; veja quem pode receber&nbsp;&nbsp;G1Paraíba chega a 119 casos confirmados de Mpox; João Pessoa concentra quase 73% das infecções&nbsp;&nbsp;Jornal da ParaíbaMpox na Paraíba: sintomas, vacinação e onde se vacinar&nbsp;&nbsp;Diário do SertãoCasos de Mpox aumentam 43,4% na Paraíba e números confirmados chegam a 11",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWNocUNwaV93NzRlMnpSNGV0MDZoYlNNNTVJVUpscDZQYzZ0MWk0RHhZTkJkSlNnazVoSGtoZFJ6VWVHRmlONG9jSlZsRE9QVDhTbFozbkw0SGZIc2pfeGFnRDlyeTFHa2g0NFhLQ1JTVTNaR00zVDVWUjNVOE9nODBXV1pnVFFqY2VCMnBYWjFVbUU1MUQwWWlvVmE2QWFuSDZpZjl0Y25JMTRUVFhmeDhCWmhxcWpMOGpqd2d0RktxR2tvRVFJTUxETzIta2prODRZQmdQai1oRTVRTEpSZVFuR2Zjc0kyZzNJ0gH6AUFVX3lxTFBoNEF6NTFJdG1vVVZoMGI4VUxhSWNsaFJnclZpVDVyQVJkWkgxUXVGM0VWVENvMUdQRkRJbTFpdnEzdkdTSmlWdmYtUWdoV3JSM3VNTUNoQzRfb240Z29XbzJEYjlLNzZtVDA2NkM2N2VpWWlzSmV6dVN1NG5SUnRuWk81UTNKUHBkRWdFMEhjR3l0UnpNUXowWGFKVWllM1htVEVuam94bjZQQnFuLXFLOTZ6Z2V1OV8wTTFhTUhhclJkZ2M5WFlCY3pUdy1iR28xUFM1b2Z1eHBkcnNiX3JpZm9nTExVU0I0MHRCWUg4SkRUbzZIamlxN1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1a2fce793cd3",
-      "title": "Exame descarta mpox em menina de três anos internada no Hospital Helvio Auto, em Maceió - TNH1",
-      "published": "2026-12-21T20:06:55+00:00",
-      "summary": "Exame descarta mpox em menina de três anos internada no Hospital Helvio Auto, em Maceió&nbsp;&nbsp;TNH1Alagoas tem um caso confirmado de mpox em 2026; cinco suspeitos são descartados&nbsp;&nbsp;TNH1Jornal da Mix: com seis casos suspeitos de Mpox em AL, infectologista alerta para sintomas e formas de prevenção&nbsp;&nbsp;GazetaWebRio Largo entra em alerta após relatos de pacientes com sintomas suspeitos de Mpox&nbsp;&nbsp;Rádio Sampaio FMExame descarta mpox em criança internada em Maceió&nbsp;&nb",
-      "sources": [
-        {
-          "name": "TNH1",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZF8wY09WRHkyRHFhd3lwRUFhd1JjMUYzRHR6WnVNaWhfSnZsOFFMeFB4SzF0WFp6YVM5M0NaUUZKd2pXZkZnak13bHd5Y0loVlA0dDRpcDBZeGFEcmVYZDA1UDlsU1dkUnB4c0pQTGd3VkJyT1RDRUVxbkpwYWdIdEtGUmw0d1U1QV9aZnByRWUtdGR2d0laQTVMNDZFbWdLMm1CbkpkY1p3Wmt3Rk4wQW9yVkp3VFM4NldzTHh2c0PSAbsBQVVfeXFMTUdEU1R6N2E3bFpOanBhbjJBMUFsMlR6cllhNnptY2NNandIWDJLZGx4eUNHWDVYQklsTTU3VGo1SEdnQ0JDZngzQUlMbzVkQTY1cklqaDZHaWwwNkctMzdUanF0S2YyU1hWbzJ3VWZZRTZfT3Q5WGpCM29rcXlxSFlYazZJZzY3Nl9VQ0RDaUVROHdZRWVjSkprcXpsUlQwcU5MaXlBbkRZQVdXaWlrSXg2WF9oRm05ZkdSNA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5cae40555649",
-      "title": "Mers-CoV: China registra 3 casos e 1 morte por coronavírus ligado a camelos - Metrópoles",
-      "published": "2026-12-21T18:33:00+00:00",
-      "summary": "Mers-CoV: China registra 3 casos e 1 morte por coronavírus ligado a camelos&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOby11M1ZlZl92SVdybm92SjRIMUx5b2sxXzhFTXBWMENmQzVXNHlPRnJvdmU3bVVzaUV1MzlDc0RmRC16Ynh1MVh2aG5VLXBhZzM2RWNVeExlc0VMNVFtUWo2NmRXdEFwRVpBR3BjRWN1bl93VVhhN3R3ekk0Y3ppbktlOUY2MFhmaHZuYmxQMlZpN0Y5NS1UQUhiRUJ3anl6LTl0VXBtLXZQX1E?oc=5"
         }
       ]
     },
@@ -174,30 +330,6 @@
       ]
     },
     {
-      "id": "23d51bf2a3a3",
-      "title": "Nova espécie de morcego é descoberta a partir de TCC de estudante brasileira; suspeita de quase 40 anos recebe confirmação - ND Mais",
-      "published": "2026-12-21T17:37:10+00:00",
-      "summary": "Nova espécie de morcego é descoberta a partir de TCC de estudante brasileira; suspeita de quase 40 anos recebe confirmação&nbsp;&nbsp;ND Mais",
-      "sources": [
-        {
-          "name": "ND Mais",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnBBQW9iazNrUlVBLVJzTE5EMDFsNjcybDcwdElzd0U3OXFCZm1sN1h0NGp1N2UxSWxsZEdpWXZYd1NkTGVuTDdGd1ZPQThyZng1VnJFaWJobl93TFNNVDlzaTJ0aldoNzFZS2JOZkptUnhfM0xXbVFtY2RYcXpZNUd6bzFDaE50MVc2TUxRR2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6bfdcbccc796",
-      "title": "Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril",
-      "published": "2026-12-21T17:33:06+00:00",
-      "summary": "Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz&nbsp;&nbsp;Assine AbrilADA reposiciona o tratamento farmacológico do diabetes&nbsp;&nbsp;Afya | HomeRemédio barato contra diabetes perde o primeiro lugar nos EUA, mas no SUS a troca esbarra na idade&nbsp;&nbsp;O TempoPor que o comprimido mais usado no tratamento do diabetes foi rebaixado em nova diretriz&nbsp;&nbsp;VEJAADA divulga diretriz de diabetes 2027 e amplia opções de tratamento&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Assine Abril",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a8581755d7fc",
       "title": "Pesquisadores passam 40 dias em reserva no interior de Goiás e encontram cobra tão rara que havia pouco mais de 10 exemplares nas coleções científicas do Brasil - Portal 6",
       "published": "2026-12-21T17:30:00+00:00",
@@ -206,6 +338,18 @@
         {
           "name": "Portal 6",
           "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSzlUeWpZQ0NDaWJ3bEpwYXdIemtuV19LclZnWXlETG1jRlB5cUtVRnJZRmhBd3BlMzBuZHdKeG4zeXp0bE9tRF81aTU4aWRnTU9oVEpNX2tmN2pqTHpabzdwWjNROGgtS3B2SGdYTUM5RjJRemJmMHVud0VfT0F4UE9EX1dOaXpFTENTYjhaYmVDbl9JVlR0T081ZTFEb1lIZW1HdDg2ZXFFaWZNTHlGMEt4U2tVMWNxeVVmcWJEZFkycDd0MWRDb0V3dHVKNHJQaEhQNFFCOTE2SkVILWxQQmQyQ3R6R0hnU2V6YmhsN1FMRXlGOVBzYzV2OWJHYnpNQjhRbzhHWExtaVphYmNzX3ZidnJPZEt5QjhhZkc1OUM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0692a9716317",
+      "title": "Biólogo de Sete Lagoas vence prêmio nacional por pesquisa com macacos - Sete Lagoas .com.br",
+      "published": "2026-12-21T17:22:00+00:00",
+      "summary": "Biólogo de Sete Lagoas vence prêmio nacional por pesquisa com macacos&nbsp;&nbsp;Sete Lagoas .com.br",
+      "sources": [
+        {
+          "name": "Sete Lagoas .com.br",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzcwWl9JVXVwRGNVZ3lfSTQ1MkVPRERWNEJPUU5ybjdFZVNKOUtuWG1meFFTQ3cwcVNseUZOU21ReXNiX0hFWnloNnRid2lRVUlSYzFUT1M2NGlXbGs0di1malFDZ1hhd0k4TVJ6VWJTS1lFMjdxbmRuN0NUQnBPWkJBOXRKaUxPSXhvbkJrQmdDV0hMZ1pxMVlSb2x6LTBkUWVEX1oxbDdtZzlGSGNjRDlyRzY?oc=5"
         }
       ]
     },
@@ -234,14 +378,26 @@
       ]
     },
     {
-      "id": "fe1d2532656f",
-      "title": "Estudo aponta diferença na sobrevivência de pacientes com câncer no SUS e na rede privada - A Gazeta",
-      "published": "2026-12-21T12:54:00+00:00",
-      "summary": "Estudo aponta diferença na sobrevivência de pacientes com câncer no SUS e na rede privada&nbsp;&nbsp;A Gazeta",
+      "id": "3420fc0b7977",
+      "title": "Opinião - Papo de Responsa: Perdeu peso e ganhou tristeza? - Folha de S.Paulo",
+      "published": "2026-12-21T14:34:00+00:00",
+      "summary": "Opinião - Papo de Responsa: Perdeu peso e ganhou tristeza?&nbsp;&nbsp;Folha de S.PauloComo dominar o lado mental do manejo do peso&nbsp;&nbsp;G1Opinião - Hélio Schwartsman: O jogo da fome&nbsp;&nbsp;Folha de S.PauloEmagrecer com saúde exige cuidados além dos medicamentos&nbsp;&nbsp;Portal A12Endocrinologista alerta para uso de canetas emagrecedoras sem acompanhamento médico&nbsp;&nbsp;ParaibaOnline",
       "sources": [
         {
-          "name": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2NQdnBsQXI4SUFLeHJTRUREWkw1dFRxUWNpNGtpU2hKVE9MQVZXQklzaENzbWpVZzd4aWxFYTJQYS04dkM4dGZZQkRxdGdCNWdZc3F5NnNidFR2Y2s4RS05MUtrUkdIQTZXWVl4aU9sOWlVY2Y0SUhJTWRRRUhzTVByNkxzb2JwcW5ZMnJid2lCMUhqRTFuNFlVZU9KVnBwUkMtMFFNNFFfek9haWw2QUpxcGVHQnR1MGRTcU1nUmttMl8xMThVTmt3?oc=5"
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjRjYTVaN0V2SjVwR3lGMzJISm9fTmRDdXF2NEI1ai1qZVZ0ODRidHB5c00tMlRCNk5zOUhUTWRyUnc3ODlkQ24tUkVMLW8zRER2emU0bnVObDQ0WXpnYlZYLTBKYmhiS29QTGZ5Ul9tM09YY2J1SnF4YV9CU1V2dFp2emhPWHZWWTNHZEYtX2Q0QTJteDUzem8tX3QwMXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "294cf4fbe8fb",
+      "title": "Professor da UFSC retira todas as toalhas de casa para proteger irmã da Mpox e conta como mudou sua rotina - NSC Total",
+      "published": "2026-12-21T12:38:45+00:00",
+      "summary": "Professor da UFSC retira todas as toalhas de casa para proteger irmã da Mpox e conta como mudou sua rotina&nbsp;&nbsp;NSC TotalProfessor de SC que faz 'diário' da mpox na web reorganizou casa para reduzir risco de contaminar irmã&nbsp;&nbsp;G1Professor de Florianópolis relata recuperação com mpox e denuncia ataques homofóbicos&nbsp;&nbsp;Diário do Centro do MundoIsolamento, feridas e onda de apoio: com mpox, empresário de MS faz vídeos sobre a doença e viraliza nas redes sociais&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "NSC Total",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUVVcjRvbGplSWcxdG15RTdoVWliZjVFcmRNUGFIN0l4bTduOFV0YklEbm93ZzhobVRDSnBDMlJ2ckNmV3pHZ0lBYkdEdzlHOF9BeVJCaGgxS1BYVnFBMUR4REN5bThxRlFZTHdFclozTkVqalNOcWVWMmNKa3hQZFh5eHdDSWVFTXFDcUpQMDFtYVdvTnotcVBpSkVNYXR2OTRnSGJqWG8wcVJ6blY2NHFfN0xxYVhQamxWNzFOZ0tnX21RMERfaWpteE41RGh5WkY4Mm5nbw?oc=5"
         }
       ]
     },
@@ -270,50 +426,14 @@
       ]
     },
     {
-      "id": "1f3d7ad34f63",
-      "title": "Como os médicos identificam que um paciente está correndo risco de morrer? - CNN Brasil",
-      "published": "2026-12-21T08:26:02+00:00",
-      "summary": "Como os médicos identificam que um paciente está correndo risco de morrer?&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1E2aXIzU3NUV2NmSTllbC1wYmpGRV9xcW0zSzgySVh5TU1pdGItdUoyaEhibXFpUDdGQmxYYnpVWDUxSm9XSUFKSFZVd3VIRWVNSUgwNDZaS1FodlR0YklxX1pFZFVyZTc2WmFnT1hvYW16TmFLamFURnB0YTRNeWNwbUJ0YUQ4NXlSVjZ6RDJrM2V3SHlUNzN1M2IyaFI3b1FrcDBqOVBMSnJwT1E?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d5535f00aebc",
       "title": "Você sabe o que tem no pão que compra no supermercado? Veja quais são os dez mais bem avaliados - Jornal Correio",
       "published": "2026-12-21T08:20:00+00:00",
-      "summary": "Você sabe o que tem no pão que compra no supermercado? Veja quais são os dez mais bem avaliados&nbsp;&nbsp;Jornal CorreioAditivos em pães: estudo acha média de 3,5 por produto no Brasil&nbsp;&nbsp;Terra",
+      "summary": "Você sabe o que tem no pão que compra no supermercado? Veja quais são os dez mais bem avaliados&nbsp;&nbsp;Jornal CorreioAditivos nos pães brasileiros: pesquisa Yuka e ranking de 10 pães&nbsp;&nbsp;www.guairanews.comAditivos em pães: estudo acha média de 3,5 por produto no Brasil&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Jornal Correio",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTZWSjE5NFMzdGJqM0RjUFNKRGN1SXVPZE0wdmVoRHRYQU5lTjJNSTgyeFNhOXhaOXNQdEM0by1LTC03YzNwMV9GRHJ2OFVXMnZCMUFVdkh6NVNtYUVsOWt4Mmp4WUhpVWlyazRaU0JldmlSODhvaXFLcWw5SmpiMXdDX1laVHVidllfNHc0QlZLV3BDbVBYLXJtYlNHa05vaWhEQ05zVmtZQk1Vanl4c1FrcmcwWkpQbFFYOG9OVU9seUFtNGZMMUpKZ2JRaHJ5dl8zUHZR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "929dd3a5caef",
-      "title": "Médicos injetam relaxante muscular no pênis para salvar paciente - Tribuna do Paraná",
-      "published": "2026-12-21T08:07:00+00:00",
-      "summary": "Médicos injetam relaxante muscular no pênis para salvar paciente&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMVFKY1NqQ1FyQ1lCdk5tT1VYM3g2NWVPcGVVTS1NRG1QeTRnQ292RWxZTXdmVThtMEo0TUwzbktTV1pZRXR2WDYwZWxQN1pkbTdsNWU3Q3pmcmlGMk5qdldNYzRBQ2h0RktfVDg5RVVRd2p3T0Q0S2E0Y1FKb1FxUlpiM3ZEZGRrNG5QTkZsak1EOEM4aWQ3VlV4YjlsU2g3U0hHQmROUFBHcHhqZFIwNDV30gG3AUFVX3lxTFBSTHgxV2VSWWZfQmhNVXlLMllrUXN1b3dsR3JkSUhWOVlfOGxIYlp5WG5zNDFrTENFemFabkY3bGNITTExRWRpVjJHQUE1Z1VydGdUd0xNa2xkSkF4Z0JfS0h0RVpQZ2JaZzNZNVMzWlJsaTdsOE81YWs3VHluS19Bd2M0dkFmNlRuV1luVTMyV1Nqalp2TnYySi1GV2FTSURFaUtpWGxsLWlNMzlPMVBCMzItOTh1OA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2440b59ad5d8",
-      "title": "Check-up: veja quais exames merecem atenção em cada fase da vida - Jornal Correio",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Check-up: veja quais exames merecem atenção em cada fase da vida&nbsp;&nbsp;Jornal CorreioO \"13º salário da saúde\": por que fazer um check-up agora custa menos do que tratar uma emergência em janeiro?&nbsp;&nbsp;Jornal do comércio do cearáCheck-up de fim de ano: exames sem indicação individualizada podem levar a investigações desnecessárias&nbsp;&nbsp;Estadão Blue StudioCheck-up de fim de ano exige atenção; saiba como evitar exames desnecessários&nbsp;&nbsp;Tribuna HojeCheck-up de fim e início d",
-      "sources": [
-        {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2ZHZW50cXhvR0k4Nk4wZkhJMy12S29OOWstMTZKRVdrTVdyQmhkSjFLVVRwM3VKamc3aVh0U3NSOC1xWUV5U0E1cTRuOFdEZFlJSl9kMF9ZVTF4NVVpQk4wR0ZLRk1xWjBrYkNxVkNhS1dMX0lDVkZiU1JfQnpnTVBJOWRRMG45ZDY1RVJDMFBVUkZaRXI2ZEtKSVdwTFFkajg5UU1BLUVjRUxF?oc=5"
         }
       ]
     },
@@ -330,78 +450,6 @@
       ]
     },
     {
-      "id": "923f95b887de",
-      "title": "Professor de SC que faz 'diário' da mpox na web reorganizou casa para reduzir risco de contaminar irmã - G1",
-      "published": "2026-12-21T07:00:00+00:00",
-      "summary": "Professor de SC que faz 'diário' da mpox na web reorganizou casa para reduzir risco de contaminar irmã&nbsp;&nbsp;G1Professor da UFSC retira todas as toalhas de casa para proteger irmã da Mpox e conta como mudou sua rotina&nbsp;&nbsp;NSC TotalProfessor de Florianópolis relata recuperação com mpox e denuncia ataques homofóbicos&nbsp;&nbsp;Diário do Centro do MundoIsolamento, feridas e onda de apoio: com mpox, empresário de MS faz vídeos sobre a doença e viraliza nas redes sociais&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTl1cnI5RDh4VUY3VWdBR05Ka2VOendWc3JPUDNwN180QXBjUWJMLWRwMVFMVXA4Q0pOVXlEaXJWbllBQTdESXNFY29LUk90WXF0eFU3SW1jd3lZcFdic0NjVFZDUFNlcENPeVdnV2R0MmY2Zm1JVTRoMXc4bkl6UlJZaHlxQ05QMGNmaUo1eVBQbTE3M3dudm5la3d5OHNOMUFaN2xrazBCQ3pobUxrNkpRUnlzcmVHME13TlRZYmRTRDZVZWJGSUNFdDLSAdsBQVVfeXFMTXJpUGxkNFk0QjJscHhndW1FVVRNeFgwdDBfMERGVFRnN2ZWeFNVNzVTVnJPd1NzOXNDcVdyOWVkaW8ybGNQcEpLb2VVUU1IZWk5VHV4TF9aWHd4MWtia3kxdDR1QmNHLVJ4V2VLS2xkYlVVNUFtZE5oQnM0M1RtdC1NX0xsNzAyd2l5QXJhcVZ1SjRadndueXNMUjdsZGxhUDBVczVEb2lDb3JEMnFrVlJuU3NxV2ZLNHB6VGFtZTFmUnY1VGJlcFctZFJaWTUxLTFSbWFkWDVaMERB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5ccec282c43f",
-      "title": "Ardência ao urinar após o sexo nem sempre é infecção urinária, diz médico - Metrópoles",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "Ardência ao urinar após o sexo nem sempre é infecção urinária, diz médico&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cf083d8c48db",
-      "title": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial - BBC",
-      "published": "2026-12-20T21:22:05+00:00",
-      "summary": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2cWZoTEpLVzRHOVZmSWdxeDI0OUp1QXhHLVh1YTl1OFRIMTRHR0NCNTliaFowYW96V3hzTjRubENlcnR4dTlqLTJMYnRUMGtjdDl6VnJVWEo5MGRQQlJMLUVDQdIBaEFVX3lxTE9NWWlLaGNsZERscTVKckZ1VGlTOFRHYkM4bVI2N1FHdkhTM2t2X2JSemdjRzRZYkQyZXo4TEJYVEJCQ3RYV00zbWNicXB4N0plTWw3M2thOGV5dk1fTW41ZlpUSHN4RFhF?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "953ffa715776",
-      "title": "Marie Curie, duas vezes vencedora do Prêmio Nobel: \"A vida não é fácil para ninguém, mas você precisa ter confiança e acreditar que tem um dom para alguma coisa\" - Minha Vida Saúde",
-      "published": "2026-12-20T20:04:17+00:00",
-      "summary": "Marie Curie, duas vezes vencedora do Prêmio Nobel: \"A vida não é fácil para ninguém, mas você precisa ter confiança e acreditar que tem um dom para alguma coisa\"&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TQS1US25UZjVQRlJqWUIwMTlqMmpkYkZMVko4YWZKclY0MG9hZVBVVlNQVUctSTZaV0dnNERIM2JPNDVyaGw1S3NOQmEtY3hUcW5xOUlFam01U2wtT1dUcNIBZkFVX3lxTE45WFpLUWxLX3lTM2dMeGw2RE52MmdrSG5iZ1VOVDFHVmhfWE5lS2YyYzlUVTg4dk80RHlvZHhxOTBfT1picUVYQlpnMkFfUHR4RE9mVTF5WnBTdVFyQ0QteC00OXVFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c0e4f128e355",
-      "title": "Primeiros sinais de alerta para o Alzheimer podem ser diferentes entre homens e mulheres, diz ciência - O GLOBO",
-      "published": "2026-12-20T15:52:18+00:00",
-      "summary": "Primeiros sinais de alerta para o Alzheimer podem ser diferentes entre homens e mulheres, diz ciência&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS2RUQjFIUzFRdzFRQzZNTjUyZVVqcWo0T2JOcnhoSDhhUHFjOF9QZDVuUEJfWW9OMmRoS1pZNGhLSjFqaHk5aTFmMWd3ZzFubV82SzVWVk5LVm0yWXdxaTVRSFg1M2R6Wm5wWmpzTVEzWVVMRUk2TnMyVTFVR3o4cHNydzFXNW9fTi1iZFdFRDA5NEI2N19PTXpVVzRESGQ3MkVscV82T0RxQlBWbENyM0llZFVOMFlnOXUwUFhGVno4cTJ2eGVfUU11aTJmMV9hMnJmamVVdlFVeGlOMGhXZ2pqaS1TYWJVNnNwUdIB-wFBVV95cUxPSXA5QXR4dG1SY25LcUU4UXg0ZXphaWhKUDdsY2dlODNHZ1lUeTQxdGwzeFVwbHpLNVAybEUtMHJ5dy1aVzNqb19Dc1FKNzRYSlNDY3FUVDNVQ3BsTlV0aE4weG5XVFdLY2l5V25iay16YTkyX1Y5b1Z6ZHVGQkNvOTVUd1ZsZWE4d2hNUkI3QVZ1OHVqNTJRXy1TNmdNYWZtd0Q2aUE3WGJUQkJQdDQzVW5FOUc5cFJSNklwLVJxMXVJbF9uUlZaNUpMLVVyWTdES0c0SGtYaXU0OUlOaWhJVW5YU2t5OW8td2M1UjNneEVKTVVPaUtXS05ZUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "202ddbccbfc5",
-      "title": "Atividade física na adolescência: estudo global traz dados que merecem atenção - Globo",
-      "published": "2026-12-20T14:52:46+00:00",
-      "summary": "Atividade física na adolescência: estudo global traz dados que merecem atenção&nbsp;&nbsp;Globo",
-      "sources": [
-        {
-          "name": "Globo",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN29uajl1UWNTclR3NVQyVmJ4dHUtNm1HSFY5RUllc3J4WjFlbThSOTJOOEdJZFV0THhoYWNfOGQzajh1clhTRkNWX0RXYWV5dGtHNGs4VU1DZG1ldUk3Qkg1VWVuZjVyTXVqX056Rk0zcDNzbjh5YjhEa0Nwd3A0TDJ5RUNXcEFSYkdJRTNLYmplaF92MWxnYXF3OVdxYmt3dS00UzNVWE80cTZJTTFlRHlVVURkYW9yeUV3YlJPei1feGg3bTJuekxMSFJKdWMwUUphZlNlZktRZW1xeFhQUkd0VmpORmZENXdMc9IB-wFBVV95cUxOQzZiemtvTVk5UnNCOXBHX2tYRElYd2NnVTlsXzdHUGJfVF9ZUUh3Z05fd2tMQ29Xd1JPUGVqdG9MaW9UTlRMX0R5TVZIU1ozQTl4dVdXRi1TU09BM3llQTZaSzFTQlhVRmRBZHV3ZEZ5OE14Z1lsTHU2cFdpRGswbmtLOTRTZXRPOVdFaVB6SDdWTGkyT05xUVc1dG9CdnRXT2o1dS1CQXp2QmQzSUNuOWthdjZrOXRWT0ZwblZ1UDZJeWZRYXVTZXVHNUo5d2JhU014NHA3Mk40ZDlmSlE4MHVEcTlHLThfNVNKdktMbEJSZTFpSmRxSnlNRQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5a9cdab217c6",
       "title": "Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse - O GLOBO",
       "published": "2026-12-20T14:35:38+00:00",
@@ -410,6 +458,18 @@
         {
           "name": "O GLOBO",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dc5e2d9e843b",
+      "title": "Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde",
+      "published": "2026-12-20T10:00:00+00:00",
+      "summary": "Menopausa precoce: mulheres relatam diagnóstico aos 30 anos&nbsp;&nbsp;iG SaúdeQuando o verão do El Niño encontra a menopausa: 4 cuidados para enfrentar o calor&nbsp;&nbsp;GloboMenopausa no verão: como lidar com fogachos, insônia e outros incômodos&nbsp;&nbsp;Assine AbrilOs desafios da menopausa nas festas de fim de ano&nbsp;&nbsp;FOLHAMAXComo aliviar os sintomas da menopausa no verão?&nbsp;&nbsp;O NORTÃO",
+      "sources": [
+        {
+          "name": "iG Saúde",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5"
         }
       ]
     },
@@ -438,26 +498,26 @@
       ]
     },
     {
-      "id": "a4699139f3f0",
-      "title": "A pandemia pode voltar? Infectologista explica aumento dos casos de Covid-19 - R7",
-      "published": "2026-12-19T05:00:01+00:00",
-      "summary": "A pandemia pode voltar? Infectologista explica aumento dos casos de Covid-19&nbsp;&nbsp;R7Somente em dezembro, Adamantina registra 162 casos positivos de Covid-19 e Secretaria de Saúde reforça medidas de prevenção&nbsp;&nbsp;Jornal InterativoMédico alerta para mudanças nos sintomas da Covid-19: “Parece uma gripe, mas é Covid”&nbsp;&nbsp;O Bom da NotíciaCasos de Covid-19 disparam em dezembro e Adamantina chega a 243 confirmações em 2026&nbsp;&nbsp;Impacto NotíciasAdamantina registra 162 casos de ",
-      "sources": [
-        {
-          "name": "R7",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEZnaHNPdWlUMTA0NmdkbzVvMTlpMWZpZ0pQQ1FlOFF5NUwzdHBHczZGZFN1Xzh6b0x4TWt4YzBEcl9sUmpNbno1MjBfV3d6R1AzbDljc0Z2Y05TMlBtbE16NFJnSFJuSUlkcWdkeUJOTVgtMUNfMERFX05QOV93ckFxMFpJQnNXbk40c0RibHhMeENFS0dEbmZvOXhqeFNjSHZVanU3N2l6b3hSS3pFSFkwaGplb2h5aEZHQw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "52590da4803a",
       "title": "Piauí chega a 25 casos confirmados de Mpox; bebê de 8 meses está entre os casos - CidadeVerde.com",
       "published": "2026-12-17T13:20:00+00:00",
-      "summary": "Piauí chega a 25 casos confirmados de Mpox; bebê de 8 meses está entre os casos&nbsp;&nbsp;CidadeVerde.comPiauí recebe 200 doses de vacina contra mpox; estado registrou 30 casos&nbsp;&nbsp;G1Bebê de 8 meses é internado com mpox em Teresina&nbsp;&nbsp;Folha de S.PauloJosé de Freitas descarta casos suspeitos de Mpox e confirma que não há registros da doença no município&nbsp;&nbsp;GP1Piauí recebe 200 doses de vacina contra Mpox e registra 30 casos em 2026&nbsp;&nbsp;CidadeVerde.com",
+      "summary": "Piauí chega a 25 casos confirmados de Mpox; bebê de 8 meses está entre os casos&nbsp;&nbsp;CidadeVerde.comMpox: Piauí recebeu 200 doses do imunizante para um público específico&nbsp;&nbsp;G1Piauí recebe 200 doses de vacina contra Mpox e registra 27 casos em 2026&nbsp;&nbsp;CidadeVerde.comBebê de 8 meses é internado com mpox em Teresina&nbsp;&nbsp;Folha de S.PauloJosé de Freitas descarta casos suspeitos de Mpox e confirma que não há registros da doença no município&nbsp;&nbsp;GP1",
       "sources": [
         {
           "name": "CidadeVerde.com",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHdoTmpMQm50dklKLWswa1lHUkpMdkhYLTcycW1FUjN0ZEdsZl9QeElYcFpqYUFQYV9kekVkMFQ2aVdWWWswRjVWOVVVOHZBR0hVWjJqYk5kYzF4aHlPUUpPSjlVS2V5VVV2WlNFdkVwQ1E0ZWprNXZXV0Z2azFTRTE2Y1dPSlhXcXNxNTBmY1dWZVpNWG5fX2UxdjA3WkVsZVRvSkpsTHBQSTBCVWpUUVlXbUZkSUVU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fb83494e3c8e",
+      "title": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas - BBC",
+      "published": "2026-12-17T08:53:38+00:00",
+      "summary": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas&nbsp;&nbsp;BBCVeja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2RDM4OFFuSDM0VWs0ZU9qUmpyZVFCZU5JcmpiNVo3a1p3MTNnLVNYQ1NKZHhOOGZBYng1V0xfbUlOdnYxUWNUeWUxTFp2Mno3WG92aDkxSFR0Y0ZzakxIRHJzMNIBaEFVX3lxTE5DdjMyQlRlcVE1Znl6QVpHbnkxOXJuVnFDTGJiTmtSZ1dCZ2oyVDFMNERwZ0tWbUY1YWdsQzdhT0VOcWlQNlZLS1JEbmJ2M1RkZlRJTW9YdjByNlpFY0FwNUxXQktTQUdw?oc=5"
         }
       ]
     }

@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre fibromialgia (fibromyalgia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre fibromialgia (fibromyalgia). 23 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre fibromialgia (fibromyalgia). 23 notícias, 2 medicamentos relacionados."
 permalink: /news/fibromyalgia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tem atualmente <strong>23 notícias</strong> e 3 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tem atualmente <strong>23 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

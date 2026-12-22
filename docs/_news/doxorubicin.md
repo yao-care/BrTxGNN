@@ -42,6 +42,26 @@ Esta página combina as indicações previstas por IA para Doxorubicin com as no
 
 ## Notícias relacionadas (50)
 
+### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+---
+
+### [Prevenir o câncer de pele vai além do protetor solar; veja cuidados no verão - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDVYX1l5NW9FUy1XaVNtSGJYNWxXNlNFNFhLcHdRblhwTnBDMHBUMDd3OFlCMzZtSEJmUkMxSUZJQVNGWWRZSlBOOTRGLUZiRld6Q2tyZ2VmVm43c3VzaVJqSHNHZV9MZWVIWFhtbEJ1bVdzUXlGdjg5TzZ5WG9GanFwU1lRTlFseHlzcWc1RkVqdmFjd2VEbG5JYVFkMXU0MkNrQ3dmaVhweUU5dFE2TGJ5dDdTN3ZPUVpTMg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDVYX1l5NW9FUy1XaVNtSGJYNWxXNlNFNFhLcHdRblhwTnBDMHBUMDd3OFlCMzZtSEJmUkMxSUZJQVNGWWRZSlBOOTRGLUZiRld6Q2tyZ2VmVm43c3VzaVJqSHNHZV9MZWVIWFhtbEJ1bVdzUXlGdjg5TzZ5WG9GanFwU1lRTlFseHlzcWc1RkVqdmFjd2VEbG5JYVFkMXU0MkNrQ3dmaVhweUU5dFE2TGJ5dDdTN3ZPUVpTMg?oc=5)
+
+---
+
 ### [Silvio Garattini, oncologista de 98 anos: "Os governos parecem mais interessados ​​em produzir câncer do que em zelar pelos interesses dos pacientes." - Minha Vida Saúde](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbld4NlRyRDZWT1QtMzZ3dmtSMHVfdFhxQWZLTEZKdU9EcjZOUF93RWV4dXZsallSbkRNSlJ5YXU1aTdUTFcwN2EtbmpfRDdQNEZZMVZFRHR3a1BmTXdfNtIBZkFVX3lxTE9KdUV2T0Y1YU53NS1wcW5jcUJOQzc1dTN2VE5tamF1MUl0S2hCTGQyTFZZby1MaGhhMVYxekFHX1Q4U0ZXSkJxbklmMXdnQXFyLU9vWkN2UUFYek0xeFJmRDVUNWdBQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">câncer</span>
@@ -519,26 +539,6 @@ Fonte: [ABC Agora](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jQXhXZHB2
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Vakinha](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV91azVkaFpPNTB1YWVvZllqRTJQZEVrQk9kOXUtSGV1LS0yX2lOcVJUQUN0bEd5cHMxenFEQzVIYzFvTE9TbVBPTGU3dVFkaTRvYzJqN2FRc3V5cDFrNDZrTkpPaVpYaWdBaEF1RXNQMnQyQmVQU094WnF3a1RHZWlvVUdiQXF3Q3JSUzY4eG9VcXZlZnMxcHgwZUQ2ZHZQdU1TdG1Zd2JKNUJjU0hNVjlIU3o?oc=5)
-
----
-
-### [Câncer medular da tireoide: Se uma pessoa for diagnosticada, é necessário avaliar o risco de toda a família.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY21maDVkdE5vQndIUEtfLTBuQllVaEN2eDdpcHVXYTZTOFFKSG1Wek54QW5IanVzTXc5a245ZDA1X0I3aUdRbHFEZlhlX3A4NE0zN3F4Z0lhcHVkcnJETTVoOWtJTmF6VzdIa2hzdkc2bF9iNEc5RVN6Q3JfT0EzVllXdk5IZE0xT1dkS1R1UGR2a3hiX2tUVTN2ZjY2eEdoeFE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY21maDVkdE5vQndIUEtfLTBuQllVaEN2eDdpcHVXYTZTOFFKSG1Wek54QW5IanVzTXc5a245ZDA1X0I3aUdRbHFEZlhlX3A4NE0zN3F4Z0lhcHVkcnJETTVoOWtJTmF6VzdIa2hzdkc2bF9iNEc5RVN6Q3JfT0EzVllXdk5IZE0xT1dkS1R1UGR2a3hiX2tUVTN2ZjY2eEdoeFE?oc=5)
-
----
-
-### [EUA aprovam primeiro exame de sangue para rastrear vários cânceres - UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
-
-2026-12-15 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGZHc2pQa2kwSWhMRnZtY0syeVM0NTRfd0ZMUGRVRTFjajkwcktSLWo5Q2FfdzJkSUdCUWhudVVFd3FfMDBFdkw3ZGVVZTJjMXlEM1B3TkNkLTB3S3FoOFNGVTBpSUZkS001S21YR3h3bkRBWTN3RmtKRUduNEwtcUdUWUFEVFlnS09jRnhrVUlONV9oVHg5aGY2MWdQOWhOZFVpS0VYQnJrOG94VzZ0bTVLRHY1MDdHRjVzWThZODc3YktSQ1BjTXphZXFPMzdTS0Vad1p5V00?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Nepafenaco?">
-<strong>Nepafenaco</strong> tem atualmente <strong>1 notícias</strong> e 10 indicações previstas.
+<strong>Nepafenaco</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Nepafenaco com as not
 <p><a href="{{ '/drugs/nepafenaco/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Com participação da Funed, pesquisa sobre doença ocular é uma das vencedoras do Prêmio Finep de Inovação 2026 - Agência Minas](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjBNMHA3RVNMOFVCTzBvT1FGR0NjMHN4RmxBeUp3Yjc2NGgzZHktWFBfUlFxTmpRN2VVSG9yc1hhNFRGMm1fakdId2IyQTNKelNoY1hoQXU4STZGVkZoaTJILWc3ZnpJVW5weDhtLWpMczR1MEZMYTJiY21UODE4ZFkwMGJKNzczck0tNU1IcWo1N0ZESldzMHp5d3E0bkxlak5qOXU0UFBqai01XzFiV3FkOUQwQlJCeUFZWFpTLVNPTXVzRWNPSFJmNHJGTkZfaFBSMVhRRm1JZkVXVVIyWDlNeG1ndw?oc=5)
+
+2026-12-19 <span class="news-drug-tag">CAPTOPRIL</span> <span class="news-indication-tag">Doença ocular</span>
+
+<span class="news-basis">Relação: “Doença ocular” → indicação prevista «doença ocular (eye disease)» (L5)</span>
+
+Fonte: [Agência Minas](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjBNMHA3RVNMOFVCTzBvT1FGR0NjMHN4RmxBeUp3Yjc2NGgzZHktWFBfUlFxTmpRN2VVSG9yc1hhNFRGMm1fakdId2IyQTNKelNoY1hoQXU4STZGVkZoaTJILWc3ZnpJVW5weDhtLWpMczR1MEZMYTJiY21UODE4ZFkwMGJKNzczck0tNU1IcWo1N0ZESldzMHp5d3E0bkxlak5qOXU0UFBqai01XzFiV3FkOUQwQlJCeUFZWFpTLVNPTXVzRWNPSFJmNHJGTkZfaFBSMVhRRm1JZkVXVVIyWDlNeG1ndw?oc=5)
+
+---
 
 ### [Editores genéticos compactos bloqueiam doença ocular sem cortar DNA - Tribuna do Paraná](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWh0MnV5OUh4dVVMcVFrSzQ4X3hwVzNZSlhXSzFWUDEyc29ETk01dFFmeU9MX1REZGdfNTh1ekFjd21fQmx1QjJIc0NZdndNWTk4RzBZUXdHZ2ZFN0FvYjdtelNkN2RUZzNab2RPWGRGWkRBcGdRZS1DNk9iZi1EdExydXlEY2xVTnRRSUFqT3JoaTR3Z3laMk51THRpaGdzMk0zZDJmbnFHWUhTZ0s5b1A3M0VuZ9IBuwFBVV95cUxPZV9KcUVyNWJVT2xiVEhKQklOcmNMLWtZbmtfbjNtbENvMTB4cEp3djNaMjBJQlNmbGY5SnBaYUttd201dVRfX3NSQThpbTNfc3N1QUdXU2laRDRtcjhNS2ZoR1RvSFlzdTAxM1RCTFhuV0t2d1hXZU5tdlhsYXpXSVJBV192eFQyRHM0UzlUcFM1Ry14ZGdWbUQ0X0ZvQ0Jtd1VBc3BfV1RObXBHZjFaeFFINFFFc3pfa0tF?oc=5)
 

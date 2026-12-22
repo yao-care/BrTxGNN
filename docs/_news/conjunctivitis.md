@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre Conjuntivite (conjunctivitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 7 notícias, 11 medicamentos relacionados."
+description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 7 notícias, 7 medicamentos relacionados."
 permalink: /news/conjunctivitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Conjuntivite (conjunctivitis)?">
-<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>7 notícias</strong> e 11 medicamentos relacionados.
+<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>7 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (37)
+
+### [Patos recebe dois selos do Ministério da Saúde por avanços na eliminação da transmissão vertical do HIV e das hepatites B e C - Blog Milton Figueiredo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Blog Milton Figueiredo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5)
+
+---
+
+### [Maranhão registra queda de 71,4% nos casos de aids em crianças menores de cinco anos - Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+---
+
+### [Bauru conquista reconhecimento máximo pela eliminação da transmissão vertical do HIV - Conexão Marília](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnBkRDNhRGg0RFhBSGlUTXdsSDJzVC1mZGZwQ0ppbHMzUnFQVlI0dUJVdy1hR1Z6bW1ZMXpoNEw4N2c4N3pkYU51RnZSVC1LN1pPZVhUZ1I3Q2JzR1RPNHR0YVdteDJ6Q2MtZXN4NnlMekJIMkZ1MjlLcV8zSWNyRkpaR19ZVW1sdkZ5NlVDdWVNMlZJblJJM2FUZFhiLVZoRVplbjFZRTE2clZybURYd2NpLXJ6MFVuM2ZqNEJORjZzZXJ1?oc=5)
+
+2026-12-21 <span class="news-indication-tag">transmissão vertical do HIV</span>
+
+<span class="news-basis">Relação: “transmissão vertical do HIV” → indicação prevista «congenital human immunodeficiency virus» (L5)</span>
+
+Fonte: [Conexão Marília](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnBkRDNhRGg0RFhBSGlUTXdsSDJzVC1mZGZwQ0ppbHMzUnFQVlI0dUJVdy1hR1Z6bW1ZMXpoNEw4N2c4N3pkYU51RnZSVC1LN1pPZVhUZ1I3Q2JzR1RPNHR0YVdteDJ6Q2MtZXN4NnlMekJIMkZ1MjlLcV8zSWNyRkpaR19ZVW1sdkZ5NlVDdWVNMlZJblJJM2FUZFhiLVZoRVplbjFZRTE2clZybURYd2NpLXJ6MFVuM2ZqNEJORjZzZXJ1?oc=5)
+
+---
+
+### [Marília não registra Aids infantil desde 2018, mas alta de HIV em gestantes preocupa - Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+---
 
 ### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
 

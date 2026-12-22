@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 32 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 34 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>32 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>34 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (34)
+
+### [Prestar atenção no trabalho e se sentir no limite pode ser sinal de ansiedade sem diagnóstico](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5)
+
+2026-12-22
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5)
+
+---
+
+### [Estudo de neurocientistas propõe novo caminho para diferenciar autismo de ansiedade social - Correio dos Municípios](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVnJBNFlDUzlHbzRScXBwTHpPOHppTHdCbm5fQnE1dWN2YlFCYmNhM25Xa3BFRGNaQ1dpczV3eXhPaHRCZkVYWVZaZWhBSFdUOGRnbl9sellxT05USThYRDlOYzhxZEd5MDJBcHo2NEpEcFVmekJiUklhY2U5Y2xmdlNCNHJyaTVoSzJ0S25kOUFiLVE3QzFWWm4wVWFjZlJiN09IV1ZfZFloY1otaVpmRGtSa2JCRGZtRUpiSjJ0VlUwbHFGS1d4Tms3U09oTVJUTHVwdV9xSTZZWW5aZEN3dThyLU1SR1o0?oc=5)
+
+2026-12-20
+
+Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVnJBNFlDUzlHbzRScXBwTHpPOHppTHdCbm5fQnE1dWN2YlFCYmNhM25Xa3BFRGNaQ1dpczV3eXhPaHRCZkVYWVZaZWhBSFdUOGRnbl9sellxT05USThYRDlOYzhxZEd5MDJBcHo2NEpEcFVmekJiUklhY2U5Y2xmdlNCNHJyaTVoSzJ0S25kOUFiLVE3QzFWWm4wVWFjZlJiN09IV1ZfZFloY1otaVpmRGtSa2JCRGZtRUpiSjJ0VlUwbHFGS1d4Tms3U09oTVJUTHVwdV9xSTZZWW5aZEN3dThyLU1SR1o0?oc=5)
+
+---
 
 ### [Autismo e ansiedade social têm sinais parecidos, mas causas diferentes - Bem Paraná](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGNoYm4xWi0xWWZyZ25vbWlfaUo0c0ZOOXAwVnRuWTNLQjJXUGRYaFV1WVoxMXZnbnJiQThGM1BKMG40eTJacUxjR2pwaWxOdUtKd3JVVjhKRDZaRktJTG5CVDJXaXJ6ODZGdXE3ZVNxZlNEOUF3ZzVERlQ2WlVSTU1iX3BLYzdCRjVfbG94eGVvbUdYVlREOFM0R1k4VEtJM3dJWVhjMU1NckdWdU15WWFGZmd3blFlanV4T2FvYURfd9IBxwFBVV95cUxQSXZkdmV2aHRXNzhqMHpJa0t1WHlDclZlSHdzS0JwaTFNRm9INjU0REM5V25VaGFKbmVZTXYyamlqWVQ2NGdlejgtNjltTW5mZU9DLVNzejJLYnk0NnltREhaMHhvTXFrSExKUU8yZC1uSnlUbHVkRkNvUDFlb1RBdnVhY3Z1YlBmaU0ta3pRV29vR3RFZk12UWRGS25BVWdqVlJQNkFRQVJISUI1SFRqNzNKQ0d5N21GZ0MxdkRTLXk4STlvSjJ3?oc=5)
 

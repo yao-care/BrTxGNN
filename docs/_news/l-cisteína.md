@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre L-Cisteína?">
-<strong>L-Cisteína</strong> tem atualmente <strong>10 notícias</strong> e 7 indicações previstas.
+<strong>L-Cisteína</strong> tem atualmente <strong>11 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para L-Cisteína com as no
 <p><a href="{{ '/drugs/l-cisteína/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">olho seco</span>
+
+<span class="news-basis">Relação: “olho seco” → indicação prevista «Síndrome do olho seco (dry eye syndrome)» (L5)</span>
+
+Fonte: [Paranashop](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
+
+---
 
 ### [Médico é indiciado por violação sexual de jovem que procurou UPA com dor de garganta em Palmas - AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
 

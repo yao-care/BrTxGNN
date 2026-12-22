@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 14 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
+
+### [Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
+
+2026-12-22
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
+
+---
 
 ### [Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5)
 

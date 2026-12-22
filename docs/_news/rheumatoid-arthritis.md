@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre artrite (rheumatoid arthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrite (rheumatoid arthritis). 5 notícias, 32 medicamentos relacionados."
+description: "Notícias de saúde sobre artrite (rheumatoid arthritis). 5 notícias, 28 medicamentos relacionados."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrite (rheumatoid arthritis)?">
-<strong>artrite (rheumatoid arthritis)</strong> tem atualmente <strong>5 notícias</strong> e 32 medicamentos relacionados.
+<strong>artrite (rheumatoid arthritis)</strong> tem atualmente <strong>5 notícias</strong> e 28 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

@@ -44,6 +44,16 @@ Esta página combina as indicações previstas por IA para Ifosfamida com as not
 
 ## Notícias relacionadas (50)
 
+### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+---
+
 ### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leucemia</span>
@@ -531,16 +541,6 @@ Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
 
 Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
-
----
-
-### [SBM alerta sobre riscos da terapia hormonal na menopausa em mulheres que já tiveram câncer de mama - Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
-
-Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
 
 ---
 

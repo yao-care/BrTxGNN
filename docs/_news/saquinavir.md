@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>24 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>26 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (26)
+
+### [Maranhão registra queda de 71,4% nos casos de aids em crianças menores de cinco anos - Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+---
+
+### [Marília não registra Aids infantil desde 2018, mas alta de HIV em gestantes preocupa - Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Marília Notícia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5)
+
+---
 
 ### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
 

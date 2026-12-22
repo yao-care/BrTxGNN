@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre insônia (insomnia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre insônia (insomnia). 7 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre insônia (insomnia). 9 notícias, 14 medicamentos relacionados."
 permalink: /news/insomnia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre insônia (insomnia)?">
-<strong>insônia (insomnia)</strong> tem atualmente <strong>7 notícias</strong> e 16 medicamentos relacionados.
+<strong>insônia (insomnia)</strong> tem atualmente <strong>9 notícias</strong> e 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «insônia» e li
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (9)
+
+### [Menopausa no verão: como lidar com fogachos, insônia e outros incômodos - Assine Abril](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR09TYlFTX1ZCY3JhdXh1WFREVnNBQW51eUlkZmhMZnBSS1I0blc5dnJNQUtIRmdtbDd6R3VzVExSN05uUlFENjNtS3NMeWdVUTFZWDdfbVc1SlJZa3YzbXY4WU1xdGF2bHBHNWZwZUxjVV9HdF9LMzVNblBiR0lOS3JQd3I2aElVaXh2X01vMEUzcENrakczOTRIU3Y3TERXazdaNnpWNmM4UQ?oc=5)
+
+2026-12-22
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR09TYlFTX1ZCY3JhdXh1WFREVnNBQW51eUlkZmhMZnBSS1I0blc5dnJNQUtIRmdtbDd6R3VzVExSN05uUlFENjNtS3NMeWdVUTFZWDdfbVc1SlJZa3YzbXY4WU1xdGF2bHBHNWZwZUxjVV9HdF9LMzVNblBiR0lOS3JQd3I2aElVaXh2X01vMEUzcENrakczOTRIU3Y3TERXazdaNnpWNmM4UQ?oc=5)
+
+---
+
+### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
+
+2026-12-20
+
+Fonte: [iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
+
+---
 
 ### [Tela, insônia e zolpidem: por que a Gen Z sonha dormir em 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5)
 

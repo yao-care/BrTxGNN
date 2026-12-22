@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>19 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (19)
 
 ### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
+
+---
+
+### [Justiça garante jornada reduzida a servidora para cuidar da mãe com esquizofrenia - Chuville Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relação: “esquizofrenia” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [Chuville Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5)
 
 ---
 
@@ -81,6 +91,16 @@ Fonte: [Juruá Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzdG
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRXhSWkpmNnlNTUZpZHFpeVBvQ0E0SW5rWVhaWVU1aXlEM05KTE5md3pIU082SHlZXzhuUHp3b1JuR25mS2FnaUZJZ0VBdFQyZmZOcDRmNlptVF9aT3IzQnBZQVRHS3c?oc=5)
+
+---
+
+### [Sem perder salário, servidora pública de Joinville reduz jornada de trabalho pela metade para cuidar da mãe com esquizofrenia - ND Mais](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE1IR1YwcXFYbVJic2RtLXpyN2xaVHM0N3lHVWYxX19COEYyRWZaMGtHQXdQbHlpZTU2S3Z5WUplZEJjTzJNQ1FKS1dKRVRfZUtndTI0dzRGWGNCalR0OXB3MGg0aUdWZ3RCM0o1Z2lMTVhqN1pyYXdDWXVkWmJNQ0VoMDRvNTBTUXlfREZQNkRGWl81RThRWlM2UnRwaXVUdnpR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relação: “esquizofrenia” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE1IR1YwcXFYbVJic2RtLXpyN2xaVHM0N3lHVWYxX19COEYyRWZaMGtHQXdQbHlpZTU2S3Z5WUplZEJjTzJNQ1FKS1dKRVRfZUtndTI0dzRGWGNCalR0OXB3MGg0aUdWZ3RCM0o1Z2lMTVhqN1pyYXdDWXVkWmJNQ0VoMDRvNTBTUXlfREZQNkRGWl81RThRWlM2UnRwaXVUdnpR?oc=5)
 
 ---
 

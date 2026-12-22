@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 31 notícias, 13 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 31 notícias, 11 medicamentos relacionados."
 permalink: /news/gout/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 13 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

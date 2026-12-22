@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hidroxiureia?">
-<strong>Hidroxiureia</strong> tem atualmente <strong>28 notícias</strong> e 6 indicações previstas.
+<strong>Hidroxiureia</strong> tem atualmente <strong>29 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para Hidroxiureia com as n
 <p><a href="{{ '/drugs/hidroxiureia/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (29)
+
+### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+---
 
 ### [Estudo mostra os sintomas mais comuns de câncer colorretal em jovens; confira lista - O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtlNC1DMG1CVzhWRnNiSk9HN2hMSUpCenZtc0VibVcyUW5TWWxUNmxQV21ScExYWDJ2d1pVU0lGbUE3S1VJZWRHd1plYnBVRjQ5ZjRuQlZ1Qnc3ekRSeGU3RjdIOXcxMm1kQW9JSVU2N0l1bERFTS1IUDJhd3Q4Wmw1bGVjcWtpYmc5dXdXZllOUUt2VDdRdHpzTndlYm42UkpHYTdna0ZuOXlBUWRfMDdkX2tLdC1SYjVHOXlqOGkzbER2RVdfeEFGel8tTTFGRVJxT9IB4wFBVV95cUxQR2NWVEZXTHVUemp1dmxka2wyQ0FJdm8zeTRfY2F0REJFT3d4TGNrZlZoZVMwSGtwcnhicTBfd19OWjNubi1HZnVVa2NrdVd0NE1HWlJCeUY2d0Z4V3d1QjNVWVRycXFZRUZMNzNpM20wWkhyYkJHNVkzZ2xXUFN4MGVUWVNHZjNWeHBsMllGamNVSW4wSUdvUTZENU90TFhGUGJndnc3cmRhX1hHWDhqbE1qdEZuenNoUmxVTlFrOS1LczhkVmtfd3NhTGRZS2FBNjN1SEQxaGptZk9QS1NhWUxmMA?oc=5)
 

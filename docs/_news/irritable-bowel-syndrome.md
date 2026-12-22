@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre Síndrome do intestino irritável (irritable bowel syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Síndrome do intestino irritável (irritable bowel syndrome). 1 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre Síndrome do intestino irritável (irritable bowel syndrome). 1 notícias, 9 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Síndrome do intestino irritável (irritable bowel syndrome)?">
-<strong>Síndrome do intestino irritável (irritable bowel syndrome)</strong> tem atualmente <strong>1 notícias</strong> e 10 medicamentos relacionados.
+<strong>Síndrome do intestino irritável (irritable bowel syndrome)</strong> tem atualmente <strong>1 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

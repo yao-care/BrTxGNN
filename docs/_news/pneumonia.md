@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre infecção pulmonar (pneumonia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre infecção pulmonar (pneumonia). 18 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção pulmonar (pneumonia). 18 notícias, 1 medicamentos relacionados."
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre infecção pulmonar (pneumonia)?">
-<strong>infecção pulmonar (pneumonia)</strong> tem atualmente <strong>18 notícias</strong> e 2 medicamentos relacionados.
+<strong>infecção pulmonar (pneumonia)</strong> tem atualmente <strong>18 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

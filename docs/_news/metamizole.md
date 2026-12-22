@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Metamizole. 9 indicações previstas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Metamizole?">
-<strong>Metamizole</strong> tem atualmente <strong>36 notícias</strong> e 9 indicações previstas.
+<strong>Metamizole</strong> tem atualmente <strong>38 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Metamizole com as not
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (38)
+
+### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+---
 
 ### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
 
@@ -130,6 +140,16 @@ Fonte: [Repórter Naressi](https://news.google.com/rss/articles/CBMikwJBVV95cUxN
 <span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGN5Mng2R0U0d0FDODhKZFdrZDdfRXZIZS1vZEVieEVuSFNSVW9KYkdsZEJwT2o3Mld0ZXNqT25ZbjRib2NERHUybmtJdkZrdTRNQ2JDSWk0S1pCSXhnOE9Odk9sLUp6TFZ4Y0xSNWw5U2tUOEU5MndWdFhjZFRvclItYXFWaERmS1VTR01HTGVLWkk?oc=5)
+
+---
+
+### [Tendinite pode ser agravada por movimentos repetitivos e postura inadequada](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre psicose (schizophrenia)"
+title: "Notícias sobre esquizofrenia (schizophrenia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre psicose (schizophrenia). 1 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre esquizofrenia (schizophrenia). 3 notícias, 4 medicamentos relacionados."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-22
 ---
 
-# Notícias sobre psicose (schizophrenia)
+# Notícias sobre esquizofrenia (schizophrenia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre psicose (schizophrenia)?">
-<strong>psicose (schizophrenia)</strong> tem atualmente <strong>1 notícias</strong> e 4 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre esquizofrenia (schizophrenia)?">
+<strong>esquizofrenia (schizophrenia)</strong> tem atualmente <strong>3 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «psicose» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «esquizofrenia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «psicose» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (3)
+
+### [Justiça garante jornada reduzida a servidora para cuidar da mãe com esquizofrenia - Chuville Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5)
+
+2026-12-17
+
+Fonte: [Chuville Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5)
+
+---
+
+### [Sem perder salário, servidora pública de Joinville reduz jornada de trabalho pela metade para cuidar da mãe com esquizofrenia - ND Mais](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE1IR1YwcXFYbVJic2RtLXpyN2xaVHM0N3lHVWYxX19COEYyRWZaMGtHQXdQbHlpZTU2S3Z5WUplZEJjTzJNQ1FKS1dKRVRfZUtndTI0dzRGWGNCalR0OXB3MGg0aUdWZ3RCM0o1Z2lMTVhqN1pyYXdDWXVkWmJNQ0VoMDRvNTBTUXlfREZQNkRGWl81RThRWlM2UnRwaXVUdnpR?oc=5)
+
+2026-12-16
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE1IR1YwcXFYbVJic2RtLXpyN2xaVHM0N3lHVWYxX19COEYyRWZaMGtHQXdQbHlpZTU2S3Z5WUplZEJjTzJNQ1FKS1dKRVRfZUtndTI0dzRGWGNCalR0OXB3MGg0aUdWZ3RCM0o1Z2lMTVhqN1pyYXdDWXVkWmJNQ0VoMDRvNTBTUXlfREZQNkRGWl81RThRWlM2UnRwaXVUdnpR?oc=5)
+
+---
 
 ### [A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndGZpckJESTdWYkZ3eXBkLTBrZldNS29iN0xJLVRXcEw1aHZ5UkdKc2Y3WWh3QmlleGUxNlRhb0FuQUhxclduQnNwM0xaQkdQUy0yX3BDNzZHSTlsQ2EzMmNzVdIBaEFVX3lxTE1WczZ0dUg4UGJTWGd2MlpoS2MwWWEycG5PU1BjOE1iWWdsRWowZHNtMlBTOXVrd2RjaE5Fbl9lNXdIbHpxNW8xMm54MWZiZTZmY3puU1FCamljQ0hCbW9DX2d0XzhXVF9K?oc=5)
 

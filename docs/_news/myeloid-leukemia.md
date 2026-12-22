@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre leucemia (myeloid leukemia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre leucemia (myeloid leukemia). 42 notícias, 15 medicamentos relacionados."
+description: "Notícias de saúde sobre leucemia (myeloid leukemia). 42 notícias, 13 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre leucemia (myeloid leukemia)?">
-<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>42 notícias</strong> e 15 medicamentos relacionados.
+<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>42 notícias</strong> e 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

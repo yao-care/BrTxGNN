@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre espinhas (acne)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre espinhas (acne). 17 notícias, 17 medicamentos relacionados."
+description: "Notícias de saúde sobre espinhas (acne). 17 notícias, 16 medicamentos relacionados."
 permalink: /news/acne/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre espinhas (acne)?">
-<strong>espinhas (acne)</strong> tem atualmente <strong>17 notícias</strong> e 17 medicamentos relacionados.
+<strong>espinhas (acne)</strong> tem atualmente <strong>17 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

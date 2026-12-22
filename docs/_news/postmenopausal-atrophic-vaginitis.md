@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis). 1 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis). 1 notícias, 11 medicamentos relacionados."
 permalink: /news/postmenopausal-atrophic-vaginitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)?">
-<strong>síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)</strong> tem atualmente <strong>1 notícias</strong> e 14 medicamentos relacionados.
+<strong>síndrome geniturinária da menopausa (postmenopausal atrophic vaginitis)</strong> tem atualmente <strong>1 notícias</strong> e 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

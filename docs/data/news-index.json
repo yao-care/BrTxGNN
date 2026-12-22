@@ -1,59 +1,157 @@
 {
-  "generated": "2026-12-22T14:32:38.506382+00:00",
-  "count": 751,
+  "generated": "2026-12-22T23:29:55.974276+00:00",
+  "count": 774,
   "news": [
     {
-      "id": "c45bb5c5d9e9",
-      "title": "Estudantes goianos desenvolvem solução contra tabagismo e disputam vaga em feira internacional de ciências - Jornal Opção",
-      "published": "2026-12-21T18:59:00+00:00",
+      "id": "677ccf70cb3a",
+      "title": "Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias",
+      "published": "2026-12-22T18:19:54+00:00",
       "sources": [
         {
-          "name": "Jornal Opção",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5"
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
+          "name": "generic_cancer",
+          "keyword": "câncer",
           "related_drugs": [
             {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "câncer de mama",
+          "related_drugs": [
+            {
+              "slug": "bicalutamida",
+              "name": "BICALUTAMIDA",
+              "url": "/drugs/bicalutamida/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "hidroxiureia",
+              "name": "Hidroxiureia",
+              "url": "/drugs/hidroxiureia/"
+            },
+            {
+              "slug": "ifosfamida",
+              "name": "Ifosfamida",
+              "url": "/drugs/ifosfamida/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
             }
           ]
         }
       ]
     },
     {
-      "id": "6bfdcbccc796",
-      "title": "Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril",
-      "published": "2026-12-21T17:33:06+00:00",
+      "id": "587c6e0a605d",
+      "title": "Prevenir o câncer de pele vai além do protetor solar; veja cuidados no verão - Portal Drauzio Varella",
+      "published": "2026-12-22T18:04:26+00:00",
       "sources": [
         {
-          "name": "Assine Abril",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ccc3d4825bac",
-      "title": "Silvio Garattini, oncologista de 98 anos: \"Os governos parecem mais interessados ​​em produzir câncer do que em zelar pelos interesses dos pacientes.\" - Minha Vida Saúde",
-      "published": "2026-12-21T16:04:17+00:00",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbld4NlRyRDZWT1QtMzZ3dmtSMHVfdFhxQWZLTEZKdU9EcjZOUF93RWV4dXZsallSbkRNSlJ5YXU1aTdUTFcwN2EtbmpfRDdQNEZZMVZFRHR3a1BmTXdfNtIBZkFVX3lxTE9KdUV2T0Y1YU53NS1wcW5jcUJOQzc1dTN2VE5tamF1MUl0S2hCTGQyTFZZby1MaGhhMVYxekFHX1Q4U0ZXSkJxbklmMXdnQXFyLU9vWkN2UUFYek0xeFJmRDVUNWdBQQ?oc=5"
+          "name": "Portal Drauzio Varella",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDVYX1l5NW9FUy1XaVNtSGJYNWxXNlNFNFhLcHdRblhwTnBDMHBUMDd3OFlCMzZtSEJmUkMxSUZJQVNGWWRZSlBOOTRGLUZiRld6Q2tyZ2VmVm43c3VzaVJqSHNHZV9MZWVIWFhtbEJ1bVdzUXlGdjg5TzZ5WG9GanFwU1lRTlFseHlzcWc1RkVqdmFjd2VEbG5JYVFkMXU0MkNrQ3dmaVhweUU5dFE2TGJ5dDdTN3ZPUVpTMg?oc=5"
         }
       ],
       "keywords": [
@@ -147,13 +245,233 @@
       ]
     },
     {
-      "id": "fe1d2532656f",
-      "title": "Estudo aponta diferença na sobrevivência de pacientes com câncer no SUS e na rede privada - A Gazeta",
-      "published": "2026-12-21T12:54:00+00:00",
+      "id": "a817473d90d7",
+      "title": "Patos recebe dois selos do Ministério da Saúde por avanços na eliminação da transmissão vertical do HIV e das hepatites B e C - Blog Milton Figueiredo",
+      "published": "2026-12-22T17:02:54+00:00",
       "sources": [
         {
-          "name": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2NQdnBsQXI4SUFLeHJTRUREWkw1dFRxUWNpNGtpU2hKVE9MQVZXQklzaENzbWpVZzd4aWxFYTJQYS04dkM4dGZZQkRxdGdCNWdZc3F5NnNidFR2Y2s4RS05MUtrUkdIQTZXWVl4aU9sOWlVY2Y0SUhJTWRRRUhzTVByNkxzb2JwcW5ZMnJid2lCMUhqRTFuNFlVZU9KVnBwUkMtMFFNNFFfek9haWw2QUpxcGVHQnR1MGRTcU1nUmttMl8xMThVTmt3?oc=5"
+          "name": "Blog Milton Figueiredo",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c230f8a8fe2",
+      "title": "Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias",
+      "published": "2026-12-22T16:55:25+00:00",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "532d72e17962",
+      "title": "Menopausa no verão: como lidar com fogachos, insônia e outros incômodos - Assine Abril",
+      "published": "2026-12-22T15:06:00+00:00",
+      "sources": [
+        {
+          "name": "Assine Abril",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR09TYlFTX1ZCY3JhdXh1WFREVnNBQW51eUlkZmhMZnBSS1I0blc5dnJNQUtIRmdtbDd6R3VzVExSN05uUlFENjNtS3NMeWdVUTFZWDdfbVc1SlJZa3YzbXY4WU1xdGF2bHBHNWZwZUxjVV9HdF9LMzVNblBiR0lOS3JQd3I2aElVaXh2X01vMEUzcENrakczOTRIU3Y3TERXazdaNnpWNmM4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insônia",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "ALPRAZOLAM",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "armodafinil",
+              "name": "Armodafinil",
+              "url": "/drugs/armodafinil/"
+            },
+            {
+              "slug": "carisoprodol",
+              "name": "CARISOPRODOL",
+              "url": "/drugs/carisoprodol/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "CLONAZEPAM",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clordiazepóxido",
+              "name": "Clordiazepóxido",
+              "url": "/drugs/clordiazepóxido/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "MIDAZOLAM",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "thiocolchicoside",
+              "name": "Thiocolchicoside",
+              "url": "/drugs/thiocolchicoside/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd0f3730bc59",
+      "title": "Prestar atenção no trabalho e se sentir no limite pode ser sinal de ansiedade sem diagnóstico",
+      "published": "2026-12-22T10:26:49+00:00",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fedce7aa92ab",
+      "title": "Maranhão registra queda de 71,4% nos casos de aids em crianças menores de cinco anos - Diário Sul Maranhense",
+      "published": "2026-12-21T22:40:09+00:00",
+      "sources": [
+        {
+          "name": "Diário Sul Maranhense",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c45bb5c5d9e9",
+      "title": "Estudantes goianos desenvolvem solução contra tabagismo e disputam vaga em feira internacional de ciências - Jornal Opção",
+      "published": "2026-12-21T18:59:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal Opção",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53688a888417",
+      "title": "Cíntia Lima chama relato de Pedro Bial sobre tabagismo de “necessário”",
+      "published": "2026-12-21T18:43:08+00:00",
+      "sources": [
+        {
+          "name": "Band",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTG11VTZtNHlOOFhhelBDTUFIdzRJTldzcTFEZGhiODVMRTdEWTZXYUNXSWRrSjF1UGxKU1NVNS10cU9EX1NvWkRLNUJ0a0lGS1RPdG5BRFN5U1dOWWRfdi1YUS1Damx2Nm0yTzNsQVExOVZUVDlOMmdWcGFnSk9pRHlybnpMZ1NrQkNKTU41UndlYjNLOU1NWEdtT0htYVAyVFJxVmZLR01lMnl2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccc3d4825bac",
+      "title": "Silvio Garattini, oncologista de 98 anos: \"Os governos parecem mais interessados ​​em produzir câncer do que em zelar pelos interesses dos pacientes.\" - Minha Vida Saúde",
+      "published": "2026-12-21T16:04:17+00:00",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbld4NlRyRDZWT1QtMzZ3dmtSMHVfdFhxQWZLTEZKdU9EcjZOUF93RWV4dXZsallSbkRNSlJ5YXU1aTdUTFcwN2EtbmpfRDdQNEZZMVZFRHR3a1BmTXdfNtIBZkFVX3lxTE9KdUV2T0Y1YU53NS1wcW5jcUJOQzc1dTN2VE5tamF1MUl0S2hCTGQyTFZZby1MaGhhMVYxekFHX1Q4U0ZXSkJxbklmMXdnQXFyLU9vWkN2UUFYek0xeFJmRDVUNWdBQQ?oc=5"
         }
       ],
       "keywords": [
@@ -474,30 +792,106 @@
       ]
     },
     {
-      "id": "5ccec282c43f",
-      "title": "Ardência ao urinar após o sexo nem sempre é infecção urinária, diz médico",
-      "published": "2026-12-21T05:00:00+00:00",
+      "id": "6e7540c1da1b",
+      "title": "Bauru conquista reconhecimento máximo pela eliminação da transmissão vertical do HIV - Conexão Marília",
+      "published": "2026-12-21T03:26:39+00:00",
       "sources": [
         {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5"
+          "name": "Conexão Marília",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnBkRDNhRGg0RFhBSGlUTXdsSDJzVC1mZGZwQ0ppbHMzUnFQVlI0dUJVdy1hR1Z6bW1ZMXpoNEw4N2c4N3pkYU51RnZSVC1LN1pPZVhUZ1I3Q2JzR1RPNHR0YVdteDJ6Q2MtZXN4NnlMekJIMkZ1MjlLcV8zSWNyRkpaR19ZVW1sdkZ5NlVDdWVNMlZJblJJM2FUZFhiLVZoRVplbjFZRTE2clZybURYd2NpLXJ6MFVuM2ZqNEJORjZzZXJ1?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "infecção urinária",
+          "name": "congenital human immunodeficiency virus",
+          "keyword": "transmissão vertical do HIV",
           "related_drugs": [
             {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
-            },
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3ac022306af",
+      "title": "Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação – Jornal da USP - Jornal Impresso Brasil",
+      "published": "2026-12-20T19:28:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal Impresso Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVhva3d1WWItbUl1ell1eXdYMmc5TDF5bGlTZ1VfRTNOZ1lyeHVmZF9VWk9LYnVvZ1UtX1hINWZ2UnkwVEFZYnVUcVh5cjBrV244aklSM0FHWlVULTVXX1ZncHZDODFPQmhIQWFYQjVCS21NY1JWbHQ3alBnNmNBQTlxNVBKSTRKdVlqUUhQX093dFRnNTJNaEVKa25nRXJaT1UzaXdZRG9qM0NZOG5wUVNMUmhvd2JrTGxJcGZWZmIwUXhUU0dzeExxcmZPdzNHSjA4S3FnV09aRUlQWFFRbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
             {
-              "slug": "oxacillin",
-              "name": "Oxacillin",
-              "url": "/drugs/oxacillin/"
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "752f3dd2ee20",
+      "title": "Estudo de neurocientistas propõe novo caminho para diferenciar autismo de ansiedade social - Correio dos Municípios",
+      "published": "2026-12-20T15:37:03+00:00",
+      "sources": [
+        {
+          "name": "Correio dos Municípios",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVnJBNFlDUzlHbzRScXBwTHpPOHppTHdCbm5fQnE1dWN2YlFCYmNhM25Xa3BFRGNaQ1dpczV3eXhPaHRCZkVYWVZaZWhBSFdUOGRnbl9sellxT05USThYRDlOYzhxZEd5MDJBcHo2NEpEcFVmekJiUklhY2U5Y2xmdlNCNHJyaTVoSzJ0S25kOUFiLVE3QzFWWm4wVWFjZlJiN09IV1ZfZFloY1otaVpmRGtSa2JCRGZtRUpiSjJ0VlUwbHFGS1d4Tms3U09oTVJUTHVwdV9xSTZZWW5aZEN3dThyLU1SR1o0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "ansiedade",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19c712bb72c0",
+      "title": "Marília não registra Aids infantil desde 2018, mas alta de HIV em gestantes preocupa - Marília Notícia",
+      "published": "2026-12-20T14:39:07+00:00",
+      "sources": [
+        {
+          "name": "Marília Notícia",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGFLeFpybHlpdUpQNnZWUUxCZ1c2aTB0WkF0a1NrQ250QnF3c3EwOF8xX2tVYWdsUnMwRU9RSUFHSmFIZGJtRnZERXlhNnFud3BqZFNOXzNLc0VZdE5FSk9LWHhUZ1l2bV9iQkZSX0U1VXdCZnEtNUJ0d3pBVnZQOHQ0TlZYazhxTnpRbjVWVHBEWlYybHhmSGM0c2F5S084YUE0a3EybkVFa282eHlRU3IxUzZrNTRnS0p4cXhHZEhzb3pFd1hGbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -646,6 +1040,93 @@
       ]
     },
     {
+      "id": "dc5e2d9e843b",
+      "title": "Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde",
+      "published": "2026-12-20T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "iG Saúde",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insônia",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "ALPRAZOLAM",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "armodafinil",
+              "name": "Armodafinil",
+              "url": "/drugs/armodafinil/"
+            },
+            {
+              "slug": "carisoprodol",
+              "name": "CARISOPRODOL",
+              "url": "/drugs/carisoprodol/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "CLONAZEPAM",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clordiazepóxido",
+              "name": "Clordiazepóxido",
+              "url": "/drugs/clordiazepóxido/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "MIDAZOLAM",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "thiocolchicoside",
+              "name": "Thiocolchicoside",
+              "url": "/drugs/thiocolchicoside/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausa precoce",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "b4c084c46d36",
       "title": "Tela, insônia e zolpidem: por que a Gen Z sonha dormir em 2027",
       "published": "2026-12-20T08:40:00+00:00",
@@ -710,6 +1191,537 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79037ad3c64c",
+      "title": "Implante ocular brasileiro que dispensa semanas de remédios contra toxoplasmose vence Prêmio Finep 2026 - CPG Click Petróleo e Gás",
+      "published": "2026-12-19T15:09:00+00:00",
+      "sources": [
+        {
+          "name": "CPG Click Petróleo e Gás",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVUdSZEhZU3FoLTRSSEVIVTc3V09jSllURzJ3emRySDA3dGJ0UVVFTzFRMEM2ZjJ3Z1plNWlyRm9TVEtTZjdwY3pnS09YRjh2ZEpXYW1SdENZOFZjSmRqU3VIb3VzOHk3aTB0d0E0VGZSYkVvQ2JDbmhEZTJ0TnRFSko2R09iNmtkRlQ3cWswODhheEFkczFnNzJHU2dQNm0wd0RZVlM5Ti1fNDM5Uk9rRnVqQXNkMlN2bXdROWVpb1ZMT3RtdzQ4X1NqZWdhdEVjYThQMTJNV2tzS0lLRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
+            {
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b94013164191",
+      "title": "Implante da USP menor que um grão de arroz para tratar toxoplasmose ocular ganha prêmio nacional de inovação - Engenharia é",
+      "published": "2026-12-19T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Engenharia é",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3BwdTBCSXd2QjZrOUVaSFBfVVNfbTZlSUtuVTdxck1QdzBlZExXXzc5TXNnOGUtaVlPLTE3UnFybmp1Z1A3c2VHaGtOY2c2SzFLc182Ym1sY3daYjgwWTN0X0N4dEk4enBkcFhCWTNObEk1VUljXzdqYzRKaGprVjVKUFQ3N2RUakZHOVNxem9CbHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
+            {
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e1a2af71825",
+      "title": "Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano",
+      "published": "2026-12-19T11:58:02+00:00",
+      "sources": [
+        {
+          "name": "Paranashop",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "olho seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cisteína",
+              "name": "L-Cisteína",
+              "url": "/drugs/l-cisteína/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "578b1d133a3a",
+      "title": "Estudantes de medicina estão aplicando inteligência artificial na luta contra o tabagismo.",
+      "published": "2026-12-19T10:35:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVdBUVFLZjBUMjNLOFlwelV4UVpnRk5IUmpvOHUzTER4d2h1Tkp3MXRwT0l1cUNTTTFsdzMweWQ0OHc2UzFXZHBjNnUyeG1ERHNCclIxd1NxWlFIZmR5dFQ0TlNWV2Nmb2xib3JGZWlUUXpBSUZ0d29LVmN3Wmg5dDlBa2twS1lEWmFCUDhWeF9XNmZU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68ed1698d6f2",
+      "title": "Com participação da Funed, pesquisa sobre doença ocular é uma das vencedoras do Prêmio Finep de Inovação 2026 - Agência Minas",
+      "published": "2026-12-19T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Agência Minas",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjBNMHA3RVNMOFVCTzBvT1FGR0NjMHN4RmxBeUp3Yjc2NGgzZHktWFBfUlFxTmpRN2VVSG9yc1hhNFRGMm1fakdId2IyQTNKelNoY1hoQXU4STZGVkZoaTJILWc3ZnpJVW5weDhtLWpMczR1MEZMYTJiY21UODE4ZFkwMGJKNzczck0tNU1IcWo1N0ZESldzMHp5d3E0bkxlak5qOXU0UFBqai01XzFiV3FkOUQwQlJCeUFZWFpTLVNPTXVzRWNPSFJmNHJGTkZfaFBSMVhRRm1JZkVXVVIyWDlNeG1ndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "FUNED",
+          "name": "CAPTOPRIL",
+          "slug": "captopril",
+          "url": "/drugs/captopril/"
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Doença ocular",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenaco",
+              "name": "Nepafenaco",
+              "url": "/drugs/nepafenaco/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47d253c03a45",
+      "title": "Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG",
+      "published": "2026-12-18T22:17:57+00:00",
+      "sources": [
+        {
+          "name": "Faculdade de Medicina da UFMG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinite",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "PREGABALIN",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebb22c6d1b46",
+      "title": "Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação - Jornal da USP",
+      "published": "2026-12-18T21:38:00+00:00",
+      "sources": [
+        {
+          "name": "Jornal da USP",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG9oNWxLZW5sUlFORlFza0p6RW5GS3V0QWI0WG1oVDh2bnBOTU1ZeGtZMXBGYlFWX09rdktQbWU3Tm51Q1BRaXFFbEZWSEMzZmVaOWhFalNBc1lKemc4cU9rRWtPLW1lWFpDLU5FaU9FOTZ3dThFUmVpMzZQa3U3Z2I2ZEJwU3drc0NYcmVpb3Q5S1cwQS1OQUI0WXhoYUFCN0t1VmFkVkdURklFNHJwQXBSZ3pNcTJHMW1LWEhHdXVzM0tpek81OW1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
+            {
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba01e64192f",
+      "title": "Onça-parda que perdeu a visão por toxoplasmose viverá sob cuidados permanentes em São Paulo - ANDA - Agência de Notícias de Direitos Animais",
+      "published": "2026-12-18T19:21:53+00:00",
+      "sources": [
+        {
+          "name": "ANDA - Agência de Notícias de Direitos Animais",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakRkUVR5aXRXSHF6ajRsVzZrQktqQzBZZXZQWGY4c3BKMU9wRk9HaTc5TkhqNmxwU08wa3lpc3pyeEtvWFhzRTBZcmhWelkzM3A0RF9KdFVoYzQxRFVUa1JXUnZya0FibmFBWkdHd0d5cmZZZUZLQVp5WUdmTGNFVFBZLWNTc0RRVmE1VmM3dnRSTXFRZ0dHbWtWUDAySjdvZTgwbmJFVlo5VnBaRnNOZUh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmose",
+          "related_drugs": [
+            {
+              "slug": "tiabendazol",
+              "name": "TIABENDAZOL",
+              "url": "/drugs/tiabendazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2436aba7d5ab",
+      "title": "Justiça garante jornada reduzida a servidora para cuidar da mãe com esquizofrenia - Chuville Notícias",
+      "published": "2026-12-17T19:39:05+00:00",
+      "sources": [
+        {
+          "name": "Chuville Notícias",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dafb7ca837e",
+      "title": "Testes genéticos podem refinar o diagnóstico e o acompanhamento da síndrome nefrótica - Revista Newslab",
+      "published": "2026-12-17T15:04:31+00:00",
+      "sources": [
+        {
+          "name": "Revista Newslab",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JU19Hd2NBSlczTW9KMjJWY3ZLZEpKenVubHUtbE9QSUJlWGRhaFU4d092cmNSRGUxQ0NURWFhUzhraU9TY0duSlpmNy1EaXB3VC1leGhpSzdSNXV3VnhxMTNGOEtFeVB0bFVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrotic syndrome",
+          "keyword": "síndrome nefrótica",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b51c4afbc11c",
+      "title": "Sem perder salário, servidora pública de Joinville reduz jornada de trabalho pela metade para cuidar da mãe com esquizofrenia - ND Mais",
+      "published": "2026-12-16T19:13:04+00:00",
+      "sources": [
+        {
+          "name": "ND Mais",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeE1IR1YwcXFYbVJic2RtLXpyN2xaVHM0N3lHVWYxX19COEYyRWZaMGtHQXdQbHlpZTU2S3Z5WUplZEJjTzJNQ1FKS1dKRVRfZUtndTI0dzRGWGNCalR0OXB3MGg0aUdWZ3RCM0o1Z2lMTVhqN1pyYXdDWXVkWmJNQ0VoMDRvNTBTUXlfREZQNkRGWl81RThRWlM2UnRwaXVUdnpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abd809c9d385",
+      "title": "Tendinite pode ser agravada por movimentos repetitivos e postura inadequada",
+      "published": "2026-12-16T10:44:07+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGdVcWJQYzBiTmJaVjNjZll2RF9ZaHFnMVRGcEVoaTlfUjBXOU43MDlQbEN2MjZEYXFGMXpRbnE0TnZTblV6V2MtN2YtcS1BWDZ4YU8tXzQxR1RibWxOR2lMc0RYa2c3REtEdzlZb0JqcGFYRzVyeWVLNGpWLVlPMG9aUnAwUXhqbkw0M3Y5cVlBSVoya3BFM0dRYkRTOVB4VlpUay1hTXgzOWlnTWVjV3ZNZlhPdW0zUmh2MXNGVXlSTlhjVnZDUTJkQURXNEtmNFdHZVNMNTZPd9IB6AFBVV95cUxNdE93Sm94MW5walQtSVAxcVdnejNuSUU5eVpJM2c0VWFRX083c0FoU2YxOU9HTTgxUnhRbElsUklRdFl1Q2Qya1hsNzhsanh4VGlPQTVmT2g1ZU9VWE8yT3IzSkg0RmJzbmxDZTZjcEpYY3NhRUtlWUxpMkdfc21yTHlFX1NMQnJpT1F2a2NRdEJnblU2dm1VcUQtMUk0aTc0Q1FCdndQT21VVTNyZWtXcHh6enNVUlRKa3FBcTg2UlBiQkxpdjRJM2M5dFN5UmY0QVFENTRQTkczWDFoN3lFMGZhSTA0azlY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinite",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "PREGABALIN",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bfdcbccc796",
+      "title": "Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril",
+      "published": "2026-12-21T17:33:06+00:00",
+      "sources": [
+        {
+          "name": "Assine Abril",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fe1d2532656f",
+      "title": "Estudo aponta diferença na sobrevivência de pacientes com câncer no SUS e na rede privada - A Gazeta",
+      "published": "2026-12-21T12:54:00+00:00",
+      "sources": [
+        {
+          "name": "A Gazeta",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2NQdnBsQXI4SUFLeHJTRUREWkw1dFRxUWNpNGtpU2hKVE9MQVZXQklzaENzbWpVZzd4aWxFYTJQYS04dkM4dGZZQkRxdGdCNWdZc3F5NnNidFR2Y2s4RS05MUtrUkdIQTZXWVl4aU9sOWlVY2Y0SUhJTWRRRUhzTVByNkxzb2JwcW5ZMnJid2lCMUhqRTFuNFlVZU9KVnBwUkMtMFFNNFFfek9haWw2QUpxcGVHQnR1MGRTcU1nUmttMl8xMThVTmt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ccec282c43f",
+      "title": "Ardência ao urinar após o sexo nem sempre é infecção urinária, diz médico",
+      "published": "2026-12-21T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "infecção urinária",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
             }
           ]
         }
@@ -1665,36 +2677,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc5e2d9e843b",
-      "title": "Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde",
-      "published": "2026-12-20T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "iG Saúde",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "menopausa precoce",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -45283,36 +46265,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "29d6d9952e3c",
-      "title": "Pomada após cirurgia de glaucoma pode reduzir ou eliminar uso de colírios",
-      "published": "2026-11-22T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "cabergolina",
-              "name": "CABERGOLINA",
-              "url": "/drugs/cabergolina/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "RIVASTIGMINE",
-              "url": "/drugs/rivastigmine/"
             }
           ]
         }

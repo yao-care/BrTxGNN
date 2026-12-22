@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer colorretal (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 10 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 10 notícias, 4 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
-<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 5 medicamentos relacionados.
+<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

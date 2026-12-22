@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre Hipertireoidismo (hyperthyroidism)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hipertireoidismo (hyperthyroidism). 1 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre Hipertireoidismo (hyperthyroidism). 1 notícias, 9 medicamentos relacionados."
 permalink: /news/hyperthyroidism/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hipertireoidismo (hyperthyroidism)?">
-<strong>Hipertireoidismo (hyperthyroidism)</strong> tem atualmente <strong>1 notícias</strong> e 10 medicamentos relacionados.
+<strong>Hipertireoidismo (hyperthyroidism)</strong> tem atualmente <strong>1 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

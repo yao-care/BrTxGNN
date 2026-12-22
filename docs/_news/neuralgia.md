@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre neuralgia"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre neuralgia. 4 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre neuralgia. 4 notícias, 3 medicamentos relacionados."
 permalink: /news/neuralgia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre neuralgia?">
-<strong>neuralgia</strong> tem atualmente <strong>4 notícias</strong> e 7 medicamentos relacionados.
+<strong>neuralgia</strong> tem atualmente <strong>4 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 11 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre transmissão vertical do HIV (congenital human immunodeficiency virus). 13 notícias, 1 medicamentos relacionados."
 permalink: /news/congenital-human-immunodeficiency-virus/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre transmissão vertical do HIV (congenital human immunodeficiency virus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transmissão vertical do HIV (congenital human immunodeficiency virus)?">
-<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
+<strong>transmissão vertical do HIV (congenital human immunodeficiency virus)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «transmissão ve
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (13)
+
+### [Patos recebe dois selos do Ministério da Saúde por avanços na eliminação da transmissão vertical do HIV e das hepatites B e C - Blog Milton Figueiredo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5)
+
+2026-12-22
+
+Fonte: [Blog Milton Figueiredo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5)
+
+---
+
+### [Bauru conquista reconhecimento máximo pela eliminação da transmissão vertical do HIV - Conexão Marília](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnBkRDNhRGg0RFhBSGlUTXdsSDJzVC1mZGZwQ0ppbHMzUnFQVlI0dUJVdy1hR1Z6bW1ZMXpoNEw4N2c4N3pkYU51RnZSVC1LN1pPZVhUZ1I3Q2JzR1RPNHR0YVdteDJ6Q2MtZXN4NnlMekJIMkZ1MjlLcV8zSWNyRkpaR19ZVW1sdkZ5NlVDdWVNMlZJblJJM2FUZFhiLVZoRVplbjFZRTE2clZybURYd2NpLXJ6MFVuM2ZqNEJORjZzZXJ1?oc=5)
+
+2026-12-21
+
+Fonte: [Conexão Marília](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnBkRDNhRGg0RFhBSGlUTXdsSDJzVC1mZGZwQ0ppbHMzUnFQVlI0dUJVdy1hR1Z6bW1ZMXpoNEw4N2c4N3pkYU51RnZSVC1LN1pPZVhUZ1I3Q2JzR1RPNHR0YVdteDJ6Q2MtZXN4NnlMekJIMkZ1MjlLcV8zSWNyRkpaR19ZVW1sdkZ5NlVDdWVNMlZJblJJM2FUZFhiLVZoRVplbjFZRTE2clZybURYd2NpLXJ6MFVuM2ZqNEJORjZzZXJ1?oc=5)
+
+---
 
 ### [Boa notícia: Cidade de São Paulo registra zero caso de transmissão vertical do HIV pela primeira vez em 41 anos - Agência Aids](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEtRZmNLcklnNmstdC1fandUam5EREozdnhtejllSktVa3MwRnN2UjNQRUh5aXIzczNMOXltV3FvX1dPVDQtVFdXYkxfUlZwa291bUlCbHlGOHItVC1RanNWbEh0em1VOXJvdjZLZTZlOW4zRDNRRldmVXdtMXZaVldHdklCNmNSbEV0RU82MmtlSERvSTdlWmd2a0sxdFljNktHTWp6RUl3MlIyZlZoRHl6eWd5NUE5VTRueEFKUnQtc0Q1LVRxYmtkaGRTU1BHUzBsYlRzNkFicHAwSTdMbA?oc=5)
 

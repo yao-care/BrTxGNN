@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre Dermatite seborreica (seborrheic dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite seborreica (seborrheic dermatitis). 3 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite seborreica (seborrheic dermatitis). 3 notícias, 2 medicamentos relacionados."
 permalink: /news/seborrheic-dermatitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite seborreica (seborrheic dermatitis)?">
-<strong>Dermatite seborreica (seborrheic dermatitis)</strong> tem atualmente <strong>3 notícias</strong> e 3 medicamentos relacionados.
+<strong>Dermatite seborreica (seborrheic dermatitis)</strong> tem atualmente <strong>3 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

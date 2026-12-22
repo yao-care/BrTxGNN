@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>26 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>28 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (28)
 
 ### [Estudantes goianos desenvolvem solução contra tabagismo e disputam vaga em feira internacional de ciências - Jornal Opção](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5)
 
@@ -43,6 +43,26 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
 
 Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5)
+
+---
+
+### [Cíntia Lima chama relato de Pedro Bial sobre tabagismo de “necessário”](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTG11VTZtNHlOOFhhelBDTUFIdzRJTldzcTFEZGhiODVMRTdEWTZXYUNXSWRrSjF1UGxKU1NVNS10cU9EX1NvWkRLNUJ0a0lGS1RPdG5BRFN5U1dOWWRfdi1YUS1Damx2Nm0yTzNsQVExOVZUVDlOMmdWcGFnSk9pRHlybnpMZ1NrQkNKTU41UndlYjNLOU1NWEdtT0htYVAyVFJxVmZLR01lMnl2?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Band](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTG11VTZtNHlOOFhhelBDTUFIdzRJTldzcTFEZGhiODVMRTdEWTZXYUNXSWRrSjF1UGxKU1NVNS10cU9EX1NvWkRLNUJ0a0lGS1RPdG5BRFN5U1dOWWRfdi1YUS1Damx2Nm0yTzNsQVExOVZUVDlOMmdWcGFnSk9pRHlybnpMZ1NrQkNKTU41UndlYjNLOU1NWEdtT0htYVAyVFJxVmZLR01lMnl2?oc=5)
+
+---
+
+### [Estudantes de medicina estão aplicando inteligência artificial na luta contra o tabagismo.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVdBUVFLZjBUMjNLOFlwelV4UVpnRk5IUmpvOHUzTER4d2h1Tkp3MXRwT0l1cUNTTTFsdzMweWQ0OHc2UzFXZHBjNnUyeG1ERHNCclIxd1NxWlFIZmR5dFQ0TlNWV2Nmb2xib3JGZWlUUXpBSUZ0d29LVmN3Wmg5dDlBa2twS1lEWmFCUDhWeF9XNmZU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVdBUVFLZjBUMjNLOFlwelV4UVpnRk5IUmpvOHUzTER4d2h1Tkp3MXRwT0l1cUNTTTFsdzMweWQ0OHc2UzFXZHBjNnUyeG1ERHNCclIxd1NxWlFIZmR5dFQ0TlNWV2Nmb2xib3JGZWlUUXpBSUZ0d29LVmN3Wmg5dDlBa2twS1lEWmFCUDhWeF9XNmZU?oc=5)
 
 ---
 

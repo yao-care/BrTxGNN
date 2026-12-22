@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 21 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 20 notícias, 3 medicamentos relacionados."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>21 notícias</strong> e 3 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>20 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (20)
 
 ### [Justiça mantém multa de R$ 300 mil e manda bloquear verba do Estado para compra de equipamento de glaucoma no HCAL - Ministério Público do Amapá (MPAP)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVV8tWHlEaUR5UHFwOGc5bWtWR0JRX1J0LUNqeWVOMmxPYkFoNGMtWklSRGNsT2FjZ3RvaUhqQVFORVBreGhVOVV3ZUJ1QTFNdWo2N050LXc4S1ptRGlOeFY1VDhYZFhVdm1xMDN3cUs0S3FyR2xsVmRVQ0M3ZEJnQWJyWGczTXNkNDZKR1ZFR2F2N1QyTVZfMnZXa0hlQmJNVGJIcS1obkY3clBqVzRtTE9jd084UE81MUtfUG9UbEQtX3FMMTJkeHo3S2I0RnNxalZWd3dudEwwbjdV?oc=5)
 
@@ -190,14 +190,6 @@ Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi3gFBVV95cU
 2026-12-03
 
 Fonte: [Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
-
----
-
-### [Pomada após cirurgia de glaucoma pode reduzir ou eliminar uso de colírios](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5)
-
-2026-11-22
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGZIRE16X2RkRWtIRnRXcHNFTzJfZkNOeFF3VERaVWxtQzV5aXFfdE5HNG9pbXNxUVNuenFGVV8xckJaQi11clBldkZtTTBQSEZIT05ZVDRWdU1RN3dRTGZFRGFXSDVLWjFCQVZXRURVTURfeHJERnh1QmVqNXpNcGxhWDBXSk1KQmpNdXdhREsyZjBnNGVGbnJBa1dwbDQ4T2RFTG5mTl9NYzJ1RFJWVmpQUjVMOGtDRHhBWExMaDA0NW5HT044UHl4ZGY5NTRCT3c?oc=5)
 
 ---
 

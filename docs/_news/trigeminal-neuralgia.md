@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre Neuralgia do trigêmeo (trigeminal neuralgia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Neuralgia do trigêmeo (trigeminal neuralgia). 3 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre Neuralgia do trigêmeo (trigeminal neuralgia). 3 notícias, 5 medicamentos relacionados."
 permalink: /news/trigeminal-neuralgia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Neuralgia do trigêmeo (trigeminal neuralgia)?">
-<strong>Neuralgia do trigêmeo (trigeminal neuralgia)</strong> tem atualmente <strong>3 notícias</strong> e 7 medicamentos relacionados.
+<strong>Neuralgia do trigêmeo (trigeminal neuralgia)</strong> tem atualmente <strong>3 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
