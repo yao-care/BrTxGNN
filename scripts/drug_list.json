@@ -1,6 +1,6 @@
 {
   "total": 869,
-  "generated_at": "2026-12-22T05:44:32.851512",
+  "generated_at": "2026-12-22T18:48:59.127774",
   "drugs": [
     {
       "name": "Abacavir Sulfate",
@@ -772,7 +772,7 @@
         "conjunctivitis",
         "pericoronitis"
       ],
-      "approved_indication": "PENICILINA DE AMPLO ESPECTRO; ANTINFECCIOSOS; ANTI"
+      "approved_indication": ""
     },
     {
       "name": "Ampicillin Sodium",
@@ -792,7 +792,7 @@
         "conjunctivitis",
         "pericoronitis"
       ],
-      "approved_indication": "PENICILINA DE AMPLO ESPECTRO; ANTINFECCIOSOS; ANTI"
+      "approved_indication": ""
     },
     {
       "name": "Ampicillin Trihydrate",
@@ -1537,7 +1537,7 @@
     {
       "name": "Betamethasone Dipropionate",
       "file": "betamethasone_dipropionate.md",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 7,
       "predicted_indication": "",
       "inn": "Betamethasone",
@@ -2136,7 +2136,7 @@
     {
       "name": "Calcipotriol Monohydrate",
       "file": "calcipotriol_monohydrate.md",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 10,
       "predicted_indication": "",
       "inn": "Calcipotriol",
@@ -7534,7 +7534,7 @@
     {
       "name": "L-Fenilalanina",
       "file": "l-fenilalanina.md",
-      "evidence_level": "L5",
+      "evidence_level": "L4",
       "indication_count": 2,
       "predicted_indication": "",
       "inn": "Phenylalanine",
@@ -10277,7 +10277,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": "Não consta nos dados locais"
+      "approved_indication": ""
     },
     {
       "name": "Papaverina Hydrochloride",
