@@ -2549,6 +2549,41 @@
       "from": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
       "to": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)\"",
       "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clordiazepóxido.md",
+      "date": "2026-12-22",
+      "from": "\"Clordiazepóxido: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Clordiazepóxido: nova indicação prevista, Insônia (insomnia (disease)) (nível de evidência L5). No Brasil, registros na ANVISA: 8 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-carbocisteína.md",
+      "date": "2026-12-22",
+      "from": "\"L-Carbocisteína: nova indicação prevista, Gota (gout) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Carbocisteína: nova indicação prevista, Gota (gout) (nível de evidência L5). No Brasil, registros na ANVISA: 6 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-cisteína.md",
+      "date": "2026-12-22",
+      "from": "\"L-Cisteína: nova indicação prevista, Síndrome do olho seco (dry eye syndrome) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"L-Cisteína: nova indicação prevista, Síndrome do olho seco (dry eye syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 5 (ativos: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nitrofurantoína.md",
+      "date": "2026-12-22",
+      "from": "\"Nitrofurantoína: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Nitrofurantoína: nova indicação prevista, Artrite reumatoide (rheumatoid arthritis) (nível de evidência L5). No Brasil, registros na ANVISA: 11 (ativos: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tretinoína.md",
+      "date": "2026-12-22",
+      "from": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
+      "to": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }

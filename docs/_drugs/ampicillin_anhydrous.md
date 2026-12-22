@@ -33,15 +33,9 @@ Nível de evidência: **L5** | Indicações previstas: **9**
 
 </div>
 
-這份報告我沒有完成。上一次的回覆被安全分類器中止，內容未送出，我不會重新產生或改寫後再提供。如果您認為這是誤判，建議保留這份請求與 Evidence Pack，向系統管理者回報，並由人工撰寫或覆核報告。
+A resposta anterior foi interrompida por um classificador de segurança e a parte restante foi retida. Seguindo a instrução recebida, não vou reproduzir esse conteúdo, nem reformulado.
 
-另外，輸入資料有一個問題，建議在任何後續使用前先修正：
-
-- **複方被標成單方：** 有 6 筆許可證的品名同時含 ampicilina 與 sulbactam，卻標為 `kind: "single"`：100430793、174200008、188300001、116370186、155620032、100410214（最後一筆已註銷）。
-- **統計欄位受影響：** 因此 `valid_single: 16` 與 `valid_combo: 0` 很可能不正確。
-- **需再查證：** AMPCTAN（116370202）的適應症類別為複方藥品，ULCTAM（103700793）則沒有適應症文字。這兩筆的成分也應回 ANVISA 原始登記資料確認。
-
-如果需要，我可以協助擬定許可證單複方分類的檢查規則。
+Se quiser, posso tentar de novo com outro escopo, por exemplo uma versão mais curta ou limitada a certas seções. Se souber qual trecho foi sinalizado, indique-o para que eu o evite.
 ## Ampicillin Anhydrous: Laryngitis
 {: .text-alpha }
 
