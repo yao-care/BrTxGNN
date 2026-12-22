@@ -134,7 +134,7 @@ Abaixo, o registro de verificação desta página. A frase que dizia não haver 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: 報告重產後原句已不在頁面；同頁已有附出處的作用機轉; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
 
 <!-- review:end log -->
 
