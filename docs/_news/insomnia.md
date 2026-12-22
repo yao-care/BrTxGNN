@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre insônia (insomnia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre insônia (insomnia). 7 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre insônia (insomnia). 7 notícias, 16 medicamentos relacionados."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre insônia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre insônia (insomnia)?">
-<strong>insônia (insomnia)</strong> tem atualmente <strong>7 notícias</strong> e 10 medicamentos relacionados.
+<strong>insônia (insomnia)</strong> tem atualmente <strong>7 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «insônia» e li
 <li><a href="{{ '/drugs/armodafinil/' | relative_url }}">Armodafinil</a></li>
 <li><a href="{{ '/drugs/carisoprodol/' | relative_url }}">CARISOPRODOL</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">CLONAZEPAM</a></li>
+<li><a href="{{ '/drugs/clordiazepóxido/' | relative_url }}">Clordiazepóxido</a></li>
 <li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
 <li><a href="{{ '/drugs/midazolam/' | relative_url }}">MIDAZOLAM</a></li>
 <li><a href="{{ '/drugs/modafinil/' | relative_url }}">Modafinil</a></li>

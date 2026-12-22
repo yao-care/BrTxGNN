@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hanseníase (leprosy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hanseníase (leprosy). 13 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre Hanseníase (leprosy). 13 notícias, 7 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Hanseníase (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
-<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>13 notícias</strong> e 6 medicamentos relacionados.
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>13 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

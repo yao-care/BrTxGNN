@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre fenômeno de Raynaud (raynaud disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre fenômeno de Raynaud (raynaud disease). 1 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre fenômeno de Raynaud (raynaud disease). 1 notícias, 5 medicamentos relacionados."
 permalink: /news/raynaud-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre fenômeno de Raynaud (raynaud disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre fenômeno de Raynaud (raynaud disease)?">
-<strong>fenômeno de Raynaud (raynaud disease)</strong> tem atualmente <strong>1 notícias</strong> e 3 medicamentos relacionados.
+<strong>fenômeno de Raynaud (raynaud disease)</strong> tem atualmente <strong>1 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

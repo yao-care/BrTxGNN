@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre varizes (varicose disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre varizes (varicose disease). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre varizes (varicose disease). 7 notícias, 3 medicamentos relacionados."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre varizes (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre varizes (varicose disease)?">
-<strong>varizes (varicose disease)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<strong>varizes (varicose disease)</strong> tem atualmente <strong>7 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

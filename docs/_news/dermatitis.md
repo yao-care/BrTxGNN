@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 20 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 20 notícias, 5 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>20 notícias</strong> e 2 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>20 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,9 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 <ul>
 <li><a href="{{ '/drugs/benralizumab/' | relative_url }}">Benralizumab</a></li>
 <li><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Hyaluronidase</a></li>
+<li><a href="{{ '/drugs/omalizumabe/' | relative_url }}">Omalizumabe</a></li>
+<li><a href="{{ '/drugs/risanquizumabe/' | relative_url }}">Risanquizumabe</a></li>
+<li><a href="{{ '/drugs/ustequinumabe/' | relative_url }}">Ustequinumabe</a></li>
 </ul>
 </div>
 

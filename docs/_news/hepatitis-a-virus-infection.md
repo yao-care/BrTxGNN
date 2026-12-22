@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hepatite A (hepatitis a virus infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hepatite A (hepatitis a virus infection). 1 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre hepatite A (hepatitis a virus infection). 1 notícias, 8 medicamentos relacionados."
 permalink: /news/hepatitis-a-virus-infection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre hepatite A (hepatitis a virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hepatite A (hepatitis a virus infection)?">
-<strong>hepatite A (hepatitis a virus infection)</strong> tem atualmente <strong>1 notícias</strong> e 5 medicamentos relacionados.
+<strong>hepatite A (hepatitis a virus infection)</strong> tem atualmente <strong>1 notícias</strong> e 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

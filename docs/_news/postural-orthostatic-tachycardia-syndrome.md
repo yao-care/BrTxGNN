@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre SPOT (postural orthostatic tachycardia syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre SPOT (postural orthostatic tachycardia syndrome). 14 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre SPOT (postural orthostatic tachycardia syndrome). 14 notícias, 3 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre SPOT (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SPOT (postural orthostatic tachycardia syndrome)?">
-<strong>SPOT (postural orthostatic tachycardia syndrome)</strong> tem atualmente <strong>14 notícias</strong> e 2 medicamentos relacionados.
+<strong>SPOT (postural orthostatic tachycardia syndrome)</strong> tem atualmente <strong>14 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «SPOT» e lista 
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/l-tirosina/' | relative_url }}">L-Tirosina</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
 <li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
 </ul>

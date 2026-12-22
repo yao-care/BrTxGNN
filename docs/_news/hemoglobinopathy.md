@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hemoglobinopatias (hemoglobinopathy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hemoglobinopatias (hemoglobinopathy). 2 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hemoglobinopatias (hemoglobinopathy). 2 notícias, 6 medicamentos relacionados."
 permalink: /news/hemoglobinopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre hemoglobinopatias (hemoglobinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hemoglobinopatias (hemoglobinopathy)?">
-<strong>hemoglobinopatias (hemoglobinopathy)</strong> tem atualmente <strong>2 notícias</strong> e 2 medicamentos relacionados.
+<strong>hemoglobinopatias (hemoglobinopathy)</strong> tem atualmente <strong>2 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne as notícias de saúde mais recentes sobre «hemoglobinopati
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/fulvestranto/' | relative_url }}">Fulvestranto</a></li>
 <li><a href="{{ '/drugs/glatiramer/' | relative_url }}">Glatiramer</a></li>
+<li><a href="{{ '/drugs/iopromida/' | relative_url }}">Iopromida</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
 </ul>
 </div>

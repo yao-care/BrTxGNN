@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre infecção pelo HIV (hiv infectious disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre infecção pelo HIV (hiv infectious disease). 2 notícias, 19 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção pelo HIV (hiv infectious disease). 2 notícias, 30 medicamentos relacionados."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre infecção pelo HIV (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre infecção pelo HIV (hiv infectious disease)?">
-<strong>infecção pelo HIV (hiv infectious disease)</strong> tem atualmente <strong>2 notícias</strong> e 19 medicamentos relacionados.
+<strong>infecção pelo HIV (hiv infectious disease)</strong> tem atualmente <strong>2 notícias</strong> e 30 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,11 +28,16 @@ Esta página reúne as notícias de saúde mais recentes sobre «infecção pelo
 <ul>
 <li><a href="{{ '/drugs/busulfan/' | relative_url }}">Busulfan</a></li>
 <li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/darolutamida/' | relative_url }}">Darolutamida</a></li>
 <li><a href="{{ '/drugs/deferasirox/' | relative_url }}">DEFERASIROX</a></li>
 <li><a href="{{ '/drugs/eltrombopag/' | relative_url }}">Eltrombopag</a></li>
+<li><a href="{{ '/drugs/flutamida/' | relative_url }}">Flutamida</a></li>
+<li><a href="{{ '/drugs/fulvestranto/' | relative_url }}">Fulvestranto</a></li>
+<li><a href="{{ '/drugs/genfibrozila/' | relative_url }}">Genfibrozila</a></li>
 <li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">LEDIPASVIR</a></li>
 <li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">PIBRENTASVIR</a></li>
 <li><a href="{{ '/drugs/pitavastatin/' | relative_url }}">Pitavastatin</a></li>
+<li><a href="{{ '/drugs/prucaloprida/' | relative_url }}">Prucaloprida</a></li>
 <li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 <li><a href="{{ '/drugs/simvastatin/' | relative_url }}">SIMVASTATIN</a></li>

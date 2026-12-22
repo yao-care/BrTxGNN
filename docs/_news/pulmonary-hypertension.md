@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hipertensão Pulmonar (pulmonary hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hipertensão Pulmonar (pulmonary hypertension). 1 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre Hipertensão Pulmonar (pulmonary hypertension). 1 notícias, 20 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Hipertensão Pulmonar (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hipertensão Pulmonar (pulmonary hypertension)?">
-<strong>Hipertensão Pulmonar (pulmonary hypertension)</strong> tem atualmente <strong>1 notícias</strong> e 14 medicamentos relacionados.
+<strong>Hipertensão Pulmonar (pulmonary hypertension)</strong> tem atualmente <strong>1 notícias</strong> e 20 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,6 +35,8 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hipertensão Pu
 <li><a href="{{ '/drugs/memantine/' | relative_url }}">Memantine</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
 <li><a href="{{ '/drugs/nitrendipine/' | relative_url }}">Nitrendipine</a></li>
+<li><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Nitroglicerina</a></li>
+<li><a href="{{ '/drugs/nonivamida/' | relative_url }}">Nonivamida</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
 <li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>

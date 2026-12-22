@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre artrose (osteoarthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrose (osteoarthritis). 9 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre artrose (osteoarthritis). 9 notícias, 11 medicamentos relacionados."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre artrose (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre artrose (osteoarthritis)?">
-<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>9 notícias</strong> e 5 medicamentos relacionados.
+<strong>artrose (osteoarthritis)</strong> tem atualmente <strong>9 notícias</strong> e 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,8 +28,13 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrose» e lis
 <ul>
 <li><a href="{{ '/drugs/azathioprine/' | relative_url }}">AZATHIOPRINE</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/daptomicina/' | relative_url }}">Daptomicina</a></li>
 <li><a href="{{ '/drugs/iodixanol/' | relative_url }}">Iodixanol</a></li>
+<li><a href="{{ '/drugs/iopromida/' | relative_url }}">Iopromida</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
+<li><a href="{{ '/drugs/mesalazina/' | relative_url }}">Mesalazina</a></li>
+<li><a href="{{ '/drugs/sulfassalazina/' | relative_url }}">Sulfassalazina</a></li>
+<li><a href="{{ '/drugs/tretinoína/' | relative_url }}">Tretinoína</a></li>
 </ul>
 </div>
 

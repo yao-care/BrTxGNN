@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Cefaleia (headache disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Cefaleia (headache disorder). 3 notícias, 12 medicamentos relacionados."
+description: "Notícias de saúde sobre Cefaleia (headache disorder). 3 notícias, 20 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Cefaleia (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cefaleia (headache disorder)?">
-<strong>Cefaleia (headache disorder)</strong> tem atualmente <strong>3 notícias</strong> e 12 medicamentos relacionados.
+<strong>Cefaleia (headache disorder)</strong> tem atualmente <strong>3 notícias</strong> e 20 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

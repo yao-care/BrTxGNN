@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de pulmão (small cell lung carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 15 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 15 notícias, 6 medicamentos relacionados."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre câncer de pulmão (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de pulmão (small cell lung carcinoma)?">
-<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>15 notícias</strong> e 1 medicamentos relacionados.
+<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>15 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,8 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de pulm
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Chlorambucil</a></li>
+<li><a href="{{ '/drugs/citarabina/' | relative_url }}">Citarabina</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 </ul>
 </div>
 

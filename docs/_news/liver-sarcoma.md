@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 5 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 5 notícias, 4 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre câncer de fígado (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>5 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,8 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/cladribina/' | relative_url }}">Cladribina</a></li>
+<li><a href="{{ '/drugs/fluoruracila/' | relative_url }}">Fluoruracila</a></li>
 <li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
 </ul>
 </div>

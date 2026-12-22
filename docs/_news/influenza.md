@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 28 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 28 notícias, 3 medicamentos relacionados."
 permalink: /news/influenza/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre gripe (influenza)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>28 notícias</strong> e 2 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>28 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

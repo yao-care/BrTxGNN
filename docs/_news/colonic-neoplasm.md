@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de intestino (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 9 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 9 notícias, 5 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre câncer de intestino (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
-<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>9 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>9 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de inte
 <ul>
 <li><a href="{{ '/drugs/carboplatin/' | relative_url }}">Carboplatin</a></li>
 <li><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Gemcitabine</a></li>
+<li><a href="{{ '/drugs/hidroxiureia/' | relative_url }}">Hidroxiureia</a></li>
 <li><a href="{{ '/drugs/melphalan/' | relative_url }}">Melphalan</a></li>
 </ul>
 </div>

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre mieloma múltiplo (plasma cell myeloma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 7 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 7 notícias, 2 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre mieloma múltiplo (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre mieloma múltiplo (plasma cell myeloma)?">
-<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
+<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer. 50 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer. 50 notícias, 24 medicamentos relacionados."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre câncer
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer?">
-<strong>câncer</strong> tem atualmente <strong>50 notícias</strong> e 14 medicamentos relacionados.
+<strong>câncer</strong> tem atualmente <strong>50 notícias</strong> e 24 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,12 +29,16 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer» e lis
 <li><a href="{{ '/drugs/axitinibe/' | relative_url }}">AXITINIBE</a></li>
 <li><a href="{{ '/drugs/belinostat/' | relative_url }}">Belinostat</a></li>
 <li><a href="{{ '/drugs/carbamazepine/' | relative_url }}">CARBAMAZEPINE</a></li>
+<li><a href="{{ '/drugs/dasatinibe/' | relative_url }}">Dasatinibe</a></li>
 <li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
 <li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
 <li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
 <li><a href="{{ '/drugs/lenalidomida/' | relative_url }}">LENALIDOMIDA</a></li>
 <li><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Lenvatinib</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
+<li><a href="{{ '/drugs/ofatumumabe/' | relative_url }}">Ofatumumabe</a></li>
 <li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
+<li><a href="{{ '/drugs/regorafenibe/' | relative_url }}">Regorafenibe</a></li>
 <li><a href="{{ '/drugs/sunitinib/' | relative_url }}">Sunitinib</a></li>
 <li><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vandetanib</a></li>
 <li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>

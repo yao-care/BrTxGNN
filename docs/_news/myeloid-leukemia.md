@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre leucemia (myeloid leukemia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre leucemia (myeloid leukemia). 42 notícias, 9 medicamentos relacionados."
+description: "Notícias de saúde sobre leucemia (myeloid leukemia). 42 notícias, 15 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre leucemia (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre leucemia (myeloid leukemia)?">
-<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>42 notícias</strong> e 9 medicamentos relacionados.
+<strong>leucemia (myeloid leukemia)</strong> tem atualmente <strong>42 notícias</strong> e 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,9 @@ Esta página reúne as notícias de saúde mais recentes sobre «leucemia» e li
 <li><a href="{{ '/drugs/belinostat/' | relative_url }}">Belinostat</a></li>
 <li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
 <li><a href="{{ '/drugs/hesperidin/' | relative_url }}">Hesperidin</a></li>
+<li><a href="{{ '/drugs/ifosfamida/' | relative_url }}">Ifosfamida</a></li>
 <li><a href="{{ '/drugs/lenalidomida/' | relative_url }}">LENALIDOMIDA</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/plerixafor/' | relative_url }}">PLERIXAFOR</a></li>
 <li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
 <li><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Zanubrutinib</a></li>

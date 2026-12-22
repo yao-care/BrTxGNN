@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre linfoma (primary cutaneous B-cell lymphoma). 10 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre linfoma (primary cutaneous B-cell lymphoma). 10 notícias, 3 medicamentos relacionados."
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre linfoma (primary cutaneous B-cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre linfoma (primary cutaneous B-cell lymphoma)?">
-<strong>linfoma (primary cutaneous B-cell lymphoma)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
+<strong>linfoma (primary cutaneous B-cell lymphoma)</strong> tem atualmente <strong>10 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

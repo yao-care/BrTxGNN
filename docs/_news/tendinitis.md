@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tendinite (tendinitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tendinite (tendinitis). 1 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre tendinite (tendinitis). 1 notícias, 9 medicamentos relacionados."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre tendinite (tendinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tendinite (tendinitis)?">
-<strong>tendinite (tendinitis)</strong> tem atualmente <strong>1 notícias</strong> e 5 medicamentos relacionados.
+<strong>tendinite (tendinitis)</strong> tem atualmente <strong>1 notícias</strong> e 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «tendinite» e l
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
 <li><a href="{{ '/drugs/pregabalin/' | relative_url }}">PREGABALIN</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
+<li><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Sevoflurano</a></li>
 </ul>
 </div>
 

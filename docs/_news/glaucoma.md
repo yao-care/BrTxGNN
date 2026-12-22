@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 21 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 21 notícias, 3 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>21 notícias</strong> e 2 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>21 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
