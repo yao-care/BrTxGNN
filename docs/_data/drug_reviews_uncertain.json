@@ -2077,6 +2077,45 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vitamin e' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3989727 has no mechanism entry"
+  },
+  {
+   "file": "ambroxol_hydrochloride.md",
+   "drug": "ambroxol_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ambroxol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'ambroxol'"
+  },
+  {
+   "file": "thiamine_hydrochloride.md",
+   "drug": "thiamine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
+  },
+  {
+   "file": "thiamine_nitrate.md",
+   "drug": "thiamine_nitrate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
   }
  ]
 }

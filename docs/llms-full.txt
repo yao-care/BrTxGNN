@@ -14,7 +14,7 @@ Os níveis de evidência vão de L1 (evidência clínica mais robusta) a L5 (ape
 ## Dados do site
 
 - Conjunto de dados de medicamentos: ANVISA, dados abertos de medicamentos registrados (DADOS_ABERTOS_MEDICAMENTOS.csv) — https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv
-- Níveis de evidência dos 924 relatórios de medicamentos: L1 15 · L2 39 · L3 36 · L4 38 · L5 741 · N/A 55 (N/A = Apenas usos conhecidos (sem novas previsões))
+- Níveis de evidência dos 921 relatórios de medicamentos: L1 15 · L2 39 · L3 38 · L4 39 · L5 735 · N/A 55 (N/A = Apenas usos conhecidos (sem novas previsões))
 <!-- site-data:end -->
 
 ## Conteúdo principal
@@ -24,7 +24,7 @@ Os níveis de evidência vão de L1 (evidência clínica mais robusta) a L5 (ape
 - `/evidence-high/` Evidência Alta (L1-L2) — 54 medicamentos com nível de evidência L1–L2 neste site (Brasil), p. ex. Atorvastatin Calcium, Bendamustina Hydrochloride, Busulfan, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um.
 - `/clinical-trial-evidence/` Medicamentos no Brasil com ensaios para nova indicação — Medicamentos registrados na ANVISA cuja nova indicação prevista pelo TxGNN tem evidência de ensaios clínicos (L1-L2): indicação, nível e ensaios.
 - `/evidence-medium/` Evidência Moderada (L3-L4) — 77 medicamentos com nível de evidência L3–L4 neste site (Brasil), p. ex. Abatacepte, Acitretin, Beclomethasone Dipropionate, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um.
-- `/evidence-low/` Apenas Predição do Modelo (L5) — 738 medicamentos com nível de evidência L5 neste site (Brasil), p. ex. Metamizole, Amoxicillin, Diclofenac, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um.
+- `/evidence-low/` Apenas Predição do Modelo (L5) — 735 medicamentos com nível de evidência L5 neste site (Brasil), p. ex. Metamizole, Amoxicillin, Diclofenac, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um.
 - `/methodology/` Metodologia — Metodologia técnica do BrTxGNN para previsão de reposicionamento de medicamentos.
 - `/guide/` Guia de Uso — Como usar e interpretar os relatórios de reposicionamento de medicamentos do BrTxGNN.
 - `/sources/` Fontes de Dados — Fontes de dados utilizadas pelo BrTxGNN para previsões de reposicionamento.

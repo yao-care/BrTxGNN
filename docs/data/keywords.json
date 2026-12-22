@@ -1,6 +1,6 @@
 {
   "generated": "2026-04-12",
-  "drug_count": 924,
+  "drug_count": 921,
   "drugs": [
     {
       "slug": "abacavir-sulfate",
@@ -542,28 +542,6 @@
         "pt": []
       },
       "url": "/drugs/ampicillin/"
-    },
-    {
-      "slug": "ampicillin-anhydrous",
-      "name": "Ampicillin Anhydrous",
-      "keywords": {
-        "en": [
-          "ampicillin anhydrous"
-        ],
-        "pt": []
-      },
-      "url": "/drugs/ampicillin-anhydrous/"
-    },
-    {
-      "slug": "ampicillin-sodium",
-      "name": "Ampicillin Sodium",
-      "keywords": {
-        "en": [
-          "ampicillin sodium"
-        ],
-        "pt": []
-      },
-      "url": "/drugs/ampicillin-sodium/"
     },
     {
       "slug": "ampicillin-trihydrate",
@@ -7693,17 +7671,6 @@
         "pt": []
       },
       "url": "/drugs/pantoprazole-sodium/"
-    },
-    {
-      "slug": "pantoprazole-sódico-sesquihydrate",
-      "name": "Pantoprazole Sódico Sesquihydrate",
-      "keywords": {
-        "en": [
-          "pantoprazole sódico sesquihydrate"
-        ],
-        "pt": []
-      },
-      "url": "/drugs/pantoprazole-sódico-sesquihydrate/"
     },
     {
       "slug": "papaverina-hydrochloride",
@@ -29602,8 +29569,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "fosfomycin",
         "meropenem",
@@ -29613,18 +29578,6 @@
         "ampicillin": [
           {
             "name": "Laringite (laryngitis)",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "Laryngitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
-          {
-            "name": "Laryngitis",
             "level": "L5"
           }
         ],
@@ -29670,8 +29623,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "aztreonam",
         "cefalotin",
@@ -29691,18 +29642,6 @@
         "ampicillin": [
           {
             "name": "Uretrite por Ureaplasma (Ureaplasma urethritis)",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "Ureaplasma urethritis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
-          {
-            "name": "Ureaplasma urethritis",
             "level": "L5"
           }
         ],
@@ -29810,8 +29749,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "cilastatin",
         "imipenem",
@@ -29820,18 +29757,6 @@
       ],
       "related_basis": {
         "ampicillin": [
-          {
-            "name": "chronic rhinosinusitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "chronic rhinosinusitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
           {
             "name": "chronic rhinosinusitis",
             "level": "L5"
@@ -29885,8 +29810,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "cilastatin",
         "imipenem",
@@ -29895,18 +29818,6 @@
       ],
       "related_basis": {
         "ampicillin": [
-          {
-            "name": "chronic ethmoidal sinusitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "chronic ethmoidal sinusitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
           {
             "name": "chronic ethmoidal sinusitis",
             "level": "L5"
@@ -29960,24 +29871,10 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate"
       ],
       "related_basis": {
         "ampicillin": [
-          {
-            "name": "gingivitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "gingivitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
           {
             "name": "gingivitis",
             "level": "L5"
@@ -30009,8 +29906,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "ertapenem",
         "meropenem",
@@ -30021,18 +29916,6 @@
         "ampicillin": [
           {
             "name": "artrite bacteriana (bacterial arthritis)",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "bacterial arthritis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
-          {
-            "name": "bacterial arthritis",
             "level": "L5"
           }
         ],
@@ -30084,8 +29967,6 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate",
         "artemether",
         "estreptomicina-sulfate",
@@ -30099,18 +29980,6 @@
         "ampicillin": [
           {
             "name": "Conjuntivite (conjunctivitis)",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "conjunctivitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
-          {
-            "name": "conjunctivitis",
             "level": "L5"
           }
         ],
@@ -30180,24 +30049,10 @@
       ],
       "related_drugs": [
         "ampicillin",
-        "ampicillin-anhydrous",
-        "ampicillin-sodium",
         "ampicillin-trihydrate"
       ],
       "related_basis": {
         "ampicillin": [
-          {
-            "name": "pericoronitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-anhydrous": [
-          {
-            "name": "pericoronitis",
-            "level": "L5"
-          }
-        ],
-        "ampicillin-sodium": [
           {
             "name": "pericoronitis",
             "level": "L5"
@@ -45891,7 +45746,6 @@
         "omeprazole-sodium",
         "pantoprazole",
         "pantoprazole-sodium",
-        "pantoprazole-sódico-sesquihydrate",
         "raloxifeno-hydrochloride",
         "ranitidine",
         "ranitidine-hydrochloride",
@@ -45980,12 +45834,6 @@
         "pantoprazole-sodium": [
           {
             "name": "Obstrução duodenal (duodenal obstruction)",
-            "level": "L5"
-          }
-        ],
-        "pantoprazole-sódico-sesquihydrate": [
-          {
-            "name": "obstrução duodenal (duodenal obstruction)",
             "level": "L5"
           }
         ],

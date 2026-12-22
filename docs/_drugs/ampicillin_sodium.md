@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Ampicillin Sodium
 parent: Apenas Predição do Modelo (L5)
@@ -32,8 +35,6 @@ Nível de evidência: **L5** | Indicações previstas: **9**
 ## Relatório de avaliação farmacêutica
 
 </div>
-
-上一則回覆被安全分類器中止（不是工具或 API 錯誤），所以這份報告我沒有完成，也不會換個說法重新產生。已輸出的部分並不完整，請勿當作成品使用。
 
 我可以改做資料品質檢查。以下幾點建議先在來源資料中修正：
 

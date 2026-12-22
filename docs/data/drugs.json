@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 924,
+  "generated": "2026-12-22",
+  "total_count": 921,
   "source": "BrTxGNN",
   "drugs": [
     {
@@ -442,26 +442,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ampicillin/"
-    },
-    {
-      "slug": "ampicillin-anhydrous",
-      "name": "Ampicillin Anhydrous",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ampicillin-anhydrous/"
-    },
-    {
-      "slug": "ampicillin-sodium",
-      "name": "Ampicillin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ampicillin-sodium/"
     },
     {
       "slug": "ampicillin-trihydrate",
@@ -936,7 +916,7 @@
     {
       "slug": "betamethasone-dipropionate",
       "name": "Betamethasone Dipropionate",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
@@ -1296,7 +1276,7 @@
     {
       "slug": "calcipotriol-monohydrate",
       "name": "Calcipotriol Monohydrate",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
@@ -4636,7 +4616,7 @@
     {
       "slug": "l-fenilalanina",
       "name": "L-Fenilalanina",
-      "evidence_level": "L5",
+      "evidence_level": "L4",
       "indication_count": 2,
       "original_indication": "",
       "predicted_indication": "",
@@ -6462,16 +6442,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pantoprazole-sodium/"
-    },
-    {
-      "slug": "pantoprazole-sódico-sesquihydrate",
-      "name": "Pantoprazole Sódico Sesquihydrate",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pantoprazole-sódico-sesquihydrate/"
     },
     {
       "slug": "papaverina-hydrochloride",

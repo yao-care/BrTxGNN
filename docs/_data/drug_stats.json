@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21",
-  "total_drugs": 924,
+  "generated": "2026-12-22",
+  "total_drugs": 921,
   "level_counts": {
     "L1": 15,
     "L2": 39,
-    "L3": 36,
-    "L4": 38,
-    "L5": 741
+    "L3": 38,
+    "L4": 39,
+    "L5": 735
   },
   "all_drugs": [
     {
@@ -270,18 +270,6 @@
     {
       "name": "Ampicillin",
       "slug": "ampicillin",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Ampicillin Anhydrous",
-      "slug": "ampicillin_anhydrous",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Ampicillin Sodium",
-      "slug": "ampicillin_sodium",
       "level": "L5",
       "indication_count": 9
     },
@@ -570,7 +558,7 @@
     {
       "name": "Betamethasone Dipropionate",
       "slug": "betamethasone_dipropionate",
-      "level": "L5",
+      "level": "L3",
       "indication_count": 7
     },
     {
@@ -786,7 +774,7 @@
     {
       "name": "Calcipotriol Monohydrate",
       "slug": "calcipotriol_monohydrate",
-      "level": "L5",
+      "level": "L3",
       "indication_count": 10
     },
     {
@@ -2790,7 +2778,7 @@
     {
       "name": "L-Fenilalanina",
       "slug": "l-fenilalanina",
-      "level": "L5",
+      "level": "L4",
       "indication_count": 2
     },
     {
@@ -3882,12 +3870,6 @@
     {
       "name": "Pantoprazole Sodium",
       "slug": "pantoprazole_sodium",
-      "level": "L5",
-      "indication_count": 1
-    },
-    {
-      "name": "Pantoprazole Sódico Sesquihydrate",
-      "slug": "pantoprazole_sódico_sesquihydrate",
       "level": "L5",
       "indication_count": 1
     },

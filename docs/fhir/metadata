@@ -7,7 +7,7 @@
   "title": "BrTxGNN FHIR Server",
   "status": "active",
   "experimental": true,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "publisher": "BrTxGNN",
   "contact": [
     {
@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "BrTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 924 drugs and 5087 predicted indications.",
+  "description": "BrTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 921 drugs and 5068 predicted indications.",
   "kind": "instance",
   "software": {
     "name": "BrTxGNN Static FHIR API",
@@ -65,15 +65,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 924
+          "valueInteger": 921
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 5087
+          "valueInteger": 5068
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-12-22"
+          "valueDate": "2026-12-23"
         }
       ]
     }

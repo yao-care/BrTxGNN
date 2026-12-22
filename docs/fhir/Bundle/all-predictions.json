@@ -2,8 +2,8 @@
   "resourceType": "Bundle",
   "id": "all-predictions",
   "type": "collection",
-  "timestamp": "2026-12-22T17:03:32.805526",
-  "total": 924,
+  "timestamp": "2026-12-22T17:52:13.055318",
+  "total": 921,
   "link": [
     {
       "relation": "self",
@@ -22852,86 +22852,6 @@
       }
     },
     {
-      "fullUrl": "https://brtxgnn.yao.care/fhir/MedicationKnowledge/ampicillin-anhydrous",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "ampicillin-anhydrous",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://brtxgnn.yao.care/drugs",
-              "code": "ampicillin-anhydrous",
-              "display": "AMPICILLIN ANHYDROUS"
-            }
-          ],
-          "text": "AMPICILLIN ANHYDROUS"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "BR",
-                "display": "Brazil"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://brtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://brtxgnn.yao.care/fhir/MedicationKnowledge/ampicillin-sodium",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "ampicillin-sodium",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://brtxgnn.yao.care/drugs",
-              "code": "ampicillin-sodium",
-              "display": "AMPICILLIN SODIUM"
-            }
-          ],
-          "text": "AMPICILLIN SODIUM"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "BR",
-                "display": "Brazil"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://brtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
       "fullUrl": "https://brtxgnn.yao.care/fhir/MedicationKnowledge/ampicillin-trihydrate",
       "resource": {
         "resourceType": "MedicationKnowledge",
@@ -32151,46 +32071,6 @@
             }
           ],
           "text": "PANTOPRAZOLE SODIUM"
-        },
-        "intendedJurisdiction": [
-          {
-            "coding": [
-              {
-                "system": "urn:iso:std:iso:3166",
-                "code": "BR",
-                "display": "Brazil"
-              }
-            ]
-          }
-        ],
-        "extension": [
-          {
-            "url": "https://brtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-            "valueCode": "L5"
-          }
-        ]
-      }
-    },
-    {
-      "fullUrl": "https://brtxgnn.yao.care/fhir/MedicationKnowledge/pantoprazole-sódico-sesquihydrate",
-      "resource": {
-        "resourceType": "MedicationKnowledge",
-        "id": "pantoprazole-sódico-sesquihydrate",
-        "meta": {
-          "profile": [
-            "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
-          ]
-        },
-        "status": "active",
-        "code": {
-          "coding": [
-            {
-              "system": "https://brtxgnn.yao.care/drugs",
-              "code": "pantoprazole-sódico-sesquihydrate",
-              "display": "PANTOPRAZOLE SÓDICO SESQUIHYDRATE"
-            }
-          ],
-          "text": "PANTOPRAZOLE SÓDICO SESQUIHYDRATE"
         },
         "intendedJurisdiction": [
           {

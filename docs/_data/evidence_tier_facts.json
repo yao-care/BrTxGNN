@@ -1496,14 +1496,14 @@
   }
  },
  "low": {
-  "count": 738,
+  "count": 735,
   "by_level": {
-   "L5": 738
+   "L5": 735
   },
-  "with_current": 733,
+  "with_current": 730,
   "none_current": 4,
-  "without_data": 78,
-  "with_reviews": 652,
+  "without_data": 76,
+  "with_reviews": 651,
   "rows": [
    {
     "t": "Metamizole",
@@ -1900,17 +1900,6 @@
     "r": 2,
     "rs": "“Lista parcial (pelo menos 20 registros; abaixo, os 5 principais):” → “Principais registros:”",
     "x": 0
-   },
-   {
-    "t": "Pantoprazole Sódico Sesquihydrate",
-    "u": "/drugs/pantoprazole-sódico-sesquihydrate/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 67,
-    "lv": 36,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Hesperidin",
@@ -3440,28 +3429,6 @@
     "r": 3,
     "rs": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
     "x": 0
-   },
-   {
-    "t": "Ampicillin Anhydrous",
-    "u": "/drugs/ampicillin-anhydrous/",
-    "l": "L5",
-    "i": "laryngitis",
-    "lt": 0,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Ampicillin Sodium",
-    "u": "/drugs/ampicillin-sodium/",
-    "l": "L5",
-    "i": "laryngitis",
-    "lt": 0,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ampicillin Trihydrate",

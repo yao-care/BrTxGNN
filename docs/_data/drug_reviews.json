@@ -13151,7 +13151,10 @@
           "retired": "2026-11-24",
           "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
         }
-      ]
+      ],
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產（或頁面因報告中止下架）後原句已不在頁面"
     },
     {
       "id": "br-lic-20261106-lidocaine-1",
@@ -40073,7 +40076,10 @@
       ],
       "checked": "2026-11-24",
       "summary": "“A lista abaixo mostra 5 dos 6 registros. O sexto, RIBOMUSTIN (nº 112363413), está cancelado.” → “O registro RIBOMUSTIN (nº 112363413) está cancelado.”",
-      "method": "2026-11-24 第二輪人工查核：逐句對照證據包 tfda.records 與快照事實層（scripts/rewrite_license_counts.py 判斷不了或寬偵測抓到的句子）"
+      "method": "2026-11-24 第二輪人工查核：逐句對照證據包 tfda.records 與快照事實層（scripts/rewrite_license_counts.py 判斷不了或寬偵測抓到的句子）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產（或頁面因報告中止下架）後原句已不在頁面"
     },
     {
       "id": "br-lic-20261124b-bicalutamida-1",
@@ -48060,7 +48066,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-daclatasvir_dihydrochloride-1",
@@ -48674,7 +48683,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-l-arginina_aspartate-1",
@@ -49130,7 +49142,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產（或頁面因報告中止下架）後原句已不在頁面"
     },
     {
       "id": "br-moa-20261221-phenobarbital_sodium-1",
@@ -49770,7 +49785,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-ceftazidima-1",
@@ -50411,7 +50429,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-daclatasvir_dihydrochloride-2",
@@ -50786,7 +50807,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-diclofenac_de_potassium-2",
@@ -51940,7 +51964,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-gemcitabine_hydrochloride-2",
@@ -52288,7 +52315,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-insulina_degludeca-1",
@@ -52637,7 +52667,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-l-arginina_aspartate-2",
@@ -53094,7 +53127,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-metamizole_monohydrate-2",
@@ -53764,7 +53800,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-nitrofurantoína-1",
@@ -54060,7 +54099,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產（或頁面因報告中止下架）後原句已不在頁面"
     },
     {
       "id": "br-moa-20261221-papaverina_hydrochloride-1",
@@ -54651,7 +54693,10 @@
         }
       ],
       "checked": "2026-12-21",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "報告重產後原句已不在頁面；同頁已有附出處的作用機轉"
     },
     {
       "id": "br-moa-20261221-pseudoephedrine_hydrochloride-2",

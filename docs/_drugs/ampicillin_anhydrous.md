@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Ampicillin Anhydrous
 parent: Apenas Predição do Modelo (L5)
