@@ -3,6 +3,7 @@ layout: default
 title: Diclofenac
 parent: Apenas Predição do Modelo (L5)
 nav_order: 266
+drugbank_id: DB00586
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Diclofenac"

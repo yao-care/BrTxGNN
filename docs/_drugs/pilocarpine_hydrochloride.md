@@ -2,9 +2,9 @@
 layout: default
 title: Pilocarpine Hydrochloride
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 747
+nav_order: 748
 drugbank_id: DB01085
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Pilocarpine Hydrochloride: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

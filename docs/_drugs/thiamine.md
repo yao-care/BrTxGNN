@@ -3,6 +3,7 @@ layout: default
 title: Thiamine
 parent: Apenas Predição do Modelo (L5)
 nav_order: 630
+drugbank_id: DB00152
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Thiamine"

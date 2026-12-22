@@ -3,6 +3,7 @@ layout: default
 title: Dantrolene
 parent: Apenas Predição do Modelo (L5)
 nav_order: 251
+drugbank_id: DB01219
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Dantrolene"

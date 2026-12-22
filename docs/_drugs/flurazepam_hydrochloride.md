@@ -2,9 +2,9 @@
 layout: default
 title: Flurazepam Hydrochloride
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 413
+nav_order: 414
 drugbank_id: DB00690
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Flurazepam Hydrochloride: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

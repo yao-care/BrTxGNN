@@ -3,6 +3,7 @@ layout: default
 title: Metoclopramide
 parent: Apenas Predição do Modelo (L5)
 nav_order: 453
+drugbank_id: DB01233
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-24

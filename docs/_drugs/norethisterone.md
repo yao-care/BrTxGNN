@@ -8,6 +8,7 @@ description: "Norethisterone: usos conhecidos e situação de mercado no Brasil;
 monitor_inn: "NORETHISTERONE"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB00717
 evidence_level: N/A
 ---
 

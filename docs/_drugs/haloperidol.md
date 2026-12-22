@@ -3,6 +3,7 @@ layout: default
 title: Haloperidol
 parent: Apenas Predição do Modelo (L5)
 nav_order: 350
+drugbank_id: DB00502
 evidence_level: L5
 indication_count: 9
 monitor_inn: "HALOPERIDOL"

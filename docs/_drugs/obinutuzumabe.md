@@ -2,9 +2,9 @@
 layout: default
 title: Obinutuzumabe
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 678
+nav_order: 679
 drugbank_id: DB08935
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Obinutuzumabe: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

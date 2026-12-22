@@ -2,9 +2,9 @@
 layout: default
 title: Flunarizina Dihydrochloride
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 407
+nav_order: 408
 drugbank_id: DB04841
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Flunarizina Dihydrochloride: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

@@ -3,6 +3,7 @@ layout: default
 title: Dexamethasone
 parent: Apenas Predição do Modelo (L5)
 nav_order: 259
+drugbank_id: DB01234
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-24

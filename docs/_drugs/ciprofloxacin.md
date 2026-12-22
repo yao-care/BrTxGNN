@@ -3,6 +3,7 @@ layout: default
 title: Ciprofloxacin
 parent: Apenas Predição do Modelo (L5)
 nav_order: 223
+drugbank_id: DB00537
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Ciprofloxacin"

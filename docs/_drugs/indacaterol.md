@@ -3,6 +3,7 @@ layout: default
 title: Indacaterol
 parent: Apenas Predição do Modelo (L5)
 nav_order: 366
+drugbank_id: DB05039
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Indacaterol"

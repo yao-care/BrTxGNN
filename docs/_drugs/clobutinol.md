@@ -3,6 +3,7 @@ layout: default
 title: Clobutinol
 parent: Apenas Predição do Modelo (L5)
 nav_order: 232
+drugbank_id: DB09004
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Clobutinol"

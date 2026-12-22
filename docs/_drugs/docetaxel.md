@@ -3,6 +3,7 @@ layout: default
 title: Docetaxel
 parent: Evidência Alta (L1-L2)
 nav_order: 273
+drugbank_id: DB01248
 evidence_level: L2
 indication_count: 7
 monitor_inn: "Docetaxel"

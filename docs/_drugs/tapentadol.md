@@ -3,6 +3,7 @@ layout: default
 title: Tapentadol
 parent: Apenas Predição do Modelo (L5)
 nav_order: 606
+drugbank_id: DB06204
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-24

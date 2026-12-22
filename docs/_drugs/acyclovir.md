@@ -3,6 +3,7 @@ layout: default
 title: Acyclovir
 parent: Apenas Predição do Modelo (L5)
 nav_order: 26
+drugbank_id: DB00787
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Acyclovir"

@@ -3,6 +3,7 @@ layout: default
 title: Betamethasone
 parent: Evidência Moderada (L3-L4)
 nav_order: 127
+drugbank_id: DB00443
 evidence_level: L4
 indication_count: 7
 last_modified_at: 2026-12-21

@@ -3,7 +3,7 @@ layout: default
 title: Evidência Alta (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "54 medicamentos com nível de evidência L1–L2 neste site (Brasil), p. ex. Atorvastatin Calcium, Bendamustina Hydrochloride, Busulfan, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
+description: "48 medicamentos com nível de evidência L1–L2 neste site (Brasil), p. ex. Atorvastatin Calcium, Bendamustina Hydrochloride, Busulfan, com a nova indicação principal prevista, os registros da ANVISA e as revisões de cada um."
 ---
 
 # Evidência Alta (L1-L2)

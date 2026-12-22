@@ -3,6 +3,7 @@ layout: default
 title: Methadone
 parent: Evidência Moderada (L3-L4)
 nav_order: 448
+drugbank_id: DB00333
 evidence_level: L4
 indication_count: 7
 last_modified_at: 2026-11-24

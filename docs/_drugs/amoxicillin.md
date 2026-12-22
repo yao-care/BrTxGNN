@@ -3,6 +3,7 @@ layout: default
 title: Amoxicillin
 parent: Apenas Predição do Modelo (L5)
 nav_order: 62
+drugbank_id: DB01060
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Amoxicillin"

@@ -3,6 +3,7 @@ layout: default
 title: Naproxen
 parent: Apenas Predição do Modelo (L5)
 nav_order: 467
+drugbank_id: DB00788
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-25

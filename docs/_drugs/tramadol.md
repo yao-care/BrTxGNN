@@ -3,6 +3,7 @@ layout: default
 title: Tramadol
 parent: Apenas Predição do Modelo (L5)
 nav_order: 649
+drugbank_id: DB00193
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-30

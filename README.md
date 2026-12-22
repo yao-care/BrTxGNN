@@ -19,7 +19,7 @@ Predicoes de reposicionamento de medicamentos para medicamentos aprovados pela A
 
 | Item | Quantidade |
 |------|------|
-| **Relatorios de medicamentos** | 921 |
+| **Relatorios de medicamentos** | 826 |
 | **Predicoes totais** | 20,252,111 |
 | **Medicamentos unicos** | 1,037 |
 | **Indicacoes unicas** | 17,041 |

@@ -3,6 +3,7 @@ layout: default
 title: Donepezil
 parent: Apenas Predição do Modelo (L5)
 nav_order: 276
+drugbank_id: DB00843
 evidence_level: L5
 indication_count: 8
 monitor_inn: "DONEPEZIL"

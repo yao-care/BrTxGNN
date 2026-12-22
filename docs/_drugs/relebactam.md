@@ -3,6 +3,7 @@ layout: default
 title: Relebactam
 parent: Apenas Predição do Modelo (L5)
 nav_order: 562
+drugbank_id: DB12377
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Relebactam"

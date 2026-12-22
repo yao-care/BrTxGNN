@@ -3,6 +3,7 @@ layout: default
 title: Doxorubicin
 parent: Evidência Alta (L1-L2)
 nav_order: 277
+drugbank_id: DB00997
 evidence_level: L2
 indication_count: 8
 last_modified_at: 2026-11-24

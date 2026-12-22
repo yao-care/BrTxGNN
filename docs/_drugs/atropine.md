@@ -3,6 +3,7 @@ layout: default
 title: Atropine
 parent: Apenas Predição do Modelo (L5)
 nav_order: 91
+drugbank_id: DB00572
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Atropine"

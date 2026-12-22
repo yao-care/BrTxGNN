@@ -3,6 +3,7 @@ layout: default
 title: Caffeine
 parent: Apenas Predição do Modelo (L5)
 nav_order: 172
+drugbank_id: DB00201
 evidence_level: L5
 indication_count: 8
 last_modified_at: 2026-11-25

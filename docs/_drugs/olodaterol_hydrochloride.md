@@ -2,9 +2,9 @@
 layout: default
 title: Olodaterol Hydrochloride
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 687
+nav_order: 688
 drugbank_id: DB09080
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Olodaterol Hydrochloride: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

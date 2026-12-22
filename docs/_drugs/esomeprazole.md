@@ -3,6 +3,7 @@ layout: default
 title: Esomeprazole
 parent: Apenas Predição do Modelo (L5)
 nav_order: 298
+drugbank_id: DB00736
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Esomeprazole"

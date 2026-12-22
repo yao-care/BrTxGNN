@@ -3,6 +3,7 @@ layout: default
 title: Diphenhydramine
 parent: Apenas Predição do Modelo (L5)
 nav_order: 272
+drugbank_id: DB01075
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Diphenhydramine"

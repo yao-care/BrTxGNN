@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 54,
+  "count": 48,
   "by_level": {
-   "L1": 15,
-   "L2": 39
+   "L1": 13,
+   "L2": 35
   },
-  "with_current": 53,
+  "with_current": 47,
   "none_current": 1,
   "without_data": 4,
-  "with_reviews": 46,
+  "with_reviews": 42,
   "rows": [
    {
     "t": "Atorvastatin Calcium",
@@ -52,17 +52,6 @@
     "lt": 10,
     "lv": 2,
     "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Doxorubicin Hydrochloride",
-    "u": "/drugs/doxorubicin-hydrochloride/",
-    "l": "L1",
-    "i": "Sarcoma de Ewing",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": null
    },
@@ -155,17 +144,6 @@
     "x": 0
    },
    {
-    "t": "Tacrolimus Monohydrate",
-    "u": "/drugs/tacrolimus-monohydrate/",
-    "l": "L1",
-    "i": "Dermatite seborreica",
-    "lt": 17,
-    "lv": 15,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Tocilizumabe",
     "u": "/drugs/tocilizumabe/",
     "l": "L1",
@@ -254,17 +232,6 @@
     "x": null
    },
    {
-    "t": "Dasatinibe Monohydrate",
-    "u": "/drugs/dasatinibe-monohydrate/",
-    "l": "L2",
-    "i": "Sarcoma de Ewing",
-    "lt": 12,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Diazepam",
     "u": "/drugs/diazepam/",
     "l": "L2",
@@ -285,17 +252,6 @@
     "r": 2,
     "rs": "Removido: “A lista de registros pode estar incompleta nos dados compilados.”",
     "x": 0
-   },
-   {
-    "t": "Docetaxel Trihydrate",
-    "u": "/drugs/docetaxel-trihydrate/",
-    "l": "L2",
-    "i": "Sarcoma de Ewing",
-    "lt": 15,
-    "lv": 15,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Doxorubicin",
@@ -551,17 +507,6 @@
     "x": 0
    },
    {
-    "t": "Tizanidine Hydrochloride",
-    "u": "/drugs/tizanidine-hydrochloride/",
-    "l": "L2",
-    "i": "transtorno de enxaqueca",
-    "lt": 3,
-    "lv": 2,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Trazodone Hydrochloride",
     "u": "/drugs/trazodone-hydrochloride/",
     "l": "L2",
@@ -593,17 +538,6 @@
     "r": 0,
     "rs": "",
     "x": null
-   },
-   {
-    "t": "Vinorelbina Tartrate",
-    "u": "/drugs/vinorelbina-tartrate/",
-    "l": "L2",
-    "i": "Sarcoma de Ewing",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    }
   ],
   "none_current_list": [
@@ -622,15 +556,15 @@
   }
  },
  "medium": {
-  "count": 77,
+  "count": 68,
   "by_level": {
-   "L3": 38,
-   "L4": 39
+   "L3": 31,
+   "L4": 37
   },
-  "with_current": 76,
+  "with_current": 67,
   "none_current": 1,
-  "without_data": 6,
-  "with_reviews": 70,
+  "without_data": 3,
+  "with_reviews": 63,
   "rows": [
    {
     "t": "Abatacepte",
@@ -666,17 +600,6 @@
     "x": 0
    },
    {
-    "t": "Betamethasone Dipropionate",
-    "u": "/drugs/betamethasone-dipropionate/",
-    "l": "L3",
-    "i": "mucinose folicular",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Brentuximab Vedotin",
     "u": "/drugs/brentuximab-vedotin/",
     "l": "L3",
@@ -697,17 +620,6 @@
     "r": 2,
     "rs": "Removido: “O fármaco não possui registro ativo no Brasil nos dados compilados, e a”",
     "x": 0
-   },
-   {
-    "t": "Calcipotriol Monohydrate",
-    "u": "/drugs/calcipotriol-monohydrate/",
-    "l": "L3",
-    "i": "Ceratose seborreica",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Cilastatin",
@@ -741,17 +653,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
-   },
-   {
-    "t": "Cyclobenzaprine Hydrochloride",
-    "u": "/drugs/cyclobenzaprine-hydrochloride/",
-    "l": "L3",
-    "i": "síndrome da dor miofascial",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Dupilumab",
@@ -853,17 +754,6 @@
     "x": 0
    },
    {
-    "t": "Methadone Hydrochloride",
-    "u": "/drugs/methadone-hydrochloride/",
-    "l": "L3",
-    "i": "Síndrome de Tourette",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Micafungin",
     "u": "/drugs/micafungin/",
     "l": "L3",
@@ -884,28 +774,6 @@
     "r": 2,
     "rs": "Removido: “o fármaco não tem registro no Brasil e faltam dados de bula e de mecanismo, o que impede a triagem…",
     "x": 0
-   },
-   {
-    "t": "Midazolam Hydrochloride",
-    "u": "/drugs/midazolam-hydrochloride/",
-    "l": "L3",
-    "i": "Insônia",
-    "lt": 12,
-    "lv": 10,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Midazolam Maleate",
-    "u": "/drugs/midazolam-maleate/",
-    "l": "L3",
-    "i": "Insônia",
-    "lt": 12,
-    "lv": 10,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Nitroglicerina",
@@ -983,17 +851,6 @@
     "r": 3,
     "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o…",
     "x": 0
-   },
-   {
-    "t": "Ropivacaine Hydrochloride",
-    "u": "/drugs/ropivacaine-hydrochloride/",
-    "l": "L3",
-    "i": "transtorno de enxaqueca",
-    "lt": 8,
-    "lv": 7,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ropivacaine Monohydrate Hydrochloride",
@@ -1359,17 +1216,6 @@
     "x": 0
    },
    {
-    "t": "Ranitidine Hydrochloride",
-    "u": "/drugs/ranitidine-hydrochloride/",
-    "l": "L4",
-    "i": "perfuração de úlcera péptica",
-    "lt": 0,
-    "lv": 11,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Ribociclibe Succinate",
     "u": "/drugs/ribociclibe-succinate/",
     "l": "L4",
@@ -1385,17 +1231,6 @@
     "u": "/drugs/rilpivirina/",
     "l": "L4",
     "i": "Infecção pelo vírus da imunodeficiência símia",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Rilpivirina Hydrochloride",
-    "u": "/drugs/rilpivirina-hydrochloride/",
-    "l": "L4",
-    "i": "infecção pelo vírus da imunodeficiência símia",
     "lt": 3,
     "lv": 3,
     "r": 1,
@@ -1496,14 +1331,14 @@
   }
  },
  "low": {
-  "count": 735,
+  "count": 658,
   "by_level": {
-   "L5": 735
+   "L5": 658
   },
-  "with_current": 730,
+  "with_current": 653,
   "none_current": 4,
-  "without_data": 76,
-  "with_reviews": 651,
+  "without_data": 45,
+  "with_reviews": 598,
   "rows": [
    {
     "t": "Metamizole",
@@ -2309,17 +2144,6 @@
     "x": 0
    },
    {
-    "t": "Ambroxol Hydrochloride",
-    "u": "/drugs/ambroxol-hydrochloride/",
-    "l": "L5",
-    "i": "Doença da cavidade nasal",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Amlodipine Besylate",
     "u": "/drugs/amlodipine-besylate/",
     "l": "L5",
@@ -2340,28 +2164,6 @@
     "r": 3,
     "rs": "Removido: “Os registros são parciais (a lista pode estar incompleta), e os detalhes de cada registro não…",
     "x": 0
-   },
-   {
-    "t": "Caffeine Anhydrous",
-    "u": "/drugs/caffeine-anhydrous/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Removido: “Verificar o status regulatório vigente no Brasil: o registro retornou 0 licenças — confirmar se…",
-    "x": null
-   },
-   {
-    "t": "Caffeine Citrate",
-    "u": "/drugs/caffeine-citrate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Removido: “A ausência de registros na ANVISA e de dados de mecanismo de ação reforça a necessidade de…",
-    "x": null
    },
    {
     "t": "Carvedilol",
@@ -2408,17 +2210,6 @@
     "x": 0
    },
    {
-    "t": "Ciprofloxacin Hydrochloride",
-    "u": "/drugs/ciprofloxacin-hydrochloride/",
-    "l": "L5",
-    "i": "Esclerodermia difusa",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Ciprofloxacin Monohydrate Hydrochloride",
     "u": "/drugs/ciprofloxacin-monohydrate-hydrochloride/",
     "l": "L5",
@@ -2450,17 +2241,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
-   },
-   {
-    "t": "Donepezil Hydrochloride",
-    "u": "/drugs/donepezil-hydrochloride/",
-    "l": "L5",
-    "i": "Distúrbios de movimento psicogênicos",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Donepezil Monohydrate Hydrochloride",
@@ -2518,28 +2298,6 @@
     "x": null
    },
    {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "hipertensão pulmonar",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Metamizole Monohydrate",
-    "u": "/drugs/metamizole-monohydrate/",
-    "l": "L5",
-    "i": "Artrite reumatoide",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
-   },
-   {
     "t": "Metoclopramide",
     "u": "/drugs/metoclopramide/",
     "l": "L5",
@@ -2573,17 +2331,6 @@
     "x": null
    },
    {
-    "t": "Naproxen Sodium",
-    "u": "/drugs/naproxen-sodium/",
-    "l": "L5",
-    "i": "Síndrome de braquidactilia-sindactilia",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Norfloxacin",
     "u": "/drugs/norfloxacin/",
     "l": "L5",
@@ -2606,17 +2353,6 @@
     "x": null
    },
    {
-    "t": "Omeprazole Sodium",
-    "u": "/drugs/omeprazole-sodium/",
-    "l": "L5",
-    "i": "Obstrução duodenal",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Pemetrexed",
     "u": "/drugs/pemetrexed/",
     "l": "L5",
@@ -2626,28 +2362,6 @@
     "r": 3,
     "rs": "Removido: “e os registros brasileiros estão todos cancelados”",
     "x": 0
-   },
-   {
-    "t": "Pseudoephedrine Hydrochloride",
-    "u": "/drugs/pseudoephedrine-hydrochloride/",
-    "l": "L5",
-    "i": "Doença da cavidade nasal",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
-   },
-   {
-    "t": "Pseudoephedrine Sulfate",
-    "u": "/drugs/pseudoephedrine-sulfate/",
-    "l": "L5",
-    "i": "Doença da cavidade nasal",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Rosuvastatin Calcium",
@@ -2705,50 +2419,6 @@
     "x": 0
    },
    {
-    "t": "Amoxicillin Sodium",
-    "u": "/drugs/amoxicillin-sodium/",
-    "l": "L5",
-    "i": "Síndrome de hiperviscosidade policlonal",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Amoxicillin Trihydrate",
-    "u": "/drugs/amoxicillin-trihydrate/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Betamethasone Acetate",
-    "u": "/drugs/betamethasone-acetate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Betamethasone Valerate",
-    "u": "/drugs/betamethasone-valerate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Removido: “medicamento não possui registros ativos no mercado brasileiro, e o”",
-    "x": null
-   },
-   {
     "t": "Budesonide",
     "u": "/drugs/budesonide/",
     "l": "L5",
@@ -2804,28 +2474,6 @@
     "x": null
    },
    {
-    "t": "Diclofenac Potassium",
-    "u": "/drugs/diclofenac-potassium/",
-    "l": "L5",
-    "i": "Hipotricose simples do couro cabeludo",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Diclofenac Sodium",
-    "u": "/drugs/diclofenac-sodium/",
-    "l": "L5",
-    "i": "Hipotricose simples do couro cabeludo",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Domperidone",
     "u": "/drugs/domperidone/",
     "l": "L5",
@@ -2848,17 +2496,6 @@
     "x": null
    },
    {
-    "t": "Fexofenadine Hydrochloride",
-    "u": "/drugs/fexofenadine-hydrochloride/",
-    "l": "L5",
-    "i": "Conjuntivite rosácea",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
-   },
-   {
     "t": "Fluoxetine Hydrochloride",
     "u": "/drugs/fluoxetine-hydrochloride/",
     "l": "L5",
@@ -2875,17 +2512,6 @@
     "l": "L5",
     "i": "Síndrome da imunodeficiência adquirida felina",
     "lt": 48,
-    "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Lidocaine Hydrochloride",
-    "u": "/drugs/lidocaine-hydrochloride/",
-    "l": "L5",
-    "i": "Ceratoconjuntivite epitelial pontilhada",
-    "lt": 0,
     "lv": 19,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
@@ -2936,17 +2562,6 @@
     "x": null
    },
    {
-    "t": "Pantoprazole Sodium",
-    "u": "/drugs/pantoprazole-sodium/",
-    "l": "L5",
-    "i": "Obstrução duodenal",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Phenylephrine Hydrochloride",
     "u": "/drugs/phenylephrine-hydrochloride/",
     "l": "L5",
@@ -2966,17 +2581,6 @@
     "lv": 19,
     "r": 0,
     "rs": "",
-    "x": null
-   },
-   {
-    "t": "Polymyxin B Sulfate",
-    "u": "/drugs/polymyxin-b-sulfate/",
-    "l": "L5",
-    "i": "Bronquite",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": null
    },
    {
@@ -3035,17 +2639,6 @@
     "x": null
    },
    {
-    "t": "Tramadol Hydrochloride",
-    "u": "/drugs/tramadol-hydrochloride/",
-    "l": "L5",
-    "i": "Displasia acromesomélica tipo Hunter-Thompson",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Triamcinolone Acetonida",
     "u": "/drugs/triamcinolone-acetonida/",
     "l": "L5",
@@ -3068,17 +2661,6 @@
     "x": null
    },
    {
-    "t": "Acyclovir Sodium",
-    "u": "/drugs/acyclovir-sodium/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 0,
-    "lv": 18,
-    "r": 4,
-    "rs": "Removido: “(ANVISA/TFDA)”",
-    "x": null
-   },
-   {
     "t": "Anastrozole",
     "u": "/drugs/anastrozole/",
     "l": "L5",
@@ -3088,28 +2670,6 @@
     "r": 3,
     "rs": "„Os dados compilados mostram situação de comercialização \"Comercializado\", com 18 registros“ → „A situação de…",
     "x": 0
-   },
-   {
-    "t": "Azithromycin Dihydrate",
-    "u": "/drugs/azithromycin-dihydrate/",
-    "l": "L5",
-    "i": "Hiperamilasemia",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Azithromycin Monohydrate",
-    "u": "/drugs/azithromycin-monohydrate/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Carisoprodol",
@@ -3182,17 +2742,6 @@
     "u": "/drugs/levofloxacin-hemihydrate/",
     "l": "L5",
     "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Metoclopramide Hydrochloride",
-    "u": "/drugs/metoclopramide-hydrochloride/",
-    "l": "L5",
-    "i": "gastroduodenite",
     "lt": 0,
     "lv": 18,
     "r": 0,
@@ -3343,17 +2892,6 @@
     "x": 0
    },
    {
-    "t": "Imatinib Mesylate",
-    "u": "/drugs/imatinib-mesylate/",
-    "l": "L5",
-    "i": "fibrossarcoma cardíaco",
-    "lt": 20,
-    "lv": 17,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "L-Arginina Aspartate",
     "u": "/drugs/l-arginina-aspartate/",
     "l": "L5",
@@ -3429,17 +2967,6 @@
     "r": 3,
     "rs": "„O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido",
     "x": 0
-   },
-   {
-    "t": "Ampicillin Trihydrate",
-    "u": "/drugs/ampicillin-trihydrate/",
-    "l": "L5",
-    "i": "laryngitis",
-    "lt": 0,
-    "lv": 16,
-    "r": 1,
-    "rs": "Removido: “pois o fármaco não possui registros ativos na ANVISA e apresenta lacunas críticas de dados que…",
-    "x": null
    },
    {
     "t": "Bimatoprost",
@@ -3530,17 +3057,6 @@
     "x": 0
    },
    {
-    "t": "Gemcitabine Hydrochloride",
-    "u": "/drugs/gemcitabine-hydrochloride/",
-    "l": "L5",
-    "i": "Adenocarcinoma mucinoso de reto",
-    "lt": 17,
-    "lv": 16,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Lansoprazole",
     "u": "/drugs/lansoprazole/",
     "l": "L5",
@@ -3560,17 +3076,6 @@
     "lv": 16,
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Miconazole Nitrate",
-    "u": "/drugs/miconazole-nitrate/",
-    "l": "L5",
-    "i": "acne",
-    "lt": 19,
-    "lv": 16,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": null
    },
    {
@@ -3603,17 +3108,6 @@
     "lt": 17,
     "lv": 16,
     "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Tobramycin Sulfate",
-    "u": "/drugs/tobramycin-sulfate/",
-    "l": "L5",
-    "i": "Ceratite por exposição",
-    "lt": 0,
-    "lv": 16,
-    "r": 2,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": null
    },
@@ -3673,17 +3167,6 @@
     "x": 0
    },
    {
-    "t": "Clindamycin Hydrochloride",
-    "u": "/drugs/clindamycin-hydrochloride/",
-    "l": "L5",
-    "i": "ceratoconjuntivite epitelial punteada",
-    "lt": 16,
-    "lv": 15,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Clindamycin Monohydrate Hydrochloride",
     "u": "/drugs/clindamycin-monohydrate-hydrochloride/",
     "l": "L5",
@@ -3691,28 +3174,6 @@
     "lt": 16,
     "lv": 15,
     "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Clindamycin Phosphate",
-    "u": "/drugs/clindamycin-phosphate/",
-    "l": "L5",
-    "i": "Ceratoconjuntivite epitelial punctata",
-    "lt": 16,
-    "lv": 15,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Dexamethasone Phosphate",
-    "u": "/drugs/dexamethasone-phosphate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 15,
-    "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": null
    },
@@ -3761,28 +3222,6 @@
     "x": 0
    },
    {
-    "t": "Thiamine Hydrochloride",
-    "u": "/drugs/thiamine-hydrochloride/",
-    "l": "L5",
-    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-    "lt": 0,
-    "lv": 15,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Thiamine Nitrate",
-    "u": "/drugs/thiamine-nitrate/",
-    "l": "L5",
-    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-    "lt": 0,
-    "lv": 15,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Threonine",
     "u": "/drugs/threonine/",
     "l": "L5",
@@ -3829,17 +3268,6 @@
    {
     "t": "Esomeprazole Magnesium",
     "u": "/drugs/esomeprazole-magnesium/",
-    "l": "L5",
-    "i": "Obstrução duodenal",
-    "lt": 15,
-    "lv": 14,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Esomeprazole Sodium",
-    "u": "/drugs/esomeprazole-sodium/",
     "l": "L5",
     "i": "Obstrução duodenal",
     "lt": 15,
@@ -3959,17 +3387,6 @@
     "x": 0
    },
    {
-    "t": "Bupivacaine Hydrochloride",
-    "u": "/drugs/bupivacaine-hydrochloride/",
-    "l": "L5",
-    "i": "Acrodermatite crônica atrófica",
-    "lt": 13,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Bupivacaine Monohydrate Hydrochloride",
     "u": "/drugs/bupivacaine-monohydrate-hydrochloride/",
     "l": "L5",
@@ -4036,28 +3453,6 @@
     "x": null
    },
    {
-    "t": "Retinol Acetate",
-    "u": "/drugs/retinol-acetate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 16,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Retinol Palmitate",
-    "u": "/drugs/retinol-palmitate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 16,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Sodium Acetate",
     "u": "/drugs/sodium-acetate/",
     "l": "L5",
@@ -4078,17 +3473,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
-   },
-   {
-    "t": "Amiodarone Hydrochloride",
-    "u": "/drugs/amiodarone-hydrochloride/",
-    "l": "L5",
-    "i": "Taquicardia ventricular polimórfica catecolaminérgica",
-    "lt": 13,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Bupivacaine",
@@ -4135,17 +3519,6 @@
     "x": 0
    },
    {
-    "t": "Haloperidol Decanoate",
-    "u": "/drugs/haloperidol-decanoate/",
-    "l": "L5",
-    "i": "distúrbio congênito de glicosilação com fucosilação defeituosa",
-    "lt": 16,
-    "lv": 12,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Insulin Human",
     "u": "/drugs/insulin-human/",
     "l": "L5",
@@ -4188,17 +3561,6 @@
     "r": 9,
     "rs": "„Todos os 12 registros estão válidos (12 de 12 licenças válidas).“ → removido",
     "x": 0
-   },
-   {
-    "t": "Phenytoin Sodium",
-    "u": "/drugs/phenytoin-sodium/",
-    "l": "L5",
-    "i": "neoplasia do nervo trigêmeo",
-    "lt": 12,
-    "lv": 12,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Adalimumabe",
@@ -4289,17 +3651,6 @@
     "x": null
    },
    {
-    "t": "Olopatadina Hydrochloride",
-    "u": "/drugs/olopatadina-hydrochloride/",
-    "l": "L5",
-    "i": "conjuntivite rosácea",
-    "lt": 13,
-    "lv": 11,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Piperacillin",
     "u": "/drugs/piperacillin/",
     "l": "L5",
@@ -4320,17 +3671,6 @@
     "r": 2,
     "rs": "Removido: “Essa informação diverge da realidade esperada para um fármaco amplamente usado e deve ser…",
     "x": 0
-   },
-   {
-    "t": "Tamoxifen Citrate",
-    "u": "/drugs/tamoxifen-citrate/",
-    "l": "L5",
-    "i": "Doença de Paget mamária",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Tretinoína",
@@ -4386,17 +3726,6 @@
     "r": 4,
     "rs": "Removido: “Os cinco principais:”",
     "x": 0
-   },
-   {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "Síndrome nefrogênica de antidiurese inapropriada",
-    "lt": 12,
-    "lv": 10,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Lithium Carbonate",
@@ -4509,17 +3838,6 @@
     "x": 0
    },
    {
-    "t": "Tetracycline Hydrochloride",
-    "u": "/drugs/tetracycline-hydrochloride/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 11,
-    "lv": 10,
-    "r": 1,
-    "rs": "Removido: “Dados regulatórios brasileiros ausentes: A consulta à ANVISA retornou 0 registros para…",
-    "x": null
-   },
-   {
     "t": "Travoprost",
     "u": "/drugs/travoprost/",
     "l": "L5",
@@ -4562,17 +3880,6 @@
     "r": 2,
     "rs": "“os 10 registros estão válidos (10 de 10)” → “há registros válidos e cancelados (números atualizados no…",
     "x": 0
-   },
-   {
-    "t": "Vancomycin Hydrochloride",
-    "u": "/drugs/vancomycin-hydrochloride/",
-    "l": "L5",
-    "i": "Esclerodermia difusa",
-    "lt": 12,
-    "lv": 10,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Aspartic Acid",
@@ -4729,17 +4036,6 @@
     "x": 0
    },
    {
-    "t": "Cefazolin Sodium",
-    "u": "/drugs/cefazolin-sodium/",
-    "l": "L5",
-    "i": "Otite média infecciosa",
-    "lt": 9,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ceftazidima",
     "u": "/drugs/ceftazidima/",
     "l": "L5",
@@ -4861,17 +4157,6 @@
     "x": 0
    },
    {
-    "t": "Loperamide Hydrochloride",
-    "u": "/drugs/loperamide-hydrochloride/",
-    "l": "L5",
-    "i": "Conjuntivite contagiosa aguda",
-    "lt": 8,
-    "lv": 8,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Mupirocin",
     "u": "/drugs/mupirocin/",
     "l": "L5",
@@ -4892,17 +4177,6 @@
     "r": 4,
     "rs": "Removido: “e os 8 registros listados estão válidos”",
     "x": 0
-   },
-   {
-    "t": "Phenobarbital Sodium",
-    "u": "/drugs/phenobarbital-sodium/",
-    "l": "L5",
-    "i": "Neoplasia do nervo trigêmeo",
-    "lt": 9,
-    "lv": 8,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Riluzole",
@@ -5136,17 +4410,6 @@
     "x": 0
    },
    {
-    "t": "Diphenhydramine Hydrochloride",
-    "u": "/drugs/diphenhydramine-hydrochloride/",
-    "l": "L5",
-    "i": "Conjuntivite rosácea",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Etanercepte",
     "u": "/drugs/etanercepte/",
     "l": "L5",
@@ -5233,17 +4496,6 @@
     "r": 2,
     "rs": "Removido: “Há ainda um sexto registro válido (nº 100890202, EUTHYROX), com a mesma indicação.”",
     "x": 0
-   },
-   {
-    "t": "Levothyroxine Sodium",
-    "u": "/drugs/levothyroxine-sodium/",
-    "l": "L5",
-    "i": "hipodisplasia/aplasia renal",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "Removido: “⚠️ Atenção: A consulta à base regulatória retornou 0 registros para Levotiroxina Sódica, o que…",
-    "x": null
    },
    {
     "t": "Mepivacaína Hydrochloride",
@@ -5422,17 +4674,6 @@
     "x": 0
    },
    {
-    "t": "Atropine Sulfate",
-    "u": "/drugs/atropine-sulfate/",
-    "l": "L5",
-    "i": "migraine disorder",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Removido: “Atenção: A ausência de registros pode refletir uma divergência de grafia ou identificador, e não…",
-    "x": null
-   },
-   {
     "t": "Azathioprine",
     "u": "/drugs/azathioprine/",
     "l": "L5",
@@ -5455,28 +4696,6 @@
     "x": 0
    },
    {
-    "t": "Biperiden Hydrochloride",
-    "u": "/drugs/biperiden-hydrochloride/",
-    "l": "L5",
-    "i": "Rasmussen subacute encephalitis",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Removido: “A ausência de registro no mercado brasileiro elimina o ponto de entrada regulatório imediato”",
-    "x": null
-   },
-   {
-    "t": "Biperiden Lactate",
-    "u": "/drugs/biperiden-lactate/",
-    "l": "L5",
-    "i": "Rasmussen subacute encephalitis",
-    "lt": 5,
-    "lv": 5,
-    "r": 3,
-    "rs": "Removido: “O Evidence Pack não contém previsões de novas indicações pelo TxGNN, não há registros ANVISA…",
-    "x": null
-   },
-   {
     "t": "Bleomycin",
     "u": "/drugs/bleomycin/",
     "l": "L5",
@@ -5497,17 +4716,6 @@
     "r": 3,
     "rs": "„Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o…",
     "x": 0
-   },
-   {
-    "t": "Ceftriaxone Sodium",
-    "u": "/drugs/ceftriaxone-sodium/",
-    "l": "L5",
-    "i": "Hiperamilasemia",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Citarabina",
@@ -5653,17 +4861,6 @@
     "x": 0
    },
    {
-    "t": "Lisinopril Dihydrate",
-    "u": "/drugs/lisinopril-dihydrate/",
-    "l": "L5",
-    "i": "Hipertensão pulmonar de mecanismo multifatorial incerto",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Ofloxacin",
     "u": "/drugs/ofloxacin/",
     "l": "L5",
@@ -5719,17 +4916,6 @@
     "x": 0
    },
    {
-    "t": "Prilocaine Hydrochloride",
-    "u": "/drugs/prilocaine-hydrochloride/",
-    "l": "L5",
-    "i": "conjuntivite papilar",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Ritonavir",
     "u": "/drugs/ritonavir/",
     "l": "L5",
@@ -5772,17 +4958,6 @@
     "r": 4,
     "rs": "“Os 5 registros brasileiros estão válidos e o medicamento é comercializado.” → “O medicamento é…",
     "x": 0
-   },
-   {
-    "t": "Tetracaine Hydrochloride",
-    "u": "/drugs/tetracaine-hydrochloride/",
-    "l": "L5",
-    "i": "acrodermatite crônica atrófica",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Vonoprazan",
@@ -5873,17 +5048,6 @@
     "x": 0
    },
    {
-    "t": "Cabotegravir Sodium",
-    "u": "/drugs/cabotegravir-sodium/",
-    "l": "L5",
-    "i": "Artrite reumatoide",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Caspofungin",
     "u": "/drugs/caspofungin/",
     "l": "L5",
@@ -5948,28 +5112,6 @@
     "r": 8,
     "rs": "„Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os “ → „Além disso, o…",
     "x": 0
-   },
-   {
-    "t": "Doxycycline Hydrochloride",
-    "u": "/drugs/doxycycline-hydrochloride/",
-    "l": "L5",
-    "i": "Ceratoconjuntivite epitelial puntiforme",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Doxycycline Monohydrate",
-    "u": "/drugs/doxycycline-monohydrate/",
-    "l": "L5",
-    "i": "Ceratoconjuntivite epitelial punctata",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Eculizumabe",
@@ -6047,28 +5189,6 @@
     "r": 3,
     "rs": "„Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido",
     "x": 0
-   },
-   {
-    "t": "Indacaterol Acetate",
-    "u": "/drugs/indacaterol-acetate/",
-    "l": "L5",
-    "i": "Síndrome nefrogênica de antidiurese inapropriada",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
-   },
-   {
-    "t": "Indacaterol Maleate",
-    "u": "/drugs/indacaterol-maleate/",
-    "l": "L5",
-    "i": "Síndrome nefrogênica de antidiurese inapropriada",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Irbesartan",
@@ -6159,17 +5279,6 @@
     "x": 0
    },
    {
-    "t": "Procaine Hydrochloride",
-    "u": "/drugs/procaine-hydrochloride/",
-    "l": "L5",
-    "i": "Metemoglobinemia",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
-   },
-   {
     "t": "Raloxifeno Hydrochloride",
     "u": "/drugs/raloxifeno-hydrochloride/",
     "l": "L5",
@@ -6256,17 +5365,6 @@
     "r": 3,
     "rs": "“os três registros no Brasil estão cancelados” → “há registros válidos e cancelados no Brasil (números…",
     "x": 0
-   },
-   {
-    "t": "Amikacin Sulfate",
-    "u": "/drugs/amikacin-sulfate/",
-    "l": "L5",
-    "i": "Febre paratifoide",
-    "lt": 4,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Amilorida",
@@ -6709,17 +5807,6 @@
     "x": 0
    },
    {
-    "t": "Vinblastine Sulfate",
-    "u": "/drugs/vinblastine-sulfate/",
-    "l": "L5",
-    "i": "rabdomiossarcoma",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Zinc Sulfate",
     "u": "/drugs/zinc-sulfate/",
     "l": "L5",
@@ -6784,17 +5871,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
-   },
-   {
-    "t": "Avibactam Sodium",
-    "u": "/drugs/avibactam-sodium/",
-    "l": "L5",
-    "i": "Tuberculose do ureter",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Aztreonam",
@@ -6872,17 +5948,6 @@
     "r": 3,
     "rs": "„Os dados locais indicam 2 registros válidos e 16 cancelados.“ → removido",
     "x": 10
-   },
-   {
-    "t": "Clobutinol Hydrochloride",
-    "u": "/drugs/clobutinol-hydrochloride/",
-    "l": "L5",
-    "i": "Febre tifoide",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
    },
    {
     "t": "Clomifene",
@@ -7116,17 +6181,6 @@
     "x": 0
    },
    {
-    "t": "Lactose Monohydrate",
-    "u": "/drugs/lactose-monohydrate/",
-    "l": "L5",
-    "i": "varizes esofágicas com sangramento",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Larotrectinib",
     "u": "/drugs/larotrectinib/",
     "l": "L5",
@@ -7345,17 +6399,6 @@
     "r": 1,
     "rs": "Removido: “(sem registro ativo)”",
     "x": 0
-   },
-   {
-    "t": "Tapentadol Hydrochloride",
-    "u": "/drugs/tapentadol-hydrochloride/",
-    "l": "L5",
-    "i": "Transtorno de enxaqueca",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Tiotropium Bromide",
@@ -7842,17 +6885,6 @@
     "x": 0
    },
    {
-    "t": "Dantrolene Sodium",
-    "u": "/drugs/dantrolene-sodium/",
-    "l": "L5",
-    "i": "Doença multiminicore moderada com acometimento das mãos",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Darolutamida",
     "u": "/drugs/darolutamida/",
     "l": "L5",
@@ -7895,17 +6927,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
-   },
-   {
-    "t": "Degarelix Acetate",
-    "u": "/drugs/degarelix-acetate/",
-    "l": "L5",
-    "i": "Hipertricose",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
    },
    {
     "t": "Delamanid",
@@ -8920,17 +7941,6 @@
     "x": 0
    },
    {
-    "t": "Prasugrel Hydrochloride",
-    "u": "/drugs/prasugrel-hydrochloride/",
-    "l": "L5",
-    "i": "Hipertensão pulmonar",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
     "t": "Propiltiouracila",
     "u": "/drugs/propiltiouracila/",
     "l": "L5",
@@ -9006,17 +8016,6 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
     "x": 0
-   },
-   {
-    "t": "Relebactam Monohydrate",
-    "u": "/drugs/relebactam-monohydrate/",
-    "l": "L5",
-    "i": "hiperamilasemia",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL",
-    "x": null
    },
    {
     "t": "Remimazolam Besylate",
@@ -9336,17 +8335,6 @@
     "r": 4,
     "rs": "Removido: “já que não há registro vigente no Brasil”",
     "x": 0
-   },
-   {
-    "t": "Trihexyphenidyl Hydrochloride",
-    "u": "/drugs/trihexyphenidyl-hydrochloride/",
-    "l": "L5",
-    "i": "Transtorno de Déficit de Atenção e Hiperatividade",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Triprolidina Hydrochloride",

@@ -3,6 +3,7 @@ layout: default
 title: Metamizole
 parent: Apenas Predição do Modelo (L5)
 nav_order: 446
+drugbank_id: DB04817
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-12-21

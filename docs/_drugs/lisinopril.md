@@ -3,6 +3,7 @@ layout: default
 title: Lisinopril
 parent: Apenas Predição do Modelo (L5)
 nav_order: 421
+drugbank_id: DB00722
 evidence_level: L5
 indication_count: 6
 monitor_inn: "LISINOPRIL"

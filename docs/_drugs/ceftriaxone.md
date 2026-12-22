@@ -3,6 +3,7 @@ layout: default
 title: Ceftriaxone
 parent: Apenas Predição do Modelo (L5)
 nav_order: 211
+drugbank_id: DB01212
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Ceftriaxone"

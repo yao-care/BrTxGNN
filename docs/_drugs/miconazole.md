@@ -3,6 +3,7 @@ layout: default
 title: Miconazole
 parent: Evidência Moderada (L3-L4)
 nav_order: 457
+drugbank_id: DB01110
 evidence_level: L4
 indication_count: 1
 last_modified_at: 2026-12-21

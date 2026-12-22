@@ -3,6 +3,7 @@ layout: default
 title: Cabotegravir
 parent: Apenas Predição do Modelo (L5)
 nav_order: 170
+drugbank_id: DB11751
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Cabotegravir"

@@ -3,6 +3,7 @@ layout: default
 title: Midazolam
 parent: Evidência Moderada (L3-L4)
 nav_order: 458
+drugbank_id: DB00683
 evidence_level: L3
 indication_count: 1
 last_modified_at: 2026-12-21

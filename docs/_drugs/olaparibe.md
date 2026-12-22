@@ -2,9 +2,9 @@
 layout: default
 title: Olaparibe
 parent: Apenas usos conhecidos (sem novas previsões)
-nav_order: 684
+nav_order: 685
 drugbank_id: DB09074
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Olaparibe: usos conhecidos e situação de mercado no Brasil; atualmente sem nova indicação candidata"
 predicted_indications: []
 indication_count: 0

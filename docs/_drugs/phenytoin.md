@@ -3,6 +3,7 @@ layout: default
 title: Phenytoin
 parent: Apenas Predição do Modelo (L5)
 nav_order: 524
+drugbank_id: DB00252
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24

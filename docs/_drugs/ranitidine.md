@@ -3,6 +3,7 @@ layout: default
 title: Ranitidine
 parent: Evidência Moderada (L3-L4)
 nav_order: 559
+drugbank_id: DB00863
 evidence_level: L3
 indication_count: 6
 last_modified_at: 2026-12-21

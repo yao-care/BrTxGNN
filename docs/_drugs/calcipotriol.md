@@ -3,6 +3,7 @@ layout: default
 title: Calcipotriol
 parent: Evidência Moderada (L3-L4)
 nav_order: 175
+drugbank_id: DB02300
 evidence_level: L3
 indication_count: 10
 last_modified_at: 2026-12-01

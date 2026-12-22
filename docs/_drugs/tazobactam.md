@@ -3,6 +3,7 @@ layout: default
 title: Tazobactam
 parent: Apenas usos conhecidos (sem novas previsões)
 nav_order: 607
+drugbank_id: DB01606
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24
