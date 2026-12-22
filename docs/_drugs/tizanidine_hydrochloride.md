@@ -50,6 +50,7 @@ A tizanidina é um relaxante muscular de ação central. O modelo TxGNN prevê q
 | Pontuação de Previsão TxGNN | 0.9979 |
 | Nível de Evidência | L2 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 3) |
+| Número de Registros | 3 (ativos: 2) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?

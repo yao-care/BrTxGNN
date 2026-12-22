@@ -50,7 +50,8 @@ O modelo TxGNN prevê que pode ser útil para **perfuração de úlcera péptica
 | Nova Indicação Prevista | perfuração de úlcera péptica (peptic ulcer perforation) |
 | Pontuação de Previsão TxGNN | 0.9988 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 12) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 11) |
+| Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -92,7 +93,6 @@ A lista a seguir é parcial; existem pelo menos 20 registros e podem existir out
 
 | Registro | Produto | Situação |
 |------|------|------|
-| 100431215 | CLORIDRATO DE RANITIDINA | Ativo |
 | 102350430 | CLORIDRATO DE RANITIDINA | Ativo |
 | 103700449 | CLORIDRATO DE RANITIDINA | Ativo |
 | 103870044 | CLORIDRATO DE RANITIDINA | Ativo |
@@ -105,6 +105,7 @@ A lista a seguir é parcial; existem pelo menos 20 registros e podem existir out
 | 154230035 | ULTIDIN | Ativo |
 | 154230271 | CLORIDRATO DE RANITIDINA | Ativo |
 | 100410200 | CLORIDRATO DE RANITIDINA | Cancelado |
+| 100431215 | CLORIDRATO DE RANITIDINA | Cancelado |
 | 102350815 | CLORIDRATO DE RANITIDINA | Cancelado |
 | 105730605 | CLORIDRATO DE RANITIDINA | Cancelado |
 | 105830846 | CLORIDRATO DE RANITIDINA | Cancelado |

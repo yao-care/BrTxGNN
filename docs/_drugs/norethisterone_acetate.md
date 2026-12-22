@@ -42,6 +42,7 @@ Nível de evidência: **N/A** | Indicações previstas: **0**
 |------|------|
 | Indicação Original | PROGESTAGENOS SIMPLES; ANTICONCEPCIONAIS; ESTROGENOS ASSOCS A OUTROS FARMACOS EXCLUSIVE ANDROGENOS; OUTROS PRODUTOS PARA USO EM GINECOLOGIA E OBSTETRICIA |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 20) |
+| Número de Registros | 20 (ativos: 18) |
 
 ## Informações de Comercialização no Brasil
 

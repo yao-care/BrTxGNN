@@ -51,7 +51,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Bronquite (bronchitis) |
 | Pontuação de Previsão TxGNN | 0.9946 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Número de Registros | 2 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -68,6 +69,7 @@ Há ainda um argumento contrário: bloquear o tráfego de leucócitos tende a au
 
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
+| 100470671 | TYRUKO | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 169930002 | TYSABRI | BIOGEN BRASIL PRODUTOS FARMACEUTICOS LTDA | Ativo |
 
 <!-- licenses:end -->

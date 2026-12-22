@@ -50,6 +50,7 @@ Nilotinibe é um medicamento comercializado no Brasil sob o nome Tasigna. O mode
 | Pontuação de Previsão TxGNN | 0.9931 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

@@ -51,7 +51,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Hiperplasia Prostática Benigna (benign prostatic hyperplasia (disease)) |
 | Pontuação de Previsão TxGNN | 0.9922 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 6) |
+| Número de Registros | 6 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -72,8 +73,8 @@ Há também uma ressalva importante: a seletividade do pinavério pelo tecido ga
 | 103700581 | BROMETO DE PINAVERIO | Ativo |
 | 105830756 | BROMETO DE PINAVÉRIO | Ativo |
 | 106390254 | SIILIF | Ativo |
-| 167730371 | BROMETO DE PINAVÉRIO | Ativo |
 | 118190285 | BROMETO DE PINAVÉRIO | Cancelado |
+| 167730371 | BROMETO DE PINAVÉRIO | Cancelado |
 
 <!-- licenses:end -->
 

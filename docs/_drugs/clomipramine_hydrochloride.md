@@ -52,6 +52,7 @@ atualmente com **8 ensaios clínicos** e **20 publicações** apoiando esta dire
 | Pontuação de Previsão TxGNN | 0.9993 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
+| Número de Registros | 6 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 **Nota sobre o nível de evidência:** os estudos citados tratam de TOC, transtorno de pânico e agorafobia, e nenhum avalia diretamente o "transtorno de ansiedade" como entidade geral. Por isso, o nível é L5, conforme a regra de que o nível exige estudo que investigue a própria doença prevista. Os dados sugerem apoio clínico relevante em condições vizinhas, mas isso não equivale a evidência direta.

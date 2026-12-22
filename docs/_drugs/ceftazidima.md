@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **síndrome de hiperviscosidade p
 | Pontuação de Previsão TxGNN | 0.9951 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 29) |
+| Número de Registros | 29 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Pólipo de prega vocal (polyp o
 | Pontuação de Previsão TxGNN | 0.9991 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 40) |
+| Número de Registros | 40 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

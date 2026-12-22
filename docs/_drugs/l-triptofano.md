@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para a **síndrome das pernas inquieta
 | Pontuação de Previsão TxGNN | 0.9972 |
 | Nível de Evidência | L3 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 23) |
+| Número de Registros | 23 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

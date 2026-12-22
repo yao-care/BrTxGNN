@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **gastroparesia (gastroparesis (d
 | Pontuação de Previsão TxGNN | 0.9942 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 25) |
+| Número de Registros | 25 (ativos: 6) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

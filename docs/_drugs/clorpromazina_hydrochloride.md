@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **distrofia retiniana com ou sem 
 | Pontuação de Previsão TxGNN | 0.9995 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 8) |
+| Número de Registros | 8 (ativos: 7) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

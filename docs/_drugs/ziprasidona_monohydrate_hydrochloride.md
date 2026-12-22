@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Tricotilomania (trichotillomani
 | Pontuação de Previsão TxGNN | 0.9983 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 5) |
+| Número de Registros | 5 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

@@ -42,6 +42,7 @@ Nível de evidência: **N/A** | Indicações previstas: **0**
 |------|------|
 | Indicação Original | PENICILINAS PENICILINASE-RESISTENTES; OUTRAS CEFALOSPORINAS E PENEMICOS |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 15) |
+| Número de Registros | 15 (ativos: 14) |
 
 ## Informações de Comercialização no Brasil
 

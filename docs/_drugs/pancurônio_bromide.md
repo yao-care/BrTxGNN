@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ele possa ser eficaz para a **síndrome da cauda equin
 | Pontuação de Previsão TxGNN | 0.9995 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 3) |
+| Número de Registros | 3 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

@@ -52,6 +52,7 @@ mas hoje há apenas **1 ensaio clínico** (encerrado, sem relação direta com a
 | Pontuação de Previsão TxGNN | 0.9964 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
+| Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

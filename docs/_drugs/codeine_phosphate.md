@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **doença da cavidade nasal (nasa
 | Pontuação de Previsão TxGNN | 0.9993 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 19) |
+| Número de Registros | 19 (ativos: 16) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

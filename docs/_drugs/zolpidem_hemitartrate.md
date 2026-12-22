@@ -67,13 +67,34 @@ Há ainda uma preocupação importante: o torcicolo paroxístico benigno da inf�
 
 Os dados compilados trazem pelo menos 20 registros, e a lista pode estar incompleta. Entre os registros listados, 19 são válidos e 1 está cancelado. Principais registros:
 
-| Número de Registro | Nome Comercial | Forma Farmacêutica | Indicação Aprovada |
-|---------|------|------|-----------|
-| 183260352 | Stilnox | Não informada | Hipnóticos |
-| 103720312 | Zoup Retard | Não informada | Hipnóticos |
-| 125680362 | Zleep SL | Não informada | Hipnóticos |
-| 135690746 | Patz GTS | Não informada | Hipnóticos e sedativos |
-| 100330228 | Vésper SL | Não informada | Hipnóticos e sedativos em associação, excluindo barbitúricos |
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 100330228 | VÉSPER SL | Ativo |
+| 100431292 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 100431563 | TURNO SL | Ativo |
+| 100681130 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 101180668 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 103700573 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 103720312 | ZOUP RETARD | Ativo |
+| 105250098 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 105250100 | ZOAF | Ativo |
+| 125680362 | ZLEEP SL | Ativo |
+| 135170074 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 135690643 | PATZ SL | Ativo |
+| 135690746 | PATZ GTS | Ativo |
+| 155840554 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 156510019 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 156510081 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 170420005 | HEMITARTARATO DE ZOLPIDEM | Ativo |
+| 178170857 | LUNE | Ativo |
+| 183260352 | STILNOX | Ativo |
+| 135690679 | INSOPIDEM | Cancelado |
+
+Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
+
+<!-- licenses:end -->
 
 ## Considerações de Segurança
 

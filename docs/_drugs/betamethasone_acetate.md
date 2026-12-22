@@ -53,7 +53,7 @@ Sem indicações previstas e sem dados regulatórios ou de segurança disponíve
 | Nova Indicação Prevista | Alopecia mucinosa |
 | Pontuação de Previsão TxGNN | 0.9997 |
 | Nível de Evidência | L5 (sem estudos reais identificados) |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
 | Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
@@ -75,7 +75,6 @@ A ausência de um DrugBank ID confirmado neste Evidence Pack indica que o fárma
 
 | Registro | Produto | Situação |
 |------|------|------|
-| 101070216 | BETNOVATE N | Ativo |
 | 101070233 | BETNOVATE | Ativo |
 | 102350570 | BETAMETASONA | Ativo |
 | 102350607 | CELERGIN | Ativo |
@@ -95,6 +94,7 @@ A ausência de um DrugBank ID confirmado neste Evidence Pack indica que o fárma
 | 155840704 | DIPROPIONATO DE BETAMETASONA | Ativo |
 | 178170799 | DIPROSONE | Ativo |
 | 183260239 | VALERATO DE BETAMETASONA | Ativo |
+| 101070216 | BETNOVATE N | Cancelado |
 
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 

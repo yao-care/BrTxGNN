@@ -51,7 +51,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Síndrome de Ohdo e variantes (Ohdo syndrome and variants) |
 | Pontuação de Previsão TxGNN | 0.9911 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 17) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 16) |
+| Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -70,7 +71,6 @@ Os dados compilados indicam fármaco comercializado, com lista de registros poss
 
 | Registro | Produto | Situação |
 |------|------|------|
-| 100330127 | CEBRILIN | Ativo |
 | 100430947 | PONDERA | Ativo |
 | 100431321 | SINCRO | Ativo |
 | 100431329 | SINCRO | Ativo |
@@ -87,6 +87,7 @@ Os dados compilados indicam fármaco comercializado, com lista de registros poss
 | 151670035 | CLORIDRATO DE PAROXETINA | Ativo |
 | 154230310 | CLORIDRATO DE PAROXETINA | Ativo |
 | 167730696 | CLORIDRATO DE PAROXETINA | Ativo |
+| 100330127 | CEBRILIN | Cancelado |
 | 105730130 | MORATUS | Cancelado |
 | 105830660 | CLORIDRATO DE PAROXETINA | Cancelado |
 | 167730111 | CLORIDRATO DE PAROXETINA | Cancelado |

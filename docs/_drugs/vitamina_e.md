@@ -52,6 +52,7 @@ mas **nenhum ensaio clínico** e apenas **1 publicação** (um estudo de série 
 | Pontuação de Previsão TxGNN | 0.9999 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Não determinada (lista parcial) |
+| Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

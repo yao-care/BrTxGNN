@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela poderia ser eficaz para **Hiperamilasemia (hyperam
 | Pontuação de Previsão TxGNN | 0.9939 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 5) |
+| Número de Registros | 5 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

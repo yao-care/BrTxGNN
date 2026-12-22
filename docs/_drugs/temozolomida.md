@@ -50,6 +50,7 @@ Temozolomida é um agente alquilante oral usado em oncologia. O modelo TxGNN pre
 | Pontuação de Previsão TxGNN | 0.9930 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 26) |
+| Número de Registros | 26 (ativos: 18) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

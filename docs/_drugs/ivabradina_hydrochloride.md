@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Hipertricose (hypertrichosis (d
 | Pontuação de Previsão TxGNN | 0.9979 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
+| Número de Registros | 4 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

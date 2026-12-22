@@ -50,7 +50,8 @@ O modelo TxGNN prevê que ele pode ser eficaz para **acne (acne (disease))**; at
 | Nova Indicação Prevista | acne (acne (disease)) |
 | Pontuação de Previsão TxGNN | 0.9954 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 17) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 19) |
+| Número de Registros | 19 (ativos: 16) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -89,9 +90,11 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | 125680386 | TINIDAZOL + NITRATO DE MICONAZOL | Ativo |
 | 135640005 | GYNOTRAN | Ativo |
 | 135640013 | METRONIDAZOL + NITRATO DE MICONAZOL | Ativo |
+| 135640014 | GYNOGUARD | Ativo |
 | 154230112 | GINO-COLON | Ativo |
 | 154230115 | TINIDAZOL + NITRATO DE MICONAZOL | Ativo |
 | 156510132 | METRONIDAZOL + NITRATO DE MICONAZOL | Ativo |
+| 156510139 | KOLPODUO | Ativo |
 | 178170068 | TINIDAZOL + NITRATO DE MICONAZOL | Ativo |
 | 178170806 | AMPLIUM G | Ativo |
 | 102980426 | TINDAMAS | Cancelado |
@@ -100,7 +103,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 <!-- licenses:end -->
 
-Há 17 registros no total, dos quais 14 válidos e 3 cancelados; a tabela mostra apenas 5 deles. Os produtos listados são associações medicamentosas, e suas indicações não descrevem a situação do miconazol isolado.
+Há 19 registros no total, dos quais 16 válidos e 3 cancelados; a tabela mostra apenas 5 deles. Os produtos listados são associações medicamentosas, e suas indicações não descrevem a situação do miconazol isolado.
 
 ## Considerações de Segurança
 

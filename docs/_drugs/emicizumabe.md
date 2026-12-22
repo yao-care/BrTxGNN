@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Deficiência adquirida de fator
 | Pontuação de Previsão TxGNN | 0.9999 |
 | Nível de Evidência | L5 (ver observação abaixo) |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 > **Observação sobre a principal previsão:** O TxGNN indica a previsão como "deficiência adquirida de fator de coagulação" em sentido amplo. As evidências reunidas tratam especificamente da **hemofilia A adquirida**, uma forma dessa categoria. Não há respaldo para deficiências adquiridas de outros fatores (como FV, FX ou FXIII).

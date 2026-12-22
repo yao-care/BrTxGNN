@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela pode ser eficaz para **síndrome faciodigitogenita
 | Pontuação de Previsão TxGNN | 1.0000 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 7) |
+| Número de Registros | 7 (ativos: 6) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

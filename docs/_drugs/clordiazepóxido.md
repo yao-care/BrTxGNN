@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Insônia (insomnia)**, mas não
 | Pontuação de Previsão TxGNN | 1.0000 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 8) |
+| Número de Registros | 8 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

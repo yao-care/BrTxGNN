@@ -50,6 +50,7 @@ Cetorolaco trometamina é um anti-inflamatório não esteroidal (AINE) com regis
 | Pontuação de Previsão TxGNN | 0.9943 |
 | Nível de Evidência | L1 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 6) |
+| Número de Registros | 6 (ativos: 3) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?

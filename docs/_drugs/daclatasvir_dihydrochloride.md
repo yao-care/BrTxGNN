@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **infecção pelo vírus da hepat
 | Pontuação de Previsão TxGNN | 0.9980 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Número de Registros | 2 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

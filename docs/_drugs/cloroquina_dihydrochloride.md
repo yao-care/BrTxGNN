@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela possa ser eficaz para **artrite idiopática juveni
 | Pontuação de Previsão TxGNN | 0.9941 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Número de Registros | 2 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

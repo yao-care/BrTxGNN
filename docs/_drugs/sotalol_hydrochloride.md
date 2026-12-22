@@ -50,7 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **síndrome do nó sinusal 2, aut
 | Nova Indicação Prevista | Sick sinus syndrome 2, autosomal dominant |
 | Pontuação de Previsão TxGNN | 0.9976 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 4) |
+| Número de Registros | 4 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -68,9 +69,9 @@ Não há ensaios clínicos nem publicações que estudem diretamente esta doenç
 | Registro | Produto | Situação |
 |------|------|------|
 | 100470325 | CLORIDRATO DE SOTALOL | Ativo |
-| 100890281 | CLORIDRATO DE SOTALOL | Ativo |
 | 105730601 | CLORIDRATO DE SOTALOL | Ativo |
 | 155840496 | CLORIDRATO DE SOTALOL | Ativo |
+| 100890281 | CLORIDRATO DE SOTALOL | Cancelado |
 
 <!-- licenses:end -->
 

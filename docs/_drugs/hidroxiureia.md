@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **carcinoma de mama feminino (fem
 | Pontuação de Previsão TxGNN | 0.9997 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 16) |
+| Número de Registros | 16 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

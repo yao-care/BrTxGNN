@@ -50,6 +50,7 @@ Rufinamida é um medicamento antiepiléptico comercializado no Brasil. O modelo 
 | Pontuação de Previsão TxGNN | 0.9951 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 2) |
+| Número de Registros | 2 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

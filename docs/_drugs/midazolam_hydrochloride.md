@@ -49,7 +49,8 @@ O cloridrato de midazolam é um benzodiazepínico de ação curta. O modelo TxGN
 | Nova Indicação Prevista | Insônia (insomnia (disease)) |
 | Pontuação de Previsão TxGNN | 0.9974 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 12) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 12) |
+| Número de Registros | 12 (ativos: 10) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -84,7 +85,6 @@ Há estudos históricos do midazolam oral em distúrbios do sono (1981–1990), 
 
 | Registro | Produto | Situação |
 |------|------|------|
-| 100850150 | PRONTOMID | Ativo |
 | 102980143 | DORMIRE | Ativo |
 | 103700636 | MIDAZOLAM | Ativo |
 | 103700750 | TELOZAM | Ativo |
@@ -96,6 +96,7 @@ Há estudos históricos do midazolam oral em distúrbios do sono (1981–1990), 
 | 113430143 | MIDAZOLAM | Ativo |
 | 183260067 | MALEATO DE MIDAZOLAM | Ativo |
 | 100410212 | CLORIDRATO DE MIDAZOLAM | Cancelado |
+| 100850150 | PRONTOMID | Cancelado |
 
 <!-- licenses:end -->
 

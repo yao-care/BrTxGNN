@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Acne (acne (disease))**, mas at
 | Pontuação de Previsão TxGNN | 1.0000 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 20) |
+| Número de Registros | 20 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

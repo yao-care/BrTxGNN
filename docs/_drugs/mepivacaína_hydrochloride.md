@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela possa ser eficaz para **Gastroduodenite (gastroduo
 | Pontuação de Previsão TxGNN | 0.9949 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 6) |
+| Número de Registros | 6 (ativos: 6) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

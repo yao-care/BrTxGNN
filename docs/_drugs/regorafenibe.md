@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **lipossarcoma (liposarcoma)**, m
 | Pontuação de Previsão TxGNN | 0.9976 |
 | Nível de Evidência | L2 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Número de Registros | 2 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

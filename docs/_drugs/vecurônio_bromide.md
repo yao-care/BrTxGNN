@@ -50,6 +50,7 @@ O vecurônio brometo é um bloqueador neuromuscular usado em ambiente monitorado
 | Pontuação de Previsão TxGNN | 0.9934 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

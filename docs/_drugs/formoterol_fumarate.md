@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **malformação respiratória (re
 | Pontuação de Previsão TxGNN | 0.9992 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 16) |
+| Número de Registros | 16 (ativos: 16) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

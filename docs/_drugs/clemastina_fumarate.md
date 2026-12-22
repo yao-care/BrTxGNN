@@ -52,6 +52,7 @@ atualmente com **0 ensaios clínicos** e **0 publicações** apoiando esta dire�
 | Pontuação de Previsão TxGNN | 0.9987 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

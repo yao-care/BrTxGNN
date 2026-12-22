@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **bloqueio de ramo (obsolete bund
 | Pontuação de Previsão TxGNN | 0.9962 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 8) |
+| Número de Registros | 8 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

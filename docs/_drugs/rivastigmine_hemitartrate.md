@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **glaucoma (glaucoma)**, com apoi
 | Pontuação de Previsão TxGNN | 0.9927 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 18) |
+| Número de Registros | 18 (ativos: 18) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

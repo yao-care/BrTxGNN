@@ -50,7 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **hipotricose congênita com dist
 | Nova Indicação Prevista | Hipotricose congênita com distrofia macular juvenil (congenital hypotrichosis with juvenile macular dystrophy) |
 | Pontuação de Previsão TxGNN | 0.9965 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 26) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 16 de 27) |
+| Número de Registros | 27 (ativos: 16) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -83,6 +84,7 @@ Os dados compilados indicam 15 registros válidos de produtos com mesalazina iso
 | 106390248 | MESACOL | TAKEDA PHARMA LTDA. | Ativo |
 | 123520285 | MESALAZINA | RANBAXY FARMACÊUTICA LTDA | Ativo |
 | 125680276 | MESALAZINA | PRATI DONADUZZI & CIA LTDA | Ativo |
+| 125680392 | MESALAZINA | PRATI DONADUZZI & CIA LTDA | Ativo |
 | 128760002 | PENTASA | LABORATÓRIOS FERRING LTDA | Ativo |
 | 135690022 | CHRON-ASA 5 | EMS SIGMA PHARMA LTDA | Ativo |
 | 155840259 | MESALAZINA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |

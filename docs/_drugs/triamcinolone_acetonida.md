@@ -51,7 +51,8 @@ mas atualmente há **0 ensaios clínicos** e apenas **2 publicações** (dois re
 | Nova Indicação Prevista | Alopecia mucinosa |
 | Pontuação de Previsão TxGNN | 0.9999 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 48) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 49) |
+| Número de Registros | 49 (ativos: 19) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -99,6 +100,7 @@ Há registros válidos de triamcinolona acetonida isolada e em combinação com 
 | 144930082 | ORALSEPT | AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | Ativo |
 | 167730156 | ONCILEG-A | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 167730449 | ONCILEG | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 167730707 | ONCII-JET | LEGRAND PHARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 100431027 | MUD ORAL | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100431368 | MUD | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100431369 | MUD | EUROFARMA LABORATORIOS S.A. | Cancelado |
@@ -110,9 +112,8 @@ Há registros válidos de triamcinolona acetonida isolada e em combinação com 
 | 103940508 | ACETONIDO DE TRIANCINOLONA + SULFATO DE NEOMICINA + GRAMICID | LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A | Cancelado |
 | 104650511 | TRIANCINOLONA ACETONIDA + SULFATO DE NEOMICINA + GRAMICIDINA | LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRIA LTDA | Cancelado |
 | 105730314 | AIRCLIN | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |
-| 105830406 | TRIANCINOLONA ACETONIDA + SULFATO DE NEOMICINA + GRAMICIDINA | GERMED FARMACEUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 48 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

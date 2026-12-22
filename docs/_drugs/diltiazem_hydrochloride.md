@@ -42,6 +42,7 @@ Nível de evidência: **N/A** | Indicações previstas: **0**
 |------|------|
 | Indicação Original | ANTIANGINOSOS E VASODILATADORES |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 7) |
+| Número de Registros | 7 (ativos: 6) |
 
 ## Informações de Comercialização no Brasil
 

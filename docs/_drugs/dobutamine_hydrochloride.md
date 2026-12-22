@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela poderia ser eficaz para **alopecia (alopecia)**, m
 | Pontuação de Previsão TxGNN | 0.9985 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 9) |
+| Número de Registros | 9 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

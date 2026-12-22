@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **blastoma pulmonar (pulmonary bl
 | Pontuação de Previsão TxGNN | 0.9945 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 11) |
+| Número de Registros | 11 (ativos: 10) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

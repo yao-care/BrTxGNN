@@ -64,9 +64,13 @@ Além disso, a exposição sistêmica a partir de uma formulação oftálmica é
 
 ## Informações de Comercialização no Brasil
 
-| Número de Registro | Nome Comercial | Forma Farmacêutica | Indicação Aprovada |
-|---------|------|------|-----------|
-| Registro 102980490 | CICLOLATO | Não informada | Midriáticos |
+<!-- licenses:begin -->
+
+| Registro | Produto | Situação |
+|------|------|------|
+| 102980490 | CICLOLATO | Ativo |
+
+<!-- licenses:end -->
 
 ## Considerações de Segurança
 

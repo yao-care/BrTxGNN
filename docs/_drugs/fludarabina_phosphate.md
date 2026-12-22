@@ -51,7 +51,8 @@ com **31 ensaios clínicos** e **20 publicações** compilados nesta direção. 
 | Nova Indicação Prevista | mieloma de plasmócitos (plasma cell myeloma) |
 | Pontuação de Previsão TxGNN | 0.9982 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 2) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 3) |
+| Número de Registros | 3 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -101,6 +102,7 @@ A única publicação que avalia especificamente a fludarabina em mieloma é o e
 | Registro | Produto | Situação |
 |------|------|------|
 | 100330150 | FLUDALIBBS | Ativo |
+| 100431622 | FOSFATO DE FLUDARABINA | Ativo |
 | 116880024 | EVOFLUBINA | Ativo |
 
 <!-- licenses:end -->

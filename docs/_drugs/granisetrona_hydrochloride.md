@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **transtorno afetivo bipolar, tip
 | Pontuação de Previsão TxGNN | 0.9962 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 5) |
+| Número de Registros | 5 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

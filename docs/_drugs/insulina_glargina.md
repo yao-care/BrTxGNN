@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela pode ser eficaz para **Ooforite autoimune (autoimm
 | Pontuação de Previsão TxGNN | 0.9988 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 14) |
+| Número de Registros | 14 (ativos: 7) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

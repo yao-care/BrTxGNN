@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ele possa ser eficaz para **Úlcera duodenal (duodenal
 | Pontuação de Previsão TxGNN | 0.9972 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 5) |
+| Número de Registros | 5 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

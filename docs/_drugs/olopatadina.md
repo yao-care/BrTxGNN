@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **conjuntivite da rosácea (rosac
 | Pontuação de Previsão TxGNN | 0.9941 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 16) |
+| Número de Registros | 16 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

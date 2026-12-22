@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **Infecção por HIV (HIV infecti
 | Pontuação de Previsão TxGNN | 0.9991 |
 | Nível de Evidência | L4 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 21) |
+| Número de Registros | 21 (ativos: 18) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

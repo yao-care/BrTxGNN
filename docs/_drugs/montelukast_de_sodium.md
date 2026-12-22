@@ -49,7 +49,8 @@ Montelucaste de sódio é um antiasmático. O modelo TxGNN prevê que pode ser e
 | Nova Indicação Prevista | Bronquite (bronchitis) |
 | Pontuação de Previsão TxGNN | 0.9995 |
 | Nível de Evidência | L2 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 20) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 18) |
+| Número de Registros | pelo menos 20 |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -108,14 +109,14 @@ Os ensaios abaixo são os mais relevantes entre os recuperados. Vários estudam 
 | 109740335 | FISCHIO® | Ativo |
 | 109740336 | FISCHIO® | Ativo |
 | 109740338 | MONTELUCASTE DE SÓDIO | Ativo |
-| 118190363 | MONTELUCASTE DE SÓDIO | Ativo |
 | 123520282 | MONTELUCASTE DE SÓDIO | Ativo |
 | 143810301 | MONTELUCASTE SÓDICO | Ativo |
 | 154230223 | UNIAIR | Ativo |
 | 155370114 | MONTELUCASTE DE SÓDIO | Ativo |
 | 155840596 | MONTELUCASTE DE SÓDIO | Ativo |
 | 156510035 | MONTELUCASTE SÓDICO | Ativo |
-| 167730631 | MONTELUCASTE DE SÓDIO | Ativo |
+| 118190363 | MONTELUCASTE DE SÓDIO | Cancelado |
+| 167730631 | MONTELUCASTE DE SÓDIO | Cancelado |
 
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 

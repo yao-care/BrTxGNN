@@ -12,13 +12,13 @@
  "public_pages": 924,
  "licence_snapshot": "br_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 552,
-  "drugs_with_current": 546,
-  "drugs_none_current": 6,
-  "drugs_without_data": 372,
+  "drugs_with_data": 835,
+  "drugs_with_current": 828,
+  "drugs_none_current": 7,
+  "drugs_without_data": 89,
   "drugs_partial": 0,
-  "items_total": 18703,
-  "items_current": 6521
+  "items_total": 21684,
+  "items_current": 8221
  },
  "reviews": {
   "records": 1795,
@@ -144,6 +144,15 @@
    "lv": 0,
    "r": 1,
    "i": "16q24.1 microdeletion syndrome"
+  },
+  {
+   "t": "Piperidolato Hydrochloride",
+   "u": "/drugs/piperidolato-hydrochloride/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "Insônia"
   },
   {
    "t": "Selenium",
@@ -433,23 +442,23 @@
  "by_level": {
   "L1": {
    "n": 15,
-   "current": 7
+   "current": 15
   },
   "L2": {
    "n": 39,
-   "current": 21
+   "current": 38
   },
   "L3": {
    "n": 36,
-   "current": 24
+   "current": 36
   },
   "L4": {
    "n": 38,
-   "current": 30
+   "current": 37
   },
   "L5": {
    "n": 741,
-   "current": 434
+   "current": 736
   }
  },
  "cross": {

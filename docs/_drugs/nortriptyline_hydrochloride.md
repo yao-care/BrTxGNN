@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para o **Transtorno de déficit de ate
 | Pontuação de Previsão TxGNN | 0.9942 |
 | Nível de Evidência | L2 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 8) |
+| Número de Registros | 8 (ativos: 8) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?

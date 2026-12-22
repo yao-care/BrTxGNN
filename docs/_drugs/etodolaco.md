@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **displasia acromesomélica tipo 
 | Pontuação de Previsão TxGNN | 0.9997 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 20 de 26) |
+| Número de Registros | 26 (ativos: 20) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

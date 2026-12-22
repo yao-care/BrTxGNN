@@ -50,6 +50,7 @@ Vareniclina tartarato é um medicamento antitabagismo. O modelo TxGNN prevê que
 | Pontuação de Previsão TxGNN | 0.9992 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

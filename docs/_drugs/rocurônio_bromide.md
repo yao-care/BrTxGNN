@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ele possa ser eficaz para **transtorno de enxaqueca (m
 | Pontuação de Previsão TxGNN | 0.9990 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 10) |
+| Número de Registros | 10 (ativos: 10) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

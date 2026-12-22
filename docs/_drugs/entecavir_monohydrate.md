@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **infecção crônica pelo vírus
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 1 de 1) |
+| Número de Registros | 1 (ativos: 1) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

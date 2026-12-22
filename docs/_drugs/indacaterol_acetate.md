@@ -51,6 +51,7 @@ O modelo TxGNN prevê, como principal indicação nova, a **síndrome nefrogêni
 | Pontuação de Previsão TxGNN | 0.9954 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 4) |
+| Número de Registros | 4 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

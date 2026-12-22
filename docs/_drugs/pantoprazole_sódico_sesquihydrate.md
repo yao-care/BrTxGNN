@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **obstrução duodenal (duodenal 
 | Pontuação de Previsão TxGNN | 0.9921 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 36 de 67) |
+| Número de Registros | 67 (ativos: 36) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

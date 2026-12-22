@@ -50,7 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **hiperamilasemia (hyperamylasemi
 | Nova Indicação Prevista | hiperamilasemia (hyperamylasemia) |
 | Pontuação de Previsão TxGNN | 0.9976 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 6) |
+| Número de Registros | 6 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -70,9 +71,9 @@ A pontuação alta provavelmente reflete um artefato da modelagem computacional,
 | 100630218 | MONOCEF | Ativo |
 | 100630236 | CEFUROXIMA SÓDICA | Ativo |
 | 155620011 | KEROXIME | Ativo |
-| 155840599 | CEFUROXIMA SÓDICA | Ativo |
 | 174200015 | CEFUROXIMA SÓDICA | Ativo |
 | 100470646 | ZINACEF | Cancelado |
+| 155840599 | CEFUROXIMA SÓDICA | Cancelado |
 
 <!-- licenses:end -->
 

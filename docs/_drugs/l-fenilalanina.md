@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **colangite esclerosante (scleros
 | Pontuação de Previsão TxGNN | 0.9943 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 22) |
+| Número de Registros | 22 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

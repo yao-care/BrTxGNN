@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **distúrbio congênito de glicos
 | Pontuação de Previsão TxGNN | 0.9991 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 12 de 16) |
+| Número de Registros | 16 (ativos: 12) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

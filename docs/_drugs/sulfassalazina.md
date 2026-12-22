@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela poderia ser útil na **síndrome de braquidactilia
 | Pontuação de Previsão TxGNN | 0.9994 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 3) |
+| Número de Registros | 3 (ativos: 2) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

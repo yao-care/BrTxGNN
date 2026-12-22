@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **artrite reumatoide (rheumatoid 
 | Pontuação de Previsão TxGNN | 0.9990 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 16) |
+| Número de Registros | 16 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela pode ser eficaz para **Nodulose reumatoide (rheuma
 | Pontuação de Previsão TxGNN | 0.9984 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 30) |
+| Número de Registros | 30 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

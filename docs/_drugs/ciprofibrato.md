@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência da proteína de tr
 | Pontuação de Previsão TxGNN | 0.9991 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 39) |
+| Número de Registros | 39 (ativos: 18) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

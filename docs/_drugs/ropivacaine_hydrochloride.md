@@ -52,6 +52,7 @@ atualmente com **2 ensaios clínicos** e **3 publicações** apoiando esta dire�
 | Pontuação de Previsão TxGNN | 0.9965 |
 | Nível de Evidência | L3 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 7 de 8) |
+| Número de Registros | 8 (ativos: 7) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?

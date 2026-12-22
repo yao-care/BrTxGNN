@@ -50,7 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Ooforite autoimune (autoimmune 
 | Nova Indicação Prevista | Ooforite autoimune (autoimmune oophoritis) |
 | Pontuação de Previsão TxGNN | 0.9992 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 8) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 10) |
+| Número de Registros | 10 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -78,6 +79,8 @@ Atualmente não há literatura relacionada.
 | 116640006 | KIRSTY | BIOCON BIOLOGICS DO BRASIL LTDA | Ativo |
 | 117660016 | NOVORAPID | NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 117660035 | FIASP | NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 133480006 | BIORAPI | BIOMM SA | Ativo |
+| 162370001 | STABLINLOG | GAN & LEE PHARMACEUTICALS DO BRASIL COMERCIO E IMP | Ativo |
 | 117660017 | NOVOMIX 30 | NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | Cancelado |
 | 117660026 | NOVOMIX 70 | NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | Cancelado |
 | 117660027 | NOVOMIX 50 | NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | Cancelado |

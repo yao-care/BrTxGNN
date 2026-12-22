@@ -51,6 +51,7 @@ O modelo TxGNN prevê que pode ser eficaz para **neoplasia do nervo trigêmeo (t
 | Pontuação de Previsão TxGNN | 0.9999 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 12 de 12) |
+| Número de Registros | 12 (ativos: 12) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?

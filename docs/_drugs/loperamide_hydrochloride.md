@@ -51,6 +51,7 @@ O modelo TxGNN prevê que ela poderia ser eficaz para **conjuntivite contagiosa 
 | Pontuação de Previsão TxGNN | 0.9997 |
 | Nível de Evidência | L5 |
 | Situação no Mercado Brasileiro | Comercializado (registros ativos: 8 de 8) |
+| Número de Registros | 8 (ativos: 8) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
