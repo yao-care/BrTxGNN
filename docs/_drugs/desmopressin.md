@@ -123,9 +123,14 @@ As advertências e contraindicações da bula brasileira não estavam disponíve
 | Trombofilia hereditária | 0,9944 | L5 | Mecanisticamente implausível; pode representar risco de segurança, pois a desmopressina é pró-coagulante |
 | Trombastenia de Glanzmann | 0,9930 | L4 | Apoio apenas indireto e anedótico (revisões e relatos de caso); a desmopressina não corrige o defeito da integrina αIIbβ3. Questão de pesquisa |
 | Distúrbio primário de liberação plaquetária | 0,9926 | L3 | Observações clínicas pequenas, incluindo estudo pediátrico em defeito tipo aspirina (PMID 21509710) e revisão de 2023 (PMID 36656570); resposta variável. É a previsão com mais apoio. Questão de pesquisa |
-| Pseudo-doença de von Willebrand | 0,9916 | L4 | Conflita com a fisiopatologia; considerada relativamente contraindicada |
 | Síndrome de Scott | 0,9916 | L4 | Sem dados clínicos com desmopressina; mecanismo não corrige o defeito |
 | "Flood factor deficiency" | 0,9915 | L5 | Provável erro de mapeamento do nome da doença; requer curadoria antes de qualquer avaliação |
+
+<!-- review:begin br-pred-20261222-desmopressin-1 -->
+
+> **Correção de verificação (2026-12-22)**: Texto original: “Pseudo-doença de von Willebrand / 0,9916 / L4 / Conflita com a fisiopatologia; considerada relativamente contraindicada” Removida a linha: a pseudo-doença de von Willebrand é um uso já conhecido/contraindicação filtrada pelo known_use_filter do pacote de evidências, portanto não é uma indicação prevista e não deve constar da tabela de previsões. As previsões publicadas estão no front matter e no resumo rápido. Fonte: [Pacote de evidências (known_use_filter) – TxGNN](https://brtxgnn.yao.care/methodology/).
+
+<!-- review:end br-pred-20261222-desmopressin-1 -->
 
 <!-- review:begin log -->
 
@@ -137,6 +142,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-22 | Pseudo-doença de von Willebrand / 0,9916 / L4 / Conflita com a fisiopatologia; considerada relativamente contraindicada | Corrigido | [Pacote de evidências (known_use_filter) – TxGNN](https://brtxgnn.yao.care/methodology/) |
 
 <!-- review:end log -->
 
