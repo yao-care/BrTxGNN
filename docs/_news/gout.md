@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 31 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 31 notícias, 13 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 7 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,10 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 <li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
 <li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
 <li><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Carbocisteine</a></li>
+<li><a href="{{ '/drugs/daptomicina/' | relative_url }}">Daptomicina</a></li>
+<li><a href="{{ '/drugs/l-carbocisteína/' | relative_url }}">L-Carbocisteína</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
+<li><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Nitrofurantoína</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 </ul>
 </div>

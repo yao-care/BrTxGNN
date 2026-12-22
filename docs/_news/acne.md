@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre espinhas (acne)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre espinhas (acne). 17 notícias, 14 medicamentos relacionados."
+description: "Notícias de saúde sobre espinhas (acne). 17 notícias, 17 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre espinhas (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre espinhas (acne)?">
-<strong>espinhas (acne)</strong> tem atualmente <strong>17 notícias</strong> e 14 medicamentos relacionados.
+<strong>espinhas (acne)</strong> tem atualmente <strong>17 notícias</strong> e 17 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,8 +29,10 @@ Esta página reúne as notícias de saúde mais recentes sobre «espinhas» e li
 <li><a href="{{ '/drugs/acitretin/' | relative_url }}">Acitretin</a></li>
 <li><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Clotrimazole</a></li>
 <li><a href="{{ '/drugs/desogestrel/' | relative_url }}">Desogestrel</a></li>
+<li><a href="{{ '/drugs/dl-metionina/' | relative_url }}">Dl-Metionina</a></li>
 <li><a href="{{ '/drugs/famotidine/' | relative_url }}">Famotidine</a></li>
 <li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">KETOCONAZOLE</a></li>
+<li><a href="{{ '/drugs/l-metionina/' | relative_url }}">L-Metionina</a></li>
 <li><a href="{{ '/drugs/levometionina/' | relative_url }}">LEVOMETIONINA</a></li>
 <li><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">LEVONORGESTREL</a></li>
 <li><a href="{{ '/drugs/mebendazole/' | relative_url }}">Mebendazole</a></li>

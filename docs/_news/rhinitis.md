@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre rinite (rhinitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre rinite (rhinitis). 4 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre rinite (rhinitis). 4 notícias, 3 medicamentos relacionados."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre rinite (rhinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre rinite (rhinitis)?">
-<strong>rinite (rhinitis)</strong> tem atualmente <strong>4 notícias</strong> e 2 medicamentos relacionados.
+<strong>rinite (rhinitis)</strong> tem atualmente <strong>4 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

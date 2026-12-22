@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Agorafobia (agoraphobia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Agorafobia (agoraphobia). 1 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre Agorafobia (agoraphobia). 1 notícias, 10 medicamentos relacionados."
 permalink: /news/agoraphobia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Agorafobia (agoraphobia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Agorafobia (agoraphobia)?">
-<strong>Agorafobia (agoraphobia)</strong> tem atualmente <strong>1 notícias</strong> e 4 medicamentos relacionados.
+<strong>Agorafobia (agoraphobia)</strong> tem atualmente <strong>1 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

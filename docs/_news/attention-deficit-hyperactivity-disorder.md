@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 16 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 16 notícias, 16 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>16 notícias</strong> e 7 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>16 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 <li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
 <li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
 <li><a href="{{ '/drugs/droperidol/' | relative_url }}">Droperidol</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">Trihexyphenidyl</a></li>
 </ul>
 </div>

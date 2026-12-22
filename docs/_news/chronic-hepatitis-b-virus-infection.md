@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hepatite B crônica (chronic hepatitis b virus infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hepatite B crônica (chronic hepatitis b virus infection). 2 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre hepatite B crônica (chronic hepatitis b virus infection). 2 notícias, 5 medicamentos relacionados."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre hepatite B crônica (chronic hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hepatite B crônica (chronic hepatitis b virus infection)?">
-<strong>hepatite B crônica (chronic hepatitis b virus infection)</strong> tem atualmente <strong>2 notícias</strong> e 4 medicamentos relacionados.
+<strong>hepatite B crônica (chronic hepatitis b virus infection)</strong> tem atualmente <strong>2 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «hepatite B crô
 <ul>
 <li><a href="{{ '/drugs/givosiran/' | relative_url }}">Givosiran</a></li>
 <li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">LEDIPASVIR</a></li>
+<li><a href="{{ '/drugs/ribavirina/' | relative_url }}">Ribavirina</a></li>
 <li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">SOFOSBUVIR</a></li>
 <li><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">VOXILAPREVIR</a></li>
 </ul>

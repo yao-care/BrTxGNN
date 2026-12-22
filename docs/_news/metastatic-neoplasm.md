@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre metástase (metastatic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre metástase (metastatic neoplasm). 10 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre metástase (metastatic neoplasm). 10 notícias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre metástase (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre metástase (metastatic neoplasm)?">
-<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 1 medicamentos relacionados.
+<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «metástase» e 
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/ofatumumabe/' | relative_url }}">Ofatumumabe</a></li>
 <li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>
 </ul>
 </div>

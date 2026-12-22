@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre linfoma de Hodgkin (hodgkins lymphoma). 1 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre linfoma de Hodgkin (hodgkins lymphoma). 1 notícias, 7 medicamentos relacionados."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre linfoma de Hodgkin (hodgkins lymphoma)?">
-<strong>linfoma de Hodgkin (hodgkins lymphoma)</strong> tem atualmente <strong>1 notícias</strong> e 4 medicamentos relacionados.
+<strong>linfoma de Hodgkin (hodgkins lymphoma)</strong> tem atualmente <strong>1 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «linfoma de Hodg
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
 <li><a href="{{ '/drugs/pegaspargase/' | relative_url }}">PEGASPARGASE</a></li>
 <li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>

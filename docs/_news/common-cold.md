@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gripe comum (common cold)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe comum (common cold). 5 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe comum (common cold). 5 notícias, 5 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre gripe comum (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe comum (common cold)?">
-<strong>gripe comum (common cold)</strong> tem atualmente <strong>5 notícias</strong> e 3 medicamentos relacionados.
+<strong>gripe comum (common cold)</strong> tem atualmente <strong>5 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

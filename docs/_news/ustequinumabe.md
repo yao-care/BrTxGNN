@@ -1,0 +1,291 @@
+---
+layout: default
+title: "Notícias sobre Ustequinumabe"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde relacionadas com Ustequinumabe. 10 indicações previstas."
+permalink: /news/ustequinumabe/
+last_modified_at: 2026-12-22
+---
+
+# Notícias sobre Ustequinumabe
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Ustequinumabe?">
+<strong>Ustequinumabe</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Ustequinumabe com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L2</li>
+<li><strong>Indicações previstas (10)</strong>:<ul>
+<li>dermatite (dermatitis)</li>
+<li>neonatal dermatomyositis</li>
+<li>acne keloid</li>
+<li>acrodermatitis chronica atrophicans</li>
+<li>amyopathic dermatomyositis</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+<li>hydroa vacciniforme, familial</li>
+<li>severe nonproliferative diabetic retinopathy</li>
+<li>pityriasis lichenoides</li>
+<li>acute lichenoid pityriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ustequinumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (20)
+
+### [Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Pais e Filhos](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5)
+
+---
+
+### [A dermatite atópica procura uma brecha na agenda política: PSOE, PP e Vox coincidem em exigir uma estratégia nacional](https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE13LTJQdFVZVm9nZmNwenprYlpXLURBN01sRVNfUk53bnBvX2pMWlU3Uncza0hjNTYxeEdVeU9xbVZtQ2dQWnFONk1Nb1lWd3ZiS2xNaWk2QzVOSXRfa0NQeXM2Z19venB3T04zUEZwS010c2lhNWo3MElXeko3SWoxclhXVnFOVHRBNWpoZ3E3ZnkyaHhRamh2RHp0b3I1aEp1ODNPVjc5OXN2VUFZYk51dmlwS1RoQ0ktTFZmbl9NaV9wNmxtTnVfeVJmQXc1dWhRRGF2SEl1LU1LZUNLbkpsNGJ4VER3VGVfWS1OcngzWjFTdVdzaHc4N0VBUWw5MGNBSUtMNWhYd3E1WjN3THdBcXpzN194R1BkdnpmZ0Jn0gGqAkFVX3lxTE1UNTU1WDR1ZVh2SXQ0bWVJZFNHVXRneWtZSENpR1JKV1liU0ZFc1k4TGJwU3MwMDRWVkx1QS00UHdWc3loU1c0X1hfNklzOF9LajJHenR4TGhXNGtGa2VqZy1DN1dlUDFqWmJUY1ZKbjNfQ1RqRUNCVXEwLXB4SXpBeFFsWW9QbkFTN2pCZndfVksyS2IzZWJMODUzWWlOZDZXSGVOM2xET0R2Z2hvdDdacnlXUlc4T19wXzViTWx2WXUxU3ZBSTlSZF91UTlWY0ZIYjdjTnZsNjVjWnVlVFdMZnR4ODcxS0ZxU3NhYTVxOW1rZV8xaVluZExFcUl2SnNjaVlHQzZBTDY5SHBseDk2UjdETTYyT01jRVNwTGVIQ2thUGh6UE9nMXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE13LTJQdFVZVm9nZmNwenprYlpXLURBN01sRVNfUk53bnBvX2pMWlU3Uncza0hjNTYxeEdVeU9xbVZtQ2dQWnFONk1Nb1lWd3ZiS2xNaWk2QzVOSXRfa0NQeXM2Z19venB3T04zUEZwS010c2lhNWo3MElXeko3SWoxclhXVnFOVHRBNWpoZ3E3ZnkyaHhRamh2RHp0b3I1aEp1ODNPVjc5OXN2VUFZYk51dmlwS1RoQ0ktTFZmbl9NaV9wNmxtTnVfeVJmQXc1dWhRRGF2SEl1LU1LZUNLbkpsNGJ4VER3VGVfWS1OcngzWjFTdVdzaHc4N0VBUWw5MGNBSUtMNWhYd3E1WjN3THdBcXpzN194R1BkdnpmZ0Jn0gGqAkFVX3lxTE1UNTU1WDR1ZVh2SXQ0bWVJZFNHVXRneWtZSENpR1JKV1liU0ZFc1k4TGJwU3MwMDRWVkx1QS00UHdWc3loU1c0X1hfNklzOF9LajJHenR4TGhXNGtGa2VqZy1DN1dlUDFqWmJUY1ZKbjNfQ1RqRUNCVXEwLXB4SXpBeFFsWW9QbkFTN2pCZndfVksyS2IzZWJMODUzWWlOZDZXSGVOM2xET0R2Z2hvdDdacnlXUlc4T19wXzViTWx2WXUxU3ZBSTlSZF91UTlWY0ZIYjdjTnZsNjVjWnVlVFdMZnR4ODcxS0ZxU3NhYTVxOW1rZV8xaVluZExFcUl2SnNjaVlHQzZBTDY5SHBseDk2UjdETTYyT01jRVNwTGVIQ2thUGh6UE9nMXc?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios contra VSR e dermatite em crianças - TV Sim Brasil](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5)
+
+---
+
+### [Anvisa amplia uso de medicamentos contra bronquiolite e dermatite em crianças - Farol da Bahia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhXQVhUaFVBb1FZSXdSbmdfY19IWF9BZGNwVHJrOGwycGx5MTVfVDZwUFkwZDEtQk50X21JVEVMLTRCMVVzSnl4aDF2ajVHTGRVc242Yi1xMkkwYlhubFpmT092N2lqcmtESko2V3dBSnMtQXZvbDBueVFhRzVOb2NHcGl0aDN1SW5MOUR5bExuYzAwRjdGdWR5NnpqdzkxM2Y4S1h1Skc2emlERkdyTDBqV3hzZDRt?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Farol da Bahia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhXQVhUaFVBb1FZSXdSbmdfY19IWF9BZGNwVHJrOGwycGx5MTVfVDZwUFkwZDEtQk50X21JVEVMLTRCMVVzSnl4aDF2ajVHTGRVc242Yi1xMkkwYlhubFpmT092N2lqcmtESko2V3dBSnMtQXZvbDBueVFhRzVOb2NHcGl0aDN1SW5MOUR5bExuYzAwRjdGdWR5NnpqdzkxM2Y4S1h1Skc2emlERkdyTDBqV3hzZDRt?oc=5)
+
+---
+
+### [Dermatite no couro cabeludo: veja como aliviar os sintomas e controlar as crises - A Gazeta](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG9FMnZvZXZ2WTNLX25XNk9xM2xZVG1RbDJOdHNoR25ITmF5aWFzOTFXZFdURmgtOEc4YU96aUZPYktLZ0p1MVFOdXFGOGwtTFY2S3ZhTy1DNXdFcDc3N0ZUSmpaQ2ZoblBTcV9NQzc0d2M3MGJFdFNhNWZuTlZXYzAzbzBEcVRjdWdsMUU5akw1WGpIWGY5LXE2WVlEdVN2bzZ1OXc5QWRSckN3d1JaX09qcDVua0x4TlhTQg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [A Gazeta](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG9FMnZvZXZ2WTNLX25XNk9xM2xZVG1RbDJOdHNoR25ITmF5aWFzOTFXZFdURmgtOEc4YU96aUZPYktLZ0p1MVFOdXFGOGwtTFY2S3ZhTy1DNXdFcDc3N0ZUSmpaQ2ZoblBTcV9NQzc0d2M3MGJFdFNhNWZuTlZXYzAzbzBEcVRjdWdsMUU5akw1WGpIWGY5LXE2WVlEdVN2bzZ1OXc5QWRSckN3d1JaX09qcDVua0x4TlhTQg?oc=5)
+
+---
+
+### [Anvisa autoriza medicamento para tratar dermatite atópica em crianças a partir dos 2 anos - Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1NnMFROUkFhNEcxbEs3dDZUeFZiNUh6amJhNGFNalNkV1ZjN3VfTGFvZTBWT09USjhBYkFHRzlGZ2ZiZ2FENFRtVmQ4S2ZVc1JIMnhMamFMb3p2S3JNQVZxaGU1d0tjM3hLcjlHXzFxUEJzSWNsc3hFTVV2MjF0TF94aVFpY19lS2NvX0sybkRIMF9heWpOYVI5YnV1RmRtMkpYVHFTNU1wMFotUXR5MTdDWjFpaWNJd3pLRUlESFA3M0lCOTN2NlBn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1NnMFROUkFhNEcxbEs3dDZUeFZiNUh6amJhNGFNalNkV1ZjN3VfTGFvZTBWT09USjhBYkFHRzlGZ2ZiZ2FENFRtVmQ4S2ZVc1JIMnhMamFMb3p2S3JNQVZxaGU1d0tjM3hLcjlHXzFxUEJzSWNsc3hFTVV2MjF0TF94aVFpY19lS2NvX0sybkRIMF9heWpOYVI5YnV1RmRtMkpYVHFTNU1wMFotUXR5MTdDWjFpaWNJd3pLRUlESFA3M0lCOTN2NlBn?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios contra vírus sincicial, dermatite e câncer - Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Portal 98 FM Natal](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnNpSWJYVm5aRDJFZ3Radk5UdHNocmVLS3FYNFVNRDZqMHBGQS11cVY0S0hheUxSLW9XSXpJSFFuVU9lZWpwTU1STjY5QVFoaERJb2Nsd2d0ZGg3bjFvdUVlMXlFbjRtbXEtc2Z4T2k5S1ZWVHJKWjNXMGdhU2gyTk9PMXhnRW1EVzVEWHVQWWRLX2lQNTB0aDZIczdOdHVZbXZKZDY5aXktMXpuOVJwUk9GOFZaSS1FU1E?oc=5)
+
+---
+
+### [Crianças passam a ter novas opções de remédios contra bronquiolite e dermatite - Campo Grande News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0thVVQtZWZqMDk0UC1Nb3ZJTlVWTzdtYmMyRHdSYVN6cGx1NGxtOGRsWXNfcFBXam55VlhVOC1RNUItTklQakt1SzRrTFMwcmFrV1FqRlJDdnZVOEV1NUpYX3k0V2Z2bnRNQlZpcS1YS3hId3VIeDVfNE5CcFRGTEZ3THc1TDNPS2JKQnpORU5ENEdDTkUxZFFJQ3pGU2E3dVVPVE56VXM5UGp0Y2lBRUJZcGpXMTk0UnFSeTNEbVBmS0cxXy1wTF9uaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0thVVQtZWZqMDk0UC1Nb3ZJTlVWTzdtYmMyRHdSYVN6cGx1NGxtOGRsWXNfcFBXam55VlhVOC1RNUItTklQakt1SzRrTFMwcmFrV1FqRlJDdnZVOEV1NUpYX3k0V2Z2bnRNQlZpcS1YS3hId3VIeDVfNE5CcFRGTEZ3THc1TDNPS2JKQnpORU5ENEdDTkUxZFFJQ3pGU2E3dVVPVE56VXM5UGp0Y2lBRUJZcGpXMTk0UnFSeTNEbVBmS0cxXy1wTF9uaw?oc=5)
+
+---
+
+### [Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+2026-12-14 <span class="news-indication-tag">mieloma múltiplo</span> <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
+
+---
+
+### [Pequeno Hariel enfrenta batalha contra dermatite atópica grave](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbE0xVFUxUDFFWlZicEc5WGxQZ1gtTVQ1TFBpXzRyZjVYZ0NXMnBzX2RadFpXZEo0cmpDV29PZE9tdnhJM0kwT2J6Wm1HMnFaaHdyemF2OW1WdFptZnYtVmlLOWhDeUlOSW90WUNnVmZqeDNPNktvNWZHdmE2QUhSQlNCNXBFMEpwV0FJQVZ1YmNSMEVNZm8xRWIzT3c4a0cydDNqV0R6d3B2N1pvSTBEWXlCUGVXZzZfYy1NeGU2TG1wXzUyRklVT3BKR2V5YTN5WkcxMFppUE9Ldw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbE0xVFUxUDFFWlZicEc5WGxQZ1gtTVQ1TFBpXzRyZjVYZ0NXMnBzX2RadFpXZEo0cmpDV29PZE9tdnhJM0kwT2J6Wm1HMnFaaHdyemF2OW1WdFptZnYtVmlLOWhDeUlOSW90WUNnVmZqeDNPNktvNWZHdmE2QUhSQlNCNXBFMEpwV0FJQVZ1YmNSMEVNZm8xRWIzT3c4a0cydDNqV0R6d3B2N1pvSTBEWXlCUGVXZzZfYy1NeGU2TG1wXzUyRklVT3BKR2V5YTN5WkcxMFppUE9Ldw?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios para vírus respiratório e dermatite atópica - UOL Notícias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVJNZnZDN09yUkE4NG1RU0xOcHNWVHVVWm9pTy1mbWdPNTdoQmhDQVl5RlFpNmtBcDJvc0pMNk4tRHNvMGFubFc3WTZBVEs1OVhDaDdvZDc4MUwzemtoS2Y1Tmk1NnpVMk1rZUNrdm1sdkNLLUR0TjEzUS1sVVdpbVZkUFZYdnJ3bTQyLTJNRUd5SFlrVVJhU0tFa3hMUV95cUk3OVdpbUlNeG9SUXlnMnlNdF9aTDJaT2twOHhLM0lkZS10QVdKQ2dyT1ZkVUFZc2prMjFVYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVJNZnZDN09yUkE4NG1RU0xOcHNWVHVVWm9pTy1mbWdPNTdoQmhDQVl5RlFpNmtBcDJvc0pMNk4tRHNvMGFubFc3WTZBVEs1OVhDaDdvZDc4MUwzemtoS2Y1Tmk1NnpVMk1rZUNrdm1sdkNLLUR0TjEzUS1sVVdpbVZkUFZYdnJ3bTQyLTJNRUd5SFlrVVJhU0tFa3hMUV95cUk3OVdpbUlNeG9SUXlnMnlNdF9aTDJaT2twOHhLM0lkZS10QVdKQ2dyT1ZkVUFZc2prMjFVYw?oc=5)
+
+---
+
+### [Dermatite seborreica: causas, sintomas e como controlar](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0w4YXFvYTBxLTVIYjI4X2ZsMlRaVjE5ZUxTZTBTZGZHaVBCUkEzdnF5SHhGQ1pNOERPWV9RYkJPbUc4U1c5QUJ4bC1ReUFrb1Z3SnlfQ0VKSXlGMkNzSTMwcXV5ajViV1VlOW9zQmlGMGw0eFdWeWpLb1JMZW4tSldYSzJEVXpkNVY3c2kybXlQdGhJVzdXQnVaanZDVXIzUXR0MnV3VEUyT2FxTW5BQ2RVSlhRRlR1UWZxWWdHb2VIdS1kUEJjQjRSZnhNNlJFR3k1Sg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Dermatite</span> <span class="news-indication-tag">Dermatite seborreica</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0w4YXFvYTBxLTVIYjI4X2ZsMlRaVjE5ZUxTZTBTZGZHaVBCUkEzdnF5SHhGQ1pNOERPWV9RYkJPbUc4U1c5QUJ4bC1ReUFrb1Z3SnlfQ0VKSXlGMkNzSTMwcXV5ajViV1VlOW9zQmlGMGw0eFdWeWpLb1JMZW4tSldYSzJEVXpkNVY3c2kybXlQdGhJVzdXQnVaanZDVXIzUXR0MnV3VEUyT2FxTW5BQ2RVSlhRRlR1UWZxWWdHb2VIdS1kUEJjQjRSZnhNNlJFR3k1Sg?oc=5)
+
+---
+
+### [Campanha cobra medicamentos para dermatite atópica no SUS - Senado Federal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkppb0xBb2FUblFwRVhIUVNYaTlpWk9SUl9DUW0teW8tY2kwTjJnMUlvV3NSMVJqS1p1d1d6TTRyRl92RldaZnBUaDQyeFF1ZmFDaGYyQ1RkRm1aekRoMlZTN01EdXQzM25HM2pBNENOY3hESWJYRWgwTjg3SDI0RW94RHdUV2g5Y0hjTC14THR6cXIwQ2VfaFVIc0dPUGk1RmxJdmswcGFuM0UxXzFmZW1aWnB2ZWVjWnk4?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Senado Federal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkppb0xBb2FUblFwRVhIUVNYaTlpWk9SUl9DUW0teW8tY2kwTjJnMUlvV3NSMVJqS1p1d1d6TTRyRl92RldaZnBUaDQyeFF1ZmFDaGYyQ1RkRm1aekRoMlZTN01EdXQzM25HM2pBNENOY3hESWJYRWgwTjg3SDI0RW94RHdUV2g5Y0hjTC14THR6cXIwQ2VfaFVIc0dPUGk1RmxJdmswcGFuM0UxXzFmZW1aWnB2ZWVjWnk4?oc=5)
+
+---
+
+### [Porto Ferreira contabiliza 380 notificações de dermatite desconhecida e investiga hipótese de "sarna humana" - Porto Ferreira Hoje](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOVkzOUsyaThZT3NGa0FyMExPYVFLZ0QwaEo1WnJaZDhHcmR0Nzlpa2EzdHFiTWlFcFhpSy1ad3FHNm1keHBOcTBjdlhRcGhCU0RjR2JJdVVWNHZRTFkyMTRLa1B1UFo5WXBKWDJuV09vckdVVnBLYWEzcjY3TXlDT0ZnMUFfbnRJZGN0eTJOd21EQnZlN0JsMG1PNV83X09LRXZtbWdNNTI5b1RMQU80OERTVWE2QUxHZVBaNWFOWjVYTzdsQTRLUmJkVGxzMmVXMW1jRFlyVXlCakRKOEN1NlBDQkdJWkd2aUloeGxGclpBVmJFamc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Porto Ferreira Hoje](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOVkzOUsyaThZT3NGa0FyMExPYVFLZ0QwaEo1WnJaZDhHcmR0Nzlpa2EzdHFiTWlFcFhpSy1ad3FHNm1keHBOcTBjdlhRcGhCU0RjR2JJdVVWNHZRTFkyMTRLa1B1UFo5WXBKWDJuV09vckdVVnBLYWEzcjY3TXlDT0ZnMUFfbnRJZGN0eTJOd21EQnZlN0JsMG1PNV83X09LRXZtbWdNNTI5b1RMQU80OERTVWE2QUxHZVBaNWFOWjVYTzdsQTRLUmJkVGxzMmVXMW1jRFlyVXlCakRKOEN1NlBDQkdJWkd2aUloeGxGclpBVmJFamc?oc=5)
+
+---
+
+### [Campanha cobra compra de medicamentos para crianças e adolescentes com dermatite atópica pelo SUS - BNews RN](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDVsUjVmQW1IMmttVzA5QVU2d0o0VGYydGhzVnBkOUhzaDBRdGs1czRMOWRoSHR6S3d6alZUM0NEUkIwcjl3U1h5QmpYUHZwNW9oYnZwLTBYa2FHY3ZubTRNR0o3V3h0QmctSWQ4N1BHZzFGMy1aMHBDenV2Mk4zX2dGcC1NeDdtZWFhTnB6dFV2aXN2WGhEd2Z5NXdTVnFXUkJWanZrTklLYnVFU2t5a2ZHOUZkNGFDS0dnNzZDbklXS0NhczVaa0RIVjlFWUM2YXBFTF9uSHdmSHJk0gHiAUFVX3lxTE0zQmNNRExQT0FPYWRRdkYyRG1uWHRaM0dSU0ltOW5XY1hJZEFTN2xFUmpaUmEteUtwMkdXWjdRa2tPalQxOVpoZnJxcmY5OHkyWmx6SjROTmhVdFFFdlZBMVZrVm50MWRVSm16VV96aGVPRVJ4eDdYWE9vSWUyc3k0bUd4blRiR0xNZU1Md1ptcEZ4ekZxYWpMT2Vld3ZvVGFmckp1VmZBZkJoWDc0aU95WlpocHdKRVhrVDZZcVRJQUJ4aldKaHZYSS1vSXprYmpHUlRPMW1KeDk0VXEtSlhRNXc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [BNews RN](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDVsUjVmQW1IMmttVzA5QVU2d0o0VGYydGhzVnBkOUhzaDBRdGs1czRMOWRoSHR6S3d6alZUM0NEUkIwcjl3U1h5QmpYUHZwNW9oYnZwLTBYa2FHY3ZubTRNR0o3V3h0QmctSWQ4N1BHZzFGMy1aMHBDenV2Mk4zX2dGcC1NeDdtZWFhTnB6dFV2aXN2WGhEd2Z5NXdTVnFXUkJWanZrTklLYnVFU2t5a2ZHOUZkNGFDS0dnNzZDbklXS0NhczVaa0RIVjlFWUM2YXBFTF9uSHdmSHJk0gHiAUFVX3lxTE0zQmNNRExQT0FPYWRRdkYyRG1uWHRaM0dSU0ltOW5XY1hJZEFTN2xFUmpaUmEteUtwMkdXWjdRa2tPalQxOVpoZnJxcmY5OHkyWmx6SjROTmhVdFFFdlZBMVZrVm50MWRVSm16VV96aGVPRVJ4eDdYWE9vSWUyc3k0bUd4blRiR0xNZU1Md1ptcEZ4ekZxYWpMT2Vld3ZvVGFmckp1VmZBZkJoWDc0aU95WlpocHdKRVhrVDZZcVRJQUJ4aldKaHZYSS1vSXprYmpHUlRPMW1KeDk0VXEtSlhRNXc?oc=5)
+
+---
+
+### [Campanha cobra remédios de dermatite atópica parados há 1 ano no SUS - TV Sim Brasil](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzY3TjBwdE1Oek9KVEFDTFFGa2dPSGhNZWZ2clFsWmtPXzhzV2lObi1tQlVNOUZIR0NCbHhyVXptWUpjSFJ1LU4zQVlNUmhQa2FyRVVnenBMblppNjlQM1dxMUdaQzl5SjFxYUlmS1FfajNCaTRPdWxkUFlGMng4bzBjZTNpaXBDUjlHTXp6SlAzd2FvRDhBZHBWMVV1WE52bUpQZGJEQTNHUUd2ckJmVEo4NUNiOWJ1bEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzY3TjBwdE1Oek9KVEFDTFFGa2dPSGhNZWZ2clFsWmtPXzhzV2lObi1tQlVNOUZIR0NCbHhyVXptWUpjSFJ1LU4zQVlNUmhQa2FyRVVnenBMblppNjlQM1dxMUdaQzl5SjFxYUlmS1FfajNCaTRPdWxkUFlGMng4bzBjZTNpaXBDUjlHTXp6SlAzd2FvRDhBZHBWMVV1WE52bUpQZGJEQTNHUUd2ckJmVEo4NUNiOWJ1bEE?oc=5)
+
+---
+
+### [Vozes do Advocacy apresenta a campanha sobre Dermatite Atópica e faz apelo para disponibilização da medicação no SUS - Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
+
+---
+
+### [Coceira em cachorro é normal? Veja quando pode ser sintoma de dermatite atópica - Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
+
+---
+
+### [Campanha nacional pede ao Ministério da Saúde compra de remédios para dermatite atópica - Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
+
+---
+
+### [Dermatite é contagiosa? Estresse piora a coceira? Entenda os mitos e verdades](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatite (dermatitis)» (L2)</span>
+
+Fonte: [oprogressonet](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

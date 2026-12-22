@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de mama (female breast carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 17 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 17 notícias, 10 medicamentos relacionados."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre câncer de mama (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de mama (female breast carcinoma)?">
-<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>17 notícias</strong> e 5 medicamentos relacionados.
+<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>17 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,8 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de mama
 <ul>
 <li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">BICALUTAMIDA</a></li>
 <li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/hidroxiureia/' | relative_url }}">Hidroxiureia</a></li>
+<li><a href="{{ '/drugs/ifosfamida/' | relative_url }}">Ifosfamida</a></li>
 <li><a href="{{ '/drugs/melphalan/' | relative_url }}">Melphalan</a></li>
 <li><a href="{{ '/drugs/sorafenib/' | relative_url }}">Sorafenib</a></li>
 <li><a href="{{ '/drugs/trabectedin/' | relative_url }}">Trabectedin</a></li>

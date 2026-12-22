@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hipertireoidismo (hyperthyroidism)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hipertireoidismo (hyperthyroidism). 1 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre Hipertireoidismo (hyperthyroidism). 1 notícias, 10 medicamentos relacionados."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Hipertireoidismo (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hipertireoidismo (hyperthyroidism)?">
-<strong>Hipertireoidismo (hyperthyroidism)</strong> tem atualmente <strong>1 notícias</strong> e 7 medicamentos relacionados.
+<strong>Hipertireoidismo (hyperthyroidism)</strong> tem atualmente <strong>1 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hipertireoidism
 <ul>
 <li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
 <li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/l-tirosina/' | relative_url }}">L-Tirosina</a></li>
 <li><a href="{{ '/drugs/palbociclibe/' | relative_url }}">PALBOCICLIBE</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>

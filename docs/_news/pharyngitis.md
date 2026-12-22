@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre dor de garganta (pharyngitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre dor de garganta (pharyngitis). 3 notícias, 9 medicamentos relacionados."
+description: "Notícias de saúde sobre dor de garganta (pharyngitis). 3 notícias, 15 medicamentos relacionados."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre dor de garganta (pharyngitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre dor de garganta (pharyngitis)?">
-<strong>dor de garganta (pharyngitis)</strong> tem atualmente <strong>3 notícias</strong> e 9 medicamentos relacionados.
+<strong>dor de garganta (pharyngitis)</strong> tem atualmente <strong>3 notícias</strong> e 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «dor de garganta
 <ul>
 <li><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Acetylcysteine</a></li>
 <li><a href="{{ '/drugs/cysteine/' | relative_url }}">Cysteine</a></li>
+<li><a href="{{ '/drugs/l-cisteína/' | relative_url }}">L-Cisteína</a></li>
 <li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
 <li><a href="{{ '/drugs/salicylamide/' | relative_url }}">Salicylamide</a></li>
 <li><a href="{{ '/drugs/theophylline/' | relative_url }}">THEOPHYLLINE</a></li>

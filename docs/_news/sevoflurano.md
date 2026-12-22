@@ -1,0 +1,491 @@
+---
+layout: default
+title: "Notícias sobre Sevoflurano"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde relacionadas com Sevoflurano. 10 indicações previstas."
+permalink: /news/sevoflurano/
+last_modified_at: 2026-12-22
+---
+
+# Notícias sobre Sevoflurano
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Sevoflurano?">
+<strong>Sevoflurano</strong> tem atualmente <strong>40 notícias</strong> e 10 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Sevoflurano com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (10)</strong>:<ul>
+<li>Angina de Prinzmetal (Prinzmetal angina)</li>
+<li>Tourette syndrome</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinite</span></li>
+<li>myositis fibrosa</li>
+<li>idiopathic granulomatous myositis</li>
+<li>nephrogenic syndrome of inappropriate antidiuresis</li>
+<li>trichotillomania</li>
+<li>migraine disorder</li>
+<li>inclusion body myositis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (40)
+
+### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [OFuxico](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
+
+---
+
+### [SESAU promove encontro de acolhimento e valorização dos direitos das pessoas com fibromialgia - São Francisco do Conde](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnUwVWJRbmV3RHBmOGlWblJ1UkRoc0ROZkZ4Mm0tSUktd2JaT2NHVmlvTGRkbjFFQWhreXFsdjB1SUd4NTVLSzJ6OFpQWm5obEpRYnJ0ZlRPTFZ2b1NJM21qT2pIMWJObGF0a2JNQUJaald0TFNKOGVnMUdiYzVOUlViMHl3Z1RYdVpXVDdhR1I0ZlFCc1E4a0p1NjV0NHVQdEJzcFdQT1FBdTdadFVqWjNfZHJFbFlyM2owRkMwcjJubEVBXzFYQ3YtUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [São Francisco do Conde](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnUwVWJRbmV3RHBmOGlWblJ1UkRoc0ROZkZ4Mm0tSUktd2JaT2NHVmlvTGRkbjFFQWhreXFsdjB1SUd4NTVLSzJ6OFpQWm5obEpRYnJ0ZlRPTFZ2b1NJM21qT2pIMWJObGF0a2JNQUJaald0TFNKOGVnMUdiYzVOUlViMHl3Z1RYdVpXVDdhR1I0ZlFCc1E4a0p1NjV0NHVQdEJzcFdQT1FBdTdadFVqWjNfZHJFbFlyM2owRkMwcjJubEVBXzFYQ3YtUQ?oc=5)
+
+---
+
+### [Barra de São Francisco entrega 90 carteirinhas de identificação para pessoas com autismo e fibromialgia - Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMy1IQjFlZXVpMFJXaFZOdENGU1pVU2JJNHQ2Zzh2S2lCZ2tnbTdLbU9kWUhNY215U3BncHluSXdaMkFBYTNEc19KNm1sQms4X19nb0pRY2J4dnd5YWNtSzJtMGVLX3BMbURaMXhtM3l0S2J6aHhJUUREaW9SRHVPNDAxRjVkbHE5M3phaDBVb1JlOF9vX1dEbmgwd1RYMW9uSXM2VEZ3a0tqV0lxNkpWNkhVVlMzMjJUVGdCOUhDZmJrbFQzazVQQy14ZERyN3ZRWmxr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMy1IQjFlZXVpMFJXaFZOdENGU1pVU2JJNHQ2Zzh2S2lCZ2tnbTdLbU9kWUhNY215U3BncHluSXdaMkFBYTNEc19KNm1sQms4X19nb0pRY2J4dnd5YWNtSzJtMGVLX3BMbURaMXhtM3l0S2J6aHhJUUREaW9SRHVPNDAxRjVkbHE5M3phaDBVb1JlOF9vX1dEbmgwd1RYMW9uSXM2VEZ3a0tqV0lxNkpWNkhVVlMzMjJUVGdCOUhDZmJrbFQzazVQQy14ZERyN3ZRWmxr?oc=5)
+
+---
+
+### [Secretário de Timon anuncia apoio à criação de instituto para pessoas com fibromialgia - Elias Lacerda](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmF3d1pXbi1HQVZIWXZ4Z0ZQVENjZGwxMU9IbFBmT0hXWEhRY2hXY3lyNDNORjhBY2FCYm9KNVlxWjlmdVRmcXJzM1VCaWlSaHRwalFZWk5Vc1JMM2ZIc3pqWTlQVm1YYms2N3g1RUhOWFVZd0pCb09pS2J1bDNYVmRESUJ4YlU0cDdONlBQa0llZEpaR2J5bFk1ZFZ1MHJaMmtVS2dRcW90eU55eU1SRnh2MHhBNjhCdDRsRUFn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Elias Lacerda](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmF3d1pXbi1HQVZIWXZ4Z0ZQVENjZGwxMU9IbFBmT0hXWEhRY2hXY3lyNDNORjhBY2FCYm9KNVlxWjlmdVRmcXJzM1VCaWlSaHRwalFZWk5Vc1JMM2ZIc3pqWTlQVm1YYms2N3g1RUhOWFVZd0pCb09pS2J1bDNYVmRESUJ4YlU0cDdONlBQa0llZEpaR2J5bFk1ZFZ1MHJaMmtVS2dRcW90eU55eU1SRnh2MHhBNjhCdDRsRUFn?oc=5)
+
+---
+
+### [Gabriela Barros é criticada por falar em «fibromialgia pontual» no «Alta Definição» e Sónia Tavares reage - Tá Bonito](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUjVtYms5S2RaeDlLSy10SmNodDRYQzNtM2pDZE5sdDdseW5hclVZbTNqeGdXZHVBajJwQ3JiOTFuNTluYl9mM3R5V2lFa1Z1MEg5a3lhU2tBQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Tá Bonito](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUjVtYms5S2RaeDlLSy10SmNodDRYQzNtM2pDZE5sdDdseW5hclVZbTNqeGdXZHVBajJwQ3JiOTFuNTluYl9mM3R5V2lFa1Z1MEg5a3lhU2tBQQ?oc=5) · [Tá Bonito](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTNlcF9HT0xKZ2s0aHZCR0ZseEd3SS1namp6eVRZc05VS0VMXzZGS2pSOXdSSGYxNUhZTkpmR3NpOTROSXc4QUJtWUo2NVFqZjBSMmZOVElnNl8xM3JFVWw1WW1idzM2V0ZNR3ozaHhvUGVSb0tVdFByVU9nOXFGcW84d1FmTm12VF9HX1VlZ3FGMTk5NHI3STR2aXRjekdKX2kyOU02LTd2cVNZdTR2Sl9jU2Y3VW9VT0F3Zkg1MkU?oc=5)
+
+---
+
+### ["Fibromialgia pontual" coloca Sónia Tavares e Gabriela Barros em "debate". Mas, afinal, de que se trata? - Jornal de Notícias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmNqUV9xSzNpOEM3MGNiaF9mN0hfY25pbDlYTkJpSVZnTVVXZzNZYjRjaFBHTjM4Q3hkMmpxUjZtYlFiMUI5cFJBX3F3ekFuSEZrZzFwV2pFbGJhWlVUanFIOGZQODZ3eElOV2hiUGY0SnZ5NTRET3dIYXdpeHVINVVwc0RIOXoxakFFWks1NU92YVhBc180R0MzazJKNzl5N1BOcjg3bEkzbFVpTUxJR0tKSEZoblZTRmVweVctQmxUSVNuNHBqQmduVC1HSG5lMlHSAcYBQVVfeXFMTnZzYVN6YkVjdTQ1YUFOeWNqYTVIeW5NRmZDSjFHSEdnd1R3UnFHTW9xWjJkcTNlQVRRNzNtdzd6NFlDQlQyLWRtVHFVTmpzREpnYlhZNkhYMjdMTEZ2eW5KeTF6em1yZXFhRjZTaTZJanFyTEE1Rm9ldWhoOVpJRy1OQUp6M2tPN1lfSkNJY25aVWEtZGc5ZlZBUmcwRVRwUHFKdFVLNHR4TjNySFd0VXVtY1JtX2U4Z3FpenVfenNsTkRqaG5n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Jornal de Notícias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmNqUV9xSzNpOEM3MGNiaF9mN0hfY25pbDlYTkJpSVZnTVVXZzNZYjRjaFBHTjM4Q3hkMmpxUjZtYlFiMUI5cFJBX3F3ekFuSEZrZzFwV2pFbGJhWlVUanFIOGZQODZ3eElOV2hiUGY0SnZ5NTRET3dIYXdpeHVINVVwc0RIOXoxakFFWks1NU92YVhBc180R0MzazJKNzl5N1BOcjg3bEkzbFVpTUxJR0tKSEZoblZTRmVweVctQmxUSVNuNHBqQmduVC1HSG5lMlHSAcYBQVVfeXFMTnZzYVN6YkVjdTQ1YUFOeWNqYTVIeW5NRmZDSjFHSEdnd1R3UnFHTW9xWjJkcTNlQVRRNzNtdzd6NFlDQlQyLWRtVHFVTmpzREpnYlhZNkhYMjdMTEZ2eW5KeTF6em1yZXFhRjZTaTZJanFyTEE1Rm9ldWhoOVpJRy1OQUp6M2tPN1lfSkNJY25aVWEtZGc5ZlZBUmcwRVRwUHFKdFVLNHR4TjNySFd0VXVtY1JtX2U4Z3FpenVfenNsTkRqaG5n?oc=5)
+
+---
+
+### [Festas de fim de ano exigem atenção redobrada de pessoas com fibromialgia - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTgxQTNBTXZrWU9ILU15c1J0V2dSVFg5cUZWYlRpSWdaM1N0N19OcjRfWkRpVlItQWViNkVyVlMtdENDdFJxcEVFa1VDLUhJdG51bzRmRGlWdTlIMEJNRnhwakxhaFkxTGhHRThoYzBxT2lZbzBlMGJ3dGs2Y245MTcyZzdjLVowejZJWGd4WERWeVI4VXgwanZDcHBDRkJ6RFR4aFMzWndMY3lXZU9BYTQxSmo1RU14UUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTgxQTNBTXZrWU9ILU15c1J0V2dSVFg5cUZWYlRpSWdaM1N0N19OcjRfWkRpVlItQWViNkVyVlMtdENDdFJxcEVFa1VDLUhJdG51bzRmRGlWdTlIMEJNRnhwakxhaFkxTGhHRThoYzBxT2lZbzBlMGJ3dGs2Y245MTcyZzdjLVowejZJWGd4WERWeVI4VXgwanZDcHBDRkJ6RFR4aFMzWndMY3lXZU9BYTQxSmo1RU14UUE?oc=5)
+
+---
+
+### [Barra de São Francisco entrega 90 carteirinhas de identificação para pessoas com TEA e fibromialgia - Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Gazeta do Norte](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkJBcmhFN3ZVZTVBd1poYWtWbW5PWlZCUGxPNWtNWVZ6eXN3Z29VNTV2NU5DSXluQ1BJS2lrUmVlV1NOcmd1OEo5OWxIWGgwajdaT29OOVBIUXd2RWw2YkpPUGRtVWVkMENSWVRiYUZ0LXhlbGNQQV9ia0VDMEhmWjhwSldENEZacF9jYmNfLUxKUzlQZTNHOVFvSlNvYV81WG9sSU40SmRvUVVBY3ZKYTF2Y1plWk5MUUd3N0JrandHejVH?oc=5)
+
+---
+
+### ["Fibromialgia pontual"? Gabriela Barros é criticada e Sónia Tavares reage - Notícias ao Minuto](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnR1VkVQdnVRVnJUMGZjUEluWVBBbThQWEE5OGc1ZFBhdkl3dlR1dEZPeXVNV2lTdUlwVWtoSEt3d3FMU1FZTlF0cXI4dWJFdU1KdVQ5bkRvb0ZTSXY2Y0FwSTlCaEZxRTR6eklaTEJOdmJsZmtxUkdjTGRuX1ZodXU2cVkzakFhemdhcFllNTh5a2dSeEs0T05aY1dleU5sS3l1R1lWYVJuYVNIN2NLa1NfLVBFODA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Notícias ao Minuto](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnR1VkVQdnVRVnJUMGZjUEluWVBBbThQWEE5OGc1ZFBhdkl3dlR1dEZPeXVNV2lTdUlwVWtoSEt3d3FMU1FZTlF0cXI4dWJFdU1KdVQ5bkRvb0ZTSXY2Y0FwSTlCaEZxRTR6eklaTEJOdmJsZmtxUkdjTGRuX1ZodXU2cVkzakFhemdhcFllNTh5a2dSeEs0T05aY1dleU5sS3l1R1lWYVJuYVNIN2NLa1NfLVBFODA?oc=5)
+
+---
+
+### [Jóia passa a contar com carteira de identificação para pessoas com fibromialgia - Rádio Progresso](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDc4bF9TVkIxdkV4LVE4MlE2WmE5Mzg1NjAwSFB2VFBEZV9qMjVyVTQyWEFxUHJvUXZHZDhWQ3ZUSnZxekNhRGotbUtpNEhaQlRyNmdnM011X3dtWURpeDJqX0lDUEw1RHExMDR5M1QwTnVNQmFMUTlPTEFaYlVIVDJyZzE4YWlzRjJjZktKelhtR2Vob18xS1RvLXVMcEVVS1hfd1drNXh6b0J2TFBR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Rádio Progresso](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDc4bF9TVkIxdkV4LVE4MlE2WmE5Mzg1NjAwSFB2VFBEZV9qMjVyVTQyWEFxUHJvUXZHZDhWQ3ZUSnZxekNhRGotbUtpNEhaQlRyNmdnM011X3dtWURpeDJqX0lDUEw1RHExMDR5M1QwTnVNQmFMUTlPTEFaYlVIVDJyZzE4YWlzRjJjZktKelhtR2Vob18xS1RvLXVMcEVVS1hfd1drNXh6b0J2TFBR?oc=5)
+
+---
+
+### [Sónia Tavares reage às declarações de Gabriela Barros sobre fibromialgia: “Não devemos pôr em causa o sofrimento”](https://news.google.com/rss/articles/CBMiygFBVV95cUxONlhzQVhLTVFqZmxlRjVRaEl3eEUzNTgzYWt6OWN5ZGdjTjU4bndCYms1Y3JEZkJITEZXZXRCaTVtV1pJNERsN2F3UUp1M1dHczhtTmJlaTlKdXNoX1lWX1R1dVJaT1VyZ1p1RW9yMmgydjBqNnRBQVVGWGJaOV9KMDY0MkJ2NnM0Qlc0LUtibWpRdkFTTWNyOVJQZlk0bzZkeW1EenNyLTY1Nm5JUlhnWU5LTThWWVdCU2ZZdFM4M3E0cGpxSS10Q1R3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Infocul](https://news.google.com/rss/articles/CBMiygFBVV95cUxONlhzQVhLTVFqZmxlRjVRaEl3eEUzNTgzYWt6OWN5ZGdjTjU4bndCYms1Y3JEZkJITEZXZXRCaTVtV1pJNERsN2F3UUp1M1dHczhtTmJlaTlKdXNoX1lWX1R1dVJaT1VyZ1p1RW9yMmgydjBqNnRBQVVGWGJaOV9KMDY0MkJ2NnM0Qlc0LUtibWpRdkFTTWNyOVJQZlk0bzZkeW1EenNyLTY1Nm5JUlhnWU5LTThWWVdCU2ZZdFM4M3E0cGpxSS10Q1R3?oc=5)
+
+---
+
+### [Sónia Tavares alerta após declarações de Gabriela Barros sobre fibromialgia: “Não existe, clinicamente, o conceito de fibromialgia pontual”](https://news.google.com/rss/articles/CBMi0gRBVV95cUxNSU5OUHVpcF9KRktCeVN6R216Nnl0ZFgxeVV0RFRJM1phZHZQY2YxaTVoMzh0ZkRGX3BmVmpUT01nOHo5OUZkUVYyYkQ0OThUdUNYd3JsZlI1Z3l5SXBndmJXNVVwRV9CLTRyb2xVWG10NkNaUzlKZl9MR2VGTzN6a3VRMmJIXzdMMGtJNHg1YWxpZmZVQjdmTVFJZGRhVmZTUkQ1emVxbS12OHppTk40ZWsxa0hiY0Jzb0RSMGlaYTRIVExVNUU5UklzZzJHM0tiMTJTSk9FbzZXeFZmeUlfVGRjNFJ0SkJGazNBS2hTdDZBck8xeE1NdEdiR2pjSDA3M3BDeDZ0OGVJa0xVQ3JCTDJkZWVNTzBMRTdqaDVRRlk4a2FSbXVQNzBwSzFhZjhuRHZzQUJZQUs0MDB0VUNaWnBZU1Nsc0dOMmZTcnFWMnV6WUk0THRKdDVUUDc2R0tyNExkZm44THVlVzlpM016TU5lclg2Qno3UkZySjVzSkRtT054TDNhTzh5OFZNWEhiMkhSVjZYUTFHT0lQYkdOMlREbmQ0S0dCWkp6WHJVZ0tvdi01aWgzU3luSDl6NHBwdDVZNzRJRFJWbHczQnF5RnJLRmVHbGk2cGJEd1otZVlidWZTVkZQeWlNWTJVTVRHT1VGR2hpaXh4ZGJhRUlmY2dXN0JFNUVyZkxxV2NCRmxleGVUTktEb3FfT2tXLS1aY2RIS2F1REpsMW1abnVzVlJPdmJfWVJfOVEyVDFqUmh3NHdlWG8xOE9udVpiaklUR1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [SIC](https://news.google.com/rss/articles/CBMi0gRBVV95cUxNSU5OUHVpcF9KRktCeVN6R216Nnl0ZFgxeVV0RFRJM1phZHZQY2YxaTVoMzh0ZkRGX3BmVmpUT01nOHo5OUZkUVYyYkQ0OThUdUNYd3JsZlI1Z3l5SXBndmJXNVVwRV9CLTRyb2xVWG10NkNaUzlKZl9MR2VGTzN6a3VRMmJIXzdMMGtJNHg1YWxpZmZVQjdmTVFJZGRhVmZTUkQ1emVxbS12OHppTk40ZWsxa0hiY0Jzb0RSMGlaYTRIVExVNUU5UklzZzJHM0tiMTJTSk9FbzZXeFZmeUlfVGRjNFJ0SkJGazNBS2hTdDZBck8xeE1NdEdiR2pjSDA3M3BDeDZ0OGVJa0xVQ3JCTDJkZWVNTzBMRTdqaDVRRlk4a2FSbXVQNzBwSzFhZjhuRHZzQUJZQUs0MDB0VUNaWnBZU1Nsc0dOMmZTcnFWMnV6WUk0THRKdDVUUDc2R0tyNExkZm44THVlVzlpM016TU5lclg2Qno3UkZySjVzSkRtT054TDNhTzh5OFZNWEhiMkhSVjZYUTFHT0lQYkdOMlREbmQ0S0dCWkp6WHJVZ0tvdi01aWgzU3luSDl6NHBwdDVZNzRJRFJWbHczQnF5RnJLRmVHbGk2cGJEd1otZVlidWZTVkZQeWlNWTJVTVRHT1VGR2hpaXh4ZGJhRUlmY2dXN0JFNUVyZkxxV2NCRmxleGVUTktEb3FfT2tXLS1aY2RIS2F1REpsMW1abnVzVlJPdmJfWVJfOVEyVDFqUmh3NHdlWG8xOE9udVpiaklUR1E?oc=5)
+
+---
+
+### [Sónia Tavares alerta após declarações de Gabriela Barros sobre fibromialgia: “Não existe, clinicamente, o conceito de fibromialgia pontual”](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVUxvZEFtcUdaanhJMWU3blFZWURFOWZSWmFwdnVxYl9ob0VDZmFSN1g2dVFkbmJjMTV2U3BHQS1xRF9XZzhyVFRSNFNZNndCUW1rZmdFV19fSEdzcUFTVkxna1FkSS00Z0d3Q0RmdEd3M1oycnBmcXlpTkxTNTUxM3k2MlotVDNaZnEwRWpyTmsydlFoQzRMSXFTOHkwenNqTGRTS2RnSDJZZ1FwTTJndXM2aFM0XzRVWC16OG5zejB4SkFDcHlyRGIyQjlGbkxCVFcyWTZqUThhaU83MlUwXzRmMENUeE1lcnFib1h6WmVVYl9YNFUxN2RKempjOW91dXNNSl9nbGIyVG1LNHpSQ0pOcGZuQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [SIC](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVUxvZEFtcUdaanhJMWU3blFZWURFOWZSWmFwdnVxYl9ob0VDZmFSN1g2dVFkbmJjMTV2U3BHQS1xRF9XZzhyVFRSNFNZNndCUW1rZmdFV19fSEdzcUFTVkxna1FkSS00Z0d3Q0RmdEd3M1oycnBmcXlpTkxTNTUxM3k2MlotVDNaZnEwRWpyTmsydlFoQzRMSXFTOHkwenNqTGRTS2RnSDJZZ1FwTTJndXM2aFM0XzRVWC16OG5zejB4SkFDcHlyRGIyQjlGbkxCVFcyWTZqUThhaU83MlUwXzRmMENUeE1lcnFib1h6WmVVYl9YNFUxN2RKempjOW91dXNNSl9nbGIyVG1LNHpSQ0pOcGZuQQ?oc=5)
+
+---
+
+### [Após veto, pessoas com síndrome de Tourette seguem com direito ao reconhecimento como PcD mediante avaliação biopsicossocial - FDR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [FDR - Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlRJMHdwX2NCWVZuRTVEUUtGLThrREtYWHl1YXVKbnVMUS1RdTlJMnRDaWFWQjlsXy1FYWw4Tk12cXc0OVVZZHpadEZrZ2dZdUlxWHdYUnc1MHV3UTZpRDNwSFJzc3RXdjFINTZ1U3cyTklnZl9JN1hGdVUtQnFJNXg0UnNwT0VIY3NtOHlHbUNqLUV5WkhpYURZSWlFc1JNcUhweHh5NHdvaklubmdvSzBwOXp2VkJKX3NxS25LSFFzOXgteXlYU3N3MlAzSUszZmdmdy1wNXBpem45dEUweTJ6RURFN3FVUmVQdW5Nb2hHRTJBdFE?oc=5)
+
+---
+
+### [Carol Castro sente dores todos os dias após diagnóstico de fibromialgia; entenda a doença - Jornal Folha do Progresso](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSC1uTmJiNU5VSlJlT3VrSXZfc1F1cDBLSFlyUS0tN182WGV0VEhabUhNLTM2NThHeHJSWU4tSVlIaXNybnBxSG00QlRYLUtVTHZjcjF6dnlJb3g3dS1mSlJQRjJGMkhnTDQ4ZVd0SE9RbU5WQkotVnFWZ2dIUU9XbkV3bXQ2cDlvU2ZZak03YkJleklGQndkUHhNUHk1MVJ5Nzg5STlOaUF4NVRORmZ2MEdHdUNvbEo4NGpnWWdDQTI0Q29B?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Jornal Folha do Progresso](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSC1uTmJiNU5VSlJlT3VrSXZfc1F1cDBLSFlyUS0tN182WGV0VEhabUhNLTM2NThHeHJSWU4tSVlIaXNybnBxSG00QlRYLUtVTHZjcjF6dnlJb3g3dS1mSlJQRjJGMkhnTDQ4ZVd0SE9RbU5WQkotVnFWZ2dIUU9XbkV3bXQ2cDlvU2ZZak03YkJleklGQndkUHhNUHk1MVJ5Nzg5STlOaUF4NVRORmZ2MEdHdUNvbEo4NGpnWWdDQTI0Q29B?oc=5)
+
+---
+
+### [Justiça determina teletrabalho parcial a empregada da Caixa com fibromialgia - Sindicato dos Bancários de Cascavel](https://news.google.com/rss/articles/CBMirgFBVV95cUxORzJ2bFVtNzY3b0N1UWNtUjhRNjgzMGRRVWkwTEc4OVJhOVlvbGNsUE44MXc5VThWNF9peDRBaUpBc1I0NWt0MlZDalBBeTRTZnZIMVpReHRCZDhOc2pOOFNpallsb2RZOWNGWUlqdjRoMDVvd0VBMGFVYXM5NDJ2RXA3QnlsOVFlOHJydlFjSGNacjZ5SUFfcjVGcjIwNGR5UjRqeWtuSnZjTDNfREE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Sindicato dos Bancários de Cascavel](https://news.google.com/rss/articles/CBMirgFBVV95cUxORzJ2bFVtNzY3b0N1UWNtUjhRNjgzMGRRVWkwTEc4OVJhOVlvbGNsUE44MXc5VThWNF9peDRBaUpBc1I0NWt0MlZDalBBeTRTZnZIMVpReHRCZDhOc2pOOFNpallsb2RZOWNGWUlqdjRoMDVvd0VBMGFVYXM5NDJ2RXA3QnlsOVFlOHJydlFjSGNacjZ5SUFfcjVGcjIwNGR5UjRqeWtuSnZjTDNfREE?oc=5)
+
+---
+
+### [Pessoas com Tourette podem não ser reconhecidas como PCD; neurologista explica critérios - JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [JM Online](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjhyQV9kZ1hUa3ZTWm5GS2p5bHhUZW05aTNRZEFrNGpFQzJiRkFia1MwQ05rMHhjRzFnV2ZHNHdUaGZKM0NhMGdEb0M2WGljNF9Rd2lla2hITS1lU2VMUWR6TzIycVUxd1daMF9vSUprNS05dHgxcFlNY0hMbW5GdkNienVaVFE4Nnl3bVRERng1NXBPWEdPMFRybnp2eVZuQllBVHlUZ3FQalp2N2FTTnRqQ2hiVnhKR0JjZXlub3hfdGYx0gHMAUFVX3lxTE5XVVVsRVFvZjJ4RmQ5XzV0ZEIxZ1JYWTMzR3NsUUtJMTlTR0pWN2U3ck5nS2MwSG40M3dQWG9aMVRnRko1RDNhQzZCYjBXUkhnOWotcnk0bEhISWEzNDJjYVNHS1E4ZVVmMmZINW5LWmRKMFFFVnFpbWNJXzJZYjR2aGJBeWVJeGZ1TXhpTElvbmNJbU1zQXc5U0l3ZTZSWmhVaUNLQWxhZ3Q3aGx6SDhSYkpWRmV5MXU2Zm0zNGp5R0JFcWEzaFFkOFBkVA?oc=5)
+
+---
+
+### [Por trás dos tiques: o que acontece no cérebro de quem tem síndrome de Tourette - JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [JM Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkZ3N1NHd0hWLTI3UDhKMWtMekgySVRoMjlZN3l2RjF3NG94Q2F5ak15Z3Nxa0M2S29BRUtVZUFSTFlBeUdtVXJKZmlKa21GSzhadVE5cnFfX3VuNXgtNUJvRU1lajhBaUNONXBTbE9NYUxuVkVHTWNmTWNweTBVa0c1dWNzbTd3TXZZZThKX1F1QmFfUGNjTk1rRmxMRC1SWWM3RVAyeTBJelhnMUNnOXlqa0U4NlBV0gHAAUFVX3lxTE5oWEpLZkRTQ2JJaUJrTHZsRVZNWVBxZnhleDV5ekxEc1BsajQyazhVRm1kTXpYN3NvU1pqa0hUTHlrbHczbVhFZWJCc1k5d1A2RUZ0V1o5elRJdHU3eWQwSEpnZWg0VnIzVnJBQV8tY1hTdW1hSnZRb0wzZVAwUm5jbHpFWl91YmRWQ1Bwd2h4TDJmajJIdzhKMGlyRUVKWDFLZi0yZ2VBd1Q4QlJBNTk1RmFuVW1Da1dmTGNQUlhJQw?oc=5)
+
+---
+
+### [O influenciador Samuel Santos, conhecido como "Repórter Tourette", fez um apelo ao presidente Luiz Inácio Lula da Silva (PT) após o veto integral ao projeto de lei que reconheceria todas as pessoas com síndrome de Tourette como pessoas com deficiênci](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zeWl2N0dsTTZqX0RjNG5laF9La3BEbjNVNGNYZ2hNQU1PUUFYQ1hGOHlHdTBQb053Q3NlTlBtaFpvVzd4ZGdwWVRzbHRURTNpWnRjUGdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zeWl2N0dsTTZqX0RjNG5laF9La3BEbjNVNGNYZ2hNQU1PUUFYQ1hGOHlHdTBQb053Q3NlTlBtaFpvVzd4ZGdwWVRzbHRURTNpWnRjUGdB?oc=5)
+
+---
+
+### [Bursite ou tendinite? Ortopedista de Natal explica como diferenciar as dores no ombro - Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tendinite</span>
+
+<span class="news-basis">Relação: “tendinite” → indicação prevista «tendinitis» (L5)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm5VOUdxTHRZZXdtM2JQWTJ0SEJSNFE1eDRzcmNwNGZ1X3N3UkR1c1h6OUNrYzRna1l3aGprM3NDZXdrN3NmWXZnX0ZNT0hLMmxoMm80NHRMSFB2T29VYS1mWjdiSXBEZ2QwbUNUTy1zT2xKTmVzVWVKNjdSSG93Z1ZB?oc=5)
+
+---
+
+### [Governo Lula veta lei que dava direitos de pessoa com deficiência para quem tem síndrome de Tourette; entenda - Agência GBC](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWGRrbXFBSm1hQTBwMk9LeFpPOXdXMVdObGlDYk1Tb2E3RnBTWFY3enlvZ3pneTJtX0pTT21YcWcyR0xLaTQyemRXOFNpY3hjYm1US3cyNTZDNkYxb1BGWF9oX2pNZUxGQk1QQlM2NWk3VmUybEcyWXdMcWhRc01RV05oM0pJWThObDZycVlaRnNHSGtqUWtFeXVERDNxYTJYZnJUdFBWYXRoY2MyZlhmSXl4Y2x6RGh0U3RuZlVscTdrY0dZaFZISHBodEhhS1QzcUpCOEdPOGdSODQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Agência GBC](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWGRrbXFBSm1hQTBwMk9LeFpPOXdXMVdObGlDYk1Tb2E3RnBTWFY3enlvZ3pneTJtX0pTT21YcWcyR0xLaTQyemRXOFNpY3hjYm1US3cyNTZDNkYxb1BGWF9oX2pNZUxGQk1QQlM2NWk3VmUybEcyWXdMcWhRc01RV05oM0pJWThObDZycVlaRnNHSGtqUWtFeXVERDNxYTJYZnJUdFBWYXRoY2MyZlhmSXl4Y2x6RGh0U3RuZlVscTdrY0dZaFZISHBodEhhS1QzcUpCOEdPOGdSODQ?oc=5)
+
+---
+
+### [Lula veta integralmente projeto que reconhece síndrome de Tourette como deficiência - ICL Notícias](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUJpM2JpN09TNFpUZmV6aC1ON2NjeFFqSGpjck53M2RBQjZCNFhnY1RDQUpQVXltSTc5ckdDdV95ejNGQ2lJeHhsdF9wMDBQbE1uM1lMaFJjNzdxaDRKdVdHdlJ2RFhZazhDSnVNYnpmeVhwZmVnX0QwTzQ5ZXZvcw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [ICL Notícias](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUJpM2JpN09TNFpUZmV6aC1ON2NjeFFqSGpjck53M2RBQjZCNFhnY1RDQUpQVXltSTc5ckdDdV95ejNGQ2lJeHhsdF9wMDBQbE1uM1lMaFJjNzdxaDRKdVdHdlJ2RFhZazhDSnVNYnpmeVhwZmVnX0QwTzQ5ZXZvcw?oc=5)
+
+---
+
+### [O que é síndrome de Tourette e por que Lula vetou equiparação a deficiência](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnVxU3lwS09tWnFCbTJKWExiSldsRFlwMl84aW5aZWhOa0k5R0F6Y0YzMTVKQ2dNMmp5bXhBLUZnUks2b1pjSzh0Q0FZdjNodGRKSnozOXloNFhXZnJwMnZDaEl4VElhNHV1anpYaGQ3blhsaE0tOTBXV3RoUi1MR0p3Yk5FVTFPU0FfaDNGVTdmUDZVMG51UElhX2hlc0c5ZDU5RFRFNHJ6aFR4SWgtVVB3UUsxd3EtcENlc2lDbF9Zc2Nla1lTUW9CZmVDdXZEUjZiZU93?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [UOL](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnVxU3lwS09tWnFCbTJKWExiSldsRFlwMl84aW5aZWhOa0k5R0F6Y0YzMTVKQ2dNMmp5bXhBLUZnUks2b1pjSzh0Q0FZdjNodGRKSnozOXloNFhXZnJwMnZDaEl4VElhNHV1anpYaGQ3blhsaE0tOTBXV3RoUi1MR0p3Yk5FVTFPU0FfaDNGVTdmUDZVMG51UElhX2hlc0c5ZDU5RFRFNHJ6aFR4SWgtVVB3UUsxd3EtcENlc2lDbF9Zc2Nla1lTUW9CZmVDdXZEUjZiZU93?oc=5)
+
+---
+
+### [O que é a síndrome de Tourette? Entenda por que Lula vetou o projeto que a reconhecia como deficiência - O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [O Segredo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjd2V2dCb3hPV2FrUl9taDd2c19GdEgtUy15VUZPSk8xUXp3X0l4VUVHelZhcGRIc3JyUnNwWnNSWUV3NFpJYXV5UHd1OVRVUy01S0N2OFNCTXVJNlA2Uk1YcktKeml1NnBnZlZWbjB2cTh0d3BPeWJuSDRVNWVyanRiSHBGMzlLTjQ5Y0lxMDZTMG5vdWc?oc=5)
+
+---
+
+### [Decisão sobre síndrome de Tourette passa pelos 16 deputados e 3 senadores de SC após veto de Lula e mantém avaliação no SUS - ND Mais](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMlhIX2F0c2pQUjNnUXlZWWh4RDlxZk5jM2hGZU14TE5iN1ltVUxRSVh0bFdRS1ZSNnlDOHNKTzlZczItUnpUT193b3BXTnFrTk12U0JzMzNBYTV2NzRnMjBKTWo3YkFSWGlXTGdEMmVON3VBVjZ4dzNjS0ZheGFZeVphaDduSm43U01oOWt4TEcxS2k3Wk1xRnNDcVJUWFdpWGpMbE1DdDJUdVExQ2JQUVhvQ1F3SjFJaVlBNVBaOWx6NWtmYUtjSG00VHJ2MTZReW9Gc2poWWdIRHdDQVA3cEtkeWc5TEdOUjVR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMlhIX2F0c2pQUjNnUXlZWWh4RDlxZk5jM2hGZU14TE5iN1ltVUxRSVh0bFdRS1ZSNnlDOHNKTzlZczItUnpUT193b3BXTnFrTk12U0JzMzNBYTV2NzRnMjBKTWo3YkFSWGlXTGdEMmVON3VBVjZ4dzNjS0ZheGFZeVphaDduSm43U01oOWt4TEcxS2k3Wk1xRnNDcVJUWFdpWGpMbE1DdDJUdVExQ2JQUVhvQ1F3SjFJaVlBNVBaOWx6NWtmYUtjSG00VHJ2MTZReW9Gc2poWWdIRHdDQVA3cEtkeWc5TEdOUjVR?oc=5)
+
+---
+
+### [O que é a síndrome de Tourette e por que Lula vetou o projeto que a reconhecia como deficiência - ND Mais](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlVrWlNFRjlHRkVyYjhwN19aUUpiaUpBSEhrLWJTWktSOG1qMWNoMU03LWw4OG1yblBsNjY0SXgzUTN3aEVKeDhQb2o3NUpUOXZmS1lRejZvOVJvcU95MG9TWUNvcUYzSTAycGZhRnI1M0YtcGFNTHpmcWJXY0dTNXRLTC0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [ND Mais](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlVrWlNFRjlHRkVyYjhwN19aUUpiaUpBSEhrLWJTWktSOG1qMWNoMU03LWw4OG1yblBsNjY0SXgzUTN3aEVKeDhQb2o3NUpUOXZmS1lRejZvOVJvcU95MG9TWUNvcUYzSTAycGZhRnI1M0YtcGFNTHpmcWJXY0dTNXRLTC0?oc=5)
+
+---
+
+### [Lula veta reconhecimento da síndrome de Tourette como PCD](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kMkVfYkJPNkNiS2Y0eTA0dkNVcWVVdFRpeW5pSTBoaG9KYldrbEtXQzdIZ29PWHVDMVRxUVVsX3l3NFVwRTh3Q1ZIR3JCb09IZUZfcnQwX3hYYkthUHJZbi11U0d3X2hOZWZ3aXZtYnJ4WjN4d3BpUGR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [40graus.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kMkVfYkJPNkNiS2Y0eTA0dkNVcWVVdFRpeW5pSTBoaG9KYldrbEtXQzdIZ29PWHVDMVRxUVVsX3l3NFVwRTh3Q1ZIR3JCb09IZUZfcnQwX3hYYkthUHJZbi11U0d3X2hOZWZ3aXZtYnJ4WjN4d3BpUGR3?oc=5) · [sentidohorario.com.br](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVlfanZJVEtIa2xIMDNZRGtaLXVoZkZEYXJIbHlPNjc1aFF0WW0xVDFuNHJxLTdVXzhJQnpscG5JTG44UnBxbDRUU0R1N1IwOWljM3Z2SF9JUzVOQ3RySllFeV9hZk01SlZVdmhSLXNldmtJakUtSmJzczRiNElPeWxIem5KYUJvR3BPVWJsWFJVaWpmYkpsOXd1dnhNRFR0ak9UVk9fRWVGRzg?oc=5)
+
+---
+
+### [Lula barra projeto que reconheceria Tourette como deficiência - Diário do Poder](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUZxX3dhYlRlRWR0RnpVUEVWYnZoTDlWem1MY3JYUzNwM29PZUNES2d0TUFGMHRlcXhneTA3U01WeFdHQjM4aTNYblZ3S2x2MUg5c2daanh2Z1ZNSzI2YUZWY2o0UXVwMzdkM3ZGTjNBWFZNTlJZLWtzeGNXellvYTk0RzlKc3JVYklsTXdfaVVUT0lnaUx3UV9DbzIwTkpjTUdKN2tBVjJLSEJHc2hpSlVWUFVhLVlPcUHSAb8BQVVfeXFMTlJjVnh5dHRyNEEwdi1iQjJkQTlhV3QtSnFuenFuYUFmVU5zTFZoSnZvdVlRUjRKY3lnbVFmaWcweUNaZWExbG96WVhoTDM2czNZc2NibWRlUDc3UThsZ0JZUTAwQ1lTbFJUMmFqY0dKLS1zdXhiNmJBb3lHS080dWJXMUpxeTMtckh6SjhucFVnSU9LSXRDU3BtcExINExzLUZIUGlpQWI1aVRnMGpQdXFGWURpT2RPcUxaT1NjRWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Diário do Poder](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUZxX3dhYlRlRWR0RnpVUEVWYnZoTDlWem1MY3JYUzNwM29PZUNES2d0TUFGMHRlcXhneTA3U01WeFdHQjM4aTNYblZ3S2x2MUg5c2daanh2Z1ZNSzI2YUZWY2o0UXVwMzdkM3ZGTjNBWFZNTlJZLWtzeGNXellvYTk0RzlKc3JVYklsTXdfaVVUT0lnaUx3UV9DbzIwTkpjTUdKN2tBVjJLSEJHc2hpSlVWUFVhLVlPcUHSAb8BQVVfeXFMTlJjVnh5dHRyNEEwdi1iQjJkQTlhV3QtSnFuenFuYUFmVU5zTFZoSnZvdVlRUjRKY3lnbVFmaWcweUNaZWExbG96WVhoTDM2czNZc2NibWRlUDc3UThsZ0JZUTAwQ1lTbFJUMmFqY0dKLS1zdXhiNmJBb3lHS080dWJXMUpxeTMtckh6SjhucFVnSU9LSXRDU3BtcExINExzLUZIUGlpQWI1aVRnMGpQdXFGWURpT2RPcUxaT1NjRWM?oc=5)
+
+---
+
+### [Lula veta projeto que previa reconhecimento automático da síndrome de Tourette como deficiência - Ilhéus Eventos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk1oSmE5dDJjRkVHdDk2MTZtdm45ZFI0WFQ5ejFOc0lIZnE4Wk5RQ1VGd0hjZG5wbGFnLWtkRFg3eVdPQkNKTG8xYUZrNHdIRnNBMDF3bWhCSFBUc3I3cEd2ZExUQnpJYnI3TjZCSy02VkJzdlZPNkY1UzYxOTBMSXVwYUhFV2t1UEhPcHhKWkdGcXg0Vk9ERGwyWW9laldvaHBFXzhTWklkTlhiYkt1aWdtakFoTE9LMi1sVjlfNGlXbXdJX2JZaTl4dVpJbVZhYnFWcWFUcFRMdzg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Ilhéus Eventos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk1oSmE5dDJjRkVHdDk2MTZtdm45ZFI0WFQ5ejFOc0lIZnE4Wk5RQ1VGd0hjZG5wbGFnLWtkRFg3eVdPQkNKTG8xYUZrNHdIRnNBMDF3bWhCSFBUc3I3cEd2ZExUQnpJYnI3TjZCSy02VkJzdlZPNkY1UzYxOTBMSXVwYUhFV2t1UEhPcHhKWkdGcXg0Vk9ERGwyWW9laldvaHBFXzhTWklkTlhiYkt1aWdtakFoTE9LMi1sVjlfNGlXbXdJX2JZaTl4dVpJbVZhYnFWcWFUcFRMdzg?oc=5)
+
+---
+
+### [O que provoca a síndrome de Tourette e por que Lula vetou seu reconhecimento como deficiência? - O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
+
+---
+
+### [Lula veta projeto que reconhece síndrome de Tourette como deficiência para todos os fins - Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Bahia Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkxVdVJUaWtGWE5CTTI2UF8tNlFGUUlTdG5YaW1rdl84QTA5d1FzemZSNjJwS3daZlV1cGlGZkhKVTdaSjB0ZWJiUEpwRmVOcUNCZm9qWDBVeFk5aUlwd2h1QXJudzg0aTlxYnhEdkhrT0FTekdkU0dGVTJnYVVEMnJVdDdrUWFwU3dyRVFwdVBLN2lSUTZkdGlBU2tIbkZPaFJqQk9oTDN0Mmh4STJXZW9wRVA0ekhIem95V1ktdThxQXE1NElCaVVUR0pUY3dnNmY2S3RMSjJNN3pld09J?oc=5)
+
+---
+
+### [Audiência em Osasco debate políticas públicas para pessoas com fibromialgia e dores crônicas - Correio Paulista](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1tTDVvU2xRVWR2eG5BZkh3UUpLeURkZTJobGlCc09UcXFvbHFNZGtrTExJOFpuUV9vZTVqTVcxcFZrNzdZRmw1WkZmRFpUQzg4YUg4Zjg4dkhwNWpUQ3VYRnNvN1UzREE0Q1pzQWFpVHdTLVlFUjZla1VsakEwX0xPd09DMGJ2Y3RPa2dfSXdWa2dpZWdtMGt1cmxTaVh3NEt6RjVoOWNwWGQ5TmhmSFY0M3Z1YmVtSk9ab3V3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Correio Paulista](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1tTDVvU2xRVWR2eG5BZkh3UUpLeURkZTJobGlCc09UcXFvbHFNZGtrTExJOFpuUV9vZTVqTVcxcFZrNzdZRmw1WkZmRFpUQzg4YUg4Zjg4dkhwNWpUQ3VYRnNvN1UzREE0Q1pzQWFpVHdTLVlFUjZla1VsakEwX0xPd09DMGJ2Y3RPa2dfSXdWa2dpZWdtMGt1cmxTaVh3NEt6RjVoOWNwWGQ5TmhmSFY0M3Z1YmVtSk9ab3V3?oc=5)
+
+---
+
+### [Lula veta reconhecimento automático de Tourette como deficiência - Rede Onda Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQnBsWURQZW5CX2cxRFpGaEhETEJqWjlYaHUzRlFrRk9qajgzOHFZcXV4X0RqaHpaVFgwckpnUkR0M0VnREtQcTVNSjRNTGU4Q0tuU2lGZS1SdDV6UkRHOC15bmFtbXh3TVNCN1ZTaVR3THYteW9PczNkR2YzWWNueTNCdnB6MEY3ZFNIanIwaFMxa0dZM2pHUWtTa3lCMEFLR0FxelljNA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relação: “Tourette” → indicação prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Rede Onda Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQnBsWURQZW5CX2cxRFpGaEhETEJqWjlYaHUzRlFrRk9qajgzOHFZcXV4X0RqaHpaVFgwckpnUkR0M0VnREtQcTVNSjRNTGU4Q0tuU2lGZS1SdDV6UkRHOC15bmFtbXh3TVNCN1ZTaVR3THYteW9PczNkR2YzWWNueTNCdnB6MEY3ZFNIanIwaFMxa0dZM2pHUWtTa3lCMEFLR0FxelljNA?oc=5)
+
+---
+
+### [Lauro de Freitas amplia acesso à Cesta Natalina para pessoas com fibromialgia - News BA](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnR1XzB1Qm10bDJESG9wLTV1bzZldTZQdDBLSzVtdlhVQUJtbU9fb3hwbnRmOGN4LXNpSVF5T1BNdFZLQkNVdG5OdkhEVmY4U3RMN2FZajdvMmZrSGl1WU00WkJZZ1hzakwxOUoxT0xnbDhQSXhhcEVDbmU1Sm13dGNjZWJGOEUtLUVlSVQxNkZkcTRVdlBzdUZFOGdodVFzdktnN0RrVEJ2bnpLcUhOUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [News BA](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnR1XzB1Qm10bDJESG9wLTV1bzZldTZQdDBLSzVtdlhVQUJtbU9fb3hwbnRmOGN4LXNpSVF5T1BNdFZLQkNVdG5OdkhEVmY4U3RMN2FZajdvMmZrSGl1WU00WkJZZ1hzakwxOUoxT0xnbDhQSXhhcEVDbmU1Sm13dGNjZWJGOEUtLUVlSVQxNkZkcTRVdlBzdUZFOGdodVFzdktnN0RrVEJ2bnpLcUhOUQ?oc=5)
+
+---
+
+### [Lauro de Freitas inclui pessoas com fibromialgia na entrega da Cesta Natalina - Mais Região](https://news.google.com/rss/articles/CBMivgFBVV95cUxORVg4Z3pGX0xtYWZYVDMyTURESXU0R292aVNfZWRvV01nOFl0eUstUEZwYUhWeGRJUmszbXFhWFZCNFNrQXRGbzQ2QTFsNWtDQ05xWU1yVVVJNTJKRFdLdl9KYlgyMzBTRzR5NnI2dlpYWVFLLV9wYmNqaEJTckVScmVuaE9XWlcxVjRRd29DbEcyWjBDZkVPY0dDR1haS0JZTG15WU1aWjRFZXcxQXpVM01fV3RhU1lyM0s4S2pn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Mais Região](https://news.google.com/rss/articles/CBMivgFBVV95cUxORVg4Z3pGX0xtYWZYVDMyTURESXU0R292aVNfZWRvV01nOFl0eUstUEZwYUhWeGRJUmszbXFhWFZCNFNrQXRGbzQ2QTFsNWtDQ05xWU1yVVVJNTJKRFdLdl9KYlgyMzBTRzR5NnI2dlpYWVFLLV9wYmNqaEJTckVScmVuaE9XWlcxVjRRd29DbEcyWjBDZkVPY0dDR1haS0JZTG15WU1aWjRFZXcxQXpVM01fV3RhU1lyM0s4S2pn?oc=5)
+
+---
+
+### [Fibromialgia e exercício: como começar quando o corpo dói - Assine Abril](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlT2ZsQUZzTWtuN3h0aW5hcEpiczYyeXVmQ2drdlpxcEJZMTlzcDZzNWJmUURRTnQ3al9TZzdONVpaQTJ1R0NuVUxzNTlTT2Y2MFV1V085Tzl0eE05QkwzTTg5TnJyOW5CS1VBdGxpaW5VWWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlT2ZsQUZzTWtuN3h0aW5hcEpiczYyeXVmQ2drdlpxcEJZMTlzcDZzNWJmUURRTnQ3al9TZzdONVpaQTJ1R0NuVUxzNTlTT2Y2MFV1V085Tzl0eE05QkwzTTg5TnJyOW5CS1VBdGxpaW5VWWc?oc=5)
+
+---
+
+### [Pessoas com lúpus e fibromialgia podem solicitar carteira de identificação no Acre; SAIBA mais](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTmJEazV2T2tQYnpGQm41cnlBcUsxdjlUUUdhekF5VWlGS1ItMkVubjA3c2hnSGFPV0wtVmNOcXZ2b1FBQTRzQWpUZHNPeE5kS3JxRUhnWUZfVEZiczZHVGEzNDNjV3l0UUZnUHFGZDRJRHY2Y19uVzg4OGttZ0tZX2VRaTVxdFBlaVJNTU55WlZvS0NwdFRWTDVEUXh2TkczdkxMX21McVNvellmUHF6N3hTTUJwRUw2RkZGMlUzeGRLcElJeG4wYVVBX0NheGFEMVNRZHhhSjVLRW1pOWFha9IB7wFBVV95cUxQMnpyVG5renFXN2dpZm9DMEZMcUVrWi1RM091ODdvSDRJTEw4M2RMRVFQV2I2UE1RbzBQTWVNejhNcnpOdVVBZENLMVVYN2swQ1BOWFJTTFZZS0Njd2hxd29uZ0Yxc2R0QzFIMUc5QmV6NGQxRzhwbEh6UHFvMHZNVFhmVjJTcXFfVkJnbUtVdUdTMTFOc0xPMUJ1b05xVk5ma25WTEF6YjhMSVhodDJTWHV1UWV5VWVxOG9sdE5TQkQ5S0lZeWpPR19vcXRfWC1pVy1kaHJYZmV3OEg2SXZBUkRrb2tYcXNOY0RtT0I0aw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTmJEazV2T2tQYnpGQm41cnlBcUsxdjlUUUdhekF5VWlGS1ItMkVubjA3c2hnSGFPV0wtVmNOcXZ2b1FBQTRzQWpUZHNPeE5kS3JxRUhnWUZfVEZiczZHVGEzNDNjV3l0UUZnUHFGZDRJRHY2Y19uVzg4OGttZ0tZX2VRaTVxdFBlaVJNTU55WlZvS0NwdFRWTDVEUXh2TkczdkxMX21McVNvellmUHF6N3hTTUJwRUw2RkZGMlUzeGRLcElJeG4wYVVBX0NheGFEMVNRZHhhSjVLRW1pOWFha9IB7wFBVV95cUxQMnpyVG5renFXN2dpZm9DMEZMcUVrWi1RM091ODdvSDRJTEw4M2RMRVFQV2I2UE1RbzBQTWVNejhNcnpOdVVBZENLMVVYN2swQ1BOWFJTTFZZS0Njd2hxd29uZ0Yxc2R0QzFIMUc5QmV6NGQxRzhwbEh6UHFvMHZNVFhmVjJTcXFfVkJnbUtVdUdTMTFOc0xPMUJ1b05xVk5ma25WTEF6YjhMSVhodDJTWHV1UWV5VWVxOG9sdE5TQkQ5S0lZeWpPR19vcXRfWC1pVy1kaHJYZmV3OEg2SXZBUkRrb2tYcXNOY0RtT0I0aw?oc=5)
+
+---
+
+### [Alimentação e fibromialgia - TV Gazeta](https://news.google.com/rss/articles/CBMiakFVX3lxTE10dTkzdXdDVW4yZnFnS2YyeVhGOTlibUFIWURDMTZlckE0MjlWNEhLUnRhNVRvTVpSWlE1QnBEOE5mY1F6b3lPNVZ1Umw1d0hBOVBraV9uZlFZT3ZMQzJub2hSZVRYRFBKTWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [TV Gazeta](https://news.google.com/rss/articles/CBMiakFVX3lxTE10dTkzdXdDVW4yZnFnS2YyeVhGOTlibUFIWURDMTZlckE0MjlWNEhLUnRhNVRvTVpSWlE1QnBEOE5mY1F6b3lPNVZ1Umw1d0hBOVBraV9uZlFZT3ZMQzJub2hSZVRYRFBKTWc?oc=5)
+
+---
+
+### [Direitos de pessoas com fibromialgia e orçamento de 2027 são aprovados em Umuarama - Portal da Cidade - Umuarama / PR](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJsTkh0NWpBVWtObkVqSVY3TXlmTW1Ed3A0WFBvUXdULTc4a21Ka1gzdE1vYlpGbDEtYmR5MjlJVzBNZEpuV2RTVWJMNW9WSmpfQzByaF9HTzVRLUh1RzJVcllpOC1BRnptRzVjQWJ5Ujk1WG1VMm5DTFNSc0VfUnpNalJCWjVSd0RHbm9GUFRiMTFuSUFjNElCbnotanBXWld5RFVtYWFvU0Rkd0pyUTZXYmxaZEVhZ2hpQTI2aHJtb0FqZWNlZGRDd3ZjWXlTVW5UcW5B?oc=5)
+
+2026-12-07 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Portal da Cidade - Umuarama / PR](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJsTkh0NWpBVWtObkVqSVY3TXlmTW1Ed3A0WFBvUXdULTc4a21Ka1gzdE1vYlpGbDEtYmR5MjlJVzBNZEpuV2RTVWJMNW9WSmpfQzByaF9HTzVRLUh1RzJVcllpOC1BRnptRzVjQWJ5Ujk1WG1VMm5DTFNSc0VfUnpNalJCWjVSd0RHbm9GUFRiMTFuSUFjNElCbnotanBXWld5RFVtYWFvU0Rkd0pyUTZXYmxaZEVhZ2hpQTI2aHJtb0FqZWNlZGRDd3ZjWXlTVW5UcW5B?oc=5)
+
+---
+
+### [Umuarama aprova orçamento de 2027 e projeto em defesa das pessoas com fibromialgia](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTVBR3NfZUs2OHBVTTV0TEU1czVGX3hDa0dJZDBFYnpRRGUydm1ha01EWUpTdjJmeG15eHFkLVBNc0xud1UtX3ZKNk5qWTU0em5kWjI4Q19vZEJIWUd5U1d0Rm9Od3ZqR0dxZm1QSHhBNmdzcGJMTVlkWGpiMF95NUtn0gGHAUFVX3lxTE16aU5iakdWczFOanE2MGVjVE1wRFVKZWhiYUVHRFlPeDNVLW9DUU9WY1RYMHdSM2tubXhYNk02bEJEZUwzcTlBaU9PYjUxMTB1UUwteXFzZThqTDlLcFhGVlJUemwxTHRrLU91SlIxUXNNbTFjM3duYWo5QVdSYVgzZ3MtWE5tNA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [OBemdito](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTVBR3NfZUs2OHBVTTV0TEU1czVGX3hDa0dJZDBFYnpRRGUydm1ha01EWUpTdjJmeG15eHFkLVBNc0xud1UtX3ZKNk5qWTU0em5kWjI4Q19vZEJIWUd5U1d0Rm9Od3ZqR0dxZm1QSHhBNmdzcGJMTVlkWGpiMF95NUtn0gGHAUFVX3lxTE16aU5iakdWczFOanE2MGVjVE1wRFVKZWhiYUVHRFlPeDNVLW9DUU9WY1RYMHdSM2tubXhYNk02bEJEZUwzcTlBaU9PYjUxMTB1UUwteXFzZThqTDlLcFhGVlJUemwxTHRrLU91SlIxUXNNbTFjM3duYWo5QVdSYVgzZ3MtWE5tNA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

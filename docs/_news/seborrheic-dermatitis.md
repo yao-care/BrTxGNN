@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite seborreica (seborrheic dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite seborreica (seborrheic dermatitis). 3 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite seborreica (seborrheic dermatitis). 3 notícias, 3 medicamentos relacionados."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Dermatite seborreica (seborrheic dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite seborreica (seborrheic dermatitis)?">
-<strong>Dermatite seborreica (seborrheic dermatitis)</strong> tem atualmente <strong>3 notícias</strong> e 1 medicamentos relacionados.
+<strong>Dermatite seborreica (seborrheic dermatitis)</strong> tem atualmente <strong>3 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite sebor
 <strong>Medicamentos com uma indicação prevista relacionada</strong>
 <p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/pimecrolimo/' | relative_url }}">Pimecrolimo</a></li>
 <li><a href="{{ '/drugs/tacrolimus/' | relative_url }}">TACROLIMUS</a></li>
 </ul>
 </div>

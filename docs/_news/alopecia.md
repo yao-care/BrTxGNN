@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre queda de cabelo (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre queda de cabelo (alopecia). 22 notícias, 8 medicamentos relacionados."
+description: "Notícias de saúde sobre queda de cabelo (alopecia). 22 notícias, 16 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre queda de cabelo (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre queda de cabelo (alopecia)?">
-<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>22 notícias</strong> e 8 medicamentos relacionados.
+<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>22 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «queda de cabelo
 <li><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Bimatoprost</a></li>
 <li><a href="{{ '/drugs/diazoxide/' | relative_url }}">Diazoxide</a></li>
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
+<li><a href="{{ '/drugs/iopromida/' | relative_url }}">Iopromida</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>

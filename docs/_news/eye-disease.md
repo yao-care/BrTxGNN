@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Doença ocular (eye disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Doença ocular (eye disease). 1 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre Doença ocular (eye disease). 1 notícias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Doença ocular (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Doença ocular (eye disease)?">
-<strong>Doença ocular (eye disease)</strong> tem atualmente <strong>1 notícias</strong> e 2 medicamentos relacionados.
+<strong>Doença ocular (eye disease)</strong> tem atualmente <strong>1 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Doença ocular�
 <ul>
 <li><a href="{{ '/drugs/brodalumab/' | relative_url }}">Brodalumab</a></li>
 <li><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Fludrocortisone</a></li>
+<li><a href="{{ '/drugs/nepafenaco/' | relative_url }}">Nepafenaco</a></li>
 </ul>
 </div>
 
