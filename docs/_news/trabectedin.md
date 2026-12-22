@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Trabectedin?">
-<strong>Trabectedin</strong> tem atualmente <strong>17 notícias</strong> e 1 indicações previstas.
+<strong>Trabectedin</strong> tem atualmente <strong>18 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina as indicações previstas por IA para Trabectedin com as no
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse - O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+---
 
 ### [IA brasileira usa dados da patologia para apoiar decisões no câncer de mama - Revista Newslab](https://news.google.com/rss/articles/CBMickFVX3lxTE1ONFdNOHhDUWxKR2tfYjRqR1gtMGtjVkJyZTA0RnktMURzaTFuWWVHWEFYNjZzR2FoOEdxdHZENWMyUlBxc0s5TjNORzMtNlpZNVZqamwwTGdjNFBKRHkxNk5KeE4zQWN6ZE5xNHZTQlQ2dw?oc=5)
 

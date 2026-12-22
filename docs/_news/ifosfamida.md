@@ -124,6 +124,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UE8zMlk
 
 ---
 
+### [Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse - O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2VvNzhzaHVjWTJCbENhQnZLR2xiaU1Mc3lQZVJCODhNQklvc0NncExzSVZZMk9mQWx1N1lZa0xLMy16TmdHR1QxQjZfemxvd0FOVnRzS0FSMjREX2h5anNxdGZQT3FDZ2NPYzdhQ3JjR1F1TWo3SDg3SDNuRElwUFNPaVhndGdQLWFlUUIzZVd5eWNXaFBETzBTVnk4OWt6dkpJX3RQWnFJZHh4TnlxTXkxbEp0UG1DMjNkb3VHN05lc0ZmQkw0c18tWTZGYm8yb2w3Y1hWcU5MT1k2VUJKMHFHcDY40gH6AUFVX3lxTFBhUHk5MUh1TDlOWl9wNkVNQ1pOMTU4cFZKVkRGQ01NTno5ckRxaURpRnVILW1PVGtKNFBhZ0F4c0tUTjBXdDBsZ29GdHR5Uk1HTUdWNy05Z1pJalNJVUtPcTZMTHdaR052UVJRWE5SQThiaHkwQ1lfVGpieEFid2FYV3N6alFCT0xISVlrdXp5N21jcUMtdnRYOU1TRkViTUhkZW9ydmo5Yk1wV2s3SEZnM1BuVFhNeGR3RGVNREJqRmJ0cnBadG1OZFFHRGlpdHVfTmdMNFB2SWJMRVJzZllpQVBGY0ZzTnVJOGdDYS0zZFc5RlRSS3plWlE?oc=5)
+
+---
+
 ### [Pacientes com câncer no sangue relatam os sintomas que os ajudaram a detectar a doença.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
@@ -531,16 +541,6 @@ Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
 
 Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
-
----
-
-### [Câncer no sangue: fatores de risco e sinais aos quais você deve estar atento.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
-
-<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
 
 ---
 

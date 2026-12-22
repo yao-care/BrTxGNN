@@ -1,69 +1,681 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T00:58:54.977624+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-22T14:29:09.451796+00:00",
+  "count": 47,
   "queries": [
-    "linfangiectasia",
-    "linfangiectasia pulmonar congênita",
-    "linfangioleiomiomatose",
-    "linfangiomioma",
-    "linfedema primário",
-    "linfedema sindrômico",
-    "linfogranuloma venéreo",
-    "linfoma",
-    "linfoma MALT",
-    "linfoma cutâneo de células T",
-    "linfoma cutâneo primário de células T",
-    "linfoma de Hodgkin",
-    "linfoma de MALT",
-    "linfoma de células B",
-    "linfoma de células T",
-    "linfoma do manto",
-    "linfoma pulmonar primário",
-    "linite plástica",
-    "litíase renal",
-    "livedo reticular",
-    "luteoma da gravidez",
-    "lúpus eritematoso sistêmico juvenil",
-    "lúpus infantil",
-    "lúpus juvenil",
-    "malformação esofágica não sindrômica",
-    "malária falciparum",
-    "malária grave",
-    "maníaco-depressivo",
-    "mastocitose sistêmica agressiva",
-    "mastocitose sistêmica indolente latente",
-    "mastocitose sistêmica smoldering",
-    "mastopatia fibrocística",
-    "meningite criptocócica",
-    "meningite meningocócica",
-    "menopausa precoce",
-    "mesotelioma",
-    "mesotelioma epitelioide",
-    "mesotelioma peritoneal",
-    "mesotelioma sarcomatoide",
-    "metemoglobinemia",
-    "metástase",
-    "micose fungoide",
-    "microdeleção 16p11.2",
-    "mielite",
-    "mielodisplasia",
-    "mieloma",
-    "mieloma de plasmócitos",
-    "mieloma indolente",
-    "mieloma múltiplo",
-    "mieloma múltiplo indolente",
-    "migrânea",
-    "miocardiopatia",
-    "miocardiopatia chagásica",
-    "miocardiopatia hipertrófica",
-    "miopatia central core",
-    "miopatia centronuclear",
-    "miopatia miotubular",
-    "miopatia necrosante imunomediada",
-    "miosite",
-    "miosite por corpos de inclusão"
+    "dermatite fototóxica",
+    "dermatite ocupacional",
+    "dermatofibrossarcoma",
+    "dermatofibrossarcoma protuberante",
+    "dermatomiosite amiopática",
+    "dermatose ocupacional",
+    "derrame cerebral",
+    "descolamento de vítreo",
+    "descolamento do vítreo",
+    "descolamento vítreo posterior",
+    "diabetes insipidus nefrogênico",
+    "diabetes insípido nefrogênico",
+    "dilatação gástrica",
+    "disautonomia",
+    "discopatia degenerativa cervical",
+    "disenteria amebiana",
+    "disfunção autonômica",
+    "disfunção ovariana",
+    "disgenesia gonadal mista",
+    "disgenesia reticular",
+    "disgerminoma",
+    "dispepsia funcional",
+    "displasia acromesomélica tipo Campailla-Martinelli",
+    "displasia arritmogênica do ventrículo direito",
+    "displasia cemento-óssea florida",
+    "displasia conodisplásica craniofacial",
+    "displasia diafisária progressiva",
+    "displasia geleofísica",
+    "displasia mamária benigna",
+    "displasia neuronal intestinal",
+    "dissecção espontânea da artéria coronária",
+    "distimia",
+    "distrofia de cones",
+    "distrofia neuroaxonal infantil",
+    "distúrbio do ciclo da ureia",
+    "distúrbio do sono",
+    "distúrbio primário de liberação plaquetária",
+    "distúrbios do ciclo da ureia",
+    "distúrbios do movimento psicogênicos",
+    "doença SC",
+    "doença arterial coronária",
+    "doença arterial obstrutiva periférica",
+    "doença arterial periférica",
+    "doença autoimune do sistema nervoso periférico",
+    "doença coronariana",
+    "doença da floresta de Kyasanur",
+    "doença das artérias coronárias",
+    "doença de Camurati-Engelmann",
+    "doença de Dupuytren",
+    "doença de Hirayama",
+    "doença de Krabbe",
+    "doença de Kümmell",
+    "doença de Ledderhose",
+    "doença de Lyme",
+    "doença de Mucha-Habermann",
+    "doença de Ofuji",
+    "doença de Paget",
+    "doença de Paget óssea",
+    "doença de Pompe",
+    "doença de Pompe de início tardio"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "7af196934c16",
+      "title": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico - Folha de S.Paulo",
+      "published": "2026-12-20T02:00:00+00:00",
+      "summary": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZjRnlrcXNmT1dlS0FsaTFaVmh3RVV2WVN3anoxVC13UFN3X1VjQlV4TnI0d3ZKRS1vYnFYRm5UbkxuVlNKdmVhQ1pZWVBaY1RYMEU2Tk1VLTBGTVR5UDkxekEtUmVOLVc4cDFDblF5SUh1VTVEc1c5bmdGYkRIeklhSmhLY3hxUXphcmdVSkgwbzhuT0lGUXhzSVZvazFWLTNYcWNiT3ZPbEFTMnVZbGxnT0J3dDhaYTJSaFh2YjM3cWVFOU5UbVFR?oc=5"
+        }
+      ],
+      "query": "derrame cerebral"
+    },
+    {
+      "id": "2f4ec2c87fd0",
+      "title": "Notícias - Jornal de Barretos",
+      "published": "2026-12-19T15:06:37+00:00",
+      "summary": "Notícias&nbsp;&nbsp;Jornal de Barretos",
+      "sources": [
+        {
+          "name": "Jornal de Barretos",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQREtkcmZxcVMzTTMzQnJzNm5VdG5HajJFeGR5a1NpWVBpN2xTb2xTbnNFSjJkbFR2V3RoU05OSmFKM21GU1Jmc0ItVGRQb2FLRURNd2lpa2xWNGZoejRwcnZmMzRBY0JWazRIQkswTGNYdnBqTng2NVJyNlRaOE5TWUxCU2RfOGhGWU9RQl9MSHY4ZUFOTzJwcG9TWmlNdw?oc=5"
+        }
+      ],
+      "query": "derrame cerebral"
+    },
+    {
+      "id": "ce9e9540cff5",
+      "title": "Irmão de Meghan Markle pede para ela seguir o exemplo de Harry - OFuxico",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Irmão de Meghan Markle pede para ela seguir o exemplo de Harry&nbsp;&nbsp;OFuxico",
+      "sources": [
+        {
+          "name": "OFuxico",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNk45aFlQNzFuSHdUaWQ1VEdRNGk4UlhRV3B4d3h4aXVLcU82S2pSeEozZ08yUEpQV3BQWFIzMHN2UVdzS3RXUzdvTURnbjBKZzhSOU03bVZpMEJEc3hpTjNNUWFJQXBwOElWcEllVl9FM1kxLWU1T0ViU19sWU9RSW1sM2h2cDBvWkxwM0pGOUZMakNyMHg1NGZn?oc=5"
+        }
+      ],
+      "query": "derrame cerebral"
+    },
+    {
+      "id": "176cb1742a02",
+      "title": "Pistolas massageadoras usadas na região cervical podem elevar risco de AVC - Metrópoles",
+      "published": "2026-12-16T16:31:00+00:00",
+      "summary": "Pistolas massageadoras usadas na região cervical podem elevar risco de AVC&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVdoNDN2YXo2cE9ORUQ3d25uOVhGamRpajNtNjBwSjZLbmdLNkUwTmhmaGpSQ1FQUU1sZl9IQW4wLXo5RHhoS0xSVVFNbjBadzltamFncnVXdU40YnFKTWxqcVFMQi11SnRMTGxFNUt6UkYtbUREOEtvOFFycE9PcWw1b0xDcDJlSVFCTkExbzhheGh2M0pQbGs4a3BhR2x6SjhTa25FMDRQUms?oc=5"
+        }
+      ],
+      "query": "derrame cerebral"
+    },
+    {
+      "id": "7fdec85925c4",
+      "title": "Quem sustenta os anos a mais? Cuidado tem raça, empresa tem pressa e remédio tem endereço - jornaltribuna.com.br",
+      "published": "2026-12-21T12:18:25+00:00",
+      "summary": "Quem sustenta os anos a mais? Cuidado tem raça, empresa tem pressa e remédio tem endereço&nbsp;&nbsp;jornaltribuna.com.br",
+      "sources": [
+        {
+          "name": "jornaltribuna.com.br",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1hDUXdmNldVSC1qVGhldkQ2OWI3dzhJU1BHS210WDNzU2NTbDFjbmNmRF9ndk0ybVdONGZsNVdzZjJlUWZhX1UybF9OUm1IUjBlU3NWMjFxQXNnN1p5UmhTbDdwdHJPQ1dZcndyZ2FQY1NOSzZXVndlVmdkMXV3eC1HYUt0Tm5rdEd4Ymp2MzVoWi1QXzN3TE1OcU1QTTJVZUlkeTQ5X0lRb2otNFBFQ3p4WjlWQ0tMNnJEZUkyNUxYekhTckFn?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "df08b7e9b595",
+      "title": "Sonâmbulos adultos: Não subestimem o risco de quedas, acidentes e problemas de saúde mental. - Vietnam.vn",
+      "published": "2026-12-20T06:21:10+00:00",
+      "summary": "Sonâmbulos adultos: Não subestimem o risco de quedas, acidentes e problemas de saúde mental.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDRfT2txZklsLUo4NFNlRnpyVEpRakJwRHhsa3U0UjVVZlU5d3EzTjc1OXg2QmpndTBlSW9LVHRZbjlybl9XTHQxTVczVVpJOG1id2ZISmNfNkZVSEgxWVhyeTNMM0hNZkpYbWs5NUpCV01Rc3otcjFweVctNEZwNzN6LXRubWtnTkM5cGx2OF9vSzRzUVpoZg?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "f7404f3d0aec",
+      "title": "Novo estudo aponta que Samsung Galaxy Watch ajudou a detectar sinais de apneia do sono moderada a grave - samsung.com",
+      "published": "2026-12-17T12:03:40+00:00",
+      "summary": "Novo estudo aponta que Samsung Galaxy Watch ajudou a detectar sinais de apneia do sono moderada a grave&nbsp;&nbsp;samsung.com",
+      "sources": [
+        {
+          "name": "samsung.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcG9CVWhLX1hZOGxPdTNWZFNfc21wZmJVZE9WVlpiVHFZNFNvcjFjWXRKN2tDTC1ZY2VqRW1yc2FOYjhrN2tPUXZ5SE9veE9CWGRjV0ZZajdzNW9HbmRsQ1VhdkhfTmJqYWVaX1NuZ0llY09iYlkzQjNuT1NZdF9hZUFHSHNmSkh2bVdNdTdmYmNrQmEzV29YcmZQR193anE5N1NZMmhSc0ZRSlR2bzV3MnNfaFNiTmpnbHI2Y0hzWFg2NmRSSXlqaXZEaw?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "554500419ef7",
+      "title": "Intel Soars 5% as China Says Trump Agreed to “Cooperate in the Chip Sector” - TIKR.com",
+      "published": "2026-12-16T15:14:57+00:00",
+      "summary": "Intel Soars 5% as China Says Trump Agreed to “Cooperate in the Chip Sector”&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFJuT1J0djRfc09WQkVqQkRlSnBDVHh1Y3c5S0Z0ZEhXOV9vUVgyRlB3RVRmNldYN0lBWUk5a0ZzalZJT1hNT2N3R2E2V0pZLVBCVzM2Y1h6eEZqakFkcjJxSUxhdlF1NnhNcVM2RGs4RnNubVJldU85STJmS0swOWM4Mlc2eXEzZ01ueFZVcVhiVTNlY21ZU2hzdmNkVDBCN2l1RQ?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "39e09bedf686",
+      "title": "Jabil Soars 22% on Blowout Guidance Raise as CEO Sees AI Revenue “Up an Impressive 92%” - TIKR.com",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Jabil Soars 22% on Blowout Guidance Raise as CEO Sees AI Revenue “Up an Impressive 92%”&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xXTFlBLUR6VlFRS0xjNllXTTNGWnBlNkdGSWJVcE1LOUVIS3FDN1ZGYm9JTVdxT21vZ0tXcWl3SWM5VVRmYTJuYUFwQ08zSVNIXy1CanQ4X2Q1VXRCaVdZaUtzYXpjWFNnQV95TjhwQVpuVlowUmpIaXRrSGtlWDFla2ZVYkpMZTBFdHJ5Nmp3UUFheGtpOXE5ZWRuQzZQTDI0TUJ6NVYxbkhzaHRGbmpDSQ?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "4cb6dae081b9",
+      "title": "Cerebras Soars 12% as Susquehanna Starts Coverage With $150 Target on Low-Latency Demand - TIKR.com",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Cerebras Soars 12% as Susquehanna Starts Coverage With $150 Target on Low-Latency Demand&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWZYb0dyVm9LUGV6Z1ViT1IxNlFNT3JEbWpRbGVKdDNGRldXR3gtT0U0M1VCaXczV1hOeUhuQ3dHY2Rxa2ZfU0JZWnV5cXVBZFFRNF9tRzlsN3UzcWs2enF5aFM2M29iSllRTTR5Q0ptc0NTZ1d1XzZrWDZMOVA4dTdZQTM1MmpIejlMQzIxSHJfRTYwZGVSTTFCcGV1eW8xajVPVkpISm81eWJ2SS1vb0NpTF9nVXM?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "96904b3f3d73",
+      "title": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM - TIKR.com",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0VWaWpnTHlYVzNqb0Z5SW9vLWF4d3pyS0tFLUNkejRMcGdVSWItcjhMTzVXclRuTTlmU015ZDRmWk45Uld6ejViaEsyS2prRDVOSWxQR0E0TWZVdTFDR0QyVm5xLVRsYUJ5Q2M2UTZzRkpPMjB6Q1hXWUFfNDFhMS0wTHk?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "24ac9cbbe106",
+      "title": "Ranger de dentes: o que é bruxismo e como controlar - ES Brasil",
+      "published": "2026-12-16T01:00:00+00:00",
+      "summary": "Ranger de dentes: o que é bruxismo e como controlar&nbsp;&nbsp;ES Brasil",
+      "sources": [
+        {
+          "name": "ES Brasil",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HbTdxLXI0MmVFYWFWdVhZd2JSRjdhNF9KaEpISUkzNVNGQkJ5SUtnZXotNlRpNVNFNDR1dG5XaVZyazVGOEoyT2daUW05dmcxeXJpU1dTVHdmWG5NUE80ejQ5UVFmZGdNM2QzakI3d3JnZVNPbmFyVmhxdlVjUQ?oc=5"
+        }
+      ],
+      "query": "distúrbio do sono"
+    },
+    {
+      "id": "c80ba2417954",
+      "title": "Confraternização termina em morte após briga entre colegas em SP; detalhe em vídeo da festa chama atenção - Hugo Gloss",
+      "published": "2026-12-22T12:58:59+00:00",
+      "summary": "Confraternização termina em morte após briga entre colegas em SP; detalhe em vídeo da festa chama atenção&nbsp;&nbsp;Hugo Gloss",
+      "sources": [
+        {
+          "name": "Hugo Gloss",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ORmJvRW5Ic204WUxwS0M5YkNIRHgxOE5uQWNqQUs1MkJ0YjVmeDUxTVI1SHRFR1pLYTFkcVBja3BnOHlQVjU0UTJwVnFud3l2VFBQTGZlRFpCTS1yS04zSjdCR19nZEhuTE5v0gFwQVVfeXFMTTdWT1dOd25yTHJlOUdKUjZGMjUyTW5DMVhsNXJyOUhmcHVaUmoyLWxKVUx0YXNFRERydmpQRU1KS0pOZFJxVm1PTEFxU3FCcnJDSzdQX2R4bjJYOENSLVhxejlNZ2FvOU8zendsVWtOcw?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "d1cae7882c28",
+      "title": "Corretor morre após briga com colega em confraternização de imobiliária em SP - Midiamax",
+      "published": "2026-12-22T12:25:00+00:00",
+      "summary": "Corretor morre após briga com colega em confraternização de imobiliária em SP&nbsp;&nbsp;Midiamax",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUhyMEd1OWNPU2lpM294SEVCQnBqNzAwbVdyN3luX0NaTTZ5dHJfMEphYlF1WGtBNTJfNURnQmRYNnVya2M3d0FLTXlrMkpQSk00SkE5S3hLNVJ3dUhQX3FSa21SdmFzQ2FybjFzZmV1VWM2VmFhODZMZFBvV1Z2ek1uemlFc3gwTzF2MXJuc0lLaTBWS0hqVmlQWV8wcEY2ZllR?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "e3b331c0df92",
+      "title": "Briga após confraternização de empresa termina com morte em São Paulo - Fato Paulista",
+      "published": "2026-12-22T11:54:36+00:00",
+      "summary": "Briga após confraternização de empresa termina com morte em São Paulo&nbsp;&nbsp;Fato Paulista",
+      "sources": [
+        {
+          "name": "Fato Paulista",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUNoWm5Sak0wX1FXWUt5LTAtMEs3TmtIYkN5Zmk1UHZIcXFYNVVkaEtKdUZxcG5uZU5MNkVEWFRQTUcyMy1tMXZHcy1pLUpQWkxlNmpqbmJOWW9zOW94bXdPUThwRDA5ZzkxTjVWVGhBTVNXLTY4Qzl5azNjZmUwbFFncnVNZ3pWMG9rZmpB?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "bdfd5f53799b",
+      "title": "Confraternização de empresa termina em tragédia após discussão entre colegas de trabalho - Surgiu",
+      "published": "2026-12-22T11:46:00+00:00",
+      "summary": "Confraternização de empresa termina em tragédia após discussão entre colegas de trabalho&nbsp;&nbsp;Surgiu",
+      "sources": [
+        {
+          "name": "Surgiu",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzVUU0FCLXp4emlXT05rS1R3eEhiQzl6ZURZbXl5QmhYQW5oVWZ4VU9xZVJhVGx1UkpZUVpOOXdZN1lQMFVJSWZhUUM4RWhQekM4TEYza1dnSXFqc3hxSVUwVVl6Nlc3RHZyTGk4Ukt3R3VVZmRUcU9ueVowTEVENHlUZ21jQTBXMnRPdXhXOEtjRGYweFJIVzdsTUs4SUpWTURjbVFXcERmVG1Rb3RhNVFqMlA4aG5sX21jel8wNA?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "2fa39a328877",
+      "title": "Homem morre após briga com colega em confraternização de empresa em SP - Notícias ao Minuto Brasil",
+      "published": "2026-12-22T11:30:57+00:00",
+      "summary": "Homem morre após briga com colega em confraternização de empresa em SP&nbsp;&nbsp;Notícias ao Minuto Brasil",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1lZanNqRnhmTlNORllpaC14UHlabXFpWTRBdFNpNzJyYl93OWU4MG5sV1RCTDJsSDduSl9uRUVuaGJQUHI4SENIbUlWSzZDWFhFRWNjRkFPWjFYYXVQeURQZVBaQzFBcFpIeWJOOWpOdUJNM2lFVUtMdHNvWE9aanE4MU50LTA3em9WUmZqb3ZRSUpoeGlVaGJDaDdyeURBQ25SNjk4QjZXOW0tejJ2cWFtVV9ZRlJuUFpwNkdRbw?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "1491d5c03a9d",
+      "title": "Após emprestar dinheiro para amigo-secreto, homem de 44 anos morre ao levar soco durante briga com colega de trabalho - Gazeta de São Paulo",
+      "published": "2026-12-22T10:05:03+00:00",
+      "summary": "Após emprestar dinheiro para amigo-secreto, homem de 44 anos morre ao levar soco durante briga com colega de trabalho&nbsp;&nbsp;Gazeta de São Paulo",
+      "sources": [
+        {
+          "name": "Gazeta de São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeWU2NGNfU0FReEVlblNrbjZqU3otZUkwdXZ2cUhFUDNjYzdFaDhUVkJzYmpOTVBqSmFPUXRMenhQUDVweE5OQThpanFYVVdjRnk5dXVzVU1qYzdqdUxKNTVyT0NkTmVTWEwzNllTS2hsMUlKT0d2YUxfQUhXdl9mdGNpMXJ5ZVBtNkQzWDdIWWxXUVRVMlJFMzRILVJoQlh4X1VHa216RkpCYVN5Qm5sT3BDUmJ6VmhMeUZxdUJlelpkWjIyZkI1RGYxTzVqdnp6bERfZVItZ0xGTnVJWDFVM1pCWDN0NTg?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "411e71f1a0f3",
+      "title": "Polícia investiga o que causou morte de homem que brigou com amigo em confraternização de trabalho, em SP - G1",
+      "published": "2026-12-22T05:03:00+00:00",
+      "summary": "Polícia investiga o que causou morte de homem que brigou com amigo em confraternização de trabalho, em SP&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcmRzMzgzVXN3OHd3SnA5b1o2YlY4UHpiOHhBS3IzbjlrQWFidHV6dHh3UVpKNkxRTjRRNGtoSFhHbVBfWUFNTXk5RVpZUEVyVzFNRVBxZ0hiYVNpaGlLOTRGTTdRSm4tZUlLN2p2SXZGSlRfUDRGX0hoWldSWWlNbk1FQ3VtYlB2bDFjMXZFckkzalQ4SDU1MWpGeVFFM2lBUjNZRFZfX3dVamt2dEVLdmhqZzF2SlF4VXloVTk2VnFBMThyejkzbWxaNnRFRXVvNzhuSFhOSEdOOXBKX0t5LTh1emR1NHFxZEU5WlNxY09Pa0UwUnfSAYQCQVVfeXFMUFYtbmx1SDltSElPWWlqYk9ZQ25XajZMV1ZhNDRkeHFCZjVGc3JyNG5EMkVPWF9hMS04NFNDTGQzeWtvM19TUlRIbk51dTBUYmRQSlA0dEtQQlZzaWNqZXlHajFRQXNzcjVFcVBFVVZwVnZNcmRVMGxRblc2cTNNV2RvemNYMjk2VG84Q3A4ZXI4cXZUWE13QkZ3eXpiOFU2NE5DUlFtQ0RTTmpMNXdCSDdvem9SaTMtTnlEOGFyTWFkSEYyM2I4dlBZQlhPakFQNVM1ZmRMRHdRalpqQUd5bjJMYkJyV3g0NXZPTFUyaWNsRkF6YXlncWxIUW8zdTlxb3NndFU?oc=5"
+        }
+      ],
+      "query": "doença arterial coronária"
+    },
+    {
+      "id": "50064676856e",
+      "title": "5 dicas para proteger sua saúde cardiovascular em climas extremamente frios. - Vietnam.vn",
+      "published": "2026-12-20T09:29:14+00:00",
+      "summary": "5 dicas para proteger sua saúde cardiovascular em climas extremamente frios.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OaktlbWVGNXhRNFNFQ0ItcElmXzY5S3kwcUhvNmVHbTRfSl9DWUpQSXhsVFE3cjJJYU9oWDhXOE5pRFpSckVwZ0JIXzctbWdwdVpBSkxrbmpTcF9EUjNoajc3bjlndXBqdlBIRG0zR0tZQm1aODhoZ2VaLXBDSUU?oc=5"
+        }
+      ],
+      "query": "doença arterial periférica"
+    },
+    {
+      "id": "1b736e73975f",
+      "title": "Com a queda acentuada das temperaturas, médicos alertam para 5 princípios para proteger a saúde cardiovascular e prevenir o AVC. - Vietnam.vn",
+      "published": "2026-12-20T07:56:16+00:00",
+      "summary": "Com a queda acentuada das temperaturas, médicos alertam para 5 princípios para proteger a saúde cardiovascular e prevenir o AVC.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjRySHNGZFozY285dk1MR0hBS3NLV1hxQUFUYTA1YnlMR3lVLTZUeFBCblVYS1hTeDlJWEZoVndzWnZ0eUI5YVZ6YUFSdFliYkswLXBXWGVRMFAteHVibC1acnkyS0loNW9wUnZyTUJUQm1UeUtuMUFlZEJheWNXdERLWm5ub0hUTG1mSDRrbVgtcE90a2NiT1A3NWw1a1g4YmxXdg?oc=5"
+        }
+      ],
+      "query": "doença arterial periférica"
+    },
+    {
+      "id": "e644ace3c834",
+      "title": "Os exames médicos que a UE recomenda, de acordo com a idade, para prevenir as doenças cardiovasculares - Demócrata",
+      "published": "2026-12-18T14:48:19+00:00",
+      "summary": "Os exames médicos que a UE recomenda, de acordo com a idade, para prevenir as doenças cardiovasculares&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUgxQkVqdEhib3FmRHJJRXZRYUN3UGRXNHRoMFV3WWxXY3RUdDhOVHN3NHdFU2MzT25Hako0WV9IZWg4c1g4SktxUmVfTXZQa2NoMlZMU2gxRVR2cGN3WkhLT3k0d1BvMlJ0LXBMdzNvVS1HVnJOMm1HbUFYelJvVDJRa3R6WjNaY0pCbm5aUmVFdm5fbDhQaEJYNS03NWJLSzVsVUREaW45WG9hc2x1ell2UHp4bV91V21HaExyUDkzWHhaQmNlU3lGcElMUU530gHWAUFVX3lxTE56Q1RwSkFPRDRSQzcxbmRQZk9vOWo1V3d5OVRKMG8wVkRMLVpZdlo3Vk9zWTZyZGM0LURSSHY2cEowUENuQ1JDR0NBWS05bXJ3eEZUWWFsenRaVWpjZWRzYlVnX21hRThNZFg5al92SS1vNzBNbGdaOWtQbkpLNzZLaGp6WGVYM3AzbUJ6akdqOU96QUpvNzl0RzM2OEprQ0xuX2xlODNqanI2UzVoaGExM2tQMkNlQXVnM2J6S2RzN2hwMG5mamozQVhvZHBRTUZiSl93RlE?oc=5"
+        }
+      ],
+      "query": "doença arterial periférica"
+    },
+    {
+      "id": "b85a0090804d",
+      "title": "Homens e mulheres têm diferentes riscos cardiovasculares - Diário da Saúde",
+      "published": "2026-12-17T10:23:14+00:00",
+      "summary": "Homens e mulheres têm diferentes riscos cardiovasculares&nbsp;&nbsp;Diário da Saúde",
+      "sources": [
+        {
+          "name": "Diário da Saúde",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUtiUVhKOE1TUExiNHRueDRpTzJlOF9KQ0ZsNGk2T081MW1fZkhESUJxQnBEbHFLSGV5OXZNekdZaFRNRk53THNwNFhvbjAzRnVqbXh4RVVRUjMxU0M2QVNNUHNoaURNUUkxU3g3NVVIU290ZzJDNDJKOVdQOGU2YWJDdDJtNG9RSXhYN0RrYzNDcGRIQlBVTFpvZHJsVGM?oc=5"
+        }
+      ],
+      "query": "doença arterial periférica"
+    },
+    {
+      "id": "fb6fdd92ede4",
+      "title": "Os 9 estudos que marcaram 2026 em uma das revistas médicas mais prestigiadas do mundo - Estadão",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "Os 9 estudos que marcaram 2026 em uma das revistas médicas mais prestigiadas do mundo&nbsp;&nbsp;Estadão",
+      "sources": [
+        {
+          "name": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkhFXzdBT2luOTE1T2pPMzBVV1l3SlRTMnhvNjNhY0VKRy0zN01lbnVXVTlfLW1lRk0ycFFVSDlDTHd6MWtpalVoamZhUDU2VzUzTXl2MzUzbDhBS2FfRk9HcDZRNlRSNkNGZ1loeTZiQkQ4SHlBVzBxNnlwbzlMZ0wxa3I2ZUtSY3hEa2ducVZOVVgxVFFuZlNfZGlQSldlTzIwZHlaYTI2WUFuU3ZXTGlZakVLTjlMaWtuNzh3LWJqQ2tNUElyXzVmM3ptWlo5eUExS9IB2gFBVV95cUxOTFlsZlNPRDRBRVpjbEMzNXZIWlFseDAyYVl6X0pJUDF0bGFKb0tSQlJjdHNNTXZhbGRvaTN3RU14dXZ2TXh5VHdtUm5udV9mYVdYdXF6Z01GY1lJSm44UUg5Q29Ndy15MjJzM25TTUdRcEZ5NVlYTUxlWTRidG8xSkdjc0xCd21yeTlVX2N6cDE0TFRYaFJ5RVlyWUNFckM1X3BkWDd5S180OWFSNTlNM2gyQjRVdGtRVTNnLXpURnNIMDE5a255M3F3RVdDVTV0MTVCM0tlUGZmdw?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "121001cf0646",
+      "title": "Estudo mede a força ao pentear e a quebra em cabelos crespos - Itapecuru Notícias",
+      "published": "2026-12-18T21:10:50+00:00",
+      "summary": "Estudo mede a força ao pentear e a quebra em cabelos crespos&nbsp;&nbsp;Itapecuru Notícias",
+      "sources": [
+        {
+          "name": "Itapecuru Notícias",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMENsWVRiVWxURzdLMGRtUzh2TzRkcHpWMnZiYkJoTmNnNWQ1RFdiX1lxdE93NXAxN0g0UHAyMEd6dlRsMkJOMnk2ZXp4TWhzX0dBZkF4ZUtUa2dJbWRxejI0MGNnaFZkSGdBTzRHcHJxVjg2d0J2a0xsWW5VTDVCT3gwOG13a1hxT3NINDl3ZmlNU2dvSmdhOHpSY1k1TFhoOGRXM1o0X3kxeTk2?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "844ae04e2131",
+      "title": "Insuficiência cardíaca: o que é doença que matou irmão do cantor Bruno? - UOL",
+      "published": "2026-12-16T18:13:22+00:00",
+      "summary": "Insuficiência cardíaca: o que é doença que matou irmão do cantor Bruno?&nbsp;&nbsp;UOL",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFRlVzd2MEI0WmVtaXFjaThCTXRHOFZOLWstVXJVUVljTXYyb0NqOFdySmU2NGdFN2EtT3RvbVlJcVdnV2FZaEMzcHdoMEJ3RkNNVTJLcmVZT29Bb21BX1RjUVc0cDNBLUhfbnJzN3VJZk1SdXVqOTllV2drdnFpdGdJejRCSmhRRk55ZVBOY0wzNlpFWEJOWXVjanlKR3pnM0tLMjJ5T21xRlBDNktsd3laTlpENmZ4VnhoRWxTZEotQXVCNXVsZUJvNEJIZw?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "fcf57ce82f1b",
+      "title": "Álcool pode fazer mal ao coração mesmo em pequenas doses, diz nova diretriz dos EUA - Folha de S.Paulo",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "Álcool pode fazer mal ao coração mesmo em pequenas doses, diz nova diretriz dos EUA&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUlRRLVRFUEI4ajRsazhSU0djdmNFeXNYWldPUEFvaFE0dTNXOERGcnV6UVJRZjM1T0RiQmxySmZQa2MzQWZXU1F4M0IzcklDSmNqOFJ6WWtaVEtFMjZBc1pOckE2X05PMVNoTmZsSnpDTXYwTXdjMWdLNFlmRENramFIMi1HZHpaQV8xR3RMcTgyekJtQlhwWTBmQnp2bkNURUNNN1NqNnlJcEctRmJRUWVhcm9wdUlXOWM3dU1xZFk2ZThnOVB4cU84U3ZwUnFETlJqcTR4NE4xUjQ?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "6a3448de1f5e",
+      "title": "Prêmio ECO destaca redução de emissão de metano - Itapecuru Notícias",
+      "published": "2026-12-16T17:15:18+00:00",
+      "summary": "Prêmio ECO destaca redução de emissão de metano&nbsp;&nbsp;Itapecuru Notícias",
+      "sources": [
+        {
+          "name": "Itapecuru Notícias",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZqeDZIaFJBMEg5T2xkUm1Kclg3SVNfSXpOazFaT3RTMlpuWmFJOUhXN2dLMUFtX0QzN1FrR2pnYjJvTDNEWG16c0I1RlUtOXlQMk10bVVabURjYzc1Tlh6RzA3OC1GTi1JZXJmTVJwdkFsSC1tRUlTWHAtdEVEQVFHRWE0STMyNzZZOGNQOGx2U25LMmhScUpnUQ?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "be7b00cd3649",
+      "title": "Região Sul lidera taxas de câncer de pele no Brasil - Paracatu News",
+      "published": "2026-12-16T16:50:42+00:00",
+      "summary": "Região Sul lidera taxas de câncer de pele no Brasil&nbsp;&nbsp;Paracatu News",
+      "sources": [
+        {
+          "name": "Paracatu News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2xPd0NWZzM5Tkl4UDVoYVluSlBqSm5aZEdsdFdJUVhORjZIbmZaRC1JeUVha1Fhck5mSzFUX1hxbGRLV0RqVHdycUJmUFgyclVkdktFUVpVLXFLMHZ4dl9ZeWdXMExYaGw3RGtCNXRzMDMwdTc1aUZQMmNlRHc1dGpmODB6cElCSnF6cXc0bUNWMTdqYlFUVw?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "b372c1c1aac9",
+      "title": "Risco de infarto é 37% maior na véspera de Natal, aponta estudo - Sala da Notícia",
+      "published": "2026-12-16T09:00:46+00:00",
+      "summary": "Risco de infarto é 37% maior na véspera de Natal, aponta estudo&nbsp;&nbsp;Sala da Notícia",
+      "sources": [
+        {
+          "name": "Sala da Notícia",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2JwS0NsR3BfTkM2UE1wQUhfeFlKcDdtVEpZN2c0Mk9VbGtXbVJ0b1VDcmkydmpCZW82SmZmWGg4M0NIRXFYR3RFRFdjNnpYS3BENF9JR19PZTlTaHVucV9LMFNJNkEyTDdfUVpQSkhkVUY0TF9iaHAyZnQzVjRsZXpBQWRFSHI4b3FJeXlfYlBqUFZ6NDExTE1scVUwdGI5aU5SNU1oR2dSM0xudlc1Ug?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "fb977e751be3",
+      "title": "Infarto silencioso na terceira idade pode dar sinais de alerta sutis - Clube FM Brasil",
+      "published": "2026-12-16T00:01:12+00:00",
+      "summary": "Infarto silencioso na terceira idade pode dar sinais de alerta sutis&nbsp;&nbsp;Clube FM Brasil",
+      "sources": [
+        {
+          "name": "Clube FM Brasil",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmM0MUpiTHZRMkpOLVVxSXo4OUh2XzFmbVpja3BCcVRwX2xDc1l6SklnRDE5YWktMXRPYkszYmdkNFNZanR1am9RbXpCaGpBY1h2SWJqOUJyZGlsb0hxbUJyS0U1QXhIOE80Mk1DOE40ZWRoWURMR0hlSmh2RVJCQ216TkdPb2Q2cG96V1VvU3VLZFlPV1BzcW1xWEw1a0xBNHpaNHBwNm1BU3o1TTdPZ0ZUeVNYN29KWEFpNW1QMG9LMDhQ?oc=5"
+        }
+      ],
+      "query": "doença coronariana"
+    },
+    {
+      "id": "b5d17881326f",
+      "title": "Justin Timberlake revela ter sido vítima de abuso em escândalo que envolveu 19 crianças - Jornal Correio",
+      "published": "2026-12-18T15:00:00+00:00",
+      "summary": "Justin Timberlake revela ter sido vítima de abuso em escândalo que envolveu 19 crianças&nbsp;&nbsp;Jornal Correio",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWpfSVJEZ0xGTldHRGFueUN5RUJUbjVkelBaZUdzNVZaaVJxZVVhWDlCb25JYlk3a0dJR2hFYV94Y3RsN29CMkcxSTRtcnRjRzlMSzBZd3E1VmxtS0pNU0RqSG1IS01hR2VPamVET0hTZGJDNjdCTjF5OWRZNC1NekRNMHpqVFJZaHNIdl82cXZLbW9IVTYyZkZ4NWlFYmdadGlDaG5wT2FialRsMjJha0lHVWNhUmVETm81bjh1c19UWWZfazd5cUg5XzNWVm5E?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "27fa516595ef",
+      "title": "Justin Timberlake revela ter sido vítima de abuso sexual em criança: “O pai dele recusou-se a acreditar”, diz a mãe - Expresso",
+      "published": "2026-12-18T11:42:55+00:00",
+      "summary": "Justin Timberlake revela ter sido vítima de abuso sexual em criança: “O pai dele recusou-se a acreditar”, diz a mãe&nbsp;&nbsp;Expresso",
+      "sources": [
+        {
+          "name": "Expresso",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbUh2TnJBaVpIY2VlMG5RR0xmOW1iU1hoMzZDbjBTcW92enhqYkF1OTNGN0llN1RCWTVRRFhyLVk4WFVWV2ZXMzJMYlFTczRmbGVYMHczalE3a2MxY2Y4cUNBUVBBYm04cTlPZmxXQVdSNmo4MDhIVEFGWk9HeUJFM1BvZkNVcnltckIyNUNVYS16akRMMURMR2RqVTRUblRHWm1wMEFpbDFEZUo2VzRNSVVyMnBWYkdjZjFyUWNWd0R6WWk0M1BNVjZlRkl4aWNULVVUeGVHYWRWSXRmaUZUM1k4MkFLTjd3RlNyUkRVMWpQSDVFYzMtNkln?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "9525821a098a",
+      "title": "Justin Timberlake revela ter sido vítima de abusos sexuais aos três anos - SIC Notícias",
+      "published": "2026-12-18T11:09:29+00:00",
+      "summary": "Justin Timberlake revela ter sido vítima de abusos sexuais aos três anos&nbsp;&nbsp;SIC Notícias",
+      "sources": [
+        {
+          "name": "SIC Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY09yamJFU3lzYUJsTHlrUWFFZDBmdHVvU0Z6anJ0RTZKMl9UY2tpWTJWanVLMHAzdEljMlRGZnRodk5HeWNveWY1c0hVajVxV0VPZmJ5OU5DVG4waGRTY0tBOGJmZ0FhQ1FFLVc1LWV1RGFYUU1zbzNPcVVpeFpSRF9rQlAzdkJfRkhjeFVBZTdleWpYR2dBOGhlZEZPeFNwVVRzVGRDNEJQSmZVSmlueU5FZ295Y1d6bTFYYlpUcFQ?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "ce4f76fcabb9",
+      "title": "Uma série de segredos surpreendentes escondidos dentro da múmia de gelo de 5.300 anos. - Vietnam.vn",
+      "published": "2026-12-17T01:40:15+00:00",
+      "summary": "Uma série de segredos surpreendentes escondidos dentro da múmia de gelo de 5.300 anos.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnhwb3ZzR0ZkZUxZTkZGdzN0d0tJMnVHSHV3aUgzOVdCQnNPbC1zNWR5MkRfUFdIa3NxekU4Vi1tdjViaXQxdVJibUU5VDI4NkU3eUFlV2ZSNUktOWdQcV9OcXFRcG1rTTN2MWRRci1TVEZ2WFR6OU9sejVBRXByb2dfUEZGXzNWYUxKV09sdDZiTG1VWGc?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "67f8d7120f35",
+      "title": "Justin Timberlake tentou salvar Britney Spears, revela cantora - Estado de Minas",
+      "published": "2026-12-16T14:19:00+00:00",
+      "summary": "Justin Timberlake tentou salvar Britney Spears, revela cantora&nbsp;&nbsp;Estado de Minas",
+      "sources": [
+        {
+          "name": "Estado de Minas",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3B0UDl3cEZTT0x2UUwyRkhJZUhuMnJaSnd2WGRzUktjMUl5TUxRTnpWOVNZWDJlWmxkQkt0eHhhWTFkRC1GZlIzZnZMbkJHbzU1Q05yRVZSeU1YYW5IelBLa3F4bVJWSEFjS1Zpdm1VSE0xc0NycGlVMHlpZHNRbWczUzI4VVotQ2QxMFBhWU5LUXhiY2V0X3A0LVp2NjZMR2VUNlBQdmxSR3ZUQ1BFRGFR0gG3AUFVX3lxTE5tem9CWklLNUJrU0I4eldKMlBNZWRvUm1qekJvWGRRTDM1Uk1QejJlTnZUSFA0ZGYzR2l0N21fMjVsNGJQSHg5dE56V09TYjZ2OXNLN1JCNURsa1RPUUdQSlJuanRxb1FUU0F2RTg4MGpZTmxWRFFhWGp3cHhYR2FaTmZyUlNHcjN2OVV5YnI4dFB6bk85Qkt1QnhPYnFxNEtQV2ZMcTViVjNMa2tXcWt2Skc5WTRtWQ?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "f32408d96f88",
+      "title": "Sex Pistols cancela show de última hora após guitarrista Steve Jones, 71, ser levado às pressas ao hospital - bra1.com.br",
+      "published": "2026-12-16T13:30:14+00:00",
+      "summary": "Sex Pistols cancela show de última hora após guitarrista Steve Jones, 71, ser levado às pressas ao hospital&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ1d4YWlka1BIdEFqRFo2el8xRlY3WE9PRlhVX2daNFhFY3hQa2taWkx1WURNSlRPRDg4X090ZTBlVmNfODFhdmtrMUM1UldTVzZ2enFZOHBib2tXRWR1VEpQM0hqZHo3Z0F5TXRrTHUtSUpZTUZjQ3VxUElIMVBwNm5kQ0psWlFLRnh0WHhxaThKMS1TalYwbHJZYVJRMzdWMlJzcDhqU3FmQnVadENhMklyakVQc0dVeGl4QVBWV2tUQklfeTV0YXQyT1k2T01UbFVjN212LU5JU2QwM1E?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "87b046083442",
+      "title": "20 anos depois, Justin Timberlake diz que interrupção de gravidez de Britney Spears foi “decisão dos dois” - Expresso",
+      "published": "2026-12-16T11:18:29+00:00",
+      "summary": "20 anos depois, Justin Timberlake diz que interrupção de gravidez de Britney Spears foi “decisão dos dois”&nbsp;&nbsp;Expresso",
+      "sources": [
+        {
+          "name": "Expresso",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONVYxSnQxamh0QnhEWTU3NElWTlUzNlZPNjRuZnhQSENac3N6Q0ZGOHhBeW11ZGFGdFhUb2dJa3kxX2ZENUpKQ1JpZGJZSzEwUm4zTjc1SUM5WTR5OUxWVUpKTXppWjFwOVhpbEV0RlE5cUg3bjBwdUdjcGotUmdzM0FxazZCdTI0TV9WbkR5QkVza0tUNEFNOUZ2VjBRYmVUX0xnd3BNZFA0ejBFOEZDeUgwaU0waUdXcktxcHYtbFBzaWpnMFAwb0YxY21SSkZqUDFUVTZhQjU1TTJhQnNPT3BQcGNTQnVQYk81NmdKcw?oc=5"
+        }
+      ],
+      "query": "doença de Lyme"
+    },
+    {
+      "id": "b1ca4ae8752d",
+      "title": "Arquivos CIDADES - Keller Stocco",
+      "published": "2026-12-22T02:16:24+00:00",
+      "summary": "Arquivos CIDADES&nbsp;&nbsp;Keller Stocco",
+      "sources": [
+        {
+          "name": "Keller Stocco",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJdFFCemVoODBEaUplcklUelh5R0QyNkhabjFWZ1JSSjB5VlhmZ2tCcXBybVFZTFlIZ3hHbmJqSG5ETGQ5eDlTQ0ZGRnJhODMxdm43U2V1ekc?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "f4afcb886d8e",
+      "title": "Carnês do IPTU 2027 serão entregues até 15 de janeiro - Keller Stocco",
+      "published": "2026-12-21T20:09:11+00:00",
+      "summary": "Carnês do IPTU 2027 serão entregues até 15 de janeiro&nbsp;&nbsp;Keller Stocco",
+      "sources": [
+        {
+          "name": "Keller Stocco",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1lFd216R0xLYU1rSUM0RjZtVXdrbFJFc3Zqa1g5Rk9IMTZRa2tLYUZYdm8wbkFXcDNnaHQzOGRKcVVSZ0w4d0FmM2RsVS1LZlMxUTQxeS1QcGdRb3JxRFJNNzVQUENNbmZ3c1RZcUd4ZmpOSXhBa29SSzNDaG5HcFNOdmVWZTNpNlE?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "84033fdfa6d6",
+      "title": "INSS inclui gestação de alto risco e chega a 18 doenças sem carência - Mix Vale",
+      "published": "2026-12-20T14:25:03+00:00",
+      "summary": "INSS inclui gestação de alto risco e chega a 18 doenças sem carência&nbsp;&nbsp;Mix Vale",
+      "sources": [
+        {
+          "name": "Mix Vale",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUnM0cXBTcWdDNkVvY2I2UHNOR05nS1gwNnpoanBUdFZCQ2lmcVlJd04xS1puMTZsbjFtdm1IX1lXX3dVQURYRy1UNUpnREZXaGRITVlOT1JuV3ZUZ2ZhUTIwdUh2U1lzUjAtQ20tdmtvNXBTWU5BY3Mta3BINjRkSVlXck5rZ3l5eHNmZ2djS0czVXgxQ3QwLWZHc3JVQU5iX1BQVmpwakxmak0?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "f16154a1ea78",
+      "title": "Auxílio-doença em 2027: como funciona - Previdenciarista",
+      "published": "2026-12-16T14:00:08+00:00",
+      "summary": "Auxílio-doença em 2027: como funciona&nbsp;&nbsp;Previdenciarista",
+      "sources": [
+        {
+          "name": "Previdenciarista",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9icnFHZGt6OHpxQW1xTTNtbDc5aE9MYU9xaHUxRHp6MmhOS1ZFYmJnMk45V0Y3R05XYVVUV2ZUVTR6ek1JZDVHSDVOT09OS29qTFNCQmhxdjY2dnlPS3c?oc=5"
+        }
+      ],
+      "query": "doença de Paget"
+    },
+    {
+      "id": "36e8ddf1cdee",
+      "title": "Centro de Infusão do Anchieta completa um ano em São Bernardo | Diário do Grande ABC - Notícias e informações - Diário do Grande ABC",
+      "published": "2026-12-17T14:06:00+00:00",
+      "summary": "Centro de Infusão do Anchieta completa um ano em São Bernardo | Diário do Grande ABC - Notícias e informações&nbsp;&nbsp;Diário do Grande ABC",
+      "sources": [
+        {
+          "name": "Diário do Grande ABC",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjg2THFSWXp3dzNsYnFIS0RNVWVGLXktMXlyVC1EZ1RlWGgzR1JFNFExVG9iVlJySWJlXzBXVkt2UjczcEZHZ0VfSnNTZEJ2SkZ1YjJVVUZuNWRYeWlidW03bjEzTFdJQ2hsaWZTLXk4Z3NoWGdud2pscWFfNE14cG1udW1ZdXR6anVYUXQtT2tWYV9LVkpYLTBZY0JIYjJrWUdwQQ?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    },
+    {
+      "id": "f545b6b8284d",
+      "title": "Centro de Infusão do Hospital de Câncer Anchieta completa um ano com quase 1,4 mil procedimentos realizados - ABC Agora",
+      "published": "2026-12-17T01:39:25+00:00",
+      "summary": "Centro de Infusão do Hospital de Câncer Anchieta completa um ano com quase 1,4 mil procedimentos realizados&nbsp;&nbsp;ABC Agora",
+      "sources": [
+        {
+          "name": "ABC Agora",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jQXhXZHB2ZFJaQjlOQnFNYXVQTFN2Y0czOTJ1S0dKTmY4WlhrMTE5ZHZEM2VLbDNBQU1CeEdNT3g2d1lHVXB1aDl4WmxLV09kTWpqdWdRLVhLeWVMZFlfYV9EY0stQW1NUnNnZlN1VWx4TWthZFVGQ3lLV1U?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    },
+    {
+      "id": "9531434f8457",
+      "title": "Centro de Infusão em São Bernardo soma 1,4 mil sessões - Portal ABC do ABC",
+      "published": "2026-12-16T23:32:05+00:00",
+      "summary": "Centro de Infusão em São Bernardo soma 1,4 mil sessões&nbsp;&nbsp;Portal ABC do ABC",
+      "sources": [
+        {
+          "name": "Portal ABC do ABC",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX09yWlJoNGVHN2dZTFljc0tRRW1YZU84V0NtVXdoN0thMGpjbEtWY0NVdWR0QVk5dlZfR1RKVlczWnBiU25vUUVLNHI2QzBKa0kzMFIxZ3hfNFBsbER3NFdCZHJ4V2VWM2xmU3RxN2diemJ0ZVFtN0ttOG1xZGNVVQ?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    },
+    {
+      "id": "bda09054ffbb",
+      "title": "Mãe denuncia falta de medicamento para filho de 7 anos com doença rara e cobra providências da Sesab - Conectado News",
+      "published": "2026-12-16T14:28:33+00:00",
+      "summary": "Mãe denuncia falta de medicamento para filho de 7 anos com doença rara e cobra providências da Sesab&nbsp;&nbsp;Conectado News",
+      "sources": [
+        {
+          "name": "Conectado News",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkxzbFd0amZpQ0Z2d1BPR3c1U3dURmJiTWl3VllIVl9ycEFqSkRGZkxkUV9OMDd3SFRjOGExM0JwdTJCMlhFNC1DSWZldTZZTW5wQktCRVBMUHVhMnFIVm5tTUtKbm0tWTdmUEdfRnVwbmtWaUNtT2xiN3FmYXFOUUJHVndiZ0JlcWhkZEFvOU5NZTh3TURacEVGa2xOUUtoc3Z6bkJMWk9XM21mT1o5aHBFaDJpMEt4a3R6cEdfSnltSjJMUllWbGNDM0RiTlVvRzFFbjI4eGlNMzQ?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    },
+    {
+      "id": "620110328e5a",
+      "title": "Centro de Infusão do Hospital de Câncer Anchieta completa um ano com quase 1,4 mil procedimentos realizados - ABC Repórter",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Centro de Infusão do Hospital de Câncer Anchieta completa um ano com quase 1,4 mil procedimentos realizados&nbsp;&nbsp;ABC Repórter",
+      "sources": [
+        {
+          "name": "ABC Repórter",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3BwZ1V3eFRLUUxTQmlSTlgxUGpDaUFDX3JxVEdHeG1MM2V4ejR4ZUcyU1hBRUFjelFjX3pLYmh5YTI5WGV0bWhzY2JNaWVpZkRZcDFSb1FoaVZFTUR3VnAzNVFNOVpuUnJoSWZUbElWWmdZRXAwQVFVVWVKQjNUUld4cUZNbUN0NnkzT09DQXJ4TS1QTTJnT1liZm5nMzNTUC1Sd0lWVDhuMndMelExQ28wYUZPMFFpWGo4b3IyeWNNRWZCR2d0eElqV3JHRld6dzNuX3JLVWo5MktwRkE?oc=5"
+        }
+      ],
+      "query": "doença de Pompe"
+    }
+  ]
 }

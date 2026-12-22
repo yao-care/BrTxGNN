@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre infecção urinária (urinary tract infection). 12 notícias, 6 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre infecção urinária (urinary tract infection)
@@ -58,11 +58,11 @@ Fonte: [PAIPEE -](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWpDdXVCa
 
 ---
 
-### [Ardência ao urinar após o sexo nem sempre é infecção urinária, afirma médico - BossaNews Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTZTRnZVR0s1TGl6eFRaTXl4VHBwMHlSNUxXZEVsQUtHS2owczFXb2NPTGt3YV9Ea3VTY21SVVJCME0wazBqNlQ4WHZXbVN3bDZESGNrMDlGMXptUU92OTFmWWhPRzd6VlF0OEM4LXdSdWJqMUFLVzhVck54U1hMeEFXTjFSQ0wzRHhoN2o4SFNxUE1GU3pDb1lwTVpDNUpsUkNn?oc=5)
+### [Ardência ao urinar após o sexo nem sempre é infecção urinária, diz médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5)
 
 2026-12-21
 
-Fonte: [BossaNews Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTZTRnZVR0s1TGl6eFRaTXl4VHBwMHlSNUxXZEVsQUtHS2owczFXb2NPTGt3YV9Ea3VTY21SVVJCME0wazBqNlQ4WHZXbVN3bDZESGNrMDlGMXptUU92OTFmWWhPRzd6VlF0OEM4LXdSdWJqMUFLVzhVck54U1hMeEFXTjFSQ0wzRHhoN2o4SFNxUE1GU3pDb1lwTVpDNUpsUkNn?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5)
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMivwFBVV95cUxQalNXUHdtS0pTLXl0NUlYbU01aVFVM0NzQmRBTE1MRk1TTUdicE4zWmxPTW9QdzMtTzZsVTdIMzliU2p5Tl9wYUZBRmRndFVkTTdXS2hidTY1UUFJLW0zTTRrN2d5dW1LOWMxbENmY0drWExQYVRVTEkyUHdEc2xLWUhIV0U1ekRlMER3Nk1ZZ0hsTFIwTk1Rd2VydUVCalRVY3JXTE4tdFdFc0VPdlBURmt4TFkzQnF3Wk1sZkRhSQ?oc=5)
 
 ---
 

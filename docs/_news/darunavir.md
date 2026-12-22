@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com DARUNAVIR. 4 indicações previstas."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre DARUNAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre DARUNAVIR?">
-<strong>DARUNAVIR</strong> tem atualmente <strong>25 notícias</strong> e 4 indicações previstas.
+<strong>DARUNAVIR</strong> tem atualmente <strong>24 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (24)
 
 ### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
 
@@ -275,16 +275,6 @@ Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHV
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
-
----
-
-### [UMA LUTA EM XEQUE - revista piauí](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Rk85N0FkM0p6YlFhNFROYWQwVVBlODF6OEZvMF8tZGM5NDROMHRHam5ZcHJoMlV1Z3BtOFUwMmtNY1YzUVEwdlBXZU5yVkJQYnhKQTZDUnhrZmc?oc=5)
-
-2026-11-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [revista piauí](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Rk85N0FkM0p6YlFhNFROYWQwVVBlODF6OEZvMF8tZGM5NDROMHRHam5ZcHJoMlV1Z3BtOFUwMmtNY1YzUVEwdlBXZU5yVkJQYnhKQTZDUnhrZmc?oc=5)
 
 ---
 

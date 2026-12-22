@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 23 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 22 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre aids
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>23 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>22 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (22)
 
 ### [Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV - AU ONLINE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzBTUVhzWS0wMG1XT0VBQkhUNkcwbTZSSUhTS1IyaXp3OENLc2U2dWVIc0tmWmVjX0hoQVJ3b3Y1REpPNHhUMHJJdWhSaElEak5QNWVqMHgzdGNFdGIxYXJmT1VYZDk4cGVLazcwckIzczFwQlBhVXVNUjI5UjhNbkI1S1k2WUFQaGFjS0FQY2F4eW5tNEZSenY0MExkVlc0MUtkdVd3bGY5dw?oc=5)
 
@@ -215,14 +215,6 @@ Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHV
 2026-12-01
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
-
----
-
-### [UMA LUTA EM XEQUE - revista piauí](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Rk85N0FkM0p6YlFhNFROYWQwVVBlODF6OEZvMF8tZGM5NDROMHRHam5ZcHJoMlV1Z3BtOFUwMmtNY1YzUVEwdlBXZU5yVkJQYnhKQTZDUnhrZmc?oc=5)
-
-2026-11-22
-
-Fonte: [revista piauí](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Rk85N0FkM0p6YlFhNFROYWQwVVBlODF6OEZvMF8tZGM5NDROMHRHam5ZcHJoMlV1Z3BtOFUwMmtNY1YzUVEwdlBXZU5yVkJQYnhKQTZDUnhrZmc?oc=5)
 
 ---
 

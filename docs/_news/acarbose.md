@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre ACARBOSE
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 </div>
 
 ## Notícias relacionadas (13)
+
+### [Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz - Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkRlTGNuemtXQ1hyQnZacy0zRXdkc3ZXOF9oTjhhZzNkcklfdDY3QW13VVI3QU45ZklvQzZtdjJ5a0JfMzNOQnEwXzh3TXo5U3c2emNydUJmemNqcnloMU5rZnBZQUpzWDJqcTBFUDd3WkMyU2d4ZXZubWlZUFVjYldoR3NXdW8?oc=5)
+
+---
 
 ### [O Hospital Geral Tam Minh Duc atualiza seus conhecimentos em diagnóstico por imagem, doenças cardiovasculares e diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOend1OVZzSUtnSmJZaFR0Q1V4eFQ3S0p0azYwTDc3YXZLVFdSRERFSWxGRmxuNHFrZ3BKZ3FidVFHQmN0cnRPU3cycHdHdmNFVm1mS2Q3YWpxTERPMEJlX1ZqMHF5TnhoX2hUZi1fdG5TM1RQUG1oVzZhaV9RcWxSaVJZYXRMQVRDdXlxVzhoTFhKVDN4ZlBndS1EQWhhZ1dnTEQzbU8yRnBMNkdIS3N5cHVocmluMTdCN01nNFdkX0ZhbWdVMkg1Qw?oc=5)
 
@@ -160,16 +170,6 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa2
 <span class="news-basis">Relação: “diabetes” → indicação original</span>
 
 Fonte: [Folha de Curitiba](https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5)
-
----
-
-### [Diabetes tipo 2 está ligada a maior risco de câncer em homens e mulheres](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNyWndLZXRzRWlRenk3VUdaX0NPT1Rla1RRVHVlbnU3eWFtYy1XZHRFcGtWNFNfY3puVlQ4cFpDZlRwdWpxd250VEd1eHFCMFNDTENTLTNqZ3ZBci1ia0NfYk5VRlVfUm0wSTBLRUlVVGpiQWhqRWhNVVNxanJuWDZDUzBmNjduSzczOFYxUHN1RWo3Y1FPQ0JIX1M0ODdaWUdjTUFWcEE?oc=5)
-
-2026-11-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetes tipo 2</span>
-
-<span class="news-basis">Relação: “diabetes” → indicação original; “diabetes tipo 2” → indicação original</span>
-
-Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNyWndLZXRzRWlRenk3VUdaX0NPT1Rla1RRVHVlbnU3eWFtYy1XZHRFcGtWNFNfY3puVlQ4cFpDZlRwdWpxd250VEd1eHFCMFNDTENTLTNqZ3ZBci1ia0NfYk5VRlVfUm0wSTBLRUlVVGpiQWhqRWhNVVNxanJuWDZDUzBmNjduSzczOFYxUHN1RWo3Y1FPQ0JIX1M0ODdaWUdjTUFWcEE?oc=5)
 
 ---
 

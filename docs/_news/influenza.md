@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 28 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 29 notícias, 3 medicamentos relacionados."
 permalink: /news/influenza/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>28 notícias</strong> e 3 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>29 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (29)
+
+### [A pandemia pode voltar? Infectologista explica aumento dos casos de Covid-19](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEZnaHNPdWlUMTA0NmdkbzVvMTlpMWZpZ0pQQ1FlOFF5NUwzdHBHczZGZFN1Xzh6b0x4TWt4YzBEcl9sUmpNbno1MjBfV3d6R1AzbDljc0Z2Y05TMlBtbE16NFJnSFJuSUlkcWdkeUJOTVgtMUNfMERFX05QOV93ckFxMFpJQnNXbk40c0RibHhMeENFS0dEbmZvOXhqeFNjSHZVanU3N2l6b3hSS3pFSFkwaGplb2h5aEZHQw?oc=5)
+
+2026-12-19
+
+Fonte: [R7](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEZnaHNPdWlUMTA0NmdkbzVvMTlpMWZpZ0pQQ1FlOFF5NUwzdHBHczZGZFN1Xzh6b0x4TWt4YzBEcl9sUmpNbno1MjBfV3d6R1AzbDljc0Z2Y05TMlBtbE16NFJnSFJuSUlkcWdkeUJOTVgtMUNfMERFX05QOV93ckFxMFpJQnNXbk40c0RibHhMeENFS0dEbmZvOXhqeFNjSHZVanU3N2l6b3hSS3pFSFkwaGplb2h5aEZHQw?oc=5)
+
+---
 
 ### [Estado do Rio amplia vacinação contra gripe para público de seis meses - O Dia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVdCNEh0RzAzUnZDYThHRG9ucVpwaVQ1SVRMNzB2VlZub3lNVEhwVllDVF9oQ1lYd2RRMFF1ZW1UaWcxVUgwdW51X2dMc0Rzb3B6TWZGMUdMUDZjMzF6djkyQ2xsRHEyb2lUOGp4T3RnZUlrZFZuRDJLdUt4SzVSbkFHRGszOXJaYVVlTmJoQktlSjFSbHFlOW5rN0JmNzJPdlZuMDJ5UDI3QUhBaFVZY0NxZ2IxWGFycHQtZzBMMl8yUWNL0gHKAUFVX3lxTE53dXg1azJHS3Z6dzE0ZXdVT3hxZWN1U1B5YS1lNGhPVlFxNkozMDZVck5rSWtjUlRrdFMyS1ZXZW1LTWVJT0k2d2RwTmNzMTRta0hITmV1aURZWnNBYXl3a0RjV2p4VFBwbV9maHJUa2hEQTlYR1R0Z0FvNkREclk2SUZVN0hVcm81WHRRSGdOOVNraUNGcHlKWTY2VkJjX3JKZGRmX0xaeHVUcWw0bkFZOGU4VnRrSGtnbzNMQ1FnaUJtYnFQOUMzbVE?oc=5)
 

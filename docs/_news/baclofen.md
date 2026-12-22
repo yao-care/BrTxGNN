@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>25 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>26 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (26)
+
+### [Estudantes goianos desenvolvem solução contra tabagismo e disputam vaga em feira internacional de ciências - Jornal Opção](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5)
+
+---
 
 ### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 

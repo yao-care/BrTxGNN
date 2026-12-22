@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Armodafinil. 1 indicações previstas."
 permalink: /news/armodafinil/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notícias sobre Armodafinil
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Armodafinil com as no
 
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
 
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5) · [UOL](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1JjZFZCa0o0aEQ0NU5UT0RteXJOcDBHTUlUMXY3SXAzREZYeVpjM2REYXdFQXZjNmVEM3AxWTgzUnM2bEFfYVhZOEQ3VVFWQ1dHZHV4QzRyM2d0aVRxa3VndzJpSk12SG5CMlkxVERHLXNKS0IwODBaS1lxeE9yV2gwVE9sckN6U05Za2FWeG1nU0gzZ1BHQ0NoeTJnUUl2Z3JQX2JZY1pvNnNUMFlmcnpybi1uOVZJTU9qamR2TFdRdw?oc=5)
+Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5)
 
 ---
 
