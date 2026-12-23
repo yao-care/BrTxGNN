@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sorafenib?">
-<strong>Sorafenib</strong> tem atualmente <strong>20 notícias</strong> e 6 indicações previstas.
+<strong>Sorafenib</strong> tem atualmente <strong>21 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Sorafenib com as not�
 <p><a href="{{ '/drugs/sorafenib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (21)
 
 ### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
 
@@ -47,6 +47,16 @@ Esta página combina as indicações previstas por IA para Sorafenib com as not�
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
+
+---
+
+### [Cientistas acham ponto fraco do câncer de mama triplo negativo](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
 
 ---
 

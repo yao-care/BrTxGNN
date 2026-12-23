@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre hemofilia (hemophilia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hemofilia (hemophilia). 17 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hemofilia (hemophilia). 18 notícias, 2 medicamentos relacionados."
 permalink: /news/hemophilia/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tem atualmente <strong>17 notícias</strong> e 2 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tem atualmente <strong>18 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hemofilia» e l
 </ul>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Anvisa amplia uso de remédios para lúpus e hemofilia - TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+2026-12-22
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+---
 
 ### [Anvisa amplia indicação de medicamentos para crianças com lúpus e hemofilia - Francês News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI5ZXQ3UjlBVUFoM1NoLUFNT2ZnWVV3bGlrTVBjZ2x5bUcxcE1Ea3c2UWQ5YnZMWW8zRnVNU09QLWJWcmNLQUFqZ0lqRWdwQXFlVVZqRjd0czNvTHVna0NrR004UUZkX2VIZnZwOGF6WGdNQkRoNi1RTjZ6cktyNFNvMjBkWEpfc1MxNFdSRlBMcHVSaERJeVVHRWZWckpXeVZBWnR6dmtSZTQ5U0VseU04a0NSanNZSFlxMy03ZmdLQQ?oc=5)
 

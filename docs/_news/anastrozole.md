@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Anastrozole. 5 indicações previstas."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Anastrozole?">
-<strong>Anastrozole</strong> tem atualmente <strong>42 notícias</strong> e 5 indicações previstas.
+<strong>Anastrozole</strong> tem atualmente <strong>44 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Anastrozole com as no
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (42)
+## Notícias relacionadas (44)
 
 ### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
 
@@ -139,6 +139,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 
 ---
 
+### [Câncer no sangue: reconhecendo os sinais, sintomas e causas da doença.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+---
+
 ### [O câncer no sangue pode progredir rapidamente, então por que ele costuma ser detectado tardiamente?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
@@ -146,6 +156,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+---
+
+### [Especialistas apontam sinais de alerta da leucemia que muitas pessoas facilmente ignoram.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
 
 ---
 

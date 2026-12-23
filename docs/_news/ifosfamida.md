@@ -54,6 +54,16 @@ Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVm
 
 ---
 
+### [Cientistas acham ponto fraco do câncer de mama triplo negativo](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
+
+---
+
 ### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leucemia</span>
@@ -174,6 +184,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 
 ---
 
+### [Câncer no sangue: reconhecendo os sinais, sintomas e causas da doença.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+---
+
 ### [O câncer no sangue pode progredir rapidamente, então por que ele costuma ser detectado tardiamente?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
@@ -181,6 +201,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+---
+
+### [Especialistas apontam sinais de alerta da leucemia que muitas pessoas facilmente ignoram.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fonte: [SEGS Portal Nacional](https://news.google.com/rss/articles/CBMivgFBVV95c
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [SCC10](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGpKQjBaWXo3enkwbWFJVWQ0ZktIR1R1Q2tvVEI3Q3FPRjZlTmtFWDk1YzFDc1VKa3BneWtSUVBPZXNBNGktOGxvSndGOUkyZXJpN0ozSG9mVXQzN3NTU29wZS1kMldmV204U1JNQTFzNEpfVTJNQjV2OVRCZGpwVHJsSFpZRTdqWUhSOGYtb2I0TnVY?oc=5)
-
----
-
-### [Uma menina de 15 anos com uma forma rara de leucemia escapa da morte por pouco; os médicos apenas apontaram os sintomas.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1ZNNnBnTnNXSHBCWndHdjJDSW45b283MUJiSGxTand3N0FKZ0VWb0Zxci16aktqRWZpejNET0d3eDh5M05rN1FYbkRuQ1I1WGowa2NJeks3dlZsVUNTQWNCVElIc0E2eVlWd2Y5RXNEVXh3TzJtcDJ6WDJUR0lOcG8xakJpSWc4amE0d3A5VDZELXNtTjFncmdB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1ZNNnBnTnNXSHBCWndHdjJDSW45b283MUJiSGxTand3N0FKZ0VWb0Zxci16aktqRWZpejNET0d3eDh5M05rN1FYbkRuQ1I1WGowa2NJeks3dlZsVUNTQWNCVElIc0E2eVlWd2Y5RXNEVXh3TzJtcDJ6WDJUR0lOcG8xakJpSWc4amE0d3A5VDZELXNtTjFncmdB?oc=5)
-
----
-
-### [Mais de 330 milhões de VND foram doados para apoiar um estudante do sexo masculino da província de Nghe An que sofre de leucemia.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXg0bkdqd2NSeTh2cmJmanJkS1ZWQnFZemVlTEFkbjZMR2JyNGxudnU4dFlZVHg1LTFBamU5OFZXSlVndWNkc0RaNWhOSWVsV1NoMDk5SUtQWTFsbnFTSkI3bnRvcUlVNnZMemtueEF4Vm9hUkZZVzZ3dm5IcnpsdW5nWU1mTHFTdjlDSHFXVERFUG1m?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXg0bkdqd2NSeTh2cmJmanJkS1ZWQnFZemVlTEFkbjZMR2JyNGxudnU4dFlZVHg1LTFBamU5OFZXSlVndWNkc0RaNWhOSWVsV1NoMDk5SUtQWTFsbnFTSkI3bnRvcUlVNnZMemtueEF4Vm9hUkZZVzZ3dm5IcnpsdW5nWU1mTHFTdjlDSHFXVERFUG1m?oc=5)
-
----
-
-### [IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
-
-Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre melanoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre melanoma. 4 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre melanoma. 5 notícias, 1 medicamentos relacionados."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre melanoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre melanoma?">
-<strong>melanoma</strong> tem atualmente <strong>4 notícias</strong> e 1 medicamentos relacionados.
+<strong>melanoma</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «melanoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Novos perfis de expressão gênica ampliam o apoio ao diagnóstico e ao manejo do melanoma cutâneo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHd3MDAwYzBCRUVTTWxSQ1c1cTgtRVhrNk41UVRfV294R0duQXIzd0xwUWlzLXFTaXNldXg1UUJMSHM5SThRNXRNLXdPYmZvdWVPVEpacHREZWF1bmdqb1dkTlRxenVGR21vRzZZWEQtYmhnYkZiaEJKYXk4azI1U3pQb1dITGxTc01EX0ZyTkZuMm1GMy1PRDRJVHpLTU9xVGY5aEpxb0FoZ1pXMXNOWnJRTjROcnNVbWttbVdGS3d6Vk91eHNzRDA3aU5QYVp1al9J?oc=5)
+
+2026-12-21
+
+Fonte: [Fleury](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHd3MDAwYzBCRUVTTWxSQ1c1cTgtRVhrNk41UVRfV294R0duQXIzd0xwUWlzLXFTaXNldXg1UUJMSHM5SThRNXRNLXdPYmZvdWVPVEpacHREZWF1bmdqb1dkTlRxenVGR21vRzZZWEQtYmhnYkZiaEJKYXk4azI1U3pQb1dITGxTc01EX0ZyTkZuMm1GMy1PRDRJVHpLTU9xVGY5aEpxb0FoZ1pXMXNOWnJRTjROcnNVbWttbVdGS3d6Vk91eHNzRDA3aU5QYVp1al9J?oc=5)
+
+---
 
 ### [Médica percebe pinta nas costas de paciente por acaso e identifica melanoma - PAIPEE -](https://news.google.com/rss/articles/CBMirgFBVV95cUxQamh4MXNfcFQ0S3NneVBjRGRienhnT3JRa1VyZHpTZUNnWHc3empYeTU3WHZjanp2SkloRkkzYWV1aUlyc3cycktkYTBmbG9YTndGN2xWXzFwUE8zOVNWcS1NcXFta0RLWTFOYS16ZTRBNjl6Q0VLaXR5SklmcDNHdFZQNzBETkFqZFJiNWo5bEZlb3JDblN6R2h0bkF6ellHOGVOZWZfbHg2WmVJTHc?oc=5)
 

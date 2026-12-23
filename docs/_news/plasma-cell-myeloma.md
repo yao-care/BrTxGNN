@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre mieloma múltiplo (plasma cell myeloma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre mieloma múltiplo (plasma cell myeloma). 9 notícias, 2 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre mieloma múltiplo (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre mieloma múltiplo (plasma cell myeloma)?">
-<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<strong>mieloma múltiplo (plasma cell myeloma)</strong> tem atualmente <strong>9 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «mieloma múltip
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (9)
+
+### [Gilead sobe após FDA aprovar terapia celular Zenddmya para mieloma múltiplo - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2RaQ2FXZzhHenVaSUkwNVdhVE1IZENKOUw0ZzVHNGVKQ3VsTVc0OHpVenpUYThLSVBFSmR0MmNfdk5tRURlSTVwcFlFbmxMbmxCM2RMaFVTYkYwNTdWY1ZocEtIeGVxbF9mVE9DMUgtTXlTM1VrV0hvV2xQdkVEak4yNzF3OUNtS3FkM2dzLW95X3ZYT2szRHp0NFh1MWRNZkhPNVVXV0dJWmRUVmlQN19lanRFckNMQ0NNcW9VRm9HZGxMVFNYSXdLMA?oc=5)
+
+2026-12-22
+
+Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2RaQ2FXZzhHenVaSUkwNVdhVE1IZENKOUw0ZzVHNGVKQ3VsTVc0OHpVenpUYThLSVBFSmR0MmNfdk5tRURlSTVwcFlFbmxMbmxCM2RMaFVTYkYwNTdWY1ZocEtIeGVxbF9mVE9DMUgtTXlTM1VrV0hvV2xQdkVEak4yNzF3OUNtS3FkM2dzLW95X3ZYT2szRHp0NFh1MWRNZkhPNVVXV0dJWmRUVmlQN19lanRFckNMQ0NNcW9VRm9HZGxMVFNYSXdLMA?oc=5)
+
+---
+
+### [Grupo Fleury traz tecnologia que auxilia no diagnóstico e no monitoramento do mieloma múltiplo por meio de amostra de sangue periférico - Saúde Digital News](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZEpZcmhPX1I3R0t5NjJZeDVQMkltM3g5NW8wVnczZkcyNnRFakZhVEJsRU10bm1ZT1h3WkZCWEZIZ2h1b1VYMjZidE93VDNxbTVFYlFvd2NydHNrRDJ6U1lXcFJaMDktbXowdjdOSzc0eUNtak83QzVWNDMxN1pvX1A2MjdtLXRhNHlkZVpDeXN0OVdkUjNDOXgxQVdzbVRXOUswNWxzQllmMW1LQzBwNDhCX2lsWUxTYkQ4aEVWZldiSHhvano5R2U0SVhHejZmTERaZnF0bE1XVDRnM05XTzhJdDFyTXVvajZPREJGTkxmU2w2QzEydU05cE8zbWtEUm4xTjBDckt3ODQ?oc=5)
+
+2026-12-17
+
+Fonte: [Saúde Digital News](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZEpZcmhPX1I3R0t5NjJZeDVQMkltM3g5NW8wVnczZkcyNnRFakZhVEJsRU10bm1ZT1h3WkZCWEZIZ2h1b1VYMjZidE93VDNxbTVFYlFvd2NydHNrRDJ6U1lXcFJaMDktbXowdjdOSzc0eUNtak83QzVWNDMxN1pvX1A2MjdtLXRhNHlkZVpDeXN0OVdkUjNDOXgxQVdzbVRXOUswNWxzQllmMW1LQzBwNDhCX2lsWUxTYkQ4aEVWZldiSHhvano5R2U0SVhHejZmTERaZnF0bE1XVDRnM05XTzhJdDFyTXVvajZPREJGTkxmU2w2QzEydU05cE8zbWtEUm4xTjBDckt3ODQ?oc=5)
+
+---
 
 ### [Anvisa amplia uso de medicamentos contra bronquiolite, dermatite atópica e mieloma múltiplo - Âncora 1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObk5oUjJkM090M2hfb19VVmtMb2hsQ0hZdnYzNEN3eEJpMjcwUFk0NTEyc1dpSWdzOWVacTJESlowc1dobWZ6c2p2U21MZWgycFladWRWWkh5aGxJSEZHbVhOeEhaTnN3ZmJJN1pGbjR5dWpncUxnS0FzaDAycmxRclJaeDRZS2RIT084WFU0M2FkeG9qQXJ4UEdIampJVEtpS2Vmb1RyaXZPUHUtOTBBeXlJTVBmbngt?oc=5)
 

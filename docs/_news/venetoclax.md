@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>14 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>16 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (16)
+
+### [Descoberta de uma "estrela" que ajuda o cérebro a combater a metástase do câncer.](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
+
+---
+
+### [Ualid Rabah: “Sionismo é uma espécie de metástase do nazismo” - Brasil 247](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHFLUjhpbGY1aWh5RVZKdjZnNmlxT3kyRk0xb1lnWXRCa29EbnVjWmo0YmtBS25lX3cwRjFzQlpjWFJyN2pZWlZtU1pZWllLckgyVFZCVHNtZ2wyUERhZ195UjR2Z1BVSFN3Q09EMlNYN1dJZWNmSTljT3dGMGNtbl9RM3lkc19ZaUNySkdmTG1rNVN1azVJazZMbGJtLTJK?oc=5)
+
+2026-12-18 <span class="news-indication-tag">metástase</span>
+
+<span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHFLUjhpbGY1aWh5RVZKdjZnNmlxT3kyRk0xb1lnWXRCa29EbnVjWmo0YmtBS25lX3cwRjFzQlpjWFJyN2pZWlZtU1pZWllLckgyVFZCVHNtZ2wyUERhZ195UjR2Z1BVSFN3Q09EMlNYN1dJZWNmSTljT3dGMGNtbl9RM3lkc19ZaUNySkdmTG1rNVN1azVJazZMbGJtLTJK?oc=5)
+
+---
 
 ### [Operação Metástase mira liderança de organização criminosa no Rio Grande do Sul - Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
 

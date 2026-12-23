@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Erythromycin. 4 indicações previstas."
 permalink: /news/erythromycin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Erythromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Erythromycin?">
-<strong>Erythromycin</strong> tem atualmente <strong>2 notícias</strong> e 4 indicações previstas.
+<strong>Erythromycin</strong> tem atualmente <strong>7 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ Esta página combina as indicações previstas por IA para Erythromycin com as n
 <p><a href="{{ '/drugs/erythromycin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (7)
+
+### [‘Mula’ espanhola detida no aeroporto de Lisboa com 12 quilos de cocaína na bagagem - O Vilaverdense](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlpud0dWaG8wVWdHaG1Za3VBUDBXbFpHaHdkczdId1RCRGlvbmhXOU02RGRHV05JWUlxbHhFTl96aUl3TkpWZDFwZWdRS3p0VENUVWdVZksxazd4SVphVzRQa1RmV0pHVXBodmhBZF9SX1pBOFBqSzBJWHJ6UFZOMVQ0Nm5VV2tNWndWSWFhNUxXc0pQV3VidU1DbDVzdGdjR3hMNExncFphUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [O Vilaverdense](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlpud0dWaG8wVWdHaG1Za3VBUDBXbFpHaHdkczdId1RCRGlvbmhXOU02RGRHV05JWUlxbHhFTl96aUl3TkpWZDFwZWdRS3p0VENUVWdVZksxazd4SVphVzRQa1RmV0pHVXBodmhBZF9SX1pBOFBqSzBJWHJ6UFZOMVQ0Nm5VV2tNWndWSWFhNUxXc0pQV3VidU1DbDVzdGdjR3hMNExncFphUQ?oc=5)
+
+---
+
+### [Espanhol "mula" detido pela PJ em aeroporto português com 12 kg de cocaína na bagagem - Postal do Algarve](https://news.google.com/rss/articles/CBMisAFBVV95cUxObzZxYTc2WHNHWU00TGNZWlplQVRZaVJuWEtJbFlMS0JWcl9KSTN3OHFhMHo4ZkVsY1ZoeWRkR3VzR0JrcG5Celd6QndpLWpaNXhxUk5SVy1yNWQyQlhDUEt2cWxFYTlaQXRKMWJXSDJmUXhmd0NwRnRiWUdKNGUzanE4YzBnLUw5Y1VyR1VENWoycnZuOWJZZlBkeDhhS3dUYW1KbC0ySDhrTjl4Z3VHOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Postal do Algarve](https://news.google.com/rss/articles/CBMisAFBVV95cUxObzZxYTc2WHNHWU00TGNZWlplQVRZaVJuWEtJbFlMS0JWcl9KSTN3OHFhMHo4ZkVsY1ZoeWRkR3VzR0JrcG5Celd6QndpLWpaNXhxUk5SVy1yNWQyQlhDUEt2cWxFYTlaQXRKMWJXSDJmUXhmd0NwRnRiWUdKNGUzanE4YzBnLUw5Y1VyR1VENWoycnZuOWJZZlBkeDhhS3dUYW1KbC0ySDhrTjl4Z3VHOA?oc=5)
+
+---
+
+### ["Mula". Espanhol detido no aeroporto de Lisboa com 12kg de cocaína - Notícias ao Minuto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTG5aSXNleGR2VDRUZkJsTTVJckFLMl9OTk1ZbVN3QS13RFFkZVc0UVpDOGtXZmR6Rm96NHlWeTRZM1pWalhkTGlfeExGQVRQZFlqN3hERTdCczROWkl6cjVRaDByUGZCS2MySXR4M1lZMVh5dGZxYmZnbUQyc1JtQVlWdzhwWTBVNnNnRlJnSTF0b0ZlUDNvMko0dHRxZ2xYZXpGWmk0Tm93U3ZkaHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Notícias ao Minuto](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTG5aSXNleGR2VDRUZkJsTTVJckFLMl9OTk1ZbVN3QS13RFFkZVc0UVpDOGtXZmR6Rm96NHlWeTRZM1pWalhkTGlfeExGQVRQZFlqN3hERTdCczROWkl6cjVRaDByUGZCS2MySXR4M1lZMVh5dGZxYmZnbUQyc1JtQVlWdzhwWTBVNnNnRlJnSTF0b0ZlUDNvMko0dHRxZ2xYZXpGWmk0Tm93U3ZkaHc?oc=5)
+
+---
+
+### [Uma vila singular nos Estados Unidos ainda mantém a tradição de entregar correspondências por mula.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1E3S19qV3dSRFBsX1FoZkR1YUNXcElLcFJIcV9QYjNnb0NXMWN4TVY3ZnMycXlCenZJeUY2QmJFa1ZIamR0ZEtPZ1JRTTE5ZjEwTzllVmxWOFd2bGctSGVNWFRTRzREU1E1RDEzbjZSTUpHWkc3NEstX09hMTh5ZnRtU3g3dnp6QlBpMw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1E3S19qV3dSRFBsX1FoZkR1YUNXcElLcFJIcV9QYjNnb0NXMWN4TVY3ZnMycXlCenZJeUY2QmJFa1ZIamR0ZEtPZ1JRTTE5ZjEwTzllVmxWOFd2bGctSGVNWFRTRzREU1E1RDEzbjZSTUpHWkc3NEstX09hMTh5ZnRtU3g3dnp6QlBpMw?oc=5)
+
+---
+
+### [BBVA incorpora um modelo de inspiração quântica para detectar possíveis contas mula](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDJ4SzlyeWdXX2lGUC13dV9GZm1CRGNmWjZ3VmJ4Q0FXZm1FdlVpWjVISkROb2ZzTzFia25jT0VtQXRzNXZ3bWNkUDY3bUNPelJ2NnpmSGd0ekQ2c0VWVGF3QVhlb1pOdXB0ZkdEa0pXMW1WbGp3MFNrYkp5V3lCU1FubF9EWmxydUltWWtBNWJxa182dEJnbmtMV09LVVdjaFkyX2NKTHpUTkgxZmphTHFzb1NkdDdjbXVieFdB0gHDAUFVX3lxTE9rX1IxWUc0NVQ4aDhWZDlFYzBuRE9SSFNUOUNHNVM2OUZROUZLeVQ4ZDdIM3Q2dXNLUUtFMlNVQ2lCQ2NlMVlWcjZvblJjU1A5VER5TF92NFhnal8xcC1qTk10ZnFSM1E1NWcwS1NJWTlMRWtNU3RtN3pvQkdhVHYzbm1udzFHOVhDZjZQUnExMmp5YS1IQ0RnT1hDTUVpNUQ0VHMxRks2QVBmcGNleDJjcmNkbGdQeC1kdXhxU091MUNMOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDJ4SzlyeWdXX2lGUC13dV9GZm1CRGNmWjZ3VmJ4Q0FXZm1FdlVpWjVISkROb2ZzTzFia25jT0VtQXRzNXZ3bWNkUDY3bUNPelJ2NnpmSGd0ekQ2c0VWVGF3QVhlb1pOdXB0ZkdEa0pXMW1WbGp3MFNrYkp5V3lCU1FubF9EWmxydUltWWtBNWJxa182dEJnbmtMV09LVVdjaFkyX2NKTHpUTkgxZmphTHFzb1NkdDdjbXVieFdB0gHDAUFVX3lxTE9rX1IxWUc0NVQ4aDhWZDlFYzBuRE9SSFNUOUNHNVM2OUZROUZLeVQ4ZDdIM3Q2dXNLUUtFMlNVQ2lCQ2NlMVlWcjZvblJjU1A5VER5TF92NFhnal8xcC1qTk10ZnFSM1E1NWcwS1NJWTlMRWtNU3RtN3pvQkdhVHYzbm1udzFHOVhDZjZQUnExMmp5YS1IQ0RnT1hDTUVpNUQ0VHMxRks2QVBmcGNleDJjcmNkbGdQeC1kdXhxU091MUNMOA?oc=5)
+
+---
 
 ### [STF vê abuso em recursos e mantém pena de "mula" do tráfico em MT - Folha 5](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkMzVFllLXNzZTRON252RWl5S0hHSGNmQml1bWZtRElYbnpPN0lEWUlrZGhDd3c3N2E2YWsxcTM0ZkQ2ZVhCVVNhQjBheFBfbUI5YUNOMmNXMEZSbnRwQ2o0RWFIOEZnWXk3LVMwbjVZQmZSR0Rfb044bHYxQWg5bmh0RVhrd01mYlhwaVZvUWN3SHZMbkUxY0ZUaGRzcFdNMTRjczVB?oc=5)
 

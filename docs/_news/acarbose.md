@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre ACARBOSE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>14 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
 
 ### [Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <span class="news-basis">Relação: “diabetes” → indicação original</span>
 
 Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
+
+---
+
+### [Diabetes tipo 2 pode afetar rins, visão e nervos antes dos primeiros sintomas](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTNCd2RuV0tFRlVGX283MlJPZWxrRU5oSzN1OG1QdXd6UllCNFJIbTlfZ3NYX1BSTGlhNVZwRFliaUk0YTVVRU05VFYzMzdqV0N6cGFBb2p3bjdDY3NjVWZTTHc4cDVXNkRFRmczUHdZYW1xSE1IQUpqSGMtb2ExMXdEZnZkLUtaWEh5SHBmYjhpRlJDT1YzemtQMzUxc2ZudTlKcklCR1Nhbm8tWTNF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetes tipo 2</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original; “diabetes tipo 2” → indicação original</span>
+
+Fonte: [082noticias.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTNCd2RuV0tFRlVGX283MlJPZWxrRU5oSzN1OG1QdXd6UllCNFJIbTlfZ3NYX1BSTGlhNVZwRFliaUk0YTVVRU05VFYzMzdqV0N6cGFBb2p3bjdDY3NjVWZTTHc4cDVXNkRFRmczUHdZYW1xSE1IQUpqSGMtb2ExMXdEZnZkLUtaWEh5SHBmYjhpRlJDT1YzemtQMzUxc2ZudTlKcklCR1Nhbm8tWTNF?oc=5)
 
 ---
 

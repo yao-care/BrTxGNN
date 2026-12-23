@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hemin?">
-<strong>Hemin</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
+<strong>Hemin</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Hemin com as notícia
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Anvisa amplia uso de remédios para lúpus e hemofilia - TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+---
 
 ### [Anvisa amplia indicação de medicamentos para crianças com lúpus e hemofilia - Francês News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI5ZXQ3UjlBVUFoM1NoLUFNT2ZnWVV3bGlrTVBjZ2x5bUcxcE1Ea3c2UWQ5YnZMWW8zRnVNU09QLWJWcmNLQUFqZ0lqRWdwQXFlVVZqRjd0czNvTHVna0NrR004UUZkX2VIZnZwOGF6WGdNQkRoNi1RTjZ6cktyNFNvMjBkWEpfc1MxNFdSRlBMcHVSaERJeVVHRWZWckpXeVZBWnR6dmtSZTQ5U0VseU04a0NSanNZSFlxMy03ZmdLQQ?oc=5)
 
