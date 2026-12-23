@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 16 notícias, 13 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 19 notícias, 13 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>16 notícias</strong> e 13 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>19 notícias</strong> e 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (19)
+
+### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
+
+2026-12-23
+
+Fonte: [Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
+
+---
+
+### [Dificuldade de concentração em adultos pode ser TDAH? Veja quando procurar avaliação e o que levar à consulta](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5Ock1xR2FmNUNPUmxpWmFQazNVd0xiSWVKY3BGeHpraU9ReDlPVG1WdW9PSjVjRnB4NTBnSXh4NmFjMUEwZnFLenlzX3dDalY5RUVDcndSWmd0cEdFcXpDQ2VRTm1qd1lwM2VGUE9KZXY2azlDRGRDRHpoY1BZOS1UWGhLRkxBbjFnRXpfU0VvbFJhUm5wNXJ1QUcwSlphdWVSQXJMVjBoT2xKVE1XZzJzbDhZRXVXS1BEQ21jRTlsVmxhYmVIZVFwN1BLZVNHd0FGdW53SXFESDA?oc=5)
+
+2026-12-23
+
+Fonte: [istoae.com.br](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5Ock1xR2FmNUNPUmxpWmFQazNVd0xiSWVKY3BGeHpraU9ReDlPVG1WdW9PSjVjRnB4NTBnSXh4NmFjMUEwZnFLenlzX3dDalY5RUVDcndSWmd0cEdFcXpDQ2VRTm1qd1lwM2VGUE9KZXY2azlDRGRDRHpoY1BZOS1UWGhLRkxBbjFnRXpfU0VvbFJhUm5wNXJ1QUcwSlphdWVSQXJMVjBoT2xKVE1XZzJzbDhZRXVXS1BEQ21jRTlsVmxhYmVIZVFwN1BLZVNHd0FGdW53SXFESDA?oc=5)
+
+---
+
+### [Janones Relata Dificuldades Com TDAH. - Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+2026-12-22
+
+Fonte: [Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+---
 
 ### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 

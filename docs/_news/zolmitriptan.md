@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zolmitriptan. 2 indicações previstas."
 permalink: /news/zolmitriptan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Zolmitriptan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zolmitriptan?">
-<strong>Zolmitriptan</strong> tem atualmente <strong>7 notícias</strong> e 2 indicações previstas.
+<strong>Zolmitriptan</strong> tem atualmente <strong>8 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Zolmitriptan com as n
 <p><a href="{{ '/drugs/zolmitriptan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Novo medicamento para prevenir e tratar enxaqueca deve estar disponível no Brasil no início de 2027](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2tkRmtCZjZXMnBMaDRPS3dSX2xuZ1NfczB2WjNKR2RUcF9kQXgtS1NVVnBHRHc0eDJIdl9EWGVvREFxQ3RUZFYzRTR5T3p4RGtlVzliM01Ha2RnellhbnlpZTRRRW5tdUhQVjNRRDlyQld3S3NyU3ZVQ0x3SWEwUGZQSlZVMEVfSHlwdGhWVF83TjRveHJ3bXZlYVo1cF96VFNn0gGyAUFVX3lxTE41X1BPT3cxc3hwSHY3bmhmaWEyM2xlT0tiNUR3YWtTdkNSWnBxZW5YWEhLeW9yOWZPZGRZWmFENFduVEp0UWd3UjZiYzh1ZGRnTm5PRkViaEo5UEtjVC1XRG5CMG9meU4yQlNQWU1zNndVZkJyeDlJZUdRa1dER2NLZ3N3SGRNN1pJUjNRYzEtMFZaQ0xyYTl1a2x6azZUWnJwY1RkbVBQeXV2RV9kQ0FhRFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">enxaqueca</span>
+
+<span class="news-basis">Relação: “enxaqueca” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2tkRmtCZjZXMnBMaDRPS3dSX2xuZ1NfczB2WjNKR2RUcF9kQXgtS1NVVnBHRHc0eDJIdl9EWGVvREFxQ3RUZFYzRTR5T3p4RGtlVzliM01Ha2RnellhbnlpZTRRRW5tdUhQVjNRRDlyQld3S3NyU3ZVQ0x3SWEwUGZQSlZVMEVfSHlwdGhWVF83TjRveHJ3bXZlYVo1cF96VFNn0gGyAUFVX3lxTE41X1BPT3cxc3hwSHY3bmhmaWEyM2xlT0tiNUR3YWtTdkNSWnBxZW5YWEhLeW9yOWZPZGRZWmFENFduVEp0UWd3UjZiYzh1ZGRnTm5PRkViaEo5UEtjVC1XRG5CMG9meU4yQlNQWU1zNndVZkJyeDlJZUdRa1dER2NLZ3N3SGRNN1pJUjNRYzEtMFZaQ0xyYTl1a2x6azZUWnJwY1RkbVBQeXV2RV9kQ0FhRFE?oc=5)
+
+---
 
 ### [Por que a enxaqueca dói de um lado só? Veja em 3D o que acontece numa crise - Rádio Corredor](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdU5peG9reGM4MFEzU25pVG9FeENwX3ZGLVQ0YzRLdC01M0hTMUFaUnJESXAxSC1rRlk4bUpkNG9oR3B0enhhaFk2RXc4R0ZkdFRfbDBBRGNLb2RhcndUcXZQUkdBWFA1U21zT2t1dldtcTJ1aHVIVmF1S3ZuV0t4RTln?oc=5)
 

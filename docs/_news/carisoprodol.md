@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CARISOPRODOL?">
-<strong>CARISOPRODOL</strong> tem atualmente <strong>9 notícias</strong> e 1 indicações previstas.
+<strong>CARISOPRODOL</strong> tem atualmente <strong>8 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina as indicações previstas por IA para CARISOPRODOL com as n
 <p><a href="{{ '/drugs/carisoprodol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [Menopausa no verão: como lidar com fogachos, insônia e outros incômodos - Assine Abril](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR09TYlFTX1ZCY3JhdXh1WFREVnNBQW51eUlkZmhMZnBSS1I0blc5dnJNQUtIRmdtbDd6R3VzVExSN05uUlFENjNtS3NMeWdVUTFZWDdfbVc1SlJZa3YzbXY4WU1xdGF2bHBHNWZwZUxjVV9HdF9LMzVNblBiR0lOS3JQd3I2aElVaXh2X01vMEUzcENrakczOTRIU3Y3TERXazdaNnpWNmM4UQ?oc=5)
 
@@ -42,16 +42,6 @@ Esta página combina as indicações previstas por IA para CARISOPRODOL com as n
 <span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L5)</span>
 
 Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR09TYlFTX1ZCY3JhdXh1WFREVnNBQW51eUlkZmhMZnBSS1I0blc5dnJNQUtIRmdtbDd6R3VzVExSN05uUlFENjNtS3NMeWdVUTFZWDdfbVc1SlJZa3YzbXY4WU1xdGF2bHBHNWZwZUxjVV9HdF9LMzVNblBiR0lOS3JQd3I2aElVaXh2X01vMEUzcENrakczOTRIU3Y3TERXazdaNnpWNmM4UQ?oc=5)
-
----
-
-### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">menopausa precoce</span> <span class="news-indication-tag">insônia</span>
-
-<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L5)</span>
-
-Fonte: [iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
 
 ---
 
