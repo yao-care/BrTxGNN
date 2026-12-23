@@ -1338,7 +1338,7 @@
   "with_current": 653,
   "none_current": 4,
   "without_data": 45,
-  "with_reviews": 598,
+  "with_reviews": 601,
   "rows": [
    {
     "t": "Metamizole",
@@ -2595,50 +2595,6 @@
     "x": null
    },
    {
-    "t": "Sodium Benzoate",
-    "u": "/drugs/sodium-benzoate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Sodium Lactate",
-    "u": "/drugs/sodium-lactate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
-    "x": null
-   },
-   {
-    "t": "Sodium Propionate",
-    "u": "/drugs/sodium-propionate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Sodium Trihydrate Acetate",
-    "u": "/drugs/sodium-trihydrate-acetate/",
-    "l": "L5",
-    "i": "Deficiência congênita de protrombina",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Triamcinolone Acetonida",
     "u": "/drugs/triamcinolone-acetonida/",
     "l": "L5",
@@ -3112,6 +3068,17 @@
     "x": null
    },
    {
+    "t": "Sodium Lactate",
+    "u": "/drugs/sodium-lactate/",
+    "l": "L5",
+    "i": "Deficiência congênita de protrombina",
+    "lt": 0,
+    "lv": 16,
+    "r": 2,
+    "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
+    "x": null
+   },
+   {
     "t": "Aceclofenaco",
     "u": "/drugs/aceclofenaco/",
     "l": "L5",
@@ -3462,6 +3429,17 @@
     "r": 7,
     "rs": "note: Acetato de sódio é uma fonte de eletróli",
     "x": 0
+   },
+   {
+    "t": "Sodium Trihydrate Acetate",
+    "u": "/drugs/sodium-trihydrate-acetate/",
+    "l": "L5",
+    "i": "Deficiência congênita de protrombina",
+    "lt": 0,
+    "lv": 13,
+    "r": 1,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Amiodarone",
@@ -4188,6 +4166,17 @@
     "r": 2,
     "rs": "“Principais registros válidos:” → “Principais registros:”",
     "x": 0
+   },
+   {
+    "t": "Sodium Benzoate",
+    "u": "/drugs/sodium-benzoate/",
+    "l": "L5",
+    "i": "Deficiência congênita de protrombina",
+    "lt": 0,
+    "lv": 8,
+    "r": 1,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Verapamil Hydrochloride",
@@ -8192,6 +8181,17 @@
     "r": 1,
     "rs": "Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA",
     "x": 0
+   },
+   {
+    "t": "Sodium Propionate",
+    "u": "/drugs/sodium-propionate/",
+    "l": "L5",
+    "i": "Deficiência congênita de protrombina",
+    "lt": 0,
+    "lv": 1,
+    "r": 1,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Sotatercept",

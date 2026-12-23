@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de prot
 | Nova Indicação Prevista | Deficiência congênita de protrombina (congenital prothrombin deficiency) |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
-| Número de Registros | pelo menos 20 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 1) |
+| Número de Registros | pelo menos 4 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -70,32 +70,22 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-A lista abaixo mostra até 5 dos registros disponíveis. Há pelo menos 20 registros, e a lista pode estar incompleta.
+A tabela abaixo lista os registros com propionato de sódio; o número e a situação atuais estão no resumo rápido desta página.
+
+<!-- review:begin br-lic-20261223-sodium_propionate-1 -->
+
+> **Correção de verificação (2026-12-23)**: Texto original: “A lista abaixo mostra até 5 dos registros disponíveis. Há pelo menos 20 registros, e a lista pode estar incompleta.” Os números anteriores (pelo menos 20 registros; 19 válidos, 1 cancelado) vinham de um pacote de evidências montado pelo identificador DrugBank DB09395 (acetato de sódio), que reunia os mesmos registros para quatro páginas de sais de sódio diferentes. O pacote passou a conter apenas os registros cujo princípio ativo contém propionato de sódio; o número e a situação atuais são mantidos por programa no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/).
+
+<!-- review:end br-lic-20261223-sodium_propionate-1 -->
 
 <!-- licenses:begin -->
 
-| Registro | Produto | Situação |
-|------|------|------|
-| 100431052 | SOLUÇÃO FISIOLÓGICA DE RINGER COM LACTATO | Ativo |
-| 100431323 | TRICIT | Ativo |
-| 100850044 | SOLUÇÃO DE RINGER COM LACTATO | Ativo |
-| 102351357 | SECRELISE | Ativo |
-| 102351454 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | Ativo |
-| 102351464 | MULTITOSSE | Ativo |
-| 102980541 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | Ativo |
-| 103110089 | RINGER COM LACTATO | Ativo |
-| 103460015 | SOLUÇÃO DE RINGER COM LACTATO DE SÓDIO | Ativo |
-| 104910063 | LACTASOL | Ativo |
-| 106830184 | REGIOCIT | Ativo |
-| 110850042 | RINGER COM LACTATO | Ativo |
-| 115600099 | BENATUX | Ativo |
-| 132230114 | CIFOBAN | Ativo |
-| 155840708 | TOSSEXPEC | Ativo |
-| 156510051 | EACA BALSÂMICO | Ativo |
-| 164000004 | ACETATO DE SÓDIO | Ativo |
-| 167730271 | EXPEC | Ativo |
-| 178170997 | BENEXPEC | Ativo |
-| 111200004 | RINGER COM LACTÁTO DE SÓDIO | Cancelado |
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 104971152 | ANDRIODERMOL | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Ativo |
+| 101550008 | COLPAGEX N | MARJAN INDÚSTRIA E COMÉRCIO LTDA | Cancelado |
+| 105830073 | TRIDERMOL | GERMED FARMACEUTICA LTDA | Cancelado |
+| 118610028 | GYNAX N | ATIVUS FARMACÊUTICA LTDA | Cancelado |
 
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
@@ -113,6 +103,19 @@ Não existe nenhum estudo clínico ou publicação que investigue o propionato d
 - Informações de segurança da bula aprovada pela ANVISA (advertências e contraindicações)
 - Estudos pré-clínicos que demonstrem algum efeito sobre a síntese ou a função dos fatores de coagulação
 - Avaliação de compatibilidade de vias de administração para a nova indicação
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-23 | A lista abaixo mostra até 5 dos registros disponíveis. Há pelo menos 20 registros, e a lista pode estar incompleta. | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

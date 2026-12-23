@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de prot
 | Nova Indicação Prevista | Deficiência congênita de protrombina (congenital prothrombin deficiency) |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
-| Número de Registros | pelo menos 20 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 16) |
+| Número de Registros | pelo menos 56 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -64,33 +64,50 @@ Por isso, a previsão deve ser tratada apenas como hipótese computacional. Não
 
 ## Informações de Comercialização no Brasil
 
-A lista abaixo pode estar incompleta, pois o número de registros é de pelo menos 20. São mostrados os 5 primeiros.
+A tabela abaixo lista os registros com lactato de sódio; o número e a situação atuais estão no resumo rápido desta página.
+
+<!-- review:begin br-lic-20261223-sodium_lactate-1 -->
+
+> **Correção de verificação (2026-12-23)**: Texto original: “A lista abaixo pode estar incompleta, pois o número de registros é de pelo menos 20. São mostrados os 5 primeiros.” Os números anteriores (pelo menos 20 registros; 19 válidos, 1 cancelado) vinham de um pacote de evidências montado pelo identificador DrugBank DB09395 (acetato de sódio), que reunia os mesmos registros para quatro páginas de sais de sódio diferentes. O pacote passou a conter apenas os registros cujo princípio ativo contém lactato de sódio; o número e a situação atuais são mantidos por programa no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/).
+
+<!-- review:end br-lic-20261223-sodium_lactate-1 -->
 
 <!-- licenses:begin -->
 
-| Registro | Produto | Situação |
-|------|------|------|
-| 100431052 | SOLUÇÃO FISIOLÓGICA DE RINGER COM LACTATO | Ativo |
-| 100431323 | TRICIT | Ativo |
-| 100850044 | SOLUÇÃO DE RINGER COM LACTATO | Ativo |
-| 102351357 | SECRELISE | Ativo |
-| 102351454 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | Ativo |
-| 102351464 | MULTITOSSE | Ativo |
-| 102980541 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | Ativo |
-| 103110089 | RINGER COM LACTATO | Ativo |
-| 103460015 | SOLUÇÃO DE RINGER COM LACTATO DE SÓDIO | Ativo |
-| 104910063 | LACTASOL | Ativo |
-| 106830184 | REGIOCIT | Ativo |
-| 110850042 | RINGER COM LACTATO | Ativo |
-| 115600099 | BENATUX | Ativo |
-| 132230114 | CIFOBAN | Ativo |
-| 155840708 | TOSSEXPEC | Ativo |
-| 156510051 | EACA BALSÂMICO | Ativo |
-| 164000004 | ACETATO DE SÓDIO | Ativo |
-| 167730271 | EXPEC | Ativo |
-| 178170997 | BENEXPEC | Ativo |
-| 111200004 | RINGER COM LACTÁTO DE SÓDIO | Cancelado |
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100410103 | SOLUÇÃO RINGER COM LACTATO | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100410118 | SOLUÇÃO P/ DIÁLISE PERITONEAL | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100431052 | SOLUÇÃO FISIOLÓGICA DE RINGER COM LACTATO | — | Ativo |
+| 100850044 | SOLUÇÃO DE RINGER COM LACTATO | — | Ativo |
+| 102980541 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | — | Ativo |
+| 103110089 | RINGER COM LACTATO | — | Ativo |
+| 103460014 | SOLUÇÃO PARA DIÁLISE PERITONIAL COM GLICOSE | BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA | Ativo |
+| 103460015 | SOLUÇÃO DE RINGER COM LACTATO DE SÓDIO | — | Ativo |
+| 104910061 | SOLUÇÃO DE RINGER COM LACTATO | JP INDUSTRIA FARMACEUTICA S/A | Ativo |
+| 104910063 | LACTASOL | — | Ativo |
+| 106830064 | DIANEAL PD-2 | BAXTER HOSPITALAR LTDA | Ativo |
+| 106830067 | BAXTER SOLUÇÃO DE RINGER COM LACTATO | BAXTER HOSPITALAR LTDA | Ativo |
+| 106830172 | EXTRANEAL | BAXTER HOSPITALAR LTDA | Ativo |
+| 110850042 | RINGER COM LACTATO | — | Ativo |
+| 117720005 | SOLUÇÃO RINGER COM LACTATO | EQUIPLEX INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 132230015 | PERITOSTERIL | FRESENIUS MEDICAL CARE LTDA | Ativo |
+| 100410032 | RINGER COM LACTATO DE SÓDIO | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410114 | SOLUCAO P/DIALISE PERITONEAL - 7% GLICOSE | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100419929 | SOLUCAO POLIELETROLITICA P/HEMOFILTRACAO | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100431071 | GLICOSE MONOIDRATADA+CLORETO DE SÓDIO+LACTATO DE SÓDIO+CLORE | EUROFARMA LABORATORIOS S.A. | Cancelado |
+| 100730004 | DIALISE PERITONEAL TEXON | INDÚSTRIA FARMACÊUTICA TEXON LTDA | Cancelado |
+| 100730010 | TEXON SOL. DE RINGER COM LACTATO | INDÚSTRIA FARMACÊUTICA TEXON LTDA | Cancelado |
+| 101390014 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | LABORATÓRIO SANOBIOL LTDA | Cancelado |
+| 101620090 | SOLUÇÃO ELETROLÍTICA | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 101620099 | SOLUCAO DE RINGER COM LACTATO (HARTMANN'S) | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 101620241 | SOLUÇÃO ELETROLÍTICA C/ 55 MEQ LACTATO E 5% DE GLICOSE | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 101620243 | SOLUÇÃO RINGER COM LACTATO DARROW | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 103110070 | DIÁLISE PERITONEAL | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Cancelado |
+| 103110127 | 1/6 MOLAR HALEX ISTAR | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Cancelado |
+| 103110157 | ISOFARMA - SOLUÇÃO DE RINGER COM LACTATO | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Cancelado |
 
+A tabela mostra até 30 registros (os ativos primeiro), de 56 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
@@ -115,11 +132,12 @@ A previsão não tem ensaios clínicos nem literatura que estudem a doença dire
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8) |
+| 2026-12-23 | A lista abaixo pode estar incompleta, pois o número de registros é de pelo menos 20. São mostrados os 5 primeiros. | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
 
 <!-- review:end log -->
 

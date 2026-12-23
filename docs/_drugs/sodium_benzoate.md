@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **deficiência congênita de prot
 | Nova Indicação Prevista | Deficiência congênita de protrombina (congenital prothrombin deficiency) |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
-| Número de Registros | pelo menos 20 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 8) |
+| Número de Registros | pelo menos 28 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -72,32 +72,46 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-Os dados compilados indicam pelo menos 20 registros, e a lista pode ser parcial. Dos 20 registros listados, 19 estão válidos e 1 está cancelado. Principais registros:
+Os registros com benzoato de sódio constam na tabela abaixo; o número e a situação atuais estão no resumo rápido desta página.
+
+<!-- review:begin br-lic-20261223-sodium_benzoate-1 -->
+
+> **Correção de verificação (2026-12-23)**: Texto original: “Os dados compilados indicam pelo menos 20 registros, e a lista pode ser parcial. Dos 20 registros listados, 19 estão válidos e 1 está cancelado. Principais registros:” Os números anteriores (pelo menos 20 registros; 19 válidos, 1 cancelado) vinham de um pacote de evidências montado pelo identificador DrugBank DB09395 (acetato de sódio), que reunia os mesmos registros para quatro páginas de sais de sódio diferentes. O pacote passou a conter apenas os registros cujo princípio ativo contém benzoato de sódio; o número e a situação atuais são mantidos por programa no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/).
+
+<!-- review:end br-lic-20261223-sodium_benzoate-1 -->
 
 <!-- licenses:begin -->
 
-| Registro | Produto | Situação |
-|------|------|------|
-| 100431052 | SOLUÇÃO FISIOLÓGICA DE RINGER COM LACTATO | Ativo |
-| 100431323 | TRICIT | Ativo |
-| 100850044 | SOLUÇÃO DE RINGER COM LACTATO | Ativo |
-| 102351357 | SECRELISE | Ativo |
-| 102351454 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | Ativo |
-| 102351464 | MULTITOSSE | Ativo |
-| 102980541 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | Ativo |
-| 103110089 | RINGER COM LACTATO | Ativo |
-| 103460015 | SOLUÇÃO DE RINGER COM LACTATO DE SÓDIO | Ativo |
-| 104910063 | LACTASOL | Ativo |
-| 106830184 | REGIOCIT | Ativo |
-| 110850042 | RINGER COM LACTATO | Ativo |
-| 115600099 | BENATUX | Ativo |
-| 132230114 | CIFOBAN | Ativo |
-| 155840708 | TOSSEXPEC | Ativo |
-| 156510051 | EACA BALSÂMICO | Ativo |
-| 164000004 | ACETATO DE SÓDIO | Ativo |
-| 167730271 | EXPEC | Ativo |
-| 178170997 | BENEXPEC | Ativo |
-| 111200004 | RINGER COM LACTÁTO DE SÓDIO | Cancelado |
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 102351357 | SECRELISE | — | Ativo |
+| 102351454 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | — | Ativo |
+| 102351464 | MULTITOSSE | — | Ativo |
+| 155840701 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
+| 155840708 | TOSSEXPEC | — | Ativo |
+| 156510051 | EACA BALSÂMICO | — | Ativo |
+| 167730271 | EXPEC | — | Ativo |
+| 178170997 | BENEXPEC | — | Ativo |
+| 100140018 | EACA BALSÂMICO | QUIMICA FARMACEUTICA NIKKHO DO BRASIL LTDA | Cancelado |
+| 101500004 | CLORETO DE CETILPIRIDINIO ASSOCIADO | LABORATORIO CANONNE LTDA | Cancelado |
+| 102640027 | EUCALIPTUS E GOMENOL COMPOSTO | MILLER INDUSTRIAL FTCA LTDA | Cancelado |
+| 102640047 | LIMÃO BRAVO MILLER | MILLER INDUSTRIAL FTCA LTDA | Cancelado |
+| 104450064 | XAROPE DAS CRIANCAS | LABORATORIO SINTERAPICO INDUSTRIAL FTCO LTDA | Cancelado |
+| 104620020 | PULMOVERINA | LABORATORIOS PRIMA LTDA | Cancelado |
+| 104970137 | XAROPE SAO JOAO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Cancelado |
+| 105040019 | PULMOFORTE | LABORATÓRIOS OSÓRIO DE MORAES LTDA | Cancelado |
+| 105070017 | SINOLINA | LABORATORIO KRAEMER LTDA | Cancelado |
+| 105190026 | PEITORAL DE ANGICO | LABORATORIO ODALY SOARES LTDA | Cancelado |
+| 105830560 | LIMÃO BRAVO COMPOSTO | GERMED FARMACEUTICA LTDA | Cancelado |
+| 105830714 | EXPEC | GERMED FARMACEUTICA LTDA | Cancelado |
+| 106240116 | UNITOSSE | INDÚSTRIA FARMACÊUTICA MILIAN LTDA | Cancelado |
+| 108170058 | BENZOMEL PEDIATRICO | CASA GRANADO LABORATÓRIOS, FARMÁCIAS E DROGARIAS S | Cancelado |
+| 113430024 | ETER GLICERIL GUAIACOLICO + ASSOCIACAO | HIPOLABOR FARMACEUTICA LTDA | Cancelado |
+| 143810018 | FRENOTOSSE | CIMED INDUSTRIA S.A | Cancelado |
+| 143810044 | KI-EXPECTORANTE | CIMED INDUSTRIA S.A | Cancelado |
+| 172870040 | TIRATOSSE | HYPERA S.A. | Cancelado |
+| 178170016 | TIRATOSSE | COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | Cancelado |
+| 50272 | XAROPE DE BENZOATO DE SÓDIO COMPOSTO | AMERICO BOARETTO-ME | Cancelado |
 
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
@@ -119,6 +133,19 @@ Não há ensaios clínicos nem literatura que estudem o benzoato de sódio na de
 - Estudos pré-clínicos que testem o efeito do benzoato de sódio sobre a atividade ou a produção de protrombina
 - Bula atualizada com advertências e contraindicações, para a triagem de segurança
 - Evidência clínica ou de literatura que estude diretamente esta doença
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-23 | Os dados compilados indicam pelo menos 20 registros, e a lista pode ser parcial. Dos 20 registros listados, 19 estão válidos e 1 está cancelado. Principais registros: | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

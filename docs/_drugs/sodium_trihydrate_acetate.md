@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Deficiência congênita de prot
 | Nova Indicação Prevista | Deficiência congênita de protrombina (congenital prothrombin deficiency) |
 | Pontuação de Previsão TxGNN | 0.9998 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 19) |
-| Número de Registros | pelo menos 20 |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: pelo menos 13) |
+| Número de Registros | pelo menos 41 |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -72,33 +72,50 @@ Atualmente não há literatura relacionada.
 
 ## Informações de Comercialização no Brasil
 
-A lista abaixo pode ser parcial: há pelo menos 20 registros, dos quais 20 estão listados (19 válidos e 1 cancelado).
+A tabela abaixo lista os registros com acetato de sódio; o número e a situação atuais estão no resumo rápido desta página.
+
+<!-- review:begin br-lic-20261223-sodium_trihydrate_acetate-1 -->
+
+> **Correção de verificação (2026-12-23)**: Texto original: “A lista abaixo pode ser parcial: há pelo menos 20 registros, dos quais 20 estão listados (19 válidos e 1 cancelado).” Os números anteriores (pelo menos 20 registros; 19 válidos, 1 cancelado) vinham de um pacote de evidências montado pelo identificador DrugBank DB09395 (acetato de sódio), que reunia os mesmos registros para quatro páginas de sais de sódio diferentes. O pacote passou a conter apenas os registros cujo princípio ativo contém acetato de sódio; o número e a situação atuais são mantidos por programa no resumo rápido e na tabela de registros. Fonte: [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/).
+
+<!-- review:end br-lic-20261223-sodium_trihydrate_acetate-1 -->
 
 <!-- licenses:begin -->
 
-| Registro | Produto | Situação |
-|------|------|------|
-| 100431052 | SOLUÇÃO FISIOLÓGICA DE RINGER COM LACTATO | Ativo |
-| 100431323 | TRICIT | Ativo |
-| 100850044 | SOLUÇÃO DE RINGER COM LACTATO | Ativo |
-| 102351357 | SECRELISE | Ativo |
-| 102351454 | CLORIDRATO DE OXOMEMAZINA + IODETO DE POTÁSSIO + BENZOATO DE | Ativo |
-| 102351464 | MULTITOSSE | Ativo |
-| 102980541 | SOLUCAO FISIOLOGICA DE RINGER COM LACTATO DE SODIO | Ativo |
-| 103110089 | RINGER COM LACTATO | Ativo |
-| 103460015 | SOLUÇÃO DE RINGER COM LACTATO DE SÓDIO | Ativo |
-| 104910063 | LACTASOL | Ativo |
-| 106830184 | REGIOCIT | Ativo |
-| 110850042 | RINGER COM LACTATO | Ativo |
-| 115600099 | BENATUX | Ativo |
-| 132230114 | CIFOBAN | Ativo |
-| 155840708 | TOSSEXPEC | Ativo |
-| 156510051 | EACA BALSÂMICO | Ativo |
-| 164000004 | ACETATO DE SÓDIO | Ativo |
-| 167730271 | EXPEC | Ativo |
-| 178170997 | BENEXPEC | Ativo |
-| 111200004 | RINGER COM LACTÁTO DE SÓDIO | Cancelado |
+| Registro | Produto | Empresa detentora | Situação |
+|------|------|------|------|
+| 100410150 | SMOFKABIVEN | FRESENIUS KABI BRASIL LTDA | Ativo |
+| 100850109 | NUTRIFLEX PLUS | LABORATORIOS B. BRAUN S/A | Ativo |
+| 100850124 | NUTRIFLEX LIPID | LABORATORIOS B. BRAUN S/A | Ativo |
+| 100850147 | PLASMAFUNDIN | LABORATORIOS B. BRAUN S/A | Ativo |
+| 100850246 | NUTRIFLEX LIPID | LABORATORIOS B. BRAUN S/A | Ativo |
+| 100850247 | NUTRIFLEX | LABORATORIOS B. BRAUN S/A | Ativo |
+| 102980610 | SOLLUID | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
+| 103110096 | SOLUÇÃO SALINA BALANCEADA - HALEX ISTAR | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Ativo |
+| 103110135 | ISTARHES | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Ativo |
+| 103110149 | PLASMAISTAR | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Ativo |
+| 106830102 | PLASMA LYTE | BAXTER HOSPITALAR LTDA | Ativo |
+| 106830181 | OLIMEL | BAXTER HOSPITALAR LTDA | Ativo |
+| 164000004 | ACETATO DE SÓDIO | — | Ativo |
+| 100410021 | HISOPLEX COM GLICOSE | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410022 | HISOPLEX | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410102 | ENDODIAL - CPHD | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410124 | SOLUÇÃO ELETROLÍTICA COMPOSTA BALANCEADA | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100410135 | VOLULYTE | FRESENIUS KABI BRASIL LTDA | Cancelado |
+| 100850028 | ACETATO DE SODIO | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 100850136 | AMINOPLASMAL | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 100850139 | RINGERFUNDIN | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 100850141 | TETRASPAN | LABORATORIOS B. BRAUN S/A | Cancelado |
+| 101620093 | ACETATO DE SÓDIO | DARROW LABORATÓRIOS S/A | Cancelado |
+| 101620241 | SOLUÇÃO ELETROLÍTICA C/ 55 MEQ LACTATO E 5% DE GLICOSE | LABORATÓRIOS PIERRE FABRE DO BRASIL LTDA | Cancelado |
+| 103110010 | SOLUÇÃO ELETROLÍTICA GLICOSADA | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Cancelado |
+| 103110044 | SOLUÇÃO POLIELETROLITICA | HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | Cancelado |
+| 106830068 | TRAVASOL | BAXTER HOSPITALAR LTDA | Cancelado |
+| 106830097 | CLINIMIX | BAXTER HOSPITALAR LTDA | Cancelado |
+| 106830157 | OLICLINOMEL | BAXTER HOSPITALAR LTDA | Cancelado |
+| 113440017 | SOLUCAO DE AMINOACIDOS 10% COM CARBOIDRATOS E ELETROLITOS | ENDOMED LABORATORIO FARMACEUTICO LTDA | Cancelado |
 
+A tabela mostra até 30 registros (os ativos primeiro), de 41 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
@@ -119,6 +136,19 @@ Não há ensaios clínicos nem publicações que estudem diretamente esta doenç
 - Informações de advertências e contraindicações da bula na ANVISA
 - Qualquer evidência pré-clínica ou clínica que ligue o fármaco à deficiência de protrombina
 - Avaliação de compatibilidade de via de administração
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-23 | A lista abaixo pode ser parcial: há pelo menos 20 registros, dos quais 20 estão listados (19 válidos e 1 cancelado). | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
