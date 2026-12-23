@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ifosfamida. 10 indicações previstas."
 permalink: /news/ifosfamida/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Ifosfamida
@@ -151,6 +151,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjRFV2ZiWU1ydmx3bUVhZURCekJlRHBjQ1dvWVJTVENQQWVwUTZDZ1lXaEk5UlBHbUFaV2tjdnctUzJ3OVRnRk1DUm90d0xnSVlFcXppS3J6WVB2Z3lXcW1vMXM2eHJMREVuc1hsVWVOQ2wzTXFIMkhLTE4xa1U3S1hXb2FrWW1FeG1kVU1wRVk?oc=5)
+
+---
+
+### [Bruna Furlan conclui tratamento contra câncer de mama e retira cateter antes de completar um ano do diagnóstico - BH 24 Horas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVR3d0IyaVczeGs5cjlPLWRkMjk4WklHZGNvV1c0MTNVUDA2RzZwSkh5RHdvUmhCUEs5UEliajIyblBwMW9GMmVYTG1PYnpMMmxxLXI1NnVJRmhfQlpJUVVlMEVMcDdWSUE2RGxpdDZsSGgxRTQwTHJ3ek9PajA3SzVYNDdzalVpZ0dXSlRYS21IeEpHZ2ZuQ3FRZGFLb0tEWUFxd0N1Vkl5aGc1LTlBOGhYYWRBR1FrQ0dfU3lWeHUtTGFNYmFRb0JCc2JXalJuV0p1Yng5SXZXdnBjeVMwOXVONEZrSDQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [BH 24 Horas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVR3d0IyaVczeGs5cjlPLWRkMjk4WklHZGNvV1c0MTNVUDA2RzZwSkh5RHdvUmhCUEs5UEliajIyblBwMW9GMmVYTG1PYnpMMmxxLXI1NnVJRmhfQlpJUVVlMEVMcDdWSUE2RGxpdDZsSGgxRTQwTHJ3ek9PajA3SzVYNDdzalVpZ0dXSlRYS21IeEpHZ2ZuQ3FRZGFLb0tEWUFxd0N1Vkl5aGc1LTlBOGhYYWRBR1FrQ0dfU3lWeHUtTGFNYmFRb0JCc2JXalJuV0p1Yng5SXZXdnBjeVMwOXVONEZrSDQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXg0bkd
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
 
 Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
-
----
-
-### [GLP-1 reduz o risco de recidiva do câncer de mama?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
-
-Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Nonivamida. 10 indicações previstas."
 permalink: /news/nonivamida/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Nonivamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Nonivamida?">
-<strong>Nonivamida</strong> tem atualmente <strong>1 notícias</strong> e 10 indicações previstas.
+<strong>Nonivamida</strong> tem atualmente <strong>2 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina as indicações previstas por IA para Nonivamida com as not
 <li>kyphoscoliotic heart disease</li>
 <li>peripheral vascular disease</li>
 <li>ventricular tachycardia</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 choque anafilático</span></li>
 <li>migraine disorder</li>
 <li>catecholaminergic polymorphic ventricular tachycardia</li>
 <li>intermittent vascular claudication</li>
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Nonivamida com as not
 <p><a href="{{ '/drugs/nonivamida/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Não subestime a coceira após tomar medicamentos; o risco de choque anafilático é potencialmente fatal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
+
+2026-12-18 <span class="news-indication-tag">choque anafilático</span>
+
+<span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
+
+---
 
 ### [A Fundação contra a Hipertensão Pulmonar amplia o financiamento de PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1YRjNUVXZyT0poVDZpVjJsa2NWaUtYR0xBdGg5LTNBUFNxcm8xdkpOal9lWDlCa1d4V05OWm91aG80bzVjbXlBaC1KaDBGd0pLeW5pMG5HaGd6R2xmT3hrd2pENDNCbjNvN1VucE45a3NfZ0RmS3E2eG4zVUJDbEJxUFp1Q2dRMEhOUDd4Zy1OYWZmWVhWcjFpWGplRkpUcnJwYUpHV2cwemgtMXdoYmF6d1cyOGRDUzhjZmlR0gHDAUFVX3lxTFB5Rm1Pb3BkN1BSbXlzc0RfZ1lXWGk5OWNLWGtycTZta29OS25GcWFGSVNZR3pLdTVrSWF1VTRuRzhnck1wTTdMbTY5a2VkR3RhNVo0eWw5YmhFUXZCTXA2RnFmN0x6dzJNSVJWaWI0UHVZeENFVktqcURSbWRzRUVYcnAtVmJwWHpSQjQ4LUs1RVkwcUlsa2IyeEJHZGc2R0pldG1MSl9JQ1VhSzZzcmFpVWNhbHI4eS1LM29pbzk4LVMyaw?oc=5)
 

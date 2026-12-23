@@ -177,12 +177,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Notícias sobre Ampicillin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/anastrozole/": [
@@ -213,24 +213,24 @@
     {
       "url": "/news/artemether/",
       "title": "Notícias sobre Artemether",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/atosiban/": [
     {
       "url": "/news/atosiban/",
       "title": "Notícias sobre Atosiban",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     }
   ],
   "/drugs/axitinibe/": [
@@ -300,24 +300,24 @@
     {
       "url": "/news/benralizumab/",
       "title": "Notícias sobre Benralizumab",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/bicalutamida/": [
     {
       "url": "/news/bicalutamida/",
       "title": "Notícias sobre BICALUTAMIDA",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/leprosy/",
@@ -334,12 +334,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notícias sobre Bimatoprost",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -388,6 +388,18 @@
       "count": 2
     }
   ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Notícias sobre BUDESONIDE",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
+    }
+  ],
   "/drugs/busulfan/": [
     {
       "url": "/news/busulfan/",
@@ -404,12 +416,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Notícias sobre Cabazitaxel",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -443,12 +455,17 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Notícias sobre Cabotegravir",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite (rheumatoid arthritis)",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/caffeine/": [
@@ -501,12 +518,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Notícias sobre Caplacizumab",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/hemophilia/",
       "title": "Notícias sobre hemofilia (hemophilia)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/captopril/": [
@@ -576,6 +593,30 @@
       "count": 9
     }
   ],
+  "/drugs/cefalotin/": [
+    {
+      "url": "/news/cefalotin/",
+      "title": "Notícias sobre Cefalotin",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
+    }
+  ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "Notícias sobre Cefazolin",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
+    }
+  ],
   "/drugs/celecoxib/": [
     {
       "url": "/news/celecoxib/",
@@ -609,12 +650,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Notícias sobre Cilastatin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/sinusitis/",
       "title": "Notícias sobre sinusite (sinusitis)",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/citarabina/": [
@@ -633,12 +679,12 @@
     {
       "url": "/news/cladribina/",
       "title": "Notícias sobre Cladribina",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Notícias sobre câncer de fígado (liver sarcoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/clindamycin/": [
@@ -916,12 +962,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Notícias sobre Diazoxide",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     }
   ],
   "/drugs/dienogest/": [
@@ -1001,6 +1047,18 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notícias sobre Cefaleia (headache disorder)",
+      "count": 3
+    }
+  ],
+  "/drugs/dupilumab/": [
+    {
+      "url": "/news/dupilumab/",
+      "title": "Notícias sobre Dupilumab",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
       "count": 3
     }
   ],
@@ -1177,12 +1235,12 @@
     {
       "url": "/news/fluoruracila/",
       "title": "Notícias sobre Fluoruracila",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Notícias sobre câncer de fígado (liver sarcoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/flutamida/": [
@@ -1312,12 +1370,12 @@
     {
       "url": "/news/glycerin/",
       "title": "Notícias sobre Glycerin",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1329,12 +1387,12 @@
     {
       "url": "/news/hemin/",
       "title": "Notícias sobre Hemin",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/hemophilia/",
       "title": "Notícias sobre hemofilia (hemophilia)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/hesperidin/": [
@@ -1353,12 +1411,12 @@
     {
       "url": "/news/hidroxiureia/",
       "title": "Notícias sobre Hidroxiureia",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/colonic-neoplasm/",
@@ -1370,12 +1428,12 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Notícias sobre Hyaluronidase",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/ifosfamida/": [
@@ -1392,7 +1450,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/imipenem/": [
@@ -1428,12 +1486,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notícias sobre Indacaterol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notícias sobre Cefaleia (headache disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notícias sobre choque anafilático (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/iodixanol/": [
@@ -1457,12 +1520,12 @@
     {
       "url": "/news/iopromida/",
       "title": "Notícias sobre Iopromida",
-      "count": 38
+      "count": 44
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1484,12 +1547,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Notícias sobre Ioversol",
-      "count": 38
+      "count": 44
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1535,12 +1598,12 @@
     {
       "url": "/news/isoniazid/",
       "title": "Notícias sobre Isoniazid",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/tuberculosis/",
@@ -1769,12 +1832,12 @@
     {
       "url": "/news/loperamide/",
       "title": "Notícias sobre Loperamide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/lopinavir/": [
@@ -1844,12 +1907,12 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/colonic-neoplasm/",
@@ -2033,12 +2096,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Notícias sobre Milrinone",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/headache-disorder/",
@@ -2075,6 +2138,18 @@
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "Notícias sobre linfoma (primary cutaneous B-cell lymphoma)",
       "count": 10
+    }
+  ],
+  "/drugs/natalizumabe/": [
+    {
+      "url": "/news/natalizumabe/",
+      "title": "Notícias sobre Natalizumabe",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/nepafenaco/": [
@@ -2134,6 +2209,11 @@
     {
       "url": "/news/nonivamida/",
       "title": "Notícias sobre Nonivamida",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notícias sobre choque anafilático (anaphylaxis)",
       "count": 1
     },
     {
@@ -2211,12 +2291,12 @@
     {
       "url": "/news/olmesartan/",
       "title": "Notícias sobre Olmesartan",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2228,12 +2308,17 @@
     {
       "url": "/news/omalizumabe/",
       "title": "Notícias sobre Omalizumabe",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 20
+      "count": 21
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/oseltamivir/": [
@@ -2372,12 +2457,12 @@
     {
       "url": "/news/pimecrolimo/",
       "title": "Notícias sobre Pimecrolimo",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Notícias sobre Dermatite seborreica (seborrheic dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/piperacillin/": [
@@ -2408,12 +2493,17 @@
     {
       "url": "/news/plerixafor/",
       "title": "Notícias sobre PLERIXAFOR",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
       "count": 42
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/prasugrel/": [
@@ -2454,7 +2544,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Notícias sobre Prilocaine",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/neuralgia/",
@@ -2465,6 +2555,11 @@
       "url": "/news/rhinitis/",
       "title": "Notícias sobre rinite (rhinitis)",
       "count": 4
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     }
   ],
   "/drugs/primidone/": [
@@ -2483,7 +2578,7 @@
     {
       "url": "/news/procaine/",
       "title": "Notícias sobre Procaine",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2499,6 +2594,11 @@
       "url": "/news/tendinitis/",
       "title": "Notícias sobre tendinite (tendinitis)",
       "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notícias sobre choque anafilático (anaphylaxis)",
+      "count": 1
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -2571,6 +2671,18 @@
       "count": 12
     }
   ],
+  "/drugs/revefenacin/": [
+    {
+      "url": "/news/revefenacin/",
+      "title": "Notícias sobre Revefenacin",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
+    }
+  ],
   "/drugs/ribavirina/": [
     {
       "url": "/news/ribavirina/",
@@ -2587,7 +2699,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notícias sobre Rifampicin",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/acne/",
@@ -2597,7 +2709,7 @@
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2614,12 +2726,12 @@
     {
       "url": "/news/risanquizumabe/",
       "title": "Notícias sobre Risanquizumabe",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/risdiplam/": [
@@ -2689,7 +2801,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notícias sobre Salbutamol",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
@@ -2700,6 +2812,11 @@
       "url": "/news/pharyngitis/",
       "title": "Notícias sobre dor de garganta (pharyngitis)",
       "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notícias sobre choque anafilático (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/salicylamide/": [
@@ -2842,12 +2959,12 @@
     {
       "url": "/news/sorafenib/",
       "title": "Notícias sobre Sorafenib",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/sotatercept/": [
@@ -2890,12 +3007,12 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Notícias sobre TACROLIMUS",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Notícias sobre Dermatite seborreica (seborrheic dermatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/telmisartan/": [
@@ -2914,12 +3031,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notícias sobre Tenoxicam",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/alopecia/",
-      "title": "Notícias sobre queda de cabelo (alopecia)",
-      "count": 22
+      "title": "Notícias sobre calvície (alopecia)",
+      "count": 28
     },
     {
       "url": "/news/headache-disorder/",
@@ -2972,7 +3089,12 @@
     {
       "url": "/news/tetracaine/",
       "title": "Notícias sobre TETRACAINE",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Notícias sobre bronquite (bronchitis)",
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3095,12 +3217,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Notícias sobre Trabectedin",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/tranylcypromine/": [
@@ -3218,12 +3340,12 @@
     {
       "url": "/news/ustequinumabe/",
       "title": "Notícias sobre Ustequinumabe",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dermatitis/",
       "title": "Notícias sobre Dermatite (dermatitis)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/valine/": [
@@ -3308,7 +3430,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "Notícias sobre câncer de fígado (liver sarcoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/volanesorsen/": [

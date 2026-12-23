@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 5 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 7 notícias, 3 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre câncer de fígado (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>5 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>7 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [Substâncias PFAS podem afetar vias ligadas ao câncer de fígado - Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxNREtWbTNpT3ptQmdPcDB0bjR6WTAtVzJhNU44dDUxOTM1NFVCOFBqOXhmQ3NMUF9OcUxMa2NMeVAtTkhXTXVrUkxoRzlxVzVMSHQ0VDBJTWxCdUtmVUE2Wi02ZC1GZTlRcWFuRHc2Z015UUVOMUtTTzlrZ3g5MWxpX1ctaUd5SXlkekZ3clptSVkwTlNsVU1neFF2WG9tTU5BY1BXWkYxb01GR0VhcHJj0gG0AUFVX3lxTFA3c2g1RFhud3YyejJqVlUtbDZka0lBTjl3ajVVTGVkZmFLMTRGM0xRRnhnMWNQM2ZYX0stLWpYb3RVOWxxd2pBYkFwU2tSN1lFTXBFNjNBdnVUdGVjN0Zxdm9SV3M0Q250THBwVGRhWklnTXNzSEZMQ2tvbDFtdmZaV1NIMnJoVlByam82UHQ5UFBZSmQzcUtZaU0zNUdZVzYyMElZc19nbTE2ckJqbk5qcGtHaQ?oc=5)
+
+2026-12-18
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxNREtWbTNpT3ptQmdPcDB0bjR6WTAtVzJhNU44dDUxOTM1NFVCOFBqOXhmQ3NMUF9OcUxMa2NMeVAtTkhXTXVrUkxoRzlxVzVMSHQ0VDBJTWxCdUtmVUE2Wi02ZC1GZTlRcWFuRHc2Z015UUVOMUtTTzlrZ3g5MWxpX1ctaUd5SXlkekZ3clptSVkwTlNsVU1neFF2WG9tTU5BY1BXWkYxb01GR0VhcHJj0gG0AUFVX3lxTFA3c2g1RFhud3YyejJqVlUtbDZka0lBTjl3ajVVTGVkZmFLMTRGM0xRRnhnMWNQM2ZYX0stLWpYb3RVOWxxd2pBYkFwU2tSN1lFTXBFNjNBdnVUdGVjN0Zxdm9SV3M0Q250THBwVGRhWklnTXNzSEZMQ2tvbDFtdmZaV1NIMnJoVlByam82UHQ5UFBZSmQzcUtZaU0zNUdZVzYyMElZc19nbTE2ckJqbk5qcGtHaQ?oc=5)
+
+---
 
 ### [O chefe de oncologia do Hospital Bach Mai descreve os grupos de pessoas que precisam fazer exames de rastreio de câncer de fígado.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTFxQjFGSnVwNk1iZDRpNk5MNDk5cHVxZWh2UHVVcDNlNkprZWRQb2xrR0Y0a190SFE2TmVnNlRrRkJMWE1ILXdITUxKTVZ3WlRxTndKc2RQLUYxaVlJcVd5blVLNUQtRlVtd05ZcmxoblZMQ3BFVDRzWXBDUjBZUkx1cDNhS1BJU0FRNzdIcUtMRmgyNG9FRHFDOWFMWHJoMTFEZjZ3Vkk?oc=5)
 
@@ -47,6 +55,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtbTF
 2026-12-18
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDgzVHRGd0hPbnlRbDhrbmM0VVdMQ21GWWtoNWNnd1BfNzBaOTFYdy1TT1VWV2hxMFJRbU1jUG9lUUVHYjVGUDNkRmNVcFR6NFVnN0E5RjlsT0pxa3FobnVZcldmTWs5UjhUUFpVTmJONGdhUGV4MERmeWxTcm1oVzY0bHpjQVRJSkdRVkJtNURsYkxhR3puWmY5ZDA1YXc?oc=5)
+
+---
+
+### [Estudo avalia eletroporação no carcinoma hepatocelular - Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU195RGxiWkJhVmdYOUxObG9XV1BZeHNPVl9UeXpnQUVSRjQtaXhyQ0o1YkdldEV6eHJBUE5LMkx0WE9iLVBIX1FhSVV3cy1JdHRzOG5TSnhJQm1HWHVaQVhRSDZOVXVQb1NsYUxxVEkxM0NySUlsZ3dxOEZjZTJmTDVwSll2aTR2Tmt1WDl2TWlRVVJqYXc?oc=5)
+
+2026-12-16
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU195RGxiWkJhVmdYOUxObG9XV1BZeHNPVl9UeXpnQUVSRjQtaXhyQ0o1YkdldEV6eHJBUE5LMkx0WE9iLVBIX1FhSVV3cy1JdHRzOG5TSnhJQm1HWHVaQVhRSDZOVXVQb1NsYUxxVEkxM0NySUlsZ3dxOEZjZTJmTDVwSll2aTR2Tmt1WDl2TWlRVVJqYXc?oc=5)
 
 ---
 

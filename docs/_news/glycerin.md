@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Glycerin. 10 indicações previstas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Glycerin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Glycerin?">
-<strong>Glycerin</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
+<strong>Glycerin</strong> tem atualmente <strong>29 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina as indicações previstas por IA para Glycerin com as notí
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (29)
+
+### [DGAV alerta: Medicamento para a calvície pode ser fatal para cães e gatos - Veterinaria Atual](https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5)
+
+---
+
+### [Pílula contra a calvície apresenta resultados promissores e pode revolucionar o tratamento da queda capilar - Rádio Sampaio FM](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHp5OWFJcnYxaXB4dVdsbDRZSGtnalJnSUxxVXRSSnItOUhNX05UNHpIYjJvbV9aSDU0T3Q4SlJhR0ozTUN4YjJUa3hmSEx6T28zb1YzNlZaNFdjTFpIeDZSNm9Qc2tvZXRhYm40SmxpTmN5U00wVWxNVWpiVmprTmNqcDUxS1J2QnppTloxdEVFLUtYc1dfMmZiRjFidzEzY2pkdDVpTGJCMVo3ZmlhcjZOUFRtZVFyd3BQRlFvYXBhZzl4VDY0VWw5YXd4MVo1TXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Rádio Sampaio FM](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHp5OWFJcnYxaXB4dVdsbDRZSGtnalJnSUxxVXRSSnItOUhNX05UNHpIYjJvbV9aSDU0T3Q4SlJhR0ozTUN4YjJUa3hmSEx6T28zb1YzNlZaNFdjTFpIeDZSNm9Qc2tvZXRhYm40SmxpTmN5U00wVWxNVWpiVmprTmNqcDUxS1J2QnppTloxdEVFLUtYc1dfMmZiRjFidzEzY2pkdDVpTGJCMVo3ZmlhcjZOUFRtZVFyd3BQRlFvYXBhZzl4VDY0VWw5YXd4MVo1TXc?oc=5)
+
+---
+
+### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBtM1RQeWtEV3pGbVVWblRvVG9TdGFza21CYmpVWWNTNmRYWFhjQVpaT3Eyekc1ZFF3cWViajdoc2x1dWdqQUxrVEg1U0xTT2wyMmcxS29QOXlRTC1UaFJMQ1MyZXk4dV9kb2JORU1EUDNlSlA5OUFTNTFHR2F5OU1jYXBxNHJiVUZPa2pDeVY1dlJOLTgySUJHTHpBMWUtSkxvMWxaMkUwb2VaT2NSU1NTWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBtM1RQeWtEV3pGbVVWblRvVG9TdGFza21CYmpVWWNTNmRYWFhjQVpaT3Eyekc1ZFF3cWViajdoc2x1dWdqQUxrVEg1U0xTT2wyMmcxS29QOXlRTC1UaFJMQ1MyZXk4dV9kb2JORU1EUDNlSlA5OUFTNTFHR2F5OU1jYXBxNHJiVUZPa2pDeVY1dlJOLTgySUJHTHpBMWUtSkxvMWxaMkUwb2VaT2NSU1NTWQ?oc=5)
+
+---
+
+### [Veradermics avança em testes de fase 3 para pílula contra a calvície - Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
+
+---
 
 ### [Uso repetido de antibióticos na infância pode aumentar risco de síndrome do intestino irritável na idade adulta](https://news.google.com/rss/articles/CBMihAJBVV95cUxNa1lmWEotVTRucU1tWnNxcWM3WmxfT3ZtbEJpODFoeGlNZEJpYUpqdTRRRUd4WWU3MWNNLS1lc1R4ZXZUVWdvdlN3TDFiN05oSmhPVm4yRy1oanVkZkpMS1ljMWl5NVhrTjE1c3hwdC1wTms4Z1ZiV1hmc3BJY1NDTmk3RERlR252YXNPRjAzZmFWektlNkNXT1FmWjY4T1ZTQzQtUWJfZ1lHQm1jODhESWZ2bHgxeVFYcUJDa3FUc01weWxDWVktbGxPNndVcm9XbzZ5ZnRTS3hOcldPa2w1NkFNY0pnUXFlLXBzZ25RMURMcHI0OUU1ekhoaEFLdlRzeklXZdIBigJBVV95cUxQM1pFeDJ5c1JGX21jcmdlNzhnTU1XS1RjLXBNYUZZbHNsbmp2MWNDRDlEMzljOS1YSi1pVWFoZUszbkhXYXQ4TGVvYy05TV9LdWNxdTNCWUhVM0hUMDJxMWNYQzZPbnoyM1pDUDZWQnNyUnFnWGJDZlJRWjdwMktoNHhEeHFhV0ZlT0R5NDMyN1NjVmNxTkJ3MjdMb3drZ3kyMkJTT2hOcWhiVlV4amNmMlByTXdRYkM1MFplQ1RFWDFfV3NETlIwUlM4dXBXTTVBeWtRUFpsTXozQXowM2I0WXNYc01tTEpEcHhlakZJMHVCWXUzZVBESGo4R0JadjdaM1hIaW1vOV9sQQ?oc=5)
 
@@ -61,6 +101,26 @@ Fonte: [E-Global](https://news.google.com/rss/articles/CBMihAJBVV95cUxNa1lmWEotV
 <span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+---
+
+### [Calvície cedo: por que o transplante capilar em jovens pede planejamento - Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
+
+---
+
+### [Fim da calvície? Pente elétrico faz cabelo crescer em 28 dias - Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salbutamol. 8 indicações previstas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salbutamol?">
-<strong>Salbutamol</strong> tem atualmente <strong>8 notícias</strong> e 8 indicações previstas.
+<strong>Salbutamol</strong> tem atualmente <strong>9 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <li>Doença da Cavidade Nasal (nasal cavity disease)</li>
 <li>Faringite (pharyngitis)</li>
 <li>acute laryngopharyngitis</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 choque anafilático</span></li>
 <li>resfriado comum (common cold)</li>
 <li>conjuntivite atópica (atopic conjunctivitis)</li>
 <li>estenose anorretal (anorectal stricture)</li>
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
 
 ### [Médico é indiciado por violação sexual de jovem que procurou UPA com dor de garganta em Palmas - AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <span class="news-basis">Relação: “dor de garganta” → indicação prevista «Faringite (pharyngitis)» (L5)</span>
 
 Fonte: [AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
+
+---
+
+### [Não subestime a coceira após tomar medicamentos; o risco de choque anafilático é potencialmente fatal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
+
+2026-12-18 <span class="news-indication-tag">choque anafilático</span>
+
+<span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
 
 ---
 

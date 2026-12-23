@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Omalizumabe. 9 indicações previstas."
 permalink: /news/omalizumabe/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Omalizumabe
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Omalizumabe?">
-<strong>Omalizumabe</strong> tem atualmente <strong>20 notícias</strong> e 9 indicações previstas.
+<strong>Omalizumabe</strong> tem atualmente <strong>24 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina as indicações previstas por IA para Omalizumabe com as no
 <p><a href="{{ '/drugs/omalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (24)
+
+### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [Caspa e descamação no couro cabeludo pioram com estresse e água quente, explica a SBD sobre dermatite seborreica - Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Dermatite</span> <span class="news-indication-tag">Dermatite seborreica</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatitis» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
+
+---
+
+### [Prontuário de Deolane detalha sequelas de ataque de abelhas e bronquite após incêndio em presídio - Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+---
 
 ### [Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5)
 
@@ -70,6 +100,16 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMipAJBVV95cUxONzlOZE1
 <span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatitis» (L5)</span>
 
 Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTdJVS1aa1pwY1hBOUJyejJrU2laRXdZUnhHNl9fVC1NX0Y3aW1jSnQzaWZXejlZdkN5ajN0UWk1ZjZUYVlVeHFRczk2d2xMcVY4QTdScGZCQ1hJUUhvVUd2WklQWVlsVFVIc25hdlMxMld4S2hOcHc1UDQ2VjIyZlRHQjhHem9rVXBxN01ER0pQT1R1UWRSV2xUUFBaTG9xVVJaNWdFbw?oc=5)
+
+---
+
+### [Província do Bié inicia vacinação de 120 mil aves contra Newcastle e bronquite infecciosa - RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
 
 ---
 

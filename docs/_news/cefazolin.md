@@ -1,16 +1,119 @@
 ---
-layout: id_redirect
-permalink: /news/cefazolin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notícias sobre Cefazolin"
+parent: Notícias de Saúde
 nav_exclude: true
+description: "Notícias de saúde relacionadas com Cefazolin. 8 indicações previstas."
+permalink: /news/cefazolin/
+last_modified_at: 2026-12-23
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cefazolin/">
-<meta http-equiv="refresh" content="0; url=/drugs/cefazolin/">
-<script>location="/drugs/cefazolin/"</script>
-<a href="/drugs/cefazolin/">/drugs/cefazolin/</a>
-</html>
+
+# Notícias sobre Cefazolin
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre Cefazolin?">
+<strong>Cefazolin</strong> tem atualmente <strong>3 notícias</strong> e 8 indicações previstas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina as indicações previstas por IA para Cefazolin com as notícias de saúde mais recentes. As indicações destacadas em laranja têm cobertura noticiosa recente.
+</div>
+
+<div class="drug-info-card">
+<strong>Informações do medicamento</strong>
+<ul>
+<li><strong>Nível de evidência</strong>: L5</li>
+<li><strong>Indicações previstas (8)</strong>:<ul>
+<li>Otite média infecciosa (infectious otitis media)</li>
+<li>bronquite (bronchitis)</li>
+<li>middle ear disease</li>
+<li>Otite Média Crônica (chronic otitis media)</li>
+<li>suppurative otitis media</li>
+<li>otosalpingitis</li>
+<li>non-suppurative otitis media</li>
+<li>allergic otitis media</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
+</div>
+
+## Notícias relacionadas (3)
+
+### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [Prontuário de Deolane detalha sequelas de ataque de abelhas e bronquite após incêndio em presídio - Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+---
+
+### [Província do Bié inicia vacinação de 120 mil aves contra Newcastle e bronquite infecciosa - RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>43 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>44 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <li>metemoglobinemia (methemoglobinemia)</li>
 <li>methemoglobinemia, alpha type</li>
 <li>Síndrome de Tourette (Tourette syndrome)</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 choque anafilático</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li>Hipertireoidismo (hyperthyroidism)</li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (43)
+## Notícias relacionadas (44)
 
 ### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
 
@@ -81,6 +81,16 @@ Fonte: [Tribuna Norte Leste](https://news.google.com/rss/articles/CBMi0wFBVV95cU
 <span class="news-basis">Relação: “tendinite” → indicação prevista «Tendinite (tendinitis)» (L5)</span>
 
 Fonte: [Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
+
+---
+
+### [Não subestime a coceira após tomar medicamentos; o risco de choque anafilático é potencialmente fatal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
+
+2026-12-18 <span class="news-indication-tag">choque anafilático</span>
+
+<span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
 
 ---
 
