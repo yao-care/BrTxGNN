@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Gemcitabine. 8 indicações previstas."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Gemcitabine
@@ -49,6 +49,16 @@ Esta página combina as indicações previstas por IA para Gemcitabine com as no
 <span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtlNC1DMG1CVzhWRnNiSk9HN2hMSUpCenZtc0VibVcyUW5TWWxUNmxQV21ScExYWDJ2d1pVU0lGbUE3S1VJZWRHd1plYnBVRjQ5ZjRuQlZ1Qnc3ekRSeGU3RjdIOXcxMm1kQW9JSVU2N0l1bERFTS1IUDJhd3Q4Wmw1bGVjcWtpYmc5dXdXZllOUUt2VDdRdHpzTndlYm42UkpHYTdna0ZuOXlBUWRfMDdkX2tLdC1SYjVHOXlqOGkzbER2RVdfeEFGel8tTTFGRVJxT9IB4wFBVV95cUxQR2NWVEZXTHVUemp1dmxka2wyQ0FJdm8zeTRfY2F0REJFT3d4TGNrZlZoZVMwSGtwcnhicTBfd19OWjNubi1HZnVVa2NrdVd0NE1HWlJCeUY2d0Z4V3d1QjNVWVRycXFZRUZMNzNpM20wWkhyYkJHNVkzZ2xXUFN4MGVUWVNHZjNWeHBsMllGamNVSW4wSUdvUTZENU90TFhGUGJndnc3cmRhX1hHWDhqbE1qdEZuenNoUmxVTlFrOS1LczhkVmtfd3NhTGRZS2FBNjN1SEQxaGptZk9QS1NhWUxmMA?oc=5)
+
+---
+
+### [Estudo associa refeições tardias com ocorrências de ‘câncer de intestino’ - Diário da Manhã](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpEVkFEWkhJUzJJekpldzNyQnJ2dzdSVW5NeWRWYnR0bDV0YUpzalA3akdEQWFZWTBfb082T1VYT09pc05zS3BNZlVOZjY1cHJtVTVzV29zcjYtZjBrTUc1ZGR3Tno4bzFlaG1jZnNUVmN4RDJhS09zbTJYUk9GcDd0MG5DaFNyWGg4U2VkVnF2S1lTeWFUMW8tOFNBOFJiRDVB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Diário da Manhã](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpEVkFEWkhJUzJJekpldzNyQnJ2dzdSVW5NeWRWYnR0bDV0YUpzalA3akdEQWFZWTBfb082T1VYT09pc05zS3BNZlVOZjY1cHJtVTVzV29zcjYtZjBrTUc1ZGR3Tno4bzFlaG1jZnNUVmN4RDJhS09zbTJYUk9GcDd0MG5DaFNyWGg4U2VkVnF2S1lTeWFUMW8tOFNBOFJiRDVB?oc=5)
 
 ---
 
@@ -129,16 +139,6 @@ Fonte: [GMC Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3JqSU5
 <span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [DOL](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNnZPbHllTjBPZUlBVXBKX01hUVBDa2w0WXZERWZ3dUxweTg2T2c5LXNQaXU3eGoxQm9td21Bc2hVQzAzbjczc2RfV2U4Y240MTdEa3IzY3lMbVZ5M1ZPWTZFbVpYTVBZbTZ0QTFhOGNjd1R5WWc3eGdHcnJIcGZyeng5MzdzS0Zya3E2eGJoY1N1X0lfemhHWG1LSEhPTkLSAbABQVVfeXFMUGJsYWk4OHU0YUlIUDdBdE5EUGprOGZTQVY5eWxJLURYV3h4UHNyUlV5RFlONUVLVEJ5Y0hGeU8tTENuT0cwdFAtb1JZS2NVQUFTVDhseHpfVEpldl9vcTFlVl9laG1mRVd4STBEMVl2VzJ1aTBMS2hQZWRXR2w5RWFncmNIMTFJZGhwQ0ZueGs1LXR4RENvd1V0eEZFcm9WU1FSaGlFUFd6T3NYZ3gzZTU?oc=5)
-
----
-
-### [Câncer cresce entre jovens e acende alerta; veja 5 fatores associados ao aumento dos casos antes dos 50 anos - Jornal Correio](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2VLSjMyVTBqMzNZQUFZbi1namhpRjZILTZMRWMxQ3JrRy1VVGRsWGZqcnFxRnNmREcyWWg1b01kcXZiRmFwdXNRX3pRaGZBNGhBeVpnYUszYUtmNVpKSWQyckdzRUpQc3FWRW04S1ZWZzdMODZFWUwyUUJMTHJjMkZYMV9NVTBJM0ZxWjdxMVQta2JqczlFb1lqSy00TXZzUVpFcmVXeVFCYktWVlFEUERPVmZnY082SUZHTVBCeVJ0TGpsUmVKbFhZZ1FTWlFTSEhFMTkyajFYSEZiMlJPUXVnem5ZWjg?oc=5)
-
-2026-11-24 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
-
-<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2VLSjMyVTBqMzNZQUFZbi1namhpRjZILTZMRWMxQ3JrRy1VVGRsWGZqcnFxRnNmREcyWWg1b01kcXZiRmFwdXNRX3pRaGZBNGhBeVpnYUszYUtmNVpKSWQyckdzRUpQc3FWRW04S1ZWZzdMODZFWUwyUUJMTHJjMkZYMV9NVTBJM0ZxWjdxMVQta2JqczlFb1lqSy00TXZzUVpFcmVXeVFCYktWVlFEUERPVmZnY082SUZHTVBCeVJ0TGpsUmVKbFhZZ1FTWlFTSEhFMTkyajFYSEZiMlJPUXVnem5ZWjg?oc=5)
 
 ---
 

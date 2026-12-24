@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tinidazole. 10 indicações previstas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tinidazole?">
-<strong>Tinidazole</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
+<strong>Tinidazole</strong> tem atualmente <strong>38 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Tinidazole com as not
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (38)
+
+### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “aids” → indicação prevista «AIDS» (L5)</span>
+
+Fonte: [Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
+
+---
 
 ### [Patos recebe dois selos do Ministério da Saúde por avanços na eliminação da transmissão vertical do HIV e das hepatites B e C - Blog Milton Figueiredo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFJ4eERXb3U4MjdKUEFOb3JLZ3E1SkdUZGlOazBYbXcyNm9XQTVKak1GWUFpT1o4NnRQYzdXVldGaVZiUDRlay1WbGdoTVBtNHJrMmFHTklZR3ZfOGVTMWtGRzgzOWdUQVFfc1JySTJEdG9iT2xiWkQ4bnNpamdPRWJueFNzdUtoa1NmaUNGWC02UnJ2dElYTHZrS1JXVkxySHlTX2FackdrTEt6SVZtNHJMVzdjMU5YbnVzVVJCdUdjUHUtVVdkRGpOY2hyZHNHNWI4UnQ4bnVFZWdKZVgwNGxiQjlJNkJGVWpVU09zRzltZ3hMNy1VNndJbFlnZ0ZIMzBJTHdhb2tVX3c?oc=5)
 

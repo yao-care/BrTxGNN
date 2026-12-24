@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com PREGABALIN. 6 indicações previstas."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre PREGABALIN
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre PREGABALIN?">
-<strong>PREGABALIN</strong> tem atualmente <strong>3 notícias</strong> e 6 indicações previstas.
+<strong>PREGABALIN</strong> tem atualmente <strong>4 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para PREGABALIN com as not
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Pregabalina: para que serve, por que costuma dar sono e o cuidado de nunca parar de repente - Tua Saúde](https://news.google.com/rss/articles/CBMinAFBVV95cUxQemkyVVFzTk1RY3p0UkpCaEhFbXFlMXBhLWlkenBJT2JOUDN3aXFlSk4zODVRNE9kVUcyblZhSHMxWU9lWC02V25kU2tHcjRIRDdsbXJ1dWhIV09mQ0t6RVNTVXgyZEZYQk1KR1hhbXFyQkxIM0JhT29jOFVwRGJKcmNYVDFIaVVDcndHYnV3VmZZUXppLWhQWU1nYmg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">PREGABALIN</span>
+
+<span class="news-basis">Relação: “PREGABALINA” → a notícia menciona este medicamento</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMinAFBVV95cUxQemkyVVFzTk1RY3p0UkpCaEhFbXFlMXBhLWlkenBJT2JOUDN3aXFlSk4zODVRNE9kVUcyblZhSHMxWU9lWC02V25kU2tHcjRIRDdsbXJ1dWhIV09mQ0t6RVNTVXgyZEZYQk1KR1hhbXFyQkxIM0JhT29jOFVwRGJKcmNYVDFIaVVDcndHYnV3VmZZUXppLWhQWU1nYmg?oc=5)
+
+---
 
 ### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
 

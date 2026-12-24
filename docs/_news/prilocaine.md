@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prilocaine. 10 indicações previstas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prilocaine?">
-<strong>Prilocaine</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Prilocaine</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Prilocaine com as not
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (11)
+
+### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [Prontuário de Deolane detalha sequelas de ataque de abelhas e bronquite após incêndio em presídio - Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+---
+
+### [Província do Bié inicia vacinação de 120 mil aves contra Newcastle e bronquite infecciosa - RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+---
 
 ### [Lívia Andrade relata internação por neuralgia do trigêmeo - Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3k2eUEtdlhwdTUtdGM3VHBTYVJCWVVBcWNmTVRQQWJjVGRjaDFheVBoNzQ0U296VXJNNEdGYU9DdWNHRDdHVjQyYV9Kd2UxNmgxU1dNMXNhZTk5VUVHQl9GMnhJVV9NVFhrRnNJMkMybXdQWFB4UnZWSkhseUlzTDhFUTU0b1NkZ2RRNzhzajJXa0RPVzZzVTJtaw?oc=5)
 

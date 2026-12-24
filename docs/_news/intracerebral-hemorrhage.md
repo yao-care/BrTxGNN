@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 6 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 7 notícias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre AVC hemorrágico (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AVC hemorrágico (intracerebral hemorrhage)?">
-<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>6 notícias</strong> e 3 medicamentos relacionados.
+<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>7 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágic
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
 
 ### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
 
 2026-12-19
 
 Fonte: [Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+---
+
+### [AVC hemorrágico aos 13 anos: entenda o caso de Arthur Singer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGp4Q19NVzZGOXM0NHhTcmZrUjZHUGMxeVludzAxSjktTTV0eUZBYnlwZ3ZzRnJ2MW9GR2pMbFhwbmJqR0pzbm9hTG5SMU5GNU92U0ttTnJTX0FzLVBtMGxMMGtzZFRYMFNDZC1XSHMxX01JYmVacU1LX3B4dldBajRJWXNWWmNhS25lOFY1bWI3eWhiMnBCQWdrUTJSNFAyZVMxZmY2M3QxYjFzR1F1RXN4S3MwdmItOXlmMERaVG5fQ0VySmh6czVsbk5lcFdGc1dVZ0tWN1BLMEE3aXpFZkZPSDM?oc=5)
+
+2026-12-19
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGp4Q19NVzZGOXM0NHhTcmZrUjZHUGMxeVludzAxSjktTTV0eUZBYnlwZ3ZzRnJ2MW9GR2pMbFhwbmJqR0pzbm9hTG5SMU5GNU92U0ttTnJTX0FzLVBtMGxMMGtzZFRYMFNDZC1XSHMxX01JYmVacU1LX3B4dldBajRJWXNWWmNhS25lOFY1bWI3eWhiMnBCQWdrUTJSNFAyZVMxZmY2M3QxYjFzR1F1RXN4S3MwdmItOXlmMERaVG5fQ0VySmh6czVsbk5lcFdGc1dVZ0tWN1BLMEE3aXpFZkZPSDM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Conjuntivite (conjunctivitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 7 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 8 notícias, 7 medicamentos relacionados."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Conjuntivite (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Conjuntivite (conjunctivitis)?">
-<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>7 notícias</strong> e 7 medicamentos relacionados.
+<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>8 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «Conjuntivite» 
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Otite, conjuntivite e micose: conheça as infecções típicas do verão](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXVsZ1RQYWVqM2trWGczNGd5R2pXWTJyWHc2emFJeXdHYl9NZFh5dTUwUTBOcExWekpxY09jZFJFdUJBZXM2WWdUcUl4Vm5MR3JGQnZiSDc1VG9LZGt0UEZ6Wkw1YWN0UHMydjNrT3hESVBJaVJWSGpzcXJwQnN2Mld0bVpGTndGNDBKYXRtWU9WQkZwOTMwMEFoZE9UX0VKV3ZyN3hyMzA?oc=5)
+
+2026-12-20
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXVsZ1RQYWVqM2trWGczNGd5R2pXWTJyWHc2emFJeXdHYl9NZFh5dTUwUTBOcExWekpxY09jZFJFdUJBZXM2WWdUcUl4Vm5MR3JGQnZiSDc1VG9LZGt0UEZ6Wkw1YWN0UHMydjNrT3hESVBJaVJWSGpzcXJwQnN2Mld0bVpGTndGNDBKYXRtWU9WQkZwOTMwMEFoZE9UX0VKV3ZyN3hyMzA?oc=5)
+
+---
 
 ### [Com Olarte foragido, advogado tenta adiar julgamento com atestado médico de conjuntivite - O Jacaré](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3FzRExUc2NDNG1yYzFLeGdEd3Z5OWV0WWlmSTdxR1FGLTRNN0lhQUxJZ0t5U3pGRGRxQl80bnFId1Q3TFpZbXg0ZC1xNWItWVpYX2Q3SnNRdkRRSWxhNDMtU2MweTdJbjdSZk1NSFFkZFl2Q0Y1VlYySWk4Q2pucEJCZjFuSC01M1BxVzFlWklMaUxacmVYQ1BMXzgxTHo5SnNNak5zREdDdVB3OUdfRi1HcDV0aUtkTGdpOU9qeGFXMjBB?oc=5)
 

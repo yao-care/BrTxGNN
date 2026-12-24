@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre fibromialgia (fibromyalgia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre fibromialgia (fibromyalgia). 23 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre fibromialgia (fibromyalgia). 26 notícias, 2 medicamentos relacionados."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tem atualmente <strong>23 notícias</strong> e 2 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tem atualmente <strong>26 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «fibromialgia» 
 </ul>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (26)
+
+### [Redução do Desgaste: Justiça determina teletrabalho parcial a empregada com fibromialgia - Cassel Ruzzarin Advogados](https://news.google.com/rss/articles/CBMickFVX3lxTE5oNnNMenpTSUxNaTlxdkYxX1RWdUlWbVhRMnVCUmJVaHJYLWlUNkV2R1JtbmhQVkNjemFURl8xdlpGd1AwbE9KTXl1ZXBHbzg3a3l1V1ZSM0pPcXpnQ3NaVmhKd2ZpUTBhZzE5QUlSajlXQQ?oc=5)
+
+2026-12-23
+
+Fonte: [Cassel Ruzzarin Advogados](https://news.google.com/rss/articles/CBMickFVX3lxTE5oNnNMenpTSUxNaTlxdkYxX1RWdUlWbVhRMnVCUmJVaHJYLWlUNkV2R1JtbmhQVkNjemFURl8xdlpGd1AwbE9KTXl1ZXBHbzg3a3l1V1ZSM0pPcXpnQ3NaVmhKd2ZpUTBhZzE5QUlSajlXQQ?oc=5)
+
+---
+
+### [Carteira de identificação para pessoas com fibromialgia pode ser solicitada em São Luiz Gonzaga - Rádio Missioneira](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTdDUjhYZC1kQWFoT0FzUi13UEMyanFONGZzeG5td1QxdmlOYXhJV2RWZTA3aHJiZTJCTkx5R3dCalFRaXJhTzVCOTYxT2ktSEowN21ac29CNnhyRTJDa3FiYW5IYTh4c3liUGxZYnVKOWZZaGNUZnU4anNPdUNvOExmT0IxTF9NbFczSzluWFFJdTdDTXUteDF6bmFqczEzQ2FoZ0YyOE1tVHhNUUFVV3I2VUF4djFKTDFCRlBxdTFJWEpoZjh6Tg?oc=5)
+
+2026-12-21
+
+Fonte: [Rádio Missioneira](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTdDUjhYZC1kQWFoT0FzUi13UEMyanFONGZzeG5td1QxdmlOYXhJV2RWZTA3aHJiZTJCTkx5R3dCalFRaXJhTzVCOTYxT2ktSEowN21ac29CNnhyRTJDa3FiYW5IYTh4c3liUGxZYnVKOWZZaGNUZnU4anNPdUNvOExmT0IxTF9NbFczSzluWFFJdTdDTXUteDF6bmFqczEzQ2FoZ0YyOE1tVHhNUUFVV3I2VUF4djFKTDFCRlBxdTFJWEpoZjh6Tg?oc=5)
+
+---
+
+### [Festas de fim de ano exigem cuidados para quem convive com fibromialgia](https://news.google.com/rss/articles/CBMingFBVV95cUxPS0lhZElsU0JMdExRN25xWncyYzNmTXRqRW1MbWtSVHB1dXU4LVIyenEtb0s5VHVDS2VUcks1RkQwUktGUXdkWXFSdmdiVk1mYS04dHVsNFBwTk9rM1QyTXVySTV6enltSEtVbmZOWDFTeHQ3UjBpRnZmQ1FITUwxTDR3bTNVWldudlFFX0thSHRka0RYVlFKN1NIRmNsdw?oc=5)
+
+2026-12-21
+
+Fonte: [niddedigital.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPS0lhZElsU0JMdExRN25xWncyYzNmTXRqRW1MbWtSVHB1dXU4LVIyenEtb0s5VHVDS2VUcks1RkQwUktGUXdkWXFSdmdiVk1mYS04dHVsNFBwTk9rM1QyTXVySTV6enltSEtVbmZOWDFTeHQ3UjBpRnZmQ1FITUwxTDR3bTNVWldudlFFX0thSHRka0RYVlFKN1NIRmNsdw?oc=5)
+
+---
 
 ### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
 

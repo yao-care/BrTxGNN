@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre metástase (metastatic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre metástase (metastatic neoplasm). 10 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre metástase (metastatic neoplasm). 12 notícias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre metástase (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre metástase (metastatic neoplasm)?">
-<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
+<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>12 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «metástase» e 
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (12)
+
+### [Descoberta de uma "estrela" que ajuda o cérebro a combater a metástase do câncer.](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
+
+---
+
+### [Ualid Rabah: “Sionismo é uma espécie de metástase do nazismo” - Brasil 247](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHFLUjhpbGY1aWh5RVZKdjZnNmlxT3kyRk0xb1lnWXRCa29EbnVjWmo0YmtBS25lX3cwRjFzQlpjWFJyN2pZWlZtU1pZWllLckgyVFZCVHNtZ2wyUERhZ195UjR2Z1BVSFN3Q09EMlNYN1dJZWNmSTljT3dGMGNtbl9RM3lkc19ZaUNySkdmTG1rNVN1azVJazZMbGJtLTJK?oc=5)
+
+2026-12-18
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHFLUjhpbGY1aWh5RVZKdjZnNmlxT3kyRk0xb1lnWXRCa29EbnVjWmo0YmtBS25lX3cwRjFzQlpjWFJyN2pZWlZtU1pZWllLckgyVFZCVHNtZ2wyUERhZ195UjR2Z1BVSFN3Q09EMlNYN1dJZWNmSTljT3dGMGNtbl9RM3lkc19ZaUNySkdmTG1rNVN1azVJazZMbGJtLTJK?oc=5)
+
+---
 
 ### [Operação Metástase mira liderança de organização criminosa no Rio Grande do Sul - Grupo Ceres de Comunicação](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTV3ZzZuWW9IZzhCbi1xRlRvZnBmb3hMQUhXNmZaTGU4Qm1aMmcxNy1ta2o0VjloZE1WRl94Z3lMcmJQdXN4ZklCVVZBb3loTERfZWdIVTlIcjlfMzRnNlpXUFhlTkF4WTJoSUVoRS1WOU82SFR0M3dGSkNjUVUwV1J3Q2VETW9SNDhyd2ZmR2NWMHlfamg2MGVWOVJEbE5wRWUxZXF6YW12MEhCOVlyZGx3WnJOQXVY?oc=5)
 

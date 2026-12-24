@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>13 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>15 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (15)
+
+### [Menino de 10 anos celebra fim da quimioterapia com carreata em Rio Preto após superar tumor cerebral - Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
+
+2026-12-23 <span class="news-drug-tag">CELECOXIB</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
+
+---
 
 ### [CAPSi celebra conquistas das crianças e emociona famílias no encerramento dos grupos terapêuticos - Estação Livre MT](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFTbnUzNnM2RVNFMUZnMnMzQl9IajIwYkJwUWxGclZ5bWg1d2F6YWVUTHMzVE1hcXJHT0hUSTg2eWZQVTEwZHBDRVhMeWJiMWVfQkRpLXNfV1ZHNkZ6T1luc0xuUXVQdndMZFVTbjdvRXZJUzh4RWVBUm9BZWJKOFFZeWhUT2J4dmlrRmJoUlYxZENPR3NVcWU1Zm8xVVdrcWtoWFd4Z3Q2UG5MaUtxSkwzWnlHWE50NzQ2TzZhSjNOTWZnXzg4?oc=5)
 
@@ -48,6 +58,16 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
 
 Fonte: [Estação Livre MT](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVFTbnUzNnM2RVNFMUZnMnMzQl9IajIwYkJwUWxGclZ5bWg1d2F6YWVUTHMzVE1hcXJHT0hUSTg2eWZQVTEwZHBDRVhMeWJiMWVfQkRpLXNfV1ZHNkZ6T1luc0xuUXVQdndMZFVTbjdvRXZJUzh4RWVBUm9BZWJKOFFZeWhUT2J4dmlrRmJoUlYxZENPR3NVcWU1Zm8xVVdrcWtoWFd4Z3Q2UG5MaUtxSkwzWnlHWE50NzQ2TzZhSjNOTWZnXzg4?oc=5)
+
+---
+
+### [Aline Fanju celebra rede de apoio durante tratamento contra o câncer: 'Vamos com tudo'](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOERrNHNYTGpjczNBZUljMmJIaGdUMEx5LVRNeU93emZHS190bi0zeGN0VjF5NjFQYTA0WDRZUkVDYmI3NlJDZk8tYmJsY0NiT3pRMDR5STh4V2RMRXhHbFhKTGJxLTdWTnFXNVNnRHdaMklWOS1HLWZ1NE93SE9ZT1c4Qmd4T1lmZFdDT01tTHRlbzVERUMySTd4NHBIemZLSFlGVGhVSnNqMkdjT1Zwd2ZJT2kyRHpEX3Q2X00tSTExQXZXWDhlWGk0ZGREYmhaUndZYmlNVHN0YVZvbmlFbzFQVWZDWlJWQUpjT0dYaVhveFR0LUQ4VjV1UmtudUJTbkJ3cQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">CELECOXIB</span> <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOERrNHNYTGpjczNBZUljMmJIaGdUMEx5LVRNeU93emZHS190bi0zeGN0VjF5NjFQYTA0WDRZUkVDYmI3NlJDZk8tYmJsY0NiT3pRMDR5STh4V2RMRXhHbFhKTGJxLTdWTnFXNVNnRHdaMklWOS1HLWZ1NE93SE9ZT1c4Qmd4T1lmZFdDT01tTHRlbzVERUMySTd4NHBIemZLSFlGVGhVSnNqMkdjT1Zwd2ZJT2kyRHpEX3Q2X00tSTExQXZXWDhlWGk0ZGREYmhaUndZYmlNVHN0YVZvbmlFbzFQVWZDWlJWQUpjT0dYaVhveFR0LUQ4VjV1UmtudUJTbkJ3cQ?oc=5)
 
 ---
 

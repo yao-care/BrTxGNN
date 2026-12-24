@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Hyaluronidase. 10 indicações previstas."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Hyaluronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hyaluronidase?">
-<strong>Hyaluronidase</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Hyaluronidase</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Hyaluronidase com as 
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (21)
+
+### [Caspa e descamação no couro cabeludo pioram com estresse e água quente, explica a SBD sobre dermatite seborreica - Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Dermatite</span> <span class="news-indication-tag">Dermatite seborreica</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
+
+---
 
 ### [Anvisa aprova novo tratamento para crianças com dermatite atópica moderada a grave - Pais e Filhos](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkZ0T2RpQnVDeGdKWXJOaEoyN1h4eW1yRWktRkpVOXVtUmF4WmZ0RnRTUHN4cGFQRWpxX09WMmdhS1RrZWdpcW1rbV9PaFZxNmRIMVdOTVRKMWdqTUpoMG9CcUJ1eDRYa1dvN1V0ajJKbktRSkVveGF4SGU2QjlkcW1WT0VkNnVTLVRtZVZRUjIzNUlOc0RBaHpkd3BuLTFab1NDdTlnQmxWVGpONzY1bVNpWEhYZ2NqMUE?oc=5)
 

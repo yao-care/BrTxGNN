@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>39 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>41 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <li>Síndrome de Tourette (Tourette syndrome)</li>
 <li>trichotillomania</li>
 <li>schizophreniform disorder</li>
-<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 transtorno bipolar</span></li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
 <li>transtorno afetivo maior (major affective disorder)</li>
 <li>Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -41,7 +41,37 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (39)
+## Notícias relacionadas (41)
+
+### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
+
+---
+
+### [Dificuldade de concentração em adultos pode ser TDAH? Veja quando procurar avaliação e o que levar à consulta](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5Ock1xR2FmNUNPUmxpWmFQazNVd0xiSWVKY3BGeHpraU9ReDlPVG1WdW9PSjVjRnB4NTBnSXh4NmFjMUEwZnFLenlzX3dDalY5RUVDcndSWmd0cEdFcXpDQ2VRTm1qd1lwM2VGUE9KZXY2azlDRGRDRHpoY1BZOS1UWGhLRkxBbjFnRXpfU0VvbFJhUm5wNXJ1QUcwSlphdWVSQXJMVjBoT2xKVE1XZzJzbDhZRXVXS1BEQ21jRTlsVmxhYmVIZVFwN1BLZVNHd0FGdW53SXFESDA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [istoae.com.br](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5Ock1xR2FmNUNPUmxpWmFQazNVd0xiSWVKY3BGeHpraU9ReDlPVG1WdW9PSjVjRnB4NTBnSXh4NmFjMUEwZnFLenlzX3dDalY5RUVDcndSWmd0cEdFcXpDQ2VRTm1qd1lwM2VGUE9KZXY2azlDRGRDRHpoY1BZOS1UWGhLRkxBbjFnRXpfU0VvbFJhUm5wNXJ1QUcwSlphdWVSQXJMVjBoT2xKVE1XZzJzbDhZRXVXS1BEQ21jRTlsVmxhYmVIZVFwN1BLZVNHd0FGdW53SXFESDA?oc=5)
+
+---
+
+### [Janones Relata Dificuldades Com TDAH. - Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+---
 
 ### [TDAH aumenta sintomas nas férias escolares; veja como diminuir - Bons Fluidos](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRXZFYXNDMmhXVXNTVjJEM1Jzb3FPR3lFVzIyT09jbF9vYnBZbEY0anlRamI3ZzhreHNVT253cFlGRVJkRDdsNGRfV1paaEF6NHloaU82RXZibkVFZEZydGFzaWxJWEp0WkFhYVh2WVB0NFlpRGxOWkJVTUF3blQ0Y01Zb29EckdQNTJ0Y0ZITzVQQ1ZyYzlFX0p2c3pKZldVRlE2V2szVnRqbHJSSHdhOGJaX2ZwRTlaRGVSeXRzN0ZHam1nakloR0Q1Z1Jadw?oc=5)
 
@@ -420,16 +450,6 @@ Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxP
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
-
----
-
-### [Subtipo de depressão ligado ao sono atinge 1 em cada 4 em estudo; remédios comuns são ineficientes](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
-
-2026-11-24 <span class="news-indication-tag">transtorno bipolar</span>
-
-<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
 
 ---
 

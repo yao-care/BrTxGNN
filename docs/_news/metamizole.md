@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Metamizole. 9 indicações previstas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Metamizole?">
-<strong>Metamizole</strong> tem atualmente <strong>38 notícias</strong> e 9 indicações previstas.
+<strong>Metamizole</strong> tem atualmente <strong>40 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Metamizole com as not
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (38)
+## Notícias relacionadas (40)
+
+### [O Juke de 2027 não leva uma gota de gasolina](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [SAPO](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
+
+---
+
+### [5 dias sem uma gota: moradores de Matozinhos fazem banner e cobram a Copasa - Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+---
 
 ### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Bimatoprost. 10 indicações previstas."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Bimatoprost?">
-<strong>Bimatoprost</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>Bimatoprost</strong> tem atualmente <strong>28 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Bimatoprost com as no
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (28)
+
+### [Pílula experimental contra calvície alcança resultados positivos em testes de fase 3 nos EUA - Porto Alegre 24 Horas](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTNYX3NlNGVNSWJWU0JlSjltZ2hCTy10WDduV3ZtbmY2eUtwd0hScks2S1ZEdW51bUVLMmkxNzVUX0JyZWNJLVpTbHhlMDdDQjdHLTZiTkhITVRET0hBSXVReGRvRWdDNXNnNng0Z29NT2pYbXNVWFplakJzSHZmMWtzMVZXYVAzblB5UEQxcWMzUFc4V0cxWjdyU0FPNnRKRXJMRUdWNHJDWFpYMEpsUUdHMGZmaFpEc0JySnc2bFNhUlNuWUdNQ2M4cUtTQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Porto Alegre 24 Horas](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTNYX3NlNGVNSWJWU0JlSjltZ2hCTy10WDduV3ZtbmY2eUtwd0hScks2S1ZEdW51bUVLMmkxNzVUX0JyZWNJLVpTbHhlMDdDQjdHLTZiTkhITVRET0hBSXVReGRvRWdDNXNnNng0Z29NT2pYbXNVWFplakJzSHZmMWtzMVZXYVAzblB5UEQxcWMzUFc4V0cxWjdyU0FPNnRKRXJMRUdWNHJDWFpYMEpsUUdHMGZmaFpEc0JySnc2bFNhUlNuWUdNQ2M4cUtTQQ?oc=5)
+
+---
+
+### [DGAV alerta: Medicamento para a calvície pode ser fatal para cães e gatos - Veterinaria Atual](https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5)
+
+---
+
+### [Pílula contra a calvície apresenta resultados promissores e pode revolucionar o tratamento da queda capilar - Rádio Sampaio FM](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHp5OWFJcnYxaXB4dVdsbDRZSGtnalJnSUxxVXRSSnItOUhNX05UNHpIYjJvbV9aSDU0T3Q4SlJhR0ozTUN4YjJUa3hmSEx6T28zb1YzNlZaNFdjTFpIeDZSNm9Qc2tvZXRhYm40SmxpTmN5U00wVWxNVWpiVmprTmNqcDUxS1J2QnppTloxdEVFLUtYc1dfMmZiRjFidzEzY2pkdDVpTGJCMVo3ZmlhcjZOUFRtZVFyd3BQRlFvYXBhZzl4VDY0VWw5YXd4MVo1TXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Rádio Sampaio FM](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHp5OWFJcnYxaXB4dVdsbDRZSGtnalJnSUxxVXRSSnItOUhNX05UNHpIYjJvbV9aSDU0T3Q4SlJhR0ozTUN4YjJUa3hmSEx6T28zb1YzNlZaNFdjTFpIeDZSNm9Qc2tvZXRhYm40SmxpTmN5U00wVWxNVWpiVmprTmNqcDUxS1J2QnppTloxdEVFLUtYc1dfMmZiRjFidzEzY2pkdDVpTGJCMVo3ZmlhcjZOUFRtZVFyd3BQRlFvYXBhZzl4VDY0VWw5YXd4MVo1TXc?oc=5)
+
+---
+
+### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBtM1RQeWtEV3pGbVVWblRvVG9TdGFza21CYmpVWWNTNmRYWFhjQVpaT3Eyekc1ZFF3cWViajdoc2x1dWdqQUxrVEg1U0xTT2wyMmcxS29QOXlRTC1UaFJMQ1MyZXk4dV9kb2JORU1EUDNlSlA5OUFTNTFHR2F5OU1jYXBxNHJiVUZPa2pDeVY1dlJOLTgySUJHTHpBMWUtSkxvMWxaMkUwb2VaT2NSU1NTWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBtM1RQeWtEV3pGbVVWblRvVG9TdGFza21CYmpVWWNTNmRYWFhjQVpaT3Eyekc1ZFF3cWViajdoc2x1dWdqQUxrVEg1U0xTT2wyMmcxS29QOXlRTC1UaFJMQ1MyZXk4dV9kb2JORU1EUDNlSlA5OUFTNTFHR2F5OU1jYXBxNHJiVUZPa2pDeVY1dlJOLTgySUJHTHpBMWUtSkxvMWxaMkUwb2VaT2NSU1NTWQ?oc=5)
+
+---
+
+### [Veradermics avança em testes de fase 3 para pílula contra a calvície - Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
+
+---
 
 ### [Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
 
@@ -51,6 +101,26 @@ Esta página combina as indicações previstas por IA para Bimatoprost com as no
 <span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5); “alopecia androgenética” → indicação prevista «genetic alopecia» (L5)</span>
 
 Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
+
+---
+
+### [Calvície cedo: por que o transplante capilar em jovens pede planejamento - Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
+
+---
+
+### [Fim da calvície? Pente elétrico faz cabelo crescer em 28 dias - Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
 
 ---
 
@@ -251,16 +321,6 @@ Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV0
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Exame](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5)
-
----
-
-### [Calvície: pente desenvolvido na China supera minoxidil e finasterida em testes com ratos](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5wYnNPUTlGQVpLM1pyLTcwUGxjUkpJdG9wOUI5R01UMEhNQ0FjbzZNQkl3OHVMR2tLZnRhUGgxTGEzcEhmNzhFWXVQME16SVBOazFEQ3E4UmFBYTJxWGgxRWozX0tVN2xxandWUUp0ZUh2U1RfcFV2TF93RThGakM3QzNLZmFTRWxPR3I4M3RYeGF6QlVaTmtFNERFTjllZ0dUVXNNSHoxRFczZTI4VFQ3NGhVMjd3YjFQQkxR0gHMAUFVX3lxTE1wcGxxMFJ1M29oNmxVa0tlQU5ZVG1BbzRUbDMwZGtpcU9BMHVvY2d4YVhHNmFfN3ZOa2p1NEozOUlrLVhOSTZwS3VFaTJpV0VOdzhNbWEtVDVRVXlBekpmLVc4UkhKSFZjei1seWNBXzZzM0ZnZWdsOEJ3QjdkU2tmLWdqU0dCOFlDYlFzaUQzcmNRRkp4cnFRSC03UUVqWUdHRUJveU9PcVE4d0s1WUVvT0gxbENmSHo1WWd3MXd1N1kzYTM3QTFoX0tQNQ?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5wYnNPUTlGQVpLM1pyLTcwUGxjUkpJdG9wOUI5R01UMEhNQ0FjbzZNQkl3OHVMR2tLZnRhUGgxTGEzcEhmNzhFWXVQME16SVBOazFEQ3E4UmFBYTJxWGgxRWozX0tVN2xxandWUUp0ZUh2U1RfcFV2TF93RThGakM3QzNLZmFTRWxPR3I4M3RYeGF6QlVaTmtFNERFTjllZ0dUVXNNSHoxRFczZTI4VFQ3NGhVMjd3YjFQQkxR0gHMAUFVX3lxTE1wcGxxMFJ1M29oNmxVa0tlQU5ZVG1BbzRUbDMwZGtpcU9BMHVvY2d4YVhHNmFfN3ZOa2p1NEozOUlrLVhOSTZwS3VFaTJpV0VOdzhNbWEtVDVRVXlBekpmLVc4UkhKSFZjei1seWNBXzZzM0ZnZWdsOEJ3QjdkU2tmLWdqU0dCOFlDYlFzaUQzcmNRRkp4cnFRSC03UUVqWUdHRUJveU9PcVE4d0s1WUVvT0gxbENmSHo1WWd3MXd1N1kzYTM3QTFoX0tQNQ?oc=5)
 
 ---
 

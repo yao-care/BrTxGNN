@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre hemofilia (hemophilia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hemofilia (hemophilia). 15 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hemofilia (hemophilia). 18 notícias, 2 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tem atualmente <strong>15 notícias</strong> e 2 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tem atualmente <strong>18 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «hemofilia» e l
 </ul>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (18)
+
+### [Anvisa amplia uso de remédios para lúpus e hemofilia - TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+2026-12-22
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+---
+
+### [Anvisa amplia indicação de medicamentos para crianças com lúpus e hemofilia - Francês News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI5ZXQ3UjlBVUFoM1NoLUFNT2ZnWVV3bGlrTVBjZ2x5bUcxcE1Ea3c2UWQ5YnZMWW8zRnVNU09QLWJWcmNLQUFqZ0lqRWdwQXFlVVZqRjd0czNvTHVna0NrR004UUZkX2VIZnZwOGF6WGdNQkRoNi1RTjZ6cktyNFNvMjBkWEpfc1MxNFdSRlBMcHVSaERJeVVHRWZWckpXeVZBWnR6dmtSZTQ5U0VseU04a0NSanNZSFlxMy03ZmdLQQ?oc=5)
+
+2026-12-21
+
+Fonte: [Francês News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI5ZXQ3UjlBVUFoM1NoLUFNT2ZnWVV3bGlrTVBjZ2x5bUcxcE1Ea3c2UWQ5YnZMWW8zRnVNU09QLWJWcmNLQUFqZ0lqRWdwQXFlVVZqRjd0czNvTHVna0NrR004UUZkX2VIZnZwOGF6WGdNQkRoNi1RTjZ6cktyNFNvMjBkWEpfc1MxNFdSRlBMcHVSaERJeVVHRWZWckpXeVZBWnR6dmtSZTQ5U0VseU04a0NSanNZSFlxMy03ZmdLQQ?oc=5)
+
+---
+
+### [Anvisa amplia uso de remédios para crianças com lúpus e hemofilia; entenda](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTERRWDVLZ3hSNHBmRG9kVGhhZHFzQ1E0MG9abVJ2cWVPMnlhX2pFVjJpNHdzelMxeDZ5LTEwcm5SUGtQXzVDazdmckZlZVFMSGlUNjFBcTNaVENTOWpBR1VNUUNnelBWakZXSFJFRFlJNm5ETWdVSVBLRnJFdS1PbWRwRzBWTEkyR2gtUVJhZ1hjUndPa1pMSWlGNWhrSzRYcmFGQnR2OWZSY3pIM0FZ?oc=5)
+
+2026-12-21
+
+Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTERRWDVLZ3hSNHBmRG9kVGhhZHFzQ1E0MG9abVJ2cWVPMnlhX2pFVjJpNHdzelMxeDZ5LTEwcm5SUGtQXzVDazdmckZlZVFMSGlUNjFBcTNaVENTOWpBR1VNUUNnelBWakZXSFJFRFlJNm5ETWdVSVBLRnJFdS1PbWRwRzBWTEkyR2gtUVJhZ1hjUndPa1pMSWlGNWhrSzRYcmFGQnR2OWZSY3pIM0FZ?oc=5)
+
+---
 
 ### [Hemofilia A: Anvisa aprova Frehemgo para prevenir sangramentos - Agora RN](https://news.google.com/rss/articles/CBMib0FVX3lxTE43SGVCVENvbHdoeG1Mc3pmWUpxT0ZON21aQk5iR19nMUxaMWg0NG5uVXZPSmoyaE1qX0hHWlFWd0xoSHpkdUc5VzFEamdhRENPV3d4eFVxdmtlSnFuS0FhZXQ5SE1DSWs2OVA2dVZtUQ?oc=5)
 

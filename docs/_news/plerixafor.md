@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com PLERIXAFOR. 6 indicações previstas."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notícias sobre PLERIXAFOR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre PLERIXAFOR?">
-<strong>PLERIXAFOR</strong> tem atualmente <strong>42 notícias</strong> e 6 indicações previstas.
+<strong>PLERIXAFOR</strong> tem atualmente <strong>47 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina as indicações previstas por IA para PLERIXAFOR com as not
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (42)
+## Notícias relacionadas (47)
+
+### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
 
 ### [Adolescente com leucemia passa por drenagem pleural após pneumotórax em Teresina - Jornal Diário do Povo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21JN09yd010UXgyUV94bnZQNElmVHQ2bTJQZ2ZLcVpqdTlKaHhhWHlTVTJ0VFBFSWJpTTdvb2diOUg2YXRoWnNteXJnSXpKdkFGV2E4QzFKa3BPQU5TV3JveVJLMmVzV09NR3liQ0llZ0FlZVo1LUNWY3BFQTlaZVlhVWpTMDlwZmlXa1k5SFdKSE5pcFN0TUlSS3I3b09xVnFKRWtCRDBVYzlmQ3Zja2xMQ01uUm80RFFQcnBB?oc=5)
 
@@ -130,6 +140,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmRpRjR
 
 ---
 
+### [Prontuário de Deolane detalha sequelas de ataque de abelhas e bronquite após incêndio em presídio - Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [Portal 96FM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUxyY2xkcnozNGRadmRUdFpTRFNFU1BwWDlDWGRWUnVySXA2a19Za0hqbzZEREFWOGNBRXNUM0xiSDhSdHZ2b3EyRlp4RnZoZ2lNb0NMTHBxTWNxZkNpOElPYTBSWVAzUnRNSDh2RlhqdldkcWRZR1FkMzRuWjJhaVMzdUFETjY5Q2hDdW1Fa2xuejRkM2VvbW1SU21RQ2ZQYUJ1ZmlQY2FLTjVvRzI0dU8tcVE3RHBHbUJwa1JYYXJGZTN4?oc=5)
+
+---
+
 ### [Os exames de sangue de rotina são suficientes para detectar leucemia?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJtRWVtdHprcDliT2h5UUdIYXA5OFNNRFlxMjUtUWd1a2lMZkFrdWlFdTI2NHcxMTJ0akpkLVg3aTV2ZVJHSXJyQzBYWE9ISGJvS2ZQRlRJeHA4SEpIaV9yMlBNRkpZNXROQ21SZlZxa29lVXpWWVF3OVVXcEx1VG5QQQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">leucemia</span>
@@ -140,6 +160,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 
 ---
 
+### [Câncer no sangue: reconhecendo os sinais, sintomas e causas da doença.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGg5b0dwT1JfR3N3VkRYSk80emN5NGRwQzdfVUdRbFQxQ3dMOVNWOElnakN4UFRjLXQyR05Ndi16VHM0MGZ6WFNvSHlrZEViNzliOTExbGZFSGxScUYxejhfRHI3ZW9icTNxRERMWS1jTFNKaXVOMHFZOC1YdDdaekxnYjhRWnM?oc=5)
+
+---
+
 ### [O câncer no sangue pode progredir rapidamente, então por que ele costuma ser detectado tardiamente?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
@@ -147,6 +177,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWFTbnJ
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjdGc2hIN3VDR2g5azlPVWRwSEVZZVJRMmNyVFdzRjRFeDNOa2hrVk1Bd3VZdWdYanVUUWlKRENUMDJwMUNQQ1RyTlUtZ1RuZTU0Yy1wS1Vrd3oxdy01eVdIdF9UNWxncWhkbTNCY1o3RnRfQThrWUtCSzAyQ3NhcU9uanV0WWZFQmxKU2tnN1VxUQ?oc=5)
+
+---
+
+### [Especialistas apontam sinais de alerta da leucemia que muitas pessoas facilmente ignoram.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkFHenNWY0FmYzR6WDJXd1FVUE0waVRrdUY5YzFnMmJXWEx4U0U3b1c3WEZlUVR2MUV1a3dOS0ItVzQ5SFU3QkZjVW5ORkZZVHRaWlVybG96bFFWZFNRZUFxdEU2Rm9Ec2dFYVE4dzc0eWpFbnVWanBWQ2xXU0FRRkd2c0NUWUFxdVd2TEI1UTFjaTd4WDM3ejI1cnNaTi1ZWUlN?oc=5)
 
 ---
 
@@ -187,6 +227,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTFdQUkR0UlpqcDB
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L5)</span>
 
 Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2RxU2wydHlmNmxCVTdRX2JNdEU5Yzc0OE0zamg5dk12OFZxQmN6WUk3U0xjZklKSTdiTk9Walhfamh5WW82THdJd3BuczVsTWJJYTVZRm5jQnJSS2M3R012VmNCOEtWR3BJV0dmektlZG1YMmhpeU5YYUdaYzAwMFJVNnlrel95OXBuOE5aX3pESUk0VDl4VjhzRGtfZjV6bUJmZ240bTg5a2o1Y2h3NEdmUEtTZGxfNGtjWUl5bmvSAcYBQVVfeXFMUDFIY05RNlZlbW8teklqUHptOTlLZzBXMlVhQ3lTLWMyam9NbHcwVW9WYnVDUXEyQXhnMXNzX3dRaDcyTVE5N1NpXy1sVUpGVTVsMmhWWVpIeHBVUHhUaGZQUzFHdzlfT1lpS0Juc3lGZnRXQ3NHblRMR1VkWnNhaEJDVmlydHpidmlidFRJTWlFY2dTcEQzUGhKT1M1blktb0VGekdaQmdqeWhkU0o3N19PT1lvdC1GUDktOWlNdDgzalcxMTVn?oc=5)
+
+---
+
+### [Província do Bié inicia vacinação de 120 mil aves contra Newcastle e bronquite infecciosa - RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bronquite</span>
+
+<span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
+
+Fonte: [RNA - Unimos o País](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FNX3gzMm5Kc2Fjd2J3MXo5d3BXTEVHQ2xsQ0RTNVhrWVpIUEVtTmtJcjZEQVBPLXpvcnQ2RnhaaTRickg2djg4SDAweDNKazlUYWtwc0pVeGN1c0o1VllrcnhiRWZ6b3hfQ0MxcXoxOFlicERCX1RVX3hOWTFvYmNVVGxjbjJ0ci1BaDNTODBZMjI3TWk2dE9Dd1ZWbkQwb1dYVWNRSEcxWFY3SHhNU0hSeGp6VHN4ZTFaaEd2NHk?oc=5)
 
 ---
 

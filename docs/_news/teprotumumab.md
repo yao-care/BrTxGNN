@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Teprotumumab. 10 indicações previstas."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Teprotumumab?">
-<strong>Teprotumumab</strong> tem atualmente <strong>7 notícias</strong> e 10 indicações previstas.
+<strong>Teprotumumab</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina as indicações previstas por IA para Teprotumumab com as n
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (11)
+
+### [Manchas nas pernas e sol de verão: cuidados para quem tem varizes ou fez um procedimento recente - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHN0ZnNJa3FXSVM1RC10MXVrN3N1ZHM0QWJQUFBzd0NJN3Jwb0dmYUpkNFl3Y3dRRjNHX2lneERGdFRpQTItNE1nTWo0ZElZSFh0V2tSZVFNdHZwRzh4M1pSWU9abG1Yc3FERTh1OHJ4U1hBQVNuMnMtNGpFOWh5d0xxdzh3UTl2clR0dTM3bWhTWDJaalRLOFo2TmljeXZPdjg4V2NfN05IRVlydlhXNFJGRkpCQWdXSmx6cFVFR3hESHhYQUs5dkxGcW5vV2E4S3ctSkg4WQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHN0ZnNJa3FXSVM1RC10MXVrN3N1ZHM0QWJQUFBzd0NJN3Jwb0dmYUpkNFl3Y3dRRjNHX2lneERGdFRpQTItNE1nTWo0ZElZSFh0V2tSZVFNdHZwRzh4M1pSWU9abG1Yc3FERTh1OHJ4U1hBQVNuMnMtNGpFOWh5d0xxdzh3UTl2clR0dTM3bWhTWDJaalRLOFo2TmljeXZPdjg4V2NfN05IRVlydlhXNFJGRkpCQWdXSmx6cFVFR3hESHhYQUs5dkxGcW5vV2E4S3ctSkg4WQ?oc=5)
+
+---
+
+### [Viagens longas de fim de ano: que cuidados quem tem varizes deve planejar? - Sala da Notícia](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlJqTVllWnh1dU5yMl9IVHBuaEFWWHd6eHNwMnZ6dkpXMXNpYVlRTVhkb2NOaEVjRzY4NFRqRjdQSC1uRkNULWFxYTYwZFRTR0gwQnRIZFBhMzZNSjh1WHZsX3BrWkdzRzVxOHQzeFFjODN1eFM0bmxLV3h0cmhyZ1JlMHNWb1A5N2RKOU5CWmZEQ3ZPMjFLQjd2NTFqZ09TMG84RWhoU2F3azMxM2RESFBVM0wyUl9WWi1FREQ0cw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlJqTVllWnh1dU5yMl9IVHBuaEFWWHd6eHNwMnZ6dkpXMXNpYVlRTVhkb2NOaEVjRzY4NFRqRjdQSC1uRkNULWFxYTYwZFRTR0gwQnRIZFBhMzZNSjh1WHZsX3BrWkdzRzVxOHQzeFFjODN1eFM0bmxLV3h0cmhyZ1JlMHNWb1A5N2RKOU5CWmZEQ3ZPMjFLQjd2NTFqZ09TMG84RWhoU2F3azMxM2RESFBVM0wyUl9WWi1FREQ0cw?oc=5)
+
+---
+
+### [Varizes podem se agravar durante a maturidade e exigem cuidados ao longo da vida - CBN Ribeirão](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTVnTk5ueEtMSjlOOW90Vk14UGhfMmlEelNrNFEybzA5UHhxLTlmQ1YwUWpnMmNYaG9qQkFMRWdzaVE1aVdnRzhsS0hTMzF4cHNubXo3M05MUEhvRlFqeGp0Wi02cWxyLVNYQ1RfUHlGLVpoTHlEZ3RRdFhYOXZfaC1McTdWSGcydlFRRm1UVkdILWxRYzVJX0FJUFRlSkZiRFJXeE1IQnhIYjlz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [CBN Ribeirão](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTVnTk5ueEtMSjlOOW90Vk14UGhfMmlEelNrNFEybzA5UHhxLTlmQ1YwUWpnMmNYaG9qQkFMRWdzaVE1aVdnRzhsS0hTMzF4cHNubXo3M05MUEhvRlFqeGp0Wi02cWxyLVNYQ1RfUHlGLVpoTHlEZ3RRdFhYOXZfaC1McTdWSGcydlFRRm1UVkdILWxRYzVJX0FJUFRlSkZiRFJXeE1IQnhIYjlz?oc=5)
+
+---
+
+### [Feira de Santana vai credenciar prestadores para tratamento de varizes pelo SUS - Relata Bahia](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXMxUDJVbjE2SFdJWFZkSjJWSjkyRkxLOE9McTFJNW1FVE5jN1cwWG13aXJqd1JndDI2eHFvSkpkRV80NU5FOHRpZXoyM1FadmhsR0plZ2hheExMZm5mZmlOOFRQWUctQ3I4WFhoNXBZb0JpUTE2ZHpBUHA5MVZFckkxRVhkVThUOU91UEFINmpZS2duZ0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Relata Bahia](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXMxUDJVbjE2SFdJWFZkSjJWSjkyRkxLOE9McTFJNW1FVE5jN1cwWG13aXJqd1JndDI2eHFvSkpkRV80NU5FOHRpZXoyM1FadmhsR0plZ2hheExMZm5mZmlOOFRQWUctQ3I4WFhoNXBZb0JpUTE2ZHpBUHA5MVZFckkxRVhkVThUOU91UEFINmpZS2duZ0E?oc=5)
+
+---
 
 ### [Mutirão de Varizes realiza primeiro dia de atendimentos em Piripiri](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmFmLTRVSFUtZmZ2WF8zdXUwNEM0eVZHdE1rZm9TUlFQRkEwQ2VHX3ZIZ2NEUUhlUWxTS0lvT2xDV2JQZzc1bDJLci1ndDFQSnN4cUZYS3p5ZkxhcUQ3NGJBRllObkgwblpVZ2VGSmdJdlRKVmFoWVdQaENXVnc4azNNME9ZZTFGM0l4cEVKZkFYTDBKQzcwUVlIc194cXFaaUJ4S2JRMUQzai1KcW9oa3lR?oc=5)
 
