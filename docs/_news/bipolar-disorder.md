@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre transtorno bipolar (bipolar disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 6 notícias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre transtorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre transtorno bipolar (bipolar disorder)?">
-<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>6 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipo
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (6)
 
 ### [Renata Del Bianco revela transtorno bipolar, e Fran Almeida revê cena em que chama Duda de ‘submissa’: ‘Errei, admito!’](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
 
@@ -78,14 +78,6 @@ Fonte: [BH 24 Horas](https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM0
 2026-12-02
 
 Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### [Subtipo de depressão ligado ao sono atinge 1 em cada 4 em estudo; remédios comuns são ineficientes](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
-
-2026-11-24
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dYV21aT3JRcUgwall1eTlza19yb0dRNUJqNGc0a2cwTFZmSmxJMXdQdy1UOVAwd2hOdEdWdUprcU5tX3hxOWJxUm5ObG1TSnhjQ3B3VTRZbzZ6YjEtaXpYaDdMSWdQaU5SWXBfbS1OYnViNGN6cDBoT3RNdnNZLWNlTVozVk0xV01sZm1JLXRmRllxWjZJNUFKZXZmM2xsOC14NjgxN3dVUkl1WVdDdkR4aHdPY2VIdzhYX29CT2M?oc=5)
 
 ---
 

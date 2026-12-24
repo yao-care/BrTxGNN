@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com RAMIPRIL. 9 indicações previstas."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre RAMIPRIL
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
-<strong>RAMIPRIL</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
+<strong>RAMIPRIL</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
 
 ### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
 
 Fonte: [Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
+
+---
+
+### [AVC hemorrágico aos 13 anos: entenda o caso de Arthur Singer](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGp4Q19NVzZGOXM0NHhTcmZrUjZHUGMxeVludzAxSjktTTV0eUZBYnlwZ3ZzRnJ2MW9GR2pMbFhwbmJqR0pzbm9hTG5SMU5GNU92U0ttTnJTX0FzLVBtMGxMMGtzZFRYMFNDZC1XSHMxX01JYmVacU1LX3B4dldBajRJWXNWWmNhS25lOFY1bWI3eWhiMnBCQWdrUTJSNFAyZVMxZmY2M3QxYjFzR1F1RXN4S3MwdmItOXlmMERaVG5fQ0VySmh6czVsbk5lcFdGc1dVZ0tWN1BLMEE3aXpFZkZPSDM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGp4Q19NVzZGOXM0NHhTcmZrUjZHUGMxeVludzAxSjktTTV0eUZBYnlwZ3ZzRnJ2MW9GR2pMbFhwbmJqR0pzbm9hTG5SMU5GNU92U0ttTnJTX0FzLVBtMGxMMGtzZFRYMFNDZC1XSHMxX01JYmVacU1LX3B4dldBajRJWXNWWmNhS25lOFY1bWI3eWhiMnBCQWdrUTJSNFAyZVMxZmY2M3QxYjFzR1F1RXN4S3MwdmItOXlmMERaVG5fQ0VySmh6czVsbk5lcFdGc1dVZ0tWN1BLMEE3aXpFZkZPSDM?oc=5)
 
 ---
 

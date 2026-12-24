@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com VELPATASVIR. 10 indicações previstas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre VELPATASVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre VELPATASVIR?">
-<strong>VELPATASVIR</strong> tem atualmente <strong>3 notícias</strong> e 10 indicações previstas.
+<strong>VELPATASVIR</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para VELPATASVIR com as no
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Carga viral da hepatite C após o tratamento: resultados de RVS12 - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXQ5NmV1cFpiM3FTbi14MHhRdDhMMFVWNFNpbnNDMmNudWEyV3E0ZlpNdGZKV0tFTThWd2Yzbng5ajdSVEpTYlJWZlBKWDRMaXNLN1NVdEhXd2drRzBPelBYWHlkMnRVQmlIR3d5S1RzTEJja0N3Q1JHaDFZNzJ2ME1tOXNpZW5VVFFmNG9URldocVFBTXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hepatite C</span>
+
+<span class="news-basis">Relação: “hepatite C” → indicação original</span>
+
+Fonte: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXQ5NmV1cFpiM3FTbi14MHhRdDhMMFVWNFNpbnNDMmNudWEyV3E0ZlpNdGZKV0tFTThWd2Yzbng5ajdSVEpTYlJWZlBKWDRMaXNLN1NVdEhXd2drRzBPelBYWHlkMnRVQmlIR3d5S1RzTEJja0N3Q1JHaDFZNzJ2ME1tOXNpZW5VVFFmNG9URldocVFBTXc?oc=5)
+
+---
 
 ### [Ufam oferece gratuitamente medicamento para prevenir infecção pelo HIV em Manaus - Portal do Zacarias](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlA0OHg5aENMOVFYNzQ4TDlWY21Tdk9yLVFpSXROMUFTOHRPUE1ySGkxZFFLbFF6ckxMVmdVOE5RTUdLcUhxWnJNNktkN0RfX3hnWWgyOVA1ZXRBMGREWTYtcnRMcjFKLVhLdl9ZR0x0WDc1VnYxelBxRHh4eTUzbGxNblpUYWNFRVFIcUJnNnFNZGwxdGZyVUlESEsxOUJ0cFc3QXg2Yll5WFhJVXBPdGIxSE1Tamh2clBKLUMzZWo4SWhi?oc=5)
 
