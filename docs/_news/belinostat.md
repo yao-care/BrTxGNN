@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Belinostat. 3 indicações previstas."
 permalink: /news/belinostat/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Belinostat
@@ -36,6 +36,16 @@ Esta página combina as indicações previstas por IA para Belinostat com as not
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS - Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Pembrolizumabe</span> <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+---
 
 ### [Menino de 10 anos celebra fim da quimioterapia com carreata em Rio Preto após superar tumor cerebral - Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
 
@@ -524,16 +534,6 @@ Fonte: [Blog de Daltro Emerenciano](https://news.google.com/rss/articles/CBMi0gF
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDZqSFhhQVBoazRuSWdMUVRMeGVuMTFmYWIza00yVXl0Q1ptUDAwaE5QY3BUNWtENmo3QzZuSkNIbC1ZZVo2LXlJdGo3dkEyTVlZNEg2MnFuYjdOamtFTXBvR2R1em5jSE03WW9YakJtOWJnUUd1Qy13OGZnY3I1bmF4QlBWWmpEXzZYdVRIRGpBRTFuamFnbk81eG1CVC1PRW9aQ3p3STU4RDA5cG9ja3lSb3FPa2tOUHlHVnhRSQ?oc=5)
-
----
-
-### [Mesmo após receber todas as vacinas contra o HPV, exames regulares de rastreio do câncer do colo do útero ainda são necessários.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmE1cUM3Q1pSdndJb09aOW9nbFc4RVJ1b2RZazZoMXpzZURMLU5fbEV0NUFHRE5mVzZsS3U2cDMta0JlNEJWZVhJR3Y0RzZMaWJULVlnbDNGMkZmUzBZVGNkN0V6eEN5aUN3VjJlR1pka2NGNUlUcTM0SnBXbzdabWV4dE96eXg3cm4yOHVOZUhxRHc?oc=5)
 
 ---
 

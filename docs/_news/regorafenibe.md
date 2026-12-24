@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Regorafenibe. 8 indicações previstas."
 permalink: /news/regorafenibe/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Regorafenibe
@@ -41,6 +41,16 @@ Esta página combina as indicações previstas por IA para Regorafenibe com as n
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS - Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Pembrolizumabe</span> <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+---
 
 ### [Menino de 10 anos celebra fim da quimioterapia com carreata em Rio Preto após superar tumor cerebral - Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [Folha de Pernambuco](https://news.google.com/rss/articles/CBMitAFBVV95cU
 <span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Diário da Manhã](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpEVkFEWkhJUzJJekpldzNyQnJ2dzdSVW5NeWRWYnR0bDV0YUpzalA3akdEQWFZWTBfb082T1VYT09pc05zS3BNZlVOZjY1cHJtVTVzV29zcjYtZjBrTUc1ZGR3Tno4bzFlaG1jZnNUVmN4RDJhS09zbTJYUk9GcDd0MG5DaFNyWGg4U2VkVnF2S1lTeWFUMW8tOFNBOFJiRDVB?oc=5)
-
----
-
-### [Ela perdeu a mãe para o câncer aos seis anos e agora vai erguer uma fábrica de remédios em Tijucas](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [CLICSC](https://news.google.com/rss/articles/CBMinAFBVV95cUxPejk1aDJySnVlaTBMVjdYc1NQcjAzRE9JYTZNOGpfelltYW05RTY1Z2pYSXI3NGFFM2lYN3NiX3o4WHRZemxBME5mQ1FiaFl0WUhmUTA0MTJ2S2loaHVfTnZOTlA4by1hU3RWb0FFOFA5bDFRcHB5OVQ3STI5NjRNWWt4a3N0bE9fZjlMbnFXSUR2Q3FVaGRsb1g3RTg?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 31 notícias, 11 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 33 notícias, 11 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>31 notícias</strong> e 11 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>33 notícias</strong> e 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (33)
+
+### [O Juke de 2027 não leva uma gota de gasolina](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
+
+2026-12-23
+
+Fonte: [SAPO](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
+
+---
+
+### [5 dias sem uma gota: moradores de Matozinhos fazem banner e cobram a Copasa - Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+2026-12-23
+
+Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+---
 
 ### [Gota D'água - 27º ENCOB: Do Entorno do Lago de Sobradinho para o Brasil!](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFUyOXYydnhtV1VoSko0N2pId09WanJCZUp3Ti0tcGlpOExKYTJOUzRmYmxZdHBWLUJ3LTFXZXBvaVdxQXVKRHMzSkxKbjZfb3F5dmQ1a1FPV3BfXzZhbjhiMlltRGl4aTh3TnhBTGY3c2dZaU5JYjRKdkZsbmJVZ2ZrY1hENjhYeS15S3MyYkpmVWhiZVdvVTl0RjhhTndQ?oc=5)
 

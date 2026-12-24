@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 33 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 34 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>33 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>34 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (34)
+
+### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
+
+2026-12-23
+
+Fonte: [Exame](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
+
+---
 
 ### [Prestar atenção no trabalho e se sentir no limite pode ser sinal de ansiedade sem diagnóstico](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>44 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>48 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (44)
+## Notícias relacionadas (48)
+
+### [Redução do Desgaste: Justiça determina teletrabalho parcial a empregada com fibromialgia - Cassel Ruzzarin Advogados](https://news.google.com/rss/articles/CBMickFVX3lxTE5oNnNMenpTSUxNaTlxdkYxX1RWdUlWbVhRMnVCUmJVaHJYLWlUNkV2R1JtbmhQVkNjemFURl8xdlpGd1AwbE9KTXl1ZXBHbzg3a3l1V1ZSM0pPcXpnQ3NaVmhKd2ZpUTBhZzE5QUlSajlXQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Cassel Ruzzarin Advogados](https://news.google.com/rss/articles/CBMickFVX3lxTE5oNnNMenpTSUxNaTlxdkYxX1RWdUlWbVhRMnVCUmJVaHJYLWlUNkV2R1JtbmhQVkNjemFURl8xdlpGd1AwbE9KTXl1ZXBHbzg3a3l1V1ZSM0pPcXpnQ3NaVmhKd2ZpUTBhZzE5QUlSajlXQQ?oc=5)
+
+---
+
+### [O frio intenso pode causar acronecrose das extremidades e choque anafilático em pessoas com doenças autoimunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">choque anafilático</span>
+
+<span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+---
+
+### [Carteira de identificação para pessoas com fibromialgia pode ser solicitada em São Luiz Gonzaga - Rádio Missioneira](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTdDUjhYZC1kQWFoT0FzUi13UEMyanFONGZzeG5td1QxdmlOYXhJV2RWZTA3aHJiZTJCTkx5R3dCalFRaXJhTzVCOTYxT2ktSEowN21ac29CNnhyRTJDa3FiYW5IYTh4c3liUGxZYnVKOWZZaGNUZnU4anNPdUNvOExmT0IxTF9NbFczSzluWFFJdTdDTXUteDF6bmFqczEzQ2FoZ0YyOE1tVHhNUUFVV3I2VUF4djFKTDFCRlBxdTFJWEpoZjh6Tg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Rádio Missioneira](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTdDUjhYZC1kQWFoT0FzUi13UEMyanFONGZzeG5td1QxdmlOYXhJV2RWZTA3aHJiZTJCTkx5R3dCalFRaXJhTzVCOTYxT2ktSEowN21ac29CNnhyRTJDa3FiYW5IYTh4c3liUGxZYnVKOWZZaGNUZnU4anNPdUNvOExmT0IxTF9NbFczSzluWFFJdTdDTXUteDF6bmFqczEzQ2FoZ0YyOE1tVHhNUUFVV3I2VUF4djFKTDFCRlBxdTFJWEpoZjh6Tg?oc=5)
+
+---
+
+### [Festas de fim de ano exigem cuidados para quem convive com fibromialgia](https://news.google.com/rss/articles/CBMingFBVV95cUxPS0lhZElsU0JMdExRN25xWncyYzNmTXRqRW1MbWtSVHB1dXU4LVIyenEtb0s5VHVDS2VUcks1RkQwUktGUXdkWXFSdmdiVk1mYS04dHVsNFBwTk9rM1QyTXVySTV6enltSEtVbmZOWDFTeHQ3UjBpRnZmQ1FITUwxTDR3bTNVWldudlFFX0thSHRka0RYVlFKN1NIRmNsdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
+
+Fonte: [niddedigital.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPS0lhZElsU0JMdExRN25xWncyYzNmTXRqRW1MbWtSVHB1dXU4LVIyenEtb0s5VHVDS2VUcks1RkQwUktGUXdkWXFSdmdiVk1mYS04dHVsNFBwTk9rM1QyTXVySTV6enltSEtVbmZOWDFTeHQ3UjBpRnZmQ1FITUwxTDR3bTNVWldudlFFX0thSHRka0RYVlFKN1NIRmNsdw?oc=5)
+
+---
 
 ### [Carol Castro culpava o salto alto pela dor, mas era fibromialgia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3MybG9Tb0xsVlVjaUExX0dWS0F4MFNON1ZCNk93ai00Ukk1N2tXdWNkOHJUOGZXaDhsR2dNVVR6ZjZlcHRfRDBrR05pa1JOMmhFN0V6WksyX1JLbS1VMkVQYVdyRDdWQVBwa1BLeEVHMWZYSXAwUHcwSmtGQldndkdsZFo3MEVBLVFYMVVIeFJOT2VlOGt6XzZpY1k?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ofatumumabe. 4 indicações previstas."
 permalink: /news/ofatumumabe/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Ofatumumabe
@@ -37,6 +37,16 @@ Esta página combina as indicações previstas por IA para Ofatumumabe com as no
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS - Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Pembrolizumabe</span> <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5)
+
+---
 
 ### [Menino de 10 anos celebra fim da quimioterapia com carreata em Rio Preto após superar tumor cerebral - Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
 
@@ -525,16 +535,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOERrNHNYTGpj
 <span class="news-basis">Relação: “câncer” → indicação prevista «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fonte: [Folha de Pernambuco](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnBmb3hsVjdSVzZCXzN6N0ZyMGdjUmVXVDdEOFVmbHp4Z0ZDc0h5TUVWQlRodFVYeHNtMTJ4T08xNm90eXIteHBkTHN0a3Z5U3RRS09lVXlyMmtKU1l2OEs0bktScjlfUjRCbW5VVEdGV0tTOFotRC16Nl9sNUlfLXNZYWFwUE02bFZIX1g3NXVuN0NoVEFXWVVnYldnbTZkdUZQeG45VUJrRTZYNjhZcVBvQ2_SAbgBQVVfeXFMTm9QZkFScU00Y0RFaWRCaGhXaTFUbFFQa1Nid0MyRmJwaXhFWmdXQnE4VjNjb2VLYmVBZGZFa2VxX001WGtIdHd3a2lveC1hUFZOVjBoTU5VZTBwUEVsWXlpQ29QRnlEaXJQNkJtT1JVaTRFSW5kQzVWZF82eXJlWFA3cmtyLWd0Y0J1Q3hVai05d181b3hseHNFRzRNQUROZ0xDQkhkXzhVOG1MVXJNbXhBWGgzM0lnTg?oc=5)
-
----
-
-### [Estudo associa refeições tardias com ocorrências de ‘câncer de intestino’ - Diário da Manhã](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpEVkFEWkhJUzJJekpldzNyQnJ2dzdSVW5NeWRWYnR0bDV0YUpzalA3akdEQWFZWTBfb082T1VYT09pc05zS3BNZlVOZjY1cHJtVTVzV29zcjYtZjBrTUc1ZGR3Tno4bzFlaG1jZnNUVmN4RDJhS09zbTJYUk9GcDd0MG5DaFNyWGg4U2VkVnF2S1lTeWFUMW8tOFNBOFJiRDVB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fonte: [Diário da Manhã](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVpEVkFEWkhJUzJJekpldzNyQnJ2dzdSVW5NeWRWYnR0bDV0YUpzalA3akdEQWFZWTBfb082T1VYT09pc05zS3BNZlVOZjY1cHJtVTVzV29zcjYtZjBrTUc1ZGR3Tno4bzFlaG1jZnNUVmN4RDJhS09zbTJYUk9GcDd0MG5DaFNyWGg4U2VkVnF2S1lTeWFUMW8tOFNBOFJiRDVB?oc=5)
 
 ---
 

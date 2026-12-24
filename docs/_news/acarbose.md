@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre ACARBOSE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Diretriz americana tira metformina da primeira linha do diabetes - O Cafezinho](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2R5MDA5bkVRQUpGb3F3ZUJDVURTYVBsS3VhU3ZPN3Y3TE1XdkpReUtObmVmM1E4dWxpdW9RbU95Q0NPY1Vxek11RzNYRGhENUJwSDVkUkgzZlhKMHctTTBMUkQ3ZnJVSk5GVkxDTGhlVXk5UGNtNERfclNHbmFOTk9kdC1QLWM4eUtJSk9NSUIyMUl6d05ETFFBbUxsNGwtc0pVMF9n0gGrAUFVX3lxTE8yRG9yYm56V0J2SVRuRVlSeUM1VVh2dE55VkxhMVlTMGRRenkxbjFDeGJEcDNWN3BSRnRpOWVHT19WdG9KV21TRENlUWxUUEwyUXpBdmtXQk5tb2ZLcTlDUnE1MEZRN1NnYnhlTFItaXFkMWxmdGowSDJlS2h1OEh4QzJJTno5dHVVOGlTRnlFaEtDQmhXbXZpYVhVcUY4bV95RGUtMkkxWW9FYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2R5MDA5bkVRQUpGb3F3ZUJDVURTYVBsS3VhU3ZPN3Y3TE1XdkpReUtObmVmM1E4dWxpdW9RbU95Q0NPY1Vxek11RzNYRGhENUJwSDVkUkgzZlhKMHctTTBMUkQ3ZnJVSk5GVkxDTGhlVXk5UGNtNERfclNHbmFOTk9kdC1QLWM4eUtJSk9NSUIyMUl6d05ETFFBbUxsNGwtc0pVMF9n0gGrAUFVX3lxTE8yRG9yYm56V0J2SVRuRVlSeUM1VVh2dE55VkxhMVlTMGRRenkxbjFDeGJEcDNWN3BSRnRpOWVHT19WdG9KV21TRENlUWxUUEwyUXpBdmtXQk5tb2ZLcTlDUnE1MEZRN1NnYnhlTFItaXFkMWxmdGowSDJlS2h1OEh4QzJJTno5dHVVOGlTRnlFaEtDQmhXbXZpYVhVcUY4bV95RGUtMkkxWW9FYw?oc=5)
+
+---
 
 ### [Novas diretrizes dos EUA para diabetes priorizam GLP-1 e reconhecem tipo 5 - UOL Notícias](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDZZN3JFeEszUGtucUdZS001UHJFYU9EaVFlOVlzRGRIeG1kTmZoQ1JzV0xIamRBTHpaUHFkN3hZSG1TZk9VY202ODUxWmZZNk5SZnBVUDloNG1DbFVQZ3FydGpyTGtQXy1YcHJCUms2dVBmQlk2XzY0Rlp3ZkxVZDhyd3BjUnlmQ0VpSGVxMUk0STVQX1R0WGEzaU9la2JyTnM3eVNQTkJyZ1lLNUZiazNmX2RfYmw2VXhORUNVS190TmhoTzgxa21vSEFaZzZ3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Salicylamide
@@ -103,6 +103,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1YyRGh
 
 ---
 
+### [Estudo não acha benefício do Tamiflu em caso grave de gripe na UTI - TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
+
+---
+
 ### [Tamiflu não reduz mortes em 90 dias na UTI por gripe grave, diz estudo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlTYUx1QTZHaW1TMDlrMUs1MVhkWWxQUFdJb0RMNnN3VGFZeGdQcEdPZElKeDVWLUNTaVJ4ODJxTmlNODdGTmpSSW56bVdaR1RBcXBFaVFYeXNhdkVIbmFYbUYwNVk5cVZINHFDWEVuZ2luWDZFcVBfVWtaODZrbE9sWVNROW1ibmFZSEwxeWZuZFlZVkVWb0xpY0lQWUlETDN5eQ?oc=5)
 
 2026-12-17 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
@@ -160,16 +170,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1d
 <span class="news-basis">Relação: “gripe” → indicação original</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTE9na0s5YWF4SlgwTDZLRWNIdnktLVRoWmdxU25FUGRQd0k4VnVUbmtfLWQ3RGZ3bDY4c3BiaW4xYkFYdU4tU1ZjSUJiWXoyLWZtTFhncExzaWUyVkRwYVlxZnJKYml1UTNCV0ZVYUVvc3FLOTNQNTMzNGl3THpTTE9hQWNSY01MdXpIY1NoSkVQcnR5ek12UlZydzdJSy1WTXJoXw?oc=5)
-
----
-
-### [Estudo não acha benefício do Tamiflu em caso grave de gripe na UTI - TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Oseltamivir</span> <span class="news-indication-tag">gripe</span>
-
-<span class="news-basis">Relação: “gripe” → indicação original</span>
-
-Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVNhVlNQVklRTGZDM2Uxdm1paFRoRDZvT0ZGMUlFcVRNdTd0eEtQR213eFRWN2c2WHZrRG9QYWlpNmtyblpRTmI2NW5RYU5GMVI0elRzdl9jZUY3b19veXJPOGJ4V1ZKUWtUSEFwVE43Qi1kYnptd0RreS1jYWdkb3RkMTRSckhPZ2dOakR5QVQ0emRlR19zd3A2ckVPSl9XMXc?oc=5)
 
 ---
 

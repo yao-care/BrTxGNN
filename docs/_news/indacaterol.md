@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Indacaterol. 10 indicações previstas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Indacaterol?">
-<strong>Indacaterol</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
+<strong>Indacaterol</strong> tem atualmente <strong>5 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Indacaterol com as no
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [O frio intenso pode causar acronecrose das extremidades e choque anafilático em pessoas com doenças autoimunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">choque anafilático</span>
+
+<span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+---
 
 ### [Não subestime a coceira após tomar medicamentos; o risco de choque anafilático é potencialmente fatal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWgwQ1hfZHNET0lvamVBY3dBQXJfRFlhT3lfTllVWVVTVFVZRFNUWm9SS3p4bXZsM1V3UVpJTVFnM0V5RW4tQzM4Qk5SZDBiZGliTzI1QTlXN2tJaGpqUm5iMGJvZDhoaGN0Y2l1YWJ1ek1ubzcteHl4eG9NOEVXZzZ6Mjk1bl81cndkZXRId0NGdTZxaUJmSHhjUl85ZFR2?oc=5)
 
