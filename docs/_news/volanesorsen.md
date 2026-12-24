@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>26 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (27)
+
+### [Impeça que a meningite meningocócica se torne uma ameaça à saúde pública.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2NVbjFYUHJvTHFuanVKcWtId1g1WWpwMS13aGJVWktNMmlVS3lSXzl4RHlScHlOSXk2aTNBQXcxSXVqZVEwUUJ1aWJiM0NOb0dCWUtWNHJxemtWQmd2emowOTlTV1pMNzdqVFFTZ2Y2YnFKSUpzOTNkRktmTnpmdnpkZmN0Tnh3NFVjamtR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2NVbjFYUHJvTHFuanVKcWtId1g1WWpwMS13aGJVWktNMmlVS3lSXzl4RHlScHlOSXk2aTNBQXcxSXVqZVEwUUJ1aWJiM0NOb0dCWUtWNHJxemtWQmd2emowOTlTV1pMNzdqVFFTZ2Y2YnFKSUpzOTNkRktmTnpmdnpkZmN0Tnh3NFVjamtR?oc=5)
+
+---
 
 ### [A doença meningocócica é perigosa porque seus sintomas, como febre e dor de cabeça, são facilmente ignorados.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
 

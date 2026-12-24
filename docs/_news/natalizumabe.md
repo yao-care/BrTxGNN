@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Natalizumabe. 5 indicações previstas."
 permalink: /news/natalizumabe/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre Natalizumabe
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Natalizumabe?">
-<strong>Natalizumabe</strong> tem atualmente <strong>3 notícias</strong> e 5 indicações previstas.
+<strong>Natalizumabe</strong> tem atualmente <strong>4 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <li><strong>Indicações previstas (5)</strong>:<ul>
 <li>Bronquite (bronchitis)</li>
 <li>parapsoriasis</li>
-<li>psoriasis</li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 doença de pele</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <p><a href="{{ '/drugs/natalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
 
 ### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <span class="news-basis">Relação: “bronquite” → indicação prevista «Bronquite (bronchitis)» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [Tratamento da Incyte para doença de pele apresenta resultados mistos em estudos em fase avançada](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zd2MwZjQtNWJFWEN6aENtU2N0bmlUaDB6ZHJWOFp3dmNfWUM5WEhoMjJydGNDM3QwUS01ZFpGQzlhQ1NWRXpLaGtRSXpBc0xoNWR4ZEg5S1VfajN1dzRuZnprM0tEY2dFY3RjcUNGMTRpYVlyT3NSdA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">doença de pele</span>
+
+<span class="news-basis">Relação: “doença de pele” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zd2MwZjQtNWJFWEN6aENtU2N0bmlUaDB6ZHJWOFp3dmNfWUM5WEhoMjJydGNDM3QwUS01ZFpGQzlhQ1NWRXpLaGtRSXpBc0xoNWR4ZEg5S1VfajN1dzRuZnprM0tEY2dFY3RjcUNGMTRpYVlyT3NSdA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>27 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>28 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -55,6 +55,16 @@ Fonte: [Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkN
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+---
+
+### [Fatores de risco cardiovascular estão entre as principais causas de declínio cognitivo em pessoas que vivem com HIV, aponta estudo - Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
 
 ---
 

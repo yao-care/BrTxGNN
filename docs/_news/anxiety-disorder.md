@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 34 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 35 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>34 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>35 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (34)
+## Notícias relacionadas (35)
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 
 2026-12-23
 
 Fonte: [Exame](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
+
+---
+
+### [Sintomas cardíacos em mulheres podem ser confundidos com ansiedade e atrasar diagnóstico - Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6ZkVYdkgycWZtZm9NaWc3eERyXy1qc29vZDlYd2M2eFZVM2tPb1lmckJWcWxmOW9sUldzRXdVd1FfdVFKdUphajNmVFJRQUExaGhETUFUNnNRU1dSTkQ3aV9iTmZyakFLcGM2ZUtVNkQ2LTE1X01VUmVPelp4LUZ5d2hLcmFfdmdBc0Q3ZHZvYUdZam1oMHdOU1J5aXVUZ0YwaklldGpfV09nX0ZHQUtRQ1QyNVF2dDk3NWx5QWxXV1VoeXNSTENMVzA?oc=5)
+
+2026-12-23
+
+Fonte: [Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6ZkVYdkgycWZtZm9NaWc3eERyXy1qc29vZDlYd2M2eFZVM2tPb1lmckJWcWxmOW9sUldzRXdVd1FfdVFKdUphajNmVFJRQUExaGhETUFUNnNRU1dSTkQ3aV9iTmZyakFLcGM2ZUtVNkQ2LTE1X01VUmVPelp4LUZ5d2hLcmFfdmdBc0Q3ZHZvYUdZam1oMHdOU1J5aXVUZ0YwaklldGpfV09nX0ZHQUtRQ1QyNVF2dDk3NWx5QWxXV1VoeXNSTENMVzA?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre doença meningocócica (meningococcal infection)"
+title: "Notícias sobre meningite meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre doença meningocócica (meningococcal infection). 21 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 22 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
-# Notícias sobre doença meningocócica (meningococcal infection)
+# Notícias sobre meningite meningocócica (meningococcal infection)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre doença meningocócica (meningococcal infection)?">
-<strong>doença meningocócica (meningococcal infection)</strong> tem atualmente <strong>21 notícias</strong> e 1 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
+<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>22 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «doença meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «meningite meningocócica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «doença meningo
 </ul>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (22)
+
+### [Impeça que a meningite meningocócica se torne uma ameaça à saúde pública.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2NVbjFYUHJvTHFuanVKcWtId1g1WWpwMS13aGJVWktNMmlVS3lSXzl4RHlScHlOSXk2aTNBQXcxSXVqZVEwUUJ1aWJiM0NOb0dCWUtWNHJxemtWQmd2emowOTlTV1pMNzdqVFFTZ2Y2YnFKSUpzOTNkRktmTnpmdnpkZmN0Tnh3NFVjamtR?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2NVbjFYUHJvTHFuanVKcWtId1g1WWpwMS13aGJVWktNMmlVS3lSXzl4RHlScHlOSXk2aTNBQXcxSXVqZVEwUUJ1aWJiM0NOb0dCWUtWNHJxemtWQmd2emowOTlTV1pMNzdqVFFTZ2Y2YnFKSUpzOTNkRktmTnpmdnpkZmN0Tnh3NFVjamtR?oc=5)
+
+---
 
 ### [A doença meningocócica é perigosa porque seus sintomas, como febre e dor de cabeça, são facilmente ignorados.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RQT1U3QTQwT0JBQzlERVFqSjdmdXM3YTN2TWpXZ0x4SVcydC1NaXdfOU1YNTQ5eEdTMU4ybS1Bb0s3dWg2V3VFdW9iX1hFOTVaNWlDY1VNeE5NS1NvZ21wUDBWOEZ3a1NjRkRrQkd4eWV3MU82a2pyamdST3ZwVHVmTlBmanNiLVpUeXp2ZzNQLWZRZTltUQ?oc=5)
 

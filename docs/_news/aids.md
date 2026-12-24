@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 25 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 26 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>25 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>26 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (26)
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -55,6 +55,14 @@ Fonte: [Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkN
 2026-12-21
 
 Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXAzS3V2eFVqTWM3UGtnencwMFJ0WnVDd0s0MHRqa3RjM1pwWnFJeDM3SEJXNGJfOE5kM3kwLVpscG5UajlsTFN5djZ3MVZ5dGhZcHlHU3dJMmdFSHBqS0ZrVUYyQUk5d3BOUkh0eWRrOVdEN2dqVE04VVg4SEJidlN2NXJkUXl2VEEtR0VRMmRjU2VyUEQ2eVMxbGpEX2pscjZVUW5aNFhseEhKZlp5SklCcjFQMXpIQWswSWtPaENPMkFoQmV1SQ?oc=5)
+
+---
+
+### [Fatores de risco cardiovascular estão entre as principais causas de declínio cognitivo em pessoas que vivem com HIV, aponta estudo - Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
+
+2026-12-21
+
+Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
 
 ---
 

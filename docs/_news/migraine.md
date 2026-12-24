@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre enxaqueca (migraine)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre enxaqueca (migraine). 8 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre enxaqueca (migraine). 9 notícias, 1 medicamentos relacionados."
 permalink: /news/migraine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notícias sobre enxaqueca (migraine)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre enxaqueca (migraine)?">
-<strong>enxaqueca (migraine)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
+<strong>enxaqueca (migraine)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «enxaqueca» e l
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
 
 ### [Novo medicamento para prevenir e tratar enxaqueca deve estar disponível no Brasil no início de 2027](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2tkRmtCZjZXMnBMaDRPS3dSX2xuZ1NfczB2WjNKR2RUcF9kQXgtS1NVVnBHRHc0eDJIdl9EWGVvREFxQ3RUZFYzRTR5T3p4RGtlVzliM01Ha2RnellhbnlpZTRRRW5tdUhQVjNRRDlyQld3S3NyU3ZVQ0x3SWEwUGZQSlZVMEVfSHlwdGhWVF83TjRveHJ3bXZlYVo1cF96VFNn0gGyAUFVX3lxTE41X1BPT3cxc3hwSHY3bmhmaWEyM2xlT0tiNUR3YWtTdkNSWnBxZW5YWEhLeW9yOWZPZGRZWmFENFduVEp0UWd3UjZiYzh1ZGRnTm5PRkViaEo5UEtjVC1XRG5CMG9meU4yQlNQWU1zNndVZkJyeDlJZUdRa1dER2NLZ3N3SGRNN1pJUjNRYzEtMFZaQ0xyYTl1a2x6azZUWnJwY1RkbVBQeXV2RV9kQ0FhRFE?oc=5)
 
 2026-12-23
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2tkRmtCZjZXMnBMaDRPS3dSX2xuZ1NfczB2WjNKR2RUcF9kQXgtS1NVVnBHRHc0eDJIdl9EWGVvREFxQ3RUZFYzRTR5T3p4RGtlVzliM01Ha2RnellhbnlpZTRRRW5tdUhQVjNRRDlyQld3S3NyU3ZVQ0x3SWEwUGZQSlZVMEVfSHlwdGhWVF83TjRveHJ3bXZlYVo1cF96VFNn0gGyAUFVX3lxTE41X1BPT3cxc3hwSHY3bmhmaWEyM2xlT0tiNUR3YWtTdkNSWnBxZW5YWEhLeW9yOWZPZGRZWmFENFduVEp0UWd3UjZiYzh1ZGRnTm5PRkViaEo5UEtjVC1XRG5CMG9meU4yQlNQWU1zNndVZkJyeDlJZUdRa1dER2NLZ3N3SGRNN1pJUjNRYzEtMFZaQ0xyYTl1a2x6azZUWnJwY1RkbVBQeXV2RV9kQ0FhRFE?oc=5)
+
+---
+
+### [Acupuntura para dor nas costas e enxaqueca: o que os estudos mostram e onde a evidência é fraca - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0JwdkFadjdBY2tVQ2N6alo4X3NRRG5IRzdXU3ljQ1ZLbWJaVkNuczR4b1ZDOGhSbmlhelZxTkhBV0dmbkl0WWlQbHBkcFF5RjlnQWVmTVdGN19TOTVwSXZKZ05CNUM3Qm8xWnRyTHlMVy1RdHNybkRsWnlqUjNwbXVNT0k1SGtFb0RRLXM3NmtMNVlYWEpwQmxlY1ZnTkptMHc0c0Rybw?oc=5)
+
+2026-12-23
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0JwdkFadjdBY2tVQ2N6alo4X3NRRG5IRzdXU3ljQ1ZLbWJaVkNuczR4b1ZDOGhSbmlhelZxTkhBV0dmbkl0WWlQbHBkcFF5RjlnQWVmTVdGN19TOTVwSXZKZ05CNUM3Qm8xWnRyTHlMVy1RdHNybkRsWnlqUjNwbXVNT0k1SGtFb0RRLXM3NmtMNVlYWEpwQmxlY1ZnTkptMHc0c0Rybw?oc=5)
 
 ---
 

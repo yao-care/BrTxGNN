@@ -1,15 +1,75 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-24T14:17:19.639756+00:00",
-  "total_fetched": 75,
-  "unique_count": 75,
-  "health_related_count": 27,
+  "fetched_at": "2026-12-24T23:10:45.032511+00:00",
+  "total_fetched": 72,
+  "unique_count": 72,
+  "health_related_count": 24,
   "news": [
+    {
+      "id": "a65024c17dd3",
+      "title": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo - G1",
+      "published": "2026-12-24T20:01:02+00:00",
+      "summary": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbmVHUlhaLXJrR3ZwVmU5SXo4VGh0LUFjN01PR0Y4RzgtX0RETDBxVDN5V3BpNDhqU1paTFZab09iV3NtdnJwQU1hQWJURlhYVEx1SDVnOWZFMkZuSWhYSHViSG0wUW5MUFEwMWc0TGdiM3prek42Tm1LOHppQk5RUzZHeHJsZnhjVmFSNVhZZHZtdEE4ZWNkT1FmTU54Q3BnYWtJeWdTcmh1YS1pV19xOFpkcTFDdG54U0NYM1p2N0pNR2dQQi13OW5ob2owYWVPZ3dpNHdxMzRGNlRySlZpbmJB0gHwAUFVX3lxTE8yV2JhM2hMXzB1WEJxMllTSnE5UlBqR0hSQnRza3dOaEt1Q25Wb3FXYnFZc1VLX1A0Zzg2TWFnVzhvTlJyblN1UFdLR1FfYm41ZWtQdl9VaC0wV2o1MGF3ZnB2emh1eDFrZTFoNk1FVkJTWW9yamhFbXEySTZnZ00za0NXUi1TbWFTYnAtQXlYOGlpcEItb1NROGh1V0Zua1AzdUxWMTF2dk9acld6SnM2VWFJbW9HUEN4enRNQWdHcmQxMnNHRXczUDI1THJzNXZ0c1pEVFcwYXVEaWxHV1VCWTAxc3gzMWQ3WHlBZHZJUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2d0f01299c63",
+      "title": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros - O GLOBO",
+      "published": "2026-12-24T18:17:22+00:00",
+      "summary": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOMpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame&nbsp;&nbsp;CNN BrasilMpox: Saúde fecha parceria com Grindr e reforça prevenção para festas&nbsp;&nbsp;SBT NewsGoiás registra primeira morte por Mpox; 26 casos são investigados&nbsp;&nbsp;CartaCapitalGoiás confirma primeira morte por mpox no estado | Repórter Brasil Tarde",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "051f824c9a29",
+      "title": "Casos de covid sobem em 23 estados e variante se espalha pelo país - UOL Notícias",
+      "published": "2026-12-24T17:17:30+00:00",
+      "summary": "Casos de covid sobem em 23 estados e variante se espalha pelo país&nbsp;&nbsp;UOL NotíciasCerca de 95% dos idosos e gestantes estão com vacina da covid atrasada&nbsp;&nbsp;Agência BrasilMesmo com alta de casos de covid-19, vacinação está abaixo da meta&nbsp;&nbsp;GZHCovid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano&nbsp;&nbsp;Governo FederalCovid-19: mais de 95% de idosos e gestantes estão sem vacina em dia&nbsp;&nbsp;SBT News",
+      "sources": [
+        {
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLTVyQjJUSFVzYWc2RGJrWUZHRGNTYnpMMEJ5cnl6LU02WGhLOVNldmctYll6S3lWQURYT0VhTmwtaFZuOTJHLVpoai1oVWRRemVQOVRjVGN5dm51VmdLcmlhYXI4Si1aWlFhbWZNMmRJNWtfNk5pVjVGVm94QXdrOFZsYllTSWQxYkRPZ3NxSHJQSVRubmN5S3dWM0NaaXoySVBTcXBVOElEOWtQTEFqTXBvU3NMODNxTWRyblc5M0JNZUQ2aGNPWE0zaEtWekg5eFlwcVZUVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7f8191f720e1",
+      "title": "Claude Opus 5.6 da Anthropic está deixando pesquisadores matemáticos irritados - TudoCelular.com",
+      "published": "2026-12-24T13:57:19+00:00",
+      "summary": "Claude Opus 5.6 da Anthropic está deixando pesquisadores matemáticos irritados&nbsp;&nbsp;TudoCelular.com",
+      "sources": [
+        {
+          "name": "TudoCelular.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3UyWmdKQ1FsWUpGVW9wdEFNMXllMW1zRUNPT0Y0WTFWRXdHWUpZRzVaZG5wRE5pUVYxbjFlUW84bk5uYy1ZVGJHeXJJaEVXVVQxbDBvX0xvYXVSSDdVWHQ3NzhvLUNRWEVIa1h6MXYtZV9iNUhWRlZ0dEZxYV9TaWFCUjd4QWhMOTVSN0xnMFE3RUxpbF9rME9wOTI5bTBPNkgtYXFFMVBDYkpuaFo3UVln?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "78c34781c427",
+      "title": "Covid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz - CNN Brasil",
+      "published": "2026-12-24T10:17:52+00:00",
+      "summary": "Covid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz&nbsp;&nbsp;CNN BrasilCasos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz&nbsp;&nbsp;UOL NotíciasCuiabá está entre as 6 capitais com alerta para aumento de casos de SRAG&nbsp;&nbsp;G1MS está entre os seis estados com alta de casos graves de doenças respiratórias&nbsp;&nbsp;Campo Grande NewsCovid-19 segue em alta no país; 6 estados estão em alerta",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWnM5TGJ4WVFYcHFyZThUbU9EeDd1bHVsWGlMVnJxaTlBeS1MOGp6dWV5QmdydkJfZWJIdnhMN2NNTC1vUGFqVkpMTnZKc3JoYlU3OVVVdDd6ZWJvRmtDSjdDVVdvc0dscjJ4akw4TFQ5S0tBZVRoaWYtQ1lXbEVicF9aZzJDSUVQWmowMjR2emZZMXBwRS1IQXBraXZDeXo1MDdzZkxCWmM4Y01TanNXMVFzS2pON3hmNkdkT1FNYVJsTVYtc2M5N3NEdjEzSmc0cUdoQ19GaUhDMVNDenQ4alZlS1JvczFOaU5HVFVyVkh6N2E4VFE?oc=5"
+        }
+      ]
+    },
     {
       "id": "0aa089266651",
       "title": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone - G1",
       "published": "2026-12-24T07:00:01+00:00",
-      "summary": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone&nbsp;&nbsp;G1Pressão estética na adolescência: limites da cirurgia plástica&nbsp;&nbsp;www.guairanews.com",
+      "summary": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone&nbsp;&nbsp;G1Pressão estética na adolescência: limites da cirurgia plástica&nbsp;&nbsp;www.guairanews.comLipo e silicone na adolescência: especialistas alertam para riscos e recomendam esperar&nbsp;&nbsp;Rede Onda Digital",
       "sources": [
         {
           "name": "G1",
@@ -30,18 +90,6 @@
       ]
     },
     {
-      "id": "3eca15c6ca10",
-      "title": "Idosa sai de cirurgia com caveira desenhada na perna em hospital de Vila Velha - Folha Vitória",
-      "published": "2026-12-24T01:19:47+00:00",
-      "summary": "Idosa sai de cirurgia com caveira desenhada na perna em hospital de Vila Velha&nbsp;&nbsp;Folha Vitória",
-      "sources": [
-        {
-          "name": "Folha Vitória",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRWNsSFhPcVFxNldYVTVmamNBd045WDdCbzQxTWVXbU9Ndm5uUnFqNjZ6UFZCZmZVVzZURm1VckhQcldqdlZCMmJPVV9WRF94MFhfNW5CRkdWWVg5Z1I3MG51LVJNWWs1V25OUTU3azBnSlNOQm5INW1sMWZpTjRaQXVncE1GNHg4YnBjZEprdVBvUkhSZUt1OWtYRF9FQWZESzI5QlFHbUVneDRZZHU1ZHdHY0E2NUcw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ffe8e1be468a",
       "title": "Peixe-diabo-negro das profundezas é mantido vivo em tanque e surpreende pesquisadores ao engolir outro peixe diante das câmeras - CNN Brasil",
       "published": "2026-12-23T23:03:38+00:00",
@@ -57,7 +105,7 @@
       "id": "d5cb318ba115",
       "title": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças - Campo Grande News",
       "published": "2026-12-23T22:06:00+00:00",
-      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsMpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde&nbsp;&nbsp;Governo FederalCom alta procura, falta vacina contra mpox nos serviços públicos de São Paulo&nbsp;&nbsp;Folha de S.PauloVacinação contra mpox no AM: quem pode receber o imunizante e como ter acesso ao serviço?&nbsp;&nbsp;G1Saúde amplia públ",
+      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsBH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1Mpox atinge apenas grupos específicos? Por que a vacina não é indicada para todos?&nbsp;&nbsp;EstadãoCom alta procura, falta vacina contra mpox nos serviços públicos de São Paulo&nbsp;&nbsp;Folha de S.PauloSaúde amplia público apto a receber a vacina contra Mpox na Capital&nbsp;&nbsp;Prefeitura d",
       "sources": [
         {
           "name": "Campo Grande News",
@@ -69,35 +117,11 @@
       "id": "77d21a510cdf",
       "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS - Agência Brasil",
       "published": "2026-12-23T19:55:00+00:00",
-      "summary": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS&nbsp;&nbsp;Agência BrasilPembrolizumabe: acordo pode levar imunoterapia contra quatro tipos de câncer ao SUS&nbsp;&nbsp;VEJASaúde estreia novo mecanismo de sigilo de preços em negociação para medicamento contra câncer | Brasil&nbsp;&nbsp;Valor EconômicoNegociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS&nbsp;&nbsp;Governo FederalSUS fecha acordo para oferecer remédio contra cinco tipos ",
+      "summary": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS&nbsp;&nbsp;Agência BrasilNegociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS&nbsp;&nbsp;Governo FederalSUS fecha acordo para oferecer remédio contra cinco tipos de câncer&nbsp;&nbsp;UOL NotíciasSaúde fecha primeiro acordo com preço em sigilo para imunoterapia contra câncer&nbsp;&nbsp;JOTA InfoMinistério da Saúde deve oferecer remédio de alto custo contra cinco tipos de câncer no SUS; go",
       "sources": [
         {
           "name": "Agência Brasil",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "308ae28a4c2a",
-      "title": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz - UOL Notícias",
-      "published": "2026-12-23T19:51:48+00:00",
-      "summary": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz&nbsp;&nbsp;UOL NotíciasCovid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz&nbsp;&nbsp;CNN BrasilCuiabá está entre as 6 capitais com alerta para aumento de casos de SRAG&nbsp;&nbsp;G1Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz&nbsp;&nbsp;CartaCapitalAumento da circulação do Covid-19 no RS exige atenção durante as festas e fér",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUVSSENPSGtyWFhzb1I4d19oUTJzcjFFQUVzYlZLV05YMzRIQ0Z3VUc0SkhNa2VpeTVLZ2NSWUs4QmxJWmtjaDZsR1A1NXpjWnR5WDA1NXgtNUtNZnBWMzlzbXMwY2NLVXViM3lXM1lMRDFsVnlDOGpXMFlCVDN2WWd4WnhxLWw4ZWRtbmdjY1JRUEo4VW93TXZkTjZnZ1VmQU9kbFhrRExyM0Ntbk5nV0pzSUZiZjljN2pxQm1iYU5IeXA5dHlYU1Eybw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "96ef8b2e5f55",
-      "title": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS - G1",
-      "published": "2026-12-23T18:23:32+00:00",
-      "summary": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS&nbsp;&nbsp;G1Morte por mpox em Goiás: homem vivia com HIV e não tinha se vacinado contra doença, diz superintendente&nbsp;&nbsp;G1Mpox no Natal, no Ano Novo e no Carnaval: beijo, abraço e academia transmitem? Veja orientações do Ministério da Saúde&nbsp;&nbsp;CNN BrasilGoiás registra primeira morte por Mpox; 26 casos são investigados&nbsp;&nbsp;CartaCapitalMinistério da Saúde reforça alerta sobre mpox nas festas de f",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUdsVFRfZ3hNSHRINnFiejZoVGJTXzEzMTh1bF95VHQxRnRZck5COUxJNGNUMlpzMEtaNFJWazNxRDIxbTBXX2ozalNIMWdLXzFnZGk1dFpvbVYtMkpyRjZObUJoeGZyM010UTZZTDJWcV84QjFBbHNRTDZxbmthWDVuRHBSXzNSWklITFF4bnpHNUI2S3JZQXd0OURsbWFtRFF6Y0VqcGMzbDJUSU1fWDkyZ2NxaFlRNDRVMTFUbFVObHVZOHRTRkFR0gHYAUFVX3lxTE1xTEdpVnNUaTBKZTl1WGNUSUxycWI5bUczZldKSXR4bTdqSkE5RU9KVW5VZVFmeHlDaHFQNFUtWTJ4LTJUckt6MUtZeDZEUXNEWDJjNUVheUdfZFVUTTFmYjJWZkVWd3hoS1hUS1NuWTUtXzBEZThQNWhNbDByek5FaVBpVW5BQmh1Ri1ock1wY01MVjN0bU1HVjAwNmtQRk54WldJd25ERU9QVFlYT0ZsTzZHdWdLbzFiTzJva3E0VUc4UWFhSG9McjV5dmxyb0hRWE1sSFpROA?oc=5"
         }
       ]
     },
@@ -198,34 +222,10 @@
       ]
     },
     {
-      "id": "45626fda50df",
-      "title": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você - G1",
-      "published": "2026-12-23T07:00:01+00:00",
-      "summary": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você&nbsp;&nbsp;G1Ovo tem cerca de 7 g de proteína, mas contar meta não é necessário para todos&nbsp;&nbsp;Diário do Centro do MundoPesquisadores de Stanford explicam por que comer mais proteína nem sempre significa se alimentar melhor&nbsp;&nbsp;Diário do ComércioMais Saúde: Suplementação de proteína – necessidade ou tendência?&nbsp;&nbsp;R7As 5 coisas que cientistas de Stanford dizem qu",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGFnR1dyYnRtM20xN2RfSXR2U0NmWVc0V3BuZ0pic093aFhFVU1BSnpRQktzN1YwdXFJZlR2RFBDd1FSRl9PT1UtclVqbDJwbmFLVVdoeFVJR1ItSDF5a1ZyVGRNWWY1TTd0cXdvYXIzbFBYTXNrQWcxWUZrUGZqMVZUNjljV0RNU0I3SjdDQXAyU1o4dXJzTWlydkVSU2J0YWg1dGcxQzh3RUk1dHVJNHhYaFlacGdTZlk4SzVDVW5KcjJ2dnVsVWI3LTExZ0FSNjZIaTRzYWI0M2tTdndsUXNyVHM1MUFEMDIwZFA4UkdjeWNCVUl30gGGAkFVX3lxTE95NVE1a0FFOGZqQm5rSDgzY2o0OTJ2ZlJfeDZ0ekxaNGhZV1ZYb01sTXZlY1V0QUhRaWFMTjZvY29oc3VoRkVVNVpSNXZva2ZjaU4teVE1aTY1aFl6dEZXQUoydi1peTNuaC1ldTlFT2p0cDIxZWoxcFlwc3ROM21yM0FUTC00U1NTdnJjZFlqWUthNnBaN3Yxcldad0JJU20yNWxlS2tGbHI2NGpFVnEwTUloc24zSm1QRkRIc3p2SThmV3RZbXNWa3lFSmc0TnlSaHpjNVJSM0I5ckp5cVlKZG05YlJpcGZVWXFPRXJVOGd5UjNVR1BOZHdJMy1JZlFQUGt3c3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "86b8f5178914",
-      "title": "Covid-19 avança em Uberaba e Saúde muda regra de testagem e atendimento - JM Online",
-      "published": "2026-12-22T23:19:25+00:00",
-      "summary": "Covid-19 avança em Uberaba e Saúde muda regra de testagem e atendimento&nbsp;&nbsp;JM OnlineUberaba define grupos prioritários para testes de Covid-19 na rede municipal&nbsp;&nbsp;Folha UberabaCovid-19 em Uberaba: casos aumentam e chegam a 604 em uma semana&nbsp;&nbsp;RegionalzãoCovid avança e Uberaba registra 604 novos casos em uma semana&nbsp;&nbsp;JM Online",
-      "sources": [
-        {
-          "name": "JM Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWlEWjlvU1J2N1ZUcnhhZ1N1ZXF2U211ZVFGd01nN05LQ1NiZWFVOFNUbzlNbEJQZVc3eURnRTR2UkxLY2pwdEdUR2UwLTR5UFZONzRyS2NqbENSVnBuYnJlYTNlV2RmTEpvTW9VajhZMjl6em1KVUt6YW15NEVtUWZxSDdOWEVXT21GUnRzM0w1ak53QWc4Q3RjVDZEQ2dXbVNyM2tIc2Q3X0VoUnluddIBuAFBVV95cUxObVFPVm9aM0d4aGNXdWVUNjM2UXpiZDFwTWVNVkJxSHZEckx5dEdsbGFaaFdYdWJiNUZPMzJpdWJDSXcxX0sxREJiUFNIQkV5T2dTenFyMjlFN2UzZDJzSkl6b3B3U0xqcnNOS0JCSUJGWlRhdlZrOXhCS3lfOGJNcmZMby01Q2g0N3ZMVzdSNlViUXNXaEsxWmR5N3dYZmF2ekw0ZzBUdEx2YmYzd1B4U1BxbHdCSVd4?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a0b9a47c8e9e",
       "title": "Mpox no ES quase dobra em três semanas; veja cidades com casos confirmados - Folha Vitória",
       "published": "2026-12-22T20:36:57+00:00",
-      "summary": "Mpox no ES quase dobra em três semanas; veja cidades com casos confirmados&nbsp;&nbsp;Folha VitóriaMpox avança e Espírito Santo confirma 59 casos&nbsp;&nbsp;G1Espírito Santo receberá 120 doses da vacina contra Mpox na próxima semana&nbsp;&nbsp;Montanhas CapixabasESTADO REGISTRA AUMENTO DE 119% NAS CONFIRMAÇÕES EM MENOS DE UM MÊS&nbsp;&nbsp;TV GuarapariCasos de mpox mais que dobram no ES desde outubro&nbsp;&nbsp;A Gazeta",
+      "summary": "Mpox no ES quase dobra em três semanas; veja cidades com casos confirmados&nbsp;&nbsp;Folha VitóriaMpox avança e Espírito Santo confirma 59 casos&nbsp;&nbsp;G1Espírito Santo receberá 120 doses da vacina contra Mpox na próxima semana&nbsp;&nbsp;Montanhas CapixabasESTADO REGISTRA AUMENTO DE 119% NAS CONFIRMAÇÕES EM MENOS DE UM MÊS&nbsp;&nbsp;TV GuarapariAnchieta registra dois casos de mpox; pacientes seguem isolados&nbsp;&nbsp;Aqui Notícias",
       "sources": [
         {
           "name": "Folha Vitória",
@@ -237,7 +237,7 @@
       "id": "deb351f6423c",
       "title": "Jerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da Mpox - G1",
       "published": "2026-12-22T19:49:09+00:00",
-      "summary": "Jerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da Mpox&nbsp;&nbsp;G1Salvador registra transmissão local de mpox e Secretaria da Saúde reforça cuidados&nbsp;&nbsp;Bahia NotíciasBahia recebe 1.000 vacinas contra mpox; Ministério solicita mais 127 mil frascos&nbsp;&nbsp;Rádio MetrópoleCasos de mpox crescem na Bahia e governo reforça prevenção para o Carnaval&nbsp;&nbsp;A TARDESaúde de Feira capacita profissionais das redes pública e privada sobre Mpox&nb",
+      "summary": "Jerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da Mpox&nbsp;&nbsp;G1Salvador registra transmissão local de mpox e Secretaria da Saúde reforça cuidados&nbsp;&nbsp;Bahia NotíciasBahia recebe 1.000 vacinas contra mpox; Ministério solicita mais 127 mil frascos&nbsp;&nbsp;Rádio MetrópoleNovo caso de mpox é confirmado em Vitória da Conquista&nbsp;&nbsp;Jornal CorreioSaúde de Feira capacita profissionais das redes pública e privada sobre Mpox&nbsp;&nbsp;Pref",
       "sources": [
         {
           "name": "G1",
@@ -258,38 +258,14 @@
       ]
     },
     {
-      "id": "677ccf70cb3a",
-      "title": "Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias",
-      "published": "2026-12-22T18:19:54+00:00",
-      "summary": "Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina'&nbsp;&nbsp;UOL Notícias",
+      "id": "adaae48e56cb",
+      "title": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas - G1",
+      "published": "2026-12-22T07:00:00+00:00",
+      "summary": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas&nbsp;&nbsp;G1Ressaca: alimentos que podem piorar os sintomas&nbsp;&nbsp;Correio do Povo PenedoNutricionistas explicam estratégia que ajuda a amenizar sintomas da ressaca&nbsp;&nbsp;MetrópolesBeber água entre drinks ajuda, mas não evita ressaca nem embriaguez&nbsp;&nbsp;Diário do Centro do MundoVocê já ouviu falar em “Ressaca de Noel”?&nbsp;&nbsp;niddedigital.com",
       "sources": [
         {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5ea7d48db71d",
-      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva - BBC",
-      "published": "2026-12-22T16:01:30+00:00",
-      "summary": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "09c1782671d4",
-      "title": "Fundador dos Mutantes deixa palcos após diagnóstico neurológico - UOL",
-      "published": "2026-12-22T14:32:28+00:00",
-      "summary": "Fundador dos Mutantes deixa palcos após diagnóstico neurológico&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JPY0F6SXMzTktaYjdDbllwVVB0THBLMGNHVUNEQmNGZ3BvQkpKcXdyV1Zid0pQXzlNX3dUNXlIQTltVW5HeDFMSXkwaEZjX2tjZnFYM0Y5RDEyQzd2cGc1dF9UVnNud003d3RlTkYyN0h1TVJ2WGhOUlZKQTBPOHVtZXBTZlZfWl9VbmMtSXRQY0dhRktudlhoeFRzMFJMajFmQnBBemZFWEUwc2N5ZGdvSEE0RVVxZ3c?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMzdmOHBIWDJHal8weGtDLUZocDNQcEJvamgyWjRDY2d5VzNMT2R2VFRGYVRzMUhaZElLNURObkljYm0zeUZoYjFfN24wM0RzRzZzXzVSSkt0V2NkMGlQWXhCQTlfLWFkcHFWSVR4YnBocmE4MS1LRDh3ZzJFWmhmN1NxWkxqRXk1WWtRcTV0S2lIUm5FZk1aay1rN2l1QThZWVFDVEZsYWJROV9hOVF1alRLd1pFUW1fUmtFbF9BVW1rMlVKSnpKbEdEYlFKRVMzMWlaUzllN242d2I5bDEw0gHuAUFVX3lxTE5UZWVPeVVOTnFkYlpmSUpqU1N6M1d4aW5pVy1TX09oX3pFdXFpUmFoYkpGMVRkMS1paHEzbEVBeEk2YmRFWExLRFdQQnFLX2xOZFJRUWR4YVo2cFpPUlcxSXBKaTJKV2Q4OW5zYUdLZXlZaHlxMzhIeU4wVVhfSl9QUFRxV3RCbzdCcENHTFdQWHFuRlpDSmZnSzRGTWpHNkZpQktVYzNVSmtTVllzMUQ0emt3YkRkeldhWnI3VTE4cnRHRFN3bFdWT3RLcDFxVHNsVGpna2MzTVdyY3JjelJIVTgwZ3JxQldUTDd5emc?oc=5"
         }
       ]
     },
@@ -297,23 +273,11 @@
       "id": "330b05039419",
       "title": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização - JM Online",
       "published": "2026-12-21T21:34:58+00:00",
-      "summary": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização&nbsp;&nbsp;JM OnlineVacinas contra a Mpox acabam no primeiro dia de vacinação em Uberaba&nbsp;&nbsp;G1Minas Gerais recebe vacinas contra MPOX e inicia distribuição&nbsp;&nbsp;R7MG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasPatos de Minas já contabiliza 5 casos de Mpox em 2026&nbsp;&nbsp;Clube Notícia",
+      "summary": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização&nbsp;&nbsp;JM OnlineVacinas contra a Mpox acabam no primeiro dia de vacinação em Uberaba&nbsp;&nbsp;G1MG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasDe quase 200 convocados, só 43 receberam vacina contra a mpox em Uberaba&nbsp;&nbsp;JM OnlineUberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha Uberaba",
       "sources": [
         {
           "name": "JM Online",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm14VHM0YjEtUHhKdXlxeGFSQVVwRVZlSkNmZGJhUW5oRk1Ib3JPakFkVVppeU4wNmpBQ19BYmE5UEJ0c2NFajQ2TnZoM01PbFlOeTMzei15T1owYkptZmdJTDlPeHVmM2NrV0hBX1pIU1Zta1Z4LTNway1taE84OXNZTENXal9fVVRZdmZGZy1kRjluZUZpTkwwaFd5cFRWQVpsT2ZwY29zeHRUbFUyVnBvLTlGd9IBvgFBVV95cUxOVlRQYW5DSHl0aWllUi1jMVAwVHNxVS1fTWN5dVhzS1BRa0pTQXBLZGhSY2I1SmloVE9zUVhoa0R3ZFRfOXlSRWVnUHI5dmZLZlZiMTEzdWk5Si1KUFZ0SUdVaW44T2FtYXhEQ21ybVREcmF2MUpUa1pnb0dXUzV4SUZ1cHFKZWYwbkppa2Y2YkExbFlzTGlPbk9rYkxVa1pNRGdaRmxtd1NLakpUa2RJYWFSNTUwRXRWOGdNVlV3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cf083d8c48db",
-      "title": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial - BBC",
-      "published": "2026-12-20T21:22:05+00:00",
-      "summary": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2cWZoTEpLVzRHOVZmSWdxeDI0OUp1QXhHLVh1YTl1OFRIMTRHR0NCNTliaFowYW96V3hzTjRubENlcnR4dTlqLTJMYnRUMGtjdDl6VnJVWEo5MGRQQlJMLUVDQdIBaEFVX3lxTE9NWWlLaGNsZERscTVKckZ1VGlTOFRHYkM4bVI2N1FHdkhTM2t2X2JSemdjRzRZYkQyZXo4TEJYVEJCQ3RYV00zbWNicXB4N0plTWw3M2thOGV5dk1fTW41ZlpUSHN4RFhF?oc=5"
         }
       ]
     },

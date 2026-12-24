@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>41 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>42 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (41)
+## Notícias relacionadas (42)
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <span class="news-basis">Relação: “ansiedade” → indicação original</span>
 
 Fonte: [Exame](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
+
+---
+
+### [Sintomas cardíacos em mulheres podem ser confundidos com ansiedade e atrasar diagnóstico - Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6ZkVYdkgycWZtZm9NaWc3eERyXy1qc29vZDlYd2M2eFZVM2tPb1lmckJWcWxmOW9sUldzRXdVd1FfdVFKdUphajNmVFJRQUExaGhETUFUNnNRU1dSTkQ3aV9iTmZyakFLcGM2ZUtVNkQ2LTE1X01VUmVPelp4LUZ5d2hLcmFfdmdBc0Q3ZHZvYUdZam1oMHdOU1J5aXVUZ0YwaklldGpfV09nX0ZHQUtRQ1QyNVF2dDk3NWx5QWxXV1VoeXNSTENMVzA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação original</span>
+
+Fonte: [Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6ZkVYdkgycWZtZm9NaWc3eERyXy1qc29vZDlYd2M2eFZVM2tPb1lmckJWcWxmOW9sUldzRXdVd1FfdVFKdUphajNmVFJRQUExaGhETUFUNnNRU1dSTkQ3aV9iTmZyakFLcGM2ZUtVNkQ2LTE1X01VUmVPelp4LUZ5d2hLcmFfdmdBc0Q3ZHZvYUdZam1oMHdOU1J5aXVUZ0YwaklldGpfV09nX0ZHQUtRQ1QyNVF2dDk3NWx5QWxXV1VoeXNSTENMVzA?oc=5)
 
 ---
 

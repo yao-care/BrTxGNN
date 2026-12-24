@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 16 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 17 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>16 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>17 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
+
+### [Ceias de Natal e Ano-Novo exigem cuidado extra de quem tem diabetes - Folha de S.Paulo](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQm9ITXdKVWFySjBxZUhBakdKYmFBYUVJTTBQaFVuaU9yTlZwU2lvbzdRbWdTRWdsQ3BJMk5PTHc2TTZZY0l3enRnbHd2TWtlQXp4U29xcEhxYkFzeGYwbmZnQm0yLUtqQ0pjUmhPZGZwVU9uMUxzcWlxRmViTTNWM0QyTElOMVpKbEV0ZHg4c3Q4WDdIQjV0Ykx1c3BzNllRQXlxV1JIM3VBZVo2OE5nV1RieFVhV3F3SGtZbnhDYjdQTExPR1k4?oc=5)
+
+2026-12-24
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQm9ITXdKVWFySjBxZUhBakdKYmFBYUVJTTBQaFVuaU9yTlZwU2lvbzdRbWdTRWdsQ3BJMk5PTHc2TTZZY0l3enRnbHd2TWtlQXp4U29xcEhxYkFzeGYwbmZnQm0yLUtqQ0pjUmhPZGZwVU9uMUxzcWlxRmViTTNWM0QyTElOMVpKbEV0ZHg4c3Q4WDdIQjV0Ykx1c3BzNllRQXlxV1JIM3VBZVo2OE5nV1RieFVhV3F3SGtZbnhDYjdQTExPR1k4?oc=5)
+
+---
 
 ### [Diretriz americana tira metformina da primeira linha do diabetes - O Cafezinho](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2R5MDA5bkVRQUpGb3F3ZUJDVURTYVBsS3VhU3ZPN3Y3TE1XdkpReUtObmVmM1E4dWxpdW9RbU95Q0NPY1Vxek11RzNYRGhENUJwSDVkUkgzZlhKMHctTTBMUkQ3ZnJVSk5GVkxDTGhlVXk5UGNtNERfclNHbmFOTk9kdC1QLWM4eUtJSk9NSUIyMUl6d05ETFFBbUxsNGwtc0pVMF9n0gGrAUFVX3lxTE8yRG9yYm56V0J2SVRuRVlSeUM1VVh2dE55VkxhMVlTMGRRenkxbjFDeGJEcDNWN3BSRnRpOWVHT19WdG9KV21TRENlUWxUUEwyUXpBdmtXQk5tb2ZLcTlDUnE1MEZRN1NnYnhlTFItaXFkMWxmdGowSDJlS2h1OEh4QzJJTno5dHVVOGlTRnlFaEtDQmhXbXZpYVhVcUY4bV95RGUtMkkxWW9FYw?oc=5)
 
