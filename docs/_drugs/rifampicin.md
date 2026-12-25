@@ -122,6 +122,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 33 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-rifampicin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Rifampicin têm 33 registros: 5 vigentes e 28 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | RIFAMPICINAS | 3 |
+| Classe terapêutica | TUBERCULOSTATICOS | 2 |
+| Categoria regulatória | Novo | 3 |
+| Categoria regulatória | Similar | 2 |
+| Composição | Monofármaco | 3 |
+| Composição | Associação | 2 |
+| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 2 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 00394452000103 - LABORATÓRIO QUÍMICO FARMACÊUTICO DO EXÉRCITO | 1 |
+| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-rifampicin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo de conhecimento do modelo associa a rifampicina a doenças como insuficiência hepática e hepatite, porfiria, doença da vesícula biliar, trombocitopenia, neutropenia e agranulocitose, anemia (incluindo aplástica e pancitopenia), neuropatia periférica, diabetes mellitus e cetoacidose diabética, gota, transtornos de ansiedade e distímicos, abuso/dependência de substâncias, acetilação lenta e meningite não infecciosa. Esses itens exigem confirmação na bula.
@@ -174,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “pois não há dados de forma farmacêutica nos registros (todos cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5, e exis“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

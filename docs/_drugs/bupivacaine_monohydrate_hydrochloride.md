@@ -81,6 +81,20 @@ Bupivacaína monohidrato cloridrato é a forma salina da bupivacaína, anestési
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-bupivacaine_monohydrate_hydrochloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bupivacaine Monohydrate Hydrochloride têm 13 registros: 13 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-bupivacaine_monohydrate_hydrochloride-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -122,6 +136,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “e o fármaco não possui registro de comercialização no Brasil, tornando inviável o avanço da análise com os dados atuais” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “A/TFD” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

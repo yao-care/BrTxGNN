@@ -125,6 +125,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 41 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-orlistat-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Orlistat têm 41 registros: 17 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | MODULADORES DO METABOLISMO E DA DIGESTAO | 12 |
+| Classe terapêutica | ORLISTATE | 5 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Genérico | 8 |
+| Composição | Monofármaco | 17 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | mais 6 itens | 7 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-orlistat-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não é texto de bula)**: insuficiência hepática, hiperoxalúria primária, anorexia nervosa, bulimia nervosa, distúrbio de deficiência vitamínica, colestase (incluindo colestase intra-hepática recorrente benigna e colestase intra-hepática familiar) e lesão hepática induzida por fármacos.
@@ -175,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que o medicamento está comercializado com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Principais registros (5 de 20):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

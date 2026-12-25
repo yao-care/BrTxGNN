@@ -94,6 +94,23 @@ Para epilepsia visual, a literatura recuperada é geral (revisões, diretrizes e
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-perampanel-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Perampanel têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS ANTIEPILÉTICOS | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-perampanel-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 56 interações. Entre as listadas, a maioria é de gravidade moderada, incluindo morfina, codeína, hidrocodona, dexametasona, difenoxina, difenoxilato, dronabinol, nabilona, metoclopramida, ópio, sibutramina, etanol, prometazina, cloroquina, hidroxicloroquina, clorfeniramina, azelastina nasal e dextrometorfano. A claritromicina tem interação leve.
@@ -139,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(sem registro vigente)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
 | 2026-12-01 | „O fármaco é comercializado no Brasil, com 1 de 2 licenças válidas.“ → „O fármaco tem registros na ANVISA (situação e números atualizados no resumo rápido e na ta“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

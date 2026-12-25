@@ -123,6 +123,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 282 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-caffeine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caffeine têm 282 registros: 77 vigentes e 205 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 26 |
+| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS-ASSOCIACOES MEDICAMENTOSAS | 14 |
+| Classe terapêutica | ANTINFLAMATORIOS | 9 |
+| Classe terapêutica | RELAXANTES MUSCULARES | 8 |
+| Classe terapêutica | ANALGESICOS CONTRA ENXAQUECA | 6 |
+| Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 6 |
+| Classe terapêutica | mais 5 itens | 8 |
+| Categoria regulatória | Similar | 53 |
+| Categoria regulatória | Novo | 15 |
+| Categoria regulatória | Genérico | 9 |
+| Composição | Associação | 76 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 16 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 8 |
+| Empresa detentora | 57507378000365 - EMS S/A | 4 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 4 |
+| Empresa detentora | 33173097000274 - CELLERA FARMACEUTICA S.A. | 3 |
+| Empresa detentora | mais 25 itens | 42 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 77 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-caffeine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não é texto de bula)**: o grafo de conhecimento do TxGNN associa a cafeína a contraindicações em diversas condições, entre elas: hipertensão, síndrome do QT longo, hipotensão ortostática, síndrome de taquicardia postural ortostática, epilepsia, insônia, transtornos de ansiedade, DPOC, úlcera gástrica e péptica, doença inflamatória intestinal, porfiria, doença hepática e insuficiência hepática, doença renal, pancreatite, doença da vesícula biliar, trombocitopenia e hipotireoidismo.
@@ -161,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Há 20 registros válidos e o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registros vigentes no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 77 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -127,6 +127,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 96 registros nos dado
 
 Há 96 registros no total, dos quais 34 válidos e 62 cancelados.
 
+<!-- review:begin br-lf-20261225-levonorgestrel-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levonorgestrel têm 96 registros: 34 vigentes e 62 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONCEPCIONAIS | 30 |
+| Classe terapêutica | PROGESTAGENOS SIMPLES | 3 |
+| Classe terapêutica | HORMONIOS SEXUAIS EXCLUSIVE OCITOCICOS | 1 |
+| Categoria regulatória | Similar | 13 |
+| Categoria regulatória | Novo | 11 |
+| Categoria regulatória | Genérico | 10 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 16 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 8 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 4 |
+| Empresa detentora | 38756680000140 - DKT DO BRASIL PRODUTOS DE USO PESSOAL LTDA | 2 |
+| Empresa detentora | 73663650000190 - RANBAXY FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 9 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-levonorgestrel-1 -->
+
 ## Considerações de Segurança
 
 - **Condições associadas a contraindicação em bases de dados de relações fármaco-doença** (não é texto de bula): hipertensão, epilepsia, transtornos de ansiedade, porfiria, doença renal, doença hepática, doença da vesícula biliar, hiperglicemia, hipotireoidismo, lúpus eritematoso sistêmico, asma, diabetes mellitus, distúrbios da coagulação sanguínea, hipertrigliceridemia e hipercalcemia.
@@ -157,6 +184,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-11-24 | Removido: “O detalhamento por registro não está disponível nos dados compilados para este relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

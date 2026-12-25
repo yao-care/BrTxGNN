@@ -116,6 +116,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 67 registros nos dado
 
 <!-- review:end br-lic-20261124c-donepezil-1 -->
 
+<!-- review:begin br-lf-20261225-donepezil-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Donepezil têm 67 registros: 51 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 49 |
+| Classe terapêutica | ANTICOLINESTERASES | 1 |
+| Categoria regulatória | Genérico | 30 |
+| Categoria regulatória | Similar | 17 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Monofármaco | 37 |
+| Composição | Associação | 14 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
+| Empresa detentora | mais 26 itens | 32 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 51 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-donepezil-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total. Entre as listadas, a de nível **Maior** é com bupropiona. As de nível **Moderado** incluem famotidina, ranitidina, cimetidina, atropina, hioscina (hiosciamina), glicopirrônio, clidínio, dicicloverina (diciclomina), loperamida, dexametasona, metronidazol, dolasetrona, picossulfato e polietilenoglicol com eletrólitos. As de nível **Menor** incluem aprepitanto, ácido acetilsalicílico, lorcasserina e claritromicina. Vários dos moderados são anticolinérgicos, cujo efeito pode se opor ao da donepezila.
@@ -147,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Segundo os dados compilados, o medicamento consta como comercializado, com 10 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta (registros parciais), e o detalhamento por registro não está disponível nos dados deste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 51 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

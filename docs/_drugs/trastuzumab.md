@@ -114,6 +114,31 @@ Uma fração substancial dos cânceres de mama HER2-positivos também expressa r
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-trastuzumab-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Trastuzumab têm 15 registros: 14 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 12 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 1 |
+| Categoria regulatória | Biológico | 13 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 13 |
+| Composição | Associação | 1 |
+| Empresa detentora | 33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. | 3 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 18774815000193 - AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | 1 |
+| Empresa detentora | 60874187000184 - DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 7 itens | 7 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-trastuzumab-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 94 interações. Entre as de gravidade **maior**: deferiprona, samário (153Sm) lexidronam, adalimumabe e baricitinibe. Entre as de gravidade **moderada**: paclitaxel, varfarina, dicumarol, zidovudina, cloranfenicol, alentuzumabe, azatioprina, anakinra, canaquinumabe, roflumilaste, palifermina, cloreto de estrôncio Sr-89 e algumas vacinas (toxoide tetânico, antraz).
@@ -148,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Esclarecer a situação regulatória no Brasil: os dados compilados indicam 0 registros, o que deve ser verificado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -72,6 +72,23 @@ Portanto, a plausibilidade mecanística é baixa e a previsão deve ser tratada 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-degarelix-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Degarelix têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS HORMONIOS MEDIADORES E PRODUTOS EQUIVALENTES | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 1 |
+| Empresa detentora | 74232034000148 - LABORATÓRIOS FERRING LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-degarelix-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; entre as listadas, as de gravidade **maior** são com **cisaprida** e **dolasetrona**. Há interações de gravidade moderada com, entre outros, claritromicina, levofloxacino, ondansetrona, granisetrona, palonosetrona, famotidina, loperamida e diversos laxantes (bisacodil, lactulose, lactitol, polietilenoglicol, citrato e hidróxido de magnésio, óleo mineral, óleo de rícino, glicerina, ácido picossulfúrico). A interação com metronidazol é de gravidade menor. Muitas delas envolvem risco de prolongamento do intervalo QT ou distúrbios eletrolíticos.
@@ -96,11 +113,12 @@ Para advertências e contraindicações formais, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Firmagon (degarelix) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

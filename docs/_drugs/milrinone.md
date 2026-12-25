@@ -128,6 +128,26 @@ Há registros **válidos** e cancelados (números atualizados no resumo rápido)
 
 <!-- review:end br-lic-20261124b-milrinone-2 -->
 
+<!-- review:begin br-lf-20261225-milrinone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Milrinone têm 7 registros: 3 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | VASODILATADORES | 3 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 09058502000148 - FARMA VISION IMPORTAÇÃO E EXPORTAÇÃO DE MEDICAMENTOS LTDA | 1 |
+| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-milrinone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo a rede de conhecimento do TxGNN, e não o texto da bula):** doença renal, piureter, distúrbio hipotensivo, infarto do miocárdio, trombose coronária, hemoglobinopatia, parada cardíaca súbita, doença do sistema de condução cardíaco, estenose da válvula pulmonar (incluindo a forma valvar), cardiomiopatia hipertrófica (incluindo a familiar).
@@ -168,6 +188,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964) |
 | 2026-11-24 | “Os 3 registros (3 de 3) estão **válidos**” → “Há registros **válidos** e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “os 3 registros brasileiros (3 de 3) estão válidos e” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -107,6 +107,24 @@ Os demais artigos recuperados para as diversas indicações são, em sua maioria
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-sodium_citrate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sodium Citrate têm 5 registros: 5 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTITUSSIGENOS | 1 |
+| Classe terapêutica | ANTITUSSIGENOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Classe terapêutica | PRODUTOS PARA OROFARINGE | 1 |
+| Classe terapêutica | ANTIDIARREICOS | 1 |
+| Classe terapêutica | MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sodium_citrate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base no grafo de conhecimento do TxGNN, não em texto de bula)**: o modelo associa o citrato de sódio a diversas condições em que o uso exigiria cautela ou seria desaconselhado, entre elas:
@@ -156,6 +174,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 114620040 (UNIZINCO SORO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 103110096 (SOLUÇÃO SALINA BALANCEADA - HALEX ISTAR) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 5 registros válidos de 5.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

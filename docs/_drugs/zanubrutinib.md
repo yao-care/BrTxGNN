@@ -105,6 +105,23 @@ Observação: nenhuma publicação trata especificamente de leucemia mieloide. O
 | Itens de Monitoramento | Consulte as advertências e precauções na bula; em geral, hemograma completo com diferencial e função hepática e renal |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-zanubrutinib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zanubrutinib têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 30763301000308 - BEONE MEDICINES BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-zanubrutinib-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 159 interações no total. Entre as listadas, as de gravidade **Major** incluem aprepitanto, ácido acetilsalicílico, dexametasona, claritromicina, cobicistate, deferasirox, deferiprona, samário (153Sm) lexidronam, ibritumomabe tiuxetana e tositumomabe (I-131). Entre as de gravidade **Moderada** estão cimetidina, metreleptina, miconazol, clotrimazol, dexfenfluramina, fenfluramina, fenilbutirato de glicerol, sibutramina, troglitazona e cloreto de estrôncio Sr-89.
@@ -149,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registro cancelado)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

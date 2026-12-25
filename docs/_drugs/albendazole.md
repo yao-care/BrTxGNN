@@ -141,6 +141,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 97 registros nos dado
 
 <!-- review:end br-lic-20261124b-albendazole-1 -->
 
+<!-- review:begin br-lf-20261225-albendazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Albendazole têm 97 registros: 24 vigentes e 73 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HELMINTICOS DO TRATO GASTRINTESTINAL | 23 |
+| Categoria regulatória | Genérico | 14 |
+| Categoria regulatória | Similar | 10 |
+| Composição | Monofármaco | 24 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 4 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 4 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | mais 6 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 24 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-albendazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações ou condições de atenção** (relações de segurança registradas nos dados do modelo, não texto de bula): doença hepática, doença da vesícula biliar, neutropenia, agranulocitose, anemia (incluindo macrocítica), pancitopenia e anemia aplástica. Recomenda-se atenção a hemograma e função hepática.
@@ -171,6 +194,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-11-24 | Removido: “Abaixo, uma seleção de registros válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 24 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

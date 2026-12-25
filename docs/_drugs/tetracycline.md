@@ -120,6 +120,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 71 registros nos dado
 
 <!-- review:end br-lic-20261124b-tetracycline-1 -->
 
+<!-- review:begin br-lf-20261225-tetracycline-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tetracycline têm 71 registros: 10 vigentes e 61 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 4 |
+| Classe terapêutica | PRODS GINECOLOGICOS ANTINFECC TOPICOS ASSOC MEDICAMENTOSAS | 2 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO | 2 |
+| Classe terapêutica | CLASSE DAS TETRACICLINAS | 1 |
+| Classe terapêutica | ANTIMICOTICO | 1 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Genérico | 3 |
+| Composição | Monofármaco | 6 |
+| Composição | Associação | 4 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 1 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tetracycline-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações por grafo de conhecimento (não provenientes de bula):** o grafo de conhecimento do TxGNN associa a tetraciclina a contraindicação em diversas condições, entre elas insuficiência e doença hepática, doença renal, insuficiência renal e uremia, epilepsia, neutropenia e agranulocitose, deficiência de G6PD, diabetes e cetoacidose diabética, gota, neuropatia periférica, distúrbios da coagulação, colite por *Clostridium difficile*, fibrilação atrial e bloqueio atrioventricular. Por não derivarem do texto da bula, devem ser confirmadas.
@@ -168,6 +196,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registro vigente no país” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1440 (tetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1440) |
 | 2026-11-24 | Removido: “Observação: todos os 10 registros encontrados têm licença válida atualmente. Os cinco acima são apresentados como amostra.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

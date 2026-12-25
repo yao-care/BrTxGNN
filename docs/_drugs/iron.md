@@ -115,6 +115,26 @@ O ferro está comercializado no Brasil, com registros válidos e cancelados.
 
 <!-- review:end br-lic-20261125-iron-1 -->
 
+<!-- review:begin br-lf-20261225-iron-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Iron têm 54 registros: 3 vigentes e 51 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIANEMICOS | 2 |
+| Classe terapêutica | ANTIANEMICOS A BASE DE FERRO - ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Categoria regulatória | Específico | 3 |
+| Composição | Associação | 3 |
+| Empresa detentora | 83874628000143 - LABORATÓRIO FARMACÊUTICO ELOFAR LTDA | 1 |
+| Empresa detentora | 00923140000131 - EMS SIGMA PHARMA LTDA | 1 |
+| Empresa detentora | 01858973000129 - AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-iron-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 79 interações no total. As principais:
@@ -147,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “com 4 registros válidos e 16 cancelados” → “com registros válidos e cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-25 | Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

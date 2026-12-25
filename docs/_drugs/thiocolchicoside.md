@@ -88,6 +88,28 @@ Outra previsão do modelo, **delírio por abstinência alcoólica** (pontuação
 
 Não aplicável: o tiocolchicosídeo não é um antineoplásico.
 
+<!-- review:begin br-lf-20261225-thiocolchicoside-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Thiocolchicoside têm 11 registros: 4 vigentes e 7 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS SIMPLES | 2 |
+| Classe terapêutica | AGENTES RELAXANTES MUSCULARES DE AÇÃO CENTRAL | 1 |
+| Classe terapêutica | RELAXANTES MUSCULARES | 1 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Genérico | 2 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-thiocolchicoside-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Os dados compilados indicam que o tiocolchicosídeo está associado a efeitos pró-convulsivantes, preocupação especialmente relevante nas indicações previstas (insônia e abstinência alcoólica). Não foram encontradas interações medicamentosas nos dados consultados.
@@ -128,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “dado que não há registro válido no país” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

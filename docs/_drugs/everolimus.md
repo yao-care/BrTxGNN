@@ -118,6 +118,32 @@ Os registros estão na tabela abaixo (os ativos primeiro); os números atualizad
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal, glicemia e perfil lipídico, sintomas respiratórios (doença pulmonar intersticial) |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-everolimus-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Everolimus têm 14 registros: 11 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 6 |
+| Classe terapêutica | ANTINEOPLASICO | 3 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 2 |
+| Categoria regulatória | Genérico | 6 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 11 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 2 |
+| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 08157293000127 - NATCOFARMA DO BRASIL LTDA | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-everolimus-1 -->
+
 ## Considerações de Segurança
 
 - **Condições associadas a contraindicação ou cautela (grafo de conhecimento, não texto de bula)**: insuficiência e doença hepática, doença renal, doença da vesícula biliar, trombocitopenia, neutropenia, agranulocitose, leucopenia, anemia, hiperglicemia, diabetes mellitus e cetoacidose diabética, hipertrigliceridemia e hiperlipidemia (inclusive familiar), insuficiência cardíaca congestiva, derrame pericárdico, doença pulmonar intersticial, síndrome hemolítico-urêmica, púrpura trombocitopênica, estomatite e linfomas.
@@ -161,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-11-24 | “Todos os 11 registros constam como válidos. Os cinco principais:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

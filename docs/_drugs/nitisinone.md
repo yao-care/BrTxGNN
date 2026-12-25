@@ -74,6 +74,25 @@ A pontuação alta do TxGNN (0,9996) vem do modelo TxGNN (deep learning) e pode 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-nitisinone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nitisinone têm 4 registros: 3 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS PARA O TRATO ALIMENTAR E METABOLISMO | 2 |
+| Classe terapêutica | NITISINONA | 1 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 21810980000168 - INNOVATIVE MEDICINES BRASIL SP DISTRIBUICAO DE MEDICAMENTOS LTD | 2 |
+| Empresa detentora | 07453785000369 - PHARMEDIC PHARMACEUTICALS, IMPORTACAO, EXPORTACAO, DISTRIBUICAO | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nitisinone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento** (relações fármaco-doença do grafo PrimeKG, não texto de bula): doença renal, piureter, trombocitopenia, leucopenia, hipofosfatemia e tirosinemia. A presença de "tirosinemia" nessa lista contrasta com o uso conhecido do fármaco e deve ser verificada.
@@ -134,6 +153,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “Além disso, no Brasil só há registros cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

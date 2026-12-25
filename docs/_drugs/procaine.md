@@ -141,6 +141,35 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-procaine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Procaine têm 40 registros: 7 vigentes e 33 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PENICILINA G E DERIVADOS (BENZILPENICILINAS) | 2 |
+| Classe terapêutica | PRODUTOS ODONTOLOGICOS | 1 |
+| Classe terapêutica | ANESTESICOS LOCAIS | 1 |
+| Classe terapêutica | PRODUTOS PARA OROFARINGE | 1 |
+| Classe terapêutica | PENICILINA DE AMPLO ESPECTRO | 1 |
+| Classe terapêutica | ANTINFECCIOSOS E ANTISSEPTICOS TOPICOS PARA OROFARINGE | 1 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 6 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 33474289000130 - FARMABRAZ BETA ATALAIA FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |
+| Empresa detentora | 28634665000176 - HEARST LABORATÓRIOS DO BRASIL LTDA | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-procaine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento TxGNN/PrimeKG, não texto de bula):** síndrome do QT longo (inclusive familiar), torsades de pointes, doença renal, doença hepática, doença da vesícula biliar, trombocitopenia, lúpus eritematoso sistêmico, deficiência de potássio, distúrbios hipotensivos, colite por *Clostridium difficile*, enterocolite necrosante perinatal, miastenia gravis e doenças da junção neuromuscular, deficiência de butirilcolinesterase, doença cardiovascular e cardíaca, bloqueio atrioventricular, agranulocitose, neutropenia e síndromes de neutropenia congênita (incluindo síndrome de Kostmann).
@@ -190,6 +219,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “dos 4 registros encontrados, 4 têm licença válida” → “há registros com licença válida e registros cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

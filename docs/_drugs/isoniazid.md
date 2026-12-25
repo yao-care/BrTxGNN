@@ -123,6 +123,28 @@ Dos 29 registros, 6 estão válidos no Brasil; o medicamento é comercializado.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-isoniazid-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Isoniazid têm 29 registros: 6 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | TUBERCULOSTATICOS | 6 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 4 |
+| Composição | Associação | 2 |
+| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 3 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 00394429009914 - LABORATORIO QUIMICO FARMACEUTICO DA AERONAUTICA | 1 |
+| Empresa detentora | 00394502007157 - LABORATÓRIO FARMACÊUTICO DA MARINHA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-isoniazid-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco (grafo de conhecimento do TxGNN, não texto de bula)**: insuficiência hepática (incluindo aguda), doença hepática, hepatite, porfiria (incluindo hereditária e distúrbios do metabolismo da porfirina), doença da vesícula biliar, diabetes mellitus, cetoacidose diabética, gota, doença do sistema nervoso periférico/neuropatia periférica, abuso/dependência de substâncias e acetilação lenta.
@@ -160,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

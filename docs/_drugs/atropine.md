@@ -122,6 +122,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-atropine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atropine têm 32 registros: 5 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS GASTRINTESTINAIS | 3 |
+| Classe terapêutica | MIDRIATICOS | 1 |
+| Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS | 1 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |
+| Empresa detentora | 04099395000182 - SANTISA LABORATÓRIO FARMACÊUTICO S/A | 1 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 1 |
+| Empresa detentora | 06628333000146 - FARMACE INDÚSTRIA QUÍMICO-FARMACÊUTICA CEARENSE LTDA | 1 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-atropine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas**: foram identificadas 100 interações nos dados compilados; as principais, de gravidade moderada, incluem:
@@ -152,11 +176,12 @@ Para advertências e contraindicações, consulte a bula; esses dados não estav
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

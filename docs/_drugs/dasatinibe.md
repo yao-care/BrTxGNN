@@ -116,6 +116,30 @@ Há 12 registros válidos no total; a tabela mostra apenas os 5 principais.
 | Itens de Monitoramento | Consulte as advertências e precauções na bula |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-dasatinibe-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dasatinibe têm 12 registros: 12 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 12 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 12 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |
+| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 4 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dasatinibe-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados para este relatório.
@@ -132,6 +156,19 @@ Existe um ensaio de fase 2 concluído em sarcomas avançados e forte racional me
 - Avaliar o dasatinibe em combinação (como o regime RIST) em estudos prospectivos.
 - Obter as advertências e contraindicações da bula na ANVISA e os dados de mecanismo de ação, hoje ausentes.
 - Definir um plano de monitoramento de segurança, especialmente para população pediátrica.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

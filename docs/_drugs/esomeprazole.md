@@ -118,6 +118,34 @@ Os números atualizados de registros estão no resumo rápido.
 
 <!-- review:end br-lic-20261112-esomeprazole-1 -->
 
+<!-- review:begin br-lf-20261225-esomeprazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Esomeprazole têm 57 registros: 30 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIULCEROSOS | 17 |
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 8 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 2 |
+| Classe terapêutica | AGENTES ANTIINFLAMATÓRIOS/ANTIREUMÁTICOS EM ASSOCIAÇÃO | 1 |
+| Categoria regulatória | Genérico | 14 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Monofármaco | 26 |
+| Composição | Associação | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 5 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | mais 12 itens | 17 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-esomeprazole-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total. Entre as consultadas, destacam-se as de nível **maior** com acalabrutinibe e atazanavir. Há ainda diversas interações de nível moderado, por exemplo com anfotericina B, amicacina, anfetamina, atorvastatina, bendamustina, bosutinibe, bumetanida, fenofibrato, hidroclorotiazida e apalutamida.
@@ -146,6 +174,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Há 15 registros no total” → “Os números atualizados de registros estão no resumo rápido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-11-24 | “; a tabela mostra apenas os cinco primeiros.” → “.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

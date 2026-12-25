@@ -147,6 +147,32 @@ Há registros válidos de docetaxel no Brasil, e a situação de comercializaç�
 
 Consulte as advertências e precauções na bula.
 
+<!-- review:begin br-lf-20261225-docetaxel-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Docetaxel têm 29 registros: 15 vigentes e 14 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 7 |
+| Classe terapêutica | ANTINEOPLASICO | 6 |
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 2 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 15 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 2 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-docetaxel-1 -->
+
 ## Considerações de Segurança
 
 - **Condições associadas a contraindicação ou cautela** (dados de relações fármaco-doença, não texto de bula): doença hepática, doença da vesícula biliar, trombocitopenia, neutropenia, agranulocitose, neuropatia periférica, anemia, hiperbilirrubinemia (incluindo síndrome de Gilbert), doenças diarreicas, edema pulmonar, estomatite, neurite e tamponamento cardíaco.
@@ -181,6 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

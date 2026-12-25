@@ -136,6 +136,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 35 registros nos dado
 | Itens de Monitoramento | Hemograma completo, função hepática e renal (compatível com as doenças relacionadas nas contraindicações do grafo de conhecimento); avaliação neurológica periférica |
 | Proteção no Manuseio | Seguir os regulamentos de manuseio de citotóxicos |
 
+<!-- review:begin br-lf-20261225-oxaliplatin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Oxaliplatin têm 35 registros: 16 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | CITOSTATICOS ALQUILANTES | 15 |
+| Classe terapêutica | ANTINEOPLASICO | 1 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 16 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 4 |
+| Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 3 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-oxaliplatin-1 -->
+
 ## Considerações de Segurança
 
 - **Doenças associadas a contraindicação (grafo de conhecimento TxGNN, não texto de bula)**: doença renal, piureter, doença hepática, doença da vesícula biliar, doença do sistema nervoso periférico, neuropatia periférica, doença pulmonar intersticial, fibrose pulmonar e fibrose pulmonar pós-inflamatória.
@@ -181,6 +206,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “oxaliplatina também não tem registro no Brasil e a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(ausência de registro vigente)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

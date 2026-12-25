@@ -111,6 +111,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-domperidone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Domperidone têm 40 registros: 19 vigentes e 21 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIEMETICOS E ANTINAUSEANTES | 19 |
+| Categoria regulatória | Genérico | 9 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 19 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 9 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-domperidone-1 -->
+
 ## Considerações de Segurança
 
 - **Possíveis contraindicações (grafo de conhecimento, não texto de bula)**: síndrome do QT longo, síndrome do QT longo familiar, torsades de pointes, doença hepática e doença da vesícula biliar.
@@ -142,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916) |
 | 2026-11-24 | “Todos os 19 registros encontram-se válidos; abaixo, os 5 primeiros.” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

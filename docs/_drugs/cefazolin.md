@@ -125,6 +125,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 
 <!-- review:end br-lic-20261124c-cefazolin-1 -->
 
+<!-- review:begin br-lf-20261225-cefazolin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cefazolin têm 32 registros: 8 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | CEFALOSPORINAS | 6 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 2 |
+| Categoria regulatória | Genérico | 5 |
+| Categoria regulatória | Similar | 3 |
+| Composição | Monofármaco | 8 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 1 |
+| Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
+| Empresa detentora | mais 1 itens | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cefazolin-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas** (100 interações registradas; principais de nível moderado):
@@ -158,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Segundo os registros locais, há 5 registros válidos e 15 cancelados, e a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-11-24 | Removido: “A lista pode ser parcial. Os dados compilados não trazem o detalhamento dos registros (número, nome comercial, forma farmacêutica), por isso a tabela não é apresentada.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

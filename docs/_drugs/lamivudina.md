@@ -119,6 +119,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 48 registros nos dado
 
 Foram listados apenas os registros válidos de lamivudina isolada.
 
+<!-- review:begin br-lf-20261225-lamivudina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lamivudina têm 48 registros: 19 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIRETROVIRAL | 9 |
+| Classe terapêutica | ANTIVIROTICOS (INIBE REPLICACAO VIROTICA) | 4 |
+| Classe terapêutica | ANTIVIROTICOS | 4 |
+| Classe terapêutica | ASSOCIAÇÕES DE ANTIVIRÓTICOS PARA O TRATAMENTO DE INFECÇÕES POR HIV | 1 |
+| Categoria regulatória | Novo | 7 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Genérico | 5 |
+| Composição | Associação | 14 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 4 |
+| Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 3 |
+| Empresa detentora | 10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIG | 3 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 3 |
+| Empresa detentora | 53359824000119 - BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | 3 |
+| Empresa detentora | mais 2 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lamivudina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -140,11 +168,12 @@ Consulte a bula para informações de segurança.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

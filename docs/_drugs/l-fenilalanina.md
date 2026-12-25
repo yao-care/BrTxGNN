@@ -108,6 +108,24 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Segundo os dados regulatórios locais, a situação é de comercialização, mas apenas por produtos combinados. Cinco registros combinados estão válidos e 17 estão cancelados. Os registros combinados não descrevem a situação regulatória do fármaco isolado.
 
+<!-- review:begin br-lf-20261225-l-fenilalanina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de L-Fenilalanina têm 22 registros: 5 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 5 |
+| Categoria regulatória | Específico | 5 |
+| Composição | Associação | 5 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 4 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-l-fenilalanina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -124,6 +142,19 @@ Consulte a bula para informações de segurança.
 - Levantar dados do mecanismo de ação, por exemplo no DrugBank.
 - Buscar estudos pré-clínicos ou clínicos que testem diretamente a fenilalanina em colangite esclerosante.
 - Avaliar se existe via de administração compatível com a nova indicação, já que não há produto de ingrediente único válido no Brasil.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

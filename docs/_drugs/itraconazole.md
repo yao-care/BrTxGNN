@@ -131,6 +131,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-itraconazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Itraconazole têm 49 registros: 13 vigentes e 36 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICO | 8 |
+| Classe terapêutica | ANTIMICOTICOS SISTEMICOS | 5 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 13 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-itraconazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (inferidas do grafo de conhecimento TxGNN/PrimeKG, não do texto da bula)**: síndrome do QT longo (inclusive familiar), torsades de pointes, insuficiência cardíaca congestiva, miocardiopatias, doença arterial coronariana e isquemia miocárdica, doença hepática e lesão hepática induzida por fármacos, doença renal e insuficiência renal, doença pulmonar obstrutiva crônica, neuropatia periférica, deficiência de potássio, acloridria, perda auditiva e distúrbios visuais.
@@ -172,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
 | 2026-11-24 | “Todos os 13 registros encontram-se válidos. Os cinco principais:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

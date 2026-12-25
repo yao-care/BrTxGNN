@@ -101,6 +101,28 @@ Há registros com situação válida; a situação geral de comercialização é
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-fenticonazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fenticonazole têm 18 registros: 6 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 6 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 6 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 43312503000105 - SUPERA FARMA LABORATÓRIOS S.A | 1 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-fenticonazole-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados.
@@ -117,6 +139,18 @@ Consulte a bula para informações de segurança. Não foram encontradas intera�
 - Dados in vitro e clínicos específicos contra *Trichomonas vaginalis*, incluindo análise dos resultados por patógeno no estudo piloto de 2004
 - Advertências e contraindicações da bula aprovada pela ANVISA
 - Avaliação de compatibilidade de via de administração e forma farmacêutica
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

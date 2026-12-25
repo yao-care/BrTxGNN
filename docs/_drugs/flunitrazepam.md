@@ -100,6 +100,25 @@ Os dados abertos da ANVISA não trazem formas farmacêuticas nem textos de indic
 
 <!-- review:end br-lic-20261124c-flunitrazepam-1 -->
 
+<!-- review:begin br-lf-20261225-flunitrazepam-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Flunitrazepam têm 7 registros: 3 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | HIPNOTICOS | 3 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 00923140000131 - EMS SIGMA PHARMA LTDA | 2 |
+| Empresa detentora | 31327287000192 - BIOPAS BRASIL PRODUTOS FARMACEUTICOS LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-flunitrazepam-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram registradas 4 interações de natureza farmacológica, todas com os alvos do fármaco, as subunidades α1, α2, α3 e α5 do receptor GABA-A (genes GABRA1, GABRA2, GABRA3 e GABRA5). Não há interações com outros medicamentos especificados.
@@ -131,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O fármaco consta como comercializado no Brasil, com 6 registros no total: 3 válidos e 3 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL13280 (flunitrazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL13280) |
 | 2026-11-24 | “Os dados locais não trazem o detalhamento de nomes comerciais, formas farmacêuticas ou textos de indicação aprovada.” → “Os dados abertos da ANVISA não trazem formas farmacêuticas nem textos de indicação aprovada; os registros estão na tabela acima.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

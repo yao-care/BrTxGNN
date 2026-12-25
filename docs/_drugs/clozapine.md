@@ -112,6 +112,28 @@ A situação de cada registro está na tabela abaixo (números atualizados no re
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-clozapine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clozapine têm 13 registros: 5 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NEUROLEPTICOS | 5 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIG | 1 |
+| Empresa detentora | 43312503000105 - SUPERA FARMA LABORATÓRIOS S.A | 1 |
+| Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-clozapine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações; as primeiras 20 listadas incluem:
@@ -147,6 +169,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
 | 2026-12-01 | „Dos 13 registros localizados, 5 estão válidos e 8 estão cancelados.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

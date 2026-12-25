@@ -130,6 +130,36 @@ A tabela mostra até 30 registros (os ativos primeiro), de 74 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-hydrocortisone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hydrocortisone têm 74 registros: 14 vigentes e 60 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 5 |
+| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS | 4 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 2 |
+| Classe terapêutica | ANTINFLAMATORIOS E ANTIREUMATIOS-ASSOCS MEDICAMENTOSAS | 1 |
+| Classe terapêutica | ANTI-HEMORROIDARIOS TOPICOS | 1 |
+| Classe terapêutica | CREME DERMATOLOGICO | 1 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 9 |
+| Composição | Associação | 5 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 2 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-hydrocortisone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações registradas. Entre as principais:
@@ -164,6 +194,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-11-24 | “Alguns exemplos de registros de produtos com um único princípio ativo:” → “Alguns exemplos de registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

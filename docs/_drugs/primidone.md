@@ -99,6 +99,23 @@ Para a indicação principal (neoplasia do nervo trigêmeo), atualmente não há
 
 Não se aplica: a primidona não é antineoplásica. (Seção omitida conforme as regras.)
 
+<!-- review:begin br-lf-20261225-primidone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Primidone têm 3 registros: 2 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONVULSIVANTES | 2 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-primidone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (associações do grafo de conhecimento, não texto de bula)**: transtorno de ansiedade, transtornos neuróticos e distímicos, porfirias (incluindo porfiria hereditária), doença renal, doença hepática, doença da vesícula biliar, abuso/dependência de substâncias, apneia do sono (obstrutiva e síndromes de hipoventilação central), e alterações hematológicas (trombocitopenia, neutropenia, agranulocitose, leucopenia, pancitopenia, anemia, incluindo anemia macrocítica e neutropenias congênitas).
@@ -144,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Mysoline (primidone) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46) |
 | 2026-12-01 | „No Brasil, a primidona está comercializada, com 2 registros válidos de 3.“ → „No Brasil, a primidona tem registros na ANVISA (situação e números atualizados no resumo r“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

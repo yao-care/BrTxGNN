@@ -113,6 +113,25 @@ Esses estudos estão fora do tema e não oferecem apoio direto nem indireto rele
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-rutin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Rutin têm 14 registros: 2 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | POLIVITAMINICOS COM MINERAIS | 1 |
+| Classe terapêutica | ANTIVARICOSOS DE ACAO SISTEMICA | 1 |
+| Categoria regulatória | Específico | 2 |
+| Composição | Associação | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 33223157000135 - MAKROFARMA QUIMICA FARMACEUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-rutin-1 -->
+
 ## Considerações de Segurança
 
 Não há dados de bula disponíveis sobre advertências e contraindicações; consulte a bula para informações de segurança.
@@ -156,6 +175,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, os dois registros brasileiros estão cancelados e faltam dados de segurança da bula” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

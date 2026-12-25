@@ -101,6 +101,27 @@ Atualmente não há ensaios clínicos relacionados registrados para enxaqueca.
 
 ---
 
+<!-- review:begin br-lf-20261225-nitrendipine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nitrendipine têm 7 registros: 3 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIANGINOSOS E VASODILATADORES | 1 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS SIMPLES | 1 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 1 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nitrendipine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: a consulta foi concluída e retornou 5 registros, todos de natureza farmacológica (alvos moleculares), e não interações clínicas com outros medicamentos: KCa3.1 (KCNN4), Cav1.1, Cav1.2, Cav1.3 e Cav1.4. Não há classificação de gravidade.
@@ -146,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

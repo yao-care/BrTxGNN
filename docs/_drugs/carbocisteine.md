@@ -133,6 +133,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 60 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-carbocisteine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Carbocisteine têm 60 registros: 14 vigentes e 46 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 12 |
+| Classe terapêutica | EXPECTORANTES SIMPLES | 1 |
+| Classe terapêutica | EXPECTORANTES | 1 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Similar | 7 |
+| Composição | Monofármaco | 14 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 2 |
+| Empresa detentora | 65271900000119 - NATIVITA IND. COM. LTDA. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-carbocisteine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicação (grafo de conhecimento, não texto de bula)**: doença ulcerosa péptica ativa.
@@ -171,6 +196,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Todos os 14 registros estão válidos; o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, não há registro ativo no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -111,12 +111,53 @@ A tabela mostra até 30 registros (os ativos primeiro), de 326 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-nicotinamide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nicotinamide têm 326 registros: 19 vigentes e 307 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ESTIMULANTES DO APETITE | 7 |
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |
+| Classe terapêutica | COMPLEXO VITAMÍNICO B (SOMENTE) | 3 |
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 2 |
+| Classe terapêutica | ANTIANEMICOS A BASE DE FERRO - ASSOCIACOES MEDICAMENTOSAS | 2 |
+| Classe terapêutica | POLIVITAMINICOS COM MINERAIS | 1 |
+| Categoria regulatória | Específico | 12 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 19 |
+| Empresa detentora | 57507378000365 - EMS S/A | 5 |
+| Empresa detentora | 46179008000168 - BRASTERAPICA PHARMACEUTICA LTDA. | 2 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 04099395000182 - SANTISA LABORATÓRIO FARMACÊUTICO S/A | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | mais 8 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nicotinamide-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (relações do grafo de conhecimento, não da bula):** doença renal, doença hepática, doença da vesícula biliar, úlcera péptica, diabetes mellitus, cetoacidose diabética, gota, doenças da coagulação sanguínea, síndrome coronariana aguda, doenças da tireoide, hemocromatose hereditária, hemossiderose, doença de Wilson, hemofilia, rabdomiólise, hipotensão, entre outras.
 - **Interações Medicamentosas:** 64 interações registradas, quase todas de nível moderado. As principais envolvem antidiabéticos (metformina, acarbose, pioglitazona, inibidores de SGLT2 como dapagliflozina, canagliflozina e empagliflozina, inibidores de DPP-4 como linagliptina e alogliptina, agonistas de GLP-1 como dulaglutida e albiglutida, clorpropamida), asparaginases, metotrexato, clofarabina, brentuximabe vedotina, efavirenz e canabidiol. A interação com carbamazepina é de nível leve.
 
 Os dados de advertências e contraindicações da bula na ANVISA não estavam disponíveis. Consulte a bula para informações de segurança completas.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

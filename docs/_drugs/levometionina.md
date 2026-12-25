@@ -134,6 +134,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 88 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-levometionina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levometionina têm 88 registros: 21 vigentes e 67 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 13 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 3 |
+| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 1 |
+| Categoria regulatória | Específico | 19 |
+| Categoria regulatória | Similar | 2 |
+| Composição | Associação | 21 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 7 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 5 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 4 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | 01858973000129 - AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | 1 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-levometionina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados. A literatura sugere cautela: níveis elevados de homocisteína estão associados a risco vascular, de modo que a suplementação de metionina precisaria de avaliação de segurança específica.
@@ -172,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Registros válidos: “principalmente nutrição parenteral e uma associação vitamínica” → 16 de nutrição parenteral, 3 de metionina com colina e betaína, 1 de vitaminas e minerais, 1 oftálmico | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “já que os registros ativos são de nutrição parenteral” → “já que os registros ativos são, em sua maioria, de nutrição parenteral” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Os principais registros válidos:” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

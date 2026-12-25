@@ -121,6 +121,28 @@ Esses dados, porém, vêm de populações mistas de tumores sólidos pediátrico
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
 | Proteção no Manuseio | Seguir os regulamentos de manuseio de citotóxicos |
 
+<!-- review:begin br-lf-20261225-vinorelbina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vinorelbina têm 20 registros: 4 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 3 |
+| Classe terapêutica | ANTINEOPLASICO | 1 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 53359824000119 - BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | 1 |
+| Empresa detentora | 18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA | 1 |
+| Empresa detentora | 58635830000175 - FARMARIN INDUSTRIA E COMERCIO LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-vinorelbina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -143,11 +165,12 @@ Embora a pontuação do modelo seja alta e haja ensaios de Fase 2 concluídos em
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

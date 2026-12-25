@@ -108,6 +108,28 @@ A situação de cada registro está na tabela acima (números atualizados no res
 
 <!-- review:end br-lic-20261201s-amilorida-1 -->
 
+<!-- review:begin br-lf-20261225-amilorida-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amilorida têm 21 registros: 3 vigentes e 18 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ASSOCIACAO DE FARMACOS COM ACAO DIURETICA | 2 |
+| Classe terapêutica | DIURETICOS SIMPLES | 1 |
+| Categoria regulatória | Novo | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-amilorida-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -141,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
 | 2026-12-01 | „Dos 21 registros localizados, 3 estão válidos e 18 estão cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „A amilorida está comercializada no Brasil, mas, entre os registros compilados, os três vál“ → „Entre os registros compilados da amilorida há produtos em associação (com hidroclorotiazid“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

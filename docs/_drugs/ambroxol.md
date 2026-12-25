@@ -114,6 +114,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 111 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-ambroxol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ambroxol têm 111 registros: 36 vigentes e 75 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 31 |
+| Classe terapêutica | EXPECTORANTES | 4 |
+| Classe terapêutica | EXPECTORANTES SIMPLES | 1 |
+| Categoria regulatória | Genérico | 19 |
+| Categoria regulatória | Similar | 16 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 36 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 2 |
+| Empresa detentora | mais 19 itens | 24 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 36 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ambroxol-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foi registrada uma interação de natureza farmacológica com a glucosilceramidase beta (GBA1). Ambroxol atua como chaperona inibitória dessa enzima em pH neutro, mas aumenta sua atividade dentro das células, nos lisossomos ácidos. Não há classificação de gravidade disponível.
@@ -149,6 +175,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “- A lista de registros locais pode estar parcial; confirmar o conjunto completo de licenças” → “- Confirmar o conjunto completo de licenças” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 36 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

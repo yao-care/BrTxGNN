@@ -113,6 +113,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 85 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-olmesartan_medoxomil-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Olmesartan Medoxomil têm 85 registros: 56 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 28 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 27 |
+| Categoria regulatória | Similar | 25 |
+| Categoria regulatória | Genérico | 24 |
+| Categoria regulatória | Novo | 7 |
+| Composição | Associação | 30 |
+| Composição | Monofármaco | 26 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 8 |
+| Empresa detentora | 57507378000365 - EMS S/A | 5 |
+| Empresa detentora | 60874187000184 - DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 5 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 5 |
+| Empresa detentora | mais 15 itens | 28 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 56 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-olmesartan_medoxomil-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -134,12 +160,13 @@ A previsão para angina de Prinzmetal tem pontuação TxGNN alta (0,9984), mas n
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 56 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

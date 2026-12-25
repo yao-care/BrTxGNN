@@ -117,6 +117,36 @@ A tabela mostra até 30 registros (os ativos primeiro), de 361 registros nos dad
 
 <!-- review:end br-lic-20261124b-amoxicillin-1 -->
 
+<!-- review:begin br-lf-20261225-amoxicillin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amoxicillin têm 361 registros: 124 vigentes e 237 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 60 |
+| Classe terapêutica | PENICILINA DE AMPLO ESPECTRO | 45 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS ASSOCIADOS | 7 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 6 |
+| Classe terapêutica | ANTIBIOTICOS SISTEM -ASSOC MEDIC ENTRE ANTINFEC | 3 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 2 |
+| Categoria regulatória | Genérico | 79 |
+| Categoria regulatória | Similar | 39 |
+| Categoria regulatória | Novo | 6 |
+| Composição | Associação | 81 |
+| Composição | Monofármaco | 43 |
+| Empresa detentora | 57507378000365 - EMS S/A | 16 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 12 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 11 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 8 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 7 |
+| Empresa detentora | mais 29 itens | 70 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 124 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-amoxicillin-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas** (100 interações registradas; principais exemplos):
@@ -148,6 +178,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 | 2026-11-24 | “, com 20 registros listados (a lista pode ser parcial). Os registros abaixo são produtos de ingrediente único.” → “.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 124 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

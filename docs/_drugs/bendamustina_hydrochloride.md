@@ -120,6 +120,20 @@ Foram selecionados os ensaios mais relevantes (no máximo 10):
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
 | Proteção no Manuseio | Seguir os regulamentos de manuseio de citotóxicos |
 
+<!-- review:begin br-lf-20261225-bendamustina_hydrochloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bendamustina Hydrochloride têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-bendamustina_hydrochloride-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -146,6 +160,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “A lista abaixo mostra 5 dos 6 registros. O sexto, RIBOMUSTIN (nº 112363413), está cancelado.” → “O registro RIBOMUSTIN (nº 112363413) está cancelado.” | Não aparece mais após a regeneração do relatório (2026-12-22: 報告重產（或頁面因報告中止下架）後原句已不在頁面; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

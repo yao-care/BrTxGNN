@@ -122,6 +122,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 34 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-minoxidil-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Minoxidil têm 34 registros: 23 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIALOPECIA | 23 |
+| Categoria regulatória | Similar | 16 |
+| Categoria regulatória | Genérico | 7 |
+| Composição | Monofármaco | 23 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | mais 9 itens | 12 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-minoxidil-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas** (nível moderado): corticosteroides (hidrocortisona, triamcinolona, dexametasona, betametasona, budesonida, prednisolona, prednisona), bupropiona, morfina, ópio, inibidores de SGLT2 (canagliflozina, dapagliflozina, empagliflozina, ertugliflozina), dronabinol, nabilona e sapropterina. Calcitriol, clotrimazol e metformina têm interação de nível desconhecido. Foram identificadas 100 interações no total; a lista acima é parcial.
@@ -151,6 +174,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “Há ao menos 34 registros, e a lista abaixo pode ser parcial.” → “Os números atualizados de registros estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 23 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

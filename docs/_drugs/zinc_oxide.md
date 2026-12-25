@@ -134,6 +134,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 187 registros nos dad
 
 ---
 
+<!-- review:begin br-lf-20261225-zinc_oxide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zinc Oxide têm 187 registros: 34 vigentes e 153 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | EMOLIENTES E PROTETORES DA PELE E MUCOSAS | 13 |
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 11 |
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 5 |
+| Classe terapêutica | ANTISSEPTICO | 1 |
+| Classe terapêutica | ANTI-FUNGICOS | 1 |
+| Classe terapêutica | ANTIMICOTICO | 1 |
+| Classe terapêutica | mais 2 itens | 2 |
+| Categoria regulatória | Genérico | 14 |
+| Categoria regulatória | Similar | 11 |
+| Categoria regulatória | Novo | 5 |
+| Categoria regulatória | Específico | 4 |
+| Composição | Associação | 34 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
+| Empresa detentora | mais 18 itens | 22 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-zinc_oxide-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas pelo grafo de conhecimento (não extraídas da bula)**: o grafo de conhecimento do TxGNN associa o fármaco a possíveis contraindicações em hipertensão, hiperplasia prostática benigna, anemia falciforme, hiperoxalúria primária, hemocromatose hereditária, hemossiderose, doenças do metabolismo do ferro, doença de Wilson, doença arterial coronariana, parada cardíaca súbita, doenças da condução cardíaca, hipertireoidismo, doença de Graves, tireotoxicose e ansiedade. Esses dados refletem relações genéricas do zinco no grafo e precisam ser verificados com a bula e com avaliação clínica, sobretudo por se tratar de uso tópico.
@@ -181,6 +212,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o medicamento está comercializado no Brasil, com 20 registros válidos, e os dados de segurança da bula não estão disponíveis” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-12-01; versão anterior guardada no registro) | [ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900) |
 | 2026-12-01 | „Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e núm“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

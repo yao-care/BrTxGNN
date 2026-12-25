@@ -96,6 +96,23 @@ Atualmente não há literatura relacionada.
 | Itens de Monitoramento | Consulte a bula; em geral, hemograma completo, função hepática e renal, eletrólitos e ECG (risco de prolongamento do intervalo QT) |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-ivosidenib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivosidenib têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 42374207000176 - LABORATÓRIOS SERVIER DO BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ivosidenib-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas **413 interações** no total. Entre as 20 listadas nos dados compilados:
@@ -134,6 +151,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tibsovo (ivosidenib) prescribing information, Servier Pharmaceutical LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1.“ → „Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

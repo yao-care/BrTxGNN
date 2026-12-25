@@ -131,6 +131,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 134 registros nos dad
 
 ---
 
+<!-- review:begin br-lf-20261225-azithromycin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Azithromycin têm 134 registros: 53 vigentes e 81 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 53 |
+| Categoria regulatória | Genérico | 33 |
+| Categoria regulatória | Similar | 19 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 50 |
+| Composição | Associação | 3 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 6 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 4 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
+| Empresa detentora | mais 22 itens | 32 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-azithromycin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo de conhecimento associa a azitromicina a contraindicações em síndrome do QT longo (inclusive familiar), torsades de pointes, doença hepática, doença da vesícula biliar, colite por *Clostridium difficile*, enterocolite necrosante perinatal, miastenia gravis (inclusive de início na idade adulta), doenças da junção neuromuscular e distúrbios auditivos.
@@ -182,6 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(medicamento comercializado, com 20 registros válidos)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

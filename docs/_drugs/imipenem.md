@@ -99,6 +99,31 @@ Entre os registros válidos de produtos com imipenem (em associação com cilast
 
 No total, são 21 registros, dos quais 8 estão válidos e 13 cancelados.
 
+<!-- review:begin br-lf-20261225-imipenem-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imipenem têm 21 registros: 8 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 7 |
+| Classe terapêutica | ANTIBACTERIANO | 1 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 8 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 33036815000180 - QUIMICA HALLER LTDA | 1 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 1 |
+| Empresa detentora | 73663650000190 - RANBAXY FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-imipenem-1 -->
+
 ## Considerações de Segurança
 
 **Interações Medicamentosas** (15 interações registradas):
@@ -129,6 +154,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
 | 2026-11-24 | Removido: “A lista acima mostra apenas parte dos registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

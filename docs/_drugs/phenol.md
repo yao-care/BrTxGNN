@@ -93,6 +93,22 @@ Atualmente não há literatura relacionada para a indicação principal (acroder
 
 ---
 
+<!-- review:begin br-lf-20261225-phenol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Phenol têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | DILUENTES E VEICULOS DE MEDICAMENTOS | 1 |
+| Classe terapêutica | REMOVEDORES DE SECRECAO DO CONDUTO AUDITIVO EXTERNO | 1 |
+| Classe terapêutica | ANESTESICOS LOCAIS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-phenol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas no grafo de conhecimento** (não provêm de bula): o grafo associa o fenol a contraindicações em doenças como epilepsia, doença hepática, diabetes mellitus, cetoacidose diabética, neutropenia, agranulocitose, parada cardíaca súbita, doenças da condução cardíaca e bloqueio atrioventricular, insuficiência respiratória, doença vascular periférica, dermatite, úlcera péptica ativa, infecções virais (herpes simplex, herpes zoster, citomegalovírus, papilomavírus), câncer e linfomas, entre outras.
@@ -127,6 +143,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 128600008 (SYREX - DILUENTE FISIOLÓGICO INJETÁVEL DE MEDICAMENTOS) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 105040001 (AURIS-SEDINA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 105700050 (DORDENTE) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

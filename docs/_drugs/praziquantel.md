@@ -88,6 +88,23 @@ O modelo TxGNN não apresentou nenhum candidato com pontuação igual ou superio
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-praziquantel-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Praziquantel têm 6 registros: 1 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HELMINTICOS DO TRATO GASTRINTESTINAL | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-praziquantel-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações no grafo de conhecimento** (não extraídas da bula): epilepsia, doença hepática, doença da vesícula biliar, doença cardíaca e doença cardiovascular.
@@ -99,6 +116,18 @@ O modelo TxGNN não apresentou nenhum candidato com pontuação igual ou superio
   Há também várias interações de nível Moderado (por exemplo, dexametasona, bosentana, armodafinila, bexaroteno, brigatinibe, deferasirox, butalbital, amobarbital) e de nível Menor (cimetidina, albendazol). Os indutores enzimáticos (fenobarbital, carbamazepina, apalutamida) tendem a reduzir a exposição ao praziquantel.
 
 Para advertências e contraindicações oficiais, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

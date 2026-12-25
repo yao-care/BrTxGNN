@@ -143,6 +143,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 213 registros nos dad
 
 ---
 
+<!-- review:begin br-lf-20261225-folic_acid-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Folic Acid têm 213 registros: 18 vigentes e 195 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIANEMICOS | 7 |
+| Classe terapêutica | ANTIANEMICOS A BASE DE FERRO - ASSOCIACOES MEDICAMENTOSAS | 5 |
+| Classe terapêutica | ANTIANEMICOS SIMPLES | 4 |
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 1 |
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 1 |
+| Categoria regulatória | Específico | 18 |
+| Composição | Monofármaco | 10 |
+| Composição | Associação | 8 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |
+| Empresa detentora | 83874628000143 - LABORATÓRIO FARMACÊUTICO ELOFAR LTDA | 1 |
+| Empresa detentora | mais 13 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-folic_acid-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (associações de grafo de conhecimento, não texto de bula)**: o modelo aponta relação de contraindicação com diversas condições, entre elas doença renal, diabetes mellitus, cetoacidose diabética, hiperparatireoidismo, hipercalcemia, nefrolitíase, anemia falciforme, anemia hemolítica, hemocromatose, hemossiderose, doença de Wilson, hiperoxalúria primária, doença inflamatória intestinal, retocolite ulcerativa, úlcera péptica, transtorno bipolar e sarcoidose. Essas associações têm origem em dados de rede e devem ser confirmadas na bula. Parte delas pode refletir produtos combinados (por exemplo, com ferro ou vitaminas D e C), e não o ácido fólico isolado.
@@ -189,6 +216,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O medicamento é comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “pois não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

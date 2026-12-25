@@ -130,6 +130,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 60 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-tobramycin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tobramycin têm 60 registros: 18 vigentes e 42 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO | 10 |
+| Classe terapêutica | AMINOGLICOSIDEOS | 6 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 2 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 5 |
+| Composição | Monofármaco | 16 |
+| Composição | Associação | 2 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 61363032000146 - CHIESI FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | mais 10 itens | 10 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tobramycin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (relações do grafo de conhecimento, não texto de bula)**: o grafo de conhecimento do TxGNN associa a tobramicina a doenças como doença renal, miastenia gravis e outras doenças da junção neuromuscular, doença de Parkinson, glaucoma e hipertensão ocular, ceratite por herpes simples, infecções oculares fúngicas e virais, diabetes mellitus e cetoacidose diabética, hipercalcemia, colite por *Clostridium difficile* e vertigem de origem central. Esses itens devem ser confirmados na bula.
@@ -177,6 +204,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-11 | Removido: “Há 20 registros vigentes no Brasil e o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-11 | Removido: “No Brasil, o medicamento é comercializado, com 20 registros vigentes” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

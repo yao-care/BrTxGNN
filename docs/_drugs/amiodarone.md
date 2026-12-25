@@ -123,6 +123,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 39 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-amiodarone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amiodarone têm 39 registros: 12 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIARRITMICOS | 12 |
+| Categoria regulatória | Genérico | 6 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 12 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | 61150447000131 - LABORATÓRIOS BALDACCI LTDA | 1 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 1 |
+| Empresa detentora | mais 4 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-amiodarone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco** (relações de contraindicação descritas nas bases de dados, não texto de bula): síndrome do QT longo (inclusive familiar), torsades de pointes, doença hepática e lesão hepática induzida por fármacos, doença da vesícula biliar, hipotireoidismo, hipertireoidismo (incluindo doença de Graves e tireotoxicose), deficiência de potássio, neuropatia periférica, doença pulmonar intersticial, pneumonia eosinofílica, pneumonite de hipersensibilidade, bloqueio atrioventricular, síndrome do nó sinusal doente, neurite óptica e depósitos na córnea.
@@ -147,11 +171,12 @@ Consulte a bula para as advertências completas.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

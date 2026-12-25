@@ -120,6 +120,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 121 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-mebendazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mebendazole têm 121 registros: 9 vigentes e 112 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HELMINTICOS DO TRATO GASTRINTESTINAL | 9 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Genérico | 3 |
+| Composição | Monofármaco | 8 |
+| Composição | Associação | 1 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 4 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 06597801000162 - THEODORO F SOBRAL & CIA LTDA | 1 |
+| Empresa detentora | 02456955000183 - NATULAB LABORATORIO S.A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mebendazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações em relações registradas para o fármaco**: doença hepática e doença da vesícula biliar. Essas informações não vêm de texto de bula e devem ser confirmadas na bula.
@@ -150,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-11 | Removido: “Há 11 registros, todos de produtos de ingrediente único” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

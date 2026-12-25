@@ -124,6 +124,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 86 registros nos dado
 
 Não se aplica: a finasterida não é antineoplásica, e esta seção foi omitida.
 
+<!-- review:begin br-lf-20261225-finasteride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Finasteride têm 86 registros: 27 vigentes e 59 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | INIBIDOR DA ALFA-REDUTASE | 22 |
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NO TRATO URINARIO | 4 |
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 1 |
+| Categoria regulatória | Genérico | 18 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 23 |
+| Composição | Associação | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | mais 10 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 27 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-finasteride-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo de conhecimento do TxGNN associa o fármaco a doença hepática e doença da vesícula biliar.
@@ -170,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “s 20 registros brasileiros estão cancelados, e o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o medicamento está comercializado com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 27 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

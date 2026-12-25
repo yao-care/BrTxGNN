@@ -100,6 +100,22 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 A lista acima mostra apenas 5 dos 17 registros válidos.
 
+<!-- review:begin br-lf-20261225-histidine_monohydrate_hydrochloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Histidine Monohydrate Hydrochloride têm 17 registros: 17 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 13 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Classe terapêutica | PRODUTOS PARA DIETAS ESPECIAIS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-histidine_monohydrate_hydrochloride-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -116,6 +132,19 @@ Não há ensaios clínicos nem estudos que avaliem a histidina na gastroparesia,
 - Obter e analisar a bula da ANVISA, com advertências e contraindicações.
 - Realizar revisão de literatura direcionada sobre histidina/histamina e motilidade gástrica.
 - Gerar evidência pré-clínica ou clínica que estude diretamente a gastroparesia antes de qualquer avanço.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

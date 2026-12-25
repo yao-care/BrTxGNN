@@ -144,6 +144,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 110 registros nos dad
 
 Outros nomes comerciais entre os registros cancelados: Clinfar, Simlip, Sinvastacor, Sinvax e Sinvastamed.
 
+<!-- review:begin br-lf-20261225-simvastatin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Simvastatin têm 110 registros: 39 vigentes e 71 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTILIPEMICOS | 39 |
+| Categoria regulatória | Genérico | 20 |
+| Categoria regulatória | Similar | 17 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 25 |
+| Composição | Associação | 14 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 6 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 3 |
+| Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | mais 15 itens | 21 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-simvastatin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base em grafo de conhecimento, não em texto de bula)**: o grafo de conhecimento associa o fármaco a condições como doença hepática, pancreatite, doenças da vesícula biliar, miopatia e doenças musculares, rabdomiólise, diabetes mellitus e cetoacidose diabética, hiperglicemia, trombocitopenia, gota, doença ulcerosa péptica, distúrbios de coagulação, doença arterial coronariana, síndrome coronariana aguda, infarto do miocárdio, hipotensão, hipofosfatemia e abuso de substâncias. Esses itens exigem confirmação na bula, pois algumas associações (como doença coronariana) podem refletir contexto de uso e não contraindicação real.
@@ -192,6 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O mercado brasileiro não tem registros válidos, e f” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Verificar a situação regulatória: o medicamento está comercializado, com 20 registros válidos no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 39 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -130,6 +130,31 @@ Segundo os dados compilados, a apixabana está comercializada no Brasil, com reg
 
 <!-- review:end br-lic-20261125-apixaban-1 -->
 
+<!-- review:begin br-lf-20261225-apixaban-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Apixaban têm 37 registros: 30 vigentes e 7 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTITROMBOTICO | 25 |
+| Classe terapêutica | AGENTES ANTITROMBÓTICOS | 5 |
+| Categoria regulatória | Genérico | 17 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 30 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 16 itens | 20 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-apixaban-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; entre as listadas, as de gravidade **maior** incluem:
@@ -167,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-11-24 | Removido: “A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-25 | “35 registros no total: 28 válidos e 7 cancelados.” → “registros válidos e cancelados (números atualizados no resumo rápido e na tabela acima).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

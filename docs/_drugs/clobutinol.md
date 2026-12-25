@@ -107,6 +107,24 @@ Atualmente não há literatura relacionada.
 
 <!-- review:end br-lic-20261201s-clobutinol-1 -->
 
+<!-- review:begin br-lf-20261225-clobutinol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clobutinol têm 18 registros: 2 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTITUSSIGENOS-ASSOCIACOES MEDICAMENTOSAS | 2 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Associação | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-clobutinol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (relação de risco registrada): síndrome do QT longo** (long QT syndrome). O clobutinol é conhecido por prolongar o intervalo QT e bloquear o canal hERG, motivo de sua retirada do mercado em 2007.
@@ -138,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1474889 (clobutinol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1474889) |
 | 2026-11-24 | Removido: “Esta lista pode estar incompleta, pois os registros são parciais, e nenhum registro detalhado está disponível para listagem neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados locais indicam 2 registros válidos e 16 cancelados.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

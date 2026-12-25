@@ -138,6 +138,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 68 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-acetylcysteine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetylcysteine têm 68 registros: 32 vigentes e 36 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 30 |
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 2 |
+| Categoria regulatória | Genérico | 16 |
+| Categoria regulatória | Similar | 13 |
+| Categoria regulatória | Específico | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 30 |
+| Composição | Associação | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 3 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 2 |
+| Empresa detentora | mais 10 itens | 15 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-acetylcysteine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações sugeridas pelo grafo de conhecimento (não extraídas de bula)**: doença ulcerosa péptica, distúrbio hipotensivo, insuficiência respiratória, asma, doença brônquica e varizes esofágicas. Essas associações vêm das relações fármaco-doença do grafo de conhecimento e precisam ser confirmadas na bula.
@@ -191,6 +218,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O produto não tem registro válido no Brasil, o que exige regularização regulatória antes de qualquer uso na nova indicação” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Avaliar a situação regulatória: há 20 registros válidos e o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 32 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

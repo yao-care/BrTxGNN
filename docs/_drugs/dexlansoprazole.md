@@ -81,6 +81,27 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-dexlansoprazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexlansoprazole têm 4 registros: 4 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 4 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Novo | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 60397775000174 - TAKEDA PHARMA LTDA. | 1 |
+| Empresa detentora | 24633934000129 - CAMBER FARMACEUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dexlansoprazole-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 118 interações no total. Entre as de nível maior, destacam-se **acalabrutinibe** e **atazanavir**. Há também diversas interações de nível moderado, por exemplo com furosemida, hidroclorotiazida, anfotericina B, amicacina, ampicilina, anfetamina, gefitinibe, bosutinibe, bumetanida, fosamprenavir, foscarnete e fostamatinibe, além de interações menores, como com ácido acetilsalicílico, axitinibe, brivaracetam e cianocobalamina.
@@ -101,11 +122,12 @@ Atualmente não há literatura relacionada.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Dexlansoprazole Delayed Release (dexlansoprazole) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55c550b4-eb8b-4e69-9c09-fa5125a52e65) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

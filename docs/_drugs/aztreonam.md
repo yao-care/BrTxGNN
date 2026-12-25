@@ -91,6 +91,24 @@ Segundo os dados compilados, há registros válidos de aztreonam de agente únic
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-aztreonam-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aztreonam têm 12 registros: 2 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 2 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-aztreonam-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 27 interações no total. As de nível moderado listadas são com ácido picossulfúrico, dicumarol e varfarina. As demais listadas têm nível não classificado, entre elas pantoprazol, morfina, omeprazol, lansoprazol, vancomicina, hidrocortisona, ondansetrona, metronidazol, dexametasona, anfotericina B, ácido acetilsalicílico, heparina, salbutamol, fluconazol, tacrolimo, amicacina e aciclovir.
@@ -119,6 +137,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “Dos 11 registros, 3 estão válidos e 8 cancelados.” → “Os números atualizados de registros válidos e cancelados estão no resumo rápido.” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

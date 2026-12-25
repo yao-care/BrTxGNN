@@ -91,6 +91,29 @@ A tabela acima traz os registros do medicamento nos dados (situação e números
 
 <!-- review:end br-lic-20261201s-aflibercepte-1 -->
 
+<!-- review:begin br-lf-20261225-aflibercepte-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aflibercepte têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 3 |
+| Classe terapêutica | OUTROS ANTINEOPLASICOS | 1 |
+| Classe terapêutica | AGENTES ANTINEOVASCULARIZAÇÃO | 1 |
+| Categoria regulatória | Biológico | 5 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 18774815000193 - AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | 1 |
+| Empresa detentora | 38108988000180 - BIOCON BIOLOGICS DO BRASIL LTDA | 1 |
+| Empresa detentora | 18459628000115 - BAYER S.A. | 1 |
+| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
+| Empresa detentora | 05452889000161 - CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARMACEUTICOS DOS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-aflibercepte-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -121,6 +144,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-11-24 | “(um registro antigo do ZALTRAP, omitido da tabela acima)” → “(um registro antigo do ZALTRAP)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Há 6 registros no total, dos quais 5 estão válidos e 1 cancelado“ → „A tabela acima traz os registros do medicamento nos dados (situação e números atualizados “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

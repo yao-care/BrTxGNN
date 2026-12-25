@@ -130,6 +130,29 @@ O medicamento é comercializado no Brasil: há registros válidos e cancelados (
 
 <!-- review:end br-lic-20261124b-prilocaine-2 -->
 
+<!-- review:begin br-lf-20261225-prilocaine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prilocaine têm 14 registros: 5 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 4 |
+| Classe terapêutica | ANESTESICOS | 1 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Associação | 4 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 1 |
+| Empresa detentora | 33112665000146 - DFL INDÚSTRIA E COMÉRCIO S/A | 1 |
+| Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-prilocaine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento do modelo** (relações fármaco-doença, não texto de bula): doenças hipertensivas, epilepsia, doença renal, doença hepática, doença da vesícula biliar, diabetes mellitus e cetoacidose diabética, doença arterial coronariana e infarto do miocárdio, hemoglobinopatias, parada cardíaca súbita, doenças do sistema de condução cardíaco e bloqueio atrioventricular, insuficiência respiratória, glaucoma de ângulo fechado, miastenia gravis e doenças da junção neuromuscular, deficiência de butirilcolinesterase, doenças cardiovasculares, hipertireoidismo e doença de Graves.
@@ -173,6 +196,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
 | 2026-11-24 | “os 5 registros existentes (5 de 5) estão válidos” → “há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Os 5 registros brasileiros (5 de 5) estão válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

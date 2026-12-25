@@ -136,6 +136,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 497 registros nos dad
 
 <!-- review:end br-lic-20261124b-metamizole-1 -->
 
+<!-- review:begin br-lf-20261225-metamizole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metamizole têm 497 registros: 171 vigentes e 326 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 103 |
+| Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS | 24 |
+| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS-ASSOCIACOES MEDICAMENTOSAS | 13 |
+| Classe terapêutica | ANALGESICOS | 10 |
+| Classe terapêutica | ANTIESPASMODICOS | 6 |
+| Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 6 |
+| Classe terapêutica | mais 2 itens | 8 |
+| Categoria regulatória | Similar | 101 |
+| Categoria regulatória | Genérico | 58 |
+| Categoria regulatória | Novo | 12 |
+| Composição | Associação | 92 |
+| Composição | Monofármaco | 79 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 21 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 16 |
+| Empresa detentora | 57507378000365 - EMS S/A | 10 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 8 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 7 |
+| Empresa detentora | mais 37 itens | 109 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 171 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-metamizole-1 -->
+
 ## Considerações de Segurança
 
 - **Agranulocitose**: a literatura recuperada associa o metamizol a agranulocitose, com sinal específico em relatos que envolvem metotrexato para artrite reumatoide. Também há relato de necrólise epidérmica tóxica induzida por metamizol.
@@ -176,6 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 20 registros constam como válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Abaixo, os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 171 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

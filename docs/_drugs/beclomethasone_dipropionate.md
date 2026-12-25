@@ -111,6 +111,23 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-beclomethasone_dipropionate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Beclomethasone Dipropionate têm 14 registros: 13 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIASMATICOS | 10 |
+| Classe terapêutica | CORTICOSTEROIDES TOPICOS | 1 |
+| Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 1 |
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO RESPIRATORIO | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-beclomethasone_dipropionate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não é texto de bula)**: doença hepática, doença da vesícula biliar, sarampo, ceratite por herpes simples, insuficiência adrenocortical, doença de Addison, infecção por varicela-zóster, doenças fúngicas, dermatofitose, hipertensão ocular, glaucoma, infecções parasitárias, doenças infecciosas em geral, doenças micobacterianas e hanseníase, além de doenças das vias respiratórias inferiores e superiores, dos seios paranasais e da cavidade nasal.
@@ -153,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Os 13 registros encontrados estão válidos (13 de 13)” → “Há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “com 13 registros válidos (de 13)” → “com registros válidos na ANVISA (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

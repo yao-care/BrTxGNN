@@ -115,6 +115,36 @@ A tabela mostra até 30 registros (os ativos primeiro), de 221 registros nos dad
 
 A lista é um recorte; as associações não descrevem a forma de aprovação do retinol isolado.
 
+<!-- review:begin br-lf-20261225-retinol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Retinol têm 221 registros: 13 vigentes e 208 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 3 |
+| Classe terapêutica | POLIVITAMINICOS COM MINERAIS | 1 |
+| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
+| Classe terapêutica | EMOLIENTES E PROTETORES DA PELE E MUCOSAS | 1 |
+| Classe terapêutica | VITAMINAS E SUPLEMENTOS MINERAIS | 1 |
+| Classe terapêutica | mais 2 itens | 2 |
+| Categoria regulatória | Específico | 11 |
+| Categoria regulatória | Similar | 2 |
+| Composição | Associação | 12 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-retinol-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não há dados de interações medicamentosas nos dados compilados.
@@ -131,6 +161,19 @@ A previsão tem pontuação alta, mas nenhum estudo clínico ou publicação a s
 - Estudos pré-clínicos ou de mecanismo que apoiem qualquer efeito sobre a protrombina
 - Obtenção das advertências e contraindicações da bula na ANVISA
 - Revisão da previsão por especialista em hematologia antes de qualquer investimento adicional
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

@@ -126,6 +126,35 @@ A tabela mostra até 30 registros (os ativos primeiro), de 33 registros nos dado
 
 A lista acima mostra 5 dos 33 registros; há 10 registros válidos (9 de produto isolado e 1 de associação) e 23 cancelados. Vários registros válidos têm nomes que sugerem sulfadiazina de prata, de uso tópico, o que é diferente da sulfadiazina sistêmica avaliada nesta previsão.
 
+<!-- review:begin br-lf-20261225-sulfadiazina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sulfadiazina têm 33 registros: 10 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 5 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS | 2 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Classe terapêutica | SULFAS | 1 |
+| Classe terapêutica | SULFAS SIMPLES | 1 |
+| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 9 |
+| Composição | Associação | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 06597801000162 - THEODORO F SOBRAL & CIA LTDA | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sulfadiazina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados.
@@ -142,6 +171,19 @@ Consulte a bula para informações de segurança. Não foram encontradas intera�
 - Bula da ANVISA com advertências e contraindicações, hoje ausentes e que bloqueiam a triagem de segurança.
 - Estudos que avaliem a sulfadiazina isolada contra *Pneumocystis*, com comparação à terapia padrão.
 - Verificação da compatibilidade da via de administração, pois os registros válidos parecem ser de uso tópico.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

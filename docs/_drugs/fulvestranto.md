@@ -115,6 +115,31 @@ Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui con
 | Itens de Monitoramento | Consulte as advertências e precauções na bula |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-fulvestranto-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fulvestranto têm 21 registros: 18 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 10 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 8 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 18 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 2 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | mais 7 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-fulvestranto-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -135,11 +160,12 @@ A única evidência diretamente ligada ao HIV é um estudo in vitro, sem ensaios
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

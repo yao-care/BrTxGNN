@@ -98,6 +98,22 @@ Há uma ressalva importante: a hidrocortisona é um corticosteroide de baixa pot
 
 Há 6 registros válidos no total.
 
+<!-- review:begin br-lf-20261225-hydrocortisone_acetate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hydrocortisone Acetate têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 4 |
+| Classe terapêutica | ANTINFLAMATORIOS E ANTIREUMATIOS-ASSOCS MEDICAMENTOSAS | 1 |
+| Classe terapêutica | ANTI-HEMORROIDARIOS TOPICOS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-hydrocortisone_acetate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (condições de risco descritas para glicocorticoides):** hipertensão, epilepsia, úlcera gástrica, doença renal, doença hepática, doença da vesícula biliar, hiperglicemia, sarampo, ceratite por herpes simples e deficiências hormonais da hipófise (como hipopituitarismo e deficiência de hormônio do crescimento). Essas informações não vêm do texto da bula e devem ser confirmadas nela.
@@ -132,6 +148,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 104970020 (CORTISONAL) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-11-24 | Removido: “; os cinco principais estão listados acima” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

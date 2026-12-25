@@ -114,6 +114,31 @@ Os registros constam da tabela acima.
 
 <!-- review:end br-lic-20261112-adapalene-1 -->
 
+<!-- review:begin br-lf-20261225-adapalene-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Adapalene têm 28 registros: 13 vigentes e 15 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PRODUTOS ANTI-ACNE | 13 |
+| Categoria regulatória | Novo | 5 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Genérico | 4 |
+| Composição | Associação | 7 |
+| Composição | Monofármaco | 6 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 3 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 44363661000157 - GLENMARK FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 00317372000146 - GALDERMA BRASIL LTDA | 2 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 1 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-adapalene-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 58 possíveis interações, todas sem classificação de gravidade nos dados disponíveis. Entre os fármacos envolvidos estão pantoprazol, doxiciclina, omeprazol, triancinolona, prednisona, tetraciclina, minociclina, metronidazol, ibuprofeno e fluconazol.
@@ -144,6 +169,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “Estão listados os 5 primeiros de 10 registros.” → “Os registros constam da tabela acima.” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Differin (adapalene) prescribing information, Galderma Laboratories, L.P.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0031324-92a6-4c11-90e2-c2818f7278ec) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

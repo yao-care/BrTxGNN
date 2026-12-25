@@ -129,6 +129,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 42 registros nos dado
 
 <!-- review:end br-lic-20261124b-rivastigmine-1 -->
 
+<!-- review:begin br-lf-20261225-rivastigmine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Rivastigmine têm 42 registros: 18 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 18 |
+| Categoria regulatória | Genérico | 11 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 15 |
+| Composição | Associação | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 4 |
+| Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 3 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 6 itens | 6 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-rivastigmine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas pelo grafo de conhecimento (não extraídas da bula)**: o grafo de conhecimento do TxGNN associa a rivastigmina a contraindicação em epilepsia, doenças dos gânglios da base, distonia focal da mão, blefaroespasmo, doença pulmonar obstrutiva crônica (incluindo formas graves de início precoce), asma (incluindo intrínseca e alérgica), doenças diarreicas, parada cardíaca súbita, doenças da condução cardíaca, síndrome do nó sinusal (incluindo a forma familiar), bloqueio atrioventricular, anorexia nervosa, úlcera péptica ativa, obstrução do trato urinário, parkinsonismo e doença de Parkinson.
@@ -174,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 17 registros encontram-se válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
 | 2026-11-24 | Removido: “Abaixo, os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,28 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 ---
 
+<!-- review:begin br-lf-20261225-cyclosporine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 5 vigentes e 14 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |
+| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
+| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cyclosporine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base no grafo de conhecimento, não na bula)**: o grafo de conhecimento do TxGNN associa a ciclosporina a contraindicações em hipertensão, epilepsia, doença renal, doença hepática, doença da vesícula biliar, doenças infecciosas (incluindo infecções oculares e conjuntivite), hiperuricemia, hipertrigliceridemia, hiperbilirrubinemia (incluindo síndrome de Gilbert), púrpura trombocitopênica, pseudotumor cerebral/hipertensão intracraniana, doenças cerebrais e neoplasias (câncer, linfomas, incluindo linfoma primário do sistema nervoso central). A relevância das **doenças infecciosas** é particularmente alta para a DGC.
@@ -156,6 +178,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

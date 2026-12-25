@@ -106,6 +106,26 @@ Para a indicação de maior pontuação (síndrome da cauda equina), não há li
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-glycerin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Glycerin têm 11 registros: 3 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | LAXANTES IRRITANTES OU ESTIMULANTES | 2 |
+| Classe terapêutica | ENEMAS | 1 |
+| Categoria regulatória | Específico | 3 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 1 |
+| Empresa detentora | 55972087000150 - JP INDUSTRIA FARMACEUTICA S/A | 1 |
+| Empresa detentora | 01784792000103 - EQUIPLEX INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-glycerin-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 220 interações no total. Entre as principais exemplos listados, a maioria é de gravidade moderada: abiraterona, tramadol, acetazolamida, hidrocortisona, salbutamol, alfuzosina, hidroclorotiazida, amilorida, amiodarona, amissulprida, benazepril, anagrelida, propofol, apalutamida, apomorfina, triancinolona, trióxido de arsênio, lumefantrina e asenapina. A doxiciclina tem interação de gravidade leve.
@@ -140,6 +160,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 3 registros válidos de 3.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

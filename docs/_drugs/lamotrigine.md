@@ -121,6 +121,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 54 registros nos dado
 
 <!-- review:end br-lic-20261124b-lamotrigine-1 -->
 
+<!-- review:begin br-lf-20261225-lamotrigine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lamotrigine têm 54 registros: 24 vigentes e 30 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONVULSIVANTES | 23 |
+| Classe terapêutica | OUTROS PSICOLEPTICOS | 1 |
+| Categoria regulatória | Genérico | 14 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 24 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 3 |
+| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | mais 11 itens | 12 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 24 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lamotrigine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações na consulta; entre as listadas, de gravidade moderada: morfina (inclusive lipossomal), dronabinol, nabilona, metoclopramida, ópio e orlistate. Metformina tem interação de gravidade menor.
@@ -150,6 +175,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-11-24 | Removido: “e 20 registros, mas a lista pode ser parcial” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 24 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

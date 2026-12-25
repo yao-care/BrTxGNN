@@ -112,6 +112,38 @@ A tabela mostra até 30 registros (os ativos primeiro), de 459 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-pyridoxine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pyridoxine têm 459 registros: 54 vigentes e 405 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PRODUTOS A BASE DE VIT B 12-ASSOCIACOES MEDICAMENTOSAS | 13 |
+| Classe terapêutica | ANTIEMETICOS E ANTINAUSEANTES | 10 |
+| Classe terapêutica | ANTINFLAMATORIOS E ANTIREUMATIOS-ASSOCS MEDICAMENTOSAS | 7 |
+| Classe terapêutica | ESTIMULANTES DO APETITE | 6 |
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 4 |
+| Classe terapêutica | mais 5 itens | 10 |
+| Categoria regulatória | Específico | 29 |
+| Categoria regulatória | Similar | 16 |
+| Categoria regulatória | Novo | 6 |
+| Categoria regulatória | Genérico | 3 |
+| Composição | Associação | 53 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 6 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 5 |
+| Empresa detentora | 57507378000365 - EMS S/A | 4 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | mais 23 itens | 31 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 54 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-pyridoxine-1 -->
+
 ## Considerações de Segurança
 
 As informações de bula sobre advertências e contraindicações não estavam disponíveis nos dados compilados. Consulte a bula para esses itens.
@@ -120,6 +152,18 @@ As informações de bula sobre advertências e contraindicações não estavam d
 - **Interações medicamentosas** (13 registradas):
   - **Moderadas**: altretamina, fenobarbital, levodopa e fenitoína.
   - **Leves**: amobarbital, butabarbital, butalbital, metoexital, pentobarbital, secobarbital, tiopental, metilfenobarbital e primidona.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 54 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

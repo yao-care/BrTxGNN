@@ -102,6 +102,26 @@ Foram listadas as publicações mais relevantes e específicas ao nitrazepam. Ne
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-nitrazepam-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nitrazepam têm 13 registros: 3 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANSIOLITICOS SIMPLES | 3 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 00923140000131 - EMS SIGMA PHARMA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nitrazepam-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 55 interações registradas, todas sem classificação de gravidade (nível "desconhecido"). Entre as primeiras listadas estão morfina, metformina, lansoprazol, hidrocortisona, loperamida, metronidazol, famotidina, ácido acetilsalicílico, bupropiona, canamicina, budesonida, metoclopramida, dexametasona, pantoprazol, omeprazol, sucralfato, vancomicina, lactulose, nizatidina e calcitriol.
@@ -144,6 +164,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Avaliar a viabilidade regulatória: não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “e a segunda carece de vínculo mecanístico. Além disso, o fármaco não está registrado nem comercializado no Brasil.” → “e a segunda carece de vínculo mecanístico.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

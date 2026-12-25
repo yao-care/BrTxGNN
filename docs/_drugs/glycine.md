@@ -115,6 +115,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 45 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-glycine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Glycine têm 45 registros: 17 vigentes e 28 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 12 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Classe terapêutica | PRODUTOS PARA VIAS URINARIAS | 2 |
+| Categoria regulatória | Específico | 17 |
+| Composição | Associação | 15 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 7 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 5 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 4 |
+| Empresa detentora | 55972087000150 - JP INDUSTRIA FARMACEUTICA S/A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-glycine-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -131,6 +154,19 @@ Consulte a bula para informações de segurança.
 - Bula da ANVISA com advertências e contraindicações, hoje ausentes
 - Estudos pré-clínicos ou clínicos que avaliem diretamente a glicina em doenças da cavidade nasal
 - Definição da via de administração compatível com o uso nasal
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

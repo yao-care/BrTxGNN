@@ -122,6 +122,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 263 registros nos dad
 
 <!-- review:end br-lic-20261124b-dexamethasone-1 -->
 
+<!-- review:begin br-lf-20261225-dexamethasone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexamethasone têm 263 registros: 83 vigentes e 180 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS | 22 |
+| Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 14 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 11 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO | 9 |
+| Classe terapêutica | ANTINFLAMATORIOS E ANTIREUMATIOS-ASSOCS MEDICAMENTOSAS | 6 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 6 |
+| Classe terapêutica | mais 7 itens | 13 |
+| Categoria regulatória | Similar | 41 |
+| Categoria regulatória | Genérico | 33 |
+| Categoria regulatória | Novo | 9 |
+| Composição | Associação | 42 |
+| Composição | Monofármaco | 41 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 10 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 8 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 7 |
+| Empresa detentora | 57507378000365 - EMS S/A | 6 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 6 |
+| Empresa detentora | mais 26 itens | 46 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 83 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dexamethasone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas** (100 interações registradas; exemplos): 
@@ -155,6 +186,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-13 | Tabela: o registro 100431384 (KOIDEXA) está inativo | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Removido: “, dentro do total de 263 registros” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 83 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

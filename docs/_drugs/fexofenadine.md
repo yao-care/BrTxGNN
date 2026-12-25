@@ -119,6 +119,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 64 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-fexofenadine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fexofenadine têm 64 registros: 37 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 31 |
+| Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 5 |
+| Classe terapêutica | DESCONGESTIONANTES NASAIS SISTEMICOS | 1 |
+| Categoria regulatória | Genérico | 18 |
+| Categoria regulatória | Similar | 17 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 32 |
+| Composição | Associação | 5 |
+| Empresa detentora | 57507378000365 - EMS S/A | 6 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 4 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 3 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | mais 10 itens | 17 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 37 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-fexofenadine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não extraídas de bula)**: hipertensão, doença renal, piureter, diabetes mellitus, cetoacidose diabética, hiperplasia prostática benigna, doença arterial coronariana, aterosclerose/arteriosclerose, glaucoma de ângulo fechado, hipertireoidismo, doença de Graves e tireotoxicose. Esses itens devem ser confirmados na bula.
@@ -167,6 +194,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, não há registro válido da fexofenadina no Brasil (todos os 20 estão cancelados), e a via oral sistêmica é pouco adequada para do” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 37 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

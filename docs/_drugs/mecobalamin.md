@@ -107,6 +107,31 @@ Principais registros:
 
 ---
 
+<!-- review:begin br-lf-20261225-mecobalamin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mecobalamin têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | MONOVITAMINAS EXCETO VITAMINA K | 17 |
+| Classe terapêutica | MECOBALAMINA | 1 |
+| Classe terapêutica | VITAMINA B1 EM ASSOCIAÇÃO COM VITAMINAS B6 E/OU B12 | 1 |
+| Categoria regulatória | Específico | 19 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | mais 5 itens | 6 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mecobalamin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (associações do grafo de conhecimento, não texto de bula)**: deficiência de potássio, gastrite atrófica crônica e neuropatia óptica hereditária de Leber.
@@ -155,6 +180,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Todos os 12 registros encontrados estão **válidos**” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o medicamento é comercializado no Brasil, com 12 registros válidos de 12” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

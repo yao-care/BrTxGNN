@@ -112,6 +112,33 @@ A doença renal hipertensiva maligna é uma complicação grave de órgão-alvo 
 
 <!-- review:end br-lic-20261124c-bisoprolol-1 -->
 
+<!-- review:begin br-lf-20261225-bisoprolol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bisoprolol têm 29 registros: 20 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | BETABLOQUEADORES SIMPLES | 16 |
+| Classe terapêutica | DIURETICOS ASSOCIADOS A BETABLOQUEADORES | 2 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Categoria regulatória | Genérico | 12 |
+| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 17 |
+| Composição | Associação | 3 |
+| Empresa detentora | 33069212000184 - MERCK S/A | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |
+| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | mais 8 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-bisoprolol-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; entre as listadas, a maioria é de gravidade moderada. Exemplos de gravidade moderada: epinefrina, hidrocortisona, dexametasona, betametasona, triancinolona, budesonida, bupropiona, morfina, atropina, hioscina (hiosciamina), metescopolamina, acetoexamida e sais de cálcio (acetato, carbonato, citrato, gliconato). Exemplos de gravidade leve: ácido acetilsalicílico, hidróxido de alumínio e attapulgita.
@@ -144,6 +171,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “A situação de mercado no Brasil é de medicamento comercializado, com 13 registros válidos e 7 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-11-24 | Removido: “Os registros são parciais (a lista pode estar incompleta), e os detalhes de cada registro não constam nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

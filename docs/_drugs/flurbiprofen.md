@@ -93,6 +93,29 @@ A pontuação alta do TxGNN parece refletir proximidade computacional com fenót
 
 <!-- review:end br-lic-20261201s-flurbiprofen-1 -->
 
+<!-- review:begin br-lf-20261225-flurbiprofen-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Flurbiprofen têm 10 registros: 6 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFLAMATORIOS | 4 |
+| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 2 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 6 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
+| Empresa detentora | 04748181000947 - LABORATÓRIOS BAGÓ DO BRASIL S/A | 2 |
+| Empresa detentora | 59557124000115 - RECKITT BENCKISER (BRASIL) LTDA | 1 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-flurbiprofen-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco (relações de segurança do fármaco, não texto de bula):** hipertensão, doença renal, doença hepática, doença da vesícula biliar, úlcera péptica (incluindo ativa), infarto do miocárdio, trombose coronariana, doenças cardiovasculares e cardíacas, distúrbios de coagulação sanguínea, hemoglobinopatias, uso/dependência de substâncias e piureter.
@@ -124,6 +147,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
 | 2026-11-24 | Removido: “Os dados compilados não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso não é possível listá-los em tabela.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O flurbiprofeno consta como **comercializado** no Brasil, com 10 registros no total, dos q“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

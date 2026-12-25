@@ -125,6 +125,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 33 registros nos dado
 
 <!-- review:end br-lic-20261124c-etoricoxib-1 -->
 
+<!-- review:begin br-lf-20261225-etoricoxib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etoricoxib têm 33 registros: 30 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 28 |
+| Classe terapêutica | ANTIINFLAMATÓRIOS E ANTIREUMÁTICOS | 2 |
+| Categoria regulatória | Genérico | 15 |
+| Categoria regulatória | Similar | 14 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 30 |
+| Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
+| Empresa detentora | mais 15 itens | 18 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-etoricoxib-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: o alvo farmacológico registrado é a COX-2 (gene PTGS2), sem interações com outros fármacos detalhadas.
@@ -154,6 +179,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “situação de comercialização consta como comercializado, com 17 registros válidos e 3 cancelados, mas a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Os dados de registro disponíveis são parciais. A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

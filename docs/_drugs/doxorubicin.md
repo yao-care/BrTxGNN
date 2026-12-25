@@ -156,6 +156,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 36 registros nos dado
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática (incluindo bilirrubina) e renal, função cardíaca (fração de ejeção do ventrículo esquerdo) |
 | Proteção no Manuseio | Necessário seguir os regulamentos de manuseio de citotóxicos; consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-doxorubicin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Doxorubicin têm 36 registros: 8 vigentes e 28 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS ANTINEOPLASICOS | 5 |
+| Classe terapêutica | ANTINEOPLASICO | 3 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Genérico | 2 |
+| Composição | Monofármaco | 8 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 1 |
+| Empresa detentora | 18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-doxorubicin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento do TxGNN, não texto de bula)**: insuficiência hepática e doença hepática, mielossupressão (neutropenia, leucopenia, trombocitopenia, agranulocitose, anemia), doença cardíaca e cardiovascular, cardiomiopatia, insuficiência cardíaca congestiva, doença do sistema de condução cardíaco, parada cardíaca súbita, hiperbilirrubinemia (incluindo síndrome de Gilbert), deficiência de G6PD, entre outras.
@@ -210,6 +234,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
 | 2026-11-24 | Removido: “, já que não há registro vigente” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „e o medicamento está comercializado no Brasil, com 8 registros válidos de 8.“ → „e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

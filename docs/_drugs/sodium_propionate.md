@@ -91,6 +91,23 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-sodium_propionate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sodium Propionate têm 4 registros: 1 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 1 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sodium_propionate-1 -->
+
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
@@ -113,6 +130,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-23 | A lista abaixo mostra até 5 dos registros disponíveis. Há pelo menos 20 registros, e a lista pode estar incompleta. | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

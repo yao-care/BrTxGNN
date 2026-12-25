@@ -127,6 +127,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dado
 
 <!-- review:end br-lic-20261124c-dienogest-1 -->
 
+<!-- review:begin br-lf-20261225-dienogest-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dienogest têm 37 registros: 24 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PROGESTAGENOS SIMPLES | 20 |
+| Classe terapêutica | ANTICONCEPCIONAIS | 4 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Genérico | 10 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 20 |
+| Composição | Associação | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 18459628000115 - BAYER S.A. | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | mais 6 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 24 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dienogest-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 37 interações, e as principais de gravidade maior incluem sugamadex, griseofulvina, bexaroteno, brigatinibe, dabrafenibe e encorafenibe. Há também interações moderadas, por exemplo com linaclotida, metreleptina, prucaloprida, adalimumabe e anakinra.
@@ -156,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Segundo os dados locais, há 13 registros válidos e 7 cancelados, e a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1201864 (dienogest): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201864) |
 | 2026-11-24 | Removido: “A lista pode estar parcial. A tabela de registros é gerada pelo programa e não está detalhada aqui.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 24 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

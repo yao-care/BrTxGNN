@@ -121,6 +121,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 235 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-nystatin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nystatin têm 235 registros: 67 vigentes e 168 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICO | 24 |
+| Classe terapêutica | EMOLIENTES E PROTETORES DA PELE E MUCOSAS | 12 |
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 11 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 6 |
+| Classe terapêutica | PRODUTOS GINECOLOGICOS ANTIINFECCIOSOS TOPICOS ASSOCIACAO MEDICAMENTOSA | 4 |
+| Classe terapêutica | PRODS GINECOLOGICOS ANTINFECC TOPICOS ASSOC MEDICAMENTOSAS | 3 |
+| Classe terapêutica | mais 6 itens | 7 |
+| Categoria regulatória | Genérico | 37 |
+| Categoria regulatória | Similar | 29 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 44 |
+| Composição | Monofármaco | 23 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 7 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 6 |
+| Empresa detentora | 57507378000365 - EMS S/A | 5 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 5 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | mais 24 itens | 39 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 67 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nystatin-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: a consulta foi concluída e retornou 100 interações registradas, sem classificação de gravidade (nível "desconhecido"). Entre as primeiras listadas estão ciclosporina, octreotida, fluconazol, eritromicina, azitromicina, pravastatina, valsartana, ramipril, bortezomibe e tramadol. A relevância clínica de cada uma precisa ser avaliada individualmente.
@@ -150,6 +181,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
 | 2026-11-24 | “Principais registros (amostra de 5):” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 67 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

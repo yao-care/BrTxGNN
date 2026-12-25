@@ -137,6 +137,23 @@ A situação dos registros na ANVISA está na tabela de visão geral acima.
 
 ---
 
+<!-- review:begin br-lf-20261225-vitamin_a-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vitamin A têm 30 registros: 1 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | POLIVITAMINICOS COM MINERAIS | 1 |
+| Categoria regulatória | Específico | 1 |
+| Composição | Associação | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-vitamin_a-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo associa a vitamina A a contraindicação em diversas condições, entre elas: doença renal, doença hepática, doença da vesícula biliar, úlcera péptica, sarcoidose, hipercalcemia, nefrocalcinose, nefrolitíase, hiperfosfatemia, hiperoxalúria primária, hemocromatose hereditária, hemossiderose, doença de Wilson, anemia falciforme, anemia hemolítica, retocolite ulcerativa, doença inflamatória intestinal, gastroenterite, hipervitaminose e arteriosclerose obliterante.
@@ -180,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

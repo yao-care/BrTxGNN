@@ -116,6 +116,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 497 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-betamethasone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Betamethasone têm 497 registros: 171 vigentes e 326 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 55 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 40 |
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 29 |
+| Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 19 |
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 10 |
+| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 8 |
+| Classe terapêutica | mais 3 itens | 10 |
+| Categoria regulatória | Genérico | 94 |
+| Categoria regulatória | Similar | 62 |
+| Categoria regulatória | Novo | 15 |
+| Composição | Associação | 155 |
+| Composição | Monofármaco | 16 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 17 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 16 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 16 |
+| Empresa detentora | 57507378000365 - EMS S/A | 13 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 10 |
+| Empresa detentora | mais 25 itens | 99 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 171 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-betamethasone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total. Entre as listadas, destaca-se a de nível **grave** com adalimumabe. As de nível moderado incluem zidovudina, isotretinoína, acarbose, acebutolol, acetazolamida, cetorolaco, nifedipino, ibuprofeno, etinilestradiol, fluvoxamina e fosamprenavir; as de nível leve incluem formoterol e salbutamol.
@@ -139,11 +170,12 @@ Para advertências e contraindicações, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 171 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

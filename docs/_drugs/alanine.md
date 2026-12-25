@@ -124,6 +124,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 <!-- review:end br-lic-20261106-alanine-1 -->
 
+<!-- review:begin br-lf-20261225-alanine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Alanine têm 30 registros: 14 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 11 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Categoria regulatória | Específico | 14 |
+| Composição | Associação | 14 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 6 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 5 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-alanine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações descritas no grafo de conhecimento do modelo (não derivadas de bula)**: doença renal (incluindo doença renal crônica, insuficiência renal crônica e insuficiência renal terminal), nefrolitíase, nefrocalcinose, doença cardíaca e cardiovascular, hipercalcemia (incluindo hipercalcemia humoral da malignidade), sarcoidose, distúrbios do metabolismo do fósforo, nefropatia aguda por urato, piureter, intoxicação digitálica, fibrilação ventricular, fenilcetonúria e distúrbios do metabolismo da fenilalanina.
@@ -169,6 +189,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Indicação Original: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «Nutrientes parenterais» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

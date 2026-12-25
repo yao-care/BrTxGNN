@@ -97,6 +97,26 @@ O mecanismo é plausível e tem respaldo em dados fisiológicos humanos pequenos
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-estriol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Estriol têm 15 registros: 3 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ESTROGENOS SIMPLES | 2 |
+| Classe terapêutica | HORMONIOS SEXUAIS EXCLUSIVE OCITOCICOS | 1 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-estriol-1 -->
+
 ## Considerações de Segurança
 
 - **Interações farmacológicas**: o estriol atua como ligante dos receptores de estrogênio alfa (ESR1) e beta (ESR2). Não há interações medicamentosas clínicas classificadas por nível de gravidade nos dados compilados.
@@ -140,6 +160,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o estriol não tem registro no Brasil e os dados de segurança da bula estão ausentes” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL193482 (estriol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL193482) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

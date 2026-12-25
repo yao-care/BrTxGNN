@@ -109,11 +109,47 @@ A tabela mostra até 30 registros (os ativos primeiro), de 47 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-gestodene-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Gestodene têm 47 registros: 18 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONCEPCIONAIS | 18 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Associação | 18 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 2 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 5 itens | 6 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-gestodene-1 -->
+
 ## Considerações de Segurança
 
 - **Risco tromboembólico e vascular:** a literatura recuperada indica que contraceptivos hormonais combinados se associam a tromboembolismo venoso e eventos isquêmicos arteriais, incluindo trombose cerebral. O risco persiste mesmo com formulações modernas, e há relato específico de preocupação com progestágenos de terceira geração.
 
 Para as demais informações de segurança (advertências, contraindicações e interações), consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

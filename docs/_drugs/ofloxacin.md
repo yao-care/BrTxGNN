@@ -149,6 +149,31 @@ O medicamento é comercializado no Brasil.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-ofloxacin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ofloxacin têm 30 registros: 5 vigentes e 25 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO | 3 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 1 |
+| Classe terapêutica | ANTINFECCIOSOS | 1 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | 44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA | 1 |
+| Empresa detentora | 00394502007157 - LABORATÓRIO FARMACÊUTICO DA MARINHA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ofloxacin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (associações do grafo de conhecimento, não texto de bula):** síndrome do QT longo (inclusive familiar) e torsades de pointes; insuficiência e doença hepáticas, lesão hepática induzida por fármacos; doença renal e função renal comprometida; epilepsia; miastenia gravis e doenças da junção neuromuscular; tendinite e outras doenças de tendão e periarticulares; neuropatia periférica; diabetes mellitus e cetoacidose diabética; rabdomiólise; trombocitopenia, leucopenia e anemias; deficiência de potássio; colite por *Clostridium difficile*; doenças da vesícula biliar.
@@ -195,6 +220,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-11 | Removido: “Todos os 8 registros estão vigentes (8 licenças válidas de 8); o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

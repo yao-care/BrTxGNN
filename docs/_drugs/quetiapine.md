@@ -131,6 +131,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 73 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-quetiapine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Quetiapine têm 73 registros: 40 vigentes e 33 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIPSICOTICOS | 34 |
+| Classe terapêutica | OUTROS PRODS NAO ENQUADRADOS EM CLASSE TERAPEUTICA ESPECIF | 6 |
+| Categoria regulatória | Genérico | 23 |
+| Categoria regulatória | Similar | 15 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 40 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 4 |
+| Empresa detentora | 43312503000105 - SUPERA FARMA LABORATÓRIOS S.A | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |
+| Empresa detentora | mais 19 itens | 22 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 40 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-quetiapine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não é texto de bula):** hipertensão, hipotensão ortostática, atrofia de múltiplos sistemas, síndrome do QT longo (inclusive familiar) e torsades de pointes, epilepsia, doenças dos gânglios da base, doença hepática, doença da vesícula biliar, hiperglicemia, diabetes mellitus e cetoacidose diabética, hipotireoidismo, neutropenia e agranulocitose, hipertrigliceridemia, hiperlipidemia, obesidade, carcinoma de mama feminino, deficiência de potássio e infarto do miocárdio.
@@ -177,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Há 20 registros válidos no mercado brasileiro” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “e o medicamento é comercializado no Brasil com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 40 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

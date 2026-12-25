@@ -125,6 +125,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dado
 
 <!-- review:end br-lic-20261124b-tenoxicam-1 -->
 
+<!-- review:begin br-lf-20261225-tenoxicam-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenoxicam têm 37 registros: 14 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 10 |
+| Classe terapêutica | ANTINFLAMATORIOS | 4 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 14 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
+| Empresa detentora | mais 4 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tenoxicam-1 -->
+
 ## Considerações de Segurança
 
 - **Alopecia:** há um relato de caso de 1997 (PMID 9303679) descrevendo alopecia como possível efeito adverso do tenoxicam. É um sinal de farmacovigilância, sem relevância direta para cefaleia.
@@ -156,6 +181,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “Foram listados 5 dos pelo menos 20 registros localizados (a lista pode estar incompleta).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

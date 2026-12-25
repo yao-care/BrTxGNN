@@ -120,6 +120,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 98 registros nos dado
 
 <!-- review:end br-lic-20261201s-salbutamol-1 -->
 
+<!-- review:begin br-lf-20261225-salbutamol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Salbutamol têm 98 registros: 17 vigentes e 81 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | BRONCODILATADORES | 15 |
+| Classe terapêutica | ANTIASMATICOS | 2 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 11 |
+| Composição | Associação | 6 |
+| Empresa detentora | 61363032000146 - CHIESI FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 44363661000157 - GLENMARK FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 1 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 1 |
+| Empresa detentora | mais 9 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-salbutamol-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; entre as listadas, a maioria é de nível moderado. Exemplos de nível moderado: acarbose, epinefrina, famotidina, claritromicina, cisaprida, dapagliflozina, canagliflozina, clorpropamida e bisacodil. Corticoides como hidrocortisona, budesonida, dexametasona e betametasona aparecem com nível leve. Há destaque para antidiabéticos (possível interferência no controle glicêmico) e para fármacos com potencial de prolongar o intervalo QT.
@@ -151,6 +177,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
 | 2026-11-24 | Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso a tabela não é apresentada.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

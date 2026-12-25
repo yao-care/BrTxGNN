@@ -158,6 +158,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 35 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-methotrexate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Methotrexate têm 35 registros: 10 vigentes e 25 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMETABOLICOS ANTAGONISTAS DO ACIDO FOLICO | 4 |
+| Classe terapêutica | ANTINEOPLASICO | 4 |
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 2 |
+| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 10 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 1 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 1 |
+| Empresa detentora | mais 1 itens | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-methotrexate-1 -->
+
 ## Considerações de Segurança
 
 - **Condições de risco/contraindicação (grafo de conhecimento TxGNN, não texto de bula)**: insuficiência e doença hepática, doença renal, doença da vesícula biliar, trombocitopenia, leucopenia, anemias (incluindo macrocítica), doença pulmonar intersticial e fibrose pulmonar, úlcera gástrica e péptica, colite ulcerativa e doença inflamatória intestinal, estomatite, doenças do sistema imune, uso/dependência de substâncias e piureter.
@@ -212,6 +238,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “*(Exibidos os 5 primeiros de 10 registros, todos cancelados.)*” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Por outro lado, o medicamento está comercializado no Brasil, com 10 registros válidos de 10” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

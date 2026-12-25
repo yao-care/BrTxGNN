@@ -86,6 +86,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-lopinavir-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lopinavir têm 4 registros: 2 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIVIROTICOS (INIBE REPLICACAO VIROTICA) | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | 15800545000150 - ABBVIE FARMACÊUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lopinavir-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações registradas no grafo de conhecimento** (não provêm do texto da bula): síndrome do QT longo (inclusive familiar), torsades de pointes, parada cardíaca súbita, doença do sistema de condução cardíaco, bloqueio atrioventricular, pancreatite, doenças hepáticas (incluindo cirrose e hepatites B e C crônicas), doença da vesícula biliar, hiperglicemia, diabetes mellitus, cetoacidose diabética, hipertrigliceridemia, hiperlipidemia familiar combinada, hiperbilirrubinemia (incluindo síndrome de Gilbert), deficiência de potássio, isquemia miocárdica, doença arterial coronariana, cardiomiopatias e hemofilia.
@@ -111,11 +130,12 @@ Para advertências e contraindicações oficiais, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

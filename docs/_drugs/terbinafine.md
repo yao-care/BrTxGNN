@@ -111,6 +111,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 51 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-terbinafine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Terbinafine têm 51 registros: 17 vigentes e 34 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICO | 16 |
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 1 |
+| Categoria regulatória | Genérico | 13 |
+| Categoria regulatória | Similar | 4 |
+| Composição | Monofármaco | 17 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | mais 7 itens | 7 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-terbinafine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações sugeridas pelo grafo de conhecimento** (relações fármaco-doença do TxGNN/PrimeKG, não texto de bula): doença renal, piureter, doença hepática, doença da vesícula biliar, lúpus eritematoso sistêmico (inclusive pediátrico) e abuso/dependência de substâncias.
@@ -121,6 +145,18 @@ A tabela mostra até 30 registros (os ativos primeiro), de 51 registros nos dado
   - Outras (nível não classificado): fentermina, pantoprazol, glimepirida, doxiciclina, clotrimazol, metformina, omeprazol, lansoprazol, prednisona, hidrocortisona, cloreto de potássio, loperamida e rosiglitazona.
 
 Para advertências e contraindicações formais, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

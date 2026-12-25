@@ -124,6 +124,33 @@ A dermatite atópica e a dermatite seborreica são dermatoses inflamatórias cr�
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-tacrolimus-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tacrolimus têm 30 registros: 15 vigentes e 15 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS E IMUNOMODULADORES | 6 |
+| Classe terapêutica | IMUNOSUPRESSOR | 5 |
+| Classe terapêutica | IMUNOMODULADOR | 4 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 14 |
+| Composição | Associação | 1 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 24633934000129 - CAMBER FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 11424477000110 - LEO PHARMA LTDA | 2 |
+| Empresa detentora | mais 5 itens | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tacrolimus-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (associações do grafo de conhecimento, não texto de bula)**: o grafo de conhecimento associa o tacrolimo a condições como hipertensão, síndrome do QT longo, torsades de pointes, insuficiência hepática, doença renal, epilepsia, hiperglicemia e diabetes mellitus, cetoacidose diabética, infecções (incluindo herpes simples e herpes zóster), mononucleose infecciosa, câncer, linfomas (incluindo linfoma primário do SNC), leucoencefalopatia multifocal progressiva, síndrome de leucoencefalopatia posterior, delirium, deficiência intelectual e anemias aplásticas hereditárias. Essas associações refletem sobretudo a exposição sistêmica (uso oral/intravenoso) e devem ser interpretadas com cautela para a via tópica.
@@ -168,6 +195,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Contudo, o tacrolimo não possui registro comercializado no Brasil e as preocupações de classe (malignidade, linfoma) exigem cautela” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

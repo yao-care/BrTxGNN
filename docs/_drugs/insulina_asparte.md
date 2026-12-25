@@ -92,6 +92,27 @@ Os registros abaixo correspondem aos produtos de insulina asparte isolada com re
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-insulina_asparte-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Asparte têm 10 registros: 5 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDIABETICOS | 3 |
+| Classe terapêutica | INSULINA ASPARTE DE AÇÃO RÁPIDA | 2 |
+| Categoria regulatória | Biológico | 5 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 82277955000155 - NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 38108988000180 - BIOCON BIOLOGICS DO BRASIL LTDA | 1 |
+| Empresa detentora | 04752991000110 - BIOMM SA | 1 |
+| Empresa detentora | 41897436000102 - GAN & LEE PHARMACEUTICALS DO BRASIL COMERCIO E IMPORTADORA DE M | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-insulina_asparte-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -113,11 +134,12 @@ Não há ensaios clínicos nem publicações que estudem a ooforite autoimune co
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ead74453-dd15-4836-8ad6-5b14ac168d02) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

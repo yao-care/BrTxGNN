@@ -128,6 +128,31 @@ O medicamento é comercializado no Brasil, com licenças válidas e canceladas (
 
 <!-- review:end br-lic-20261112-spironolactone-3 -->
 
+<!-- review:begin br-lf-20261225-spironolactone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Spironolactone têm 29 registros: 10 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | DIURETICOS SIMPLES | 9 |
+| Classe terapêutica | DIURETICOS | 1 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 10 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 1 |
+| Empresa detentora | mais 4 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-spironolactone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento TxGNN/PrimeKG, não derivadas da bula)**: doença renal, anúria, pancreatite, lúpus eritematoso sistêmico (inclusive pediátrico), deficiência de potássio, diabetes mellitus, cetoacidose diabética, hiperuricemia, gota, hiperparatireoidismo, osteíte fibrosa, coma hepático, encefalopatia hepática, icterícia neonatal, hipercalcemia, nefrocalcinose, distúrbios do metabolismo do fósforo e piureter.
@@ -178,6 +203,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “com 8 licenças válidas de 8, e” → “com licenças válidas na ANVISA (números atualizados no resumo rápido), e” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “(Exibidos os 5 primeiros de 8 registros.)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

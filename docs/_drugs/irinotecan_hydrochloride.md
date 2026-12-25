@@ -127,6 +127,21 @@ A lista acima mostra 5 dos 15 registros; há também outros registros válidos e
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal, eletrólitos, avaliação de diarreia |
 | Proteção no Manuseio | Seguir os regulamentos de manuseio de citotóxicos |
 
+<!-- review:begin br-lf-20261225-irinotecan_hydrochloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Irinotecan Hydrochloride têm 15 registros: 14 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 12 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-irinotecan_hydrochloride-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nos dados compilados para este relatório.
@@ -143,6 +158,19 @@ Consulte a bula para informações de segurança. Não foram encontradas intera�
 - Confirmar o mecanismo de ação em fonte como o DrugBank
 - Avaliar os resultados do estudo de fase 2 PHENOMENAL (irinotecano lipossomal em mama com metástases cerebrais) e de estudos de fase 2 específicos para mama
 - Definir subpopulação (por exemplo, triplo-negativo ou com metástases cerebrais) e plano de monitoramento de segurança
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

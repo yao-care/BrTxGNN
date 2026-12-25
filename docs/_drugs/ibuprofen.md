@@ -123,6 +123,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 219 registros nos dad
 
 <!-- review:end br-lic-20261124c-ibuprofen-1 -->
 
+<!-- review:begin br-lf-20261225-ibuprofen-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 219 registros: 102 vigentes e 117 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 75 |
+| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 21 |
+| Classe terapêutica | ANTINFLAMATORIOS | 4 |
+| Classe terapêutica | OUTRAS PREPARAÇÕES CARDÍACAS | 1 |
+| Categoria regulatória | Similar | 53 |
+| Categoria regulatória | Genérico | 39 |
+| Categoria regulatória | Novo | 10 |
+| Composição | Monofármaco | 98 |
+| Composição | Associação | 4 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 7 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 7 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 7 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 6 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | mais 30 itens | 70 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 102 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ibuprofen-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações registradas nos dados de segurança (não extraídas da bula)**: hipertensão, insuficiência hepática, doença renal, doença hepática, úlcera péptica, doença inflamatória intestinal, trombocitopenia, distúrbios da coagulação sanguínea, acidente vascular cerebral e infarto do miocárdio, entre outras condições (por exemplo, epilepsia, DPOC, lúpus eritematoso sistêmico, diabetes mellitus, hipotireoidismo e hiperplasia prostática benigna).
@@ -157,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Segundo os dados compilados, o ibuprofeno consta como comercializado no Brasil, com 13 registros válidos e 7 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-11-24 | Removido: “Os dados de registro são parciais, e a lista detalhada de registros não está disponível neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 102 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

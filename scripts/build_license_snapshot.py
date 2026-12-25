@@ -37,6 +37,13 @@ SLT = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(SLT)
 
 
+
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、狀態怎麼判（照事實層）都在那支薄殼的 local_from()。
+_lfs = importlib.util.spec_from_file_location("blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
 def facts(ws):
     p = Path(ws) / ".claude/cache/license_facts" / f"{SITE}.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
@@ -68,6 +75,7 @@ def build(ws, tag=""):
                for r in ((b or {}).get("tfda") or {}).get("records") or []} - {""}
         own = sorted(own | set((fc or {}).get("licenses") or {}) | set(extra.get(page.stem) or {}))
         drugs[page.stem] = {"bundle": key, "facts": fc, "own": own}
+        drugs[page.stem]["local"] = BLFT.local_from((b or {}).get("tfda") or {}, fc)
         if b is not None:
             rows, total, partial = SLT.rows_of(b.get("tfda") or {})
             drugs[page.stem].update(rows=rows, total=total, partial=partial)
@@ -107,3 +115,5 @@ if __name__ == "__main__":
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "scripts" / "sync_license_tables.py"), "--from-snapshot"], check=True)
         subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")], check=True)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"], check=True)

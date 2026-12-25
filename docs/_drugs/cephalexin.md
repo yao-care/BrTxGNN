@@ -111,12 +111,50 @@ A tabela mostra até 30 registros (os ativos primeiro), de 108 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-cephalexin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cephalexin têm 108 registros: 30 vigentes e 78 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | CEFALOSPORINAS | 27 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 3 |
+| Categoria regulatória | Genérico | 20 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 27 |
+| Composição | Associação | 3 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 5 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
+| Empresa detentora | mais 9 itens | 11 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cephalexin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento** (relações fármaco-doença, não texto de bula): doença renal, piureter, colite por *Clostridium difficile*, enterocolite necrosante perinatal e colite.
 - **Interações medicamentosas**: foram identificadas 100 interações no total. As de gravidade moderada incluem **metformina**, **balsalazida** e **ácido picossulfúrico**. Outras interações (por exemplo, calcitriol, pantoprazol, omeprazol, vancomicina, doxiciclina, mesalazina e morfina) constam com gravidade não classificada.
 
 Para as demais informações de segurança, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

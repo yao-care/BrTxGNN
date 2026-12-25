@@ -93,6 +93,27 @@ A situação de cada registro está na tabela acima (números atualizados no res
 
 <!-- review:end br-lic-20261201s-agomelatina-1 -->
 
+<!-- review:begin br-lf-20261225-agomelatina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Agomelatina têm 7 registros: 5 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDEPRESSIVOS | 5 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 42374207000176 - LABORATÓRIOS SERVIER DO BRASIL LTDA | 2 |
+| Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-agomelatina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -123,6 +144,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL10878 (agomelatine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL10878) |
 | 2026-11-24 | Removido: “; a tabela lista os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Foram identificados 7 registros, dos quais 5 válidos e 2 cancelados.“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -119,6 +119,33 @@ A tabela mostra até 30 registros (os ativos primeiro), de 132 registros nos dad
 
 <!-- review:end br-lic-20261124b-acyclovir-1 -->
 
+<!-- review:begin br-lf-20261225-acyclovir-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acyclovir têm 132 registros: 45 vigentes e 87 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIVIROTICOS | 28 |
+| Classe terapêutica | ANTIVIROTICOS (INIBE REPLICACAO VIROTICA) | 13 |
+| Classe terapêutica | ANTIVIRAIS | 3 |
+| Categoria regulatória | Genérico | 26 |
+| Categoria regulatória | Similar | 17 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 38 |
+| Composição | Associação | 7 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 5 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 4 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | mais 21 itens | 29 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 45 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-acyclovir-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total. As de nível moderado incluem balsalazida, mesalazina, olsalazina, sulfassalazina e tróspio. Outras interações, de gravidade não classificada, incluem epinefrina, anfotericina B, manitol, calcitriol, metformina e morfina.
@@ -146,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
 | 2026-11-24 | Removido: “A lista apresenta apenas 5 dos registros e pode ser parcial.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 45 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

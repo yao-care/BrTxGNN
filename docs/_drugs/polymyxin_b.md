@@ -153,6 +153,24 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ---
 
+<!-- review:begin br-lf-20261225-polymyxin_b-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Polymyxin B têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 7 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 7 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 3 |
+| Classe terapêutica | ANTIBACTERIANOS PARA USO SISTÊMICO | 1 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-polymyxin_b-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 73 interações no total. Entre as principais, de gravidade **maior**: amicacina, cidofovir, cisatracurio, toxina botulínica tipo A, deferasirox, imunoglobulinas humanas (incluindo IgG intravenosa e imunoglobulina anti-citomegalovírus) e contrastes iodados (ácido iotalâmico, diatrizoato). De gravidade **moderada**: capreomicina, etinilestradiol, estradiol, mestranol, mesalazina, balsalazida, ibandronato, clofarabina e ácido picossulfúrico. As combinações com aminoglicosídeos, bloqueadores neuromusculares e outros nefrotóxicos exigem atenção especial.
@@ -201,6 +219,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Há 20 registros válidos e o medicamento é comercializado no país.“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O medicamento é comercializado no Brasil, com 20 registros válidos.“ → „O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „(20 registros válidos; medicamento comercializado)“ → „(situação e números atualizados no resumo rápido e na tabela de registros)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

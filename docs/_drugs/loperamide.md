@@ -133,6 +133,30 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 
 ---
 
+<!-- review:begin br-lf-20261225-loperamide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Loperamide têm 21 registros: 8 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDIARREICOS SIMPLES SEM ACAO ANTIMICROBIANA | 5 |
+| Classe terapêutica | ANTIDIARREICOS ADSORVENTES E ANTIFISETICOS | 3 |
+| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 8 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
+| Empresa detentora | 25773037000183 - PHARMASCIENCE INDUSTRIA FARMACEUTICA S.A | 2 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 1 |
+| Empresa detentora | 59748988000114 - KENVUE LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-loperamide-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo o grafo de conhecimento, não texto de bula)**: doença hepática, doença da vesícula biliar, íleo paralítico, obstrução intestinal, miopatia visceral familiar, disenteria, doenças diarreicas, diarreia infecciosa e doenças infecciosas intestinais.
@@ -168,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: loperamide hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b) |
 | 2026-11-24 | “Os 8 registros estão válidos (8 de 8)” → “Há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Há outros 3 registros cancelados (nº 100470525, 105350156 e 117170026), não listados por limite de 5 registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

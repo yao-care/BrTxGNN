@@ -123,6 +123,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 112 registros nos dad
 
 <!-- review:end br-lic-20261124b-sulfamethoxazole-1 -->
 
+<!-- review:begin br-lf-20261225-sulfamethoxazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sulfamethoxazole têm 112 registros: 23 vigentes e 89 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | TRIMETOPRIMA EM ASSOCIACAO COM SULFAS | 22 |
+| Classe terapêutica | ANTISSEPTICOS URINARIOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Categoria regulatória | Similar | 14 |
+| Categoria regulatória | Genérico | 7 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Associação | 23 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 4 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 01858973000129 - AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | 2 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 8 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sulfamethoxazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo o grafo de conhecimento, não a bula)**: porfiria (hereditária e outros distúrbios do metabolismo da porfirina), doença renal, insuficiência renal, uremia, glomerulonefrite, doença hepática, doença da vesícula biliar, trombocitopenia, neutropenia, agranulocitose, deficiência de G6PD, anemia por deficiência de folato, colite por *Clostridium difficile*, enterocolite necrosante perinatal, doença de depósito de glicogênio, cistinúria e galactosemia.
@@ -161,6 +186,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 20 registros constam como válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL443 (sulfamethoxazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL443) |
 | 2026-11-24 | Removido: “Abaixo, os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 23 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

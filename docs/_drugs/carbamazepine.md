@@ -142,6 +142,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 67 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-carbamazepine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Carbamazepine têm 67 registros: 16 vigentes e 51 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONVULSIVANTES | 16 |
+| Categoria regulatória | Genérico | 12 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 16 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
+| Empresa detentora | mais 6 itens | 6 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-carbamazepine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento TxGNN/PrimeKG, não texto de bula):** doenças hematológicas (neutropenia, agranulocitose, pancitopenia, trombocitopenia, anemias, neutropenia congênita grave), doenças hepáticas e da vesícula biliar, doença renal e função renal comprometida, distúrbios de condução cardíaca (bloqueio atrioventricular, parada cardíaca súbita, doença arterial coronariana), glaucoma e hipertensão ocular, síndrome de secreção inapropriada de ADH, hipertensão, ansiedade/transtornos neuróticos/distimia e epilepsia de ausência.
@@ -200,6 +224,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, os 18 registros brasileiros estão válidos (18 de 18) e há dados de segurança relevantes, como risco hematológico, hepático e car” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro válido no mercado brasileiro” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

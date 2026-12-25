@@ -88,6 +88,29 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-teriparatida-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Teriparatida têm 5 registros: 5 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | HORMONIO PARATIREOIDIANO | 3 |
+| Classe terapêutica | HORMONIOS TIREOIDEANOS SIMPLES OU ASSOCIADOS ENTRE SI | 1 |
+| Categoria regulatória | Biológico | 4 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 1 |
+| Empresa detentora | 43940618000144 - ELI LILLY DO BRASIL LTDA | 1 |
+| Empresa detentora | 18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA | 1 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 12134906000269 - GEDEON RICHTER DO BRASIL IMPORTADORA, EXPORTADORA E DISTRIBUIDO | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-teriparatida-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -115,6 +138,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
 | 2026-11-25 | “comercializado no Brasil em quatro registros válidos.” → “comercializado no Brasil, com registros válidos (números atualizados no resumo rápido e na tabela de registros).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 61 registros nos dado
 
 Não aplicável: a noretisterona não é um fármaco antineoplásico, portanto esta seção foi omitida.
 
+<!-- review:begin br-lf-20261225-norethisterone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Norethisterone têm 61 registros: 18 vigentes e 43 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ESTROGENOS ASSOCS A OUTROS FARMACOS EXCLUSIVE ANDROGENOS | 11 |
+| Classe terapêutica | ANTICONCEPCIONAIS | 5 |
+| Classe terapêutica | PROGESTAGENOS SIMPLES | 1 |
+| Classe terapêutica | OUTROS PRODUTOS PARA USO EM GINECOLOGIA E OBSTETRICIA | 1 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 6 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Associação | 15 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 4 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 16927572000150 - THERAMEX FARMACEUTICA LTDA. | 2 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-norethisterone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo de conhecimento do TxGNN associa o fármaco a contraindicações em hipertensão, epilepsia, transtornos de ansiedade, porfirias, doença renal, doença hepática e da vesícula biliar, hiperglicemia e diabetes mellitus, hipertrigliceridemia, hipercalcemia, hipotireoidismo, lúpus eritematoso sistêmico, asma e carcinoma de mama feminino.
@@ -114,6 +142,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-11 | Removido: “Todos os 18 registros estão vigentes (18 de 18 licenças válidas)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

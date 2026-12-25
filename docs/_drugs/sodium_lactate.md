@@ -112,6 +112,34 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-sodium_lactate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sodium Lactate têm 56 registros: 16 vigentes e 40 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 6 |
+| Classe terapêutica | SOLUCOES PARA DIALISE PERITONIAL | 4 |
+| Classe terapêutica | REIDRATANTES PARENTERAIS | 2 |
+| Classe terapêutica | PRODUTOS PARA DIALISE | 1 |
+| Classe terapêutica | MEDICACAO PARA TRATAMENTO DA ACIDOSE METABOLICA | 1 |
+| Classe terapêutica | ELETROLITOS SIMPLES | 1 |
+| Classe terapêutica | mais 1 itens | 1 |
+| Categoria regulatória | Específico | 9 |
+| Composição | Associação | 9 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 3 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 2 |
+| Empresa detentora | 47231121000108 - BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA | 1 |
+| Empresa detentora | 55972087000150 - JP INDUSTRIA FARMACEUTICA S/A | 1 |
+| Empresa detentora | 01784792000103 - EQUIPLEX INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 1 itens | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sodium_lactate-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -138,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8) |
 | 2026-12-23 | A lista abaixo pode estar incompleta, pois o número de registros é de pelo menos 20. São mostrados os 5 primeiros. | Corrigido | [ANVISA – Dados abertos de medicamentos (PRINCIPIO_ATIVO)](https://dados.anvisa.gov.br/dados/) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

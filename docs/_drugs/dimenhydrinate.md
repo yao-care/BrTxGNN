@@ -123,6 +123,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 34 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-dimenhydrinate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dimenhydrinate têm 34 registros: 14 vigentes e 20 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIEMETICOS E ANTINAUSEANTES | 14 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Genérico | 4 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Associação | 9 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 3 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dimenhydrinate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações sugeridas pelo grafo de conhecimento (não extraídas da bula):** doenças hipertensivas e hipotensivas, doença hepática, doença da vesícula biliar, trombocitopenia, distúrbios de coagulação, hiperglicemia, diabetes mellitus e cetoacidose diabética, úlcera péptica, estenose pilórica, hiperplasia prostática benigna, obstrução do colo vesical, gota, abuso/dependência de substâncias, síndrome coronariana aguda, doença arterial coronariana, infarto do miocárdio, trombose coronariana, hemoglobinopatias, hipertensão ocular, glaucoma de ângulo fechado, hipertireoidismo (doença de Graves, tireotoxicose) e hipofosfatemia.
@@ -163,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Todos os 14 registros encontrados estão **válidos**; o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o produto não tem registro válido no Brasil e existem alternativas de segunda geração com melhor perfil de tolerabilidade” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: dimenhydrinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc71539e-1a33-4709-8a24-c2894e8dbc1c) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

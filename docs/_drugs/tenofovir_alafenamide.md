@@ -109,6 +109,25 @@ Há registros **válidos** e cancelados (números atualizados no resumo rápido)
 
 <!-- review:end br-lic-20261124b-tenofovir_alafenamide-2 -->
 
+<!-- review:begin br-lf-20261225-tenofovir_alafenamide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenofovir Alafenamide têm 5 registros: 4 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ASSOCIAÇÕES DE ANTIVIRÓTICOS PARA O TRATAMENTO DE INFECÇÕES POR HIV | 2 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Associação | 3 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 15670288000189 - GILEAD SCIENCES FARMACEUTICA DO BRASIL LTDA | 3 |
+| Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tenofovir_alafenamide-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: a consulta de interações foi concluída e identificou apenas uma entrada de farmacologia, sem classificação de gravidade: o TAF tem como alvo o receptor de sabor amargo **TAS2R39** (humano). Não há interação medicamentosa clinicamente classificada nos dados compilados.
@@ -149,6 +168,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-11-24 | “Os 4 registros abaixo constam como **válidos**; atualmente há 4 registros válidos de 4.” → “Há registros **válidos** e cancelados (números atualizados no resumo rápido).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “; os 4 registros constam como válidos (4 de 4)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

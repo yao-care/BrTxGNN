@@ -130,6 +130,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 125 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-ampicillin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ampicillin têm 125 registros: 17 vigentes e 108 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PENICILINA DE AMPLO ESPECTRO | 9 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 6 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 1 |
+| Categoria regulatória | Genérico | 12 |
+| Categoria regulatória | Similar | 5 |
+| Composição | Associação | 12 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | mais 5 itens | 6 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ampicillin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (sem texto de bula disponível)**: consulte a bula. Os dados compilados não trazem advertências nem contraindicações da bula brasileira.
@@ -157,6 +183,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ampicillin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4134cd79-c895-4e6e-b1d5-8e01c38bf2d1) |
 | 2026-11-24 | “Principais registros de ampicilina isolada:” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

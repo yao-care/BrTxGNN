@@ -83,6 +83,23 @@ Os candidatos que o modelo TxGNN (pontuação ≥ 0,99) gerou para o Levobunolol
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-levobunolol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levobunolol têm 3 registros: 1 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIGLAUCOMATOSOS | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-levobunolol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base no grafo de conhecimento, não em bula)**: asma (incluindo asma intrínseca e alérgica), diabetes mellitus, cetoacidose diabética, miastenia gravis (incluindo miastenia de início na idade adulta) e doenças da junção neuromuscular, bloqueio atrioventricular, enfisema pulmonar e anafilaxia.
@@ -90,6 +107,18 @@ Os candidatos que o modelo TxGNN (pontuação ≥ 0,99) gerou para o Levobunolol
 - **Uso pediátrico**: betabloqueadores não seletivos podem causar bradicardia e broncoespasmo em crianças, o que é relevante para formas congênitas e pediátricas de glaucoma.
 
 Para as demais informações de segurança, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

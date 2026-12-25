@@ -121,6 +121,31 @@ Importante: nenhuma das publicações recuperadas estuda diretamente o letrozol 
 | Itens de Monitoramento | Consulte as advertências e precauções na bula |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-letrozole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Letrozole têm 27 registros: 17 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 14 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 3 |
+| Categoria regulatória | Genérico | 9 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 17 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |
+| Empresa detentora | 05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 08157293000127 - NATCOFARMA DO BRASIL LTDA | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
+| Empresa detentora | mais 9 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-letrozole-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 possíveis interações nos dados compilados. A única classificada como moderada entre as listadas é com aprepitanto; as demais (por exemplo, calcitriol, glimepirida, lansoprazol, omeprazol, metformina, prednisona, sinvastatina) têm gravidade não classificada e requerem avaliação individual.
@@ -145,11 +170,12 @@ Nenhum ensaio clínico ou estudo publicado avalia o letrozol diretamente no carc
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

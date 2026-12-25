@@ -84,6 +84,20 @@ Atualmente não há literatura relacionada para a indicação principal (síndro
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-estradiol_cypionate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Estradiol Cypionate têm 4 registros: 3 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONCEPCIONAIS | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-estradiol_cypionate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações descritas no grafo de conhecimento (não baseadas em bula)**: hipertensão e doenças hipertensivas, insuficiência hepática e doença hepática, doença da vesícula biliar, insuficiência cardíaca congestiva, doença renal, epilepsia, asma, diabetes mellitus e cetoacidose diabética, hipertrigliceridemia, lúpus eritematoso sistêmico, osteoporose (incluindo pós-menopausa), hipotireoidismo e mixedema, transtornos de ansiedade e neuróticos, distimia, hipercalcemia humoral da malignidade, hiperplasia prostática benigna, ginecomastia e hipertrofia mamária, abuso/dependência de substâncias e piúreter. Estes itens devem ser confirmados na bula, pois não derivam de texto regulatório.
@@ -131,6 +145,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 110360267 (LYNDAVELUNO) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Depo-Estradiol (estradiol cypionate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a4229fd-fecd-4ac1-9c4f-6d442533457f) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

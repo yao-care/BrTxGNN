@@ -110,6 +110,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 36 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-vildagliptin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vildagliptin têm 36 registros: 28 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDIABETICOS | 28 |
+| Categoria regulatória | Genérico | 16 |
+| Categoria regulatória | Similar | 10 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 10 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |
+| Empresa detentora | 08157293000127 - NATCOFARMA DO BRASIL LTDA | 4 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 2 |
+| Empresa detentora | 48344725000719 - ALTHAIA S.A. INDUSTRIA FARMACEUTICA | 2 |
+| Empresa detentora | mais 11 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-vildagliptin-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Os dados compilados não trazem advertências nem contraindicações da bula brasileira. As entradas de interação são apenas alvos farmacológicos da vildagliptina (DPP-4, DPP-8, DPP-9 e TRPV4), não interações medicamentosas clínicas.
@@ -130,11 +155,12 @@ Consulte a bula para informações de segurança. Os dados compilados não traze
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

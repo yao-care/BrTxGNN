@@ -111,6 +111,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-nimesulide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nimesulide têm 143 registros: 62 vigentes e 81 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFLAMATORIOS | 56 |
+| Classe terapêutica | AGENTES ANTI-INFLAMATÓRIOS | 3 |
+| Categoria regulatória | Genérico | 29 |
+| Categoria regulatória | Similar | 29 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Monofármaco | 60 |
+| Composição | Associação | 2 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 7 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 4 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 4 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 4 |
+| Empresa detentora | mais 19 itens | 39 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 62 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-nimesulide-1 -->
+
 ## Considerações de Segurança
 
 - **Interações e alvos farmacológicos:** a nimesulida atua sobre COX-1 (PTGS1) e COX-2 (PTGS2) em humanos, e sobre o transportador B⁰AT1 (Slc6a19) em ratos. Não há níveis de gravidade de interação medicamentosa classificados nos dados compilados.
@@ -120,6 +146,18 @@ A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dad
 Consulte a bula para informações adicionais de segurança.
 
 ---
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 62 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

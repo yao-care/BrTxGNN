@@ -122,6 +122,35 @@ A tabela mostra até 30 registros (os ativos primeiro), de 62 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-tioconazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tioconazole têm 62 registros: 18 vigentes e 44 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PRODS GINECOLOGICOS ANTINFECC TOPICOS ASSOC MEDICAMENTOSAS | 8 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 5 |
+| Classe terapêutica | PRODUTOS GINECOLOGICOS ANTIINFECCIOSOS TOPICOS ASSOCIACAO MEDICAMENTOSA | 2 |
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 2 |
+| Classe terapêutica | ANTIPARASITARIOS | 1 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 16 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
+| Empresa detentora | mais 8 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tioconazole-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foi identificada interação com omeprazol (gravidade não classificada). Há também registro de inibição da enzima humana CYP8B1 pelo tioconazol, de relevância clínica não definida.
@@ -145,11 +174,12 @@ Para demais informações de segurança (advertências e contraindicações), co
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1200438 (tioconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200438) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

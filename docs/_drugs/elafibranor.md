@@ -85,6 +85,23 @@ Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicaç
 
 <!-- review:end br-lic-20261124c-elafibranor-1 -->
 
+<!-- review:begin br-lf-20261225-elafibranor-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Elafibranor têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-elafibranor-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: a consulta foi concluída e retornou apenas dois registros de farmacologia, sem nível de gravidade, referentes aos alvos PPARα e PPARβ/δ. Não há interações com outros fármacos descritas.
@@ -114,6 +131,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “Não há detalhes de nome comercial, forma farmacêutica ou texto de indicação nos dados locais disponíveis.” → “Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicação; o registro está na tabela acima.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados compilados indicam situação de comercialização "Comercializado", com 1 registro v“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

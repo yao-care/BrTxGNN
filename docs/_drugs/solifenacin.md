@@ -99,6 +99,31 @@ Todos os candidatos que o modelo TxGNN gerou para Solifenacin (pontuação ≥ 0
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-solifenacin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Solifenacin têm 20 registros: 18 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NO TRATO URINARIO | 18 |
+| Categoria regulatória | Genérico | 11 |
+| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 17 |
+| Composição | Associação | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBUIÇÃO DE MEDICAMENTOS | 2 |
+| Empresa detentora | mais 8 itens | 8 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-solifenacin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo o grafo de conhecimento, não o texto da bula):** síndrome do QT longo (incluindo a forma familiar), torsades de pointes, insuficiência hepática, doença hepática, doença da vesícula biliar, glaucoma de ângulo fechado e obstrução do colo vesical.
@@ -107,6 +132,18 @@ Todos os candidatos que o modelo TxGNN gerou para Solifenacin (pontuação ≥ 0
   - **Moderadas:** outros anticolinérgicos/antimuscarínicos (atropina, hiosciamina, glicopirrônio, clidínio, diciclomina, tróspio), famotidina, cimetidina, loperamida, aprepitanto, morfina, dexametasona, bisacodil, ácido picossulfúrico, polietilenoglicol com eletrólitos, eluxadolina e palonosetrona.
 
 Consulte a bula para advertências e precauções adicionais.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

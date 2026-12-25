@@ -128,6 +128,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 127 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-pseudoephedrine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pseudoephedrine têm 127 registros: 30 vigentes e 97 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 16 |
+| Classe terapêutica | PRODUTO P.TERAPIA SINTOMATICA DA GRIPE | 7 |
+| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 4 |
+| Classe terapêutica | DESCONGESTIONANTES NASAIS SISTEMICOS | 2 |
+| Classe terapêutica | EXPECTORANTES | 1 |
+| Categoria regulatória | Genérico | 13 |
+| Categoria regulatória | Similar | 13 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Associação | 30 |
+| Empresa detentora | 57507378000365 - EMS S/A | 8 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 4 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 2 |
+| Empresa detentora | mais 10 itens | 10 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-pseudoephedrine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base em associações do grafo de conhecimento, não em texto de bula)**: hipertensão, insuficiência cardíaca congestiva, doença arterial coronariana, AVC e doenças cerebrovasculares, insuficiência hepática e doença hepática, doença renal, epilepsia, DPOC, hipotireoidismo, diabetes mellitus e cetoacidose diabética, hiperplasia prostática benigna, úlcera péptica, doença inflamatória intestinal, pancreatite, doença da vesícula biliar, distúrbios de coagulação, rabdomiólise e dependência de substâncias.
@@ -166,6 +194,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Há 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “e o medicamento é comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

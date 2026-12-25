@@ -107,6 +107,26 @@ O medicamento consta como comercializado no Brasil, com registros válidos e can
 | Itens de Monitoramento | Hemograma completo, função hepática e renal, pressão arterial |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-sorafenib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sorafenib têm 4 registros: 3 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 3 |
+| Categoria regulatória | Genérico | 1 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 18459628000115 - BAYER S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sorafenib-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações nos dados compilados; entre as listadas, a de gravidade **maior** é com **dolasetrona**. Há interações de gravidade moderada com, por exemplo, claritromicina, levofloxacino, dexametasona, famotidina, loperamida, palonosetrona, naltrexona e metreleptina, além de vários laxantes e preparos intestinais (bisacodil, picossulfato, polietilenoglicol, sulfato de sódio, lactitol, lactulose). Há interações menores com dapagliflozina, metronidazol e naloxegol.
@@ -137,6 +157,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “O medicamento consta como comercializado no Brasil, com 3 registros válidos e 1 cancelado, totalizando 4…” → “O medicamento consta como comercializado no Brasil, com registros válidos e cancelados (números atualizados…” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

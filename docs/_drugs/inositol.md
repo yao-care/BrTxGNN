@@ -128,6 +128,23 @@ Os registros não trazem texto de indicação aprovada nem forma farmacêutica, 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-inositol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Inositol têm 29 registros: 1 vigentes e 28 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 1 |
+| Categoria regulatória | Específico | 1 |
+| Composição | Associação | 1 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-inositol-1 -->
+
 ## Considerações de Segurança
 
 Os dados de advertências, contraindicações e interações medicamentosas da bula não estão disponíveis nos dados compilados; consulte a bula para informações de segurança.
@@ -154,6 +171,19 @@ Chama atenção que várias dessas relações são cardiovasculares, o que merec
 - Investigar se o mielo-inositol elevado na insuficiência cardíaca é causa, consequência ou biomarcador, com estudos mecanísticos e, depois, pré-clínicos de intervenção
 - Verificar a situação regulatória atual do inositol no Brasil
 - Não priorizar as previsões hepáticas e portais sem alguma evidência de apoio independente do modelo
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

@@ -85,6 +85,27 @@ Atualmente não há literatura relacionada.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-eculizumabe-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Eculizumabe têm 6 registros: 4 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODS NAO ENQUADRADOS EM CLASSE TERAPEUTICA ESPECIF | 2 |
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 2 |
+| Categoria regulatória | Biológico | 4 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 18774815000193 - AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | 1 |
+| Empresa detentora | 60318797000100 - ASTRAZENECA DO BRASIL LTDA | 1 |
+| Empresa detentora | 12320079000117 - BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLOGIA FARMACEUT | 1 |
+| Empresa detentora | 24563776000188 - SAMSUNG BIOEPIS BR PHARMACEUTICAL LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-eculizumabe-1 -->
+
 ## Considerações de Segurança
 
 - **Risco de infecção**: o bloqueio de C5 eleva o risco de infecção meningocócica, o que é particularmente preocupante em pacientes neutropênicos.
@@ -103,6 +124,19 @@ A previsão tem pontuação alta no modelo, mas não há ensaios clínicos, lite
 - Estudos pré-clínicos ou relatos de caso que avaliem diretamente a doença
 - Informações de bula (advertências e contraindicações) da ANVISA para a triagem de segurança
 - Avaliação de benefício-risco, incluindo estratégia de vacinação e profilaxia antimeningocócica
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

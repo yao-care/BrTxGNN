@@ -139,6 +139,29 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-hydroquinone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hydroquinone têm 40 registros: 11 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | DESMELANIZANTES | 11 |
+| Categoria regulatória | Similar | 7 |
+| Categoria regulatória | Genérico | 4 |
+| Composição | Monofármaco | 8 |
+| Composição | Associação | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 00923140000131 - EMS SIGMA PHARMA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-hydroquinone-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas pelo grafo de conhecimento (TxGNN/PrimeKG, não derivadas da bula)**: queimadura solar, insuficiência adrenocortical, doença de Addison, atrofia da pele, telangiectasia, doença capilar, telangiectasia hemorrágica hereditária, doença vascular periférica, claudicação intermitente, doença arterial periférica, eczema atópico e dermatite.
@@ -179,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-11 | Removido: “Os 12 registros brasileiros estão vigentes” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Hydroquinone 4% (hydroquinone) prescribing information, Acella Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595dfc50-ee6f-41b5-ab5b-4c293aee342b) |
 | 2026-11-24 | Removido: “Há ainda outros 7 registros cancelados (entre eles Solaquin, Hidropeek, Lumiderm, Glyquin XM, Suavicid, Hormoskin e uma associação de…” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -99,12 +99,39 @@ Os candidatos que o modelo TxGNN (pontuação ≥ 0,99) gerou para Bromphenirami
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-brompheniramine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Brompheniramine têm 19 registros: 19 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PRODUTO P.TERAPIA SINTOMATICA DA GRIPE | 14 |
+| Classe terapêutica | DESCONGESTIONANTES E ANTIALÉRGICOS | 5 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-brompheniramine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (TxGNN/PrimeKG, não texto de bula)**: hipertensão e distúrbios hipertensivos, doença coronariana, infarto do miocárdio, insuficiência e doenças hepáticas, doença renal, epilepsia, DPOC, úlcera gástrica/péptica, hipotireoidismo, diabetes mellitus e cetoacidose diabética, hiperplasia prostática benigna, hipertensão ocular, pancreatite, doença da vesícula biliar, doença inflamatória intestinal, colite por *Clostridium difficile*, abuso/dependência de substâncias, hemoglobinopatia, entre outras. Esses itens são sinais do grafo e devem ser confirmados na bula.
 - **Interações Medicamentosas**: foram identificadas 290 interações. Entre as listadas:
   - **Graves (Major)**: cloreto de potássio e citrato de potássio.
   - **Moderadas**: anticolinérgicos (atropina, hiosciamina, escopolamina, diciclomina, glicopirrônio, propantelina, metescopolamina, clidínio, mepenzolato), opioides e correlatos (morfina, ópio, loperamida, eluxadolina), canabinoides (dronabinol, nabilona) e metoclopramida.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

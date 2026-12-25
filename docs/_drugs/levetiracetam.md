@@ -146,6 +146,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 57 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-levetiracetam-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levetiracetam têm 57 registros: 52 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTICONVULSIVANTES | 49 |
+| Categoria regulatória | Genérico | 26 |
+| Categoria regulatória | Similar | 19 |
+| Categoria regulatória | Novo | 7 |
+| Composição | Monofármaco | 52 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 10 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 10 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 4 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |
+| Empresa detentora | mais 14 itens | 21 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 52 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-levetiracetam-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (relações do grafo de conhecimento, não texto de bula):** transtornos de ansiedade, transtornos neuróticos, distimia, transtornos psicóticos e esquizoafetivos, transtornos mentais em geral, despersonalização, doença renal, doença hepática, doença da vesícula biliar, neutropenia, agranulocitose, leucopenia e pancitopenia.
@@ -186,6 +210,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser confirmada.” → “A situação regulatória deve ser confirmada.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 52 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

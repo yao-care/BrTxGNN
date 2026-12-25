@@ -107,6 +107,31 @@ Atualmente não há literatura relacionada.
 
 <!-- review:end br-lic-20261124c-lactulose-1 -->
 
+<!-- review:begin br-lf-20261225-lactulose-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lactulose têm 18 registros: 7 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | LAXANTES SUAVIZADORES OU EMOLIENTES | 4 |
+| Classe terapêutica | LAXANTES | 3 |
+| Categoria regulatória | Específico | 6 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 6 |
+| Composição | Associação | 1 |
+| Empresa detentora | 04099395000182 - SANTISA LABORATÓRIO FARMACÊUTICO S/A | 1 |
+| Empresa detentora | 60874187000184 - DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA | 1 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 1 |
+| Empresa detentora | 06628333000146 - FARMACE INDÚSTRIA QUÍMICO-FARMACÊUTICA CEARENSE LTDA | 1 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lactulose-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: a consulta de interações foi concluída, com 100 interações registradas. Entre as listadas, a maioria é de gravidade moderada, por exemplo: abiraterona, tramadol, acetazolamida, hidrocortisona, salbutamol, alfuzosina, hidroclorotiazida, amilorida, amiodarona, amissulprida, anagrelida, propofol, apalutamida, apomorfina, triancinolona, trióxido de arsênio, lumefantrina, asenapina e atomoxetina. A interação com citrato de sódio é de gravidade menor.
@@ -137,6 +162,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Os dados compilados indicam situação de comercialização "Comercializado", com 6 registros válidos e 13 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Enulose (lactulose) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa3aae7c-6f98-4fbb-85dc-32affe9874d5) |
 | 2026-11-24 | Removido: “Não há detalhamento de registros individuais (nome comercial, forma farmacêutica) disponível para listagem.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

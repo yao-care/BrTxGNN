@@ -145,6 +145,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 183 registros nos dad
 
 ---
 
+<!-- review:begin br-lf-20261225-lidocaine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lidocaine têm 183 registros: 55 vigentes e 128 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 30 |
+| Classe terapêutica | CEFALOSPORINAS | 5 |
+| Classe terapêutica | ANTISSEPTICO | 4 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 4 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 2 |
+| Classe terapêutica | ANESTÉSICOS LOCAIS | 2 |
+| Classe terapêutica | mais 8 itens | 8 |
+| Categoria regulatória | Similar | 27 |
+| Categoria regulatória | Genérico | 16 |
+| Categoria regulatória | Novo | 12 |
+| Composição | Associação | 39 |
+| Composição | Monofármaco | 16 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 10 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 3 |
+| Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 33026055000120 - MEGALABS FARMACEUTICA S.A. | 2 |
+| Empresa detentora | mais 26 itens | 34 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 55 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lidocaine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (relações registradas no grafo de conhecimento, não texto de bula):** hipertensão, insuficiência hepática, cirrose, epilepsia, doença renal, insuficiência adrenocortical, hipotireoidismo, glaucoma de ângulo aberto, ceratite por herpes simples, transtornos psicóticos, osteoporose, gastrite, entre outras.
@@ -181,6 +212,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Foram listados 20 registros válidos, todos de medicamentos de ingrediente único (lista possivelmente parcial)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 55 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

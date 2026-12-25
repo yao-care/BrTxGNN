@@ -109,6 +109,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-mepyramine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mepyramine têm 19 registros: 3 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | DESCONGESTIONANTES NASAIS TOPICOS | 1 |
+| Classe terapêutica | ANALGESICOS CONTRA ENXAQUECA | 1 |
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 1 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 25773037000183 - PHARMASCIENCE INDUSTRIA FARMACEUTICA S.A | 1 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mepyramine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (PrimeKG, não texto de bula)**: o grafo associa o fármaco a diversas condições, entre elas hipertensão, insuficiência hepática, epilepsia, DPOC, doença renal, pancreatite, hipotireoidismo, úlcera péptica, doença inflamatória intestinal, diabetes mellitus, cetoacidose diabética, hiperplasia prostática benigna, hipotensão, abuso/dependência de substâncias, rabdomiólise, doença arterial coronariana, infarto do miocárdio, hemoglobinopatias, colite por *Clostridium difficile* e enterocolite necrosante perinatal. Trata-se de relações do grafo e devem ser confirmadas na bula.
@@ -148,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Indicação Original: «DESCONGESTIONANTES NASAIS TOPICOS; ANALG» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

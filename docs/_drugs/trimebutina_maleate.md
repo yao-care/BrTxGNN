@@ -99,6 +99,20 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Há 13 registros válidos de produtos com o princípio ativo isolado; a tabela mostra apenas os 5 principais.
 
+<!-- review:begin br-lf-20261225-trimebutina_maleate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Trimebutina Maleate têm 13 registros: 13 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIESPASMODICOS | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-trimebutina_maleate-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -115,6 +129,19 @@ Há um ensaio randomizado, duplo-cego e controlado por placebo que estudou diret
 - Obter dados detalhados do mecanismo de ação (MOA)
 - Analisar os resultados completos do ensaio randomizado de 2006 e verificar se há confirmação em estudos independentes
 - Definir se o interesse é como complemento ao triptano para melhorar a resposta, e não como tratamento isolado da enxaqueca
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

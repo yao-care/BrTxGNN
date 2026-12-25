@@ -145,6 +145,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 83 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-metoclopramide-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metoclopramide têm 83 registros: 20 vigentes e 63 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIEMETICOS E ANTINAUSEANTES | 19 |
+| Classe terapêutica | OUTROS DIGESTIVOS | 1 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Genérico | 6 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 2 |
+| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 2 |
+| Empresa detentora | mais 9 itens | 10 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-metoclopramide-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações possíveis (grafo de conhecimento, não texto de bula):** hipertensão, epilepsia, transtornos de ansiedade e neuróticos, distimia, porfirias, cirrose hepática, insuficiência renal, feocromocitoma e paraganglioma, doença ulcerosa péptica ativa, síndrome neuroléptica maligna, discinesia tardia, doença de Parkinson e outros distúrbios parkinsonianos, distonia de torção, deficiência de metemoglobina redutase e certos cânceres (duodeno, intestino delgado, coração, adrenal).
@@ -190,6 +216,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
 | 2026-11-24 | “Os 20 registros encontrados estão **válidos**” → “Há registros **válidos** e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

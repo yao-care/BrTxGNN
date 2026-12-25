@@ -102,6 +102,25 @@ Atualmente não há ensaios clínicos relacionados registrados para TDAH.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-baclofen-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Baclofen têm 6 registros: 4 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS SIMPLES | 4 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Genérico | 2 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-baclofen-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (segundo o grafo de conhecimento TxGNN, não o texto da bula):** epilepsia, doença renal, transtornos psicóticos (incluindo esquizofrenia, transtorno esquizoafetivo e esquizofreniforme), transtornos mentais em geral, doenças cerebrovasculares (acidente vascular cerebral, infarto cerebral), doenças do sistema nervoso autônomo (síndrome de Horner, disreflexia autonômica), piureter e doença do colo da bexiga.
@@ -147,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O medicamento é comercializado neste país, com 4 de 7 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “O baclofeno não tem registro ativo no Brasil, e as contraindicações do grafo de conhecimento incluem transtornos psiquiátricos, o que exige ” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

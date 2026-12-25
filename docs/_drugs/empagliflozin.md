@@ -113,6 +113,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 34 registros nos dado
 
  Os registros constam como produto isolado nos dados compilados.
 
+<!-- review:begin br-lf-20261225-empagliflozin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Empagliflozin têm 34 registros: 34 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDIABETICOS | 34 |
+| Categoria regulatória | Genérico | 17 |
+| Categoria regulatória | Similar | 14 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 31 |
+| Composição | Associação | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 60831658000177 - BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA. | 3 |
+| Empresa detentora | 36130126000128 - SANUSPHAR PESQUISA E DESENVOVIMENTO LTDA | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | mais 17 itens | 21 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-empagliflozin-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; a maioria dos exemplos é de gravidade moderada. Entre as principais: fenilefrina, acebutolol, acetazolamida, formoterol, pseudoefedrina, nifedipino, epinefrina, etinilestradiol, hidrocortisona, salbutamol, etanol, furosemida e fosinopril. Há também interações menores com corticoides tópicos (hidrocortisona tópica e alclometasona tópica).
@@ -142,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | Removido: “Há 8 registros válidos no total; são listados os 5 principais.” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

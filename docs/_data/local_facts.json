@@ -21,13 +21,14 @@
   "items_current": 7713
  },
  "reviews": {
-  "records": 1799,
-  "pages": 802,
-  "public_pages_with_records": 708,
+  "records": 2615,
+  "pages": 917,
+  "public_pages_with_records": 823,
   "by_action": {
    "annotate": 7,
    "correct": 1041,
-   "mechanism": 751
+   "mechanism": 751,
+   "section": 816
   }
  },
  "fhir": {
@@ -41,7 +42,7 @@
    "l": "L4",
    "lt": 497,
    "lv": 171,
-   "r": 1,
+   "r": 2,
    "i": "Mucinose folicular"
   },
   {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 497,
    "lv": 171,
-   "r": 4,
+   "r": 5,
    "i": "rheumatoid arthritis"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 361,
    "lv": 124,
-   "r": 2,
+   "r": 3,
    "i": "síndrome de hiperviscosidade policlonal"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L5",
    "lt": 397,
    "lv": 102,
-   "r": 3,
+   "r": 4,
    "i": "Hipotricose simples do couro cabeludo"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L5",
    "lt": 219,
    "lv": 102,
-   "r": 3,
+   "r": 4,
    "i": "displasia acromesomélica tipo Hunter-Thompson"
   },
   {
@@ -86,7 +87,7 @@
    "l": "L5",
    "lt": 263,
    "lv": 83,
-   "r": 4,
+   "r": 5,
    "i": "alopecia mucinosa"
   },
   {
@@ -95,7 +96,7 @@
    "l": "N/A",
    "lt": 192,
    "lv": 80,
-   "r": 0,
+   "r": 1,
    "i": ""
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 282,
    "lv": 77,
-   "r": 3,
+   "r": 4,
    "i": "Doença da cavidade nasal"
   }
  ],
@@ -181,7 +182,7 @@
    "l": "L5",
    "lt": 12,
    "lv": 12,
-   "r": 9,
+   "r": 10,
    "i": "Neoplasia do nervo trigêmeo"
   },
   {
@@ -190,7 +191,7 @@
    "l": "L4",
    "lt": 3,
    "lv": 3,
-   "r": 8,
+   "r": 9,
    "i": "dry eye syndrome"
   },
   {
@@ -199,7 +200,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 8,
+   "r": 9,
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
@@ -208,7 +209,7 @@
    "l": "L1",
    "lt": 12,
    "lv": 10,
-   "r": 8,
+   "r": 9,
    "i": "Leucemia mieloide"
   },
   {
@@ -217,7 +218,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 3,
-   "r": 7,
+   "r": 8,
    "i": "symptomatic form of fragile X syndrome in female carrier"
   },
   {
@@ -226,7 +227,7 @@
    "l": "L2",
    "lt": 6,
    "lv": 6,
-   "r": 7,
+   "r": 8,
    "i": "alopecia areata"
   }
  ],
@@ -236,202 +237,184 @@
   "l": "L1",
   "lt": 78,
   "lv": 53,
-  "r": 2,
+  "r": 3,
   "i": "Transtorno de cefaleia"
  },
  "recent_reviews": [
   {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tirosina é um aminoácido usado em produt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Triptofano é um aminoácido essencial, us",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Treonina é um aminoácido essencial, orig",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "note: Acetato de sódio é uma fonte de eletróli",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium Acetate",
-   "u": "/drugs/potassium-acetate/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Mepyramine",
-   "u": "/drugs/mepyramine/",
-   "s": "description: «DESCONGESTIONANTES NASAIS TOPICOS» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Magnesium Carbonate",
-   "u": "/drugs/magnesium-carbonate/",
-   "s": "description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Isoleucine",
-   "u": "/drugs/isoleucine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "note: O ácido glutâmico é um aminoácido usado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cysteine",
-   "u": "/drugs/cysteine/",
-   "s": "note: A cisteína é um aminoácido usado em nutr",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Citric Acid",
-   "u": "/drugs/citric-acid/",
-   "s": "description: «ANTICONVULSIVANTES» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Carbinoxamina Maleate",
-   "u": "/drugs/carbinoxamina-maleate/",
-   "s": "description: «PRODUTOS PARA TERAPIA SINTOMATICA DA GRI» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Benzoic Acid",
-   "u": "/drugs/benzoic-acid/",
-   "s": "description: «Expectorantes balsâmicos e mucolítico» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aminobenzoic Acid",
-   "u": "/drugs/aminobenzoic-acid/",
-   "s": "description: «OUTROS PRODS NAO…» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Acetic Acid",
-   "u": "/drugs/acetic-acid/",
-   "s": "note: O ácido acético é um componente de conce",
-   "d": "2026-12-01"
+   "t": "Zolpidem Hemitartrate",
+   "u": "/drugs/zolpidem-hemitartrate/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes)",
+   "d": "2026-12-25"
   },
   {
    "t": "Zolmitriptan",
    "u": "/drugs/zolmitriptan/",
-   "s": "„e o medicamento está comercializado no Brasil, com 1 licença válida de 2.“ → „e o medicamento tem registros…",
-   "d": "2026-12-01"
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziprasidona Monohydrate Hydrochloride",
+   "u": "/drugs/ziprasidona-monohydrate-hydrochloride/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2026-12-25"
   },
   {
    "t": "Zinc Sulfate",
    "u": "/drugs/zinc-sulfate/",
-   "s": "„Há 3 registros vigentes de produtos com sulfato de zinco isolado.“ → „Os registros são de produtos com…",
-   "d": "2026-12-01"
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zinc Acetate",
+   "u": "/drugs/zinc-acetate/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudina",
+   "u": "/drugs/zidovudina/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin Sodium",
+   "u": "/drugs/warfarin-sodium/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamina B1",
+   "u": "/drugs/vitamina-b1/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamina A",
+   "u": "/drugs/vitamina-a/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbina",
+   "u": "/drugs/vinorelbina/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine Sulfate",
+   "u": "/drugs/vincristine-sulfate/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verapamil Hydrochloride",
+   "u": "/drugs/verapamil-hydrochloride/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes)",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "t": "Selenium",
+   "u": "/drugs/selenium/",
+   "s": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
    "d": "2026-12-01"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "t": "Nitrogen",
+   "u": "/drugs/nitrogen/",
+   "s": "„O fármaco não é comercializado no Brasil.“ → „A situação do registro nos dados da ANVISA está no resumo…",
    "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tirosina é um aminoácido usado em produt",
+   "t": "Gemifloxacin",
+   "u": "/drugs/gemifloxacin/",
+   "s": "„Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a…",
    "d": "2026-12-01"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Triptofano é um aminoácido essencial, us",
+   "t": "Alectinibe Hydrochloride",
+   "u": "/drugs/alectinibe-hydrochloride/",
+   "s": "„, comercializado no Brasil com o nome ALECENSA“ → „; nos dados da ANVISA, consta com o nome ALECENSA“",
    "d": "2026-12-01"
   },
   {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Treonina é um aminoácido essencial, orig",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "note: Acetato de sódio é uma fonte de eletróli",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium Acetate",
-   "u": "/drugs/potassium-acetate/",
-   "s": "description: «Nutrientes parenterais» → «Não consta nos dados locais»",
+   "t": "Tegaserod",
+   "u": "/drugs/tegaserod/",
+   "s": "“O medicamento está comercializado no Brasil, com 1 registro válido de 1, e o perfil de segurança sugerido…”…",
    "d": "2026-12-01"
   }
  ],

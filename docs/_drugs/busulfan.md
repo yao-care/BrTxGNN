@@ -122,6 +122,23 @@ Foram compilados 20 estudos. Abaixo estão os 10 mais relevantes.
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
 | Proteção no Manuseio | Necessário seguir os regulamentos de manuseio de citotóxicos |
 
+<!-- review:begin br-lf-20261225-busulfan-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Busulfan têm 7 registros: 1 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-busulfan-1 -->
+
 ## Considerações de Segurança
 
 - **Condições associadas a contraindicação no grafo de conhecimento do modelo** (não são texto de bula): epilepsia, trombocitopenia, hiperglicemia, infecções fúngicas, dermatofitose, deficiência de potássio, hiperuricemia, neutropenia, agranulocitose, anemias (incluindo macrocítica e anemia de Fanconi), doenças infecciosas e fibrose pulmonar (incluindo a pós-inflamatória).
@@ -174,6 +191,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Esclarecer a situação regulatória: o registro está cancelado, sendo necessário verificar a disponibilidade de produto vigente (por exemplo, ” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

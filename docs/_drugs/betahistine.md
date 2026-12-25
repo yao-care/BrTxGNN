@@ -111,11 +111,49 @@ A tabela mostra até 30 registros (os ativos primeiro), de 43 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-betahistine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Betahistine têm 43 registros: 28 vigentes e 15 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIVERTIGINOSOS | 14 |
+| Classe terapêutica | VASODILATADORES | 14 |
+| Categoria regulatória | Genérico | 13 |
+| Categoria regulatória | Similar | 12 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 27 |
+| Composição | Associação | 1 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 7 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 4 |
+| Empresa detentora | 56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | mais 8 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-betahistine-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Não foram encontradas interações medicamentosas nem contraindicações no grafo de conhecimento para esta substância nos dados compilados.
 
 ---
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

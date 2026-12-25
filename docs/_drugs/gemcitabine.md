@@ -120,6 +120,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 | Itens de Monitoramento | Hemograma completo com diferencial, função hepática e renal |
 | Proteção no Manuseio | Necessário seguir os regulamentos de manuseio de medicamentos citotóxicos |
 
+<!-- review:begin br-lf-20261225-gemcitabine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Gemcitabine têm 32 registros: 16 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 13 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 2 |
+| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 16 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 24633934000129 - CAMBER FARMACEUTICA LTDA | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 1 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 1 |
+| Empresa detentora | mais 9 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-gemcitabine-1 -->
+
 ## Considerações de Segurança
 
 - **Doenças de atenção associadas à gencitabina nos dados compilados** (não derivadas de texto de bula): doença renal, doença hepática, doença da vesícula biliar, trombocitopenia, leucopenia, anemia, anemia macrocítica, doença pulmonar intersticial, síndrome hemolítico-urêmica (inclusive típica), doença infecciosa e piúria/piureter.
@@ -150,6 +176,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
 | 2026-11-24 | “(lista parcial; texto” → “(texto” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

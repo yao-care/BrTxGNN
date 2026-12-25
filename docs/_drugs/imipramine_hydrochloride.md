@@ -92,6 +92,20 @@ Há 19 publicações associadas. Predominam revisões e relatos antigos; os mais
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-imipramine_hydrochloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imipramine Hydrochloride têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDEPRESSIVOS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-imipramine_hydrochloride-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança. Como observação geral, o uso de tricíclicos em TDAH é limitado por preocupações cardiovasculares e anticolinérgicas. Não foram encontradas interações medicamentosas nos dados compilados.
@@ -108,6 +122,19 @@ Consulte a bula para informações de segurança. Como observação geral, o uso
 - Complementar os dados do mecanismo de ação
 - Avaliar a segurança cardiovascular e anticolinérgica, sobretudo em crianças
 - Realizar revisão sistemática dos estudos controlados de imipramina em TDAH e comparar com alternativas estabelecidas (estimulantes, atomoxetina)
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

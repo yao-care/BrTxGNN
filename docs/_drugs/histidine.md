@@ -120,6 +120,27 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 
 <!-- review:end br-lic-20261124b-histidine-1 -->
 
+<!-- review:begin br-lf-20261225-histidine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Histidine têm 32 registros: 15 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 11 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Classe terapêutica | PRODUTOS PARA DIETAS ESPECIAIS | 1 |
+| Categoria regulatória | Específico | 15 |
+| Composição | Associação | 15 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 7 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 5 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-histidine-1 -->
+
 ## Considerações de Segurança
 
 - **Relações de contraindicação nos dados de modelagem (não derivadas de bula):** doença renal (incluindo doença renal crônica e insuficiência renal terminal), nefrolitíase, nefrocalcinose, hipercalcemia, sarcoidose, doença cardíaca e cardiovascular, fenilcetonúria e distúrbios do metabolismo da fenilalanina, entre outras. Devem ser confirmadas na bula.
@@ -150,6 +171,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “A lista mostra 5 dos 17 registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Indicação Original: «PRODUTOS PARA DIETAS ESPECIAIS; NUTRIENT» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «PRODUTOS PARA DIETAS ESPECIAIS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

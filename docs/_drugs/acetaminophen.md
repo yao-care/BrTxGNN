@@ -101,12 +101,40 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-acetaminophen-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetaminophen têm 20 registros: 12 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 7 |
+| Classe terapêutica | ANALGESICOS | 3 |
+| Classe terapêutica | ANALGÉSICOS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-acetaminophen-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento TxGNN, não texto de bula)**: insuficiência hepática, doença hepática, doença da vesícula biliar, cirrose hepática, encefalopatia hepática e coma hepático.
 - **Interações Medicamentosas**: foram identificadas 100 interações no total. As de gravidade moderada incluem carvão ativado, fenilbutirato de glicerol e naltrexona. A maioria das demais é de gravidade leve, com destaque para anticolinérgicos/antiespasmódicos (atropina, diciclomina, escopolamina, hiosciamina, glicopirrônio, tróspio), antagonistas H2 (cimetidina, ranitidina), metoclopramida e liraglutida. Vitamina A e calcitriol constam com gravidade desconhecida.
 
 Consulte a bula para as advertências e contraindicações oficiais.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

@@ -107,6 +107,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dado
 
 <!-- review:end br-lic-20261111-candesartan_cilexetil-1 -->
 
+<!-- review:begin br-lf-20261225-candesartan_cilexetil-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Candesartan Cilexetil têm 49 registros: 17 vigentes e 32 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 9 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS SIMPLES | 8 |
+| Categoria regulatória | Genérico | 9 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 9 |
+| Composição | Associação | 8 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 4 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 48344725000719 - ALTHAIA S.A. INDUSTRIA FARMACEUTICA | 2 |
+| Empresa detentora | mais 3 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-candesartan_cilexetil-1 -->
+
 ## Considerações de Segurança
 
 - **Doenças e condições associadas a contraindicação ou cautela** (relações de contraindicação fármaco-doença do modelo, não texto de bula): pancreatite, doença hepática, doença da vesícula biliar, lúpus eritematoso sistêmico (inclusive pediátrico), deficiência de potássio, diabetes mellitus, cetoacidose diabética, hiperuricemia, distúrbios hipotensivos, hiperparatireoidismo, osteíte fibrosa, coma hepático, encefalopatia hepática, icterícia neonatal, anúria, gota, hipercalcemia, nefrocalcinose, distúrbios do metabolismo do fósforo, obstrução da artéria renal e comprometimento da função renal.
@@ -137,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | Removido: “Segundo os dados compilados, há 17 registros, todos de produtos com candesartana cilexetila isolada ou associada à hidroclorotiazida.…” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,29 @@ A pontuação do modelo é muito alta (0,9994), mas não é acompanhada por nenh
 
 <!-- review:end br-lic-20261201s-biperiden-1 -->
 
+<!-- review:begin br-lf-20261225-biperiden-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Biperiden têm 10 registros: 5 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIPARKINSONIANOS | 3 |
+| Classe terapêutica | ANTICONVULSIVANTES E ANTIPARKINSONIANOS | 2 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Genérico | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 3 |
+| Composição | Associação | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 04748181000947 - LABORATÓRIOS BAGÓ DO BRASIL S/A | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-biperiden-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas** (75 interações registradas; principais exemplos):
@@ -125,6 +148,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | Removido: “Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial, forma farmacêutica), por isso não é apresentada tabela.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O medicamento consta como comercializado no Brasil, com 5 registros válidos e 5 cancelados“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -135,6 +135,31 @@ Segundo os dados de registro, o citalopram consta como comercializado no Brasil,
 
 <!-- review:end br-lic-20261125-citalopram-1 -->
 
+<!-- review:begin br-lf-20261225-citalopram-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citalopram têm 55 registros: 22 vigentes e 33 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDEPRESSIVOS | 22 |
+| Categoria regulatória | Genérico | 15 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 2 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | mais 13 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 22 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-citalopram-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco a considerar**: os dados compilados apontam relação de risco com síndrome do QT longo (inclusive familiar), torsades de pointes, epilepsia, transtorno bipolar, doença hepática, doença da vesícula biliar, deficiência de potássio, distúrbios de coagulação, doença cardíaca e cardiovascular, síndrome neuroléptica maligna, síndrome de secreção inapropriada de ADH e síndrome serotoninérgica. Estas informações não vêm de texto de bula.
@@ -167,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
 | 2026-11-25 | “com 5 registros válidos e 15 cancelados; a lista de registros pode estar incompleta.” → “com registros válidos e cancelados (números atualizados no resumo rápido e na tabela acima).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 22 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

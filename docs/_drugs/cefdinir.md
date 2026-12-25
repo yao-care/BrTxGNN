@@ -86,6 +86,25 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-cefdinir-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cefdinir têm 4 registros: 4 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | CEFALOSPORINAS | 3 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cefdinir-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento TxGNN, não texto de bula)**: colite por *Clostridium difficile* e enterocolite necrosante perinatal.
@@ -93,6 +112,18 @@ O modelo TxGNN não apresenta nenhum candidato com pontuação igual ou superior
 - **Observação adicional**: cefalosporinas podem causar, ocasionalmente, hemólise imune induzida por fármaco.
 
 Para advertências e contraindicações da bula, consulte a bula; os dados da ANVISA ainda não estão disponíveis.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

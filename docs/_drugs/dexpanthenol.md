@@ -113,6 +113,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 54 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-dexpanthenol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexpanthenol têm 54 registros: 16 vigentes e 38 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 9 |
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 3 |
+| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 2 |
+| Classe terapêutica | COMPLEXO VITAMÍNICO B (SOMENTE) | 1 |
+| Classe terapêutica | DESCONGESTIONANTES NASAIS TOPICOS | 1 |
+| Categoria regulatória | Específico | 15 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 11 |
+| Composição | Associação | 5 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 04099395000182 - SANTISA LABORATÓRIO FARMACÊUTICO S/A | 1 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |
+| Empresa detentora | 83874628000143 - LABORATÓRIO FARMACÊUTICO ELOFAR LTDA | 1 |
+| Empresa detentora | mais 9 itens | 9 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dexpanthenol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento)**: o grafo de conhecimento do TxGNN indica contraindicação em **hemofilia**. Trata-se de uma associação do modelo, não de texto de bula.
@@ -157,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 16 registros válidos de 16, e fa“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -104,6 +104,25 @@ Também há um estudo de sensibilidade de *S. typhi* (PMID 8354556, 1993) em que
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-amikacin-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amikacin têm 18 registros: 3 vigentes e 15 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AMINOGLICOSIDEOS | 3 |
+| Categoria regulatória | Genérico | 3 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |
+| Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-amikacin-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (baseadas no grafo de conhecimento, não na bula)**: doença renal, piureter, hipercalcemia, nefrocalcinose, distúrbios do metabolismo do fósforo, vertigem de origem no sistema nervoso central, miastenia gravis (inclusive de início na idade adulta), doenças da junção neuromuscular, parkinsonismo e doença de Parkinson.
@@ -150,6 +169,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(não há registro vigente no Brasil)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “os três registros no Brasil estão cancelados” → “há registros válidos e cancelados no Brasil (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amikacin sulfate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

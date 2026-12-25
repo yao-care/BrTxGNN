@@ -84,10 +84,40 @@ O modelo TxGNN não apresentou nenhum candidato com pontuação igual ou superio
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-tafamidis-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tafamidis têm 3 registros: 2 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS MEDICAMENTOS COM AÇÃO NO SISTEMA NERVOSO | 1 |
+| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 1 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 61072393000133 - PFIZER BRASIL LTDA | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tafamidis-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas:** foram identificadas 13 interações. A de maior gravidade é com **ozanimode (Maior)**. As demais são de nível moderado: rosuvastatina, deferasirox, eltrombopague, lusutrombopague, artesunato, axitinibe, metotrexato, irinotecano (incluindo lipossomal), belinostate e imatinibe. Para a maioria, recomenda-se atenção a medicamentos que são substratos de transportadores (como BCRP).
 - Para advertências e contraindicações, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

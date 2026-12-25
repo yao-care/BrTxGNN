@@ -111,6 +111,28 @@ A indicação aprovada em todos é "Anestésicos locais". Principais registros:
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-bupivacaine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bupivacaine têm 23 registros: 12 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 12 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Genérico | 3 |
+| Composição | Monofármaco | 7 |
+| Composição | Associação | 5 |
+| Empresa detentora | 17174657000178 - HYPOFARMA - INSTITUTO DE HYPODERMIA E FARMÁCIA LTDA | 4 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-bupivacaine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações no grafo de conhecimento (não extraídas de bula)**: o grafo de conhecimento do TxGNN associa a bupivacaína a diversas condições de risco, entre elas: hipertensão, insuficiência hepática, doença renal, epilepsia, DPOC, insuficiência respiratória, doenças cardíacas (infarto do miocárdio, doença arterial coronariana, fibrilação atrial, doença de condução cardíaca, parada cardíaca súbita), diabetes e cetoacidose diabética, hipotireoidismo, hemoglobinopatias, glaucoma de ângulo fechado, hiperplasia prostática benigna e doença inflamatória intestinal. Esses itens devem ser confirmados na bula.
@@ -140,6 +162,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Todos os 12 registros estão válidos (12 de 12)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

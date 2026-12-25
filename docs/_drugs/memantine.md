@@ -160,6 +160,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 58 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-memantine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Memantine têm 58 registros: 41 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 38 |
+| Classe terapêutica | OUTROS MEDICAMENTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 2 |
+| Categoria regulatória | Genérico | 21 |
+| Categoria regulatória | Similar | 14 |
+| Categoria regulatória | Novo | 6 |
+| Composição | Monofármaco | 29 |
+| Composição | Associação | 12 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 6 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 5 |
+| Empresa detentora | 57507378000365 - EMS S/A | 4 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 3 |
+| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 14 itens | 21 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 41 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-memantine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (TxGNN/PrimeKG, não é texto de bula):** doença hepática, doença da vesícula biliar e comprometimento da função renal.
@@ -207,6 +233,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Avaliar a situação regulatória: o medicamento é comercializado e há 20 registros válidos, de modo que seria preciso verificar a via de acess” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Principais registros (5 de 20):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 41 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

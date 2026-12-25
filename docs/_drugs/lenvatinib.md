@@ -110,6 +110,28 @@ Há registros de lenvatinibe na ANVISA (situação e números atualizados no res
 | Itens de Monitoramento | Consulte as advertências e precauções na bula |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-lenvatinib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS E IMUNOMODULADORES | 3 |
+| Classe terapêutica | ANTINEOPLASICO | 2 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |
+| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-lenvatinib-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 260 interações nos dados compilados. Entre as listadas, as de gravidade **maior** incluem dolasetrona e cisaprida. Interações de gravidade moderada incluem claritromicina, levofloxacina, famotidina, loperamida, granissetrona, palonosetrona, naltrexona e diversos laxantes (bisacodil, lactulose, lactitol, citrato e hidróxido de magnésio, polietilenoglicol, sulfato de sódio, óleo de rícino, glicerina, ácido picossulfúrico). Metronidazol tem interação de gravidade menor.
@@ -139,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-01 | „Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros “ → „Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

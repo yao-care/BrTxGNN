@@ -127,6 +127,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 54 registros nos dado
 
 Ao todo, há 54 registros, dos quais 15 estão válidos e 39 cancelados.
 
+<!-- review:begin br-lf-20261225-ceftriaxone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ceftriaxone têm 54 registros: 15 vigentes e 39 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | CEFALOSPORINAS | 13 |
+| Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 2 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 6 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 10 |
+| Composição | Associação | 5 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 3 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 2 |
+| Empresa detentora | 05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA | 2 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ceftriaxone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas (gravidade maior):** cloreto de cálcio, glicoheptonato de cálcio e gliconato de cálcio.
@@ -158,6 +184,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-11-24 | Removido: “A tabela mostra apenas 5 deles.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

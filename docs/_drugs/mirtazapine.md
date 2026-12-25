@@ -129,6 +129,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 38 registros nos dado
 
 Entre os demais registros cancelados constam também as marcas Myzapy, Myrtz ODT e Menelat.
 
+<!-- review:begin br-lf-20261225-mirtazapine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mirtazapine têm 38 registros: 32 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIDEPRESSIVOS | 32 |
+| Categoria regulatória | Genérico | 22 |
+| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 32 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 3 |
+| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 2 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | mais 16 itens | 17 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mirtazapine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco (grafo de conhecimento, não texto de bula)**: o grafo de conhecimento do TxGNN associa a mirtazapina a condições como epilepsia, transtorno bipolar em fase maníaca, doença hepática, doença da vesícula biliar, neutropenia, agranulocitose, hipotensão e hipotensão ortostática, hipertrigliceridemia, obesidade, acidente vascular cerebral e doenças cerebrovasculares, infarto do miocárdio e trombose coronariana, hemoglobinopatias, insuficiência renal, síndrome serotoninérgica e acatisia induzida por fármacos. Esses itens exigem confirmação na bula.
@@ -179,6 +203,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 20 registros encontrados são de medicamentos de componente único e estão **cancelados**.” → “Os registros são de medicamentos de componente único; há registros **válidos** e cancelados (números…” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
 | 2026-11-24 | Removido: “Exibem-se os 5 primeiros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 32 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -128,6 +128,35 @@ A tabela mostra até 30 registros (os ativos primeiro), de 128 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-omeprazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Omeprazole têm 128 registros: 39 vigentes e 89 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIULCEROSOS | 33 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 2 |
+| Classe terapêutica | INIBIDORES DA BOMBA DE PRÓTONS | 2 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS SIMPLES | 1 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS ASSOCIADOS | 1 |
+| Categoria regulatória | Genérico | 22 |
+| Categoria regulatória | Similar | 16 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 37 |
+| Composição | Associação | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 48113906000149 - 1FARMA INDUSTRIA FARMACEUTICA LTDA | 2 |
+| Empresa detentora | mais 18 itens | 26 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-omeprazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não é texto de bula)**: insuficiência hepática, doença hepática, doença da vesícula biliar, insuficiência cardíaca congestiva, osteoporose, osteoporose pós-menopausa, fratura óssea e gastrite atrófica crônica.
@@ -173,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que os dados compilados indicam 0 registros” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 39 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

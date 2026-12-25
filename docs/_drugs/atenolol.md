@@ -128,6 +128,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 128 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-atenolol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atenolol têm 128 registros: 40 vigentes e 88 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | BETABLOQUEADORES SIMPLES | 17 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 16 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 5 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS SIMPLES | 2 |
+| Categoria regulatória | Genérico | 25 |
+| Categoria regulatória | Similar | 14 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 23 |
+| Composição | Associação | 17 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 5 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 4 |
+| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |
+| Empresa detentora | mais 12 itens | 21 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 40 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-atenolol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações no grafo de conhecimento** (não provêm da bula): insuficiência hepática, asma (incluindo intrínseca e alérgica), diabetes mellitus (tipos 1 e 2) e cetoacidose diabética, bloqueio atrioventricular, doença de Raynaud, anafilaxia, psoríase, lúpus eritematoso sistêmico, gota, pancreatite, anúria, transtornos de ansiedade e distímico, além de distúrbios de potássio, cálcio e fósforo.
@@ -157,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-11-24 | “Foram listados 20 registros, mas o total é de pelo menos 20 e a lista pode ser parcial. Abaixo estão os…” → “Os registros não trazem forma farmacêutica nem texto de indicação aprovada.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 40 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

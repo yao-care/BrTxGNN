@@ -130,6 +130,36 @@ A tabela mostra até 30 registros (os ativos primeiro), de 231 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-potassium_chloride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Potassium Chloride têm 231 registros: 61 vigentes e 170 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 18 |
+| Classe terapêutica | PRODUTOS PARA HEMODIALISE | 17 |
+| Classe terapêutica | REIDRATANTES PARENTERAIS | 6 |
+| Classe terapêutica | ELETROLITOS SIMPLES | 5 |
+| Classe terapêutica | REIDRATANTES ORAIS | 4 |
+| Classe terapêutica | LAXANTES | 1 |
+| Classe terapêutica | mais 10 itens | 10 |
+| Categoria regulatória | Específico | 60 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Associação | 52 |
+| Composição | Monofármaco | 9 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 7 |
+| Empresa detentora | 06628333000146 - FARMACE INDÚSTRIA QUÍMICO-FARMACÊUTICA CEARENSE LTDA | 6 |
+| Empresa detentora | 01440590000136 - FRESENIUS MEDICAL CARE LTDA | 6 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 5 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 4 |
+| Empresa detentora | mais 19 itens | 33 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-potassium_chloride-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações associadas segundo o grafo de conhecimento (não extraídas da bula)**: hipertensão, epilepsia, doença pulmonar obstrutiva crônica, úlcera gástrica e péptica, doença renal, anúria, pancreatite, doença hepática, doença da vesícula biliar, insuficiência cardíaca congestiva, doença cardíaca/cardiovascular, doença arterial coronariana, hipercalcemia, nefrocalcinose, sarcoidose, hiperplasia prostática benigna, anemia falciforme, hemocromatose hereditária, hemossiderose, doença de Wilson, entre outras.
@@ -177,6 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e o medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

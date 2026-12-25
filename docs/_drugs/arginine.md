@@ -140,6 +140,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 94 registros nos dado
 
 ---
 
+<!-- review:begin br-lf-20261225-arginine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Arginine têm 94 registros: 26 vigentes e 68 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 13 |
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 4 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 3 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 3 |
+| Classe terapêutica | INIBIDORES DA ENZIMA CONVERSORA DA ANGIOTENSINA, ASSOCIAÇÕES | 1 |
+| Classe terapêutica | IMUNOSUPRESSOR | 1 |
+| Classe terapêutica | mais 1 itens | 1 |
+| Categoria regulatória | Específico | 17 |
+| Categoria regulatória | Novo | 6 |
+| Categoria regulatória | Similar | 3 |
+| Composição | Associação | 19 |
+| Composição | Monofármaco | 7 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 7 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 5 |
+| Empresa detentora | 61100004000136 - ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA. | 4 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 4 |
+| Empresa detentora | 42374207000176 - LABORATÓRIOS SERVIER DO BRASIL LTDA | 4 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-arginine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações potenciais (grafo de conhecimento TxGNN/PrimeKG, não baseadas em bula)**: doença renal (incluindo doença renal crônica, insuficiência renal crônica e terminal), nefrolitíase e nefrocalcinose, hipercalcemia e hiperparatireoidismo, sarcoidose, acidose metabólica e acidose tubular renal, doenças cardíacas e cardiovasculares, anemia falciforme, fenilcetonúria e outros distúrbios do metabolismo da fenilalanina, nefropatia aguda por urato, constipação, lesões ósseas metastáticas líticas, intoxicação digitálica e fibrilação ventricular.
@@ -188,6 +219,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Foram encontrados 18 registros, e os 18 estão válidos” → “Há registros válidos e cancelados na ANVISA (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Principais registros (5 de 18):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 26 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

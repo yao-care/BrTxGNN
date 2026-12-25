@@ -133,6 +133,30 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-tetracaine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tetracaine têm 16 registros: 5 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 3 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 1 |
+| Classe terapêutica | ANTINFECCIOSOS E ANTISSEPTICOS TOPICOS PARA OROFARINGE | 1 |
+| Categoria regulatória | Novo | 3 |
+| Categoria regulatória | Genérico | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 5 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+| Empresa detentora | 33026055000120 - MEGALABS FARMACEUTICA S.A. | 1 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 1 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-tetracaine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas pelo grafo de conhecimento** (relações do grafo TxGNN/PrimeKG, não texto de bula): epilepsia, doença renal, doença hepática, doença da vesícula biliar, doença cardíaca e cardiovascular, parada cardíaca súbita, doença do sistema de condução cardíaco, insuficiência respiratória, miastenia gravis (inclusive de início na idade adulta), doença da junção neuromuscular, deficiência de butirilcolinesterase, hipertireoidismo, doença de Graves, tireotoxicose, uveíte, doenças da íris e do corpo ciliar, panuveíte, doenças infecciosas oculares e conjuntivite.
@@ -183,6 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: tetracaine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01fba5f8-a60a-444c-9abd-299540b8815a) |
 | 2026-11-24 | “Os 5 registros estão válidos” → “Há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Os 5 registros brasileiros estão válidos e o medicamento é comercializado.” → “O medicamento é comercializado no Brasil.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

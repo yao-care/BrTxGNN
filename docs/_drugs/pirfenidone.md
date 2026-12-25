@@ -108,6 +108,30 @@ Não há literatura relacionada à indicação principal (mastocitoma extracutâ
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-pirfenidone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pirfenidone têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO RESPIRATORIO | 3 |
+| Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 1 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 1 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 1 |
+| Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-pirfenidone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 109 interações no total; as 20 listadas nos dados compilados são todas de gravidade moderada. As principais incluem: bupropiona, omeprazol, cimetidina, eliglustate, ácido obeticólico, oxandrolona, naltrexona, lansoprazol, miconazol, nitisinona, esomeprazol, fenilbutirato de glicerol, rolapitanto, deferasirox, ticlopidina, lumefantrina, dissulfiram, primaquina, tiabendazol e ivacaftor.
@@ -153,6 +177,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “e o fármaco não tem registro vigente no Brasil (apenas registros cancelados)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o medicamento está comercializado no Brasil, com 3 registros válidos de 3” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

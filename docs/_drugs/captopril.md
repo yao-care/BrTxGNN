@@ -113,6 +113,32 @@ A tabela mostra até 30 registros (os ativos primeiro), de 134 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-captopril-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Captopril têm 134 registros: 32 vigentes e 102 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HIPERTENSIVOS SIMPLES | 21 |
+| Classe terapêutica | ANTI-HIPERTENSIVOS | 10 |
+| Classe terapêutica | DIURETICOS SIMPLES | 1 |
+| Categoria regulatória | Genérico | 20 |
+| Categoria regulatória | Similar | 12 |
+| Composição | Monofármaco | 31 |
+| Composição | Associação | 1 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 2 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 2 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 2 |
+| Empresa detentora | 02501297000102 - PHARLAB INDÚSTRIA FARMACÊUTICA S.A. | 2 |
+| Empresa detentora | mais 20 itens | 22 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-captopril-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações / condições de risco registradas nos dados compilados** (não correspondem a texto de bula): doença renal, angioedema (incluindo hereditário e induzido por bloqueadores do SRAA), pancreatite, doença hepática, lúpus eritematoso sistêmico, diabetes com cetoacidose, neutropenia e agranulocitose, estenose aórtica, hipotensão, hiperparaatireoidismo, encefalopatia hepática e doenças do tecido conjuntivo.
@@ -137,11 +163,12 @@ Para advertências detalhadas, consulte a bula.
 
 ## Registro de verificação
 
-Abaixo, o registro de verificação desta página. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial); as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos. A frase que dizia não haver dados sobre o mecanismo de ação foi substituída por um trecho da bula oficial ou da base de dados citada (com tradução não oficial).
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 32 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

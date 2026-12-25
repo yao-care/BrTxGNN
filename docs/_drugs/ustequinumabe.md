@@ -107,6 +107,30 @@ O encaixe de via mais forte ocorre em dermatites do espectro psoriásico. Já a 
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-ustequinumabe-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ustequinumabe têm 9 registros: 9 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | IMUNOSUPRESSOR | 4 |
+| Classe terapêutica | IMUNOSSUPRESSORES | 2 |
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 1 |
+| Categoria regulatória | Biológico | 9 |
+| Composição | Monofármaco | 9 |
+| Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 1 |
+| Empresa detentora | 50090735000121 - STEINCARES FARMACEUTICA DO BRASIL LTDA | 1 |
+| Empresa detentora | 18774815000193 - AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | 1 |
+| Empresa detentora | 38108988000180 - BIOCON BIOLOGICS DO BRASIL LTDA | 1 |
+| Empresa detentora | mais 3 itens | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ustequinumabe-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -124,6 +148,19 @@ Há dois ensaios randomizados de fase 2, controlados por placebo ou piloto, que 
 - Obter os dados de advertências e contraindicações da bula na ANVISA, hoje ausentes
 - Obter dados detalhados de mecanismo de ação (por exemplo, no DrugBank)
 - Planejar estudo controlado de maior porte, com monitoramento de segurança e de infecções
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

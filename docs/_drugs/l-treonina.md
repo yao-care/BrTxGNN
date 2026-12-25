@@ -97,6 +97,24 @@ Os 21 registros localizados são todos de produtos combinados (soluções de ami
 
 Todos são produtos combinados; esses registros não descrevem a situação regulatória da L-treonina isolada.
 
+<!-- review:begin br-lf-20261225-l-treonina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de L-Treonina têm 21 registros: 4 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 4 |
+| Categoria regulatória | Específico | 4 |
+| Composição | Associação | 4 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 3 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-l-treonina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -113,6 +131,19 @@ A previsão se baseia apenas no modelo, sem ensaios clínicos nem literatura sob
 - Obter dados de mecanismo de ação (por exemplo, via DrugBank)
 - Realizar estudos pré-clínicos ou clínicos que avaliem a L-treonina diretamente na gastroparesia
 - Avaliar a compatibilidade de vias de administração e formulações (parenteral versus oral) para a nova indicação
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

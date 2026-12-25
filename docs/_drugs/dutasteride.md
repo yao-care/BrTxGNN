@@ -114,6 +114,32 @@ Há registros válidos e cancelados (números atualizados no resumo rápido). Pr
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-dutasteride-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dutasteride têm 21 registros: 15 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NO TRATO URINARIO | 10 |
+| Classe terapêutica | INIBIDOR DA ALFA-REDUTASE | 5 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 5 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Associação | 10 |
+| Composição | Monofármaco | 5 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 5 |
+| Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 2 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 2 |
+| Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |
+| Empresa detentora | 05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | mais 2 itens | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dutasteride-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não extraídas da bula)**: atrofia de múltiplos sistemas, síndrome de taquicardia postural ortostática, hipotensão ortostática, doença hepática, doença da vesícula biliar, priapismo e síndrome da íris flácida intraoperatória.
@@ -153,6 +179,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o medicamento é comercializado no Brasil, com 13 registros válidos de 13” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “Todos os 13 registros encontram-se válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

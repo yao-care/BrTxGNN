@@ -112,12 +112,55 @@ A tabela mostra até 30 registros (os ativos primeiro), de 192 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-dexchlorpheniramine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexchlorpheniramine têm 192 registros: 80 vigentes e 112 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 46 |
+| Classe terapêutica | ANTIALERGICOS | 23 |
+| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 4 |
+| Classe terapêutica | ANTIALERGICOS TOPICOS | 4 |
+| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Classe terapêutica | EXPECTORANTES | 1 |
+| Classe terapêutica | mais 1 itens | 1 |
+| Categoria regulatória | Similar | 40 |
+| Categoria regulatória | Genérico | 37 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 44 |
+| Composição | Associação | 36 |
+| Empresa detentora | 57507378000365 - EMS S/A | 10 |
+| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 9 |
+| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 7 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 5 |
+| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | mais 20 itens | 44 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 80 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dexchlorpheniramine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações descritas no grafo de conhecimento (não extraídas da bula)**: o grafo de conhecimento do TxGNN associa o fármaco a contraindicações em diversas condições, entre elas: hipertensão, insuficiência hepática e doença hepática, epilepsia, úlcera gástrica/péptica, doença renal, pancreatite, doença da vesícula biliar, hipotireoidismo, doença inflamatória intestinal, diabetes mellitus e cetoacidose diabética, hiperplasia prostática benigna, hipotensão, abuso/dependência de substâncias, doença arterial coronariana e infarto do miocárdio, hipertensão ocular, entre outras. Esses dados são relações computacionais e devem ser confirmados na bula oficial.
 - **Interações Medicamentosas**: nenhuma interação foi encontrada nos dados compilados.
 
 Para advertências e contraindicações formais, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 80 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

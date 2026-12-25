@@ -149,6 +149,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dad
 
 ---
 
+<!-- review:begin br-lf-20261225-metronidazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metronidazole têm 143 registros: 43 vigentes e 100 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | AMEBICIDAS, GIARDICIDAS E TRICOMONICIDAS | 24 |
+| Classe terapêutica | PRODUTOS GINECOLOGICOS ANTIINFECCIOSOS TOPICOS ASSOCIACAO MEDICAMENTOSA | 6 |
+| Classe terapêutica | ANTIPARASITARIOS | 3 |
+| Classe terapêutica | PRODS GINECOLOGICOS ANTINFECC TOPICOS ASSOC MEDICAMENTOSAS | 3 |
+| Classe terapêutica | ANTINFECCIOSOS | 2 |
+| Classe terapêutica | ANTINFECCIOSOS TOPICOS | 1 |
+| Classe terapêutica | mais 4 itens | 4 |
+| Categoria regulatória | Genérico | 22 |
+| Categoria regulatória | Similar | 18 |
+| Categoria regulatória | Novo | 3 |
+| Composição | Monofármaco | 26 |
+| Composição | Associação | 17 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 4 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 4 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 3 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 19136432000152 - EXELTIS LABORATORIO FARMACEUTICO LTDA | 3 |
+| Empresa detentora | mais 20 itens | 26 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 43 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-metronidazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco (base de conhecimento do TxGNN, não texto de bula):** insuficiência hepática e doença hepática, epilepsia e doenças cerebrais, doença renal, doenças hematológicas (neutropenia, agranulocitose, leucopenia), distúrbios de coagulação, neuropatia periférica e doenças do sistema nervoso periférico, doenças do nervo óptico e das vias visuais, insuficiência cardíaca congestiva, diabetes e cetoacidose diabética, gota, doença da vesícula biliar, dermatite, meningite não infecciosa, piureter e dependência/abuso de substâncias.
@@ -199,6 +230,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-11-24 | Removido: “Listados os cinco principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 43 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin br-lf-20261225-darunavir-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Darunavir têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIRETROVIRAL | 5 |
+| Classe terapêutica | ASSOCIAÇÕES DE ANTIVIRÓTICOS PARA O TRATAMENTO DE INFECÇÕES POR HIV | 1 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 3 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIG | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | 00394429009914 - LABORATORIO QUIMICO FARMACEUTICO DA AERONAUTICA | 1 |
+| Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-darunavir-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações registradas no grafo de conhecimento** (não provêm do texto da bula): insuficiência hepática, doença hepática, cirrose, doença da vesícula biliar, hiperglicemia, diabetes mellitus, cetoacidose diabética, infecção crônica por hepatite C e B, hipertrigliceridemia e hemofilia.
@@ -147,6 +172,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
 | 2026-11-24 | Removido: “Há ainda o registro 102980571 (Darvyr, Cristália), totalizando 6 registros válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

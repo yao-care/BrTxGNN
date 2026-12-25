@@ -93,6 +93,24 @@ A relevância clínica real está na **coinfecção HCV/HBV**. Durante o tratame
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-velpatasvir-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Velpatasvir têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIVIRAIS | 1 |
+| Classe terapêutica | ANTIVIRAIS DE AÇÃO DIRETA | 1 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Associação | 2 |
+| Empresa detentora | 15670288000189 - GILEAD SCIENCES FARMACEUTICA DO BRASIL LTDA | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-velpatasvir-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 57 interações no total; entre as listadas, as de gravidade **maior** envolvem a dexametasona e os inibidores da bomba de prótons (dexlansoprazol, esomeprazol, lansoprazol, omeprazol, pantoprazol e rabeprazol). As de gravidade **moderada** incluem antiácidos (hidróxido de alumínio, carbonato de cálcio, magaldrato, compostos de magnésio), antagonistas H2 (cimetidina, famotidina, nizatidina) e naldemedina. As de gravidade **menor** incluem fidaxomicina, naloxegol e prucaloprida.
@@ -137,6 +155,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL3545062 (velpatasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545062) |
 | 2026-12-01 | „Além disso, o fármaco está comercializado no Brasil, com 2 licenças válidas de 2.“ → „Além disso, o fármaco tem registros na ANVISA (situação e números atualizados no resumo rá“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

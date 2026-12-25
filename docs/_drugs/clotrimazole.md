@@ -117,6 +117,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 84 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-clotrimazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clotrimazole têm 84 registros: 26 vigentes e 58 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 20 |
+| Classe terapêutica | ANTIMICOTICO | 3 |
+| Classe terapêutica | GLICOCORTICOIDES TOPICOS - ASSOCIACAO MEDICAMENTOSA | 2 |
+| Classe terapêutica | ANTIINFECCIOSOS E ANTISSÉPTICOS GINECOLÓGICOS EXCLUINDO ASSOCIAÇÕES COM CORTICOSTERÓIDES | 1 |
+| Categoria regulatória | Genérico | 14 |
+| Categoria regulatória | Similar | 10 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 24 |
+| Composição | Associação | 2 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 3 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
+| Empresa detentora | mais 9 itens | 13 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-clotrimazole-1 -->
+
 ## Considerações de Segurança
 
 - **Interações Medicamentosas**: foram identificadas 100 interações no total; entre as listadas, as de gravidade **maior** envolvem fentanil, alfentanil, amiodarona e hidrocodona. Há ainda interações moderadas com, por exemplo, abemaciclibe, paclitaxel, acalabrutinibe, nifedipino, levonorgestrel, estradiol, noretisterona, alfuzosina, aliskireno, alprazolam, amlodipino, apixabana e aprepitanto, e menores com dolutegravir e anfotericina B.
@@ -146,6 +174,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
 | 2026-11-24 | “Há pelo menos 20 registros na ANVISA, mas a lista pode ser parcial. Principais registros:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 26 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -112,6 +112,21 @@ Outras previsões do modelo têm evidências igualmente fracas:
 
 <!-- review:end br-lic-20261201s-magnesium_carbonate-1 -->
 
+<!-- review:begin br-lf-20261225-magnesium_carbonate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Magnesium Carbonate têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIACIDO | 2 |
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-magnesium_carbonate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (base de conhecimento TxGNN/PrimeKG, não texto de bula)**: o grafo associa o fármaco a contraindicações em doenças como insuficiência hepática, doença hepática, encefalopatia hepática, doença renal, nefrocalcinose, hipercalcemia, hiperparatireoidismo, porfirias, sarcoidose, doença da vesícula biliar, trombocitopenia, neutropenia, agranulocitose, anemias, diarreia, transtornos de ansiedade, apneia do sono e dependência de substâncias. Esses itens devem ser confirmados em fontes oficiais, pois não provêm de bula.
@@ -155,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „, e os 3 registros no Brasil estão válidos“ → „, e o medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Indicação Original: «ANALGESICOS NAO NARCOTICOS; ANTIACIDO» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «ANALGESICOS NAO NARCOTICOS» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

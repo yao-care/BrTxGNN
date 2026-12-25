@@ -114,6 +114,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | Itens de Monitoramento | Hemograma completo, função hepática e renal |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-colchicine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Colchicine têm 17 registros: 8 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIGOTOSOS | 4 |
+| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 4 |
+| Categoria regulatória | Específico | 3 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Genérico | 2 |
+| Composição | Monofármaco | 8 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
+| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-colchicine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas** (100 interações registradas; principais exemplos):
@@ -145,6 +168,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “Foram listados 5 dos 7 registros de medicamentos de ingrediente único; a lista está limitada aos cinco principais.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

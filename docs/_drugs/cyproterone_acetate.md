@@ -118,6 +118,24 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- review:end br-lic-20261124b-cyproterone_acetate-1 -->
 
+<!-- review:begin br-lf-20261225-cyproterone_acetate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyproterone Acetate têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ESTROGENOS ASSOCS A OUTROS FARMACOS EXCLUSIVE ANDROGENOS | 8 |
+| Classe terapêutica | ANTICONCEPCIONAIS | 7 |
+| Classe terapêutica | PROGESTAGENOS SIMPLES | 2 |
+| Classe terapêutica | ANDROGENOS SIMPLES | 2 |
+| Classe terapêutica | PRODUTOS ANTI-ACNE | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cyproterone_acetate-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas / farmacologia**: o acetato de ciproterona tem como alvo o receptor de androgênio (AR), onde atua como antagonista, base de seu uso como "castração química" em doenças androgênio-dependentes.
@@ -166,6 +184,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “; abaixo, os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „comercializado, com 20 registros válidos“ → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „comercializado, com 20 registros válidos“ (justificativa) → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

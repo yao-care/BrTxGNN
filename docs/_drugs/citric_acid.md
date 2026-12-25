@@ -116,6 +116,23 @@ Os registros são de produtos de ingrediente único; a situação de cada um est
 
 <!-- review:end br-lic-20261124b-citric_acid-1 -->
 
+<!-- review:begin br-lf-20261225-citric_acid-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citric Acid têm 11 registros: 11 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIACIDO | 7 |
+| Classe terapêutica | ANTICONVULSIVANTES | 1 |
+| Classe terapêutica | LAXANTES IRRITANTES OU ESTIMULANTES | 1 |
+| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS SIMPLES | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-citric_acid-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas** (15 registradas): a mais relevante é com o **hidróxido de alumínio (gravidade maior)**. As demais são de gravidade moderada e envolvem quinolonas: cinoxacino, ciprofloxacino, enoxacino, gatifloxacino, gemifloxacino, levofloxacino, lomefloxacino, moxifloxacino, ácido nalidíxico, norfloxacino, ofloxacino, trovafloxacino, grepafloxacino e esparfloxacino.
@@ -149,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Há 11 registros, todos válidos, de produtos de ingrediente único.“ → „Os registros são de produtos de ingrediente único; a situação de cada um está na tabela ab“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Indicação Original: «ANTICONVULSIVANTES; ANTIACIDO; LAXANTES » → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «ANTICONVULSIVANTES» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

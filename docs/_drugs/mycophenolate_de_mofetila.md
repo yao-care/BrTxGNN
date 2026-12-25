@@ -101,6 +101,21 @@ Há também um contraponto importante: a mesma imunossupressão traz risco de in
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-mycophenolate_de_mofetila-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mycophenolate De Mofetila têm 10 registros: 9 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | IMUNOSUPRESSOR | 6 |
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mycophenolate_de_mofetila-1 -->
+
 ## Conclusão e Próximos Passos
 
 **Decisão: Hold**
@@ -112,6 +127,19 @@ Nenhum estudo avaliou diretamente a eficácia do micofenolato contra o HIV com r
 - Dados do mecanismo de ação e da bula (advertências e contraindicações) completos, hoje indisponíveis nos dados compilados
 - Ensaios clínicos controlados que testem o micofenolato como tratamento do HIV
 - Avaliação de segurança específica, incluindo risco de infecções oportunistas e interações com antirretrovirais
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

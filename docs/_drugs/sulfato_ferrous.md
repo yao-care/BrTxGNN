@@ -108,6 +108,27 @@ A tabela mostra até 30 registros (os ativos primeiro), de 126 registros nos dad
 
 Esses três registros são de produtos em associação e não descrevem a situação regulatória do sulfato ferroso isolado.
 
+<!-- review:begin br-lf-20261225-sulfato_ferrous-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sulfato Ferrous têm 126 registros: 3 vigentes e 123 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | POLIVITAMINICOS COM MINERAIS | 1 |
+| Classe terapêutica | ANTIANEMICOS SIMPLES | 1 |
+| Classe terapêutica | VITAMINAS OU MINERAIS ASSOCIADOS A OUTROS FARMACOS | 1 |
+| Categoria regulatória | Específico | 3 |
+| Composição | Associação | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 1 |
+| Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
+| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sulfato_ferrous-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -126,6 +147,19 @@ A previsão não tem nenhum ensaio clínico ou publicação de apoio (nível L5)
 - Dados sobre o mecanismo de ação do fármaco
 - Bula completa da ANVISA com advertências e contraindicações, para a triagem de segurança
 - Avaliação da compatibilidade de vias de administração e formas farmacêuticas
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

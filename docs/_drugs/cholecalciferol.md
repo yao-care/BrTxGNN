@@ -119,6 +119,37 @@ A tabela mostra até 30 registros (os ativos primeiro), de 298 registros nos dad
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-cholecalciferol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 72 vigentes e 226 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | VITAMINA D E ANÁLOGOS | 37 |
+| Classe terapêutica | ANALOGO SINTETICO DA VITAMINA D | 21 |
+| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |
+| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 3 |
+| Classe terapêutica | SUPRESSORES DA REABSORCAO OSSEA | 1 |
+| Classe terapêutica | VITAMINA K SIMPLES OU EM ASSOCIACOES MEDICAMENTOSAS | 1 |
+| Classe terapêutica | mais 5 itens | 5 |
+| Categoria regulatória | Específico | 69 |
+| Categoria regulatória | Novo | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 58 |
+| Composição | Associação | 14 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 6 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |
+| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 5 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
+| Empresa detentora | mais 31 itens | 48 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 72 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-cholecalciferol-1 -->
+
 ## Considerações de Segurança
 
 - **Relações de contraindicação no grafo de conhecimento** (não provêm da bula): o grafo registra contraindicações com várias condições, entre elas hipercalcemia, nefrocalcinose, hiperparatireoidismo, sarcoidose, doença renal, doença hepática, hipertensão, fibrilação atrial, diabetes e hiperlipidemia. Esses itens servem de alerta e precisam ser confirmados na bula aprovada.
@@ -151,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-11-24 | “Foram identificados pelo menos 20 registros válidos de produtos com colecalciferol isolado, e a lista pode…” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 72 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

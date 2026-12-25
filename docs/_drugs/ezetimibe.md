@@ -121,6 +121,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 66 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-ezetimibe-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ezetimibe têm 66 registros: 36 vigentes e 30 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTILIPEMICOS | 35 |
+| Categoria regulatória | Genérico | 17 |
+| Categoria regulatória | Novo | 10 |
+| Categoria regulatória | Similar | 9 |
+| Composição | Associação | 23 |
+| Composição | Monofármaco | 13 |
+| Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 4 |
+| Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 4 |
+| Empresa detentora | 57507378000365 - EMS S/A | 3 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 3 |
+| Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
+| Empresa detentora | mais 14 itens | 19 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 36 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-ezetimibe-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações registradas no grafo de conhecimento** (relações do grafo, não texto de bula): pancreatite, doença hepática, doença da vesícula biliar, miopatia, doença muscular, doença do músculo esquelético, paralisia periódica familiar, abuso/dependência de substâncias, rabdomiólise e fasciíte nodular.
@@ -151,6 +176,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-11-24 | “Lista parcial (pelo menos 20 registros; abaixo, os 5 principais):” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 36 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

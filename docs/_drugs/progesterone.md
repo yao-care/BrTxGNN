@@ -114,6 +114,28 @@ A progesterona está comercializada no Brasil, com 7 registros válidos e 9 canc
 
 <!-- review:end br-lic-20261124b-progesterone-1 -->
 
+<!-- review:begin br-lf-20261225-progesterone-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Progesterone têm 16 registros: 7 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | PROGESTAGENOS SIMPLES | 7 |
+| Categoria regulatória | Novo | 3 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 2 |
+| Composição | Monofármaco | 7 |
+| Empresa detentora | 11082598000393 - BESINS HEALTHCARE BRASIL COMERCIAL E DISTRIBUIDORA DE MEDICAMEN | 3 |
+| Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 2 |
+| Empresa detentora | 33069212000184 - MERCK S/A | 1 |
+| Empresa detentora | 19136432000152 - EXELTIS LABORATORIO FARMACEUTICO LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-progesterone-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas:** foram identificadas 100 interações, e as 20 primeiras listadas são de gravidade moderada. A maioria envolve antidiabéticos, como acarbose, metformina, pioglitazona, alogliptina, canagliflozina, dapagliflozina, empagliflozina, glimepirida, repaglinida, clorpropamida, semaglutida, liraglutida, dulaglutida e insulinas (asparte, degludeca e detemir). Também constam aprepitanto e claritromicina. Com antidiabéticos, convém monitorar a glicemia.
@@ -144,6 +166,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
 | 2026-11-24 | Removido: “Abaixo estão cinco dos registros válidos de produto de princípio ativo único.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

@@ -133,6 +133,22 @@ Foram priorizados ensaios randomizados e revisões sistemáticas.
 
 <!-- review:end br-lic-20261201s-epinephrine-1 -->
 
+<!-- review:begin br-lf-20261225-epinephrine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Epinephrine têm 16 registros: 16 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANESTESICOS LOCAIS | 10 |
+| Classe terapêutica | MEDICAMENTOS C/ ACAO NO MIOCARDIO | 3 |
+| Classe terapêutica | VASOCONSTRITORES E HIPERTENSORES | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-epinephrine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (com base no grafo de conhecimento, não em texto de bula)**: o grafo de conhecimento do TxGNN associa a epinefrina a contraindicações em diversas condições, entre elas: hipertensão, doença arterial coronariana, infarto do miocárdio, fibrilação atrial, doença cardiovascular, hipertireoidismo, diabetes mellitus e cetoacidose diabética, glaucoma de ângulo fechado, epilepsia, doença hepática e renal, hiperplasia prostática benigna, miastenia gravis e insuficiência respiratória.
@@ -178,6 +194,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “; abaixo, os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Todos os 16 registros encontrados estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as ev“ → „Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

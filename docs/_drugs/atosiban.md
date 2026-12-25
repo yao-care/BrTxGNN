@@ -102,6 +102,26 @@ A única indicação com alguma literatura é "doença vascular". Os estudos rec
 
 ---
 
+<!-- review:begin br-lf-20261225-atosiban-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atosiban têm 4 registros: 4 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS PARA USO EM GINECOLOGIA E OBSTETRICIA | 4 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Novo | 1 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 4 |
+| Empresa detentora | 74232034000148 - LABORATÓRIOS FERRING LTDA | 2 |
+| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-atosiban-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas / alvos farmacológicos**: a consulta foi concluída e identificou 4 alvos de atividade farmacológica (não são interações com outros medicamentos): receptores V1A (AVPR1A), V1B (AVPR1B), V2 (AVPR2) e de ocitocina (OXTR).
@@ -143,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301) |
 | 2026-12-01 | „Os 4 registros estão **válidos** (4 de 4); o medicamento é comercializado no Brasil.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „o produto tem registros válidos no Brasil (4 de 4) e é comercializado“ → „o produto tem registros na ANVISA (situação e números atualizados no resumo rápido e na ta“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

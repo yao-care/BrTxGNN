@@ -115,6 +115,29 @@ O medicamento é comercializado.
 | Itens de Monitoramento | Hemograma completo, função hepática, função tireoidiana, função cardíaca (incluindo intervalo QT) e eletrólitos |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-sunitinib-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sunitinib têm 8 registros: 7 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 5 |
+| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 2 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Similar | 3 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 7 |
+| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 08157293000127 - NATCOFARMA DO BRASIL LTDA | 2 |
+| Empresa detentora | 61072393000133 - PFIZER BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sunitinib-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações e condições de risco (base de conhecimento TxGNN, não texto de bula):** síndrome do QT longo (inclusive familiar) e torsades de pointes; insuficiência cardíaca; insuficiência hepática, doença hepática e lesão hepática induzida por medicamentos; hiperbilirrubinemia e síndrome de Gilbert; trombocitopenia e anemia; disfunção tireoidiana (hipotireoidismo e hipertireoidismo); insuficiência adrenocortical e doença de Addison; deficiência de potássio; epilepsia; doença da vesícula biliar; pancreatite; síndrome de leucoencefalopatia posterior.
@@ -167,6 +190,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e todos os registros brasileiros do sunitinibe estão cancelados, o que impede o uso imediato no país” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido atualmente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

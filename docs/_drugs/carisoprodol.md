@@ -112,6 +112,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 52 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-carisoprodol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Carisoprodol têm 52 registros: 18 vigentes e 34 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINFLAMATORIOS | 9 |
+| Classe terapêutica | RELAXANTES MUSCULARES | 7 |
+| Classe terapêutica | ANTINFLAMATORIOS E ANTIREUMATIOS-ASSOCS MEDICAMENTOSAS | 2 |
+| Categoria regulatória | Similar | 13 |
+| Categoria regulatória | Genérico | 5 |
+| Composição | Associação | 18 |
+| Empresa detentora | 33173097000274 - CELLERA FARMACEUTICA S.A. | 3 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | mais 6 itens | 7 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-carisoprodol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações previstas pelo grafo de conhecimento (PrimeKG, não extraídas da bula)**: epilepsia, doença renal, doença hepática, doença da vesícula biliar, trombocitopenia, hipotireoidismo (incluindo mixedema e hipotireoidismo congênito), doença ulcerosa péptica, doença inflamatória intestinal, hiperplasia prostática benigna, distúrbios hipotensivos, gota, abuso/dependência de substâncias, hemofilia, anemia (incluindo macrocítica), colite por *Clostridium difficile*, enterocolite necrosante perinatal, parada cardíaca súbita, doenças da condução cardíaca, insuficiência respiratória e insuficiência adrenal (incluindo doença de Addison e formas congênitas).
@@ -160,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o fármaco não está registrado no Brasil e apresenta importantes preocupações de segurança (dependência, sedação e interações com” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Carisoprodol Tablets, Usp, 350 Mg (carisoprodol) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f08f4af-37c2-49b5-a4e3-284414f866fa) |
 | 2026-11-24 | “no Brasil, já que não há registros.” → “no Brasil.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

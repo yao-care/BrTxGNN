@@ -113,12 +113,51 @@ A tabela mostra até 30 registros (os ativos primeiro), de 50 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-promethazine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Promethazine têm 50 registros: 13 vigentes e 37 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 7 |
+| Classe terapêutica | ANTIALERGICOS TOPICOS | 3 |
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 3 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Genérico | 3 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 7 |
+| Composição | Associação | 6 |
+| Empresa detentora | 18324343000177 - BELFAR LTDA | 3 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 38391432000143 - OPELLA HEALTHCARE BRAZIL LTDA | 2 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 1 |
+| Empresa detentora | mais 4 itens | 4 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-promethazine-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas**: foram identificadas 100 interações no total. As de gravidade **maior** incluem **bupropiona** e **citrato de potássio**. As demais são de gravidade moderada, entre elas: anticolinérgicos (atropina, hioscina, glicopirrônio), opioides (morfina, loperamida), epinefrina, claritromicina, famotidina, laxantes de preparo intestinal (picossulfato, polietilenoglicol) e antidiabéticos (acarbose, metformina, clorpropamida, canagliflozina, dapagliflozina, alogliptina, albiglutida).
 - **Sedação e prejuízo psicomotor**: descritos nos estudos comparativos com anti-histamínicos de segunda geração, o que limita a atratividade do fármaco em indicações crônicas.
 
 Para advertências e contraindicações, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

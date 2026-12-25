@@ -137,6 +137,34 @@ A tabela mostra até 30 registros (os ativos primeiro), de 41 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-sodium_acetate-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sodium Acetate têm 41 registros: 13 vigentes e 28 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 5 |
+| Classe terapêutica | REPOSICAO HIDROELETROLITICA E ALIMENTACAO PARENTERAL | 4 |
+| Classe terapêutica | SOLUÇÕES QUE AJUSTAM O BALANÇO ELETROLÍTICO | 1 |
+| Classe terapêutica | MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
+| Classe terapêutica | SUBSTITUTOS DO PLASMA E EXPANSORES PLASMATICOS | 1 |
+| Classe terapêutica | ELETROLITOS SIMPLES | 1 |
+| Categoria regulatória | Específico | 13 |
+| Composição | Associação | 12 |
+| Composição | Monofármaco | 1 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 5 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 3 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 2 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
+| Empresa detentora | mais 1 itens | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-sodium_acetate-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento, não texto de bula)**: o grafo associa o fármaco a contraindicações em doenças renais (doença renal, insuficiência renal crônica e terminal, anúria, nefrolitíase, nefrocalcinose, nefropatia aguda por urato), cardiovasculares (doença cardíaca, bloqueio atrioventricular, fibrilação ventricular, intoxicação digitálica), distúrbios do cálcio e do fósforo (hipercalcemia, hipercalcemia humoral da malignidade, sarcoidose, doença do metabolismo do fósforo), paralisia periódica hipercalêmica, hipoaldosteronismo, miotonia congênita e fenilcetonúria. Esses itens exigem confirmação na bula.
@@ -185,6 +213,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | Indicação Original: «Produtos para hemodiálise» → «ELETROLITOS SIMPLES» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «Produtos para hemodiálise» → «ELETROLITOS SIMPLES» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | note: Acetato de sódio é uma fonte de eletróli | Nota acrescentada | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

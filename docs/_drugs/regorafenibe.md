@@ -102,6 +102,25 @@ Ressalva importante: no estudo REGOSARC (fase 2, randomizado), o benefício apar
 | Itens de Monitoramento | Consulte a bula; a literatura recuperada cita toxicidade hepática, hipertensão, proteinúria e reação cutânea mão-pé como efeitos de classe |
 | Proteção no Manuseio | Consulte as advertências e precauções na bula |
 
+<!-- review:begin br-lf-20261225-regorafenibe-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Regorafenibe têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTINEOPLASICO | 2 |
+| Categoria regulatória | Similar | 1 |
+| Categoria regulatória | Novo | 1 |
+| Composição | Monofármaco | 2 |
+| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 1 |
+| Empresa detentora | 18459628000115 - BAYER S.A. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-regorafenibe-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -117,6 +136,19 @@ Embora a pontuação do modelo seja muito alta e exista um ensaio de Fase 2 conc
 - Dados de eficácia que contrariem os resultados negativos da coorte de lipossarcoma, por exemplo, avaliação em combinações ou em subtipos histológicos específicos
 - Informações do mecanismo de ação e das advertências e contraindicações da bula aprovada pela ANVISA
 - Avaliação de segurança formal (interações medicamentosas e populações especiais), ausente nos dados compilados
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

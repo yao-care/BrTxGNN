@@ -96,6 +96,25 @@ O Brasil tem registros válidos e cancelados (números atualizados no resumo rá
 
 <!-- review:end br-lic-20261124c-droperidol-1 -->
 
+<!-- review:begin br-lf-20261225-droperidol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Droperidol têm 3 registros: 2 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIEMETICOS E ANTINAUSEANTES | 1 |
+| Classe terapêutica | ANALGESICOS NARCOTICOS | 1 |
+| Categoria regulatória | Similar | 2 |
+| Composição | Monofármaco | 1 |
+| Composição | Associação | 1 |
+| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-droperidol-1 -->
+
 ## Considerações de Segurança
 
 - **Interações medicamentosas** (100 interações registradas; principais exemplos de gravidade maior): hidrocortisona, anfotericina B (incluindo formulações lipídica, liposomal e de sulfato de colesterila), morfina, naloxona, claritromicina, dolasetrona, ácido picossulfúrico e polietilenoglicol com eletrólitos. Interações moderadas incluem famotidina, epinefrina, loperamida, lorcaserina, bisacodil, difenoxina, difenoxilato, dronabinol e óleo de rícino.
@@ -126,6 +145,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “O Brasil tem 4 registros (2 válidos e 2 cancelados)” → “O Brasil tem registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108) |
 | 2026-11-24 | Removido: “Os dados compilados não trazem o detalhamento dos registros (nome comercial, forma farmacêutica e texto de indicação), por isso a tabela é omitida.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

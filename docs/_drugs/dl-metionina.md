@@ -102,6 +102,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Todos os registros com situação válida são de produtos em associação; os demais registros constam como cancelados.
 
+<!-- review:begin br-lf-20261225-dl-metionina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dl-Metionina têm 20 registros: 3 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 3 |
+| Categoria regulatória | Específico | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Associação | 3 |
+| Empresa detentora | 01858973000129 - AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | 1 |
+| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 1 |
+| Empresa detentora | 43056264000170 - KYMBERG FARMACEUTICA DO BRASIL LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-dl-metionina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -118,6 +138,19 @@ Consulte a bula para informações de segurança.
 - Obter dados do mecanismo de ação (por exemplo, no DrugBank) e avaliar a plausibilidade biológica na acne.
 - Realizar revisão sistemática da literatura e, se houver sinal, estudos pré-clínicos ou clínicos exploratórios.
 - Verificar a viabilidade de uma formulação de metionina isolada, já que os registros válidos atuais são de associações.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

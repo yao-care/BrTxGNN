@@ -121,6 +121,36 @@ A tabela mostra até 30 registros (os ativos primeiro), de 42 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-mannitol-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mannitol têm 42 registros: 21 vigentes e 21 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | DIURETICOS SIMPLES | 10 |
+| Classe terapêutica | DIURETICOS | 4 |
+| Classe terapêutica | PRODUTOS PARA PROCEDIMENTOS ESPECIALIZADOS | 2 |
+| Classe terapêutica | PRODUTOS PARA VIAS URINARIAS | 1 |
+| Classe terapêutica | HORMONIOS TIREOIDEANOS SIMPLES OU ASSOCIADOS ENTRE SI | 1 |
+| Classe terapêutica | DIURETICOS OSMOTICO | 1 |
+| Classe terapêutica | mais 2 itens | 2 |
+| Categoria regulatória | Específico | 19 |
+| Categoria regulatória | Novo | 2 |
+| Composição | Monofármaco | 18 |
+| Composição | Associação | 3 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 2 |
+| Empresa detentora | 01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA | 2 |
+| Empresa detentora | 55972087000150 - JP INDUSTRIA FARMACEUTICA S/A | 2 |
+| Empresa detentora | 01784792000103 - EQUIPLEX INDÚSTRIA FARMACÊUTICA LTDA | 2 |
+| Empresa detentora | 31673254000102 - LABORATORIOS B. BRAUN S/A | 1 |
+| Empresa detentora | mais 12 itens | 12 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-mannitol-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (previstas pelo grafo de conhecimento do TxGNN, não extraídas de bula):** insuficiência hepática, doença hepática, encefalopatia/coma hepático, anúria, função renal prejudicada, edema pulmonar, hemorragia intracraniana, trombocitopenia, neutropenia, agranulocitose, anemias, porfirias, doenças da vesícula biliar, apneia do sono e transtornos relacionados ao uso de substâncias, entre outras.
@@ -167,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Há 20 registros válidos. Principais registros (máximo de 5):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o medicamento é comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

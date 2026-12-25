@@ -92,12 +92,43 @@ Todos os candidatos gerados pelo modelo TxGNN para o Oxiconazole que puderam ser
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-oxiconazole-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Oxiconazole têm 13 registros: 3 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIMICOTICOS PARA USO TOPICO | 3 |
+| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Similar | 1 |
+| Composição | Monofármaco | 3 |
+| Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
+| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-oxiconazole-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações (grafo de conhecimento TxGNN/PrimeKG, não extraído da bula)**: dermatite. Este sinal precisa ser verificado na literatura e na bula, pois não provém de texto regulatório.
 - **Interações Medicamentosas**: nenhuma interação encontrada na consulta realizada.
 
 Para advertências e contraindicações formais, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

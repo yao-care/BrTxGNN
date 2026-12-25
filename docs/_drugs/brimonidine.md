@@ -114,6 +114,31 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 <!-- licenses:end -->
 
+<!-- review:begin br-lf-20261225-brimonidine-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Brimonidine têm 40 registros: 20 vigentes e 20 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | ANTIGLAUCOMATOSOS | 20 |
+| Categoria regulatória | Genérico | 8 |
+| Categoria regulatória | Similar | 8 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Associação | 11 |
+| Composição | Monofármaco | 9 |
+| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
+| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 3 |
+| Empresa detentora | 57507378000365 - EMS S/A | 2 |
+| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 2 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
+| Empresa detentora | mais 5 itens | 7 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-brimonidine-1 -->
+
 ## Considerações de Segurança
 
 - **Contraindicações segundo o grafo de conhecimento (não extraídas da bula)**: associações com múltiplas doenças, incluindo atrofia de múltiplos sistemas, síndrome da taquicardia postural ortostática, hipotensão ortostática, transtornos de ansiedade, diabetes mellitus, cetoacidose diabética, miastenia gravis, hipertireoidismo/doença de Graves, hipoglicemia, bloqueio atrioventricular, doenças cerebrovasculares, enfisema pulmonar, doença de Raynaud, anafilaxia e tromboangeíte obliterante.
@@ -121,6 +146,18 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 - **Sinais de segurança da literatura**: conjuntivite alérgica/papilar, uveíte anterior e reações liquenoides oculares e cutâneas associadas ao uso tópico prolongado.
 
 Para advertências e contraindicações formais, consulte a bula.
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 

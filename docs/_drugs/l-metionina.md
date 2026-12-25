@@ -108,6 +108,24 @@ Todos os registros listados correspondem a produtos em combinação (soluções 
 
 Existem 6 registros válidos (todos de combinações) e 16 cancelados, totalizando 22 registros.
 
+<!-- review:begin br-lf-20261225-l-metionina-1 -->
+
+## Resumo dos fatos dos registros no Brasil
+
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de L-Metionina têm 22 registros: 6 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+
+| Categoria | Item (como consta na ANVISA) | Registros vigentes |
+|------|------|------|
+| Classe terapêutica | NUTRIENTES PARENTERAIS | 6 |
+| Categoria regulatória | Específico | 6 |
+| Composição | Associação | 6 |
+| Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 5 |
+| Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
+
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+
+<!-- review:end br-lf-20261225-l-metionina-1 -->
+
 ## Considerações de Segurança
 
 Consulte a bula para informações de segurança.
@@ -125,6 +143,19 @@ Não há ensaios clínicos nem estudos que testem a metionina na acne. A literat
 - Avaliação do efeito da suplementação sobre a homocisteína, dado o risco potencial
 - Informações de segurança da bula (advertências, contraindicações e interações) ainda não obtidas
 - Dados de formulações de metionina isolada e vias de administração compatíveis
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.
