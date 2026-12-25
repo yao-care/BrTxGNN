@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre rinite (rhinitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre rinite (rhinitis). 4 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre rinite (rhinitis). 5 notícias, 2 medicamentos relacionados."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre rinite (rhinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre rinite (rhinitis)?">
-<strong>rinite (rhinitis)</strong> tem atualmente <strong>4 notícias</strong> e 2 medicamentos relacionados.
+<strong>rinite (rhinitis)</strong> tem atualmente <strong>5 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «rinite» e list
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Alergistas e pediatras alertam que ácaros acumulados em casa agravam a rinite alérgica e ensinam medidas simples dentro do quarto para ajudar a reduzir as crises - Olhar Digital](https://news.google.com/rss/articles/CBMiugJBVV95cUxPRW9FTm9telJMRjJEV0lsU0QzbUJDcVZFREk1d1dvQmpUN1lnUFdKNkhLeWl2dlhBdUhLV0psdXFWTmU1Nm5NMWwtREVtQnQ5akN6VmlMc2NBWkVqeG8xbWNyWUNSdkhtczNBOEhHN1ppbWRhNENwdG5aYzJ3WldVUThNbmtmMFY4ZFFJWWpCWFlpeGplcGgtVjhZTXJJbGdFclNzTm40aDAwQlV0TDgxeTAyRTNwV2psa2FHc1JNTnhCT3YyeGM4ZGRHSnBWT2ZpSUU2VjVjWU5VYVE2bHdDaXpTUHpvV0VoTnMwRm5IdW1SaDFMTG96TGtKQmxqRHJHZXJqOV9Wd2V4TDRNMVpKOFlLNDdkV1k2M0ZSdUdEdzc3RWZSLXNwQXNWdEp5QW1zcTFMQkk4T0MtQQ?oc=5)
+
+2026-12-22
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMiugJBVV95cUxPRW9FTm9telJMRjJEV0lsU0QzbUJDcVZFREk1d1dvQmpUN1lnUFdKNkhLeWl2dlhBdUhLV0psdXFWTmU1Nm5NMWwtREVtQnQ5akN6VmlMc2NBWkVqeG8xbWNyWUNSdkhtczNBOEhHN1ppbWRhNENwdG5aYzJ3WldVUThNbmtmMFY4ZFFJWWpCWFlpeGplcGgtVjhZTXJJbGdFclNzTm40aDAwQlV0TDgxeTAyRTNwV2psa2FHc1JNTnhCT3YyeGM4ZGRHSnBWT2ZpSUU2VjVjWU5VYVE2bHdDaXpTUHpvV0VoTnMwRm5IdW1SaDFMTG96TGtKQmxqRHJHZXJqOV9Wd2V4TDRNMVpKOFlLNDdkV1k2M0ZSdUdEdzc3RWZSLXNwQXNWdEp5QW1zcTFMQkk4T0MtQQ?oc=5)
+
+---
 
 ### [Rinite no verão: ventilador, poeira e ar-condicionado como gatilhos escondidos - Tua Saúde](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOElIa2VaelFJRHlsM0dJc1BUR1R0OFRmMU5ROGhJYmxpbkg0RmpUU3BocV9OcEtucHJBVU5pQTVqOXdiLTBZSmJxVG1qUDc4RzJsVnJETmJGVjJ2dU5Uck84LXpnUXF4UkpjZkpON3lNN1dmVWhmUTNsRlpwZVpTN3hlNWFkbGxqMmJjbDFmNnd3YnJBVFNDYjZXTmtFa3NlanNiZjE2dWd4dG1w?oc=5)
 

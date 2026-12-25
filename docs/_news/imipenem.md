@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Imipenem. 9 indicações previstas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Imipenem?">
-<strong>Imipenem</strong> tem atualmente <strong>5 notícias</strong> e 9 indicações previstas.
+<strong>Imipenem</strong> tem atualmente <strong>7 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina as indicações previstas por IA para Imipenem com as notí
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (7)
+
+### [O reconhecimento precoce da rinossinusite aguda é crucial para evitar confundi-la com um resfriado comum.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">rinossinusite</span> <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “rinossinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+---
+
+### [AB Saúde: Sinusite](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmtJdFdLclFHUWVzTlN6azNBbmNzQWpHaFM5ZkFJbHZtcE5KOTl0MXdENDFnQkxPU0JXeWphVnU3WTNXR1VCRzJfUTlwd05PREdwVHlIZ2VLbmdyMTUzeDJIQ2tUdGxTbkJCSFJOTjBRRUgtZExqM0ROc29DREx5R0FqYVg1VjYtSmZleV9zYWhRZVc2STdvaG9yVzlWRVlz0gGvAUFVX3lxTFA1TzhaLV9rMnpNdl9wU2Fua2tDVU5lMmZ3bXByUHc0TngwdGk5SVZwRVQzMEJXRXlmc1VWdFJvTkdzNjZUYV9wNUsycDM5WE1iejlfX3FkZldOMm0tS3hXNk9SYVQ1X3VUUkxEUDJPUmVPN09jeXJoNGtsYjB5VFpmYXpNS1RyUFI0SkVlNzFFR01zWm5RaDBDR2loRTk1TW8wOTRPNDZSV014WmZyelE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmtJdFdLclFHUWVzTlN6azNBbmNzQWpHaFM5ZkFJbHZtcE5KOTl0MXdENDFnQkxPU0JXeWphVnU3WTNXR1VCRzJfUTlwd05PREdwVHlIZ2VLbmdyMTUzeDJIQ2tUdGxTbkJCSFJOTjBRRUgtZExqM0ROc29DREx5R0FqYVg1VjYtSmZleV9zYWhRZVc2STdvaG9yVzlWRVlz0gGvAUFVX3lxTFA1TzhaLV9rMnpNdl9wU2Fua2tDVU5lMmZ3bXByUHc0TngwdGk5SVZwRVQzMEJXRXlmc1VWdFJvTkdzNjZUYV9wNUsycDM5WE1iejlfX3FkZldOMm0tS3hXNk9SYVQ1X3VUUkxEUDJPUmVPN09jeXJoNGtsYjB5VFpmYXpNS1RyUFI0SkVlNzFFR01zWm5RaDBDR2loRTk1TW8wOTRPNDZSV014WmZyelE?oc=5)
+
+---
 
 ### [Sinusite - Correio da Manhã](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXJsLVB1aE5hY3NFdnpsYXhXZGJnY1o5cEtxRl9KT1pBRk4xREJXZXZjc0dkcEtDamFrMktGeTFnNjdUZ2c5bDlFOFJVaS14QVc3ZTFNNUVvZmFLUW5rOWNGZ2w4V1plMG5NOVRrME9DVlhhekpXdlB6bkhjUlU4cVU1UG1vTW8?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre gripe comum (common cold)"
+title: "Notícias sobre resfriado comum (common cold)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe comum (common cold). 5 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre resfriado comum (common cold). 8 notícias, 4 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# Notícias sobre gripe comum (common cold)
+# Notícias sobre resfriado comum (common cold)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre gripe comum (common cold)?">
-<strong>gripe comum (common cold)</strong> tem atualmente <strong>5 notícias</strong> e 4 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre resfriado comum (common cold)?">
+<strong>resfriado comum (common cold)</strong> tem atualmente <strong>8 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «gripe comum» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «resfriado comum» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe comum» e
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (8)
+
+### [O norte do Vietnã enfrenta um frio intenso: médicos do Hospital Bach Mai alertam que um AVC pode ser facilmente confundido com um resfriado comum.](https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5)
+
+---
+
+### [O reconhecimento precoce da rinossinusite aguda é crucial para evitar confundi-la com um resfriado comum.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+---
+
+### [Viajou e voltou com tosse e febre: os sinais de alerta que indicam que o quadro não é apenas um resfriado comum - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTlUNmdTWVdmU0FibDhBZEJjTzJUT2ZkQlM1SmNZMmptRFNqOGluU0xXUnU1a1dDZnkxNk0tTTJES3JZVHFsVnEyaDB2S25TVm9FSDYydGtQLWVCVFpmT2FyM2FsYUFRR1RXeVh6SGdaTGpVZV91X0xMV1RCclYwNDZZRkg3ajlmM1RxSjltZ1VRQVpWUVE?oc=5)
+
+2026-12-20
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTlUNmdTWVdmU0FibDhBZEJjTzJUT2ZkQlM1SmNZMmptRFNqOGluU0xXUnU1a1dDZnkxNk0tTTJES3JZVHFsVnEyaDB2S25TVm9FSDYydGtQLWVCVFpmT2FyM2FsYUFRR1RXeVh6SGdaTGpVZV91X0xMV1RCclYwNDZZRkg3ajlmM1RxSjltZ1VRQVpWUVE?oc=5)
+
+---
 
 ### [O que se pensava ser apenas uma gripe comum transformou-se num tratamento de 38 dias com ECMO para um menino de 6 anos.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVQtd1dGZEdNV1NwZXIwLVZVaklVNXFtaUV1Zlh2bXAtLU1kNGFnNTcyMnhEaXFwZ0JXZVRBb2daMjBqdWVobWx6YnZ4SmlURHJiNGZoX1pteGZmMmZBZ1RsS1l0NmRObkx5MVhEdVNUbUZoUnc0d1FKR251VlBiVHJMQm5JNi1BTHc2eG9TSUhBN2JiYm9oSHln?oc=5)
 

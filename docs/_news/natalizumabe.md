@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Natalizumabe. 5 indicações previstas."
 permalink: /news/natalizumabe/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Natalizumabe
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Natalizumabe?">
-<strong>Natalizumabe</strong> tem atualmente <strong>4 notícias</strong> e 5 indicações previstas.
+<strong>Natalizumabe</strong> tem atualmente <strong>9 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <li><strong>Indicações previstas (5)</strong>:<ul>
 <li>Bronquite (bronchitis)</li>
 <li>parapsoriasis</li>
-<li class="indication-matched">psoriasis<span class="indication-tag">📰 doença de pele</span></li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoríase</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,27 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <p><a href="{{ '/drugs/natalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (9)
+
+### [Tratamento de psoríase passa a ter opção oral - Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza2stMWhiNzNqYW5qNzUxbU9xWlBHTmN6NEI1U2NaaVhwclZZTDBScE1aOHFvUHZZQUJQVXNyS1hwc0xDLXE4Z3VLNmRnaHFPWW9teW9wUV9hdjVGdWtPUGJOUmxCelVjcThobW9qUVdKUm1QZ0VB0gF_QVVfeXFMUGc2amlwX2dBdTJTN1o1VVNQTm95S1VneHZ2NGJzUGN4N1Zmc3dLVzVfTXMtTFh2S0J6MEQ5cWdSWXVDbmVMbmRwa0Q4bGs2WjNmSS1va3NWTlBiVzQxX3U5NkVLdGp5dko1ZUg1Q1FGZTA4RVR2bENtQlFtd3phaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza2stMWhiNzNqYW5qNzUxbU9xWlBHTmN6NEI1U2NaaVhwclZZTDBScE1aOHFvUHZZQUJQVXNyS1hwc0xDLXE4Z3VLNmRnaHFPWW9teW9wUV9hdjVGdWtPUGJOUmxCelVjcThobW9qUVdKUm1QZ0VB0gF_QVVfeXFMUGc2amlwX2dBdTJTN1o1VVNQTm95S1VneHZ2NGJzUGN4N1Zmc3dLVzVfTXMtTFh2S0J6MEQ5cWdSWXVDbmVMbmRwa0Q4bGs2WjNmSS1va3NWTlBiVzQxX3U5NkVLdGp5dko1ZUg1Q1FGZTA4RVR2bENtQlFtd3phaw?oc=5)
+
+---
+
+### [Dermatologista esclarece dúvidas sobre manchas, psoríase e cuidados com a pele em Araxá - Portal Imbiara](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkJ5OFo1bVctdVZzbTRTMll6djV0WllfNVhjcnlYUlo5THZET2FPdG1RQUhHMjlkUS1vaWc3a2VKM0Q2RWtEM3Fzb1IzRldzNWNrOGFQSU9VeXM5U2p2N2NpX092Z1JjVDNILV93M3VERnNIYmF0YzJONmlzb29hN01SZzVvSmpCbzYxcFRFNmtDNWNZNVd5Y2NzdERjdlNXZ28tdU5SUERjdmRlM0JLTFBpWlhoeTBpUkpLSTMxNFpDR1hzWUlQZEtPSWJodEhZQTdlRVFDam1maUR4ZTE0c1g2Y1pXTWFWUTRqRkxR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [Portal Imbiara](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkJ5OFo1bVctdVZzbTRTMll6djV0WllfNVhjcnlYUlo5THZET2FPdG1RQUhHMjlkUS1vaWc3a2VKM0Q2RWtEM3Fzb1IzRldzNWNrOGFQSU9VeXM5U2p2N2NpX092Z1JjVDNILV93M3VERnNIYmF0YzJONmlzb29hN01SZzVvSmpCbzYxcFRFNmtDNWNZNVd5Y2NzdERjdlNXZ28tdU5SUERjdmRlM0JLTFBpWlhoeTBpUkpLSTMxNFpDR1hzWUlQZEtPSWJodEhZQTdlRVFDam1maUR4ZTE0c1g2Y1pXTWFWUTRqRkxR?oc=5)
+
+---
 
 ### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
 
@@ -56,6 +76,36 @@ Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0N
 <span class="news-basis">Relação: “doença de pele” → indicação prevista «psoriasis» (L5)</span>
 
 Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zd2MwZjQtNWJFWEN6aENtU2N0bmlUaDB6ZHJWOFp3dmNfWUM5WEhoMjJydGNDM3QwUS01ZFpGQzlhQ1NWRXpLaGtRSXpBc0xoNWR4ZEg5S1VfajN1dzRuZnprM0tEY2dFY3RjcUNGMTRpYVlyT3NSdA?oc=5)
+
+---
+
+### [A psoríase piora no inverno e não se pega a ninguém](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTZjZTNfTFFhMTJTSTU0M3duVGhXZjZPZDMtNTB0ZFVuaGx5TmQxakI3Ty1namc5M2Z0NU1MV3J3QjVadmtkdG5wSGRsM250Z19KUXFtMDJhd0NIb29ob3h2TFlaMDNuVXpTU2Y4ZEtPakRJVTlNRHowY01iSmVLeE12VFNsU3hV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [SAPO](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTZjZTNfTFFhMTJTSTU0M3duVGhXZjZPZDMtNTB0ZFVuaGx5TmQxakI3Ty1namc5M2Z0NU1MV3J3QjVadmtkdG5wSGRsM250Z19KUXFtMDJhd0NIb29ob3h2TFlaMDNuVXpTU2Y4ZEtPakRJVTlNRHowY01iSmVLeE12VFNsU3hV?oc=5)
+
+---
+
+### [Os 5 avanços médicos de 2026: das novas canetas emagrecedoras a uma revolução contra a psoríase e a cegueira](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRlNManQ3azNNWEN6cWFNZFBYMXlRVERWc2JpUGJqVUxXOFlrUjVERDM2V3F5dEhDVEdieVppMU9ocWdFbzVqdVVZX2dHcmhBcUZ6dlE0S0huZFhQRlRwVGFpZVktN0ZkYVdwNWlycG1udjZ6bVR5TGpmTG1XbHVZdlhrbmx6U1oyWWd2aUU5cTQ1eDZzZHVaTENTZ0FSNDcxM185dlhGODhUUTRVeWJOdmR5aFFHMnZxMjhTcXhYS0Z5YlYyRWRHY2oza0pzYjNDb2h4ZXhSZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [VEJA](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRlNManQ3azNNWEN6cWFNZFBYMXlRVERWc2JpUGJqVUxXOFlrUjVERDM2V3F5dEhDVEdieVppMU9ocWdFbzVqdVVZX2dHcmhBcUZ6dlE0S0huZFhQRlRwVGFpZVktN0ZkYVdwNWlycG1udjZ6bVR5TGpmTG1XbHVZdlhrbmx6U1oyWWd2aUU5cTQ1eDZzZHVaTENTZ0FSNDcxM185dlhGODhUUTRVeWJOdmR5aFFHMnZxMjhTcXhYS0Z5YlYyRWRHY2oza0pzYjNDb2h4ZXhSZw?oc=5)
+
+---
+
+### [Nanopartícula combina terapia com RNA e antioxidante para tratar psoríase - Batatais 24h](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZUOXNtNDU3Nm9sQlp4Wm1BTkt2QjB1ZjBPdlVMRTFGY0Nha0lkZWJiczFXZ1JvdzV2cGp1SmZwZkFvVmZ0QVdwZVVSZmdqSnRiNjJKT0sxM1p1UFNJQWpkRTA5SGx4S0dFeGo2N29hV0hOY2MyZ3F1ZXA2eXdBOHlXV2wtNWhIR0MxYzg2bVNHMTFLNFNjX2h4Q1VFSzU1bmlaaTEyZ0Nsc2R3LU1zT1VXbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [Batatais 24h](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZUOXNtNDU3Nm9sQlp4Wm1BTkt2QjB1ZjBPdlVMRTFGY0Nha0lkZWJiczFXZ1JvdzV2cGp1SmZwZkFvVmZ0QVdwZVVSZmdqSnRiNjJKT0sxM1p1UFNJQWpkRTA5SGx4S0dFeGo2N29hV0hOY2MyZ3F1ZXA2eXdBOHlXV2wtNWhIR0MxYzg2bVNHMTFLNFNjX2h4Q1VFSzU1bmlaaTEyZ0Nsc2R3LU1zT1VXbw?oc=5)
 
 ---
 

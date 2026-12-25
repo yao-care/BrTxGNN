@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salbutamol. 8 indicações previstas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salbutamol?">
-<strong>Salbutamol</strong> tem atualmente <strong>10 notícias</strong> e 8 indicações previstas.
+<strong>Salbutamol</strong> tem atualmente <strong>14 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (14)
+
+### [O norte do Vietnã enfrenta um frio intenso: médicos do Hospital Bach Mai alertam que um AVC pode ser facilmente confundido com um resfriado comum.](https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5)
+
+---
+
+### [O reconhecimento precoce da rinossinusite aguda é crucial para evitar confundi-la com um resfriado comum.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">rinossinusite</span> <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
+
+---
+
+### [Tomar um banho frio pode desencadear uma reação anafilática em pessoas com urticária ao frio.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">urticária ao frio</span> <span class="news-indication-tag">reação anafilática</span>
+
+<span class="news-basis">Relação: “reação anafilática” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
+
+---
 
 ### [O frio intenso pode causar acronecrose das extremidades e choque anafilático em pessoas com doenças autoimunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
 
@@ -49,6 +79,16 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+---
+
+### [Viajou e voltou com tosse e febre: os sinais de alerta que indicam que o quadro não é apenas um resfriado comum - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTlUNmdTWVdmU0FibDhBZEJjTzJUT2ZkQlM1SmNZMmptRFNqOGluU0xXUnU1a1dDZnkxNk0tTTJES3JZVHFsVnEyaDB2S25TVm9FSDYydGtQLWVCVFpmT2FyM2FsYUFRR1RXeVh6SGdaTGpVZV91X0xMV1RCclYwNDZZRkg3ajlmM1RxSjltZ1VRQVpWUVE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">resfriado comum</span>
+
+<span class="news-basis">Relação: “resfriado comum” → indicação prevista «resfriado comum (common cold)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTlUNmdTWVdmU0FibDhBZEJjTzJUT2ZkQlM1SmNZMmptRFNqOGluU0xXUnU1a1dDZnkxNk0tTTJES3JZVHFsVnEyaDB2S25TVm9FSDYydGtQLWVCVFpmT2FyM2FsYUFRR1RXeVh6SGdaTGpVZV91X0xMV1RCclYwNDZZRkg3ajlmM1RxSjltZ1VRQVpWUVE?oc=5)
 
 ---
 

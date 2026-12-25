@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rotigotina. 10 indicações previstas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Rotigotina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [istoae.com.br](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5O
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+---
+
+### [A susceptível interacção entre psicose e IA - 24 Notícias](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlpaZXM3WWs5RlhwY08xQ3R0MGxnQXZ0UWROd0tHSEVjSmRRSHU1eU5WajFQYXA5azRfWENhRTREdVYxOVAyVUpEcHdKZFozYUNrNU04UFZNaFNfcnMxZExXTzF3Z05WQU5MVDlVZUlqRlVabzJLMTBJLWN1eEgxdUE1aGtqQVN5UjBtbDItUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psicose</span>
+
+<span class="news-basis">Relação: “psicose” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [24 Notícias](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlpaZXM3WWs5RlhwY08xQ3R0MGxnQXZ0UWROd0tHSEVjSmRRSHU1eU5WajFQYXA5azRfWENhRTREdVYxOVAyVUpEcHdKZFozYUNrNU04UFZNaFNfcnMxZExXTzF3Z05WQU5MVDlVZUlqRlVabzJLMTBJLWN1eEgxdUE1aGtqQVN5UjBtbDItUQ?oc=5)
 
 ---
 

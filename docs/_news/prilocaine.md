@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prilocaine. 10 indicações previstas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prilocaine?">
-<strong>Prilocaine</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
+<strong>Prilocaine</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Prilocaine com as not
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (12)
 
 ### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Prilocaine com as not
 <span class="news-basis">Relação: “bronquite” → indicação prevista «bronquite (bronchitis)» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [Alergistas e pediatras alertam que ácaros acumulados em casa agravam a rinite alérgica e ensinam medidas simples dentro do quarto para ajudar a reduzir as crises - Olhar Digital](https://news.google.com/rss/articles/CBMiugJBVV95cUxPRW9FTm9telJMRjJEV0lsU0QzbUJDcVZFREk1d1dvQmpUN1lnUFdKNkhLeWl2dlhBdUhLV0psdXFWTmU1Nm5NMWwtREVtQnQ5akN6VmlMc2NBWkVqeG8xbWNyWUNSdkhtczNBOEhHN1ppbWRhNENwdG5aYzJ3WldVUThNbmtmMFY4ZFFJWWpCWFlpeGplcGgtVjhZTXJJbGdFclNzTm40aDAwQlV0TDgxeTAyRTNwV2psa2FHc1JNTnhCT3YyeGM4ZGRHSnBWT2ZpSUU2VjVjWU5VYVE2bHdDaXpTUHpvV0VoTnMwRm5IdW1SaDFMTG96TGtKQmxqRHJHZXJqOV9Wd2V4TDRNMVpKOFlLNDdkV1k2M0ZSdUdEdzc3RWZSLXNwQXNWdEp5QW1zcTFMQkk4T0MtQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rinite</span>
+
+<span class="news-basis">Relação: “rinite” → indicação prevista «rhinitis» (L5)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMiugJBVV95cUxPRW9FTm9telJMRjJEV0lsU0QzbUJDcVZFREk1d1dvQmpUN1lnUFdKNkhLeWl2dlhBdUhLV0psdXFWTmU1Nm5NMWwtREVtQnQ5akN6VmlMc2NBWkVqeG8xbWNyWUNSdkhtczNBOEhHN1ppbWRhNENwdG5aYzJ3WldVUThNbmtmMFY4ZFFJWWpCWFlpeGplcGgtVjhZTXJJbGdFclNzTm40aDAwQlV0TDgxeTAyRTNwV2psa2FHc1JNTnhCT3YyeGM4ZGRHSnBWT2ZpSUU2VjVjWU5VYVE2bHdDaXpTUHpvV0VoTnMwRm5IdW1SaDFMTG96TGtKQmxqRHJHZXJqOV9Wd2V4TDRNMVpKOFlLNDdkV1k2M0ZSdUdEdzc3RWZSLXNwQXNWdEp5QW1zcTFMQkk4T0MtQQ?oc=5)
 
 ---
 

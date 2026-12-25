@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre toxoplasmose (toxoplasmosis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre toxoplasmose (toxoplasmosis). 6 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre toxoplasmose (toxoplasmosis). 7 notícias, 1 medicamentos relacionados."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre toxoplasmose (toxoplasmosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre toxoplasmose (toxoplasmosis)?">
-<strong>toxoplasmose (toxoplasmosis)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
+<strong>toxoplasmose (toxoplasmosis)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «toxoplasmose» 
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Carne mal passada na ceia pode elevar risco de toxoplasmose em gestantes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHB6V0RITkVtdGhWYzRsUXlRelhtQ1lzOEV0WlBVc0dpb1RoTkY5N1Rsa0FfY2xzby1EdzN2c3NHSzZUc1ROeGd2Z1lrZG9OQ2R3OHJCYVYzTUU3ZE9YdTBiWXBlNEhsZmdVay1ESXNVQ3J6XzZ0d3BJckJtRW9uVndqbXhCQ2NWTC1ZbS1BMWFLeGtnYU5mN0pFTC03M0hHYjMwYzZyTlpXbEU?oc=5)
+
+2026-12-24
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHB6V0RITkVtdGhWYzRsUXlRelhtQ1lzOEV0WlBVc0dpb1RoTkY5N1Rsa0FfY2xzby1EdzN2c3NHSzZUc1ROeGd2Z1lrZG9OQ2R3OHJCYVYzTUU3ZE9YdTBiWXBlNEhsZmdVay1ESXNVQ3J6XzZ0d3BJckJtRW9uVndqbXhCQ2NWTC1ZbS1BMWFLeGtnYU5mN0pFTC03M0hHYjMwYzZyTlpXbEU?oc=5)
+
+---
 
 ### [Implante para tratamento da toxoplasmose ocular conquista prêmio nacional de inovação – Jornal da USP - Jornal Impresso Brasil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVhva3d1WWItbUl1ell1eXdYMmc5TDF5bGlTZ1VfRTNOZ1lyeHVmZF9VWk9LYnVvZ1UtX1hINWZ2UnkwVEFZYnVUcVh5cjBrV244aklSM0FHWlVULTVXX1ZncHZDODFPQmhIQWFYQjVCS21NY1JWbHQ3alBnNmNBQTlxNVBKSTRKdVlqUUhQX093dFRnNTJNaEVKa25nRXJaT1UzaXdZRG9qM0NZOG5wUVNMUmhvd2JrTGxJcGZWZmIwUXhUU0dzeExxcmZPdzNHSjA4S3FnV09aRUlQWFFRbQ?oc=5)
 

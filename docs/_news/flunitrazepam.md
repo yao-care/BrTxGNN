@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>36 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>37 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (37)
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 
@@ -69,6 +69,16 @@ Fonte: [Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6Z
 <span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
 
 Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5)
+
+---
+
+### [Guiné: a planta usada na Amazônia contra dor e ansiedade que só foi testada em humanos uma vez - Portal do Holanda](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0c0Z0ZZQU82cWQ1R3VGZEpiVE52eVBPNVVqYXNCVGp2dHNPajRPcEJGT2NBMUNDX3pBRFliQW1KSFJtbDBWQnQwUVVVc05FbjBYc1lyUURrcXVlMW5XcWhHSEJQVVhBZXE0UW5ITGxyM3NHZHZMS2JfZjZlajV5enFfcFFwajNfUDdmejBNSDQxVUdueDdmTWtzTU9sRzJJZ3Z6bi01RTFoZ1dyMGRDYjlxaG5kVDVUNGprWS1OY0lNUVJZd2V2dmVYLXJCQmdGMW9WbDkyWTAxVFQ0aDUwczdQTi16LVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0c0Z0ZZQU82cWQ1R3VGZEpiVE52eVBPNVVqYXNCVGp2dHNPajRPcEJGT2NBMUNDX3pBRFliQW1KSFJtbDBWQnQwUVVVc05FbjBYc1lyUURrcXVlMW5XcWhHSEJQVVhBZXE0UW5ITGxyM3NHZHZMS2JfZjZlajV5enFfcFFwajNfUDdmejBNSDQxVUdueDdmTWtzTU9sRzJJZ3Z6bi01RTFoZ1dyMGRDYjlxaG5kVDVUNGprWS1OY0lNUVJZd2V2dmVYLXJCQmdGMW9WbDkyWTAxVFQ0aDUwczdQTi16LVU?oc=5)
 
 ---
 

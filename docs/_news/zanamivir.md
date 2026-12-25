@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Zanamivir. 2 indicações previstas."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Zanamivir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Zanamivir?">
-<strong>Zanamivir</strong> tem atualmente <strong>29 notícias</strong> e 2 indicações previstas.
+<strong>Zanamivir</strong> tem atualmente <strong>30 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Zanamivir com as not�
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (29)
+## Notícias relacionadas (30)
+
+### [Gripe ou resfriado? Saiba diferenciar sintomas e quando buscar ajuda](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlllQkdJeklKZkJHUUxXY0c3MkQ4S0FNUEp6OUw3alNKdVFvMzByOUhjWUtFNFliUEI5TWtQVnVyZ2pkNVo0c3VOWnJsZ0p3MXBial9XMUtlXzlJdXpGVzk2WE02SU8wZVo0TWE2eTU2cUxuRFpOdEdCQ0hlLXltLVBhYXhMRnZyV0FoV1FPLXJIUDdKSXlXZ19Ga1lmeERjYndDV29UTUp2Z25BYlRYUXNZQnhSd3RDQWVSLTl6OUlZQk40ZExCREk3X3ZXd0d5NlpHekV5YXdCSGRaTFpiYUhjNUZJRUlnRFJ0atIB-wFBVV95cUxQNVRjX0N5N24ycHNhRGJiRkhta0haVWphVEFJMGFFaXZub0U5VFB4SDRRemRSTDV2cGoyQWFVc0JfeWF3VVpBV0NNSW15U0V6dmZVNG96b2xwZk0tZ3FCQ0JKLXl1elRoWW1JWVBtdncxZUMzZ3BEOFVHSEx2bUZ1NVJ6WU93Ym5CMXBDWkp5MWpQQi1JYWhlWFlqVEtZZVhjcXhWaWZpdlBsNUMxaEIzd3pyVk00bFl3LTJLY0lqRUVNU2swSlROR1Bvem5kVjFoX2xGQi1oeEFOOTFDVlBxTktlU0RMbVhZR1d1SFozWUVWZG5tQW0yYVduMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlllQkdJeklKZkJHUUxXY0c3MkQ4S0FNUEp6OUw3alNKdVFvMzByOUhjWUtFNFliUEI5TWtQVnVyZ2pkNVo0c3VOWnJsZ0p3MXBial9XMUtlXzlJdXpGVzk2WE02SU8wZVo0TWE2eTU2cUxuRFpOdEdCQ0hlLXltLVBhYXhMRnZyV0FoV1FPLXJIUDdKSXlXZ19Ga1lmeERjYndDV29UTUp2Z25BYlRYUXNZQnhSd3RDQWVSLTl6OUlZQk40ZExCREk3X3ZXd0d5NlpHekV5YXdCSGRaTFpiYUhjNUZJRUlnRFJ0atIB-wFBVV95cUxQNVRjX0N5N24ycHNhRGJiRkhta0haVWphVEFJMGFFaXZub0U5VFB4SDRRemRSTDV2cGoyQWFVc0JfeWF3VVpBV0NNSW15U0V6dmZVNG96b2xwZk0tZ3FCQ0JKLXl1elRoWW1JWVBtdncxZUMzZ3BEOFVHSEx2bUZ1NVJ6WU93Ym5CMXBDWkp5MWpQQi1JYWhlWFlqVEtZZVhjcXhWaWZpdlBsNUMxaEIzd3pyVk00bFl3LTJLY0lqRUVNU2swSlROR1Bvem5kVjFoX2xGQi1oeEFOOTFDVlBxTktlU0RMbVhZR1d1SFozWUVWZG5tQW0yYVduMA?oc=5)
+
+---
 
 ### [A pandemia pode voltar? Infectologista explica aumento dos casos de Covid-19](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEZnaHNPdWlUMTA0NmdkbzVvMTlpMWZpZ0pQQ1FlOFF5NUwzdHBHczZGZFN1Xzh6b0x4TWt4YzBEcl9sUmpNbno1MjBfV3d6R1AzbDljc0Z2Y05TMlBtbE16NFJnSFJuSUlkcWdkeUJOTVgtMUNfMERFX05QOV93ckFxMFpJQnNXbk40c0RibHhMeENFS0dEbmZvOXhqeFNjSHZVanU3N2l6b3hSS3pFSFkwaGplb2h5aEZHQw?oc=5)
 

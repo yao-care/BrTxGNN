@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre calvície (alopecia)"
+title: "Notícias sobre queda de cabelo (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre calvície (alopecia). 28 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre queda de cabelo (alopecia). 34 notícias, 16 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
-# Notícias sobre calvície (alopecia)
+# Notícias sobre queda de cabelo (alopecia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre calvície (alopecia)?">
-<strong>calvície (alopecia)</strong> tem atualmente <strong>28 notícias</strong> e 16 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre queda de cabelo (alopecia)?">
+<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>34 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «calvície» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «queda de cabelo» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -38,13 +38,61 @@ Esta página reúne as notícias de saúde mais recentes sobre «calvície» e l
 </ul>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (34)
+
+### [Lizzo revela transplante capilar após anos de vergonha com queda de cabelo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjhnc2RBMlE1WUlWdFJvejFfQjJoVGFRLW1pTlAtM25CSUVWTWZTOWpfcDh4UjdBS3JkYWhmRWloTXMyYkc0dUUyZkZXSzBKbHJpTllXWUkxMlFSSDRrb1NxX290Z2hWZ0VmUGhlemxOdHlMc182VFJkOTJYbWxMSnZJM19UNGgzb3Z3X1ZYZC1FWmZFYk1zY1FXRkRoQmRkb19yempBcjllaXpDYUNrdi1XSXVJUFNBVGc4?oc=5)
+
+2026-12-24
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjhnc2RBMlE1WUlWdFJvejFfQjJoVGFRLW1pTlAtM25CSUVWTWZTOWpfcDh4UjdBS3JkYWhmRWloTXMyYkc0dUUyZkZXSzBKbHJpTllXWUkxMlFSSDRrb1NxX290Z2hWZ0VmUGhlemxOdHlMc182VFJkOTJYbWxMSnZJM19UNGgzb3Z3X1ZYZC1FWmZFYk1zY1FXRkRoQmRkb19yempBcjllaXpDYUNrdi1XSXVJUFNBVGc4?oc=5)
+
+---
+
+### [Agência de Comunicação - Sem transplante capilar: conheça três alternativas para tratar a queda de cabelo masculina - Estadão Blue Studio](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWGcxd2ZhRlg1VjlydUExS2kyTnFURk9WT3l2LXB5RDdkd1h2aUVycmJraW1FdTdKSjRiclA2YTdTR0lzbF9VcEw2T0ItUXl1R2wwOC1UV3RwMWVPUm9ad0VKeXRFSmw1d3NHd0NxbHpKNHFwWDFRT1U1SDhPSzFkdGpHQzROWDVHa1BTell3T2FrZE9YV0gyS2ZMTkNDTUlLT1pQR1pSS1R2aWRXZTlFZm5hYUZ1aGtkYUZJOHk4SGdhdTQ3cUFONmpLX2hSSF9ndWJKSVphMklsT0ZLdkJkVmVYYkFJSS1oZDNwaDZsdGtpWHE2?oc=5)
+
+2026-12-24
+
+Fonte: [Estadão Blue Studio](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWGcxd2ZhRlg1VjlydUExS2kyTnFURk9WT3l2LXB5RDdkd1h2aUVycmJraW1FdTdKSjRiclA2YTdTR0lzbF9VcEw2T0ItUXl1R2wwOC1UV3RwMWVPUm9ad0VKeXRFSmw1d3NHd0NxbHpKNHFwWDFRT1U1SDhPSzFkdGpHQzROWDVHa1BTell3T2FrZE9YV0gyS2ZMTkNDTUlLT1pQR1pSS1R2aWRXZTlFZm5hYUZ1aGtkYUZJOHk4SGdhdTQ3cUFONmpLX2hSSF9ndWJKSVphMklsT0ZLdkJkVmVYYkFJSS1oZDNwaDZsdGtpWHE2?oc=5)
+
+---
+
+### [Lizzo faz transplante capilar após anos de queda de cabelo e revela insegurança](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEYwSlFkM3l2YWNXTklvS0dtT0o3X1hxV1VuRVMtbXNHd1pTV3dWVTkyTWhKTVFweFVqS2R1YlJ1c19tNHBPakJCMGxnQ080TkRQYkl6bnNPLUYyTVZQdnp3REpfU1FUa1pKeExWNmRpOVZGX1BYcDRMLUt0elNmeG02NVc2N2Vhc21oR1BZNkpTOUZ3ZGo0UUdJeXNkaUNBYkZvTmlXVDNuWmxNaDU0aGFyMTRlZC0wekNRTXN0N1hCQQ?oc=5)
+
+2026-12-24
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEYwSlFkM3l2YWNXTklvS0dtT0o3X1hxV1VuRVMtbXNHd1pTV3dWVTkyTWhKTVFweFVqS2R1YlJ1c19tNHBPakJCMGxnQ080TkRQYkl6bnNPLUYyTVZQdnp3REpfU1FUa1pKeExWNmRpOVZGX1BYcDRMLUt0elNmeG02NVc2N2Vhc21oR1BZNkpTOUZ3ZGo0UUdJeXNkaUNBYkZvTmlXVDNuWmxNaDU0aGFyMTRlZC0wekNRTXN0N1hCQQ?oc=5)
+
+---
+
+### [Queda de cabelo acentuada no verão: 4 loções fortalecedoras de raiz](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNV93THdVUmtXREVUT2pScDlOVzdWc0lUSFhkSGNNdkhvZ2E1NU9UWFNJSXVXN3dRQjFmMURYSkhRNEt4Sm1yMG1iSXFycnBSS0R2MHdqYlFlTkI0Qld4S2xDZmlFOVdSWkctNmI4TW5LdWdPZUxfMjVzbUo0ZW8tWXlXX0FtY0VoOGdfLVFhcmpnY3QxUzdYc1N4UzUxUnJfeXJSU19OT3BmRFd4LXdEcVBkNk1faHBvTlJwVUNyODFBYTRXME9tV2F6NGx3clVhOWxlOTNPYUM2Wjk0?oc=5)
+
+2026-12-24
+
+Fonte: [Globo](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNV93THdVUmtXREVUT2pScDlOVzdWc0lUSFhkSGNNdkhvZ2E1NU9UWFNJSXVXN3dRQjFmMURYSkhRNEt4Sm1yMG1iSXFycnBSS0R2MHdqYlFlTkI0Qld4S2xDZmlFOVdSWkctNmI4TW5LdWdPZUxfMjVzbUo0ZW8tWXlXX0FtY0VoOGdfLVFhcmpnY3QxUzdYc1N4UzUxUnJfeXJSU19OT3BmRFd4LXdEcVBkNk1faHBvTlJwVUNyODFBYTRXME9tV2F6NGx3clVhOWxlOTNPYUM2Wjk0?oc=5)
+
+---
+
+### [Garnier Fructis Strong Grow Shampoo impede a queda de cabelo - Segunda Base](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFJ0VGFfVTdiQ1lKMlRKQVNsakRGcWJaaWgtWEc4bEFtV3NLUXdzMGxyTmNEdy10emhxdFFfNGFXV1pFbEZ3cE9OTDE5cFJ0TTdjNnZ0eE9LUE9RRXNGMGxEV3NTVHA1d25yM3g1WW15T1lpSFNERi1fUXA4bVpSVmtPRm1nY2s2QlVEY0JaUjczWFdTdkQwRkgyWnI4RmdIWGVRSUNRQ1hIckFJNXpHNzZR?oc=5)
+
+2026-12-24
+
+Fonte: [Segunda Base](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFJ0VGFfVTdiQ1lKMlRKQVNsakRGcWJaaWgtWEc4bEFtV3NLUXdzMGxyTmNEdy10emhxdFFfNGFXV1pFbEZ3cE9OTDE5cFJ0TTdjNnZ0eE9LUE9RRXNGMGxEV3NTVHA1d25yM3g1WW15T1lpSFNERi1fUXA4bVpSVmtPRm1nY2s2QlVEY0JaUjczWFdTdkQwRkgyWnI4RmdIWGVRSUNRQ1hIckFJNXpHNzZR?oc=5)
+
+---
 
 ### [Pílula experimental contra calvície alcança resultados positivos em testes de fase 3 nos EUA - Porto Alegre 24 Horas](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTNYX3NlNGVNSWJWU0JlSjltZ2hCTy10WDduV3ZtbmY2eUtwd0hScks2S1ZEdW51bUVLMmkxNzVUX0JyZWNJLVpTbHhlMDdDQjdHLTZiTkhITVRET0hBSXVReGRvRWdDNXNnNng0Z29NT2pYbXNVWFplakJzSHZmMWtzMVZXYVAzblB5UEQxcWMzUFc4V0cxWjdyU0FPNnRKRXJMRUdWNHJDWFpYMEpsUUdHMGZmaFpEc0JySnc2bFNhUlNuWUdNQ2M4cUtTQQ?oc=5)
 
 2026-12-23
 
 Fonte: [Porto Alegre 24 Horas](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTNYX3NlNGVNSWJWU0JlSjltZ2hCTy10WDduV3ZtbmY2eUtwd0hScks2S1ZEdW51bUVLMmkxNzVUX0JyZWNJLVpTbHhlMDdDQjdHLTZiTkhITVRET0hBSXVReGRvRWdDNXNnNng0Z29NT2pYbXNVWFplakJzSHZmMWtzMVZXYVAzblB5UEQxcWMzUFc4V0cxWjdyU0FPNnRKRXJMRUdWNHJDWFpYMEpsUUdHMGZmaFpEc0JySnc2bFNhUlNuWUdNQ2M4cUtTQQ?oc=5)
+
+---
+
+### [Mounjaro e queda de cabelo: médica explica quando investigar e quais cuidados ajudam](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWFd5dlFZYTNKaHo4VWE1OEFOMzl1bEZxemZlbDdrX0doaEZJYjkyQ0F4SWdLZzZZa0RnM29oSVlfcE10MkI0LVNOanJySDdmcjV3Rk5tb3lHSTl3UHNiWmhHX180LW54WEtJdXNqRTJtcDZybUFmYld0MHMwM0tTbU1LVTdhT1NZakJVTDg3eEhxUkpPSWxheUJuWkp6c0dQMXNUMndqTE1WdFI4YnJHM3JXVGFBMUgwbXVTdE1UTEFWWkFTaklhSUZjekNuRUN6dzNZ?oc=5)
+
+2026-12-22
+
+Fonte: [R7](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWFd5dlFZYTNKaHo4VWE1OEFOMzl1bEZxemZlbDdrX0doaEZJYjkyQ0F4SWdLZzZZa0RnM29oSVlfcE10MkI0LVNOanJySDdmcjV3Rk5tb3lHSTl3UHNiWmhHX180LW54WEtJdXNqRTJtcDZybUFmYld0MHMwM0tTbU1LVTdhT1NZakJVTDg3eEhxUkpPSWxheUJuWkp6c0dQMXNUMndqTE1WdFI4YnJHM3JXVGFBMUgwbXVTdE1UTEFWWkFTaklhSUZjekNuRUN6dzNZ?oc=5)
 
 ---
 

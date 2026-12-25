@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 35 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 36 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>35 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>36 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (35)
+## Notícias relacionadas (36)
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 
@@ -61,6 +61,14 @@ Fonte: [Folha BV](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFhIN0J6Z
 2026-12-22
 
 Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVp1bEVlb2pfMlROdTRYYUJRTmYwRTRhVUcyYVJDMnBCZlJMNnF2N2FvckUtSjVkbGVSSjNYSWREUGh5Y3d4aTg4MWFCZ01JQVJnc0ozVzRVOHVLZFlqel90dGs4NFdnaVViUjVqOXZfdUFsb1F4cW55WWhNYjZPTm1lVUg0V3JDYllFQ3EwcmVHYUpRT05KSEFxdV9NTEdBZDNFR2wyVk5pMjF6ZU1xQkIweDR6MkdGaFQ1c3BXaDFtb3R0dXBGazMzN0lXZw?oc=5)
+
+---
+
+### [Guiné: a planta usada na Amazônia contra dor e ansiedade que só foi testada em humanos uma vez - Portal do Holanda](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0c0Z0ZZQU82cWQ1R3VGZEpiVE52eVBPNVVqYXNCVGp2dHNPajRPcEJGT2NBMUNDX3pBRFliQW1KSFJtbDBWQnQwUVVVc05FbjBYc1lyUURrcXVlMW5XcWhHSEJQVVhBZXE0UW5ITGxyM3NHZHZMS2JfZjZlajV5enFfcFFwajNfUDdmejBNSDQxVUdueDdmTWtzTU9sRzJJZ3Z6bi01RTFoZ1dyMGRDYjlxaG5kVDVUNGprWS1OY0lNUVJZd2V2dmVYLXJCQmdGMW9WbDkyWTAxVFQ0aDUwczdQTi16LVU?oc=5)
+
+2026-12-22
+
+Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0c0Z0ZZQU82cWQ1R3VGZEpiVE52eVBPNVVqYXNCVGp2dHNPajRPcEJGT2NBMUNDX3pBRFliQW1KSFJtbDBWQnQwUVVVc05FbjBYc1lyUURrcXVlMW5XcWhHSEJQVVhBZXE0UW5ITGxyM3NHZHZMS2JfZjZlajV5enFfcFFwajNfUDdmejBNSDQxVUdueDdmTWtzTU9sRzJJZ3Z6bi01RTFoZ1dyMGRDYjlxaG5kVDVUNGprWS1OY0lNUVJZd2V2dmVYLXJCQmdGMW9WbDkyWTAxVFQ0aDUwczdQTi16LVU?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre choque anafilático (anaphylaxis)"
+title: "Notícias sobre reação anafilática (anaphylaxis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre choque anafilático (anaphylaxis). 2 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre reação anafilática (anaphylaxis). 3 notícias, 7 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Notícias sobre choque anafilático (anaphylaxis)
+# Notícias sobre reação anafilática (anaphylaxis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre choque anafilático (anaphylaxis)?">
-<strong>choque anafilático (anaphylaxis)</strong> tem atualmente <strong>2 notícias</strong> e 7 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre reação anafilática (anaphylaxis)?">
+<strong>reação anafilática (anaphylaxis)</strong> tem atualmente <strong>3 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «choque anafilático» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «reação anafilática» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «choque anafilá
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Tomar um banho frio pode desencadear uma reação anafilática em pessoas com urticária ao frio.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
+
+---
 
 ### [O frio intenso pode causar acronecrose das extremidades e choque anafilático em pessoas com doenças autoimunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
 

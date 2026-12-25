@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre esquizofrenia (schizophrenia)"
+title: "Notícias sobre psicose (schizophrenia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre esquizofrenia (schizophrenia). 3 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre psicose (schizophrenia). 4 notícias, 4 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# Notícias sobre esquizofrenia (schizophrenia)
+# Notícias sobre psicose (schizophrenia)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tem atualmente <strong>3 notícias</strong> e 4 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre psicose (schizophrenia)?">
+<strong>psicose (schizophrenia)</strong> tem atualmente <strong>4 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «esquizofrenia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «psicose» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «esquizofrenia»
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [A susceptível interacção entre psicose e IA - 24 Notícias](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlpaZXM3WWs5RlhwY08xQ3R0MGxnQXZ0UWROd0tHSEVjSmRRSHU1eU5WajFQYXA5azRfWENhRTREdVYxOVAyVUpEcHdKZFozYUNrNU04UFZNaFNfcnMxZExXTzF3Z05WQU5MVDlVZUlqRlVabzJLMTBJLWN1eEgxdUE1aGtqQVN5UjBtbDItUQ?oc=5)
+
+2026-12-18
+
+Fonte: [24 Notícias](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlpaZXM3WWs5RlhwY08xQ3R0MGxnQXZ0UWROd0tHSEVjSmRRSHU1eU5WajFQYXA5azRfWENhRTREdVYxOVAyVUpEcHdKZFozYUNrNU04UFZNaFNfcnMxZExXTzF3Z05WQU5MVDlVZUlqRlVabzJLMTBJLWN1eEgxdUE1aGtqQVN5UjBtbDItUQ?oc=5)
+
+---
 
 ### [Justiça garante jornada reduzida a servidora para cuidar da mãe com esquizofrenia - Chuville Notícias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3RmLW1QMFFpX283VFRtNUVKVkRaZ0ZkSUFLYVpJcVZvSklLY3o5Ump6b1ZJZF9PaTl0cFA0Q3JyRnpHVHN5Y001TmhDckU1N3RseWQyeFB1MUdRd3lVeV9oQnd2Mkp6S0l2MXlya3M2WXYyZmxGNzBza1d4eFdYbWZjOHVtQ1R6WGd5V29ldWQ0NVJBdUlvUTVMMWRuWFhSV3JkWkgzc182R09rM3VJ?oc=5)
 
