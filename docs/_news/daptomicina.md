@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Daptomicina. 9 indicações previstas."
 permalink: /news/daptomicina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Daptomicina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Daptomicina?">
-<strong>Daptomicina</strong> tem atualmente <strong>46 notícias</strong> e 9 indicações previstas.
+<strong>Daptomicina</strong> tem atualmente <strong>47 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Daptomicina com as no
 <p><a href="{{ '/drugs/daptomicina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (46)
+## Notícias relacionadas (47)
+
+### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+---
 
 ### [O Juke de 2027 não leva uma gota de gasolina](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
 

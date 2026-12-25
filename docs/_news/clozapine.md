@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>41 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>43 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (41)
+## Notícias relacionadas (43)
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 
@@ -70,6 +70,26 @@ Fonte: [istoae.com.br](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5O
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+---
+
+### [Por que o fim de ano pode pesar mais para quem tem Transtorno do Déficit de Atenção e Hiperatividade - Bem Paraná](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFlval9rUUtvcmtfdlRiQWx0UjRtQ3pWNzB4ZThULTBTU2lqcHl3OV9Fd00xR2VycnlYVGVDMUdNdnhNRjVCcjhqYjhnQjZrZ045TWxWMDNYUUlGNHRLUHIyZG1kM1hnYmV1QWU4MXE5NTMxUWgtX1I1OUtEMkZHZjBQQ0liR2xwbXNndFJEUFVuY21RcXJZZDVWRk5Jd3ZkZGhfbDZBd09JVFJnSjI1c1lwYmdBWVhqQWdxRG80X3FkaGk0SHlKMGRkUXZfeUNlOW10SHp4aGE0ZFVpdWhz0gHkAUFVX3lxTFBVcTR1U1JWWDJnNE91Tl9rbzNMNUhfN1NjdXpQS1FPMVh0VFVkVndNN2RLNlhvMmQweFpsQl9Xb2tPWDZTZjNwUVVfNlhma0M4d0E2UzRycTJSbjVMeVZBc1gwRzhZUmlTMDlveTEzYXVvN1Q1RlE3UVp1U0JCdmxJNG9CU2syakpoaUtjSDVNTk1oYThtR0t3Z3VzOUZ4R2J0czBGUko2SDVPYzRoQzQtMjJRZnNVeGxHbXIzUDB1YmNyb29DNjlteVZpcVoyNjhEeFoyUTVjU05iTjgwMzBGMFNyOQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">déficit de atenção e hiperatividade</span>
+
+<span class="news-basis">Relação: “déficit de atenção e hiperatividade” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFlval9rUUtvcmtfdlRiQWx0UjRtQ3pWNzB4ZThULTBTU2lqcHl3OV9Fd00xR2VycnlYVGVDMUdNdnhNRjVCcjhqYjhnQjZrZ045TWxWMDNYUUlGNHRLUHIyZG1kM1hnYmV1QWU4MXE5NTMxUWgtX1I1OUtEMkZHZjBQQ0liR2xwbXNndFJEUFVuY21RcXJZZDVWRk5Jd3ZkZGhfbDZBd09JVFJnSjI1c1lwYmdBWVhqQWdxRG80X3FkaGk0SHlKMGRkUXZfeUNlOW10SHp4aGE0ZFVpdWhz0gHkAUFVX3lxTFBVcTR1U1JWWDJnNE91Tl9rbzNMNUhfN1NjdXpQS1FPMVh0VFVkVndNN2RLNlhvMmQweFpsQl9Xb2tPWDZTZjNwUVVfNlhma0M4d0E2UzRycTJSbjVMeVZBc1gwRzhZUmlTMDlveTEzYXVvN1Q1RlE3UVp1U0JCdmxJNG9CU2syakpoaUtjSDVNTk1oYThtR0t3Z3VzOUZ4R2J0czBGUko2SDVPYzRoQzQtMjJRZnNVeGxHbXIzUDB1YmNyb29DNjlteVZpcVoyNjhEeFoyUTVjU05iTjgwMzBGMFNyOQ?oc=5)
+
+---
+
+### [Janones revela que tem TDAH e interrompe o banho por causa de som](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnlsNi1QZFJXM0tHTEdrN2FHLVFKR3lQWTFfSFVqWk1ZX1lkeHJzb0o0b1oydmJYUnRsdlYteVRTMlUxN282U21LRXE5UW4yUWM5MUpRaGp4MlJ1dFlXOElNcU5sR0xRdmpoT1E0b3UxUy1NRktoUEpycnFSSWh6Zlh3Z3ltQ1RVcFczNEZkaFJtZ0I0bW1JM1NLYmt3VDFSMGJPZkpjbnF1Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnlsNi1QZFJXM0tHTEdrN2FHLVFKR3lQWTFfSFVqWk1ZX1lkeHJzb0o0b1oydmJYUnRsdlYteVRTMlUxN282U21LRXE5UW4yUWM5MUpRaGp4MlJ1dFlXOElNcU5sR0xRdmpoT1E0b3UxUy1NRktoUEpycnFSSWh6Zlh3Z3ltQ1RVcFczNEZkaFJtZ0I0bW1JM1NLYmt3VDFSMGJPZkpjbnF1Zw?oc=5) · [bra1.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGk2aGNVWnA5cFR0WktzMlJDcEVlMURaa2Y2U3dpV3hPOXl6Qy1aeEloUXkwTUR1eWJ4T1hvWW9zakk4ZWctUmI4ZlFqbnhtcDdwUkhTYXBRbklRalJ2U19TVVI0VENiZ1JmRDUyVDZrWVl3cmVBMG5MWnFWS2NHUVRyd2ItdEZjTmJKdXd0OG1scVRtbkdEM21CekNuTGdoR25DNU1uWnZqMm52ZG5F?oc=5)
 
 ---
 

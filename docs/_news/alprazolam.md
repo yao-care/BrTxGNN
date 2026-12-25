@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ALPRAZOLAM?">
-<strong>ALPRAZOLAM</strong> tem atualmente <strong>43 notícias</strong> e 2 indicações previstas.
+<strong>ALPRAZOLAM</strong> tem atualmente <strong>42 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para ALPRAZOLAM com as not
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (43)
+## Notícias relacionadas (42)
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 
@@ -453,16 +453,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUt
 <span class="news-basis">Relação: “ansiedade” → indicação original</span>
 
 Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
-
----
-
-### [Respirar devagar pode acalmar o cérebro? Estudo revela conexão entre nariz e ansiedade - O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2NhQk5rZ0szYTVqdTBrNUJQRWlTNmZ0Uk9Qa1d6UlNhblN0b1pEU1Y4b2NIM0tNdi0wd0lIQlp5eG4tSEJvWWJaWjVtTGZLczdIcko4U3gxMHF4MGhhS3Bpb1UtVHg1Ym1iQ2M3bUlOM2IwVnFMT2F1enpTUXFXSkh5ckdkeHBDOXdEOGUxSS1JUnRuRm1RV3pocGI0T3dLSkFtb3Q5ZkhFblBsclIycDdydkpWNll1LTdoUHctOXF6QzBQUmFZdFJGemtLTlpXdljSAecBQVVfeXFMTzN3elhIdS1vWDFfRUJTSG1Cblp2VHdxMGNGUUhlb3FVa2M5cUJvZ29Ra2RsZFJXd0dIZVNEOFMwWmNva2Z2Z2VJclFLTEJKcUFSdDE0cXZWVm1tbHM5MzlseGVwNmw0WDBiQzQ3V1NBM0ZFS0ExYzFNVG82U25vRWhZeXBReDR3LUpONDA4c3hzX05WZjlwX1VOek80S0VwanBvZEZJcjB3RVBJN2JMTTFiNlR0YnAxSDZkNkNUckxJTWY2enZfSzNBcFdNWnFiZlpuR25OamtXRmt5WUV2MnEzSlM2R3ow?oc=5)
-
-2026-11-25 <span class="news-indication-tag">ansiedade</span>
-
-<span class="news-basis">Relação: “ansiedade” → indicação original</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV2J3R19kM2NhQk5rZ0szYTVqdTBrNUJQRWlTNmZ0Uk9Qa1d6UlNhblN0b1pEU1Y4b2NIM0tNdi0wd0lIQlp5eG4tSEJvWWJaWjVtTGZLczdIcko4U3gxMHF4MGhhS3Bpb1UtVHg1Ym1iQ2M3bUlOM2IwVnFMT2F1enpTUXFXSkh5ckdkeHBDOXdEOGUxSS1JUnRuRm1RV3pocGI0T3dLSkFtb3Q5ZkhFblBsclIycDdydkpWNll1LTdoUHctOXF6QzBQUmFZdFJGemtLTlpXdljSAecBQVVfeXFMTzN3elhIdS1vWDFfRUJTSG1Cblp2VHdxMGNGUUhlb3FVa2M5cUJvZ29Ra2RsZFJXd0dIZVNEOFMwWmNva2Z2Z2VJclFLTEJKcUFSdDE0cXZWVm1tbHM5MzlseGVwNmw0WDBiQzQ3V1NBM0ZFS0ExYzFNVG82U25vRWhZeXBReDR3LUpONDA4c3hzX05WZjlwX1VOek80S0VwanBvZEZJcjB3RVBJN2JMTTFiNlR0YnAxSDZkNkNUckxJTWY2enZfSzNBcFdNWnFiZlpuR25OamtXRmt5WUV2MnEzSlM2R3ow?oc=5)
 
 ---
 

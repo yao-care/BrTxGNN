@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre psoríase (psoriasis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre psoríase (psoriasis). 6 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre psoríase (psoriasis). 7 notícias, 1 medicamentos relacionados."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre psoríase (psoriasis)?">
-<strong>psoríase (psoriasis)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
+<strong>psoríase (psoriasis)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «psoríase» e l
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
 
 ### [Tratamento de psoríase passa a ter opção oral - Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza2stMWhiNzNqYW5qNzUxbU9xWlBHTmN6NEI1U2NaaVhwclZZTDBScE1aOHFvUHZZQUJQVXNyS1hwc0xDLXE4Z3VLNmRnaHFPWW9teW9wUV9hdjVGdWtPUGJOUmxCelVjcThobW9qUVdKUm1QZ0VB0gF_QVVfeXFMUGc2amlwX2dBdTJTN1o1VVNQTm95S1VneHZ2NGJzUGN4N1Zmc3dLVzVfTXMtTFh2S0J6MEQ5cWdSWXVDbmVMbmRwa0Q4bGs2WjNmSS1va3NWTlBiVzQxX3U5NkVLdGp5dko1ZUg1Q1FGZTA4RVR2bENtQlFtd3phaw?oc=5)
 
@@ -45,6 +45,14 @@ Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza
 2026-12-23
 
 Fonte: [Portal Imbiara](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkJ5OFo1bVctdVZzbTRTMll6djV0WllfNVhjcnlYUlo5THZET2FPdG1RQUhHMjlkUS1vaWc3a2VKM0Q2RWtEM3Fzb1IzRldzNWNrOGFQSU9VeXM5U2p2N2NpX092Z1JjVDNILV93M3VERnNIYmF0YzJONmlzb29hN01SZzVvSmpCbzYxcFRFNmtDNWNZNVd5Y2NzdERjdlNXZ28tdU5SUERjdmRlM0JLTFBpWlhoeTBpUkpLSTMxNFpDR1hzWUlQZEtPSWJodEhZQTdlRVFDam1maUR4ZTE0c1g2Y1pXTWFWUTRqRkxR?oc=5)
+
+---
+
+### [7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5)
+
+2026-12-22
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5)
 
 ---
 

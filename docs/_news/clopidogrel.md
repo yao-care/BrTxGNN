@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clopidogrel. 7 indicações previstas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Notícias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>17 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>18 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+---
 
 ### [Meu trabalho pode estar causando tendinite? - Faculdade de Medicina da UFMG](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zMHd6eHE3RC12c29hLWFGMWI2cmdsUkd4SFNuQk5YaTV4S3dqNnBkY01VanRFWEJrajJlcTAtaUk2RG9CckZqUjZWNEI4RFFWeFhKMHpyWVEtU2FIYTNLaHRCUEFnaWwwczEwM1B1dHhMMFh0TzVTYlg1Q1E?oc=5)
 

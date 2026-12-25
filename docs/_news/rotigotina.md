@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>24 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <li><strong>Nível de evidência</strong>: L5</li>
 <li><strong>Indicações previstas (10)</strong>:<ul>
 <li>Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 psicose</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 esquizofrenia</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 
@@ -71,6 +71,26 @@ Fonte: [istoae.com.br](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeU5O
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Sou Mais Pop](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GX1RwRS1fRlItVzlGMG9iczRoLWZxQlA1N05zS2RmWW40RkhQU2pUVkc5NDktbHhqdTBXVnVXT2lfdVFpYmxSRkNtX3BLeVBTbEFGTm9URGJxU2FQX2N3ckYwYU9QMGlJU0FIQndvYm1uandaVy12bnplUDgtYms?oc=5)
+
+---
+
+### [Por que o fim de ano pode pesar mais para quem tem Transtorno do Déficit de Atenção e Hiperatividade - Bem Paraná](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFlval9rUUtvcmtfdlRiQWx0UjRtQ3pWNzB4ZThULTBTU2lqcHl3OV9Fd00xR2VycnlYVGVDMUdNdnhNRjVCcjhqYjhnQjZrZ045TWxWMDNYUUlGNHRLUHIyZG1kM1hnYmV1QWU4MXE5NTMxUWgtX1I1OUtEMkZHZjBQQ0liR2xwbXNndFJEUFVuY21RcXJZZDVWRk5Jd3ZkZGhfbDZBd09JVFJnSjI1c1lwYmdBWVhqQWdxRG80X3FkaGk0SHlKMGRkUXZfeUNlOW10SHp4aGE0ZFVpdWhz0gHkAUFVX3lxTFBVcTR1U1JWWDJnNE91Tl9rbzNMNUhfN1NjdXpQS1FPMVh0VFVkVndNN2RLNlhvMmQweFpsQl9Xb2tPWDZTZjNwUVVfNlhma0M4d0E2UzRycTJSbjVMeVZBc1gwRzhZUmlTMDlveTEzYXVvN1Q1RlE3UVp1U0JCdmxJNG9CU2syakpoaUtjSDVNTk1oYThtR0t3Z3VzOUZ4R2J0czBGUko2SDVPYzRoQzQtMjJRZnNVeGxHbXIzUDB1YmNyb29DNjlteVZpcVoyNjhEeFoyUTVjU05iTjgwMzBGMFNyOQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">déficit de atenção e hiperatividade</span>
+
+<span class="news-basis">Relação: “déficit de atenção e hiperatividade” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFlval9rUUtvcmtfdlRiQWx0UjRtQ3pWNzB4ZThULTBTU2lqcHl3OV9Fd00xR2VycnlYVGVDMUdNdnhNRjVCcjhqYjhnQjZrZ045TWxWMDNYUUlGNHRLUHIyZG1kM1hnYmV1QWU4MXE5NTMxUWgtX1I1OUtEMkZHZjBQQ0liR2xwbXNndFJEUFVuY21RcXJZZDVWRk5Jd3ZkZGhfbDZBd09JVFJnSjI1c1lwYmdBWVhqQWdxRG80X3FkaGk0SHlKMGRkUXZfeUNlOW10SHp4aGE0ZFVpdWhz0gHkAUFVX3lxTFBVcTR1U1JWWDJnNE91Tl9rbzNMNUhfN1NjdXpQS1FPMVh0VFVkVndNN2RLNlhvMmQweFpsQl9Xb2tPWDZTZjNwUVVfNlhma0M4d0E2UzRycTJSbjVMeVZBc1gwRzhZUmlTMDlveTEzYXVvN1Q1RlE3UVp1U0JCdmxJNG9CU2syakpoaUtjSDVNTk1oYThtR0t3Z3VzOUZ4R2J0czBGUko2SDVPYzRoQzQtMjJRZnNVeGxHbXIzUDB1YmNyb29DNjlteVZpcVoyNjhEeFoyUTVjU05iTjgwMzBGMFNyOQ?oc=5)
+
+---
+
+### [Janones revela que tem TDAH e interrompe o banho por causa de som](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnlsNi1QZFJXM0tHTEdrN2FHLVFKR3lQWTFfSFVqWk1ZX1lkeHJzb0o0b1oydmJYUnRsdlYteVRTMlUxN282U21LRXE5UW4yUWM5MUpRaGp4MlJ1dFlXOElNcU5sR0xRdmpoT1E0b3UxUy1NRktoUEpycnFSSWh6Zlh3Z3ltQ1RVcFczNEZkaFJtZ0I0bW1JM1NLYmt3VDFSMGJPZkpjbnF1Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnlsNi1QZFJXM0tHTEdrN2FHLVFKR3lQWTFfSFVqWk1ZX1lkeHJzb0o0b1oydmJYUnRsdlYteVRTMlUxN282U21LRXE5UW4yUWM5MUpRaGp4MlJ1dFlXOElNcU5sR0xRdmpoT1E0b3UxUy1NRktoUEpycnFSSWh6Zlh3Z3ltQ1RVcFczNEZkaFJtZ0I0bW1JM1NLYmt3VDFSMGJPZkpjbnF1Zw?oc=5) · [bra1.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGk2aGNVWnA5cFR0WktzMlJDcEVlMURaa2Y2U3dpV3hPOXl6Qy1aeEloUXkwTUR1eWJ4T1hvWW9zakk4ZWctUmI4ZlFqbnhtcDdwUkhTYXBRbklRalJ2U19TVVI0VENiZ1JmRDUyVDZrWVl3cmVBMG5MWnFWS2NHUVRyd2ItdEZjTmJKdXd0OG1scVRtbkdEM21CekNuTGdoR25DNU1uWnZqMm52ZG5F?oc=5)
 
 ---
 
@@ -261,16 +281,6 @@ Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxP
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
-
----
-
-### [A doença rara que levou influenciadora a clínica psiquiátrica por 2 meses: 'Fui rotulada como psicótica por ser mulher'](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndGZpckJESTdWYkZ3eXBkLTBrZldNS29iN0xJLVRXcEw1aHZ5UkdKc2Y3WWh3QmlleGUxNlRhb0FuQUhxclduQnNwM0xaQkdQUy0yX3BDNzZHSTlsQ2EzMmNzVdIBaEFVX3lxTE1WczZ0dUg4UGJTWGd2MlpoS2MwWWEycG5PU1BjOE1iWWdsRWowZHNtMlBTOXVrd2RjaE5Fbl9lNXdIbHpxNW8xMm54MWZiZTZmY3puU1FCamljQ0hCbW9DX2d0XzhXVF9K?oc=5)
-
-2026-11-25 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">psicose</span>
-
-<span class="news-basis">Relação: “psicose” → indicação prevista «schizophrenia» (L5)</span>
-
-Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndGZpckJESTdWYkZ3eXBkLTBrZldNS29iN0xJLVRXcEw1aHZ5UkdKc2Y3WWh3QmlleGUxNlRhb0FuQUhxclduQnNwM0xaQkdQUy0yX3BDNzZHSTlsQ2EzMmNzVdIBaEFVX3lxTE1WczZ0dUg4UGJTWGd2MlpoS2MwWWEycG5PU1BjOE1iWWdsRWowZHNtMlBTOXVrd2RjaE5Fbl9lNXdIbHpxNW8xMm54MWZiZTZmY3puU1FCamljQ0hCbW9DX2d0XzhXVF9K?oc=5)
 
 ---
 

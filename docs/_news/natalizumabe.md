@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Natalizumabe?">
-<strong>Natalizumabe</strong> tem atualmente <strong>9 notícias</strong> e 5 indicações previstas.
+<strong>Natalizumabe</strong> tem atualmente <strong>10 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Natalizumabe com as n
 <p><a href="{{ '/drugs/natalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (10)
 
 ### [Tratamento de psoríase passa a ter opção oral - Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza2stMWhiNzNqYW5qNzUxbU9xWlBHTmN6NEI1U2NaaVhwclZZTDBScE1aOHFvUHZZQUJQVXNyS1hwc0xDLXE4Z3VLNmRnaHFPWW9teW9wUV9hdjVGdWtPUGJOUmxCelVjcThobW9qUVdKUm1QZ0VB0gF_QVVfeXFMUGc2amlwX2dBdTJTN1o1VVNQTm95S1VneHZ2NGJzUGN4N1Zmc3dLVzVfTXMtTFh2S0J6MEQ5cWdSWXVDbmVMbmRwa0Q4bGs2WjNmSS1va3NWTlBiVzQxX3U5NkVLdGp5dko1ZUg1Q1FGZTA4RVR2bENtQlFtd3phaw?oc=5)
 
@@ -66,6 +66,16 @@ Fonte: [Portal Imbiara](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkJ
 <span class="news-basis">Relação: “bronquite” → indicação prevista «Bronquite (bronchitis)» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
+
+---
+
+### [7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “psoríase” → indicação prevista «psoriasis» (L5)</span>
+
+Fonte: [BBC](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5)
 
 ---
 
