@@ -73,6 +73,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [42760727](https://pubmed.ncbi.nlm.nih.gov/42760727/) | 2026 | Relato de caso | Medicine | Carcinoma NUT nasal com respostas repetidas durante tratamento multimodal com radioterapia; evidência limitada para este cenário |
 | [18706663](https://pubmed.ncbi.nlm.nih.gov/18706663/) | 2009 | Relato de caso | Neuro-Chirurgie | Criptococose neuromeníngea atípica em paciente imunocomprometido tratado por glioma pontino; pouca relação direta com a doença prevista |
 
+<!-- review:begin br-lt-20261225-temozolomida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Temozolomida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01480479](https://clinicaltrials.gov/study/NCT01480479) | Phase III Study of Rindopepimut/GM-CSF in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 745 | Hospital Mae de Deus-Centro de Pesquisa em Oncologia Clinica · Centro de Pesquisas Clinicas da Fundação Dr Amaral Carvalho · Fundação Faculdade Regional de Medicina de de São José do Rio Preto - Hospital de Base e mais 5 | 2011-11 – 2016-11 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | Liga Norte Riograndense Contra o Câncer /ID# 143878 · Hospital Sao Lucas da PUCRS /ID# 143879 · Fundacao Pio XII - Hospital de Cancer de Barretos /ID# 143876 e mais 2 | 2015-01-04 – 2022-04-04 |
+| [NCT00395070](https://clinicaltrials.gov/study/NCT00395070) | A Phase 3 Pivotal Trial Comparing Allovectin-7® Alone vs Chemotherapy Alone in Patients With Stage 3 or Stage 4 Melanoma | Phase 3 | Completed | 390 | Location #102 · Location #99 · Location #101 e mais 5 | 2006-10 – 2013-07 |
+| [NCT02685605](https://clinicaltrials.gov/study/NCT02685605) | Intraoperative Radiotherapy in Newly Diagnosed Glioblastoma Multiforme | Phase 3 | Active Not Recruiting | 314 | Hospital Alemão Oswaldo Cruz | 2016-12-09 – 2026-06 |
+| [NCT07104032](https://clinicaltrials.gov/study/NCT07104032) | IGNITE: Study of Tirabrutinib vs Rituximab and Temozolomide for Relapsed/Refractory Primary Central Nervous System Lymphoma (PCNSL) | Phase 3 | Recruiting | 132 | Hospital de Clínicas de Porto Alegre, Centro de Pesquisa Clinica · Hospital São Lucas Copacabana, Ímpar Serviços Hospitalares SA · Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein | 2026-06-12 – 2029-12 |
+| [NCT00761280](https://clinicaltrials.gov/study/NCT00761280) | Efficacy and Safety of AP 12009 in Patients With Recurrent or Refractory Anaplastic Astrocytoma or Secondary Glioblastoma | Phase 3 | Terminated | 27 | Hospital de Câncer de Barretos · Centro Goiano de Oncologia (CGO) · Hospital Sao Vicente de Paulo e mais 3 | 2008-12 – 2012-06 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Local Institution - 0260 · ONCOSITE - Centro de Pesquisa Clinica em Oncologia · Local Institution - 0379 e mais 12 | 2019-08-09 – 2029-08-25 |
+| [NCT01506609](https://clinicaltrials.gov/study/NCT01506609) | Study Evaluating Efficacy And Tolerability Of Veliparib in Combination With Temozolomide (TMZ) or In Combination With Carboplatin and Paclitaxel Versu… | Phase 2 | Completed | 294 | Hospital Bruno Born / Sociedade Beneficencia e Caridade de Lajeado /ID# 65247 · Irmandade da Santa Casa de /ID# 65244 · Hospital de Clinicas de Porto Alegre /ID# 65242 | 2012-01-23 – 2020-09-02 |
+| [NCT00338130](https://clinicaltrials.gov/study/NCT00338130) | Randomised Study to Compare the Efficacy of AZD6244 vs TMZ | Phase 2 | Completed | 239 | Research Site | 2006-07 – 2013-07 |
+| [NCT03709680](https://clinicaltrials.gov/study/NCT03709680) | Study Of Palbociclib Combined With Chemotherapy In Pediatric Patients With Recurrent/Refractory Solid Tumors | Phase 2 | Completed | 128 | Hospital Pequeno Príncipe / Associação Hospitalar de Proteção à Infância · Hospital Pequeno Príncipe · Hospital de Clinicas de Porto Alegre e mais 2 | 2019-05-24 – 2025-08-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-temozolomida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -122,7 +145,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Temozolomida têm 26 registros: 18 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Temozolomida têm 26 registros: 18 vigente(s) e 8 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -138,7 +161,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |
 | Empresa detentora | mais 3 itens | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-temozolomida-1 -->
 
@@ -169,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

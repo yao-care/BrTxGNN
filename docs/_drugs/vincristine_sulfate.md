@@ -69,6 +69,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-vincristine_sulfate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Vincristine Sulfate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | NOHC - Núcleo de Oncologia e Hematologia do Ceará · Hospital das Clinicas - UFRGS · Hospital Amaral Carvalho | 2019-02-26 – 2023-01-25 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Hospital Mae de Deus · Hospital Sao Lucas - PUCRS · Centro de Pesquisas Oncologicas - CEPON e mais 2 | 2011-07-26 – 2018-01-31 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | DF Star /ID# 260844 · Oncocentro de Minas Gerais /ID# 260973 · Hospital Erasto Gaertner /ID# 260871 e mais 7 | 2024-02-05 – 2037-11 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | CEONC ( Site 0412) · Hospital Erasto Gaertner ( Site 0401) · Liga Norte Riograndense Contra o Cancer ( Site 0407) e mais 6 | 2025-01-27 – 2032-03-29 |
+| [NCT03274492](https://clinicaltrials.gov/study/NCT03274492) | A Study Comparing the Efficacy and Safety of Polatuzumab Vedotin With Rituximab-Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituximab… | Phase 3 | Completed | 1000 | Hospital Erasto Gaertner · Hospital de Clínicas de Porto Alegre X · Centro de Hematologia e Hemoterapia - HEMOCENTRO UNICAMP e mais 1 | 2017-11-16 – 2026-04-30 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | Ensino e Terapia de Inovacao Clinica Amo (Etica) · Hospital Sirio Libanes Brasilia · Instituto Mario Penna de Ensino Pesquisa e Inovacao e mais 18 | 2023-12-13 – 2029-09-12 |
+| [NCT05578976](https://clinicaltrials.gov/study/NCT05578976) | A Study to Evaluate Change in Disease Activity of Subcutaneous (SC) Epcoritamab Combined With Intravenous and Oral Rituximab, Cyclophosphamide, Doxoru… | Phase 3 | Active Not Recruiting | 900 | Hospital de Clinicas da Universidade Federal do Parana /ID# 226027 · Hospital Erasto Gaertner /ID# 262593 · Instituto Nacional de Cancer (INCA) /ID# 226026 e mais 7 | 2023-02-08 – 2029-12 |
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0255 · Local Institution - 0297 · Local Institution - 0256 e mais 16 | 2024-06-19 – 2029-06-26 |
+| [NCT01855750](https://clinicaltrials.gov/study/NCT01855750) | A Study of the Bruton's Tyrosine Kinase Inhibitor, PCI-32765 (Ibrutinib), in Combination With Rituximab, Cyclophosphamide, Doxorubicin, Vincristine, a… | Phase 3 | Completed | 838 | Porto Alegre · Rio de Janeiro · São Paulo | 2013-09-03 – 2019-04-05 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | Ensino e Terapia de Inovacao Clinica Amo (Etica) · Instituto Mario Pena de Ensino Pesquisa e Inovacao · Liga Norte Riograndense Contra o Cancer e mais 14 | 2023-12-12 – 2029-11-30 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Belo Horizonte · Juiz de Fora · Varginha e mais 8 | 2012-12 – 2015-01 |
+| [NCT06097364](https://clinicaltrials.gov/study/NCT06097364) | A Trial to Learn if Odronextamab Combined With Chemotherapy is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Chemo… | Phase 3 | Active Not Recruiting | 733 | Hospital Santa Izabel - Santa Casa de Misericordia da Bahia · Hospital Sao Rafael · Ensino e Terapia de Inovacao Clinica Amo (Etica) e mais 19 | 2023-11-14 – 2029-07-29 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 32 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-vincristine_sulfate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +123,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vincristine Sulfate têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vincristine Sulfate têm 6 registros: 6 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -106,7 +131,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTINEOPLASICO | 2 |
 | Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-vincristine_sulfate-1 -->
 
@@ -136,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

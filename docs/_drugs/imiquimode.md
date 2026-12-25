@@ -83,6 +83,24 @@ A literatura reunida inclui revisões sistemáticas (Cochrane) sobre neoplasia i
 | [15601490](https://pubmed.ncbi.nlm.nih.gov/15601490/) | 2004 | Relato de caso | Int J STD AIDS | Papulose bowenoide do pênis tratada com sucesso com creme de imiquimode 5%. |
 | [29500135](https://pubmed.ncbi.nlm.nih.gov/29500135/) | 2018 | Pré-clínico | Urol Oncol | Farmacocinética e farmacodinâmica de agonistas de TLR7 em modelo de rato. |
 
+<!-- review:begin br-lt-20261225-imiquimode-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Imiquimode como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06356012](https://clinicaltrials.gov/study/NCT06356012) | Clinical Outcome and Biomarkers for Predicting Immunological Response in Patients Treated with Imiquimod | Phase 4 | Recruiting | 96 | Barretos Cancer Hospital | 2024-04-02 – 2028-12-31 |
+| [NCT00803907](https://clinicaltrials.gov/study/NCT00803907) | Imiquimod 5% Cream for the Treatment of Periocular Basal Cell Carcinoma | Phase 4 | Unknown | 20 | University of Sao Paulo | 2008-12 – 2013-02 |
+| [NCT02394132](https://clinicaltrials.gov/study/NCT02394132) | Radiotherapy or Imiquimod in Complex Lentigo Maligna | Phase 3 | Completed | 126 | Hospital das Clinicas, University of Sao Paulo | 2015-08-31 – 2023-03-30 |
+| [NCT03233412](https://clinicaltrials.gov/study/NCT03233412) | Randomized Clinical Trial Evaluating the Efficacy of Topical Imiquimod in High Grade Cervical Intraepithelial Lesions | Phase 2 | Completed | 90 | Barretos Cancer Hospital | 2018-01-01 – 2020-01-14 |
+| [NCT04219358](https://clinicaltrials.gov/study/NCT04219358) | Topical Application of Imiquimod Gel at Different Concentrations in Actinic Cheilitis | Phase 1 | Terminated | 49 | Hospital de Clínicas de Porto Alegre · School of Dentistry - Universidade Federal do Rio Grande do Sul | 2019-03-23 – 2021-08-24 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-imiquimode-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -111,7 +129,7 @@ Dos 13 registros, 2 estão válidos e 11 foram cancelados; a tabela lista apenas
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imiquimode têm 13 registros: 2 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imiquimode têm 13 registros: 2 vigente(s) e 11 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -121,7 +139,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 1 |
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-imiquimode-1 -->
 
@@ -152,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

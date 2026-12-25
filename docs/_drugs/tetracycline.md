@@ -73,6 +73,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [1424659](https://pubmed.ncbi.nlm.nih.gov/1424659/) | 1992 | Relato de casos | Cornea | Dois casos de conjuntivite folicular por *Chlamydia trachomatis* tratados com tetraciclina ou doxiciclina oral, com resolução dos folículos, seguidos de ceratite epitelial punctata recorrente e bilateral, com lesões coradas por fluoresceína. |
 
+<!-- review:begin br-lt-20261225-tetracycline-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tetracycline como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00889356](https://clinicaltrials.gov/study/NCT00889356) | Evaluate Efficacy, Tolerability & Safety of Combination of Clindamycin and Ketoconazole for the Treatment of Mixed-Type Vaginosis, Bacterial Vaginosis… | Phase 3 | Unknown | 160 | Vox Femina | 2009-09 – 2010-03 |
+| [NCT04716426](https://clinicaltrials.gov/study/NCT04716426) | APT™ T3X on the COVID-19 Contamination Rate | N/A | Completed | 100 | Santa Casa de Misericórdia de Porto Alegre | 2021-01-28 – 2021-03-25 |
+| [NCT02259543](https://clinicaltrials.gov/study/NCT02259543) | Root Biomodification With Citric Acid and Tetracycline Improves the Outcomes of Root Coverage | N/A | Completed | 36 | School of Dentistry at Bauru- University of São Paulo; Clinics of Periodontics | 2011-08 – 2013-03 |
+| [NCT03095378](https://clinicaltrials.gov/study/NCT03095378) | Evaluation of Root Coverage by Connective Graft and Different Root Conditioning Methods | N/A | Completed | 14 | Bauru School of Dentistry | 2014-03-10 – 2017-03-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tetracycline-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -124,7 +141,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 71 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tetracycline têm 71 registros: 10 vigentes e 61 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tetracycline têm 71 registros: 10 vigente(s) e 61 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -144,7 +161,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tetracycline-1 -->
 
@@ -197,6 +214,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1440 (tetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1440) |
 | 2026-11-24 | Removido: “Observação: todos os 10 registros encontrados têm licença válida atualmente. Os cinco acima são apresentados como amostra.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

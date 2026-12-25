@@ -71,6 +71,23 @@ O modelo também previu outras indicações, todas com evidência limitada:
 
 Atualmente não há ensaios clínicos relacionados registrados para ceratoconjuntivite epitelial punctata.
 
+<!-- review:begin br-lt-20261225-fluconazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Fluconazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00666185](https://clinicaltrials.gov/study/NCT00666185) | Comparative Trial of Micafungin Versus Fluconazole for Treating Esophageal Candidiasis | Phase 3 | Completed | 523 | Abadia Uberaba · Barretos · 5 Sites e mais 11 | 2003-08 – 2004-02 |
+| [NCT05421858](https://clinicaltrials.gov/study/NCT05421858) | A Phase 3 Efficacy and Safety Study of Fosmanogepix for the Treatment of Adult Participants With Candidemia and/or Invasive Candidiasis. | Phase 3 | Recruiting | 450 | HC-UFPR · Hospital Our Lady of Grace · Porto Alegre Clinical Hospital (HCPA), Infectious Diseases / Internal Medicine e mais 2 | 2024-12-11 – 2028-01-30 |
+| [NCT00761267](https://clinicaltrials.gov/study/NCT00761267) | Study To Assess Pharmacokinetics, Safety & Efficacy of Anidulafungin When Treating Children With Invasive Candidiasis | Phase 3 | Completed | 70 | Hospital de Clinicas da Universidade Federal do Parana · Hospital Pequeno Principe · Hospital Infantil Sabara / Fundacao Jose Luiz Egydio Setubal e mais 2 | 2009-02 – 2018-02 |
+| [NCT01953744](https://clinicaltrials.gov/study/NCT01953744) | High Dose Fluconazole in Cutaneous Leishmaniasis in Bahia and Manaus | Phase 3 | Terminated | 53 | Posto de Saúde de Corte de Pedra | 2014-02 – 2015-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-fluconazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -124,7 +141,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 98 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluconazole têm 98 registros: 31 vigentes e 67 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluconazole têm 98 registros: 31 vigente(s) e 67 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +159,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 18324343000177 - BELFAR LTDA | 2 |
 | Empresa detentora | mais 16 itens | 20 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 31 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 31 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-fluconazole-1 -->
 
@@ -195,6 +212,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(medicamento comercializado, com 20 registros válidos)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Diflucan (fluconazole) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f694c617-3383-416c-91b6-b94fda371204) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 31 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,24 @@ Atualmente não há literatura relacionada.
 
 ---
 
+<!-- review:begin br-lt-20261225-cabergolina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cabergolina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01794793](https://clinicaltrials.gov/study/NCT01794793) | Study to Allow Access to Pasireotide for Patients Benefiting From Pasireotide Treatment in Novartis-sponsored Studies | Phase 4 | Completed | 337 | Recordati Investigative Site | 2013-06-10 – 2023-07-25 |
+| [NCT03271918](https://clinicaltrials.gov/study/NCT03271918) | Cabergoline in Nonfunctioning Pituitary Adenomas | Phase 3 | Completed | 140 | Laboratorio de Investigacoes Medicas 25 | 2015-02-01 – 2017-08-01 |
+| [NCT07463235](https://clinicaltrials.gov/study/NCT07463235) | Safety and Potency of a High Cabergoline Dosage in Microprolactinomas | Phase 3 | Recruiting | 70 | UFMG · Unesp · UNB e mais 13 | 2026-03-04 – 2029-12-20 |
+| [NCT01620138](https://clinicaltrials.gov/study/NCT01620138) | Response to Cabergoline and Pasireotide in Non-functioning Pituitary Adenomas and Resistant Prolactinomas | Phase 2/3 | Completed | 21 | Endocrinology Section - Hospital Universitário Clementino Fraga Filho/Federal University of Rio de Janeiro | 2010-03 – 2012-06 |
+| [NCT01915303](https://clinicaltrials.gov/study/NCT01915303) | Study of the Efficacy and Safety of Pasireotide s.c. +/- Cabergoline in Patients With Cushing's Disease | Phase 2 | Terminated | 68 | Novartis Investigative Site | 2014-03-06 – 2019-09-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cabergolina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -121,7 +139,7 @@ O fármaco consta como comercializado no Brasil, com registros válidos de produ
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cabergolina têm 25 registros: 15 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cabergolina têm 25 registros: 15 vigente(s) e 10 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -138,7 +156,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
 | Empresa detentora | mais 9 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cabergolina-1 -->
 
@@ -174,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Este Evidence Pack foi gerado com **dados parciais**: apenas a consulta ao banco regulatório brasileiro (TFDA/ANVISA) e ao DrugBank foram ex” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: cabergoline prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e497366b-a124-4d7f-bd45-a883c392d4bb) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

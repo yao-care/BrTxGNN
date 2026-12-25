@@ -68,6 +68,25 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 Atualmente não há literatura relacionada para esta indicação prevista.
 
+<!-- review:begin br-lt-20261225-niraparibe_monohydrate_tosylate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Niraparibe Monohydrate Tosylate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Hospital das Clinicas - UFRGS | 2019-02-28 – 2028-07-05 |
+| [NCT03748641](https://clinicaltrials.gov/study/NCT03748641) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for Treatment of Participants Wi… | Phase 3 | Active Not Recruiting | 765 | Fundacao Pio XII · PERSONAL Oncologia de Precisao e Personalizada · Sociedade Beneficente de Senhoras - Hospital Sirio Libanes HSL Unidade Brasilia e mais 26 | 2019-01-25 – 2027-12-31 |
+| [NCT04497844](https://clinicaltrials.gov/study/NCT04497844) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for the Treatment of Participant… | Phase 3 | Active Not Recruiting | 696 | Fundacao Pio XII · Cetus Oncologia · PERSONAL Oncologia de Precisao e Personalizada e mais 28 | 2020-09-23 – 2027-11-01 |
+| [NCT04475939](https://clinicaltrials.gov/study/NCT04475939) | Placebo-controlled Study Comparing Niraparib Plus Pembrolizumab Versus Placebo Plus Pembrolizumab as Maintenance Therapy in Participants With Advanced… | Phase 3 | Completed | 666 | GSK Investigational Site | 2020-10-26 – 2026-03-23 |
+| [NCT04915755](https://clinicaltrials.gov/study/NCT04915755) | Efficacy and Safety Comparison of Niraparib to Placebo in Participants With Human Epidermal Growth Factor 2 Negative (HER2-) Breast Cancer Susceptibil… | Phase 3 | Active Not Recruiting | 40 | GSK Investigational Site | 2021-06-28 – 2025-12-31 |
+| [NCT02854436](https://clinicaltrials.gov/study/NCT02854436) | An Efficacy and Safety Study of Niraparib in Men With Metastatic Castration-Resistant Prostate Cancer and DNA-Repair Anomalies | Phase 2 | Completed | 289 | Barretos · Belo Horizonte · Curitiba e mais 7 | 2016-08-31 – 2023-08-16 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-niraparibe_monohydrate_tosylate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -93,14 +112,14 @@ Atualmente não há literatura relacionada para esta indicação prevista.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Niraparibe Monohydrate Tosylate têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Niraparibe Monohydrate Tosylate têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 1 |
 | Classe terapêutica | OUTROS AGENTES ANTINEOPLÁSICOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-niraparibe_monohydrate_tosylate-1 -->
 
@@ -131,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

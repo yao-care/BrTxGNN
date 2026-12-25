@@ -63,6 +63,27 @@ A pontuação alta do modelo provavelmente reflete a proximidade do fármaco com
 
 Não foram encontrados ensaios clínicos nem literatura que estudem diretamente esta doença. A previsão deve, portanto, ser tratada apenas como uma hipótese gerada pelo modelo.
 
+<!-- review:begin br-lt-20261225-esomeprazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Esomeprazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02494856](https://clinicaltrials.gov/study/NCT02494856) | Comparison of the Clinical Efficacy of Naproxen, Associated or Not With Esomeprazol, in Lower Third Molar Removal | Phase 4 | Completed | 50 | University of São Paulo | 2014-10 – 2016-03 |
+| [NCT03092193](https://clinicaltrials.gov/study/NCT03092193) | Pharmacogenetic and Pharmacokinetics of Naproxen and Associated Naproxen-esomeprazole | Phase 4 | Completed | 8 | Bauru School of Dentistry/USP | 2017-03-01 – 2017-10-01 |
+| [NCT02552641](https://clinicaltrials.gov/study/NCT02552641) | Food Effect on the Eradication Rate of H. Pylori With Triple Therapy With Esomeprazole | Phase 4 | Withdrawn | 0 | Universidade de São Paulo | 2015-09 – 2016-09 |
+| [NCT00251914](https://clinicaltrials.gov/study/NCT00251914) | Nexium Dyspepsia/AST | Phase 3 | Completed | 1500 | Research Site | 2002-12 – 2005-01 |
+| [NCT01132638](https://clinicaltrials.gov/study/NCT01132638) | Pantoprazole Magnesium 40 mg Versus Esomeprazole 40 mg in Patients With Erosive Gastroesophageal Reflux Disease | Phase 3 | Completed | 713 | Investigational site | 2011-08 – 2012-06 |
+| [NCT01670552](https://clinicaltrials.gov/study/NCT01670552) | Evaluation of Two Therapies for the Treatment of Osteoarticular Inflammation in Dyspeptic Patients | Phase 3 | Completed | 490 | Allegisa | 2016-02-17 – 2017-03-17 |
+| [NCT01471925](https://clinicaltrials.gov/study/NCT01471925) | Study Comparing Esomeprazole Associated With Sodium Bicarbonate From Eurofarma and Esomeprazole in Treatment of Gastroesophageal Reflux Disease ESOBIC | Phase 3 | Withdrawn | 0 | Instituto Goiano de Gastroenterologia · Centro de pesquisa Clínica do Serviço de gastroenterologia · Mãe de Deus Center e mais 3 | – |
+| [NCT00730665](https://clinicaltrials.gov/study/NCT00730665) | Efficacy And Safety Of PF-00885706 For The Relief Of Symptoms In Subjects With Gastro-esophageal Reflux Disease (GERD) | Phase 2 | Terminated | 81 | Pfizer Investigational Site | 2008-01 – 2008-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-esomeprazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -122,7 +143,7 @@ Os números atualizados de registros estão no resumo rápido.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Esomeprazole têm 57 registros: 30 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Esomeprazole têm 57 registros: 30 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
 | Empresa detentora | mais 12 itens | 17 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-esomeprazole-1 -->
 
@@ -175,6 +196,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-11-24 | “; a tabela mostra apenas os cinco primeiros.” → “.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

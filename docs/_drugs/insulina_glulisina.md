@@ -63,6 +63,25 @@ A possível ligação com a nova indicação é indireta. A anemia megaloblásti
 
 A pontuação alta (0,9947) reflete uma previsão computacional, sem estudos clínicos ou publicações que a sustentem. Por isso, deve ser interpretada com cautela.
 
+<!-- review:begin br-lt-20261225-insulina_glulisina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Insulina Glulisina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01121835](https://clinicaltrials.gov/study/NCT01121835) | Insulins Glargine and gluLisine strAtegy Versus Premixed Insulin strAteGy: a cOmparative Study | Phase 4 | Completed | 934 | Investigational Site Number 076002 · Investigational Site Number 076005 · Investigational Site Number 076004 e mais 2 | 2010-02 – 2012-03 |
+| [NCT01203111](https://clinicaltrials.gov/study/NCT01203111) | Intensive Insulin Glulisine Therapy in Patients With Type 2 Diabetes Inadequately Controlled With Basal Insulin and Oral Glucose-lowering Drugs | Phase 4 | Completed | 207 | Administrative office | 2010-12 – 2012-07 |
+| [NCT01204593](https://clinicaltrials.gov/study/NCT01204593) | baSal BoluS Therapy in patIenTs With TypE 1 Diabetes Mellitus | Phase 4 | Completed | 206 | Investigational Site Number 076-007 · Investigational Site Number 076-003 · Investigational Site Number 076-010 e mais 3 | 2010-11 – 2013-01 |
+| [NCT01122979](https://clinicaltrials.gov/study/NCT01122979) | Evaluation of the Safety and Efficacy of Insulin Glargine + Glulisine or Insulin Regular + NPH Insulin (Isophane Insulin) Use in Type 2 Diabetes Melli… | Phase 4 | Completed | 72 | Investigational Site Number 076-007 · Investigational Site Number 076-010 · Investigational Site Number 076-001 e mais 7 | 2010-07 – 2013-10 |
+| [NCT01081938](https://clinicaltrials.gov/study/NCT01081938) | Insulin Glargine for Diabetes Metabolism(DM)Type II Patients Under Enteral Nutrition | Phase 4 | Terminated | 15 | Sanofi-Aventis Investigational Site Number 076-007 · Sanofi-Aventis Investigational Site Number 076-011 · Sanofi-Aventis Investigational Site Number 076-005 e mais 7 | 2010-02 – 2011-02 |
+| [NCT00670228](https://clinicaltrials.gov/study/NCT00670228) | Effect of Lantus and Apidra in Patients With Acute ST Elevation Myocardial Infarction | Phase 3 | Terminated | 34 | Sanofi-Aventis Administrative Office | 2008-04 – 2009-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-insulina_glulisina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -80,7 +99,7 @@ Dos dois registros, um está válido e um está cancelado.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Glulisina têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Glulisina têm 2 registros: 1 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -89,7 +108,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-insulina_glulisina-1 -->
 
@@ -118,7 +137,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

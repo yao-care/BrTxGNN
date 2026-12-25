@@ -70,6 +70,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-carvedilol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Carvedilol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04939883](https://clinicaltrials.gov/study/NCT04939883) | Effects of Carvedilol on Cardiotoxicity in Cancer Patients Submitted to Anthracycline Therapy | Phase 4 | Active Not Recruiting | 1018 | Hospital Sirio Libanes | 2021-08-01 – 2027-05-31 |
+| [NCT01557140](https://clinicaltrials.gov/study/NCT01557140) | A Randomized Trial of Carvedilol in Chronic Chagas Cardiomyopathy | Phase 4 | Completed | 42 | Chagas Disease Outpatient Center of the Federal University of Minas Gerais | 2003-05 – 2006-12 |
+| [NCT01724450](https://clinicaltrials.gov/study/NCT01724450) | Carvedilol Effect in Preventing Chemotherapy - Induced Cardiotoxicity | Phase 3 | Completed | 200 | Heart Institute University of Sao Paulo | 2013-04 – 2017-06 |
+| [NCT03720067](https://clinicaltrials.gov/study/NCT03720067) | Propranolol, Carvedilol and Rosuvastatin in the Prevention of Variceal Bleeding in Cirrhotic Portal Hypertension | Phase 2/3 | Completed | 60 | Universidade Federal do Rio de Janeiro | 2019-01-18 – 2024-07-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-carvedilol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -115,7 +132,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 46 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Carvedilol têm 46 registros: 20 vigentes e 26 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Carvedilol têm 46 registros: 20 vigente(s) e 26 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -132,7 +149,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 9 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-carvedilol-1 -->
 
@@ -176,6 +193,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

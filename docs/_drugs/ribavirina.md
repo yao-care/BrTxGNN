@@ -87,6 +87,31 @@ A literatura recuperada é composta sobretudo por revisões gerais sobre hepatit
 | [17009938](https://pubmed.ncbi.nlm.nih.gov/17009938/) | 2006 | Revisão | Expert Rev Anti Infect Ther | Opções de tratamento de hepatite B e C crônicas em crianças |
 | [28702738](https://pubmed.ncbi.nlm.nih.gov/28702738/) | 2018 | Revisão | Hepatol Int | Impacto do tratamento etiológico no prognóstico da hipertensão portal cirrótica |
 
+<!-- review:begin br-lt-20261225-ribavirina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ribavirina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00394277](https://clinicaltrials.gov/study/NCT00394277) | A Study of Induction Dosing With PEGASYS (Peginterferon Alfa-2a [40KD]) Plus Copegus in Treatment-Naive Patients With Chronic Hepatitis C | Phase 4 | Completed | 1175 | Caixa · Campinas · Juiz de Fora e mais 4 | 2007-02 – 2009-04 |
+| [NCT00087646](https://clinicaltrials.gov/study/NCT00087646) | REPEAT Study - A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) Therapy in Combination With COPEGUS (Ribavirin) in Patients With Chronic Hepatitis C… | Phase 4 | Completed | 948 | Rio de Janeiro | 2003-09 – 2008-05 |
+| [NCT02761629](https://clinicaltrials.gov/study/NCT02761629) | Efficacy and Safety of Peg-Interferon Alpha-2a Plus Ribavirin in Genotype 1 Chronic Hepatitis C Participants Co-Infected With Human Immunodeficiency V… | Phase 4 | Completed | 180 | Campinas · Florianópolis · Itajaí e mais 9 | 2005-04 – 2008-05 |
+| [NCT01447420](https://clinicaltrials.gov/study/NCT01447420) | A Study of Sustained Virological Response in Relation to IL28-b Expression in Treatment-Naïve Patients With Chronic Hepatitis C Genotype 1 on Combinat… | Phase 4 | Completed | 129 | Vitória · Salvador · Juiz de Fora e mais 8 | 2011-02 – 2012-11 |
+| [NCT01841775](https://clinicaltrials.gov/study/NCT01841775) | Interferon α 2b Pharmacovigilance Study | Phase 4 | Completed | 85 | Hospital Federal de Bonsucesso (Bonsucesso Federal Hospital) · Hospital Universitário Clementino Fraga Filho (Clementino Fraga Filho University Hospital) | 2009-05 – 2012-12 |
+| [NCT02864199](https://clinicaltrials.gov/study/NCT02864199) | A Study of Peginterferon Alfa-2a (Pegasys) and Ribavirin (Copegus) Combination Therapy in Participants With Chronic Hepatitis C (CHC) and Various Degr… | Phase 4 | Completed | 63 | São Paulo | 2004-02 – 2007-09 |
+| [NCT00411385](https://clinicaltrials.gov/study/NCT00411385) | Efficacy of Albumin Interferon Alfa-2b With Ribavirin Compared to Peg-IFN Alfa-2a With Ribavirin in IFN Naive Patients Geno2/3 | Phase 3 | Completed | 933 | Hospital Universitário Professor Edgard Santos - Universidade Federal da Bahia · Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo · Universidade Federal de São Paulo - UNIFESP e mais 2 | 2007-02 – 2008-10 |
+| [NCT01598090](https://clinicaltrials.gov/study/NCT01598090) | Phase 3 Efficacy and Safety Study of Peginterferon Lambda-1a and Ribavirin With Telaprevir | Phase 3 | Completed | 881 | Local Institution | 2012-06-14 – 2015-05-15 |
+| [NCT01241760](https://clinicaltrials.gov/study/NCT01241760) | VX-950-C211 - A Dosing Regimen Study (Twice Daily Versus Every 8 Hours) of Telaprevir in Treatment-naïve Participants With Genotype 1 Chronic Hepatiti… | Phase 3 | Completed | 744 | Campinas · Salvador · Santo André e mais 1 | 2010-12 – 2012-11 |
+| [NCT00703118](https://clinicaltrials.gov/study/NCT00703118) | A Safety and Effectiveness Study of Telaprevir in Chronic, Genotype 1, Hepatitis C Patients That Failed Previous Standard Treatment | Phase 3 | Completed | 663 | Distrito Barao Geraldo-Campina · Salvador · Santo André e mais 1 | 2008-10 – 2010-07 |
+| [NCT01492426](https://clinicaltrials.gov/study/NCT01492426) | Study Comparing Daclatasvir (BMS-790052) With Telaprevir Combined With Peginterferon Alfa-2a and Ribavirin in Patients With Chronic Hepatitis C Virus… | Phase 3 | Completed | 605 | Local Institution | 2012-01 – 2014-03 |
+| [NCT01471574](https://clinicaltrials.gov/study/NCT01471574) | Safety and Efficacy Study of Daclatasvir (BMS-790052) Plus Pegylated Interferon-Alfa 2a and Ribavirin in Patients Coinfected With Untreated Hepatitis… | Phase 3 | Completed | 549 | Local Institution | 2011-12 – 2014-09 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 17 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ribavirina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de ribavirina isolada no Brasil. Os demais registros listados estão cancelados.
@@ -114,7 +139,7 @@ Há registros válidos de ribavirina isolada no Brasil. Os demais registros list
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ribavirina têm 12 registros: 2 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ribavirina têm 12 registros: 2 vigente(s) e 10 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -124,7 +149,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ribavirina-1 -->
 
@@ -158,6 +183,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=35f99f76-f2ef-4a81-91ff-285419664be3) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

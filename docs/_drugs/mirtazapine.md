@@ -66,6 +66,22 @@ Outras previsões do modelo seguem a mesma lógica:
 - **Blefarofimose – deficiência intelectual, tipo Ohdo** (pontuação 0,9911): essencialmente a mesma entidade da previsão principal, portanto não constitui um sinal independente.
 - **Torcicolo paroxístico benigno da infância** (pontuação 0,9911): condição autolimitada, ligada a variantes de CACNA1A e a equivalentes de enxaqueca. Uma ligação especulativa seria a modulação serotoninérgica/anti-histamínica, mas não há evidência direta, a doença costuma regredir espontaneamente e a segurança da mirtazapina em lactentes não está estabelecida.
 
+<!-- review:begin br-lt-20261225-mirtazapine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mirtazapine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01867775](https://clinicaltrials.gov/study/NCT01867775) | Mirtazapine for Sleep Disorders in Alzheimer's Disease | Phase 3 | Unknown | 30 | Brasilia University | 2012-05 – 2014-05 |
+| [NCT03283488](https://clinicaltrials.gov/study/NCT03283488) | Comparison Between Mirtazapine and Megestrol for the Control of Anorexia-cachexia in Cancer Patients in Palliative Care. | Phase 2 | Completed | 52 | Clinics Hospital, Ribeirão Preto Medical School, University of São Paulo | 2019-03-26 – 2022-02-02 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mirtazapine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros são de medicamentos de componente único; há registros **válidos** e cancelados (números atualizados no resumo rápido).
@@ -133,7 +149,7 @@ Entre os demais registros cancelados constam também as marcas Myzapy, Myrtz ODT
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mirtazapine têm 38 registros: 32 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mirtazapine têm 38 registros: 32 vigente(s) e 6 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +165,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
 | Empresa detentora | mais 16 itens | 17 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mirtazapine-1 -->
 
@@ -204,6 +220,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
 | 2026-11-24 | Removido: “Exibem-se os 5 primeiros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 32 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

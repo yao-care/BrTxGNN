@@ -81,6 +81,24 @@ Um dos ensaios listados envolve bronquite eosinofílica persistente associada à
 | [17663923](https://pubmed.ncbi.nlm.nih.gov/17663923/) | 2007 | Revisão | Allergol Immunopathol | Atualização sobre anticorpos monoclonais em pediatria. |
 | [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | Relato de caso | J Investig Allergol Clin Immunol | Caso raro de bronquite plástica após termoplastia brônquica. |
 
+<!-- review:begin br-lt-20261225-omalizumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Omalizumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00567476](https://clinicaltrials.gov/study/NCT00567476) | Omalizumab Use and Asthma-Related Quality of Life in Patients With Severe Persistent Allergic Asthma | Phase 4 | Completed | 116 | Novartis Investigator Site | 2007-11 – 2010-04 |
+| [NCT03580356](https://clinicaltrials.gov/study/NCT03580356) | A Phase III Study of and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamines. | Phase 3 | Completed | 1078 | Novartis Investigative Site | 2018-10-20 – 2022-06-14 |
+| [NCT03580369](https://clinicaltrials.gov/study/NCT03580369) | A Phase III Study of Safety and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamin… | Phase 3 | Completed | 1072 | Novartis Investigative Site | 2018-10-17 – 2022-06-14 |
+| [NCT06042478](https://clinicaltrials.gov/study/NCT06042478) | Phase 3b Study to Assess the Efficacy, Safety, and Tolerability of Remibrutinib in Comparison to Placebo, With Omalizumab as Active Control, in Adult… | Phase 3 | Active Not Recruiting | 470 | Novartis Investigative Site | 2023-11-15 – 2027-07-20 |
+| [NCT02161562](https://clinicaltrials.gov/study/NCT02161562) | OPTIMA: Efficacy of Optimized Re-treatment and Step-up Therapy With Omalizumab in Chronic Spontaneous Urticaria (CSU) Patients | Phase 3 | Completed | 314 | Novartis Investigative Site | 2014-08-01 – 2016-11-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-omalizumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -96,7 +114,7 @@ Um dos ensaios listados envolve bronquite eosinofílica persistente associada à
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Omalizumabe têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Omalizumabe têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -106,7 +124,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
 | Empresa detentora | 05452889000161 - CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARMACEUTICOS DOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-omalizumabe-1 -->
 
@@ -136,6 +154,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xolair (omalizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

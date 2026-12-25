@@ -70,6 +70,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-risperidone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Risperidone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Curitiba · Salvador · São Paulo | 2009-06 – 2010-03 |
+| [NCT02562287](https://clinicaltrials.gov/study/NCT02562287) | Clozapine Versus Other Atypical Antipsychotics for Bipolar Disorder | Phase 4 | Unknown | 54 | Hospital de Clínicas de Porto Alegre | 2015-10 – 2020-12 |
+| [NCT01726335](https://clinicaltrials.gov/study/NCT01726335) | Switching From Oral Antipsychotics to Long-Acting Risperidone in Participants With Schizophrenia | Phase 4 | Completed | 53 | Curitiba · Porto Alegre · Rio de Janeiro e mais 2 | 2006-01 – 2008-03 |
+| [NCT00600756](https://clinicaltrials.gov/study/NCT00600756) | Comparison of the Subjective Well-being and Tolerability of Quetiapine XR to Risperidone | Phase 3 | Completed | 798 | Research Site | 2008-01 – 2009-10 |
+| [NCT00641745](https://clinicaltrials.gov/study/NCT00641745) | Lurasidone HCl - A Long Term Safety Phase 3 Study of Patients With Clinically Stable Schizophrenia | Phase 3 | Completed | 629 | Sanatorio Sao Paulo · Hospital Espirita de Psiquiatria Bom Retiro · Hospital Mario Kroeff e mais 1 | 2008-03 – 2010-07 |
+| [NCT02431702](https://clinicaltrials.gov/study/NCT02431702) | A Study to Compare Disease Progression and Modification Following Treatment With Paliperidone Palmitate Long-Acting Injection or Oral Antipsychotics i… | Phase 3 | Completed | 337 | Itapira · Rio de Janeiro · São José | 2015-07-08 – 2019-11-12 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Rio de Janeiro · Valinhos | 2014-02 – 2014-12 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+| [NCT00825552](https://clinicaltrials.gov/study/NCT00825552) | Pharmacological Treatment of Children and Adolescents With Severe Mood Dysregulation | N/A | Unknown | 20 | Hospital de Clinicas de Porto Alegre | 2009-01 – 2010-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-risperidone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros constam da tabela abaixo.
@@ -123,7 +145,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 54 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Risperidone têm 54 registros: 28 vigentes e 26 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Risperidone têm 54 registros: 28 vigente(s) e 26 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -139,7 +161,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
 | Empresa detentora | mais 15 itens | 16 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-risperidone-1 -->
 
@@ -199,6 +221,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

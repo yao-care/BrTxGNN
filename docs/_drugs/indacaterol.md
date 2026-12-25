@@ -68,6 +68,23 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-indacaterol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Indacaterol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02055352](https://clinicaltrials.gov/study/NCT02055352) | Study to Evaluate Efficacy/Safety of Combination Budesonide/Indacaterol vs Fluticasone/Salmeterol in Patients With COPD | Phase 4 | Completed | 222 | Novartis Investigative Site | 2014-05-30 – 2016-01-26 |
+| [NCT01727024](https://clinicaltrials.gov/study/NCT01727024) | Study Evaluating Preference, Satisfaction And Correct Use Of Inhalers In COPD Patients | Phase 4 | Completed | 140 | Novartis Investigative Site | 2013-04 – 2015-11 |
+| [NCT01693003](https://clinicaltrials.gov/study/NCT01693003) | Indacaterol Versus Tiotropium on Dynamic Hyperinflation in COPD | Phase 4 | Completed | 20 | Pavilhão Pereira Filho | 2013-03 – 2013-10 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-indacaterol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +115,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Indacaterol têm 5 registros: 4 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Indacaterol têm 5 registros: 4 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -110,7 +127,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-indacaterol-1 -->
 
@@ -146,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Segundo os dados compilados, há 5 registros, dos quais 4 estão válidos e 1 cancelado.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

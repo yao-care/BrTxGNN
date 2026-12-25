@@ -74,6 +74,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [25855689](https://pubmed.ncbi.nlm.nih.gov/25855689/) | 2016 | Coorte | Journal of Feline Medicine and Surgery | Acompanhamento de longo prazo (5 a 6 anos) de gatos infectados pelo FIV tratados com terapia antirretroviral iniciada com zidovudina |
 | [11684314](https://pubmed.ncbi.nlm.nih.gov/11684314/) | 2002 | Estudo pré-clínico (combinação antirretroviral) | Antiviral Research | Efeito combinado de zidovudina, lamivudina e abacavir na supressão da replicação *in vitro* do FIV |
 
+<!-- review:begin br-lt-20261225-lamivudina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lamivudina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS · Hospital Nossa Senhora da Conceicao | 2005-05 – 2010-05 |
+| [NCT01618305](https://clinicaltrials.gov/study/NCT01618305) | Evaluating the Response to Two Antiretroviral Medication Regimens in HIV-Infected Pregnant Women, Who Begin Antiretroviral Therapy Between 20 and 36 W… | Phase 4 | Completed | 408 | SOM Federal University Minas Gerais Brazil NICHD CRS · Univ. Caxias do Sul Brazil NICHD CRS · Hospital Nossa Senhora da Conceicao NICHD CRS e mais 4 | 2013-09-05 – 2018-12-11 |
+| [NCT04880395](https://clinicaltrials.gov/study/NCT04880395) | Dolutegravir-Lamivudine for naïve HIV-Infected Patients With ≤200 CD4/mm3 | Phase 4 | Completed | 265 | Fundação Bahiana de Infectologia · HUOC - Hospital Universitário Oswal do Cruz - Universidade de Pernambuco · Hospital Geral de Nova Iguaçu e mais 3 | 2021-05-17 – 2024-05-07 |
+| [NCT07616739](https://clinicaltrials.gov/study/NCT07616739) | Dolutegravir/Lamivudine in Treatment-Naïve Pregnant Women | Phase 4 | Recruiting | 210 | Fundação Bahiana de Infectologia · Complexo do Hospital de Clínicas da UFPR/Ebserh · Hospital Geral de Nova Iguaçu e mais 2 | 2026-09-10 – 2028-10-15 |
+| [NCT01338025](https://clinicaltrials.gov/study/NCT01338025) | Evaluation of 3TC or FTC Mono-therapy Compared to Continuing HAART as a Bridging Strategy | Phase 4 | Terminated | 33 | Hospital Geral De Nova Igaucu Brazil NICHD CRS (5097) · Insituto de Infectologia Emilio Ribas NICHD CRS (5075) · Univ of Sao Paulo Brazil NICHD CRS (5074) | 2011-03 – 2013-05 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT00099359](https://clinicaltrials.gov/study/NCT00099359) | Trial of Three Neonatal Antiretroviral Regimens for Prevention of Intrapartum HIV Transmission | Phase 3 | Completed | 1735 | Federal University of Minas Gerais (UFMG) · Universidade de Sao Paulo (USP) , MD · Hospital Fêmina S.A. Unidade Perinatal de Transmissão Vertical e mais 5 | 2004-02 – 2011-02 |
+| [NCT00098293](https://clinicaltrials.gov/study/NCT00098293) | Trial of Maraviroc (UK-427,857) in Combination With Zidovudine/Lamivudine Versus Efavirenz in Combination With Zidovudine/Lamivudine | Phase 3 | Completed | 916 | Pfizer Investigational Site | 2004-11 – 2012-12 |
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Federal University of Minas, Dept. of Pediatrics · Universidade Estadual de Botucatu · Ricardo Leite Hayden e mais 2 | 2000-06 – 2002-04 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Hosp Evandro Chagas Fioernz · Castelo · Fundacao Zerbini Casa Da Aids e mais 2 | 1999-03 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 22 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lamivudina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos para lamivudina isolada (por exemplo, EPIVIR, LAMI, IQUEGO-LAMIVUDINA, FURP-LAMIVUDINA e FARMANGUINHOS-LAMIVUDINA) e para associações em doses fixas. Os registros de associações não descrevem a situação regulatória da lamivudina isolada. O texto de indicação aprovada não consta dos dados locais.
@@ -123,7 +148,7 @@ Foram listados apenas os registros válidos de lamivudina isolada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lamivudina têm 48 registros: 19 vigentes e 29 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lamivudina têm 48 registros: 19 vigente(s) e 29 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +168,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 53359824000119 - BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | 3 |
 | Empresa detentora | mais 2 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lamivudina-1 -->
 
@@ -174,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

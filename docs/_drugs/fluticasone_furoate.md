@@ -72,6 +72,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [19571596](https://pubmed.ncbi.nlm.nih.gov/19571596/) | 2009 | Revisão | Neuroimmunomodulation | Revisa a supressão do eixo hipotálamo-hipófise-adrenal por corticosteroides intranasais usados na rinite alérgica, frequentemente associada a asma e dermatite atópica. Aborda segurança, não eficácia no eczema. |
 | [40066386](https://pubmed.ncbi.nlm.nih.gov/40066386/) | 2025 | Relato de caso | Indian J Otolaryngol Head Neck Surg | Discute imunoterapia alérgica em pacientes com autoimunidade, mencionando a dermatite atópica como aplicação recente. Não avalia a fluticasona furoato. |
 
+<!-- review:begin br-lt-20261225-fluticasone_furoate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Fluticasone Furoate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.55002 Boehringer Ingelheim Investigational Site · 352.2046.55005 Boehringer Ingelheim Investigational Site · 352.2046.55001 Boehringer Ingelheim Investigational Site e mais 2 | 2009-02 – 2013-07 |
+| [NCT00452348](https://clinicaltrials.gov/study/NCT00452348) | A 12-Month Study Comparing Fluticasone Propionate/Salmeterol (ADVAIR) DISKUS Combination Product 250/50mcg Twice Daily To Fluticasone Propionate (FLOV… | Phase 4 | Completed | 628 | GSK Investigational Site | 2007-05 – 2009-04 |
+| [NCT00452699](https://clinicaltrials.gov/study/NCT00452699) | A 12-Month Study Comparing Fluticasone Propionate/Salmeterol (ADVAIR) DISKUS Combination Product 250/50mcg BID To Fluticasone Propionate (FLOVENT) DIS… | Phase 4 | Completed | 621 | GSK Investigational Site | 2007-05 – 2009-05 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT02055352](https://clinicaltrials.gov/study/NCT02055352) | Study to Evaluate Efficacy/Safety of Combination Budesonide/Indacaterol vs Fluticasone/Salmeterol in Patients With COPD | Phase 4 | Completed | 222 | Novartis Investigative Site | 2014-05-30 – 2016-01-26 |
+| [NCT02164513](https://clinicaltrials.gov/study/NCT02164513) | A Study Comparing the Efficacy, Safety and Tolerability of Fixed Dose Combination (FDC) of FF/UMEC/VI With the FDC of FF/VI and UMEC/VI; Administered… | Phase 3 | Completed | 10355 | GSK Investigational Site | 2014-06-30 – 2017-07-17 |
+| [NCT00268216](https://clinicaltrials.gov/study/NCT00268216) | Survival Of Subjects With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 6228 | GSK Investigational Site | 2000-09 – 2005-11 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT02301975](https://clinicaltrials.gov/study/NCT02301975) | An Efficacy and Safety Study of Fluticasone Furoate/Vilanterol 100/25 Microgram (mcg) Inhalation Powder, Fluticasone Propionate/Salmeterol 250/50 mcg… | Phase 3 | Completed | 1526 | GSK Investigational Site | 2015-03-01 – 2016-11-25 |
+| [NCT06234345](https://clinicaltrials.gov/study/NCT06234345) | Study of Fluticasone/Formoterol/Glycopyrronium for the Treatment Chronic Obstructive Pulmonary Disease (TRIPLAR) | Phase 3 | Not Yet Recruiting | 1252 | Eurofarma Laboratorios S.A | 2027-01-30 – 2028-08 |
+| [NCT01202097](https://clinicaltrials.gov/study/NCT01202097) | A Non- Inferiority Comparative Study Between Seretide® and Salmeterol/Fluticasone Eurofarma in Patients with Asthma | Phase 3 | Completed | 334 | Hospital de Clinicas UFPR · Centro de Referencia em Enfermidades Respiratoria e Alergica · Centro de Estudos de Pneumologia FMABC e mais 3 | 2011-08 – 2012-05 |
+| [NCT01202084](https://clinicaltrials.gov/study/NCT01202084) | A Study Comparative of Formoterol/Fluticasone Foraseq® and Fluticasone in Asthma Patients | Phase 3 | Completed | 222 | IMA Brasil - Instituto de Pesquisa Clínica e Medicina Avançada | 2012-01 – 2012-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 14 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-fluticasone_furoate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -94,7 +119,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluticasone Furoate têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluticasone Furoate têm 3 registros: 3 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -102,7 +127,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTIASMATICOS | 1 |
 | Classe terapêutica | BRONCODILATADORES | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-fluticasone_furoate-1 -->
 
@@ -157,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Todos os 3 registros abaixo estão válidos; o medicamento está comercializado.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, os 3 registros brasileiros estão válidos e o medicamento está comercializado, “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

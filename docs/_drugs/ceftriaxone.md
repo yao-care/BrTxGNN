@@ -76,6 +76,22 @@ Nenhuma publicação estuda diretamente a ceftriaxona como tratamento da hiperam
 | [7522351](https://pubmed.ncbi.nlm.nih.gov/7522351/) | 1994 | Coorte | Southern Medical Journal | Elevação de amilase e lipase pancreáticas em pacientes com sangramento intracraniano, sem pancreatite; não envolve ceftriaxona como tratamento. |
 | [36263834](https://pubmed.ncbi.nlm.nih.gov/36263834/) | 2023 | Relato de caso | Rev Esp Enferm Dig | Síndrome de Weil com sangramento gastrointestinal alto; sem relação terapêutica com a hiperamilasemia. |
 
+<!-- review:begin br-lt-20261225-ceftriaxone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ceftriaxone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00195351](https://clinicaltrials.gov/study/NCT00195351) | Study Comparing Tigecycline Versus Ceftriaxone Sodium Plus Metronidazole in Complicated Intra-abdominal Infection | Phase 4 | Completed | 467 | Curitiba · São Paulo | 2005-09 – 2008-02 |
+| [NCT01166932](https://clinicaltrials.gov/study/NCT01166932) | Comparison Between Amoxycillin/Clavulanic Acid and Oxacillin/Ceftriaxone for Community Acquired-pneumonia | Phase 4 | Completed | 104 | Cristiane Franco Ribeiro | 2005-04 – 2009-04 |
+| [NCT00621504](https://clinicaltrials.gov/study/NCT00621504) | Comparative Study of Ceftaroline vs. Ceftriaxone in Adult Subjects With Community-Acquired Pneumonia | Phase 3 | Completed | 606 | Investigational Site · Investigational Site 2 · Investigational Site 1 | 2008-01 – 2009-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ceftriaxone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de ceftriaxona de componente único. Principais registros listados:
@@ -131,7 +147,7 @@ Ao todo, há 54 registros, dos quais 15 estão válidos e 39 cancelados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ceftriaxone têm 54 registros: 15 vigentes e 39 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ceftriaxone têm 54 registros: 15 vigente(s) e 39 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +165,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA | 2 |
 | Empresa detentora | mais 3 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ceftriaxone-1 -->
 
@@ -185,6 +201,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-11-24 | Removido: “A tabela mostra apenas 5 deles.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,21 @@ A pontuação alta do TxGNN (0,9973) é coerente com essa lógica, e a previsão
 | [17492844](https://pubmed.ncbi.nlm.nih.gov/17492844/) | 2007 | Revisão | Am J Clin Dermatol | Na dermatite seborreica, os inibidores tópicos de calcineurina trazem grande benefício e podem competir com corticoides tópicos. |
 | [19213227](https://pubmed.ncbi.nlm.nih.gov/19213227/) | 2009 | Revisão | J Drugs Dermatol | Panorama atual e perspectivas terapêuticas da dermatite seborreica facial. |
 
+<!-- review:begin br-lt-20261225-pimecrolimo-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pimecrolimo como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06241118](https://clinicaltrials.gov/study/NCT06241118) | A Study to Evaluate the Efficacy and Safety of Subcutaneous Amlitelimab on Background Topical Corticosteroids Therapy in Participants Aged 12 Years an… | Phase 3 | Active Not Recruiting | 464 | Centro de Pesquisas da Clínica IBIS- Site Number : 0760002 · Irmandade da Santa Casa de Misericórdia de Porto Alegre- Site Number : 0760005 · Faculdade de Medicina do ABC- Site Number : 0760001 e mais 3 | 2024-02-29 – 2027-07-21 |
+| [NCT00322543](https://clinicaltrials.gov/study/NCT00322543) | Reduced Anti-Platelet Therapy With Pimecrolimus Drug Eluting Stent (RAPID) | Phase 3 | Terminated | 3 | Institute Dante Pazzanese of Cardiology | 2006-05 – 2008-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 2 registros encontrados, 2 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pimecrolimo-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +113,7 @@ A pontuação alta do TxGNN (0,9973) é coerente com essa lógica, e a previsão
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pimecrolimo têm 3 registros: 2 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pimecrolimo têm 3 registros: 2 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -108,7 +123,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 2 |
 | Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pimecrolimo-1 -->
 
@@ -143,6 +158,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

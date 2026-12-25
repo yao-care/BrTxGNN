@@ -99,6 +99,31 @@ A literatura compilada é composta principalmente por revisões sobre síndromes
 | [34864823](https://pubmed.ncbi.nlm.nih.gov/34864823/) | 2021 | Revisão | Blood Cancer J | Terapias de diferenciação em neoplasias mieloides, além da citotoxicidade |
 | [25644743](https://pubmed.ncbi.nlm.nih.gov/25644743/) | 2015 | Relato de caso | Leuk Lymphoma | Anemia hemolítica associada à lenalidomida |
 
+<!-- review:begin br-lt-20261225-lenalidomida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lenalidomida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05243797](https://clinicaltrials.gov/study/NCT05243797) | Phase 3 Study of Teclistamab in Combination With Lenalidomide and Teclistamab Alone Versus Lenalidomide Alone in Participants With Newly Diagnosed Mul… | Phase 3 | Active Not Recruiting | 1594 | Hospital Mãe de Deus - Centro Integrado de Oncologia · Hospital Santa Rita · Instituto Americas de Ensino,Pesquisa e Inovação e mais 9 | 2022-09-08 – 2032-04 |
+| [NCT05552222](https://clinicaltrials.gov/study/NCT05552222) | A Study of Teclistamab in Combination With Daratumumab and Lenalidomide (Tec-DR) and Talquetamab in Combination With Daratumumab and Lenalidomide (Tal… | Phase 3 | Recruiting | 1590 | Fundacao Pio XII · Santa Casa de Misericordia de Belo Horizonte · Hospital Erasto Gaertner- Liga Paranaense de Combate ao Cancer e mais 9 | 2022-10-25 – 2033-10-28 |
+| [NCT05827016](https://clinicaltrials.gov/study/NCT05827016) | A Study to Compare Iberdomide Maintenance Versus Lenalidomide Maintenance Therapy Following Autologous Stem Cell Transplant in Participants With Newly… | Phase 3 | Active Not Recruiting | 1230 | Local Institution - 0214 · Local Institution - 0082 · Local Institution - 0081 e mais 7 | 2023-06-22 – 2036-01-01 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | DF Star /ID# 260844 · Oncocentro de Minas Gerais /ID# 260973 · Hospital Erasto Gaertner /ID# 260871 e mais 7 | 2024-02-05 – 2037-11 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | Instituto D'Or de Pesquisa e Ensino (IDOR) - Filial Salvador · Centro Gaucho Integrado De Oncologia, Hematologia, Ensino E Pesquisa · Fundação Doutor Amaral Carvalho e mais 7 | 2022-11-10 – 2033-10-03 |
+| [NCT07665450](https://clinicaltrials.gov/study/NCT07665450) | A Study of Ramantamig Plus Daratumumab Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) or Daratumumab, Lenalidomide, and Dexame… | Phase 3 | Recruiting | 1000 | Liga Norte Riograndense Contra O Cancer · Funfarme Sjrp · Fundacao Antonio Prudente A C Camargo Cancer Center e mais 1 | 2026-09-09 – 2035-02-02 |
+| [NCT05317416](https://clinicaltrials.gov/study/NCT05317416) | Study With Elranatamab Versus Lenalidomide in Patients With Newly Diagnosed Multiple Myeloma After Transplant | Phase 3 | Active Not Recruiting | 854 | Instituto D'Or de Pesquisa e Ensino (IDOR) - Filial Salvador · Centro Gaucho Integrado De Oncologia, Hematologia, Ensino E Pesquisa · Centro de Pesquisa Clínica - Área Administrativa e mais 12 | 2022-03-25 – 2029-10-31 |
+| [NCT05100862](https://clinicaltrials.gov/study/NCT05100862) | A Study of Zanubrutinib Plus Anti-CD20 Versus Lenalidomide Plus Rituximab in Participants With Relapsed/Refractory Follicular or Marginal Zone Lymphom… | Phase 3 | Active Not Recruiting | 799 | Hospital de Amor Barretos · Clinica de Oncologia Reichow · Unesp Faculdade de Medicina Da Universidade Estadual Paulista Campus Botucatu e mais 19 | 2022-03-10 – 2030-06 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT07764978](https://clinicaltrials.gov/study/NCT07764978) | Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT | Phase 3 | Recruiting | 750 | Research Site | 2026-06-26 – 2034-05-12 |
+| [NCT04923893](https://clinicaltrials.gov/study/NCT04923893) | A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd) Followed by Cilta-cel, a CAR-T Therapy Directed Against BCMA Versus VRd Followed by Lenali… | Phase 3 | Active Not Recruiting | 743 | IDOR - Regional Bahia · Fundacao Antonio Prudente A C Camargo Cancer Center · Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein | 2021-08-19 – 2036-09-22 |
+| [NCT04224493](https://clinicaltrials.gov/study/NCT04224493) | A Study to Assess the Efficacy, Safety, Pharmacodynamics, and Pharmacokinetics of Tazemetostat in Combination With Lenalidomide Plus Rituximab Versus… | Phase 3 | Active Not Recruiting | 599 | Hospital Haroldo Juacaba - Instituto do Cancer do Ceara · Hospital Santa Cruz · HC-UFG - Hospital das CLINICAS da Universidade Federal de Go e mais 11 | 2020-06-11 – 2029-03-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 31 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lenalidomida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de lenalidomida isolada no Brasil, e o medicamento é comercializado. O texto de indicação aprovada não está registrado nos dados locais. Principais registros:
@@ -136,7 +161,7 @@ Há registros válidos de lenalidomida isolada no Brasil, e o medicamento é com
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 10 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 10 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -153,7 +178,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lenalidomida-1 -->
 
@@ -204,6 +229,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-11-25 | “(de 11 no total; 10 válidos e 2 cancelados):” → “:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

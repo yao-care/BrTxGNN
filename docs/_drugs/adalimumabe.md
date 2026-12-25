@@ -70,6 +70,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-adalimumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Adalimumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | CEDOES - Centro de Diagnostico e Pesquisa da Osteoporose do Espirito Santo · SER - Servicos Especializados em Reumatologia da Bahia · Hospital das Clinicas Universidade Federal de Minas Gerais e mais 13 | 2014-03-14 – 2020-07-22 |
+| [NCT01119859](https://clinicaltrials.gov/study/NCT01119859) | A Study of Tocilizumab (RoActemra/Actemra) Versus Adalimumab in Patients With Rheumatoid Arthritis | Phase 4 | Completed | 326 | Curitiba · Goiânia · São Paulo | 2010-05 – 2012-01 |
+| [NCT02814175](https://clinicaltrials.gov/study/NCT02814175) | A Study of Subjects With Psoriatic Arthritis to Investigate the Effectiveness of Adalimumab Introduction Compared With Methotrexate Dose Escalation (C… | Phase 4 | Completed | 246 | Hospital de Clinicas de Porto Alegre /ID# 152345 · Faculdade de Medicina do ABC /ID# 152344 | 2016-08-05 – 2020-03-19 |
+| [NCT01072058](https://clinicaltrials.gov/study/NCT01072058) | Heart Function in Rheumatoid Arthritis and Ankylosing Spondylitis Pre and Post-TNF Blocker | Phase 4 | Unknown | 100 | Rheumatology Division of Hospital das Clínicas da Faculdade de Medicina da Universidade de são PAulo | 2008-02 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Instituto de Ciencias Farmacêuticas /ID# 163274 · CIP - Centro Internacional de Pesquisa /ID# 161821 · CMiP - Centro Mineiro de Pesquisa Ltda - ME /ID# 161819 e mais 8 | 2017-04-27 – 2024-09-09 |
+| [NCT02760407](https://clinicaltrials.gov/study/NCT02760407) | Evaluation of the Efficacy and Safety of Two Dosing Regimens of Olokizumab (OKZ), Compared to Placebo and Adalimumab, in Subjects With Rheumatoid Arth… | Phase 3 | Completed | 1648 | HUWC - UFC - Hospital Universitário Walter Cantídio - Universidade Federal do Ceará · CEDOES - Diagnóstico e Pesquisa · CIP - Centro Internacional de Pesquisa e mais 11 | 2016-06-06 – 2019-11-05 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | CIP - Centro Internacional de Pesquisa /ID# 142872 · Hc Ufmg /Id# 142868 · Ceti - Centro de Estudos Em Terapias Inovadoras Ltda /Id# 142871 e mais 4 | 2015-12-01 – 2027-09-30 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 076001 · Investigational Site Number 076016 · Investigational Site Number 076006 e mais 3 | 2013-04 – 2015-01 |
+| [NCT02480153](https://clinicaltrials.gov/study/NCT02480153) | A Study Of PF-06410293 (Adalimumab-Pfizer) And Adalimumab (Humira®) In Combination With Methotrexate In Subjects With Active Rheumatoid Arthritis (REF… | Phase 3 | Completed | 597 | EDUMED Educação em Saúde S/S Ltda | 2015-06-25 – 2017-12-06 |
+| [NCT05814627](https://clinicaltrials.gov/study/NCT05814627) | Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib Compared to Subcutaneous Adalimumab in Adult Participants With Mode… | Phase 3 | Completed | 487 | CMiP - Centro Mineiro de Pesquisa Ltda - ME /ID# 254203 · CETI - Centro de Estudos em Terapias Inovadoras /ID# 254201 · Hospital de Clinicas de Porto Alegre /ID# 254916 e mais 3 | 2023-06-15 – 2026-07-15 |
+| [NCT03464136](https://clinicaltrials.gov/study/NCT03464136) | Safety and Efficacy of Adalimumab Versus Ustekinumab for One Year | Phase 3 | Completed | 386 | Hospital Das Clinicas Da Ufmg · Inst Goiano Gastroenterologia e Endoscopia Digest Ltda - Clinica de Gastro · Endogastro Clínica de Gastroenterologia e Endoscopia Digestiva Lida e mais 5 | 2018-03-29 – 2021-05-21 |
+| [NCT02163759](https://clinicaltrials.gov/study/NCT02163759) | A Study Comparing the Efficacy and Safety of Etrolizumab With Adalimumab and Placebo in Participants With Moderate to Severe Ulcerative Colitis (UC) i… | Phase 3 | Completed | 358 | CCBR - Brasilia · Instituto Goiano de Gastroenterologia e Endoscopia Digestiva Ltda · Hospital Felicio Rocho e mais 3 | 2014-11-04 – 2020-03-19 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 18 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-adalimumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados locais indicam situação de comercialização "Comercializado", com 11 registros válidos e 3 cancelados. Os registros listados são de produtos de componente único (adalimumabe isolado):
@@ -105,7 +130,7 @@ Os dados locais indicam situação de comercialização "Comercializado", com 11
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Adalimumabe têm 14 registros: 11 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Adalimumabe têm 14 registros: 11 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -121,7 +146,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
 | Empresa detentora | mais 6 itens | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-adalimumabe-1 -->
 
@@ -152,6 +177,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-11-24 | Removido: “Há outros registros válidos (HULIO, XILBRILADA, INSTITUTO BUTANTAN - ADALIMUMABE, HADLIMA, YUFLYMA, HUMIRA) e três registros cancelados,…” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

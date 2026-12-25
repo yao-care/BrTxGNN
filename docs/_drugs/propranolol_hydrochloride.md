@@ -63,6 +63,24 @@ A miopatia distal tipo Tateyama é uma doença muscular hereditária rara. Não 
 
 A pontuação elevada (0,9940) é apenas uma previsão do modelo. Sem estudos que a sustentem, ela deve ser tratada como hipótese a ser investigada, não como indicação de benefício.
 
+<!-- review:begin br-lt-20261225-propranolol_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Propranolol Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01893541](https://clinicaltrials.gov/study/NCT01893541) | PROPRANOLOL PLUS LIGATION REDUCES RECURRENCE OF ESOPHAGEAL VARICES? | Phase 4 | Completed | 100 | Federal University of São Paulo | 2008-06 – 2011-06 |
+| [NCT03720067](https://clinicaltrials.gov/study/NCT03720067) | Propranolol, Carvedilol and Rosuvastatin in the Prevention of Variceal Bleeding in Cirrhotic Portal Hypertension | Phase 2/3 | Completed | 60 | Universidade Federal do Rio de Janeiro | 2019-01-18 – 2024-07-06 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | CTO Centro De Tratamento Oncologico LTDA · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 8 | 2024-02-16 – 2030-06-30 |
+| [NCT01072045](https://clinicaltrials.gov/study/NCT01072045) | Comparative Study of the Use of Beta Blocker and Oral Corticosteroid in the Treatment of Infantile Hemangioma | Phase 2 | Completed | 50 | Instituto de Tratamento do Câncer Infantil (Pediatric Cancer Treatment Institute) - ITACI - ICr-HCFMUSP (Instituto da Criança do Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo) | 2010-01 – 2014-12 |
+| [NCT05797662](https://clinicaltrials.gov/study/NCT05797662) | A Study of Propranolol to Treat Kaposi Sarcoma | Phase 2 | Recruiting | 25 | Instituto Nacional de Câncer José de Alencar · Complexo Hospitalar Universitário Professor Edgard Santos | 2026-08-31 – 2029-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-propranolol_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Foram listados 20 registros, mas a lista pode ser parcial (pelo menos 20 registros). Dos listados, 19 estão válidos e 1 está cancelado. Principais registros:
@@ -100,7 +118,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Propranolol Hydrochloride têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Propranolol Hydrochloride têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -108,7 +126,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTI-HIPERTENSIVOS | 4 |
 | Classe terapêutica | AGENTES BETABLOQUEADORES | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-propranolol_hydrochloride-1 -->
 
@@ -138,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -96,6 +96,28 @@ Foram priorizados ensaios randomizados e revisões sistemáticas.
 | [20876171](https://pubmed.ncbi.nlm.nih.gov/20876171/) | 2010 | Análise de custo-efetividade | Pediatrics | Custo-efetividade de epinefrina e dexametasona em bronquiolite |
 | [11940264](https://pubmed.ncbi.nlm.nih.gov/11940264/) | 2002 | Revisão clínica | Critical Care | Asma grave e estado de mal asmático |
 
+<!-- review:begin br-lt-20261225-epinephrine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Epinephrine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02238288](https://clinicaltrials.gov/study/NCT02238288) | Randomized Clinical Trial With Aminocaproic Acid in the Prevention of Exodontic Bleeding in Anticoagulants Patients | Phase 4 | Unknown | 154 | Clementino Fraga Filho University Hospital | 2013-12 – 2015-07 |
+| [NCT01616069](https://clinicaltrials.gov/study/NCT01616069) | Assessment of Hemodynamic Response in Cardiopulmonary Bypass Graft After Cardiopulmonary Bypass Using Transesophegeal Echocardiography | Phase 4 | Completed | 81 | National Institute of Cardiology / Ministry of Health | 2012-02 – 2013-12 |
+| [NCT01912755](https://clinicaltrials.gov/study/NCT01912755) | Anesthetic Efficacy of Articaine and Lidocaine in Lower Molars With Irreversible Pulpits | Phase 4 | Completed | 50 | Piracicaba Dental School - UNICAMP | 2010-02 – 2011-01 |
+| [NCT01719978](https://clinicaltrials.gov/study/NCT01719978) | Hemodynamic and Electrocardiographic Effects of Hyaluronidase Associated With Local Anaesthetics | Phase 4 | Completed | 20 | Stomatology Department, FOUSP | 2007-10 – 2011-12 |
+| [NCT02422823](https://clinicaltrials.gov/study/NCT02422823) | Anesthetic Efficacy of 1,8mL and 3,6mL of Articaine in Inferior Alveolar Nerve Block in Irreversible Pulpitis | N/A | Completed | 90 | Faculdade de Odontologia da USP | 2015-04 – 2016-06 |
+| [NCT02228083](https://clinicaltrials.gov/study/NCT02228083) | Dental Anesthesia in Heart Failure Patients | N/A | Unknown | 70 | Instituto do Coração HCFMUSP | 2014-09 – 2017-09 |
+| [NCT06128590](https://clinicaltrials.gov/study/NCT06128590) | Photobiomodulation for Controlling Pre-Local Anesthetic Injection Pain | N/A | Completed | 50 | Anna Carolina R.T. Horliana | 2023-02-15 – 2024-02-20 |
+| [NCT02603198](https://clinicaltrials.gov/study/NCT02603198) | 2%-Mepivacaine With Two Different Vasoconstrictors Solutions in Third Molar Surgery a Comparative Study | N/A | Unknown | 30 | Maria Cristina Zindel Deboni | 2014-08 – 2016-07 |
+| [NCT04153123](https://clinicaltrials.gov/study/NCT04153123) | Ophthalmic Artery Resistance Index After Peribulbar Block in the Presence of Epinephrine | N/A | Completed | 26 | Universidade Federal de Minas Gerais, Faculdade de Medicina, Departamento de Cirurgia. | 2013-12-01 – 2014-05-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-epinephrine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -137,7 +159,7 @@ Foram priorizados ensaios randomizados e revisões sistemáticas.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Epinephrine têm 16 registros: 16 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Epinephrine têm 16 registros: 16 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -145,7 +167,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | MEDICAMENTOS C/ ACAO NO MIOCARDIO | 3 |
 | Classe terapêutica | VASOCONSTRITORES E HIPERTENSORES | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-epinephrine-1 -->
 
@@ -195,6 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Todos os 16 registros encontrados estão válidos.“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Contudo, os 16 registros brasileiros estão válidos e o medicamento é comercializado, as ev“ → „Contudo, o medicamento já tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,25 @@ Foi recuperada apenas uma publicação, que não estuda a osteoartrite e, portan
 |------|-----|------|------|---------|
 | [20133250](https://pubmed.ncbi.nlm.nih.gov/20133250/) | 2010 | Relato de caso | Clinical Breast Cancer | Adenocarcinoma de próstata metastático simulando carcinoma inflamatório de mama em homem de 78 anos; sem relação com osteoartrite |
 
+<!-- review:begin br-lt-20261225-leuprorrelina_acetate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Leuprorrelina Acetate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02158845](https://clinicaltrials.gov/study/NCT02158845) | Levonorgestrel-releasing Intrauterine System in Patients With Endometriosis | Phase 4 | Completed | 44 | Hospital das Clinica de Ribeirao Preto | 2010-02 – 2012-09 |
+| [NCT05827081](https://clinicaltrials.gov/study/NCT05827081) | Phase IIIb Study of Ribociclib + ET in Early Breast Cancer | Phase 3 | Active Not Recruiting | 1466 | Novartis Investigative Site | 2024-02-28 – 2030-09-20 |
+| [NCT03085095](https://clinicaltrials.gov/study/NCT03085095) | A Study to Evaluate the Safety and Efficacy of Relugolix in Men With Advanced Prostate Cancer | Phase 3 | Completed | 1134 | Itabuna · Salvador · Teresina e mais 7 | 2017-04-18 – 2021-11-26 |
+| [NCT02319837](https://clinicaltrials.gov/study/NCT02319837) | Safety and Efficacy Study of Enzalutamide Plus Leuprolide in Patients With Nonmetastatic Prostate Cancer (EMBARK) | Phase 3 | Active Not Recruiting | 1068 | Hospital São Rafael S.A · Liga Paranaense de Combate ao Cancer - Hospital Erasto Gaertner · CITO - Centro Integrado de Terapia Onco-Hematologica - Hospital de Clinicas de Passo Fundo e mais 7 | 2014-12-17 – 2027-07-30 |
+| [NCT00283062](https://clinicaltrials.gov/study/NCT00283062) | Adjuvant Leuprolide With or Without Docetaxel in High Risk Prostate Cancer After Radical Prostatectomy | Phase 3 | Completed | 228 | Sanofi-Aventis Administrative Office | 2005-12 – 2010-12 |
+| [NCT02960022](https://clinicaltrials.gov/study/NCT02960022) | A Study for Subjects With Prostate Cancer Who Previously Participated in an Enzalutamide Clinical Study | Phase 2 | Active Not Recruiting | 900 | Site BR55007 · Site BR55009 · Site BR55008 e mais 3 | 2016-12-22 – 2029-07-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-leuprorrelina_acetate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -99,14 +118,14 @@ Foi recuperada apenas uma publicação, que não estuda a osteoartrite e, portan
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Leuprorrelina Acetate têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Leuprorrelina Acetate têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | OUTROS HORMONIOS MEDIADORES E PRODUTOS EQUIVALENTES | 1 |
 | Classe terapêutica | ANTINEOPLASICO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-leuprorrelina_acetate-1 -->
 
@@ -137,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O fármaco não possui registros ativos no Brasil” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vabrinty (leuprolide acetate) prescribing information, URONOVA PHARMACEUTICALS, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=008776cc-83f1-4f8c-819b-6471425da15f) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,23 @@ Para hipertensão pulmonar, atualmente não há literatura relacionada.
 
 (Para a artrite reumatoide, a única publicação associada é uma revisão geral de inibidores de quinase aprovados pela FDA, [PMID 31862477](https://pubmed.ncbi.nlm.nih.gov/31862477/), Roskoski, 2020, *Pharmacological Research*, que não estuda o erdafitinibe nessa doença.)
 
+<!-- review:begin br-lt-20261225-erdafitinib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Erdafitinib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03390504](https://clinicaltrials.gov/study/NCT03390504) | A Study of Erdafitinib Compared With Vinflunine or Docetaxel or Pembrolizumab in Participants With Advanced Urothelial Cancer and Selected Fibroblast… | Phase 3 | Active Not Recruiting | 629 | Fundacao Pio XII · Universidade Federal De Minas Gerais - Hospital das Clínicas · Nucleo de Ensino e Pesquisa do Instituto Mario Penna e mais 19 | 2018-03-23 – 2027-12-31 |
+| [NCT04083976](https://clinicaltrials.gov/study/NCT04083976) | A Study of Erdafitinib in Participants With Advanced Solid Tumors and Fibroblast Growth Factor Receptor (FGFR) Gene Alterations | Phase 2 | Completed | 316 | Fundacao Pio XII · Liga Paranaense de Combate ao Cancer · Associacao de Combate ao Cancer em Goias - Hospital de Cancer Araujo Jorge e mais 13 | 2019-11-20 – 2026-02-28 |
+| [NCT03473743](https://clinicaltrials.gov/study/NCT03473743) | A Study of Erdafitinib in Participants With Metastatic or Locally Advanced Urothelial Cancer | Phase 1/2 | Active Not Recruiting | 125 | Fundacao Pio XII · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 4 | 2018-04-05 – 2026-12-31 |
+| [NCT04172675](https://clinicaltrials.gov/study/NCT04172675) | A Study of Erdafitinib Versus Investigator Choice of Intravesical Chemotherapy in Participants Who Received Bacillus Calmette-Guérin (BCG) and Recurre… | Phase 2 | Completed | 107 | Liga Paranaense de Combate ao Cancer · Oncocentro Ceará · Associacao de Combate ao Cancer em Goias - Hospital de Cancer Araujo Jorge e mais 11 | 2020-02-28 – 2025-02-27 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-erdafitinib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -106,7 +123,7 @@ Para hipertensão pulmonar, atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Erdafitinib têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Erdafitinib têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -115,7 +132,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-erdafitinib-1 -->
 
@@ -162,7 +179,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o registro no Brasil está cancelado e o perfil de segurança da classe (hiperfosfatemia, toxicidade ocular, 112 interações) exige” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o único registro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Balversa (erdafitinib) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

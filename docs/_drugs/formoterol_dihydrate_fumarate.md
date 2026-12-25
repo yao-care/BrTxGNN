@@ -82,6 +82,31 @@ Nenhuma das publicações recuperadas estuda diretamente a malformação respira
 | [24842803](https://pubmed.ncbi.nlm.nih.gov/24842803/) | 2014 | Review | Prog Neuropsychopharmacol Biol Psychiatry | Estratégias baseadas em neurotransmissores para disfunção cognitiva na síndrome de Down (relação indireta com o tema) |
 | [41686546](https://pubmed.ncbi.nlm.nih.gov/41686546/) | 2026 | Relato de caso | Medicine | Micose broncopulmonar alérgica associada a *Schizophyllum commune* em paciente pós-cirurgia de pulmão |
 
+<!-- review:begin br-lt-20261225-formoterol_dihydrate_fumarate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Formoterol Dihydrate Fumarate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT00680056](https://clinicaltrials.gov/study/NCT00680056) | Add-on Effects of Tiotropium Over Formoterol in Exercise Tolerance on Chronic Obstructive Pulmonary Disease Patients | Phase 4 | Completed | 33 | Pulmonary Function and Clinical Exercise Physiology Unit (SEFICE) | 2007-11 – 2009-01 |
+| [NCT02224157](https://clinicaltrials.gov/study/NCT02224157) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma | Phase 3 | Completed | 4215 | Research Site | 2014-11-28 – 2017-08-16 |
+| [NCT02149199](https://clinicaltrials.gov/study/NCT02149199) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma. | Phase 3 | Completed | 3850 | Research Site | 2014-07-07 – 2017-08-02 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT06234345](https://clinicaltrials.gov/study/NCT06234345) | Study of Fluticasone/Formoterol/Glycopyrronium for the Treatment Chronic Obstructive Pulmonary Disease (TRIPLAR) | Phase 3 | Not Yet Recruiting | 1252 | Eurofarma Laboratorios S.A | 2027-01-30 – 2028-08 |
+| [NCT00419744](https://clinicaltrials.gov/study/NCT00419744) | A Comparison of SYMBICORT® pMDI With Formoterol Turbuhaler® in Subjects With COPD | Phase 3 | Completed | 1200 | Research Site | 2007-01 – 2009-08 |
+| [NCT00796653](https://clinicaltrials.gov/study/NCT00796653) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease II | Phase 3 | Completed | 937 | 1222.14.5106 Boehringer Ingelheim Investigational Site · 1222.14.5101 Boehringer Ingelheim Investigational Site · 1222.14.5103 Boehringer Ingelheim Investigational Site e mais 3 | 2009-01 |
+| [NCT00793624](https://clinicaltrials.gov/study/NCT00793624) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease I | Phase 3 | Completed | 906 | 1222.13.2502 Boehringer Ingelheim Investigational Site · 1222.13.2503 Boehringer Ingelheim Investigational Site · 1222.13.2505 Boehringer Ingelheim Investigational Site e mais 2 | 2009-02 |
+| [NCT01167010](https://clinicaltrials.gov/study/NCT01167010) | A Non-inferiority, Comparative Study Between Foraseq®, Eurofarma´s Formoterol/Budesonide and Alenia® in Asthma | Phase 3 | Completed | 552 | Centro de Referencia em Enfermidades Respiratoria e Alergica · Hospital de Clinicas UFPR · IMA Brasil - Instituto de Pesquisa Clínica e Medicina Avançada e mais 2 | 2011-04 – 2012-02 |
+| [NCT01202084](https://clinicaltrials.gov/study/NCT01202084) | A Study Comparative of Formoterol/Fluticasone Foraseq® and Fluticasone in Asthma Patients | Phase 3 | Completed | 222 | IMA Brasil - Instituto de Pesquisa Clínica e Medicina Avançada | 2012-01 – 2012-11 |
+| [NCT04191434](https://clinicaltrials.gov/study/NCT04191434) | Efficacy and Safety of Flamboyant 125/12 Association in the Treatment of Adults With Moderate Asthma | Phase 3 | Unknown | 134 | Insight Pesquisa Clínica · IMC Tatuí · CPCLin | 2022-07-22 – 2023-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 16 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-formoterol_dihydrate_fumarate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -111,7 +136,7 @@ Nenhuma das publicações recuperadas estuda diretamente a malformação respira
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Formoterol Dihydrate Fumarate têm 16 registros: 16 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Formoterol Dihydrate Fumarate têm 16 registros: 16 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -122,7 +147,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ADRENÉRGICOS E OUTROS AGENTES PARA DOENÇA OBSTRUTIVA DAS VIAS AÉREAS | 1 |
 | Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO RESPIRATORIO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-formoterol_dihydrate_fumarate-1 -->
 
@@ -153,6 +178,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

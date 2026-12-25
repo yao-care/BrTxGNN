@@ -61,6 +61,31 @@ Segundo as seções “Mechanism of Action” e “Microbiology” da bula aprov
 
 Não há mecanismo plausível que ligue esse efeito antibacteriano à regulação da amilase. A pontuação muito alta (0,9998) é uma previsão computacional, sem respaldo em ensaios clínicos ou literatura. Por isso, a previsão deve ser tratada com grande cautela: ela não demonstra benefício, e a relação com a doença-alvo permanece sem explicação biológica.
 
+<!-- review:begin br-lt-20261225-moxifloxacino_monohydrate_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Moxifloxacino Monohydrate Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00656747](https://clinicaltrials.gov/study/NCT00656747) | Moxifloxacin Versus Amoxicillin Clavulanic Acid in Treatment of Acute Exacerbation of Chronic Bronchitis | Phase 4 | Completed | 1372 | Juiz de Fora · Porto Alegre · São Paulo | 2008-03 – 2010-12 |
+| [NCT03363295](https://clinicaltrials.gov/study/NCT03363295) | Evaluation of Macular Changes After Intracameral Moxifloxacin for Prevention of Endophthalmitis | Phase 4 | Completed | 120 | Hospital das Clínicas da UNICAMP | 2017-07-01 – 2019-12-30 |
+| [NCT05079854](https://clinicaltrials.gov/study/NCT05079854) | Use Of Intracameral Moxifloxacin For Prophylaxis Of Open Globe Endophthalmitis | Phase 4 | Unknown | 100 | Dept of Ophthalmology - UNIFESP/Hospital São Paulo | 2021-10-01 – 2023-11-01 |
+| [NCT02770729](https://clinicaltrials.gov/study/NCT02770729) | Evaluation of Efficacy and Safety of Intracameral Moxifloxacin for Prevention of Postcataract Endophthalmitis. | Phase 3 | Terminated | 3640 | Mathias Violante Mélega | 2017-01 – 2018-05-07 |
+| [NCT02410772](https://clinicaltrials.gov/study/NCT02410772) | TBTC Study 31: Rifapentine-containing Tuberculosis Treatment Shortening Regimens | Phase 3 | Completed | 2516 | TBTC Site 94/ ACTG Site 12201 Hospital Nossa Senhora da Conceicao · TBTC Site 91/ ACTG Site 12101 Insituto Nacional de Pesquisa Clínica Evandro Chagas | 2016-01-25 – 2021-05 |
+| [NCT00473460](https://clinicaltrials.gov/study/NCT00473460) | Intermittent Moxifloxacin Therapy For The Prevention Of Acute Exacerbations In Patients With Chronic Bronchitis | Phase 3 | Completed | 1404 | Juiz de Fora · Porto Alegre · São Paulo | 2004-10 – 2007-01 |
+| [NCT02531438](https://clinicaltrials.gov/study/NCT02531438) | Omadacycline vs Moxifloxacin for the Treatment of CABP (EudraCT #2013-004071-13) | Phase 3 | Completed | 774 | Site 276 · Site 277 · Site 274 e mais 1 | 2015-11 – 2017-03-10 |
+| [NCT02813694](https://clinicaltrials.gov/study/NCT02813694) | Study to Compare Lefamulin to Moxifloxacin for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 738 | Site 3154 · Site 3153 · Site 3152 | 2016-08 – 2018-01 |
+| [NCT02559310](https://clinicaltrials.gov/study/NCT02559310) | Study to Compare Lefamulin to Moxifloxacin (With or Without Linezolid) for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 551 | Site 3104 · Site 3102 · Site 3103 e mais 1 | 2015-09 – 2017-05 |
+| [NCT03338621](https://clinicaltrials.gov/study/NCT03338621) | Trial to Evaluate the Efficacy, Safety and Tolerability of BPaMZ in Drug-Sensitive (DS-TB) Adult Patients and Drug-Resistant (DR-TB) Adult Patients | Phase 2/3 | Completed | 455 | Evandro Chagas · FIOCRUZ | 2018-07-30 – 2022-06-10 |
+| [NCT05110001](https://clinicaltrials.gov/study/NCT05110001) | Rose Bengal Electromagnetic Activation With Green Light for Infection Reduction | Phase 3 | Completed | 330 | Federal University of São Paulo | 2022-08-03 – 2025-06-30 |
+| [NCT00732446](https://clinicaltrials.gov/study/NCT00732446) | Safety/Efficacy of Antibiotic Steroid Combination in Treatment of Blepharitis and/or Keratitis and/or Conjunctivitis | Phase 3 | Completed | 100 | Federal University of Sao Paulo | 2008-08 – 2009-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 23 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-moxifloxacino_monohydrate_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados incluem pelo menos 20 registros, e a lista pode estar parcial. Há registros válidos (18 de 20 listados) e 2 cancelados. Principais registros:
@@ -98,7 +123,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Moxifloxacino Monohydrate Hydrochloride têm 20 registros: 18 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Moxifloxacino Monohydrate Hydrochloride têm 20 registros: 18 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -107,7 +132,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTI-INFECCIOSOS | 2 |
 | Classe terapêutica | ANTINFECCIOSOS TOPICOS-ASSOCIACOES MEDICAMENTOSAS | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-moxifloxacino_monohydrate_hydrochloride-1 -->
 
@@ -137,6 +162,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: moxifloxacin hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

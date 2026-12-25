@@ -81,6 +81,26 @@ Um rastreamento in vitro de fármacos aprovados (PMID 32977702) aponta possível
 | [24128106](https://pubmed.ncbi.nlm.nih.gov/24128106/) | 2013 | Relato de caso | Farm Hosp | Eltrombopag para trombocitopenia em hepatite C crônica (dois casos) |
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | Relato de caso | J Coll Physicians Surg Pak | Hepatite B com anemia megaloblástica e trombocitopenia grave (relação indireta) |
 
+<!-- review:begin br-lt-20261225-eltrombopag-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Eltrombopag como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00529568](https://clinicaltrials.gov/study/NCT00529568) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Benefit Subjects With Hepatitis C Liver Disease | Phase 3 | Completed | 759 | GSK Investigational Site | 2007-10 – 2011-08 |
+| [NCT00516321](https://clinicaltrials.gov/study/NCT00516321) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Subjects With Hepatitis C Related Liver Disease | Phase 3 | Completed | 687 | GSK Investigational Site | 2007-10 – 2011-05 |
+| [NCT02158936](https://clinicaltrials.gov/study/NCT02158936) | A Study of Eltrombopag or Placebo in Combination With Azacitidine in Subjects With International Prognostic Scoring System (IPSS) Intermediate-1, Inte… | Phase 3 | Terminated | 356 | Novartis Investigative Site | 2014-06-10 – 2016-04-30 |
+| [NCT01440374](https://clinicaltrials.gov/study/NCT01440374) | A Three-part Study of Eltrombopag in Thrombocytopenic Subjects With Myelodysplastic Syndromes or Acute Myeloid Leukemia | Phase 2 | Completed | 162 | Novartis Investigative Site | 2011-09 – 2015-12 |
+| [NCT03524612](https://clinicaltrials.gov/study/NCT03524612) | A Study to Assess the Ability of Eltrombopag to Induce Sustained Response Off Treatment in Subjects With ITP | Phase 2 | Completed | 105 | Novartis Investigative Site | 2018-11-02 – 2022-10-03 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+| [NCT00903422](https://clinicaltrials.gov/study/NCT00903422) | Eltrombopag Treatment of Thrombocytopenia in Subjects With Advanced Myelodysplastic Syndrome (MDS) or Secondary Acute Myeloid Leukemia After MDS (sAML… | Phase 1 | Completed | 98 | GSK Investigational Site | 2009-05-14 – 2013-12-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-eltrombopag-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -96,13 +116,13 @@ Um rastreamento in vitro de fármacos aprovados (PMID 32977702) aponta possível
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Eltrombopag têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Eltrombopag têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | OUTROS PRODUTOS ANTI-HEMORRAGICOS | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-eltrombopag-1 -->
 
@@ -153,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-12 | Tabela: registro 182610027 (ELTROMBOPAGUE OLAMINA) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 100681132 (REVOLADE) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

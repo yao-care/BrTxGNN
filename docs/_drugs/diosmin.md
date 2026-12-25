@@ -80,6 +80,22 @@ Atualmente não há literatura relacionada para amenorreia.
 | [33496999](https://pubmed.ncbi.nlm.nih.gov/33496999/) | 2021 | Coorte | Dermatologic Therapy | Série de 75 pacientes brasileiros com vasculopatia livedoide (clínica, histopatologia e terapia), em centro único da USP |
 | [24214586](https://pubmed.ncbi.nlm.nih.gov/24214586/) | 2013 | Estudo clínico de patogênese | Georgian Medical News | Em 94 gestantes com pré-eclâmpsia, observou-se trombofilia com maior agregação plaquetária e alterações da variabilidade da frequência cardíaca fetal |
 
+<!-- review:begin br-lt-20261225-diosmin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Diosmin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03471910](https://clinicaltrials.gov/study/NCT03471910) | Clinical Non-inferiority Study Between Diosmin 600mg & Diosmin + Hesperidin in Symptomatic Chronic Venous Insufficiency | Phase 4 | Completed | 120 | Centro Universitário Serra dos Órgãos - UNIFESO | 2017-06-20 – 2018-04-30 |
+| [NCT01110512](https://clinicaltrials.gov/study/NCT01110512) | Comparative Efficacy of Two Preparations of the Association Diosmin (450 mg) + Hesperidin (50 mg) in the Treatment of Chronic Venous Insufficiency (CV… | Phase 3 | Unknown | 140 | Lal Clínica Pesquisa e Desenvolvimento Ltda | 2010-10 – 2011-03 |
+| [NCT01321619](https://clinicaltrials.gov/study/NCT01321619) | Efficacy and Tolerability of the Use of Varicell Compared With Daflon | Phase 3 | Unknown | 102 | Santa Marcelina Hospital | 2011-07 – 2011-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-diosmin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -125,7 +141,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Diosmin têm 49 registros: 37 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Diosmin têm 49 registros: 37 vigente(s) e 12 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +159,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33145194000172 - LABORATÓRIO GROSS S. A. | 2 |
 | Empresa detentora | mais 18 itens | 22 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 37 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 37 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-diosmin-1 -->
 
@@ -181,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, a diosmina não possui registro ativo no Brasil nos dados compilados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 37 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

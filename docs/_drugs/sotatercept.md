@@ -81,6 +81,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-sotatercept-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Sotatercept como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07218029](https://clinicaltrials.gov/study/NCT07218029) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (MK-7962-038) | Phase 3 | Active Not Recruiting | 815 | Hospital Madre Teresa ( Site 1804) · Irmandade da Santa Casa de Misericórdia de Porto Alegre ( Site 1805) · Hospital Dia do Pulmao ( Site 1802) e mais 2 | 2021-05-12 – 2028-12-07 |
+| [NCT04576988](https://clinicaltrials.gov/study/NCT04576988) | A Study of Sotatercept for the Treatment of Pulmonary Arterial Hypertension (MK-7962-003/A011-11)(STELLAR) | Phase 3 | Completed | 324 | Irmandade da Santa Casa de Misericordia de Porto Alegre ( Site 1805) · Hospital Dia do Pulmao ( Site 1802) · Instituto do Coracao - HC FMUSP ( Site 1803) | 2021-01-25 – 2022-12-06 |
+| [NCT04811092](https://clinicaltrials.gov/study/NCT04811092) | Study of Sotatercept in Newly Diagnosed Intermediate- and High-Risk PAH Participants (MK-7962-005/A011-13) | Phase 3 | Terminated | 321 | Hospital Madre Teresa ( Site 1804) · Irmandade da Santa Casa de Misericordia de Porto Alegre ( Site 1805) · Hospital Sao Paulo ( Site 1806) e mais 1 | 2022-03-18 – 2025-04-03 |
+| [NCT03496207](https://clinicaltrials.gov/study/NCT03496207) | A Study of Sotatercept for the Treatment of Pulmonary Arterial Hypertension (PAH) | Phase 2 | Completed | 106 | Hospital Madre Teresa · Irmandade Da Santa Casa de Misericordia de Porto Alegre · Hospital Dia do Pulmão e mais 3 | 2018-06-13 – 2022-03-09 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-sotatercept-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -95,7 +112,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sotatercept têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sotatercept têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -104,7 +121,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-sotatercept-1 -->
 
@@ -152,7 +169,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O registro brasileiro está cancelado e n” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Winrevair (sotatercept-csrk) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7) |
 | 2026-12-01 | „Esclarecer o motivo e a situação do cancelamento do registro no Brasil.“ → „Esclarecer a situação do registro no Brasil (situação e números atualizados no resumo rápi“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

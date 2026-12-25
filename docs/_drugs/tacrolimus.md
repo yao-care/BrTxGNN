@@ -85,6 +85,31 @@ A dermatite atópica e a dermatite seborreica são dermatoses inflamatórias cr�
 | [15461548](https://pubmed.ncbi.nlm.nih.gov/15461548/) | 2004 | Revisão | Expert Opinion on Pharmacotherapy | Tacrolimo pomada no tratamento da dermatite atópica e de outras doenças inflamatórias cutâneas |
 | [11770914](https://pubmed.ncbi.nlm.nih.gov/11770914/) | 2001 | Revisão | Seminars in Cutaneous Medicine and Surgery | Experiências com imunomoduladores tópicos em psoríase, dermatite seborreica, líquen plano e outras doenças |
 
+<!-- review:begin br-lt-20261225-tacrolimus-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tacrolimus como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01802268](https://clinicaltrials.gov/study/NCT01802268) | Planned Conversion From TAC to SRL-based Regimen in de Novo Kidney Transplant Recipients | Phase 4 | Completed | 320 | Hospital University Evangélico de Curitiba, Curitiba, Parana, Brazil · Nephrology Service, Bonsucesso General Hospital. Rio de Janeiro, Brazil · Kidney & Pancreas Transplant Unit, Santa Casa de Misericordia, Porto Alegre, Brazil e mais 3 | 2008-02 – 2012-10 |
+| [NCT01354301](https://clinicaltrials.gov/study/NCT01354301) | Efficacy and Safety of Induction Strategies Combined With Low Tacrolimus Exposure in Kidney Transplant Recipients Receiving Everolimus or Sodium Mycop… | Phase 4 | Completed | 300 | Hospital do rim e Hipertensao | 2011-05 – 2014-12 |
+| [NCT00895583](https://clinicaltrials.gov/study/NCT00895583) | Study Evaluating A Planned Transition From Tacrolimus To Sirolimus In Kidney Transplant Recipients | Phase 4 | Completed | 254 | Pfizer Investigational Site | 2009-06 – 2013-08 |
+| [NCT01895049](https://clinicaltrials.gov/study/NCT01895049) | Comparison Between Two Tacrolimus-based Immunosuppressant Regimens and Induction With Thymoglobulin in Kidney Transplants From Deceased Donors With Ex… | Phase 4 | Completed | 171 | Hospital do Rim e Hipertensao | 2013-08 – 2017-03-07 |
+| [NCT01608412](https://clinicaltrials.gov/study/NCT01608412) | A Clinical Trial to Assess the Efficacy and Safety of the Conversion to Everolimus | Phase 4 | Unknown | 120 | Hospital de Clínicas de Porto Alegre | 2012-02 – 2014-07 |
+| [NCT02084446](https://clinicaltrials.gov/study/NCT02084446) | Everolimus + Very Low Tacrolimus vs Enteric-coated Mycophenolate Sodium + Low Tacrolimus in de Novo Renal Transplant | Phase 4 | Completed | 120 | Hospital Geral de Fortaleza | 2012-12 – 2017-07 |
+| [NCT00938860](https://clinicaltrials.gov/study/NCT00938860) | Sustained Virological Response (SVR) to Antiviral Treatment of Liver Transplant Recipients With Recurrent Hepatitis C | Phase 4 | Completed | 92 | Novartis Investigative Site | 2009-09 – 2013-05 |
+| [NCT00195429](https://clinicaltrials.gov/study/NCT00195429) | A Study Comparing the Withdrawal of Steroids or Tacrolimus in Kidney Transplant Recipients | Phase 4 | Completed | 47 | São Paulo | 2005-08 – 2007-10 |
+| [NCT01469884](https://clinicaltrials.gov/study/NCT01469884) | Effect of Switching to Certican® in Viremia of Hepatitis C Virus in Adult Renal Allograft Recipients | Phase 4 | Completed | 30 | Irmandade Da Santa Casa de Misericórdia de Porto Alegre | 2011-11 – 2015-04 |
+| [NCT01850979](https://clinicaltrials.gov/study/NCT01850979) | Treatment of Dry Eye Using 0.03% Tacrolimus Eye Drops | Phase 4 | Completed | 24 | University of Sao Paulo General Hospital | 2010-02 – 2011-11 |
+| [NCT00622869](https://clinicaltrials.gov/study/NCT00622869) | Efficacy and Safety of Concentration-controlled Everolimus to Eliminate or to Reduce Tacrolimus Compared to Tacrolimus in de Novo Liver Transplant Rec… | Phase 3 | Completed | 719 | Novartis Investigative Site | 2008-01 – 2012-04 |
+| [NCT00189839](https://clinicaltrials.gov/study/NCT00189839) | A Study to Evaluate the Safety and Efficacy of FK506E (MR4) in Patients Undergoing Primary Kidney Transplantation | Phase 3 | Completed | 699 | Campinas - SP · Porto Alegre · Rio de Janeiro - RJ e mais 1 | 2004-08 – 2006-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 32 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tacrolimus-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -128,7 +153,7 @@ A dermatite atópica e a dermatite seborreica são dermatoses inflamatórias cr�
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tacrolimus têm 30 registros: 15 vigentes e 15 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tacrolimus têm 30 registros: 15 vigente(s) e 15 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -147,7 +172,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 11424477000110 - LEO PHARMA LTDA | 2 |
 | Empresa detentora | mais 5 itens | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tacrolimus-1 -->
 
@@ -196,6 +221,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

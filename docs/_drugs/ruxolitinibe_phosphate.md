@@ -70,6 +70,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-ruxolitinibe_phosphate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ruxolitinibe Phosphate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01493414](https://clinicaltrials.gov/study/NCT01493414) | INC424 for Patients With Primary Myelofibrosis, Post Polycythemia Myelofibrosis or Post-essential Thrombocythemia Myelofibrosis. | Phase 3 | Completed | 2233 | Novartis Investigative Site | 2011-08-16 – 2017-01-26 |
+| [NCT07357727](https://clinicaltrials.gov/study/NCT07357727) | A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF) | Phase 3 | Recruiting | 460 | Novartis Investigative Site · Grupo ELORA | 2026-05-27 – 2030-12-27 |
+| [NCT04362137](https://clinicaltrials.gov/study/NCT04362137) | Study to Assess the Efficacy and Safety of Ruxolitinib in Patients With COVID-19 Associated Cytokine Storm | Phase 3 | Completed | 432 | Novartis Investigative Site | 2020-05-02 – 2020-10-17 |
+| [NCT02598297](https://clinicaltrials.gov/study/NCT02598297) | Phase III Study Investigating the Efficacy and Safety of Ruxolitinib in Early Myelofibrosis Patients With High Molecular Risk Mutations. | Phase 3 | Terminated | 49 | Novartis Investigative Site | 2016-02-03 – 2017-10-23 |
+| [NCT04477993](https://clinicaltrials.gov/study/NCT04477993) | Ruxolitinib for Acute Respiratory Disorder Syndrome Due to COVID-19 | Phase 2/3 | Terminated | 5 | Hospital das Clínicas | 2020-08-14 – 2021-03-29 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | CTO Centro De Tratamento Oncologico LTDA · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 8 | 2024-02-16 – 2030-06-30 |
+| [NCT05037760](https://clinicaltrials.gov/study/NCT05037760) | A Study of Elritercept Alone or Together With Ruxolitinib in Adults With Myelofibrosis | Phase 2 | Recruiting | 135 | Hospital de Clinicas de Porto Alegre · IMV-Pesquisa Cardiologica Sociedade Simples · Albert Einstein Sociedade Beneficente Israelita Brasiliera e mais 3 | 2021-12-16 – 2030-02-28 |
+| [NCT03774082](https://clinicaltrials.gov/study/NCT03774082) | Activity, Safety and Pharmacokinetics in Pediatric Subjects With Moderate and Severe Chronic Graft vs. Host Disease After Allogeneic Stem Cell Transpl… | Phase 2 | Completed | 46 | Novartis Investigative Site | 2020-05-20 – 2024-08-26 |
+| [NCT04454658](https://clinicaltrials.gov/study/NCT04454658) | Safety and Tolerability Study of Oral ABBV-744 Tablet Alone or in Combination With Oral Ruxolitinib Tablet or Oral Navitoclax Tablet in Adult Particip… | Phase 1 | Active Not Recruiting | 21 | Hospital das Clinicas da Universidade Federal de Goiás /ID# 226636 · Hospital de Clinicas de Porto Alegre /ID# 226635 · Duplicate_Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein /ID# 226640 e mais 3 | 2020-11-11 – 2027-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ruxolitinibe_phosphate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -94,13 +116,13 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ruxolitinibe Phosphate têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ruxolitinibe Phosphate têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINEOPLASICO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ruxolitinibe_phosphate-1 -->
 
@@ -130,7 +152,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

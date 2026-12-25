@@ -99,6 +99,28 @@ Entre as demais previsões, a única publicação identificada refere-se à enxa
 
 ---
 
+<!-- review:begin br-lt-20261225-tadalafil-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tadalafil como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02891850](https://clinicaltrials.gov/study/NCT02891850) | Riociguat rEplacing PDE-5i Therapy evaLuated Against Continued PDE-5i thErapy | Phase 4 | Completed | 225 | Belo Horizonte · Porto Alegre · Blumenal e mais 1 | 2017-01-11 – 2020-03-03 |
+| [NCT00547287](https://clinicaltrials.gov/study/NCT00547287) | Studying the Preference of Tadalafil to Sildenafil in Men With Problems Getting an Erection Across Nations | Phase 3 | Completed | 2760 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2002-11 – 2004-05 |
+| [NCT01139762](https://clinicaltrials.gov/study/NCT01139762) | A Study of Tadalafil Use With Finasteride in Men With Enlarged Prostates and Urinary Symptoms | Phase 3 | Completed | 696 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-09 – 2012-05 |
+| [NCT00734604](https://clinicaltrials.gov/study/NCT00734604) | A Study for Patients With Erectile Dysfunction to Test Whether Tadalafil Taken Once a Day Can Better Improve Psychological Outcomes. | Phase 3 | Completed | 378 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-08 – 2009-09 |
+| [NCT03904693](https://clinicaltrials.gov/study/NCT03904693) | Clinical Study to Compare the Efficacy and Safety of Macitentan and Tadalafil Monotherapies With the Corresponding Fixed-dose Combination Therapy in S… | Phase 3 | Completed | 187 | Universidade Federal De Minas Gerais - Hospital das Clínicas · Instituto das Pequenas Missionárias de Maria Imaculada - Hospital Madre Teresa · Fundacao para o Desenvolvimento Medico Hospitalar (UNESP Botucatu) e mais 7 | 2019-07-29 – 2024-09-27 |
+| [NCT01824290](https://clinicaltrials.gov/study/NCT01824290) | A Study of Tadalafil in Pediatric Participants With Pulmonary Arterial Hypertension (PAH) | Phase 3 | Completed | 35 | Pronto Socorro Cardiologico de Pernambuco-PROCAPE · Irmandade da Santa Casa de Misericordia de Porto Alegre · Instituto Dante Pazzanese de Cardiologia e mais 1 | 2014-02-05 – 2021-03-10 |
+| [NCT05558007](https://clinicaltrials.gov/study/NCT05558007) | Safety and Efficacy Evaluation of BZ371A Topically Applied on Prostatectomized Patients | Phase 2 | Unknown | 72 | Hospital Urológica | 2023-11-22 – 2025-01-31 |
+| [NCT00334477](https://clinicaltrials.gov/study/NCT00334477) | Efficacy and Safety of Tadalafil in Hemodialysis Patients | Phase 2 | Unknown | 60 | Hospital de Aeronautica de Recife | – |
+| [NCT01743911](https://clinicaltrials.gov/study/NCT01743911) | Tadalafil Effects in Left Ventricle Diastolic Dysfunction in Resistant Hypertensive Patients | N/A | Completed | 20 | Laboratory of Cardiovascular Pharmacology - FCM - Unicamp | 2010-09 – 2012-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tadalafil-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -144,7 +166,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 50 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tadalafil têm 50 registros: 27 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tadalafil têm 50 registros: 27 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -160,7 +182,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
 | Empresa detentora | mais 15 itens | 16 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 27 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 27 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tadalafil-1 -->
 
@@ -211,6 +233,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “A tadalafila não tem registro comercializado no Brasil nos dados compilados, e h” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 27 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

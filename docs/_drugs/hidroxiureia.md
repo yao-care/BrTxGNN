@@ -81,6 +81,22 @@ Seleção dos itens mais próximos da hidroxiureia e do câncer de mama. Nenhum 
 | [27634334](https://pubmed.ncbi.nlm.nih.gov/27634334/) | 2016 | Pré-clínico/mecanístico | Genome Biology | Estresse de replicação do DNA medeia a mutagênese por APOBEC3 no câncer de mama |
 | [33631478](https://pubmed.ncbi.nlm.nih.gov/33631478/) | 2021 | Revisão | Pathol Res Pract | Papel de RNAs longos não codificantes no câncer de mama (sem foco no fármaco) |
 
+<!-- review:begin br-lt-20261225-hidroxiureia-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Hidroxiureia como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01531387](https://clinicaltrials.gov/study/NCT01531387) | Sparing Conversion to Abnormal TCD (Transcranial Doppler) Elevation (SCATE) | Phase 3 | Terminated | 38 | Instituto Estadual de Hematologia Arthur de Siqueira Cavalcanti (HEMORIO) | 2012-05 – 2014-01 |
+| [NCT03860844](https://clinicaltrials.gov/study/NCT03860844) | Isatuximab in Combination With Chemotherapy in Pediatric Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia or Acute Myeloid Leukemia | Phase 2 | Terminated | 67 | Investigational Site Number :0760013 · Investigational Site Number :0760006 · Investigational Site Number :0760007 e mais 4 | 2019-08-06 – 2023-05-26 |
+| [NCT03062501](https://clinicaltrials.gov/study/NCT03062501) | Hydroxyurea in the Emergency Room to Lessen Pain in Sickle Cell Crisis | Phase 2 | Unknown | 30 | Hemorio | 2016-11 – 2017-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-hidroxiureia-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -124,7 +140,7 @@ Consulte as advertências e precauções na bula para confirmação desses dados
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hidroxiureia têm 16 registros: 8 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hidroxiureia têm 16 registros: 8 vigente(s) e 8 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +158,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 30064034000100 - INSTITUTO VITAL BRAZIL S/A | 1 |
 | Empresa detentora | 14821008000123 - MASTERS SPECIALITY PHARMA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-hidroxiureia-1 -->
 
@@ -173,6 +189,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xromi (hydroxyurea) prescribing information, Nova Laboratories, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b37d336-86da-4363-aef1-34a7d3ba973b) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

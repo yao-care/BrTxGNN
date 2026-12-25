@@ -88,6 +88,24 @@ Todas as publicações abaixo são estudos pré-clínicos em animais, sem ensaio
 | [25307428](https://pubmed.ncbi.nlm.nih.gov/25307428/) | 2014 | Pré-clínico (animal) | J Stroke Cerebrovasc Dis | Melhora de moléculas relacionadas à síndrome metabólica a longo prazo (IR, PPAR-γ, AT1R) |
 | [20498620](https://pubmed.ncbi.nlm.nih.gov/20498620/) | 2010 | Pré-clínico (animal) | J Hypertens | Dose baixa de telmisartana preveniu dano cerebral isquêmico com ativação de PPARγ em camundongos diabéticos |
 
+<!-- review:begin br-lt-20261225-telmisartan-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Telmisartan como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.405 Boehringer Ingelheim Investigational Site · 502.373.412 Boehringer Ingelheim Investigational Site · 502.373.426 Boehringer Ingelheim Investigational Site e mais 23 | 2001-11 |
+| [NCT00168857](https://clinicaltrials.gov/study/NCT00168857) | A Prospective, Randomised, Double-blind, Double-dummy, Forced-titration, Multicentre, Parallel Group, One Year Treatment Trial to Compare Telmisartan… | Phase 4 | Completed | 860 | Universidade Federal do Pará · Boehringer Ingelheim Investigational Site · Faculdade de Medicina Universidade Federal de Juiz de Fora | 2003-07-09 |
+| [NCT00865020](https://clinicaltrials.gov/study/NCT00865020) | Efficacy and Safety of Aliskiren 300 mg Compared to Telmisartan 80 mg After 1 Week of Treatment Withdrawal | Phase 4 | Completed | 822 | Investigative Site | 2009-03 – 2010-06 |
+| [NCT02699645](https://clinicaltrials.gov/study/NCT02699645) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial | Phase 3 | Completed | 1671 | Hospital das Clínicas de Botucatu · Instituto Flumignano de Medicina · Hospital Geral de Fortaleza e mais 7 | 2017-09-28 – 2025-08-27 |
+| [NCT00281580](https://clinicaltrials.gov/study/NCT00281580) | Telmisartan (Micardis) and Amlodipine (Norvasc) - Factorial Design Study for the Treatment of Hypertension | Phase 3 | Completed | 1461 | 1235.1.115 Universidade Federal do Pará · 1235.1.102 Liga de Hipertensão Arterial · 1235.1.101 Clínica Médica e mais 2 | 2006-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-telmisartan-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -133,7 +151,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Telmisartan têm 49 registros: 23 vigentes e 26 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Telmisartan têm 49 registros: 23 vigente(s) e 26 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -152,7 +170,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 2 |
 | Empresa detentora | mais 10 itens | 12 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-telmisartan-1 -->
 
@@ -200,6 +218,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente nos dados compilados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 23 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -60,6 +60,21 @@ Segundo a seção “Clinical Pharmacology” da bula aprovada pela FDA dos EUA 
 
 No entanto, a entrada da doença está marcada como obsoleta na terminologia de referência e não foram encontrados ensaios clínicos nem literatura. A pontuação alta (0,9996) é apenas uma previsão do modelo e provavelmente reflete a proximidade com condições já relacionadas ao eixo da vitamina D, e não uma evidência nova. Como o fármaco já atua diretamente nesse eixo, isto não representa um sinal significativo de reposicionamento.
 
+<!-- review:begin br-lt-20261225-calcitriol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Calcitriol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00664430](https://clinicaltrials.gov/study/NCT00664430) | Efficacy and Safety of Paricalcitol on the Treatment of Secondary Hyperparathyroidism in Calcitriol Resistant Dialysis Subjects | Phase 4 | Terminated | 13 | Site Reference ID/Investigator# 7118 · Site Reference ID/Investigator# 7114 | 2009-01 – 2009-06 |
+| [NCT00926315](https://clinicaltrials.gov/study/NCT00926315) | Gene Expression Profile of Breast Cancer Samples After Vitamin D Supplementation | N/A | Unknown | 60 | Instituto Brasileiro de Controle do Câncer - IBCC | 2007-07 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 2 registros encontrados, 2 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-calcitriol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +113,7 @@ O fármaco consta como comercializado no Brasil, com registros válidos e cancel
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Calcitriol têm 11 registros: 2 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Calcitriol têm 11 registros: 2 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -109,7 +124,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 1 |
 | Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-calcitriol-1 -->
 
@@ -146,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “com 2 registros válidos e 10 cancelados” → “com registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

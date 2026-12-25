@@ -85,6 +85,28 @@ Um ponto de atenção: "dermatite" é um termo amplo, que reúne entidades com m
 | [37014149](https://pubmed.ncbi.nlm.nih.gov/37014149/) | 2023 | Série de casos | Journal of Cutaneous Medicine and Surgery | Reações eczematosas induzidas por brodalumabe em pacientes com psoríase, manejadas com troca para risanquizumabe |
 | [33185530](https://pubmed.ncbi.nlm.nih.gov/33185530/) | 2020 | Relato de caso | European Journal of Dermatology | Erupção eczematosa em pacientes com psoríase durante o tratamento com risanquizumabe |
 
+<!-- review:begin br-lt-20261225-risanquizumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Risanquizumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03398148](https://clinicaltrials.gov/study/NCT03398148) | A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study to Evaluate the Efficacy and Safety of Risankizumab in Participants With M… | Phase 2/3 | Completed | 1558 | Instituto Goiano de Gastroenterologia e Endoscopia Digestiva /ID# 157679 · Hospital Nossa Senhora das Graças /ID# 157671 · Hospital de Clinicas de Porto Alegre /ID# 157662 e mais 4 | 2018-03-07 – 2023-05-11 |
+| [NCT03398135](https://clinicaltrials.gov/study/NCT03398135) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Ulcerative Colitis | Phase 3 | Active Not Recruiting | 1242 | Instituto Goiano de Gastroenterologia e Endoscopia Digestiva /ID# 157683 · Faculdade de Medicina do ABC /ID# 163993 · Hospital Nossa Senhora das Graças /ID# 157677 e mais 4 | 2018-08-28 – 2029-02 |
+| [NCT03675308](https://clinicaltrials.gov/study/NCT03675308) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intole… | Phase 3 | Active Not Recruiting | 964 | SER - Serviços Especializados em Reumatologia /ID# 207489 · CMiP - Centro Mineiro de Pesquisa Ltda - ME /ID# 207496 · EDUMED Educacao em Saude S/S L /ID# 207488 e mais 2 | 2019-03-25 – 2026-09-28 |
+| [NCT03105128](https://clinicaltrials.gov/study/NCT03105128) | A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Completed | 931 | Instituto Goiano de Gastroenterologia e Endoscopia Digestiva /ID# 157672 · Hospital Nossa Senhora das Graças /ID# 157646 · Hospital de Clinicas de Porto Alegre /ID# 157653 e mais 4 | 2017-05-10 – 2021-04-14 |
+| [NCT04524611](https://clinicaltrials.gov/study/NCT04524611) | Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adul… | Phase 3 | Active Not Recruiting | 527 | Faculdade de Medicina do ABC /ID# 223231 · Upeclin Fmb - Unesp /Id# 223234 · Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto /ID# 223233 e mais 1 | 2020-09-30 – 2028-02 |
+| [NCT03671148](https://clinicaltrials.gov/study/NCT03671148) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or… | Phase 3 | Active Not Recruiting | 444 | CIP - Centro Internacional de Pesquisa /ID# 169524 · LMK Sevicos Medicos S/S /ID# 169541 | 2019-03-07 – 2029-01 |
+| [NCT06063967](https://clinicaltrials.gov/study/NCT06063967) | A Study to Assess Adverse Events and Change in Disease Activity of Risankizumab Subcutaneous Induction Treatment for Moderately to Severely Active Cro… | Phase 3 | Active Not Recruiting | 289 | L2ip - Instituto De Pesquisas Clínicas /ID# 261491 · Galileo Medical Research Ltda /ID# 261493 · Hospital de Clinicas de Porto Alegre /ID# 261496 e mais 3 | 2023-11-15 – 2027-03 |
+| [NCT07071519](https://clinicaltrials.gov/study/NCT07071519) | A Study to Learn More About How Risankizumab Works in Young Participants With Ulcerative Colitis | Phase 3 | Recruiting | 120 | Galileo Medical Research /ID# 271817 · Hospital Pequeno Principe /ID# 271814 · Hospital Sirio Libanes - Sao Paulo /ID# 271818 | 2025-07-28 – 2034-07 |
+| [NCT03219437](https://clinicaltrials.gov/study/NCT03219437) | A Study Comparing the Safety and Efficacy of Risankizumab to Methotrexate in Subjects With Moderate to Severe Plaque Psoriasis | Phase 3 | Completed | 104 | CETI - Centro de Estudos em Terapias Inovadoras /ID# 208593 · PUC Trials-Nucleo de Pesquisa clinica da Escola de Medicina da PUCPR /ID# 164401 · Hospital Moinhos de Vento /ID# 208592 e mais 8 | 2018-07-30 – 2021-11-26 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-risanquizumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -99,7 +121,7 @@ Um ponto de atenção: "dermatite" é um termo amplo, que reúne entidades com m
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Risanquizumabe têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Risanquizumabe têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -108,7 +130,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 15800545000150 - ABBVIE FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-risanquizumabe-1 -->
 
@@ -140,7 +162,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

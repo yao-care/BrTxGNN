@@ -83,6 +83,31 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 | [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | Série de casos | J Interv Cardiol | Enxaqueca intensa após fechamento de comunicação interatrial, com alívio rápido após 300 mg de clopidogrel |
 | [22992406](https://pubmed.ncbi.nlm.nih.gov/22992406/) | 2012 | Relato de caso | Cephalalgia | Enxaqueca de novo após fechamento de comunicação interatrial; eficácia exclusiva da ticlopidina |
 
+<!-- review:begin br-lt-20261225-clopidogrel-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Clopidogrel como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2869 Complexo Hospitalar Universitario Prof Edgard Santos · 9.159.2853 Boehringer Ingelheim Investigational Site | 2003-08 |
+| [NCT01113372](https://clinicaltrials.gov/study/NCT01113372) | Optimized Duration of Clopidogrel Therapy Following Treatment With the Endeavor - Optimize Trial | Phase 4 | Completed | 3119 | UNICOR · Hospital Anchieta · Hospital do Coração do Brasil e mais 29 | 2010-04 – 2015-07 |
+| [NCT02777580](https://clinicaltrials.gov/study/NCT02777580) | STrategic Reperfusion in Elderly Patients Early After Myocardial Infarction | Phase 4 | Completed | 609 | Centro de Pesquisa São Lucas - Hospital E Maternidade Celso Pierro | 2017-08-01 – 2023-09-30 |
+| [NCT02428374](https://clinicaltrials.gov/study/NCT02428374) | Role of Immune Responses After Acute Myocardial Infarction | Phase 4 | Unknown | 300 | Hospital Sao Paulo - UNIFESP | 2015-05 – 2019-07 |
+| [NCT06873321](https://clinicaltrials.gov/study/NCT06873321) | VTE Incidence After Rivaroxaban + Aspirin or SAPT After Lower-limb Revascularization | Phase 4 | Recruiting | 100 | Hospital das Clínicas, Federal University of Pernambuco | 2024-02-24 – 2025-07-30 |
+| [NCT00335452](https://clinicaltrials.gov/study/NCT00335452) | Clopidogrel Optimal Loading Dose Usage to Reduce Recurrent EveNTs/Optimal Antiplatelet Strategy for InterventionS | Phase 3 | Completed | 25086 | Sanofi-Aventis Administrative Office | 2006-06 – 2009-09 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT01813435](https://clinicaltrials.gov/study/NCT01813435) | GLOBAL LEADERS: A Clinical Study Comparing Two Forms of Anti-platelet Therapy After Stent Implantation | Phase 3 | Completed | 15991 | Research centre Rio de Janeiro, 5503 · Research centre Rio de Janeiro, 5504 · Research centre Sao Paulo, 5501 e mais 2 | 2013-07-01 – 2018-04-26 |
+| [NCT00050817](https://clinicaltrials.gov/study/NCT00050817) | Clopidogrel for High Atherothrombotic Risk and Ischemic Stabilization, Management and Avoidance (CHARISMA) | Phase 3 | Completed | 15603 | Sanofi-aventis Administrative Office | 2002-10 – 2005-08 |
+| [NCT01732822](https://clinicaltrials.gov/study/NCT01732822) | A Study Comparing Cardiovascular Effects of Ticagrelor and Clopidogrel in Patients With Peripheral Artery Disease | Phase 3 | Completed | 13885 | Research Site | 2012-12-04 – 2016-09-26 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT00249873](https://clinicaltrials.gov/study/NCT00249873) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE A) | Phase 3 | Completed | 7554 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 26 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-clopidogrel-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -140,7 +165,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 68 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clopidogrel têm 68 registros: 30 vigentes e 38 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clopidogrel têm 68 registros: 30 vigente(s) e 38 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -158,7 +183,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
 | Empresa detentora | mais 14 itens | 19 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-clopidogrel-1 -->
 
@@ -197,6 +222,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta, e os dados não trazem a relação detalhada de registros, nomes comerciais e formas farmacêuticas.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,31 @@ Há, porém, um ponto de cautela: uma revisão da literatura relata que, em estu
 | [31521948](https://pubmed.ncbi.nlm.nih.gov/31521948/) | 2019 | Pré-clínico | Neoplasia | Tenascina C e Src cooperam na formação de invadopódios no sarcoma de Ewing. |
 | [29776413](https://pubmed.ncbi.nlm.nih.gov/29776413/) | 2018 | Pré-clínico | Cell Commun Signal | Plerixafor promoveu proliferação de linhagens de sarcoma de Ewing (estudo sobre outro fármaco; relevância indireta). |
 
+<!-- review:begin br-lt-20261225-dasatinibe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dasatinibe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT00123474](https://clinicaltrials.gov/study/NCT00123474) | Chronic Myelogenous Leukemia (CML) - Follow on: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 724 | Local Institution | 2005-07 – 2014-07 |
+| [NCT00123487](https://clinicaltrials.gov/study/NCT00123487) | Advanced Chronic Myelogenous Leukemia (CML) - Follow On: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 638 | Local Institution | 2005-06 – 2013-06 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT01593254](https://clinicaltrials.gov/study/NCT01593254) | Study of Dasatinib vs Imatinib in Patients With Chronic Myeloid Leukemia (CML) Who Did Not Have Favorable Response to Imatinib | Phase 2 | Completed | 262 | Local Institution - 0083 · Local Institution · Local Institution - 0063 e mais 4 | 2012-09-12 – 2022-04-12 |
+| [NCT00982488](https://clinicaltrials.gov/study/NCT00982488) | Long-term Safety of Dasatinib in Patients With Chronic Myelogenous Leukemia or Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 2 | Completed | 238 | Local Institution | 2007-10 – 2014-12 |
+| [NCT00101647](https://clinicaltrials.gov/study/NCT00101647) | Study of Dasatinib (BMS-354825) in Patients With Accelerated Phase Chronic Myeloid Leukemia | Phase 2 | Completed | 197 | Local Institution | 2004-12 – 2008-03 |
+| [NCT00103844](https://clinicaltrials.gov/study/NCT00103844) | Dasatinib (BMS-354835) Versus Imatinib Mesylate in Subjects With Chronic Myeloid Leukemia | Phase 2 | Completed | 150 | Local Institution | 2005-02 – 2008-03 |
+| [NCT00777036](https://clinicaltrials.gov/study/NCT00777036) | A Phase II Study of Dasatinib in Children and Adolescents With Newly Diagnosed Chronic Phase Chronic Myelogenous Leukemia (CML) or With Ph+ Leukemias… | Phase 2 | Completed | 133 | Local Institution - 0021 · Local Institution · Local Institution - 0022 e mais 3 | 2009-03-20 – 2025-01-27 |
+| [NCT00101595](https://clinicaltrials.gov/study/NCT00101595) | Dasatinib (BMS-354825) in Subjects With Lymphoid Blast Phase Chronic Myeloid Leukemia or Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 2 | Completed | 96 | Local Institution | 2005-01 – 2007-12 |
+| [NCT01514864](https://clinicaltrials.gov/study/NCT01514864) | Trial of Dasatinib in Patients With Advanced Cancers Harboring DDR2 Mutation or Inactivating B-RAF Mutation | Phase 2 | Terminated | 19 | Local Institution | 2012-05-31 – 2014-07-23 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dasatinibe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -120,7 +145,7 @@ Há 12 registros válidos no total; a tabela mostra apenas os 5 principais.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dasatinibe têm 12 registros: 12 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dasatinibe têm 12 registros: 12 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -136,7 +161,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | mais 4 itens | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dasatinibe-1 -->
 
@@ -166,6 +191,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

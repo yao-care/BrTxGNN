@@ -105,6 +105,31 @@ Observação: os ensaios de fase 1 sobre interações medicamentosas (como NCT00
 
 ---
 
+<!-- review:begin br-lt-20261225-atorvastatin_calcium-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Atorvastatin Calcium como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00147602](https://clinicaltrials.gov/study/NCT00147602) | Lipitor In The Prevention Of Stroke, For Patients Who Have Had A Previous Stroke | Phase 4 | Completed | 4732 | Pfizer Investigational Site | 1998-11 – 2005-11 |
+| [NCT01448642](https://clinicaltrials.gov/study/NCT01448642) | Statins Evaluation in Coronary Procedures and Revascularization Trial | Phase 4 | Completed | 4191 | Hospital do Coracao | 2012-04 – 2018-04 |
+| [NCT00645151](https://clinicaltrials.gov/study/NCT00645151) | A Study Of The Efficacy Of Atorvastatin In Lowering Cholesterol In Latin American Patients With High Cholesterol | Phase 4 | Completed | 512 | Pfizer Investigational Site | 2004-04 – 2005-02 |
+| [NCT00610545](https://clinicaltrials.gov/study/NCT00610545) | Atorvastatin in Perioperative Vascular Surgery - Pilot Study | Phase 4 | Completed | 100 | Clinics Hospital - State University Campinas | 2007-07 – 2008-12 |
+| [NCT06930885](https://clinicaltrials.gov/study/NCT06930885) | Polypill and Colchicine for Risk Reduction in Atherosclerotic Cardiovascular Disease | Phase 3 | Recruiting | 7713 | Centro de Pesquisas Clínicas Dr. Marco Mota · Secretária da Saúde do Estado do Ceará - Hospital de Messejana Dr. Carlos Alberto Studart Gomes · Empresa Brasileira de Serviços Hospitalares - EBSERCH - Hospital de Ensino Dr. Washington Antônio de Barros- HU-UNIVASF e mais 10 | 2025-06-12 – 2031-05 |
+| [NCT00620542](https://clinicaltrials.gov/study/NCT00620542) | CRESTOR Athero Imaging Head to Head IVUS Study | Phase 3 | Completed | 2333 | Research Site | 2008-01 – 2011-06 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT02662569](https://clinicaltrials.gov/study/NCT02662569) | Safety and Efficacy of Evolocumab in Combination With Statin Therapy in Adults With Diabetes and Hyperlipidemia or Mixed Dyslipidemia | Phase 3 | Completed | 986 | Research Site | 2016-04-14 – 2017-12-06 |
+| [NCT01543555](https://clinicaltrials.gov/study/NCT01543555) | Lowering the Risk of Operative Complications Using Atorvastatin Loading Dose | Phase 3 | Completed | 648 | Hospital do Coração | 2012-11 – 2015-06 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :0760004 · Investigational Site Number :0760001 | 2018-05-31 – 2022-08-05 |
+| [NCT03510715](https://clinicaltrials.gov/study/NCT03510715) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Homozygous Familial Hypercholesterolemia | Phase 3 | Completed | 18 | Investigational Site Number 0760001 | 2018-08-31 – 2020-02-17 |
+| [NCT00296374](https://clinicaltrials.gov/study/NCT00296374) | Prospective Evaluation of Proteinuria and Renal Function in Diabetic Patients With Progressive Renal Disease | Phase 2 | Completed | 353 | Research Site | 2006-02 – 2009-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 17 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-atorvastatin_calcium-1 -->
+
 ## Informações de Comercialização no Brasil
 
 A lista abaixo pode ser parcial (situação e números atualizados no resumo rápido e na tabela de registros).
@@ -150,13 +175,13 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atorvastatin Calcium têm 20 registros: 18 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atorvastatin Calcium têm 20 registros: 18 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTILIPEMICOS | 18 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-atorvastatin_calcium-1 -->
 
@@ -198,6 +223,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-12-01 | „pelo menos 20 registros…, dos quais 18 válidos e 2 cancelados“ → lista pode ser parcial; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

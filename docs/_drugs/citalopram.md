@@ -86,6 +86,28 @@ A literatura recuperada inclui estudos abertos e pequenos estudos clínicos com 
 | [20712565](https://pubmed.ncbi.nlm.nih.gov/20712565/) | 2010 | Revisão | Curr Med Chem | Fármacos passados, presentes e futuros para o TOC, com papel central do sistema serotoninérgico |
 | [32242450](https://pubmed.ncbi.nlm.nih.gov/32242450/) | 2020 | Revisão sistemática/meta-análise | Nordic J Psychiatry | Fluoxetina no TOC pediátrico; contexto de classe, não do citalopram |
 
+<!-- review:begin br-lt-20261225-citalopram-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Citalopram como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00680602](https://clinicaltrials.gov/study/NCT00680602) | Group Cognitive Behavioral Therapy Versus Fluoxetine for Obsessive-Compulsive Disorder: a Practical Trial | Phase 4 | Completed | 158 | Institute of Psychiatry, Clinics Hospital, University of São Paulo Medical School | 2006-01 – 2008-09 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Belo Horizonte · Fortaleza · Recife e mais 4 | 2015-09-30 – 2017-10-28 |
+| [NCT02493868](https://clinicaltrials.gov/study/NCT02493868) | A Study of Intranasal Esketamine Plus an Oral Antidepressant for Relapse Prevention in Adult Participants With Treatment-resistant Depression | Phase 3 | Completed | 719 | Belo Horizonte · Curitiba · Fortaleza e mais 8 | 2015-10-01 – 2018-02-16 |
+| [NCT02417064](https://clinicaltrials.gov/study/NCT02417064) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Fixed Doses of Intranasal Esketamine Plus an Oral Antidepressant in Adult Participants W… | Phase 3 | Completed | 346 | Belo Horizonte · Curitiba · Fortaleza e mais 4 | 2015-08-10 – 2018-02-20 |
+| [NCT01894815](https://clinicaltrials.gov/study/NCT01894815) | Escitalopram, Placebo and tDCS in Depression: a Non-inferiority Trial | Phase 3 | Completed | 245 | Hospital Universitário, Universidade de São Paulo · Institute of Psychiatry, HC-FMUSP | 2013-10 – 2016-11 |
+| [NCT02422186](https://clinicaltrials.gov/study/NCT02422186) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Intranasal Esketamine Plus an Oral Antidepressant in Elderly Participants With Treatment… | Phase 3 | Completed | 139 | Belo Horizonte · Fortaleza · Rio de Janeiro e mais 3 | 2015-08-20 – 2017-08-10 |
+| [NCT02532660](https://clinicaltrials.gov/study/NCT02532660) | Study to Evaluate the Efficacy of LABCAT TCJUSS in Patients With Depressive Episode | Phase 3 | Terminated | 111 | Unidade de Farmacologia Clínica (UNIFAC - Universidade Federal do Ceará) | 2018-07-02 – 2022-06-01 |
+| [NCT06705478](https://clinicaltrials.gov/study/NCT06705478) | Pramipexole Versus Escitalopram to Treat Major Depressive Disorder (MDD) and Comorbid MDD With Mild Neurocognitive Disorder (MND) in Persons With HIV | Phase 2 | Suspended | 186 | Instituto de Pesquisas em AIDS do Rio Grande do Sul - IPARGS CRS · Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2026-04-23 – 2028-11-17 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-citalopram-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -139,7 +161,7 @@ Segundo os dados de registro, o citalopram consta como comercializado no Brasil,
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citalopram têm 55 registros: 22 vigentes e 33 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citalopram têm 55 registros: 22 vigente(s) e 33 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -156,7 +178,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | mais 13 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 22 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 22 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-citalopram-1 -->
 
@@ -193,6 +215,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
 | 2026-11-25 | “com 5 registros válidos e 15 cancelados; a lista de registros pode estar incompleta.” → “com registros válidos e cancelados (números atualizados no resumo rápido e na tabela acima).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 22 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

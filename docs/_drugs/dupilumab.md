@@ -83,6 +83,31 @@ Ressalva importante: o único ensaio listado trata de rinossinusite crônica sem
 | [41672525](https://pubmed.ncbi.nlm.nih.gov/41672525/) | 2026 | Relato de casos | Intern Med | Dois casos de bronquiolite eosinofílica tratados com sucesso com agentes biológicos, incluindo dupilumabe |
 | [30196731](https://pubmed.ncbi.nlm.nih.gov/30196731/) | 2018 | Revisão | Expert Opin Pharmacother | Desafios no manejo da asma associada a doenças das vias aéreas induzidas pelo tabagismo, incluindo bronquite crônica |
 
+<!-- review:begin br-lt-20261225-dupilumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dupilumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05097287](https://clinicaltrials.gov/study/NCT05097287) | Study Assessing the Long-term Effect of Dupilumab on Prevention of Lung Function Decline in Adult Patients With Uncontrolled Moderate to Severe Asthma | Phase 4 | Active Not Recruiting | 1339 | Associacao Proar- Site Number : 0760004 · Santa Casa de Misericordia de Belo Horizonte- Site Number : 0760006 · Health & Care - Consultancy, Research and HealthCare Management- Site Number : 0760010 e mais 6 | 2021-12-16 – 2029-06-08 |
+| [NCT07053423](https://clinicaltrials.gov/study/NCT07053423) | A Study to Investigate Airway Inflammation With Dupilumab Subcutaneously in Participants Aged ≥40 to ≤85 Years With Chronic Obstructive Pulmonary Dise… | Phase 4 | Recruiting | 218 | Hospital Dom Pedro De Alcantara- Site Number : 0760009 · Associacao Proar- Site Number : 0760005 · Clínica CLARE- Site Number : 0760004 e mais 3 | 2025-09-22 – 2029-02-02 |
+| [NCT06101095](https://clinicaltrials.gov/study/NCT06101095) | A Study Assessing Esophageal Function and Remodeling With Dupilumab Compared With Placebo for 24 Weeks Followed by 104 Weeks Open Label in Adult Parti… | Phase 4 | Active Not Recruiting | 69 | Itaigara Memorial - Hospital Dia- Site Number : 0760005 · Hospital São Lucas da PUCRS - Porto Alegre - Avenida Ipiranga- Site Number : 0760006 · Clínica Loema - Unidade I- Site Number : 0760007 e mais 2 | 2023-11-29 – 2028-02-01 |
+| [NCT02134028](https://clinicaltrials.gov/study/NCT02134028) | Long-Term Safety Evaluation of Dupilumab in Patients With Asthma (LIBERTY ASTHMA TRAVERSE) | Phase 3 | Completed | 2282 | Investigational Site Number 076009 · Investigational Site Number 076007 · Investigational Site Number 076001 e mais 5 | 2014-08-05 – 2019-10-11 |
+| [NCT02414854](https://clinicaltrials.gov/study/NCT02414854) | Evaluation of Dupilumab in Patients With Persistent Asthma (Liberty Asthma Quest) | Phase 3 | Completed | 1902 | Investigational Site Number 076009 · Investigational Site Number 076007 · Investigational Site Number 076001 e mais 6 | 2015-04-27 – 2017-11-23 |
+| [NCT04456673](https://clinicaltrials.gov/study/NCT04456673) | Pivotal Study to Assess the Efficacy, Safety and Tolerability of Dupilumab in Patients With Moderate to Severe COPD With Type 2 Inflammation | Phase 3 | Completed | 935 | CEDOES - Centro de Diagnostico e Pesquisa de Osteoporose do ES Site Number : 0760020 · SER da Bahia Site Number : 0760019 · Instituto Mederi de Pesquisa e Saude Site Number : 0760008 e mais 11 | 2020-07-06 – 2024-05-27 |
+| [NCT06461897](https://clinicaltrials.gov/study/NCT06461897) | A Study to Assess Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Children From 2 to Less Than… | Phase 3 | Active Not Recruiting | 699 | Irmandade da Santa Casa de Misericordia de Porto Alegre /ID# 267455 · Hospital e Maternidade Celso Pierro - PUC-Campinas /ID# 266965 · Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto /ID# 266964 e mais 2 | 2024-08-19 – 2029-11 |
+| [NCT02948959](https://clinicaltrials.gov/study/NCT02948959) | Evaluation of Dupilumab in Children With Uncontrolled Asthma | Phase 3 | Completed | 408 | Investigational Site Number 076008 · Investigational Site Number 076001 · Investigational Site Number 076007 e mais 4 | 2017-04-21 – 2020-08-26 |
+| [NCT03560466](https://clinicaltrials.gov/study/NCT03560466) | Assessment of the Safety and Efficacy of Dupilumab in Children With Asthma (Liberty Asthma Excursion) | Phase 3 | Completed | 378 | Irmandade da Santa Casa de Misericordia de Porto Alegre- Site Number : 0760001 · Hospital Sao Lucas da PUCRS- Site Number : 0760007 · Unidade Ambulatorial de Pesquisa Clinica I - NGP - UNIFESP- Site Number : 0760002 e mais 2 | 2018-06-21 – 2025-04-01 |
+| [NCT02528214](https://clinicaltrials.gov/study/NCT02528214) | Evaluation of Dupilumab in Patients With Severe Steroid Dependent Asthma | Phase 3 | Completed | 210 | Investigational Site Number 076013 · Investigational Site Number 076011 · Investigational Site Number 076002 | 2015-10-15 – 2017-11-13 |
+| [NCT06191315](https://clinicaltrials.gov/study/NCT06191315) | Efficacy and Safety of Subcutaneous Dupilumab in Participants With Asthma/Asthmatic Wheeze Aged 2 to <6 Years (LIBERTY ASTHMA TREKIDS) | Phase 3 | Enrolling By Invitation | 90 | Hospital Ernesto Dornelles- Site Number : 0760004 · Clinica de Alergia Martti Antila- Site Number : 0760002 · Hospital das Clinicas da Faculdade de Medicina da Universidade de Sao Paulo- Site Number : 0760001 | 2024-01-03 – 2028-12-21 |
+| [NCT06881251](https://clinicaltrials.gov/study/NCT06881251) | A Study of JNJ-95475939 in the Treatment of Participants With Moderate to Severe Atopic Dermatitis (AD) | Phase 2 | Terminated | 256 | Ceti - Centro de Estudos Em Terapias Inovadoras · Hospital De Clinicas De Porto Alegre · Hospital Das Clinicas Da Faculdade De Medicina De RPUSP HCRP e mais 3 | 2025-02-26 – 2026-04-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dupilumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +123,7 @@ Ressalva importante: o único ensaio listado trata de rinossinusite crônica sem
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dupilumab têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dupilumab têm 2 registros: 1 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -107,7 +132,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dupilumab-1 -->
 
@@ -160,7 +185,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que o registro consta como cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

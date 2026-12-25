@@ -102,6 +102,24 @@ Para a previsão principal (síndrome de hiperviscosidade policlonal), atualment
 
 Outros trabalhos recuperados tratam de resistência em outros organismos (por exemplo, *Burkholderia pseudomallei* e *Vibrio cholerae*) ou de mutantes resistentes de *Y. pestis*, e têm relevância apenas indireta. Um artigo sobre estreptococo beta-hemolítico (PMID 22808724) foi associado à incompatibilidade de grupo sanguíneo, mas parece ser um artefato de palavras-chave.
 
+<!-- review:begin br-lt-20261225-ofloxacin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ofloxacin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06498414](https://clinicaltrials.gov/study/NCT06498414) | Shorter and Safer Treatment Regimens for Latent TB | Phase 2/3 | Recruiting | 1800 | Manaus | 2025-06-10 – 2029-06-01 |
+| [NCT01345929](https://clinicaltrials.gov/study/NCT01345929) | Study Comparing the Safety and Efficacy of Intravenous CXA-201 and Intravenous Levofloxacin in Complicated Urinary Tract Infection, Including Pyelonep… | Phase 3 | Completed | 558 | Belo Horizonte · Porto Alegre · Joinville e mais 4 | 2011-06-20 – 2013-09-04 |
+| [NCT00644449](https://clinicaltrials.gov/study/NCT00644449) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Levofloxacin for the Treatment of Acute Symptoms of Chron… | Phase 3 | Completed | 551 | Pfizer Investigational Site | 2003-01 – 2004-03 |
+| [NCT02166476](https://clinicaltrials.gov/study/NCT02166476) | Efficacy/Safety of Meropenem-Vaborbactam Compared to Piperacillin-Tazobactam in Adults With cUTI and AP | Phase 3 | Completed | 550 | São José do Rio Preto · Belo Horizonte · Campinas e mais 2 | 2014-11-20 – 2016-04-28 |
+| [NCT00396084](https://clinicaltrials.gov/study/NCT00396084) | Early Bactericidal Activity of Linezolid, Gatifloxacin, Levofloxacin, Isoniazid (INH) and Moxifloxacin in HIV Negative Adults With Initial Episodes of… | Phase 1/2 | Completed | 70 | Universidade Federal do Espirito Santo - Duke Hubert-Yeargan Center | 2004-02-10 – 2007-12-28 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ofloxacin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento é comercializado no Brasil.
@@ -153,7 +171,7 @@ O medicamento é comercializado no Brasil.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ofloxacin têm 30 registros: 5 vigentes e 25 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ofloxacin têm 30 registros: 5 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -170,7 +188,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA | 1 |
 | Empresa detentora | 00394502007157 - LABORATÓRIO FARMACÊUTICO DA MARINHA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ofloxacin-1 -->
 
@@ -221,6 +239,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-11 | Removido: “Todos os 8 registros estão vigentes (8 licenças válidas de 8); o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

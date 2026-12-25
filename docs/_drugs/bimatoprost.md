@@ -69,6 +69,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-bimatoprost-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Bimatoprost como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01023841](https://clinicaltrials.gov/study/NCT01023841) | Safety and Efficacy of Bimatoprost Solution in Treating Eyelash Loss or Hypotrichosis in Children | Phase 4 | Completed | 71 | São Paulo | 2010-06-01 – 2012-11-30 |
+| [NCT01978015](https://clinicaltrials.gov/study/NCT01978015) | Blood-aqueous Barrier Changes After the Use of Timolol and Prostaglandin Analogues Fixed Combination in Pseudophakic Patients With POAG | Phase 4 | Completed | 69 | Hospital de Clínicas, UNICAMP | 2011-10 – 2013-01 |
+| [NCT06761313](https://clinicaltrials.gov/study/NCT06761313) | Triplenex (triple Fixed Combination) Use Evaluation in Patients with Glaucoma | Phase 4 | Active Not Recruiting | 40 | Federal University of São Paulo | 2021-03-01 – 2025-02-26 |
+| [NCT02247804](https://clinicaltrials.gov/study/NCT02247804) | Efficacy and Safety Study of Bimatoprost Sustained-Release (SR) in Participants With Open-angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 594 | Universidade Federal de Goias · Elo Oftalmologistas Associados · Nova Campinas Oftalmologia e mais 4 | 2014-12-15 – 2019-07-19 |
+| [NCT03891446](https://clinicaltrials.gov/study/NCT03891446) | Long-term Safety and Efficacy Extension Trial of Bimatoprost SR | Phase 3 | Completed | 455 | Hospital de Olhos de Mato Grosso Do Sul /ID# 240276 · Clinica De Oftalmologia Nova Campinas /ID# 240271 · Hospital Oftalmologico Medicina dos Olhos /ID# 240277 e mais 1 | 2019-03-27 – 2026-06-19 |
+| [NCT01217606](https://clinicaltrials.gov/study/NCT01217606) | Safety and Efficacy of Triple Combination Therapy in Patients With Primary Open-Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 185 | São Paulo | 2011-01 – 2015-06 |
+| [NCT01157364](https://clinicaltrials.gov/study/NCT01157364) | Safety and Efficacy of a New Ophthalmic Formulation of Bimatoprost in Patients With Open Angle Glaucoma and Ocular Hypertension | Phase 1/2 | Completed | 109 | Universidade Federal de São Paulo/Escola Paulista de Medicina/Hospital São Paulo Departamento de Oftalmologia | 2010-09-23 – 2016-08-09 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-bimatoprost-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -126,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 35 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bimatoprost têm 35 registros: 16 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bimatoprost têm 35 registros: 16 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
 | Empresa detentora | mais 2 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-bimatoprost-1 -->
 
@@ -178,6 +198,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta e não há detalhamento individual (nome comercial, forma farmacêutica) disponível neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

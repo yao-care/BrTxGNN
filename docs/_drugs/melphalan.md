@@ -80,6 +80,25 @@ Vale ressaltar que a indicação original registrada no Brasil é apenas uma cat
 |------|-----|------|------|---------|
 | [14151951](https://pubmed.ncbi.nlm.nih.gov/14151951/) | 1964 | Outro (estudo de função hipofisária) | Acta - Unio Internationalis Contra Cancrum | Influência de fármacos hormonais e alquilantes sobre a função de estímulo folicular da hipófise; sem resumo disponível e com relevância limitada para a nova indicação |
 
+<!-- review:begin br-lt-20261225-melphalan-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Melphalan como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT02195479](https://clinicaltrials.gov/study/NCT02195479) | A Study of Combination of Daratumumab and Velcade (Bortezomib) Melphalan-Prednisone (DVMP) Compared to Velcade Melphalan-Prednisone (VMP) in Participa… | Phase 3 | Completed | 706 | Barretos · Cuiaba - Mount · Fortaleza e mais 6 | 2014-12-09 – 2024-08-07 |
+| [NCT01659658](https://clinicaltrials.gov/study/NCT01659658) | Study of Dexamethasone Plus IXAZOMIB (MLN9708) or Physicians Choice of Treatment in Relapsed or Refractory Systemic Light Chain (AL) Amyloidosis | Phase 3 | Terminated | 177 | Centro de Pesquisas Oncologicas · Hospital Universitario Clementino Fraga Filho (UFRJ) · Irmandade Da Santa Casa de Misericordia de Sao Paulo e mais 2 | 2012-12-26 – 2022-07-11 |
+| [NCT01532856](https://clinicaltrials.gov/study/NCT01532856) | Iberoamerican Protocol With Thalidomide in Patients With Symptomatic Newly Diagnosed Multiple Myeloma Over 65 Years | Phase 3 | Unknown | 64 | Hospital Universitário Clementino Fraga Filho · Universidade Federal do Rio Grande do Sul · Santa Casa de Misericórdia de São Paulo | 2007-01 – 2012-06 |
+| [NCT03412565](https://clinicaltrials.gov/study/NCT03412565) | A Study to Evaluate Subcutaneous Daratumumab in Combination With Standard Multiple Myeloma Treatment Regimens | Phase 2 | Completed | 265 | Liga Norte Riograndense Contra O Cancer · Associacao Hospitalar Beneficente Sao Vicente de Paulo - Hospital Sao Vicente de Paulo · Ministerio da Saude Instituto Nacional do Cancer e mais 3 | 2018-04-26 – 2024-04-18 |
+| [NCT05893654](https://clinicaltrials.gov/study/NCT05893654) | Melphalan Chemoreduction for Ocular Melanoma | Phase 1/2 | Enrolling By Invitation | 10 | Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto - USP | 2021-05-01 – 2025-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-melphalan-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -104,13 +123,13 @@ Vale ressaltar que a indicação original registrada no Brasil é apenas uma cat
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Melphalan têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Melphalan têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-melphalan-1 -->
 
@@ -159,7 +178,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado e as informações de bula não estão disponíveis, o que impede a triagem de segurança” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 137640150 (ALKERAN) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [39902296](https://pubmed.ncbi.nlm.nih.gov/39902296/) | 2024 | Relato de caso familiar | Frontiers in Genetics | Menino de 8 anos com HSS por mutação no gene CDSN, tratado com extratos botânicos associados a minoxidil |
 | [36651821](https://pubmed.ncbi.nlm.nih.gov/36651821/) | 2023 | Relato de caso | Journal of Dermatological Treatment | Paciente de 14 anos tratada com injeção de plasma rico em plaquetas e minoxidil tópico 2%, com resposta descrita como bem-sucedida |
 
+<!-- review:begin br-lt-20261225-minoxidil-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Minoxidil como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07529977](https://clinicaltrials.gov/study/NCT07529977) | Phase 3 Study to Evaluate the Efficacy and Safety of Oral Minoxidil (N1087) in Men With Androgenetic Alopecia. | Phase 3 | Not Yet Recruiting | 372 | Eurofarma Laboratórios S.A | 2027-01-31 – 2028-10-30 |
+| [NCT04721548](https://clinicaltrials.gov/study/NCT04721548) | Treatment of Androgenetic Alopecia in Men for 24 Weeks | Phase 3 | Completed | 336 | Eurofarma Laboratorios S.A | 2023-03-02 – 2024-03-06 |
+| [NCT04594018](https://clinicaltrials.gov/study/NCT04594018) | Efficacy and Safety of Finlândia Hair Lotion Association on Androgenetic Alopecia | Phase 3 | Recruiting | 190 | Medcin Instituto Da Pele | 2023-02-02 – 2027-09 |
+| [NCT01655108](https://clinicaltrials.gov/study/NCT01655108) | Efficacy and Safety of Mesotherapy With Minoxidil 0.5%/2ml for Androgenetic Alopecia in Female Patients | Phase 3 | Unknown | 60 | University of Brasilia | 2012-03 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-minoxidil-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os números atualizados de registros estão no resumo rápido. Existem registros válidos no país.
@@ -126,7 +143,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 34 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Minoxidil têm 34 registros: 23 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Minoxidil têm 34 registros: 23 vigente(s) e 11 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -141,7 +158,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 2 |
 | Empresa detentora | mais 9 itens | 12 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-minoxidil-1 -->
 
@@ -175,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “Há ao menos 34 registros, e a lista abaixo pode ser parcial.” → “Os números atualizados de registros estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 23 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

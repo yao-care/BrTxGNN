@@ -80,6 +80,22 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [11488426](https://pubmed.ncbi.nlm.nih.gov/11488426/) | 2001 | Revisão | Jpn J Pharmacol | Fármacos para doenças alérgicas; glicocorticoides inalatórios como beclometasona têm eficácia estabelecida na asma (indireto) |
 | [7813169](https://pubmed.ncbi.nlm.nih.gov/7813169/) | 1994 | Revisão | Clin Ter | Tratamento de alergias na gravidez (indireto) |
 
+<!-- review:begin br-lt-20261225-beclomethasone_dipropionate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Beclomethasone Dipropionate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01244256](https://clinicaltrials.gov/study/NCT01244256) | Efficacy and Comparative of the Association Beclomethasone Clotrimzaol + Gentamicin in Patients With Acne Contaminated | Phase 2/3 | Suspended | 80 | LAL Clinica | 2007-04 – 2007-09 |
+| [NCT02113072](https://clinicaltrials.gov/study/NCT02113072) | Recurrent Wheezing in Infants: Risk Factors and Prevention With Probiotics. | Phase 3 | Completed | 60 | Federal University of Pernambuco | 2014-04 – 2014-11 |
+| [NCT04937543](https://clinicaltrials.gov/study/NCT04937543) | Efficacy of Inhaled Therapies in the Treatment of Acute Symptoms Associated With COVID-19 | Phase 2 | Completed | 50 | Hospital das Clínicas da Faculdade de Medicina de Botucatu | 2021-06-28 – 2022-05-20 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-beclomethasone_dipropionate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos e cancelados (números atualizados no resumo rápido); o medicamento é comercializado. Principais registros:
@@ -115,7 +131,7 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Beclomethasone Dipropionate têm 14 registros: 13 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Beclomethasone Dipropionate têm 14 registros: 13 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -124,7 +140,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 1 |
 | Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO RESPIRATORIO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-beclomethasone_dipropionate-1 -->
 
@@ -171,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “com 13 registros válidos (de 13)” → “com registros válidos na ANVISA (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

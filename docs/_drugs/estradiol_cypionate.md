@@ -71,6 +71,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada para a indicação principal (síndrome do X frágil em portadoras).
 
+<!-- review:begin br-lt-20261225-estradiol_cypionate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Estradiol Cypionate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00307632](https://clinicaltrials.gov/study/NCT00307632) | An Open-label Study to Evaluate Contraceptive Efficacy and Safety of the Transdermal Contraceptive System of Norelgestromine and Ethinyl Estradiol | Phase 4 | Completed | 580 | Belo Horizonte · Botucatu · Brasília e mais 6 | 2003-02 – 2004-12 |
+| [NCT01103518](https://clinicaltrials.gov/study/NCT01103518) | Ethinyl Estradiol and Cyproterone Acetate in Irregular Menstruation | Phase 4 | Unknown | 100 | Hospital das Clínicas de Teresópolis | 2009-12 – 2011-01 |
+| [NCT07714616](https://clinicaltrials.gov/study/NCT07714616) | Evaluation of the Contraceptive Efficacy and Safety of a New Concentration of an Antiandrogenic Progestogen Combined With a Reduced-Dose Estrogen (LUN… | Phase 3 | Not Yet Recruiting | 1600 | Eurofarma Laboratórios S.A | 2027-05-31 – 2030-05-31 |
+| [NCT03654274](https://clinicaltrials.gov/study/NCT03654274) | SPIRIT EXTENSION: Efficacy and Safety Extension Study of Relugolix in Women With Endometriosis-Associated Pain | Phase 3 | Completed | 802 | Passo Fundo · Porto Alegre · São Bernardo do Campo e mais 2 | 2018-05-22 – 2023-01-31 |
+| [NCT03204331](https://clinicaltrials.gov/study/NCT03204331) | SPIRIT 2: Efficacy and Safety Study of Relugolix in Women With Endometriosis-Associated Pain | Phase 3 | Completed | 623 | Passo Fundo · Porto Alegre · São Bernardo do Campo e mais 1 | 2017-11-01 – 2021-05-31 |
+| [NCT06905210](https://clinicaltrials.gov/study/NCT06905210) | Study of New Antiandrogenic Progestogen + Low-dose Estrogen for Moderate Acne Vulgaris | Phase 3 | Recruiting | 531 | Clinica Ibis Salvador · Instituto de Gestão Estratégica de Saúde do Distrito Federal-IGESDF · ICF Ciências Farmacêutica - Unidade Clínica e mais 15 | 2026-08-24 – 2027-03 |
+| [NCT00195559](https://clinicaltrials.gov/study/NCT00195559) | Study Evaluating Combination of Levonorgestrel and Ethinyl Estradiol in Pre-Menstrual Dysphoric Disorder | Phase 3 | Completed | 526 | Curitiba · Goiânia · Porto Alegre e mais 3 | 2005-09 – 2007-12 |
+| [NCT03412890](https://clinicaltrials.gov/study/NCT03412890) | LIBERTY EXTENSION: Efficacy and Safety Extension Study of Relugolix in Women With Heavy Menstrual Bleeding Associated With Uterine Fibroids | Phase 3 | Completed | 477 | Santo Andre · Santo André · São Bernardo Do Campo e mais 3 | 2017-10-19 – 2021-01-13 |
+| [NCT03049735](https://clinicaltrials.gov/study/NCT03049735) | LIBERTY 1: Efficacy & Safety Study of Relugolix in Women With Heavy Menstrual Bleeding Associated With Uterine Fibroids | Phase 3 | Completed | 388 | Curitiba · Porto Alegre · Ribeirao Preto e mais 2 | 2017-04-26 – 2020-08-24 |
+| [NCT03103087](https://clinicaltrials.gov/study/NCT03103087) | LIBERTY 2: Efficacy & Safety Study of Relugolix in Women With Heavy Menstrual Bleeding Associated With Uterine Fibroids | Phase 3 | Completed | 382 | Botucatu · Porto Alegre · São Paulo | 2017-06-14 – 2020-09-16 |
+| [NCT03751124](https://clinicaltrials.gov/study/NCT03751124) | Study of Relugolix With Estradiol and Norethindrone Acetate in Women With Heavy Menstrual Bleeding Associated With Uterine Fibroids | Phase 3 | Completed | 229 | Porto Alegre · São Bernardo do Campo · Sao Paulo e mais 1 | 2018-10-16 – 2021-10-20 |
+| [NCT00905723](https://clinicaltrials.gov/study/NCT00905723) | The Effects of Isoflavone and Estrogen in Sex Response in Climacteric Women | Phase 3 | Unknown | 60 | Ambulatório de Ginecologia Endócrina | 2009-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 22 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-estradiol_cypionate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -88,13 +113,13 @@ Atualmente não há literatura relacionada para a indicação principal (síndro
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Estradiol Cypionate têm 4 registros: 3 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Estradiol Cypionate têm 4 registros: 3 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTICONCEPCIONAIS | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-estradiol_cypionate-1 -->
 
@@ -146,6 +171,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Depo-Estradiol (estradiol cypionate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a4229fd-fecd-4ac1-9c4f-6d442533457f) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 registros válidos de 4, e falt“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

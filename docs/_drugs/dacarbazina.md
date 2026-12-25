@@ -82,6 +82,30 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [29443738](https://pubmed.ncbi.nlm.nih.gov/29443738/) | 2018 | Relato de caso e revisão | Medicine | Linfoma de Hodgkin de tonsila diagnosticado inicialmente como carcinoma tonsilar |
 | [12113649](https://pubmed.ncbi.nlm.nih.gov/12113649/) | 2002 | Revisão | Am J Clin Dermatol | Conceitos atuais no manejo de pacientes com melanoma |
 
+<!-- review:begin br-lt-20261225-dacarbazina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dacarbazina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01712490](https://clinicaltrials.gov/study/NCT01712490) | A Frontline Therapy Trial in Participants With Advanced Classical Hodgkin Lymphoma | Phase 3 | Completed | 1334 | Salvador · Curitiba · Porto Alegre e mais 3 | 2012-11-09 – 2026-02-02 |
+| [NCT00324155](https://clinicaltrials.gov/study/NCT00324155) | Dacarbazine and Ipilimumab vs. Dacarbazine With Placebo in Untreated Unresectable Stage III or IV Melanoma | Phase 3 | Completed | 681 | Local Institution | 2006-08 – 2013-10 |
+| [NCT01343277](https://clinicaltrials.gov/study/NCT01343277) | A Study of Trabectedin or Dacarbazine for the Treatment of Patients With Advanced Liposarcoma or Leiomyosarcoma | Phase 3 | Completed | 579 | Bahia · Barretos · Ijuí e mais 2 | 2011-06 – 2016-04 |
+| [NCT01327885](https://clinicaltrials.gov/study/NCT01327885) | Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Dacarbazine in Subjects With Soft Tissue Sarcoma | Phase 3 | Completed | 452 | Porto Alegre · Florianópolis · Barretos e mais 4 | 2011-03-10 – 2016-08-10 |
+| [NCT01721746](https://clinicaltrials.gov/study/NCT01721746) | A Study to Compare BMS-936558 to the Physician's Choice of Either Dacarbazine or Carboplatin and Paclitaxel in Advanced Melanoma Patients That Have Pr… | Phase 3 | Completed | 405 | Local Institution | 2012-12-21 – 2020-12-29 |
+| [NCT01763164](https://clinicaltrials.gov/study/NCT01763164) | Study Comparing the Efficacy of MEK162 Versus Dacarbazine in Unresectable or Metastatic NRAS Mutation-positive Melanoma | Phase 3 | Completed | 402 | Hospital de Clinicas de Passo Fundo · Hospital Moinhos de Vento · INCA Instituto Nacional de Cancer e mais 1 | 2013-07-12 – 2019-06-04 |
+| [NCT00395070](https://clinicaltrials.gov/study/NCT00395070) | A Phase 3 Pivotal Trial Comparing Allovectin-7® Alone vs Chemotherapy Alone in Patients With Stage 3 or Stage 4 Melanoma | Phase 3 | Completed | 390 | Location #102 · Location #99 · Location #101 e mais 5 | 2006-10 – 2013-07 |
+| [NCT05269355](https://clinicaltrials.gov/study/NCT05269355) | A Study of Unesbulin in Participants With Advanced Leiomyosarcoma (LMS) | Phase 2/3 | Terminated | 359 | Fundacao PIO XII - Hospital de Amor · Santa Casa de Misericordia de Porto Alegre · INCA I - Instituto Nacional de Cancer e mais 3 | 2022-05-23 – 2024-07-17 |
+| [NCT00936221](https://clinicaltrials.gov/study/NCT00936221) | Comparison of AZD6244 in Combination With Dacarbazine Versus (vs) Dacarbazine Alone in BRAF Mutation Positive Melanoma Patients | Phase 2 | Completed | 385 | Research Site | 2009-07 – 2014-11 |
+| [NCT03407144](https://clinicaltrials.gov/study/NCT03407144) | Safety and Efficacy of Pembrolizumab (MK-3475) in Children and Young Adults With Classical Hodgkin Lymphoma (MK-3475-667/KEYNOTE-667) | Phase 2 | Active Not Recruiting | 340 | Hospital Erasto Gaertner-CEPEP - Pesquisa Clínica ( Site 0507) · Liga Norte Riograndense Contra o Câncer-Centro de Pesquisa Clínica ( Site 0510) · Instituto de Oncologia Pediatrica - GRAACC - Unifesp ( Site 0500) | 2018-04-09 – 2027-02-12 |
+| [NCT02979522](https://clinicaltrials.gov/study/NCT02979522) | A Study of Brentuximab Vedotin + Adriamycin, Vinblastine, and Dacarbazine in Pediatric Participants With Advanced Stage Newly Diagnosed Hodgkin Lympho… | Phase 1/2 | Active Not Recruiting | 59 | Hospital Sao Rafael S/A · Jardim das Americas · INCA - Instituto Nacional de Cancer e mais 3 | 2017-09-06 – 2029-09-24 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 11 registros encontrados, 11 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dacarbazina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -126,7 +150,7 @@ Há 19 registros no total, dos quais 6 estão válidos (monocomponentes) e 13 ca
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dacarbazina têm 19 registros: 6 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dacarbazina têm 19 registros: 6 vigente(s) e 13 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +167,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | 58635830000175 - FARMARIN INDUSTRIA E COMERCIO LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dacarbazina-1 -->
 
@@ -175,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 11 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

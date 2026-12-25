@@ -62,6 +62,24 @@ A análise mecanística não encontra um vínculo plausível entre esse mecanism
 
 Por isso, esta previsão deve ser tratada como uma hipótese não sustentada, e não como uma oportunidade real de reposicionamento.
 
+<!-- review:begin br-lt-20261225-aztreonam-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Aztreonam como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01984684](https://clinicaltrials.gov/study/NCT01984684) | Delafloxacin vs Vancomycin and Aztreonam for the Treatment of Acute Bacterial Skin and Skin Structure Infections | Phase 3 | Completed | 850 | Melinta 303 Study Site | 2014-05 – 2016-01 |
+| [NCT01499277](https://clinicaltrials.gov/study/NCT01499277) | Evaluation of Ceftaroline Fosamil Versus Vancomycin Plus Aztreonam in the Treatment of Patients With Skin Infections | Phase 3 | Completed | 802 | Research Site | 2012-05 – 2015-01 |
+| [NCT00424190](https://clinicaltrials.gov/study/NCT00424190) | Comparative Study of Ceftaroline vs. Vancomycin Plus Aztreonam in Adult Subjects With Complicated Skin Infections | Phase 3 | Completed | 698 | Investigational Site | 2007-02 – 2007-11 |
+| [NCT00423657](https://clinicaltrials.gov/study/NCT00423657) | Comparative Study of Ceftaroline vs. Vancomycin Plus Aztreonam in Adult Subjects With Complicated Skin Infections | Phase 3 | Completed | 680 | Investigational Site | 2007-03 – 2007-12 |
+| [NCT02202135](https://clinicaltrials.gov/study/NCT02202135) | Evaluation of Ceftaroline Fosamil vs Vancomycin Plus Aztreonam in the Treatment of Patients With Skin Infections. | Phase 3 | Terminated | 4 | Research site | 2014-06 – 2015-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-aztreonam-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Segundo os dados compilados, há registros válidos de aztreonam de agente único no Brasil, e a situação geral é de comercialização. Os números atualizados de registros válidos e cancelados estão no resumo rápido.
@@ -95,7 +113,7 @@ Segundo os dados compilados, há registros válidos de aztreonam de agente únic
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aztreonam têm 12 registros: 2 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aztreonam têm 12 registros: 2 vigente(s) e 10 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -105,7 +123,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 2 |
 | Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-aztreonam-1 -->
 
@@ -138,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Dos 11 registros, 3 estão válidos e 8 cancelados.” → “Os números atualizados de registros válidos e cancelados estão no resumo rápido.” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

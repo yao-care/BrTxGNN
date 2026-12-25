@@ -82,6 +82,24 @@ Nenhuma das publicações abaixo testa o alopurinol em pacientes com porfiria; s
 
 ---
 
+<!-- review:begin br-lt-20261225-allopurinol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Allopurinol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00560079](https://clinicaltrials.gov/study/NCT00560079) | Efficacy of Allopurinol and Dypiridamole in Acute Mania | Phase 4 | Completed | 180 | Hospital Espirita de Porto Alegre | 2003-11 – 2006-04 |
+| [NCT05586971](https://clinicaltrials.gov/study/NCT05586971) | Tigulixostat, Phase 3 Study, Allopurinol Controlled in Gout Patients | Phase 3 | Completed | 2202 | Santa Casa de Misericórdia de Belo Horizonte · CETI - Centro de Estudos em Terapias Inovadoras · EDUMED - Educação em Saúde S/S Ltda e mais 5 | 2023-03-30 – 2025-05-06 |
+| [NCT04368819](https://clinicaltrials.gov/study/NCT04368819) | Allopurinol in Patients With Refractory Angina to Improve Ischemic Symptoms | Phase 2/3 | Unknown | 40 | Heart Institute | 2021-03-03 – 2021-12-31 |
+| [NCT05601271](https://clinicaltrials.gov/study/NCT05601271) | Effect of Allopurinol on Markers of Mineral and Bone Metabolism | N/A | Completed | 50 | Hospital das Clinicas HCFMUSP | 2021-03-01 – 2025-03-01 |
+| [NCT03272425](https://clinicaltrials.gov/study/NCT03272425) | Lesinurad/Allopurinol 200/300 Fixed-Dose Combination (FDC) Tablets Bioequivalence. | Phase 1 | Completed | 32 | CAEP - Centro Avançado de Estudos e Pesquisas Ltda. | 2017-08-14 – 2017-10-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-allopurinol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -119,7 +137,7 @@ Nenhuma das publicações abaixo testa o alopurinol em pacientes com porfiria; s
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Allopurinol têm 22 registros: 5 vigentes e 17 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Allopurinol têm 22 registros: 5 vigente(s) e 17 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -133,7 +151,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-allopurinol-1 -->
 
@@ -169,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

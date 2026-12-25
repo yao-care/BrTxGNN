@@ -87,6 +87,31 @@ Isso oferece uma justificativa biológica plausível: a inflamação axial e o r
 | [21624184](https://pubmed.ncbi.nlm.nih.gov/21624184/) | 2011 | Revisão | Arthritis Res Ther | Novas terapias-alvo em reumatologia, incluindo espondilite anquilosante |
 | [40256995](https://pubmed.ncbi.nlm.nih.gov/40256995/) | 2025 | Diretriz/Revisão de escopo | Arthritis Care Res | Uso de DMARDs na gravidez e saúde reprodutiva em doenças reumáticas |
 
+<!-- review:begin br-lt-20261225-tocilizumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tocilizumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01119859](https://clinicaltrials.gov/study/NCT01119859) | A Study of Tocilizumab (RoActemra/Actemra) Versus Adalimumab in Patients With Rheumatoid Arthritis | Phase 4 | Completed | 326 | Curitiba · Goiânia · São Paulo | 2010-05 – 2012-01 |
+| [NCT01715831](https://clinicaltrials.gov/study/NCT01715831) | A Long-term Safety Extension Study of Tocilizumab in Brazilian Participants With Rheumatoid Arthritis (RA) Who Completed the Studies ML21530 and MA214… | Phase 4 | Completed | 26 | Hospital Universitario Cassiano Antonio Moraes - UFES; Reumatologia · Santa Casa de Misericordia de Salvador; Reumatologia · Centro Mineiro de Pesquisa - CMIP e mais 6 | 2013-01-15 – 2016-06-06 |
+| [NCT00720798](https://clinicaltrials.gov/study/NCT00720798) | An Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients Completing Treatment in Tocilizumab Core Studies | Phase 3 | Completed | 2067 | Campinas · Goiânia · Rio de Janeiro | 2005-09 – 2013-04 |
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Curitiba · Goiânia · Juiz de Fora e mais 2 | 2010-09 – 2013-08 |
+| [NCT00106574](https://clinicaltrials.gov/study/NCT00106574) | A Study to Assess the Effect of Tocilizumab + DMARD Therapy on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 1220 | Campinas · Goiânia · Rio de Janeiro | 2005-04 – 2007-12 |
+| [NCT00106535](https://clinicaltrials.gov/study/NCT00106535) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Prevention of Structural Joint Damage in Patients With Moderate to Severe Active Rheumat… | Phase 3 | Completed | 1196 | Porto Alegre · Rio de Janeiro · São Paulo | 2005-01 – 2012-07 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | Centro Internacional de Pesquisa; Reumatologia · Hospital das Clinicas - UFG;Reumatologia · Centro Mineiro de Pesquisa - CMIP e mais 5 | 2009-10-31 – 2014-01-28 |
+| [NCT01232569](https://clinicaltrials.gov/study/NCT01232569) | A Study of RoActemra/Actemra (Tocilizumab) Given Subcutaneously in Combination With Traditional DMARDs in Patients With Moderate to Severe Active Rheu… | Phase 3 | Completed | 656 | Curitiba · Goiânia · Juiz de Fora e mais 5 | 2011-03 – 2013-11 |
+| [NCT04409262](https://clinicaltrials.gov/study/NCT04409262) | A Study to Evaluate the Efficacy and Safety of Remdesivir Plus Tocilizumab Compared With Remdesivir Plus Placebo in Hospitalized Participants With Sev… | Phase 3 | Completed | 649 | Santa Casa de Misericordia de Belo Horizonte · Hospital Nossa Senhora das Graças; Setor de Pesquisa em Neurologia · Instituto de Pesquisa Clinica Evandro Chagas - IPEC FIOCRUZ e mais 4 | 2020-06-16 – 2021-03-08 |
+| [NCT00106548](https://clinicaltrials.gov/study/NCT00106548) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 623 | Porto Alegre · São Paulo | 2007-10 |
+| [NCT00810199](https://clinicaltrials.gov/study/NCT00810199) | A Study of Tocilizumab and Methotrexate Treatment Strategies (Adding Tocilizumab to Methotrexate Versus Switching to Tocilizumab) in Patients With Act… | Phase 3 | Completed | 556 | Belo Horizonte · Porto Alegre · São Paulo | 2009-03 – 2013-01 |
+| [NCT00721123](https://clinicaltrials.gov/study/NCT00721123) | A Long-term Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 538 | Porto Alegre · São Paulo | 2005-08 – 2012-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 37 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tocilizumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -103,7 +128,7 @@ Isso oferece uma justificativa biológica plausível: a inflamação axial e o r
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tocilizumabe têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tocilizumabe têm 3 registros: 3 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -115,7 +140,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. | 1 |
 | Empresa detentora | 05452889000161 - CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARMACEUTICOS DOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tocilizumabe-1 -->
 
@@ -148,6 +173,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

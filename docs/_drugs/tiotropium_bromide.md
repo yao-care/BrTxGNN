@@ -82,6 +82,31 @@ Nenhum desses estudos incluiu pacientes com malformação respiratória; fornece
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Relato de caso | Rev Fac Cienc Med (Córdoba) | COVID-19 em paciente jovem com pectus excavatum, condição que altera a função pulmonar |
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | Pré-clínico/mecanístico | Chem Biol Interact | Mecanismos da disfunção ventilatória em camundongos expostos a agente neurotóxico organofosforado |
 
+<!-- review:begin br-lt-20261225-tiotropium_bromide-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tiotropium Bromide como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.55002 Boehringer Ingelheim Investigational Site · 352.2046.55005 Boehringer Ingelheim Investigational Site · 352.2046.55001 Boehringer Ingelheim Investigational Site e mais 2 | 2009-02 – 2013-07 |
+| [NCT00525512](https://clinicaltrials.gov/study/NCT00525512) | Tiotropium In Exercise | Phase 4 | Completed | 519 | 205.368.55003 Boehringer Ingelheim Investigational Site · 205.368.55004 Boehringer Ingelheim Investigational Site · 205.368.55002 Boehringer Ingelheim Investigational Site | 2007-08 |
+| [NCT01727024](https://clinicaltrials.gov/study/NCT01727024) | Study Evaluating Preference, Satisfaction And Correct Use Of Inhalers In COPD Patients | Phase 4 | Completed | 140 | Novartis Investigative Site | 2013-04 – 2015-11 |
+| [NCT00680056](https://clinicaltrials.gov/study/NCT00680056) | Add-on Effects of Tiotropium Over Formoterol in Exercise Tolerance on Chronic Obstructive Pulmonary Disease Patients | Phase 4 | Completed | 33 | Pulmonary Function and Clinical Exercise Physiology Unit (SEFICE) | 2007-11 – 2009-01 |
+| [NCT01693003](https://clinicaltrials.gov/study/NCT01693003) | Indacaterol Versus Tiotropium on Dynamic Hyperinflation in COPD | Phase 4 | Completed | 20 | Pavilhão Pereira Filho | 2013-03 – 2013-10 |
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.55005 Boehringer Ingelheim Investigational Site · 205.452.55010 Boehringer Ingelheim Investigational Site · 205.452.55001 Boehringer Ingelheim Investigational Site e mais 8 | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.55007 Boehringer Ingelheim Investigational Site · 1237.19.55013 Boehringer Ingelheim Investigational Site · 1237.19.55011 Boehringer Ingelheim Investigational Site e mais 9 | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.510 Servico de Pneumologia · 205.235.508 · 205.235.501 e mais 11 | 2002-12 |
+| [NCT00387088](https://clinicaltrials.gov/study/NCT00387088) | Tiotropium / Respimat One Year Study in COPD. | Phase 3 | Completed | 3991 | 205.372.55012 Universidade Federal de Santa Catarina · 205.372.55009 Hospital das Clínicas de Goiânia · 205.372.55005 Hospital Geral Otávio de Freitas e mais 3 | 2006-09 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01431287](https://clinicaltrials.gov/study/NCT01431287) | Tiotropium +Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2539 | 1237.6.55013 Boehringer Ingelheim Investigational Site · 1237.6.55010 Boehringer Ingelheim Investigational Site · 1237.6.55012 Boehringer Ingelheim Investigational Site e mais 8 | 2011-09 – 2013-11 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.55002 Boehringer Ingelheim Investigational Site · 205.418.55001 Boehringer Ingelheim Investigational Site · 205.418.55004 Boehringer Ingelheim Investigational Site e mais 2 | 2010-08 – 2012-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 14 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tiotropium_bromide-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -97,13 +122,13 @@ Nenhum desses estudos incluiu pacientes com malformação respiratória; fornece
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tiotropium Bromide têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tiotropium Bromide têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | BRONCODILATADORES | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tiotropium_bromide-1 -->
 
@@ -134,6 +159,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,26 @@ Para a direção alternativa (neoplasia fibroblástica):
 | [34383271](https://pubmed.ncbi.nlm.nih.gov/34383271/) | 2021 | Pré-clínico (linhagem celular) | Hum Cell | Estabelecimento de linhagem celular de mixofibrossarcoma (NCC-MFS4-C1) |
 | [35906852](https://pubmed.ncbi.nlm.nih.gov/35906852/) | 2023 | Relato de caso | Genes Chromosomes Cancer | Resposta a entrectinibe em tumor maligno da bainha de nervo periférico com fusão NTRK3 (sem relação direta com eribulina) |
 
+<!-- review:begin br-lt-20261225-eribulin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Eribulin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00337103](https://clinicaltrials.gov/study/NCT00337103) | E7389 Versus Capecitabine in Patients With Locally Advanced or Metastatic Breast Cancer Previously Treated With Anthracyclines and Taxanes | Phase 3 | Completed | 1276 | Florianópolis · Associacao Hospital de Caridade Ijui · Instituto de Oncologia Ltda e mais 12 | 2006-09-20 – 2017-12-11 |
+| [NCT05104866](https://clinicaltrials.gov/study/NCT05104866) | A Phase-3, Open-Label, Randomized Study of Dato-DXd Versus Investigator's Choice of Chemotherapy (ICC) in Participants With Inoperable or Metastatic H… | Phase 3 | Active Not Recruiting | 732 | Research Site | 2021-10-18 – 2026-12-31 |
+| [NCT05374512](https://clinicaltrials.gov/study/NCT05374512) | A Study of Dato-DXd Versus Investigator's Choice Chemotherapy in Patients With Locally Recurrent Inoperable or Metastatic Triple-negative Breast Cance… | Phase 3 | Active Not Recruiting | 644 | Research Site | 2022-05-16 – 2026-12-31 |
+| [NCT07173751](https://clinicaltrials.gov/study/NCT07173751) | ROSETTA Breast-01: The Effects and Safety of Pumitamig in Patients With Triple-Negative Breast Cancer | Phase 3 | Recruiting | 558 | Impar Servicos Hospitalares S/A - Hospital Brasilia · Liga Paranaense de Combate ao Cancer - Hospital Erasto Gaertner · Associacao de Combate ao Cancer em Goias Hospital Araujo Jorge e mais 9 | 2025-10-30 – 2030-09 |
+| [NCT06435429](https://clinicaltrials.gov/study/NCT06435429) | A Study Comparing the Efficacy and Safety of Zanidatamab to Trastuzumab, Each in Combination With Physician's Choice Chemotherapy, for the Treatment o… | Phase 3 | Recruiting | 550 | Hospital Nossa Senhora Da Conceição · IEPE Unimed Sorocaba · DASA Hospital Brasilia e mais 9 | 2024-08-13 – 2030-10-18 |
+| [NCT01327885](https://clinicaltrials.gov/study/NCT01327885) | Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Dacarbazine in Subjects With Soft Tissue Sarcoma | Phase 3 | Completed | 452 | Porto Alegre · Florianópolis · Barretos e mais 4 | 2011-03-10 – 2016-08-10 |
+| [NCT03786094](https://clinicaltrials.gov/study/NCT03786094) | Pivotal Study in HER2 Negative, Locally Recurrent or Metastatic Breast Cancer | Phase 3 | Terminated | 432 | Centro de Oncologia Da Bahia · Universidade de Caxias do Sul (IPCEM-UCS) · Liga Paranaense de Combate Ao Cancer - Hospital Erasto Gaertner e mais 4 | 2019-05-30 – 2021-10-19 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-eribulin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos e cancelados (números atualizados no resumo rápido); o medicamento está comercializado.
@@ -132,7 +152,7 @@ Há registros válidos e cancelados (números atualizados no resumo rápido); o 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Eribulin têm 4 registros: 3 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Eribulin têm 4 registros: 3 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -144,7 +164,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 08157293000127 - NATCOFARMA DO BRASIL LTDA | 2 |
 | Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-eribulin-1 -->
 
@@ -182,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Os 3 registros (3 de 3) encontram-se **válidos**” → “Há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “os 3 registros estão válidos e” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada à indicação principal prevista (ceratoconjuntivite epitelial punctata).
 
+<!-- review:begin br-lt-20261225-clindamycin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Clindamycin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02309346](https://clinicaltrials.gov/study/NCT02309346) | Clindamycin Once a Day in Septic Abortion | Phase 4 | Completed | 200 | Hospital de Clínicas de Porto Alegre | 2014-12-17 – 2023-12-31 |
+| [NCT02814916](https://clinicaltrials.gov/study/NCT02814916) | Dalbavancin for the Treatment of Acute Bacterial Skin and Skin Structure Infections in Children, Known or Suspected to be Caused by Susceptible Gram-p… | Phase 3 | Completed | 199 | Duplicate_Hospital Pequeno Princípe /ID# 235629 · Duplicate_Irmandade Santa Casa de Misericórdia de Porto Alegre /ID# 235627 | 2017-03-30 – 2024-01-01 |
+| [NCT00889356](https://clinicaltrials.gov/study/NCT00889356) | Evaluate Efficacy, Tolerability & Safety of Combination of Clindamycin and Ketoconazole for the Treatment of Mixed-Type Vaginosis, Bacterial Vaginosis… | Phase 3 | Unknown | 160 | Vox Femina | 2009-09 – 2010-03 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | CTO Centro De Tratamento Oncologico LTDA · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 8 | 2024-02-16 – 2030-06-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-clindamycin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.
@@ -124,7 +141,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 62 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clindamycin têm 62 registros: 15 vigentes e 47 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clindamycin têm 62 registros: 15 vigente(s) e 47 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +159,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 1 |
 | Empresa detentora | mais 6 itens | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-clindamycin-1 -->
 
@@ -193,6 +210,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 15 registros encontrados têm licença válida. Os cinco primeiros:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 15 registros válidos de 15.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

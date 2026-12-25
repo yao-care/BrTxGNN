@@ -72,6 +72,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [28648630](https://pubmed.ncbi.nlm.nih.gov/28648630/) | 2018 | Relato de caso | Blood Cells, Molecules & Diseases | Resolução de uma diátese imune hipereosinofílica resistente a esteroides, com melhora concomitante de microangiopatia trombótica mista, após uso de mepolizumabe em contexto de síndrome hemolítico-urêmica atípica |
 
+<!-- review:begin br-lt-20261225-mepolizumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mepolizumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04228588](https://clinicaltrials.gov/study/NCT04228588) | A Pragmatic Study to Investigate the Efficacy and Safety of Mepolizumab in Severe Uncontrolled Asthma in Brazil | Phase 4 | Unknown | 18 | University of São Paulo | 2020-01-09 – 2021-12 |
+| [NCT04133909](https://clinicaltrials.gov/study/NCT04133909) | Mepolizumab as Add-on Treatment IN Participants With COPD Characterized by Frequent Exacerbations and Eosinophil Level | Phase 3 | Completed | 806 | GSK Investigational Site | 2019-10-30 – 2024-08-08 |
+| [NCT05263934](https://clinicaltrials.gov/study/NCT05263934) | Efficacy and Safety of Depemokimab Compared With Mepolizumab in Adults With Relapsing or Refractory Eosinophilic Granulomatosis With Polyangiitis (EGP… | Phase 3 | Completed | 163 | GSK Investigational Site | 2022-07-14 – 2026-10-27 |
+| [NCT02836496](https://clinicaltrials.gov/study/NCT02836496) | Efficacy and Safety Study of Mepolizumab in Subjects With Severe Hypereosinophilic Syndrome (HES) | Phase 3 | Completed | 108 | GSK Investigational Site | 2017-03-07 – 2019-08-08 |
+| [NCT03306043](https://clinicaltrials.gov/study/NCT03306043) | A Multi-center, Open-label Extension, Safety Study of Mepolizumab in Subjects With Hypereosinophilic Syndrome (HES) From Study 200622 | Phase 3 | Completed | 102 | GSK Investigational Site | 2017-11-13 – 2019-12-30 |
+| [NCT04965636](https://clinicaltrials.gov/study/NCT04965636) | Study in Pediatrics With HypEREosinophilic Syndrome (SPHERE) | Phase 3 | Completed | 16 | GSK Investigational Site | 2022-07-14 – 2025-10-28 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mepolizumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -86,7 +105,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mepolizumab têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mepolizumab têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -95,7 +114,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mepolizumab-1 -->
 
@@ -140,7 +159,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o registro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

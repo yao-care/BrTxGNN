@@ -90,6 +90,30 @@ Atualmente não há literatura relacionada.
 
 ---
 
+<!-- review:begin br-lt-20261225-evolocumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Evolocumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05284747](https://clinicaltrials.gov/study/NCT05284747) | EVOLVE-MI: EVOLocumab Very Early After Myocardial Infarction | Phase 4 | Active Not Recruiting | 6019 | Clínica Silvestre Sante · Instituto Cardiovascular de Linhares · Hospital Ruy Azeredo e mais 21 | 2022-10-26 – 2027-05-29 |
+| [NCT03932721](https://clinicaltrials.gov/study/NCT03932721) | EXpanded Combination of Evolocumab Plus Empagliflozin on Diabetes: EXCEED-BHS3 Trial | Phase 4 | Completed | 110 | Centro de Pesquisa Clinica - FCM/Unicamp | 2018-10-01 – 2021-10-30 |
+| [NCT01764633](https://clinicaltrials.gov/study/NCT01764633) | Further Cardiovascular Outcomes Research With PCSK9 Inhibition in Subjects With Elevated Risk | Phase 3 | Completed | 27564 | Research Site | 2013-02-08 – 2016-11-11 |
+| [NCT03872401](https://clinicaltrials.gov/study/NCT03872401) | Effect of Evolocumab in Patients at High Cardiovascular Risk Without Prior Myocardial Infarction or Stroke | Phase 3 | Completed | 12301 | Centro de Pesquisas em Diabetes e Doencas Endocrino Metabolicas · Centro de Pesquisa Clinica do Brasil · Cardresearch Cardiologia Assistencial de Pesquisa e mais 17 | 2019-06-11 – 2025-07-25 |
+| [NCT02662569](https://clinicaltrials.gov/study/NCT02662569) | Safety and Efficacy of Evolocumab in Combination With Statin Therapy in Adults With Diabetes and Hyperlipidemia or Mixed Dyslipidemia | Phase 3 | Completed | 986 | Research Site | 2016-04-14 – 2017-12-06 |
+| [NCT01813422](https://clinicaltrials.gov/study/NCT01813422) | GLobal Assessment of Plaque reGression With a PCSK9 antibOdy as Measured by intraVascular Ultrasound | Phase 3 | Completed | 970 | Research Site | 2013-04-18 – 2016-07-29 |
+| [NCT02304484](https://clinicaltrials.gov/study/NCT02304484) | Open-label Extension (OLE) Study to Assess Safety and Efficacy of Evolocumab | Phase 3 | Completed | 770 | Research Site | 2014-11-24 – 2018-03-09 |
+| [NCT02833844](https://clinicaltrials.gov/study/NCT02833844) | Safety, Tolerability and Efficacy on Low Density Lipoprotein Cholesterol (LDL-C) of Evolocumab in Participants With Human Immunodeficiency Virus (HIV)… | Phase 3 | Completed | 467 | Research Site | 2017-05-22 – 2020-01-27 |
+| [NCT01624142](https://clinicaltrials.gov/study/NCT01624142) | Trial Assessing Long Term USe of PCSK9 Inhibition in Subjects With Genetic LDL Disorders | Phase 2/3 | Completed | 300 | Research Site | 2012-06-01 – 2018-05-11 |
+| [NCT02624869](https://clinicaltrials.gov/study/NCT02624869) | Safety, Tolerability and Efficacy of Evolocumab (AMG 145) in Children With Inherited Elevated Low-density Lipoprotein Cholesterol (Familial Hyperchole… | Phase 3 | Completed | 163 | Research Site | 2016-09-10 – 2021-06-01 |
+| [NCT02392559](https://clinicaltrials.gov/study/NCT02392559) | Trial Assessing Efficacy, Safety and Tolerability of Proprotein Convertase Subtilisin/Kexin Type 9 (PCSK9) Inhibition in Paediatric Subjects With Gene… | Phase 3 | Completed | 158 | Research Site | 2016-03-24 – 2019-11-25 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 11 registros encontrados, 11 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-evolocumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -106,7 +130,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Evolocumab têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Evolocumab têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -115,7 +139,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 18774815000193 - AMGEN BIOTECNOLOGIA DO BRASIL LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-evolocumab-1 -->
 
@@ -164,7 +188,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registro cancelado)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
 | 2026-12-01 | „No Brasil, o medicamento é comercializado, com 1 registro válido de 1.“ → „No Brasil, o medicamento tem registro na ANVISA (situação e números atualizados no resumo “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 11 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

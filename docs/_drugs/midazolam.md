@@ -86,6 +86,31 @@ Nenhum dos ensaios avalia diretamente a eficácia do midazolam na insônia.
 
 Os demais resultados recuperados (zolpidem em modelo pré-clínico, relatos de caso de COVID-19 em fim de vida e síndrome de Satoyoshi) têm relevância muito limitada e não foram listados.
 
+<!-- review:begin br-lt-20261225-midazolam-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Midazolam como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00216190](https://clinicaltrials.gov/study/NCT00216190) | A Safety and Efficacy Study of Dexmedetomidine in ICU Patients Requiring Continuous Sedation | Phase 4 | Completed | 420 | Porto Alegre · Pedro de Toledo · Santo André e mais 1 | 2005-03 – 2007-08 |
+| [NCT00906139](https://clinicaltrials.gov/study/NCT00906139) | Propofol and Fentanyl Versus Midazolam and Fentanyl for Endoscopy Sedation in Cirrhotic Patients | Phase 4 | Unknown | 210 | Federal University of São Paulo | 2008-03 – 2009-11 |
+| [NCT04119180](https://clinicaltrials.gov/study/NCT04119180) | Sedation Versus Protective Stabilization for Pediatric Dental Treatment | Phase 4 | Recruiting | 152 | Dental School - UFG · Dental School - FOUSP | 2020-01-30 – 2026-02-28 |
+| [NCT01256866](https://clinicaltrials.gov/study/NCT01256866) | Sedation of Mechanically Ventilated Critically Ill Patients: Midazolam Versus Dexmedetomidine | Phase 4 | Unknown | 146 | Hospital Sao Domingos | 2010-11 – 2012-06 |
+| [NCT02177955](https://clinicaltrials.gov/study/NCT02177955) | Comparative Study of Hemodynamic Changes Caused by Diazepam and Midazolam During Third Molar Surgery | Phase 4 | Completed | 120 | School of Dentistry of Pernambuco | 2011-01 – 2012-09 |
+| [NCT02878837](https://clinicaltrials.gov/study/NCT02878837) | Dexmedetomidine vs Midazolam for Intraoperative Sedation | Phase 4 | Completed | 120 | Hospital do Servidor Publico Estadual | 2016-01 – 2017-05 |
+| [NCT02447289](https://clinicaltrials.gov/study/NCT02447289) | Midazolam and Ketamine Effect Administered Through the Nose for Sedation of Children for Dental Treatment | Phase 4 | Completed | 84 | Dental School | 2015-05-21 – 2016-10-18 |
+| [NCT03813303](https://clinicaltrials.gov/study/NCT03813303) | Comparison of Post Anesthetic Recovery Time in Sedated Patients for Colonoscopy | Phase 4 | Completed | 50 | Luxemburgo Hospital | 2018-03-20 – 2018-06-25 |
+| [NCT00902395](https://clinicaltrials.gov/study/NCT00902395) | Efficacy of Moderate Sedation for Dental Treatment of Young Children | Phase 4 | Completed | 41 | Dental School | 2008-06 – 2012-05 |
+| [NCT02953210](https://clinicaltrials.gov/study/NCT02953210) | Laparoscopic Cholecystectomy: General Anesthesia With Opioid Versus General Opioid Free Anesthesia | Phase 4 | Unknown | 40 | Faculdade de Ciências Médicas da Santa Casa de São Paulo | 2016-11 – 2017-03 |
+| [NCT01795222](https://clinicaltrials.gov/study/NCT01795222) | Midazolam Efficacy for Sedating Preschoolers Undergoing Dental Treatment | Phase 4 | Completed | 18 | Faculty of Dentistry, Federal University of Goias | 2012-03 – 2013-02 |
+| [NCT00440960](https://clinicaltrials.gov/study/NCT00440960) | Anesthesia in Flexible Bronchoscopy for Lung Cancer Diagnostic | Phase 4 | Completed | – | Hospital Pompeia · Hospital Medianeira · General Hospital of Universidade de Caxias do Sul | – |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 26 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-midazolam-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -131,7 +156,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Midazolam têm 32 registros: 10 vigentes e 22 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Midazolam têm 32 registros: 10 vigente(s) e 22 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +174,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33349473000158 - FARMOQUÍMICA S/A | 1 |
 | Empresa detentora | mais 3 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-midazolam-1 -->
 
@@ -192,6 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “o fármaco não tem registro no Brasil e faltam dados de bula e de mecanismo, o que impede a triagem de segurança” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

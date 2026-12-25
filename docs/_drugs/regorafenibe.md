@@ -81,6 +81,24 @@ Ressalva importante: no estudo REGOSARC (fase 2, randomizado), o benefício apar
 | [40975452](https://pubmed.ncbi.nlm.nih.gov/40975452/) | 2025 | Revisão | Crit Rev Oncol Hematol | Terapia de manutenção após primeira linha em sarcoma de partes moles avançado |
 | [33290314](https://pubmed.ncbi.nlm.nih.gov/33290314/) | 2021 | Estudo retrospectivo (outro fármaco: anlotinibe) | Anti-Cancer Drugs | Eficácia de outro inibidor de tirosina quinase em lipossarcoma bem/desdiferenciado |
 
+<!-- review:begin br-lt-20261225-regorafenibe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Regorafenibe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01103323](https://clinicaltrials.gov/study/NCT01103323) | Patients With Metastatic Colorectal Cancer Treated With Regorafenib or Placebo After Failure of Standard Therapy | Phase 3 | Completed | 760 | Fortaleza · Salvador · Belo Horizonte e mais 1 | 2010-04 – 2014-01 |
+| [NCT01774344](https://clinicaltrials.gov/study/NCT01774344) | Study of Regorafenib After Sorafenib in Patients With Hepatocellular Carcinoma | Phase 3 | Completed | 573 | Salvador · São Paulo | 2013-05-14 – 2019-07-05 |
+| [NCT01939223](https://clinicaltrials.gov/study/NCT01939223) | Colorectal Cancer Treated With Adjuvant Regorafenib Versus Placebo After Curative Treatment of Liver Metastases in a Randomized, Double-blind, Placebo… | Phase 3 | Terminated | 25 | Belo Horizonte · Porto Alegre · São José do Rio Preto e mais 1 | 2013-12-02 – 2016-08-29 |
+| [NCT02465502](https://clinicaltrials.gov/study/NCT02465502) | Regorafenib in Subjects With Antiangiogenic-naive and Chemotherapy-refractory Advanced Colorectal Cancer | Phase 2 | Completed | 59 | São Paulo | 2015-07-21 – 2017-12-11 |
+| [NCT05622136](https://clinicaltrials.gov/study/NCT05622136) | Dose-escalation of Regorafenib in Advanced Hepatocellular Carcinoma | Phase 2 | Active Not Recruiting | 28 | ICESP - Instituto do Câncer do Estado de São Paulo | 2023-09-10 – 2026-12-15 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-regorafenibe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -106,7 +124,7 @@ Ressalva importante: no estudo REGOSARC (fase 2, randomizado), o benefício apar
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Regorafenibe têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Regorafenibe têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -117,7 +135,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 1 |
 | Empresa detentora | 18459628000115 - BAYER S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-regorafenibe-1 -->
 
@@ -146,6 +164,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

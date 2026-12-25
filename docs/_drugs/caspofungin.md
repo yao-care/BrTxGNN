@@ -62,6 +62,24 @@ Não há um vínculo mecanístico conhecido com a nova indicação. A secreção
 
 Qualquer associação seria especulativa, por exemplo um efeito indireto via colonização fúngica gástrica ou intestinal, ou um efeito fora do alvo (off-target). Nenhuma dessas hipóteses está documentada nos dados compilados para este relatório. A compatibilidade de vias de administração e a similaridade com a indicação original também ainda não foram avaliadas.
 
+<!-- review:begin br-lt-20261225-caspofungin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Caspofungin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00105144](https://clinicaltrials.gov/study/NCT00105144) | Study of Micafungin in Patients With Invasive Candidiasis or Candidemia | Phase 3 | Completed | 611 | Belo Horizonte · Cunitiba · Rio de Janeiro e mais 5 | 2004-09 – 2006-04 |
+| [NCT00665639](https://clinicaltrials.gov/study/NCT00665639) | Trial of Two Dosing Regimens of Micafungin Versus Caspofungin for the Treatment of Esophageal Candidiasis | Phase 3 | Completed | 454 | Barretos · 3 Sites · Boqueirao-Santos e mais 5 | 2004-06 – 2004-12 |
+| [NCT00413218](https://clinicaltrials.gov/study/NCT00413218) | Isavuconazole (BAL8557) in the Treatment of Candidemia and Other Invasive Candida Infections | Phase 3 | Completed | 450 | Hospital Felicio Rocho · Hospital das Clinicas da Universidade Federal de Minas Gerai · Santa Casa de Misericordia de Belo Horizonte e mais 7 | 2007-03-08 – 2015-03-03 |
+| [NCT05421858](https://clinicaltrials.gov/study/NCT05421858) | A Phase 3 Efficacy and Safety Study of Fosmanogepix for the Treatment of Adult Participants With Candidemia and/or Invasive Candidiasis. | Phase 3 | Recruiting | 450 | HC-UFPR · Hospital Our Lady of Grace · Porto Alegre Clinical Hospital (HCPA), Infectious Diseases / Internal Medicine e mais 2 | 2024-12-11 – 2028-01-30 |
+| [NCT00982540](https://clinicaltrials.gov/study/NCT00982540) | Validation of an Index of Neutropenia (D-index) in Febrile Neutropenic Cancer Patients | N/A | Terminated | 28 | Univ. Fed. Rio de Janeiro | 2010-02 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-caspofungin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado no Brasil: há registros válidos e cancelados (números atualizados no resumo rápido).
@@ -89,7 +107,7 @@ O medicamento está comercializado no Brasil: há registros válidos e cancelado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 6 registros: 4 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 6 registros: 4 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -100,7 +118,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
 | Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-caspofungin-1 -->
 
@@ -153,6 +171,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “5 dos 5 registros são válidos” → “há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,31 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 ---
 
+<!-- review:begin br-lt-20261225-cyclosporine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cyclosporine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00195468](https://clinicaltrials.gov/study/NCT00195468) | Study Comparing Cyclosporine Dose Reduction vs. Cyclosporine Elimination in Kidney Transplant Recipients Taking Sirolimus | Phase 4 | Completed | 280 | Curitiba · Rio de Janeiro · Porto Alegre e mais 3 | 2004-03 – 2006-11 |
+| [NCT02004067](https://clinicaltrials.gov/study/NCT02004067) | Safety Study of the Use of Topical Cyclosporine in the Treatment of Dry Eye Disease | Phase 4 | Completed | 100 | Departamento de Oftalmologia da Escola Paulista de Medicina - UNIFESP | 2013-01 – 2016-08 |
+| [NCT01469884](https://clinicaltrials.gov/study/NCT01469884) | Effect of Switching to Certican® in Viremia of Hepatitis C Virus in Adult Renal Allograft Recipients | Phase 4 | Completed | 30 | Irmandade Da Santa Casa de Misericórdia de Porto Alegre | 2011-11 – 2015-04 |
+| [NCT00797030](https://clinicaltrials.gov/study/NCT00797030) | Topical Cyclosporine for the Treatment of Dry Eye in Patients Infected With the Human Immunodeficiency Virus | Phase 4 | Unknown | 20 | Universidade Federal do Rio de Janeiro | 2006-10 – 2008-11 |
+| [NCT00256750](https://clinicaltrials.gov/study/NCT00256750) | Belatacept Evaluation of Nephroprotection and Efficacy as First-line Immunosuppression (BENEFIT) | Phase 3 | Completed | 738 | Local Institution | 2005-03 – 2015-04 |
+| [NCT00064701](https://clinicaltrials.gov/study/NCT00064701) | Comparative Study of Modified Release (MR) Tacrolimus/Mycophenolate Mofetil (MMF) in de Novo Kidney Transplant Recipients | Phase 3 | Completed | 668 | Porto Alegre · Rio de Janeiro · São Paulo | 2003-06 – 2009-03 |
+| [NCT00483756](https://clinicaltrials.gov/study/NCT00483756) | Study of a JAK3 Inhibitor for the Prevention of Acute Rejection in Kidney Transplant Patients | Phase 2 | Completed | 338 | Pfizer Investigational Site | 2007-08 – 2010-04 |
+| [NCT00504543](https://clinicaltrials.gov/study/NCT00504543) | Efficacy, Safety and Tolerability of AEB071 Versus Cyclosporine in the Novo Renal Transplant Recipients | Phase 2 | Completed | 311 | Brazil | 2007-07 – 2011-04 |
+| [NCT00658359](https://clinicaltrials.gov/study/NCT00658359) | Extension Study Of Subjects From Study A3921030 For The Prevention Of Acute Rejection In Kidney Transplant Patients | Phase 2 | Completed | 178 | Irmandade Santa Casa de Misericordia de Porto Alegre · Hospital do Rim e Hipertensao · Ambulatorio Pos Transplante do Hospital do Rim a Hipertensao | 2008-08 – 2015-06 |
+| [NCT00820911](https://clinicaltrials.gov/study/NCT00820911) | Efficacy and Safety of AEB071 Versus Cyclosporine in de Novo Renal Transplant Recipients | Phase 2 | Completed | 175 | Novartis Investigative Site | 2008-09 – 2012-07 |
+| [NCT00402168](https://clinicaltrials.gov/study/NCT00402168) | A Study of BMS-224818 (Belatacept) in Patients Who Have Undergone a Kidney Transplant and Are Currently on Stable Cyclosporine or Tacrolimus Regimen W… | Phase 2 | Completed | 173 | Local Institution | 2007-01 – 2013-06 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 15 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cyclosporine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -115,7 +140,7 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 5 vigentes e 14 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 5 vigente(s) e 14 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -129,7 +154,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
 | Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cyclosporine-1 -->
 
@@ -179,6 +204,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -88,6 +88,26 @@ Atualmente não há literatura relacionada para a indicação principal prevista
 |------|-----|------|------|---------|
 | [20799760](https://pubmed.ncbi.nlm.nih.gov/20799760/) | 2010 | Revisão | Paediatric Drugs | Farmacocinética, eficácia e tolerabilidade do AINE cetoprofeno em pacientes pediátricos; não fornece evidência clínica para o tramadol |
 
+<!-- review:begin br-lt-20261225-tramadol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tramadol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03067103](https://clinicaltrials.gov/study/NCT03067103) | Comparison of Peritonsillar Infiltration of Tramadol Ketamine and Placebo on Pediatric Posttonsillectomy Pain | Phase 4 | Unknown | 108 | Juliana Alves de Sousa Caixeta | 2017-07-01 – 2019-05-01 |
+| [NCT03803371](https://clinicaltrials.gov/study/NCT03803371) | Bioequivalence Study of Tramadol Hydrochloride /Paracetamol Tablets Versus Ultracet Tablets | Phase 4 | Completed | 60 | ICF - Instituto de Ciencias Farmaceuticas de Estudos e Pesquisas Ltda | 2019-03-26 – 2019-06-28 |
+| [NCT01943760](https://clinicaltrials.gov/study/NCT01943760) | Tamadol Wound Infiltration in Children Under Inguinal Hernioplasty | Phase 4 | Completed | 40 | São Paulo Hospital | 2012-09 – 2013-09 |
+| [NCT02246712](https://clinicaltrials.gov/study/NCT02246712) | Influence of Diabetes on Tramadol Pharmacokinetics | Phase 4 | Completed | 30 | Universidade Estadual Paulista Julio de Mesquita Filho | 2008-06 – 2011-12 |
+| [NCT00713726](https://clinicaltrials.gov/study/NCT00713726) | Tramadol Versus Fentanyl for Post-Operative Analgesia in Newborn Infants | Phase 3 | Completed | 160 | Albert Sabin Hospital | 2006-01 – 2008-07 |
+| [NCT03324035](https://clinicaltrials.gov/study/NCT03324035) | Treatment of Neuropathic Pain in Leprosy | Phase 3 | Unknown | 102 | Hospital Das Clínicas da Faculdade de Medicina da USP | 2017-03-01 – 2022-08-01 |
+| [NCT01636700](https://clinicaltrials.gov/study/NCT01636700) | Tramadol Infiltration for Tonsillectomy | N/A | Withdrawn | 0 | Universidade Federal de São Paulo | 2011-10 – 2014-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tramadol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -133,7 +153,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 112 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tramadol têm 112 registros: 54 vigentes e 58 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tramadol têm 112 registros: 54 vigente(s) e 58 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -150,7 +170,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 57507378000365 - EMS S/A | 3 |
 | Empresa detentora | mais 19 itens | 32 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 54 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 54 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tramadol-1 -->
 
@@ -200,6 +220,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registros vigentes” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 54 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

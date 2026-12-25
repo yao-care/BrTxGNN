@@ -93,6 +93,26 @@ Observação: outros ensaios (por exemplo, NCT03081416, NCT05102591 e NCT0672904
 | [32162976](https://pubmed.ncbi.nlm.nih.gov/32162976/) | 2020 | Observacional | Cephalalgia | Desafios no tratamento do estado de mal migranoso em clínica terciária |
 | [8240554](https://pubmed.ncbi.nlm.nih.gov/8240554/) | 1993 | Estudo clínico | Am J Emerg Med | Avaliação pelos pacientes da rapidez e eficácia do cetorolaco na enxaqueca (23 pacientes) |
 
+<!-- review:begin br-lt-20261225-ketorolac_tromethamine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ketorolac Tromethamine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01542190](https://clinicaltrials.gov/study/NCT01542190) | Comparison of Topical Ketorolac 0,4% Versus Placebo in Cataract Surgery | Phase 4 | Completed | 80 | Unicamp | 2011-02 – 2013-08 |
+| [NCT02508857](https://clinicaltrials.gov/study/NCT02508857) | Magnesium Sulfate Improves Postoperative Analgesia in Laparoscopic Gynecologic Surgeries | Phase 4 | Completed | 60 | Angela Maria Sousa | 2010-01 – 2014-01 |
+| [NCT02084576](https://clinicaltrials.gov/study/NCT02084576) | Anti-inflammatory Efficacy for Prophylaxis of Cystoid Macular Edema (CME) After Phacoemulsification | Phase 4 | Completed | 40 | Hospital Oftalmologico de Brasília | 2013-08 – 2014-02 |
+| [NCT02953210](https://clinicaltrials.gov/study/NCT02953210) | Laparoscopic Cholecystectomy: General Anesthesia With Opioid Versus General Opioid Free Anesthesia | Phase 4 | Unknown | 40 | Faculdade de Ciências Médicas da Santa Casa de São Paulo | 2016-11 – 2017-03 |
+| [NCT00865540](https://clinicaltrials.gov/study/NCT00865540) | Effect of Anti-inflammatory Topical Prednisolone, Nepafenac and Ketorolac in Intra-operative Mydriasis in Facetectomies | Phase 4 | Unknown | 30 | Clínica Oftalmológica Zona Sul | 2009-03 – 2011-08 |
+| [NCT01471886](https://clinicaltrials.gov/study/NCT01471886) | Comparison Of Ketorolac Tromethamine Versus Naproxen For Moderate to Severe Back Pain Treatment | Phase 3 | Completed | 83 | IOT - Instituto de Ortopedia e Traumatologia | 2013-03 – 2013-11-11 |
+| [NCT01799863](https://clinicaltrials.gov/study/NCT01799863) | Artificial Tears Versus Preservative Free Ketorolac Trometamol 0.45% for Acute Viral Conjunctivitis | Phase 2/3 | Completed | 50 | Fundação Altino Ventura | 2012-06 – 2013-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ketorolac_tromethamine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -112,7 +132,7 @@ Observação: outros ensaios (por exemplo, NCT03081416, NCT05102591 e NCT0672904
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac Tromethamine têm 6 registros: 3 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac Tromethamine têm 6 registros: 3 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -124,7 +144,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 42457796000156 - DIFFUCAP - CHEMOBRÁS QUÍMICA E FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ketorolac_tromethamine-1 -->
 
@@ -159,6 +179,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

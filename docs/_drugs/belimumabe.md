@@ -69,6 +69,31 @@ Os distúrbios primários de liberação plaquetária costumam ser defeitos here
 
 A pontuação elevada (0,9996) reflete apenas uma previsão computacional, sem respaldo de ensaios clínicos ou literatura. A previsão deve ser tratada como hipótese a ser examinada com cautela, não como indício de benefício terapêutico.
 
+<!-- review:begin br-lt-20261225-belimumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Belimumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01705977](https://clinicaltrials.gov/study/NCT01705977) | Belimumab Assessment of Safety in SLE | Phase 4 | Completed | 4019 | GSK Investigational Site | 2012-11-27 – 2022-08-10 |
+| [NCT01632241](https://clinicaltrials.gov/study/NCT01632241) | Efficacy and Safety of Belimumab in Black Race Patients With Systemic Lupus Erythematosus (SLE) | Phase 4 | Completed | 503 | GSK Investigational Site | 2013-02-19 – 2019-01-28 |
+| [NCT06411249](https://clinicaltrials.gov/study/NCT06411249) | A Study Describing the Efficacy and Safety of Belimumab Administered in Adult Participants With Early Systemic Lupus Erythematosus (SLE) | Phase 4 | Active Not Recruiting | 302 | GSK Investigational Site | 2024-06-06 – 2029-07-30 |
+| [NCT00424476](https://clinicaltrials.gov/study/NCT00424476) | A Study of Belimumab in Subjects With Systemic Lupus Erythematosus (SLE) | Phase 3 | Completed | 865 | Hospital de Clínicas - UNICAMP · Hospital das Clínicas - Universidade do Paraná · Hospital de Clínicas - Universidade Federal de Pernambuco e mais 9 | 2007-05 – 2010-03 |
+| [NCT01484496](https://clinicaltrials.gov/study/NCT01484496) | A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE) | Phase 3 | Completed | 839 | GSK Investigational Site | 2011-11-16 – 2015-10-01 |
+| [NCT00712933](https://clinicaltrials.gov/study/NCT00712933) | A Continuation Trial for Subjects With Lupus That Completed Protocol HGS1006-C1056 or HGS1006-C1057 | Phase 3 | Completed | 738 | GSK Investigational Site | 2008-05-30 – 2016-12-09 |
+| [NCT06716606](https://clinicaltrials.gov/study/NCT06716606) | A Study to Investigate the Long-term Safety and Efficacy of Belimumab in Adults With Interstitial Lung Disease (ILD) Associated With Systemic Sclerosi… | Phase 3 | Recruiting | 514 | GSK Investigational Site | 2024-12-12 – 2030-10-23 |
+| [NCT01639339](https://clinicaltrials.gov/study/NCT01639339) | Efficacy and Safety of Belimumab in Patients With Active Lupus Nephritis | Phase 3 | Completed | 448 | GSK Investigational Site | 2012-07-12 – 2020-03-12 |
+| [NCT06572384](https://clinicaltrials.gov/study/NCT06572384) | A Study of the Efficacy and Safety of Belimumab in Adults With Interstitial Lung Disease Associated With Connective Tissue Disease | Phase 3 | Recruiting | 440 | GSK Investigational Site | 2024-09-11 – 2029-10-25 |
+| [NCT05878717](https://clinicaltrials.gov/study/NCT05878717) | A Study of the Efficacy and Safety of Belimumab in Adults With Systemic Sclerosis Associated Interstitial Lung Disease | Phase 2/3 | Recruiting | 300 | GSK Investigational Site | 2023-09-13 – 2029-10-25 |
+| [NCT03312907](https://clinicaltrials.gov/study/NCT03312907) | A Study to Evaluate the Efficacy and Safety of Belimumab Administered in Combination With Rituximab to Adult Subjects With Systemic Lupus Erythematosu… | Phase 3 | Completed | 292 | GSK Investigational Site | 2018-03-01 – 2021-07-07 |
+| [NCT06576271](https://clinicaltrials.gov/study/NCT06576271) | A Study of GSK4527363 in Healthy Participants, Systemic Lupus Erythematosus (SLE) Participants, Healthy Chinese, and Japanese Participants and CTD-ILD… | Phase 1 | Active Not Recruiting | 143 | GSK Investigational Site | 2024-09-02 – 2028-02-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-belimumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -83,7 +108,7 @@ A pontuação elevada (0,9996) reflete apenas uma previsão computacional, sem r
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Belimumabe têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Belimumabe têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -92,7 +117,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 33247743000110 - GLAXOSMITHKLINE BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-belimumabe-1 -->
 
@@ -124,7 +149,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Os detalhes individuais do registro (número, nome comercial, forma farmacêutica e indicação aprovada) **não foram populados** no Evidence Pa” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
 | 2026-12-01 | „, comercializado no Brasil com o nome Benlysta“ → „; nos dados da ANVISA, consta com o nome Benlysta“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,22 @@ Todas as publicações tratam de neurocisticercose ou temas correlatos, sem estu
 | [15853623](https://pubmed.ncbi.nlm.nih.gov/15853623/) | 2004 | Revisão | Expert Review of Neurotherapeutics | Albendazol como medicamento de escolha na neurocisticercose com múltiplos cistos viáveis |
 | [1894783](https://pubmed.ncbi.nlm.nih.gov/1894783/) | 1991 | Série de casos/revisão | J Am Acad Dermatol | Cisticercose subcutânea; opções de tratamento incluem cirurgia, praziquantel e albendazol |
 
+<!-- review:begin br-lt-20261225-albendazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Albendazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01087099](https://clinicaltrials.gov/study/NCT01087099) | A Multinational Trial of the Efficacy of Albendazole Against Soil-transmitted Nematode Infections in Children | Phase 4 | Completed | 1750 | Instituto René Rachou, Fundação Oswaldo Cruz | 2009-01 – 2010-03 |
+| [NCT00133458](https://clinicaltrials.gov/study/NCT00133458) | RCT ALB for SA Cysticercosis | Phase 3 | Withdrawn | 0 | Facultad de Medicina de Riberao | 2007-06 |
+| [NCT03465488](https://clinicaltrials.gov/study/NCT03465488) | Validating Egg-based Diagnostics and Molecular Markers for the Spread of Anthelmintic Resistance | N/A | Completed | 1000 | Fiocruz - Research institute of Renê Rachou | 2016-08-15 – 2019-09-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-albendazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de albendazol isolado no Brasil; a situação de mercado é comercializado. Os dados indicam 97 registros no total, dos quais 24 válidos e 73 cancelados.
@@ -145,7 +161,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 97 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Albendazole têm 97 registros: 24 vigentes e 73 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Albendazole têm 97 registros: 24 vigente(s) e 73 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -160,7 +176,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 57507378000365 - EMS S/A | 2 |
 | Empresa detentora | mais 6 itens | 8 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 24 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 24 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-albendazole-1 -->
 
@@ -195,6 +211,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-11-24 | Removido: “Abaixo, uma seleção de registros válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 24 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

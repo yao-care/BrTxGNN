@@ -63,6 +63,25 @@ Um elo plausível seria a modulação colinérgica de redes motoras e atencionai
 
 Assim, a previsão deve ser tratada apenas como um sinal gerado pelo modelo, a ser investigado antes de qualquer decisão.
 
+<!-- review:begin br-lt-20261225-donepezil-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Donepezil como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07153991](https://clinicaltrials.gov/study/NCT07153991) | Efficacy of Donepezil in Patients With Chronic Tinnitus | Phase 4 | Active Not Recruiting | 70 | Universidade De São Paulo | 2021-11-19 – 2025-12-09 |
+| [NCT00480870](https://clinicaltrials.gov/study/NCT00480870) | The Effect of Anticholinesterase Drugs on Sleep in Alzheimer's Disease Patients | Phase 4 | Completed | 65 | Instituto do Sono | 1999-04 – 2005-01 |
+| [NCT00912457](https://clinicaltrials.gov/study/NCT00912457) | Donepezil Treatment for Sleep Apnea Patients | Phase 4 | Unknown | 60 | Instituto do Sono / Associacao Fundo de Incentivo a Psicofarmacologia | 2007-03 – 2009-12 |
+| [NCT03299257](https://clinicaltrials.gov/study/NCT03299257) | Donepezil, Residual Excessive Daytime Sleepiness, Obstructive Sleep Apnea | Phase 4 | Unknown | 36 | Instituto do Sono | 2018-07-06 – 2019-03-02 |
+| [NCT01633593](https://clinicaltrials.gov/study/NCT01633593) | Treatment of Delirium in the Elderly With Donepezil: a Double-blind, Randomized, Placebo-controlled Clinical Trial | Phase 4 | Terminated | 19 | FAMEMA | 2012-08 – 2016-07 |
+| [NCT00348309](https://clinicaltrials.gov/study/NCT00348309) | Rosiglitazone (Extended Release Tablets) As Adjunctive Therapy For Subjects With Mild To Moderate Alzheimer's Disease | N/A | Completed | 1496 | GSK Investigational Site | 2006-07-06 – 2009-01-28 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-donepezil-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -120,7 +139,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 67 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Donepezil têm 67 registros: 51 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Donepezil têm 67 registros: 51 vigente(s) e 16 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -138,7 +157,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
 | Empresa detentora | mais 26 itens | 32 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 51 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 51 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-donepezil-1 -->
 
@@ -174,6 +193,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta (registros parciais), e o detalhamento por registro não está disponível nos dados deste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 51 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

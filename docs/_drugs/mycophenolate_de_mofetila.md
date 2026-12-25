@@ -82,6 +82,31 @@ Há também um contraponto importante: a mesma imunossupressão traz risco de in
 | [17297413](https://pubmed.ncbi.nlm.nih.gov/17297413/) | 2007 | Caso-controle | Transplantation | Transplante hepático em coinfectados HIV-HCV, com tacrolimo e esteroides ou micofenolato |
 | [37568163](https://pubmed.ncbi.nlm.nih.gov/37568163/) | 2023 | Relato de caso | AIDS Res Ther | Interações medicamentosas entre antirretrovirais e imunossupressores em transplante cardíaco |
 
+<!-- review:begin br-lt-20261225-mycophenolate_de_mofetila-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mycophenolate De Mofetila como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03468478](https://clinicaltrials.gov/study/NCT03468478) | Comparison of the Efficacy and Safety of Sirolimus Versus Everolimus Versus Mycophenolate in Kidney Transplantation | Phase 4 | Completed | 1209 | Hospital do Rim | 2017-06-18 – 2021-08-23 |
+| [NCT00166244](https://clinicaltrials.gov/study/NCT00166244) | Fixed Dose MMF vs Concentration Controlled MMF After Renal Transplantation | Phase 4 | Completed | 901 | Hospital do Rim e Hipertensao | 2003-05 – 2006-04 |
+| [NCT01354301](https://clinicaltrials.gov/study/NCT01354301) | Efficacy and Safety of Induction Strategies Combined With Low Tacrolimus Exposure in Kidney Transplant Recipients Receiving Everolimus or Sodium Mycop… | Phase 4 | Completed | 300 | Hospital do rim e Hipertensao | 2011-05 – 2014-12 |
+| [NCT01895049](https://clinicaltrials.gov/study/NCT01895049) | Comparison Between Two Tacrolimus-based Immunosuppressant Regimens and Induction With Thymoglobulin in Kidney Transplants From Deceased Donors With Ex… | Phase 4 | Completed | 171 | Hospital do Rim e Hipertensao | 2013-08 – 2017-03-07 |
+| [NCT02084446](https://clinicaltrials.gov/study/NCT02084446) | Everolimus + Very Low Tacrolimus vs Enteric-coated Mycophenolate Sodium + Low Tacrolimus in de Novo Renal Transplant | Phase 4 | Completed | 120 | Hospital Geral de Fortaleza | 2012-12 – 2017-07 |
+| [NCT01822483](https://clinicaltrials.gov/study/NCT01822483) | A Prospective Study to Investigate Mycophenolic Acid (MPA) Exposure Through Area Under the Curve (AUC) in Renal Transplants Recipients Treated With My… | Phase 4 | Completed | 100 | Irmandade Da Santa Casa de Misericórdia de Porto Alegre | 2013-04 – 2015-03 |
+| [NCT00646737](https://clinicaltrials.gov/study/NCT00646737) | Conversion From Mycophenolate Mofetil to Mycophenolate Sodium in Renal Transplant | Phase 4 | Completed | 18 | Novartis Investigative Site | 2008-05 – 2008-12 |
+| [NCT01011205](https://clinicaltrials.gov/study/NCT01011205) | Phase 3b Study to Evaluate Advagraf in Combination With Mycophenolate Mofetil and Basiliximab in Liver Transplantation | Phase 3 | Completed | 893 | 163 | 2009-09-30 – 2013-01-04 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT00064701](https://clinicaltrials.gov/study/NCT00064701) | Comparative Study of Modified Release (MR) Tacrolimus/Mycophenolate Mofetil (MMF) in de Novo Kidney Transplant Recipients | Phase 3 | Completed | 668 | Porto Alegre · Rio de Janeiro · São Paulo | 2003-06 – 2009-03 |
+| [NCT07412470](https://clinicaltrials.gov/study/NCT07412470) | A Study to Investigate the Efficacy and Safety of Frexalimab Versus Tacrolimus in Adults Undergoing Kidney Transplantation | Phase 2/3 | Recruiting | 526 | Hospital Geral de Fortaleza - HGF- Site Number : 0760007 · Irmandade da Santa Casa de Misericórdia de Porto Alegre- Site Number : 0760004 · Hospital do Rim e Hipertensão- Site Number : 0760001 e mais 1 | 2026-03-13 – 2033-08-15 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 23 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mycophenolate_de_mofetila-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -105,14 +130,14 @@ Há também um contraponto importante: a mesma imunossupressão traz risco de in
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mycophenolate De Mofetila têm 10 registros: 9 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mycophenolate De Mofetila têm 10 registros: 9 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | IMUNOSUPRESSOR | 6 |
 | Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mycophenolate_de_mofetila-1 -->
 
@@ -137,6 +162,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

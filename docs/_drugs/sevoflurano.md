@@ -68,6 +68,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-sevoflurano-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Sevoflurano como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02105610](https://clinicaltrials.gov/study/NCT02105610) | Volatile Anesthetics to Reduce Mortality in Cardiac Surgery | Phase 4 | Completed | 5400 | Hospital das Clínicas da Faculdade de Medicina da USP - Istituto do Coracao · Dante Pazzanese Institute of Cardiology | 2014-04-14 – 2018-09 |
+| [NCT02671084](https://clinicaltrials.gov/study/NCT02671084) | Sevoflurane and Percutaneous Coronary Intervention by Stent | Phase 4 | Terminated | 701 | Institute Dante Pazzanese of Cardiology | 2016-02 – 2020-04 |
+| [NCT05037006](https://clinicaltrials.gov/study/NCT05037006) | Three Different Doses of Neostigmine on the Reversal of Cisatracurium-induced Moderate Neuromuscular Blockade | Phase 4 | Unknown | 90 | Santa Lucina Hospital | 2021-10-01 – 2021-12-20 |
+| [NCT03966326](https://clinicaltrials.gov/study/NCT03966326) | Pectoralis and Serratus Nerve Blocks for Mastectomy: a Prospective, Randomized, Single-blind Trial | Phase 4 | Unknown | 80 | Hospital de Base do Distrito Federal | 2018-07-01 – 2020-07 |
+| [NCT03630796](https://clinicaltrials.gov/study/NCT03630796) | Effect of Sevoflurane in Postoperative Troponin I Levels in Children Undergoing Congenital Heart Defects Surgery | Phase 4 | Unknown | 66 | Incor - Heart Institute - University of Sao Paulo | 2018-08-20 – 2019-12 |
+| [NCT03595319](https://clinicaltrials.gov/study/NCT03595319) | Median Sevoflurane Concentration for Hypotension Between Young and Elderlypatients: Adaptive Clinical Trial | Phase 4 | Unknown | 40 | Hospital Universitário de Brasilia | 2018-07-23 – 2019-02-15 |
+| [NCT02284204](https://clinicaltrials.gov/study/NCT02284204) | Sevoflurane Associated With Oral Midazolam and Ketamine for Dental Sedation | Phase 2 | Completed | 27 | Faculty of Dentistry | 2012-01 – 2014-11 |
+| [NCT03787849](https://clinicaltrials.gov/study/NCT03787849) | Epigenetics in PostOperative Pediatric Emergence Delirium | N/A | Completed | 175 | Instituto da Criança do Hospital das Clinicas da FMUSP | 2018-09-24 – 2021-12-31 |
+| [NCT03379103](https://clinicaltrials.gov/study/NCT03379103) | Bleeding in Knee Arthroplasty After Preconditioning With Sevoflurane | N/A | Completed | 30 | Hospital das Clínicas - Faculdade de Medicina da Universidade de Sao Paulo | 2018-02-02 – 2020-12-19 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-sevoflurano-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -93,7 +115,7 @@ Dos 10 registros, 6 estão válidos e 4 cancelados. A tabela lista os 5 principa
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sevoflurano têm 10 registros: 6 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sevoflurano têm 10 registros: 6 vigente(s) e 4 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -106,7 +128,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-sevoflurano-1 -->
 
@@ -137,6 +159,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

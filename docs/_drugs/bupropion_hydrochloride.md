@@ -93,6 +93,24 @@ Os dados compilados não trazem os resultados desses ensaios. É preciso verific
 
 Nenhuma dessas publicações é um ensaio randomizado de bupropiona no TDAH. A maior parte são revisões e metanálises que situam a bupropiona entre as opções terapêuticas.
 
+<!-- review:begin br-lt-20261225-bupropion_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Bupropion Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01456936](https://clinicaltrials.gov/study/NCT01456936) | Study Evaluating The Safety And Efficacy Of Varenicline and Bupropion For Smoking Cessation In Subjects With And Without A History Of Psychiatric Diso… | Phase 4 | Completed | 8144 | Hospital de Messejana Dr. Carlos Alberto Studart Gomes · Irmandade da Santa Casa de Misericórdia Porto Alegre · Hospital Sao Lucas da PUCRS - Uniao Brasileira de Educacao e Assistencia e mais 2 | 2011-11 – 2015-01 |
+| [NCT01574703](https://clinicaltrials.gov/study/NCT01574703) | Study To Evaluate Cardiac Assessments Following Different Treatments Of Smoking Cessation Medications In Subjects With And Without Psychiatric Disorde… | Phase 4 | Completed | 4595 | Hospital Sao Lucas da PUCRS - Uniao Brasileira de Educacao e Assistencia · Hospital e Maternidade Celso Pierro - Pontifícia Universidade Católica de Campinas - Campus II · Jaqueline Scholz Issa e Mario Issa de cardiologia Ltda | 2012-05 – 2015-07 |
+| [NCT03362099](https://clinicaltrials.gov/study/NCT03362099) | Efficacy of the Use of Genetic Markers in the Choice of the Pharmacological Treatment of Smoking (GENTSMOKING) | Phase 4 | Completed | 361 | Ambulatório de Tratamento Tabagismo - Incor HCFMUSP | 2016-11-01 – 2022-04-15 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Hospital da Bahia · Instituto D?Or de Pesquisa e Ensino ? Hospital DF STAR · NUPEC e mais 9 | 2023-06-07 – 2029-03-30 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-bupropion_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -130,14 +148,14 @@ A bupropiona está comercializada no Brasil, com registros vigentes de medicamen
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bupropion Hydrochloride têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bupropion Hydrochloride têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIDEPRESSIVOS | 13 |
 | Classe terapêutica | ANTITABAGICO | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-bupropion_hydrochloride-1 -->
 
@@ -169,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfb45438-1116-48f2-9bfe-776ebbf1e119) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

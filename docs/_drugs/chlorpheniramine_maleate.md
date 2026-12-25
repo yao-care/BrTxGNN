@@ -77,6 +77,20 @@ Nenhum estudo cita diretamente a doença prevista em pacientes; todos são fisio
 | [11895194](https://pubmed.ncbi.nlm.nih.gov/11895194/) | 2002 | Pré-clínico | Am J Rhinol | Rinometria acústica em cães como modelo de congestão nasal induzida por mastócitos |
 | [12962193](https://pubmed.ncbi.nlm.nih.gov/12962193/) | 2003 | Pré-clínico | Am J Rhinol | Modelo de congestão nasal alérgica em cães sensibilizados com ambrosia |
 
+<!-- review:begin br-lt-20261225-chlorpheniramine_maleate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Chlorpheniramine Maleate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07626437](https://clinicaltrials.gov/study/NCT07626437) | Fixed-dose Combination of 1000 mg Dipyrone Monohydrate + 60 mg Caffeine + 4 mg Chlorpheniramine Maleate in Improving Symptoms of the Common Cold and F… | Phase 3 | Recruiting | 620 | Instituto Anima de Extensão Universitária - Unibh · Centro de Ensino Superior de Vespasiano · Norte Pesquisa Clínica e mais 12 | 2026-05-08 – 2027-06-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 1 registro encontrado, 1 exibido, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-chlorpheniramine_maleate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 A lista abaixo pode ser parcial: há pelo menos 20 registros, e 20 foram listados. Todos constam como válidos. Os produtos são associações com outros princípios ativos, de modo que seus registros não descrevem a aprovação do fármaco isolado.
@@ -114,14 +128,14 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Chlorpheniramine Maleate têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Chlorpheniramine Maleate têm 20 registros: 20 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 11 |
 | Classe terapêutica | PRODUTO P.TERAPIA SINTOMATICA DA GRIPE | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-chlorpheniramine_maleate-1 -->
 
@@ -153,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1201659 (chlorpheniramine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201659) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1201659 (chlorpheniramine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201659) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 1 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-irbesartan-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Irbesartan como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00708344](https://clinicaltrials.gov/study/NCT00708344) | ACTUAL: Efficacy and Safety of Irbesartan/Hydrochlorothiazide Combination | Phase 4 | Completed | 832 | Sanofi-Aventis Administrative Office | 2008-06 – 2009-07 |
+| [NCT00249795](https://clinicaltrials.gov/study/NCT00249795) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE I) | Phase 3 | Completed | 9016 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-08 |
+| [NCT00095238](https://clinicaltrials.gov/study/NCT00095238) | Irbesartan in Heart Failure With Preserved Systolic Function (I-Preserve) | Phase 3 | Completed | 4128 | Local Institution | 2002-06 – 2008-07 |
+| [NCT05056727](https://clinicaltrials.gov/study/NCT05056727) | A Study to Evaluate the Effect of Sodium Zirconium Cyclosilicate on Chronic Kidney Disease (CKD) Progression in Participants With CKD and Hyperkalaemi… | Phase 3 | Terminated | 1112 | Research Site | 2021-09-30 – 2024-02-07 |
+| [NCT00957554](https://clinicaltrials.gov/study/NCT00957554) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Irbesartan 150 mg Monotherapy | Phase 3 | Completed | 435 | Sanofi-Aventis Investigational Site Number 07605 · Sanofi-Aventis Investigational Site Number 07602 · Sanofi-Aventis Investigational Site Number 07604 e mais 2 | 2009-07 – 2010-09 |
+| [NCT00956644](https://clinicaltrials.gov/study/NCT00956644) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Amlodipine 5 mg Monotherapy | Phase 3 | Completed | 406 | Sanofi-Aventis Investigational Site Number 07602 · Sanofi-Aventis Investigational Site Number 076-005 · Sanofi-Aventis Investigational Site Number 07605 e mais 5 | 2009-07 – 2010-08 |
+| [NCT03493685](https://clinicaltrials.gov/study/NCT03493685) | Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS) | Phase 3 | Completed | 371 | Travere Investigational Site | 2018-04-17 – 2026-03-19 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-irbesartan-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -111,7 +131,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Irbesartan têm 28 registros: 4 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Irbesartan têm 28 registros: 4 vigente(s) e 24 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -123,7 +143,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
 | Empresa detentora | 73663650000190 - RANBAXY FARMACÊUTICA LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-irbesartan-1 -->
 
@@ -165,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “no Brasil, que pode estar parcial.” → “no Brasil.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

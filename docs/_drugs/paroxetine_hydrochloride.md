@@ -63,6 +63,26 @@ A síndrome de Ohdo e suas variantes (como a síndrome de Say-Barber-Biesecker-Y
 
 Portanto, a previsão se apoia somente na pontuação elevada do modelo (0,9911), sem mecanismo documentado. Qualquer ligação plausível, como modulação de vias serotoninérgicas ou do neurodesenvolvimento, ou alívio sintomático de ansiedade e depressão associadas, é especulativa e não sustentada pelos dados disponíveis.
 
+<!-- review:begin br-lt-20261225-paroxetine_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Paroxetine Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00680602](https://clinicaltrials.gov/study/NCT00680602) | Group Cognitive Behavioral Therapy Versus Fluoxetine for Obsessive-Compulsive Disorder: a Practical Trial | Phase 4 | Completed | 158 | Institute of Psychiatry, Clinics Hospital, University of São Paulo Medical School | 2006-01 – 2008-09 |
+| [NCT03149419](https://clinicaltrials.gov/study/NCT03149419) | Hot Flash as a Marker of Cardiovascular Risk in Recent Postmenopause: Effects of Non-hormonal Treatments | Phase 4 | Completed | 140 | Universidade do Estado do Rio de Janeiro | 2016-03-01 – 2018-03-30 |
+| [NCT02852577](https://clinicaltrials.gov/study/NCT02852577) | Long Term Treatment of Panic Disorder With Clonazepam or Paroxetine | Phase 4 | Completed | 120 | Instituto de Psiquiatria da Universidade Federal do Rio de Janeiro | 2000-01 – 2012-08 |
+| [NCT00195598](https://clinicaltrials.gov/study/NCT00195598) | Study Comparing Venlafaxine vs. Paroxetine in Panic Disorder | Phase 3 | Completed | 70 | Jundiaí · Santo André · São Paulo | 2005-01 – 2006-04 |
+| [NCT05725837](https://clinicaltrials.gov/study/NCT05725837) | Effects of Paroxetine on Cardiovascular Function in Septic Patients | Phase 2 | Completed | 130 | Hospital Maternidade São José de Colatina · Hospital São José | 2023-06-10 – 2026-01-15 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+| [NCT01339247](https://clinicaltrials.gov/study/NCT01339247) | Paxil CR Bioequivalence Study Brazil - Fed Administration | Phase 1 | Completed | 60 | GSK Investigational Site | 2009-10-20 – 2009-11-16 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-paroxetine_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados indicam fármaco comercializado, com lista de registros possivelmente parcial (pelo menos 20 registros, dos quais 20 listados: 17 válidos e 3 cancelados). Principais registros:
@@ -100,13 +120,13 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Paroxetine Hydrochloride têm 20 registros: 16 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Paroxetine Hydrochloride têm 20 registros: 16 vigente(s) e 4 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIDEPRESSIVOS | 16 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-paroxetine_hydrochloride-1 -->
 
@@ -137,6 +157,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

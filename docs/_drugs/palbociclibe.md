@@ -63,6 +63,31 @@ Não há um elo mecanístico evidente entre a inibição de CDK4/6 e o excesso d
 
 Além disso, o palbociclibe causa mielossupressão (neutropenia), o que representa uma preocupação de segurança adicional em uma condição endócrina benigna, em que alternativas estabelecidas já estão disponíveis.
 
+<!-- review:begin br-lt-20261225-palbociclibe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Palbociclibe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07492641](https://clinicaltrials.gov/study/NCT07492641) | BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Tr… | Phase 3 | Recruiting | 1200 | Fundacao Pio Xii Hospital de Amor de Barretos · Hospital Brasilia · Fundacao Universidade de Caxias Do Sul e mais 12 | 2026-05-22 – 2035-01 |
+| [NCT04478266](https://clinicaltrials.gov/study/NCT04478266) | Amcenestrant (SAR439859) Plus Palbociclib as First Line Therapy for Patients With ER (+) HER2(-) Advanced Breast Cancer | Phase 3 | Terminated | 1068 | Investigational Site Number :0760005 · Investigational Site Number :0760006 · Investigational Site Number :0760007 e mais 3 | 2020-10-14 – 2023-05-26 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Crio - Centro Regional Integrado de Oncologia · CEDOES - Diagnóstico e Pesquisa · Obras Sociais Irma Dulce - Osid e mais 14 | 2023-12-11 – 2029-02-12 |
+| [NCT06760637](https://clinicaltrials.gov/study/NCT06760637) | Study of PF-07220060 With Letrozole in Adults With HR-positive HER2-negative Breast Cancer Who Have Not Received Anticancer Treatment for Advanced/Met… | Phase 3 | Active Not Recruiting | 1037 | Crio - Centro Regional Integrado de Oncologia · Hospital Santa Rita de Cassia · Hospital Brasilia e mais 9 | 2025-01-06 – 2037-12-29 |
+| [NCT04546009](https://clinicaltrials.gov/study/NCT04546009) | A Study Evaluating the Efficacy and Safety of Giredestrant Combined With Palbociclib Compared With Letrozole Combined With Palbociclib in Participants… | Phase 3 | Active Not Recruiting | 992 | Hospital Sao Rafael - HSR · Hospital Araujo Jorge · Hospital do Cancer de Pernambuco - HCP e mais 5 | 2020-10-09 – 2028-07-28 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Fundação Pio XII - Hospital de Câncer de Barretos · Hospital São Domingos · Centro de Pesquisa Clínica do Instituto do Câncer do Ceará e mais 13 | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Oncology Treatment Center · Catarina Clinical Research · Pronutrir e mais 6 | 2022-12-08 – 2026-12-31 |
+| [NCT04191499](https://clinicaltrials.gov/study/NCT04191499) | A Study Evaluating the Efficacy and Safety of Inavolisib + Palbociclib + Fulvestrant vs Placebo + Palbociclib + Fulvestrant in Participants With PIK3C… | Phase 2/3 | Active Not Recruiting | 325 | Santa Casa de Misericordia de Porto Alegre | 2020-01-29 – 2027-11-15 |
+| [NCT02600923](https://clinicaltrials.gov/study/NCT02600923) | Palbociclib Plus Letrozole For Postmenopausal Women With HR(+) HER2(-) Advanced Breast Cancer For Whom Letrozole Is Deemed Appropriate | Phase 3 | Completed | 131 | Hospital Da Cidade De Passo Fundo · Hospital Sao Lucas da PUCRS / Uniao Brasileira de Educacao e Assistencia · Oncologia Rede D'Or S.A. e mais 3 | 2016-04-15 – 2019-05-28 |
+| [NCT05909397](https://clinicaltrials.gov/study/NCT05909397) | Vepdegestrant (ARV-471/PF-07850327) + Palbociclib vs Letrozole + Palbociclib in ER(+)/HER2(-) Advanced Breast Cancer | Phase 3 | Active Not Recruiting | 59 | Hospital Santa Rita de Cassia · Centro Gaucho Integrado De Oncologia, Hematologia, Ensino E Pesquisa · Centro de Pesquisa Clínica - Área Administrativa e mais 1 | 2023-08-09 – 2027-06-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 17 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-palbociclibe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -108,7 +133,7 @@ A situação de cada registro está na tabela acima (números atualizados no res
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Palbociclibe têm 8 registros: 7 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Palbociclibe têm 8 registros: 7 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -122,7 +147,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA | 2 |
 | Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-palbociclibe-1 -->
 
@@ -158,6 +183,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “; a tabela acima mostra os 5 principais” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados compilados incluem 8 registros no total (7 válidos e 1 cancelado).“ → „A situação de cada registro está na tabela acima (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

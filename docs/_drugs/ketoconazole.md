@@ -82,6 +82,23 @@ A pontuação elevada do TxGNN é apenas uma previsão computacional. Parte da l
 | [19445767](https://pubmed.ncbi.nlm.nih.gov/19445767/) | 2009 | Revisão | BMJ Clin Evid | A SOP está associada a hirsutismo, infertilidade e acne. |
 | [23600337](https://pubmed.ncbi.nlm.nih.gov/23600337/) | 2013 | Revisão | FP Essentials | Erupções cutâneas comuns em lactentes, incluindo acne neonatal e infantil. |
 
+<!-- review:begin br-lt-20261225-ketoconazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ketoconazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03320486](https://clinicaltrials.gov/study/NCT03320486) | Non-inferiority Trial of Dapaconazole Versus Ketoconazole | Phase 3 | Completed | 360 | Galeno Desenvolvimento de Pesquisas Clinicas Ltda. - ME | 2017-11-01 – 2019-11-12 |
+| [NCT00889356](https://clinicaltrials.gov/study/NCT00889356) | Evaluate Efficacy, Tolerability & Safety of Combination of Clindamycin and Ketoconazole for the Treatment of Mixed-Type Vaginosis, Bacterial Vaginosis… | Phase 3 | Unknown | 160 | Vox Femina | 2009-09 – 2010-03 |
+| [NCT02582177](https://clinicaltrials.gov/study/NCT02582177) | Effectiveness Study of Ketoconazole and Betamethasone to Treat Fungal Infection and Dermatophytosis | Phase 3 | Completed | 125 | Centro de Pesquisa Clínica - CPEC / Associação Obras Sociais Irmã Dulce · Centro de Pesquisa Clínica do IMIP · Allergisa Pesquisa Dermato Cosmética Ltda. e mais 6 | 2019-06-11 – 2020-03-24 |
+| [NCT02606383](https://clinicaltrials.gov/study/NCT02606383) | Non-inferiority Phase III Trial Comparing Dapaconazole Cream 2% With Ketoconazole Cream 2% in Patients With Tinea Pedis | Phase 3 | Withdrawn | 0 | Clínica Gobbato de Dermatologia | 2016-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ketoconazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado. A forma farmacêutica não consta nos dados compilados.
@@ -141,7 +158,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 259 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketoconazole têm 259 registros: 69 vigentes e 190 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketoconazole têm 259 registros: 69 vigente(s) e 190 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -162,7 +179,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 5 |
 | Empresa detentora | mais 14 itens | 36 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 69 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 69 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ketoconazole-1 -->
 
@@ -211,6 +228,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
 | 2026-11-24 | “Os cinco primeiros são listados abaixo (a forma farmacêutica não consta nos dados compilados).” → “A forma farmacêutica não consta nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 69 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,23 @@ O modelo TxGNN não apresentou nenhum candidato com pontuação igual ou superio
 |------|
 | Mucopolissacaridose (mucopolysaccharidosis) |
 
+<!-- review:begin br-lt-20261225-idursulfase-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Idursulfase como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00607386](https://clinicaltrials.gov/study/NCT00607386) | Safety and Clinical Outcomes in Hunter Syndrome Patients 5 Years of Age and Younger Receiving Idursulfase Therapy | Phase 4 | Completed | 28 | Hospital de Clinicas de Porto Alegre, Servico de Genetica Medica | 2007-12-31 – 2011-07-08 |
+| [NCT00630747](https://clinicaltrials.gov/study/NCT00630747) | Extension of Study TKT024 Evaluating Long-Term Safety and Clinical Outcomes in MPS II Patients Receiving Idursulfase | Phase 2/3 | Completed | 94 | Fundacao Universidade de Ciencias da Saude de Alagoas Governador Lamenha Filho / UNCISAL · Clinica Casa de Saude Sao Joao · c-HUPES/UFBA e mais 5 | 2004-09-13 – 2008-01-31 |
+| [NCT04573023](https://clinicaltrials.gov/study/NCT04573023) | A Phase III Study of JR-141 in Patients With Mucopolysaccharidosis II (STARLIGHT) | Phase 3 | Active Not Recruiting | 86 | Hospital de Clínicas de Porto Alegre · Instituto de Genética e Erros Inatos do Metabolismo | 2022-02-14 – 2027-10-31 |
+| [NCT05371613](https://clinicaltrials.gov/study/NCT05371613) | A Study to Determine the Efficacy and Safety of Tividenofusp Alfa (DNL310) vs Idursulfase in Pediatric and Young Adult Participants With Neuronopathic… | Phase 2/3 | Active Not Recruiting | 65 | Hospital de Clínicas de Porto Alegre (HCPA) - PPDS | 2022-07-21 – 2027-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-idursulfase-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -86,7 +103,7 @@ O modelo TxGNN não apresentou nenhum candidato com pontuação igual ou superio
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Idursulfase têm 3 registros: 1 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Idursulfase têm 3 registros: 1 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -95,7 +112,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 11635171000103 - TAKEDA FARMACEUTICA BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-idursulfase-1 -->
 
@@ -113,7 +130,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

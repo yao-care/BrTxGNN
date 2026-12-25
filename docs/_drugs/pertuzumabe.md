@@ -62,6 +62,31 @@ O ectomesenquimoma é um tumor raro, com componentes neuroectodérmicos e mesenq
 
 Qualquer racionalidade biológica dependeria, antes de tudo, da confirmação do status de HER2 no tecido tumoral.
 
+<!-- review:begin br-lt-20261225-pertuzumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pertuzumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Sao Lucas - PUCRS · Hospital Nossa Senhora da Conceicao e mais 5 | 2014-01-31 – 2021-06-04 |
+| [NCT01572038](https://clinicaltrials.gov/study/NCT01572038) | A Study of Pertuzumab in Combination With Trastuzumab (Herceptin) and a Taxane in First-Line Treatment in Participants With Human Epidermal Growth Fac… | Phase 3 | Completed | 1436 | Oncologistas Associados · Hospital Sao Lucas - PUCRS · Hospital Amaral Carvalho e mais 4 | 2012-06-01 – 2019-09-20 |
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | *X*Instituto Nacional do Cancer - INCA · Liga Norte Riograndense Contra O Câncer · Hospital Nossa Senhora da Conceicao e mais 5 | 2010-07-31 – 2016-09-16 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | Crio - Centro Regional Integrado de Oncologia · Clinica Amo - Assistencia Medica Em Oncologia · Centro Goiano de Oncologia - CGO e mais 16 | 2008-02-12 – 2018-11-23 |
+| [NCT01774786](https://clinicaltrials.gov/study/NCT01774786) | A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive M… | Phase 3 | Completed | 780 | Clinicas Oncologicas Integradas - COI · Hospital Nossa Senhora da Conceicao · Hospital das Clinicas - UFRGS e mais 5 | 2013-06-10 – 2019-12-31 |
+| [NCT05132582](https://clinicaltrials.gov/study/NCT05132582) | A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 654 | CRIO - Centro Regional lntegrado de Oncologia · Hospital Araujo Jorge · A.C. Camargo Câncer Center e mais 13 | 2022-03-07 – 2027-09-28 |
+| [NCT03493854](https://clinicaltrials.gov/study/NCT03493854) | A Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Subcutaneous Administration of the Fixed-Dose Combination of Pertuzumab and Trastuzu… | Phase 3 | Completed | 500 | Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Nossa Senhora da Conceicao · Hospital Perola Byington | 2018-06-14 – 2023-06-02 |
+| [NCT03726879](https://clinicaltrials.gov/study/NCT03726879) | A Study To Evaluate the Efficacy and Safety Of Atezolizumab or Placebo in Combination With Neoadjuvant Doxorubicin + Cyclophosphamide Followed By Pacl… | Phase 3 | Completed | 454 | Hospital Sao Rafael - HSR · Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Nossa Senhora da Conceicao e mais 2 | 2019-01-11 – 2023-08-24 |
+| [NCT01026142](https://clinicaltrials.gov/study/NCT01026142) | A Study of a Combination of Trastuzumab and Capecitabine With or Without Pertuzumab in Patients With HER2-positive Metastatic Breast Cancer (PHEREXA) | Phase 3 | Completed | 452 | Oncologia Sul Capixaba Servicos Medicos - Oncosul · Hospital Sao Lucas - PUCRS · Hospital Perola Byington e mais 2 | 2010-01-26 – 2017-08-07 |
+| [NCT05415215](https://clinicaltrials.gov/study/NCT05415215) | A Study to Evaluate Patient Preference for Home Administration of Fixed-Dose Combination of Pertuzumab and Trastuzumab for Subcutaneous Administration… | Phase 3 | Completed | 346 | Crio - Centro Regional Integrado de Oncologia · Hospital Araujo Jorge · Hospital Nossa Senhora da Conceicao e mais 1 | 2022-07-05 – 2025-11-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 24 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pertuzumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -90,7 +115,7 @@ Qualquer racionalidade biológica dependeria, antes de tudo, da confirmação do
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pertuzumabe têm 5 registros: 4 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pertuzumabe têm 5 registros: 4 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -102,7 +127,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 1 |
 | Empresa detentora | 12320079000117 - BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLOGIA FARMACEUT | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pertuzumabe-1 -->
 
@@ -133,6 +158,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-ketoprofen-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ketoprofen como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00553605](https://clinicaltrials.gov/study/NCT00553605) | Efficacy And Safety Of Parecoxib 40mg vs. Ketoprofen 100mg In The Management Of Acute Renal Colic | Phase 4 | Completed | 340 | Pfizer Investigational Site | 2007-06 – 2009-06 |
+| [NCT00799838](https://clinicaltrials.gov/study/NCT00799838) | Evaluation of Inflammatory Symptoms Reduction With Amoxicillin + Ketoprofen in Acute Pharyngeal Tonsillitis in Pediatric Patients | Phase 4 | Terminated | 106 | Sanofi-Aventis Administrative Office | 2008-11 – 2013-06 |
+| [NCT02730026](https://clinicaltrials.gov/study/NCT02730026) | Comparison of the Clinical Efficacy of Ketoprofen, Associated or Not With Omeprazole in Lower Third Molar Removal | Phase 4 | Completed | 50 | University of Sao Paulo | 2015-06 – 2017-03 |
+| [NCT03025113](https://clinicaltrials.gov/study/NCT03025113) | Efficacy and Safety of the Combination of Ketoprofen and Cyclobenzaprine in Osteomuscular Treatment | Phase 3 | Completed | 416 | Allegisa | 2018-03-08 – 2020-03-27 |
+| [NCT02862977](https://clinicaltrials.gov/study/NCT02862977) | Efficacy and Safety of the Combination of Ketoprofen and Cyclobenzaprine and Caffeine in Osteomuscular Treatment | Phase 3 | Completed | 414 | Associação dos funcionários públicos do estado do RGS · Centro de Medicina Reprodutiva Dr Carlos Isaia Filho · Allegisa e mais 3 | 2017-11-10 – 2019-12-20 |
+| [NCT00679146](https://clinicaltrials.gov/study/NCT00679146) | Efficacy Safety of a Combination Thiocolchicoside+Ketoprofen Compared to Thiocolchicoside Twice a Day for 7 Days in Patients Suffering From Acute Non… | Phase 3 | Completed | 334 | Sanofi-Aventis Administrative Office | 2008-04 – 2009-06 |
+| [NCT04148846](https://clinicaltrials.gov/study/NCT04148846) | Sphenopalatine Blockade Versus Clinical Treatment | N/A | Unknown | 45 | Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo | 2019-09-20 – 2021-02-15 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ketoprofen-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -123,7 +143,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 96 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketoprofen têm 96 registros: 49 vigentes e 47 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketoprofen têm 96 registros: 49 vigente(s) e 47 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -140,7 +160,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
 | Empresa detentora | mais 11 itens | 21 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 49 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 49 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ketoprofen-1 -->
 
@@ -196,6 +216,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “pois não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 49 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

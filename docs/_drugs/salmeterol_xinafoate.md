@@ -81,6 +81,31 @@ A pontuação elevada provavelmente reflete a proximidade da rede de relações 
 | [22608352](https://pubmed.ncbi.nlm.nih.gov/22608352/) | 2012 | Coorte | Respiratory Medicine | Batimento ciliar nasal está reduzido em indivíduos com DPOC |
 | [20703071](https://pubmed.ncbi.nlm.nih.gov/20703071/) | 2010 | Relato de caso | Arerugi | Caso de discinesia ciliar primária tratada previamente como asma |
 
+<!-- review:begin br-lt-20261225-salmeterol_xinafoate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Salmeterol Xinafoate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.55002 Boehringer Ingelheim Investigational Site · 352.2046.55005 Boehringer Ingelheim Investigational Site · 352.2046.55001 Boehringer Ingelheim Investigational Site e mais 2 | 2009-02 – 2013-07 |
+| [NCT00452348](https://clinicaltrials.gov/study/NCT00452348) | A 12-Month Study Comparing Fluticasone Propionate/Salmeterol (ADVAIR) DISKUS Combination Product 250/50mcg Twice Daily To Fluticasone Propionate (FLOV… | Phase 4 | Completed | 628 | GSK Investigational Site | 2007-05 – 2009-04 |
+| [NCT00452699](https://clinicaltrials.gov/study/NCT00452699) | A 12-Month Study Comparing Fluticasone Propionate/Salmeterol (ADVAIR) DISKUS Combination Product 250/50mcg BID To Fluticasone Propionate (FLOVENT) DIS… | Phase 4 | Completed | 621 | GSK Investigational Site | 2007-05 – 2009-05 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT02055352](https://clinicaltrials.gov/study/NCT02055352) | Study to Evaluate Efficacy/Safety of Combination Budesonide/Indacaterol vs Fluticasone/Salmeterol in Patients With COPD | Phase 4 | Completed | 222 | Novartis Investigative Site | 2014-05-30 – 2016-01-26 |
+| [NCT00268216](https://clinicaltrials.gov/study/NCT00268216) | Survival Of Subjects With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 6228 | GSK Investigational Site | 2000-09 – 2005-11 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT02301975](https://clinicaltrials.gov/study/NCT02301975) | An Efficacy and Safety Study of Fluticasone Furoate/Vilanterol 100/25 Microgram (mcg) Inhalation Powder, Fluticasone Propionate/Salmeterol 250/50 mcg… | Phase 3 | Completed | 1526 | GSK Investigational Site | 2015-03-01 – 2016-11-25 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.55002 Boehringer Ingelheim Investigational Site · 205.418.55001 Boehringer Ingelheim Investigational Site · 205.418.55004 Boehringer Ingelheim Investigational Site e mais 2 | 2010-08 – 2012-11 |
+| [NCT01172821](https://clinicaltrials.gov/study/NCT01172821) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1032 | 205.419.55053 Boehringer Ingelheim Investigational Site · 205.419.55054 Boehringer Ingelheim Investigational Site · 205.419.55052 Boehringer Ingelheim Investigational Site e mais 1 | 2010-08 – 2012-11 |
+| [NCT01202097](https://clinicaltrials.gov/study/NCT01202097) | A Non- Inferiority Comparative Study Between Seretide® and Salmeterol/Fluticasone Eurofarma in Patients with Asthma | Phase 3 | Completed | 334 | Hospital de Clinicas UFPR · Centro de Referencia em Enfermidades Respiratoria e Alergica · Centro de Estudos de Pneumologia FMABC e mais 3 | 2011-08 – 2012-05 |
+| [NCT06676319](https://clinicaltrials.gov/study/NCT06676319) | Study of Lunsekimig (SAR443765) Compared With Placebo in Adults With High-risk Asthma | Phase 2 | Active Not Recruiting | 556 | Associacao Proar- Site Number : 0760002 · Universidade Federal de Goias- Site Number : 0760011 · Hospital de Clinicas da Universidade Federal do Parana- Site Number : 0760006 e mais 3 | 2024-11-07 – 2027-07-19 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-salmeterol_xinafoate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -97,13 +122,13 @@ A pontuação elevada provavelmente reflete a proximidade da rede de relações 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Salmeterol Xinafoate têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Salmeterol Xinafoate têm 3 registros: 3 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIASMATICOS | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-salmeterol_xinafoate-1 -->
 
@@ -134,6 +159,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

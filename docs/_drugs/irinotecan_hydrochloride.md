@@ -91,6 +91,31 @@ A pontuação do TxGNN é apenas uma previsão computacional e não constitui ev
 | [7786821](https://pubmed.ncbi.nlm.nih.gov/7786821/) | 1995 | Fase 1 | Ann Oncol | Estudo de fase 1 e farmacocinética do irinotecano em tumores sólidos avançados |
 | [8826613](https://pubmed.ncbi.nlm.nih.gov/8826613/) | 1996 | Pré-clínico | Anti-Cancer Drugs | Atividade antitumoral do irinotecano em camundongos, incluindo adenocarcinoma mamário |
 
+<!-- review:begin br-lt-20261225-irinotecan_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Irinotecan Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Liga Norte Riograndense Contra o Câncer · ONCOSITE - Centro de Pesquisa Clinica em Oncologia · Hospital de Clinicas de Porto Alegre e mais 3 | 2022-07-05 – 2032-06-30 |
+| [NCT00561470](https://clinicaltrials.gov/study/NCT00561470) | Aflibercept Versus Placebo in Combination With Irinotecan and 5-FU in the Treatment of Patients With Metastatic Colorectal Cancer After Failure of an… | Phase 3 | Completed | 1226 | Sanofi-Aventis Investigational Site Number 076004 · Sanofi-Aventis Investigational Site Number 076005 · Sanofi-Aventis Investigational Site Number 076002 e mais 5 | 2007-11 – 2012-06 |
+| [NCT00154102](https://clinicaltrials.gov/study/NCT00154102) | Cetuximab Combined With Irinotecan in First-line Therapy for Metastatic Colorectal Cancer (CRYSTAL) | Phase 3 | Completed | 1221 | Research Site | 2004-05 – 2011-03 |
+| [NCT01183780](https://clinicaltrials.gov/study/NCT01183780) | A Study in Second Line Metastatic Colorectal Cancer | Phase 3 | Completed | 1072 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12-02 – 2016-06-20 |
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Fundacao Pio XII · Fundacao Universidade de Caxias do Sul · Fundacao Doutor Amaral Carvalho e mais 8 | 2024-10-18 – 2032-01-20 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | Instituto Nacional de Câncer José Alencar Gomes da Silva - INCA · Hospital de Clinicas de Porto Alegre · Reichow - Centro de Ensino e Pesquisa e mais 5 | 2020-12-21 – 2027-07-29 |
+| [NCT04008030](https://clinicaltrials.gov/study/NCT04008030) | A Study of Nivolumab, Nivolumab Plus Ipilimumab, or Investigator's Choice Chemotherapy for the Treatment of Participants With Deficient Mismatch Repai… | Phase 3 | Active Not Recruiting | 839 | Local Institution - 0096 · Local Institution - 0200 · Local Institution - 0192 e mais 5 | 2019-08-05 – 2027-03-23 |
+| [NCT04083235](https://clinicaltrials.gov/study/NCT04083235) | A Study to Assess the Effectiveness and Safety of Irinotecan Liposome Injection, 5-fluorouracil/Leucovorin Plus Oxaliplatin in Patients Not Previously… | Phase 3 | Completed | 770 | Fundação Pio XII - Hospital de Câncer de Barretos · Centro Regional Integrado de Oncologia (CRIO) · Instituto de Oncologia do Parana - IOP e mais 12 | 2020-02-11 – 2025-02-18 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT05153239](https://clinicaltrials.gov/study/NCT05153239) | Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell… | Phase 3 | Completed | 705 | Oncocentro-Centro de Oncologia do Parana · UPCO - Hospital de Clinicas de Porto Alegre · Nucleo de Oncologia da Bahia - NOB e mais 5 | 2022-07-22 – 2026-04-10 |
+| [NCT02928224](https://clinicaltrials.gov/study/NCT02928224) | Study of Encorafenib + Cetuximab Plus or Minus Binimetinib vs. Irinotecan/Cetuximab or Infusional 5-Fluorouracil (5-FU)/Folinic Acid (FA)/Irinotecan (… | Phase 3 | Completed | 702 | CEMES Centro Medico Especializado em Oftalmologia · Centro de Pesquisas Clínicas em Oncologia · Hospital Evangelico de Cachoeiro de Itapemirim e mais 36 | 2016-10-13 – 2022-11-10 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Fundacao Pio XII · Fundacao Universidade de Caxias do Sul · Fundacao Doutor Amaral Carvalho e mais 7 | 2024-12-12 – 2029-04-13 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 30 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-irinotecan_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -131,14 +156,14 @@ A lista acima mostra 5 dos 15 registros; há também outros registros válidos e
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Irinotecan Hydrochloride têm 15 registros: 14 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Irinotecan Hydrochloride têm 15 registros: 14 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINEOPLASICO | 12 |
 | Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-irinotecan_hydrochloride-1 -->
 
@@ -168,6 +193,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

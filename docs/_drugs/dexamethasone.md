@@ -67,6 +67,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-dexamethasone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dexamethasone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07777276](https://clinicaltrials.gov/study/NCT07777276) | Sleep Quality - Comparing the Effect of Ondansetron or Dexamethasone Given as Routine Prophylaxis Intraoperatively to Prevent Post Operative Nausea an… | Phase 4 | Recruiting | 500 | Hospital das Clinicas · Santa Casa de Misericórdia de Ribeirão Preto | 2026-08-03 – 2029-08-17 |
+| [NCT00711841](https://clinicaltrials.gov/study/NCT00711841) | Effectivity of Postpartum Dexamethasone for Women With Class I HELLP Syndrome | Phase 4 | Terminated | 400 | Instituto Materno Infantil Prof. Fernando Figueira | 2011-07 – 2019-06 |
+| [NCT01332812](https://clinicaltrials.gov/study/NCT01332812) | Dexamethasone for the Prevention of Postoperative Cognitive Dysfunction | Phase 4 | Completed | 300 | General Hospital of the University of São Paulo Medical School | 2011-01 – 2013-03 |
+| [NCT03035942](https://clinicaltrials.gov/study/NCT03035942) | Quality of Recovery After Dexamethasone, Ondansetron or Placebo Intrathecal Morphine Administration | Phase 4 | Completed | 135 | Santa Lucinda Hospital | 2017-01-02 – 2019-11-04 |
+| [NCT02431286](https://clinicaltrials.gov/study/NCT02431286) | Palonosetron Associated to Aprepitant in Prophylaxis of PONV | Phase 4 | Unknown | 90 | Angela Maria Sousa | 2014-10 – 2015-12 |
+| [NCT00781300](https://clinicaltrials.gov/study/NCT00781300) | Intraocular Pressure With Loteprednol and Dexamethasone | Phase 4 | Completed | 35 | Department of Opthalmology, Federal University of São Paulo | 2006-03 – 2007-02 |
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Fundação de Medicina Tropical Doutor Heitor Vieira Dourado (FMT-HVD) · Centro de Pesquisa em Medicina Tropical de Rondônia (CEPEM) / SESAU RO and Hospital de Doenças Tropicais de Rondônia (CEMETRON) · National Institute of Infectious Diseases (INI), Oswaldo Cruz Foundation (FIOCRUZ) e mais 2 | 2027-03-01 – 2031-07-31 |
+| [NCT05552222](https://clinicaltrials.gov/study/NCT05552222) | A Study of Teclistamab in Combination With Daratumumab and Lenalidomide (Tec-DR) and Talquetamab in Combination With Daratumumab and Lenalidomide (Tal… | Phase 3 | Recruiting | 1590 | Fundacao Pio XII · Santa Casa de Misericordia de Belo Horizonte · Hospital Erasto Gaertner- Liga Paranaense de Combate ao Cancer e mais 9 | 2022-10-25 – 2033-10-28 |
+| [NCT01339260](https://clinicaltrials.gov/study/NCT01339260) | An Efficacy and Safety Study of Oral Netupitant and Palonosetron for the Prevention of Nausea and Vomiting | Phase 3 | Completed | 1455 | OXION-Medicina Oncológica · Centro de Pesquisas Clínicas em Oncologia · IPCEM - Centro de Ciências da Saúde - Universidade de Caxias e mais 9 | 2011-04 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | CRIO - CENTRO REGIONAL INTEGRADO DE ONCOLOGIA ( Site 0256) · Hospital Santa Rita de Cassia ( Site 0271) · Obras Sociais Irma Dulce ( Site 0255) e mais 11 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Hospital Santa Rita de Cassia-Centro de Pesquisa Clínica ( Site 0320) · Obras Sociais Irma Dulce ( Site 0302) · Hospital Felicio Rocho ( Site 0317) e mais 5 | 2023-12-31 – 2030-03-29 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | Instituto D'Or de Pesquisa e Ensino (IDOR) - Filial Salvador · Centro Gaucho Integrado De Oncologia, Hematologia, Ensino E Pesquisa · Fundação Doutor Amaral Carvalho e mais 7 | 2022-11-10 – 2033-10-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 118 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dexamethasone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos no Brasil, e o medicamento consta como comercializado. Os números atualizados de registros válidos e cancelados estão no resumo rápido. Principais registros:
@@ -126,7 +151,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 263 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexamethasone têm 263 registros: 83 vigentes e 180 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexamethasone têm 263 registros: 83 vigente(s) e 180 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +174,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 6 |
 | Empresa detentora | mais 26 itens | 46 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 83 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 83 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dexamethasone-1 -->
 
@@ -187,6 +212,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Removido: “, dentro do total de 263 registros” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 83 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,24 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-ivermectin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ivermectin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05041907](https://clinicaltrials.gov/study/NCT05041907) | Finding Treatments for COVID-19: A Trial of Antiviral Pharmacodynamics in Early Symptomatic COVID-19 (PLATCOV) | Phase 2 | Recruiting | 3800 | Universidade Federal de Minas Gerais | 2021-09-30 – 2027-01 |
+| [NCT04332068](https://clinicaltrials.gov/study/NCT04332068) | Ivermectin Safety in Small Children | Phase 2 | Completed | 240 | Alfredo da Matta Tropical Dermatology Foundation (FUAM) | 2023-11-18 – 2025-04-04 |
+| [NCT04447235](https://clinicaltrials.gov/study/NCT04447235) | Early Treatment With Ivermectin and LosarTAN for Cancer Patients With COVID-19 Infection | Phase 2 | Terminated | 77 | Instituto do Cancer do Estado de Sao Paulo | 2020-07-23 – 2022-06-30 |
+| [NCT04431466](https://clinicaltrials.gov/study/NCT04431466) | A Study to Compare the Efficacy and Safety of Different Doses of Ivermectin for COVID-19 | Phase 2 | Terminated | 32 | Hospital Univeristário da Universidade Federal de São Carlos (HU-UFSCar) · Hospital Universitário da Universidade Federal de São Carlos (HU-UFSCar) | 2020-07-01 – 2020-12-01 |
+| [NCT04384458](https://clinicaltrials.gov/study/NCT04384458) | Comparative Study of Hydroxychloroquine and Ivermectin in COVID-19 Prophylaxis | N/A | Unknown | 400 | Drug Research and Development Center (NPDM), Federal University of Ceará (UFC) | 2020-07-20 – 2021-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ivermectin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -119,7 +137,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivermectin têm 24 registros: 12 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivermectin têm 24 registros: 12 vigente(s) e 12 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -136,7 +154,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 1 |
 | Empresa detentora | mais 4 itens | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ivermectin-1 -->
 
@@ -183,6 +201,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Stromectol (ivermectin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd) |
 | 2026-11-24 | Removido: “A lista de registros pode estar incompleta (dados parciais) e não foi detalhada nos dados compilados para este relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

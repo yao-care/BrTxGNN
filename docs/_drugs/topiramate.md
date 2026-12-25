@@ -75,6 +75,26 @@ Atualmente não há literatura relacionada.
 
 ---
 
+<!-- review:begin br-lt-20261225-topiramate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Topiramate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04453306](https://clinicaltrials.gov/study/NCT04453306) | Treatment of Obesity With Topiramate in Patients With Polycystic Ovary Syndrome | Phase 4 | Unknown | 80 | Hospital de Clínicas de Porto Alegre | 2014-05 – 2021-12 |
+| [NCT03307863](https://clinicaltrials.gov/study/NCT03307863) | Effect of Anti-epileptic Drugs on Etonogestrel-releasing Implant Pharmacokinetics in Women With Epilepsy | Phase 4 | Suspended | 69 | Hospital das Clínicas de Ribeirão Preto da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo | 2017-11-01 – 2028-11-30 |
+| [NCT00725920](https://clinicaltrials.gov/study/NCT00725920) | Placebo Controled Clinical Trial Using Topiramate To Treat Posttraumatic Stress Disorder (PTSD) Patients. | Phase 4 | Completed | 35 | Federal University of Sao Paulo | 2007-01 – 2009-12 |
+| [NCT05209984](https://clinicaltrials.gov/study/NCT05209984) | A Phase 3, Double-blind/Double-dummy, Safety/Efficacy/Superiority of Sibutramine/Topiramate XR in Adults With Overweight | Phase 3 | Withdrawn | 0 | Eurofarma Laboratórios S.A · HC-FMUSP | 2026-04 – 2028-03 |
+| [NCT02138058](https://clinicaltrials.gov/study/NCT02138058) | Topiramate Trial for Compulsive Buying | Phase 2 | Completed | 42 | Associação Viver Bem | 2015-01 – 2016-06 |
+| [NCT01843699](https://clinicaltrials.gov/study/NCT01843699) | Topiramate Trial for Pathological Gamblers | Phase 2 | Completed | 38 | Instituto de Psiquiatria da Universidade de São Paulo | 2009-06 |
+| [NCT01439438](https://clinicaltrials.gov/study/NCT01439438) | Topiramate Bioequivalence Study Brazil - Fast | Phase 1 | Completed | 26 | GSK Investigational Site | 2011-07-22 – 2011-09-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-topiramate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -134,7 +154,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 39 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 39 registros: 20 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 39 registros: 20 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -150,7 +170,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | mais 11 itens | 11 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-topiramate-1 -->
 
@@ -210,6 +230,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-24 | Removido: “Há outros 15 registros cancelados (por exemplo, Toduze, Ritop, Têmpora e Vidmax), todos com a mesma indicação.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

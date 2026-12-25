@@ -65,6 +65,29 @@ Portanto, a pontuação elevada do modelo TxGNN (deep learning) (0,9935) vem do 
 
 Outras previsões do modelo, igualmente sem evidências, foram: síndrome de microftalmia colobomatosa-displasia rizomélica (0.9922), displasia acromesomélica tipo Hunter-Thompson (0.9917) e síndrome de braquiolmia-amelogênese imperfeita (0.9906). Todas são doenças genéticas raras do desenvolvimento, sem racional mecanístico identificado para o naproxeno.
 
+<!-- review:begin br-lt-20261225-naproxen-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Naproxen como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00346216](https://clinicaltrials.gov/study/NCT00346216) | Prospective Randomized Evaluation Of Celecoxib Integrated Safety Vs Ibuprofen Or Naproxen | Phase 4 | Completed | 24081 | CLINCOR - Clinica de Exames Cardiologicos e Ecografia S/C Ltda · Hospital do Coracao de Alagoas · CIP - Centro Internacional de Pesquisas e mais 30 | 2006-10-04 – 2016-04-12 |
+| [NCT02494856](https://clinicaltrials.gov/study/NCT02494856) | Comparison of the Clinical Efficacy of Naproxen, Associated or Not With Esomeprazol, in Lower Third Molar Removal | Phase 4 | Completed | 50 | University of São Paulo | 2014-10 – 2016-03 |
+| [NCT03092193](https://clinicaltrials.gov/study/NCT03092193) | Pharmacogenetic and Pharmacokinetics of Naproxen and Associated Naproxen-esomeprazole | Phase 4 | Completed | 8 | Bauru School of Dentistry/USP | 2017-03-01 – 2017-10-01 |
+| [NCT04384367](https://clinicaltrials.gov/study/NCT04384367) | Efficacy and Safety of Rizatriptan-Naproxen (10/550 mg) in the Acute Treatment of Migraine | Phase 3 | Completed | 2068 | Eurofarma Laboratorios S.A · CEPIC | 2022-12-30 – 2024-11-30 |
+| [NCT01670552](https://clinicaltrials.gov/study/NCT01670552) | Evaluation of Two Therapies for the Treatment of Osteoarticular Inflammation in Dyspeptic Patients | Phase 3 | Completed | 490 | Allegisa | 2016-02-17 – 2017-03-17 |
+| [NCT00652925](https://clinicaltrials.gov/study/NCT00652925) | A Study to Evaluate the Efficacy and Safety of Celecoxib Suspension Compared to Naproxen Suspension in Patients With JRA | Phase 3 | Completed | 225 | Pfizer Investigational Site | 2002-10 – 2005-04 |
+| [NCT00034853](https://clinicaltrials.gov/study/NCT00034853) | Meloxicam [Mobic] in Juvenile Rheumatoid Arthritis (JRA) | Phase 3 | Completed | 180 | 107.235.61 · 107.235.62 · 107.235.60 | 2000-12 |
+| [NCT01471886](https://clinicaltrials.gov/study/NCT01471886) | Comparison Of Ketorolac Tromethamine Versus Naproxen For Moderate to Severe Back Pain Treatment | Phase 3 | Completed | 83 | IOT - Instituto de Ortopedia e Traumatologia | 2013-03 – 2013-11-11 |
+| [NCT03658473](https://clinicaltrials.gov/study/NCT03658473) | Evaluation of Rebamipide and Rabeprazole Effect Associated or Not to Prevent Naproxen-induced Gastric Lesions | Phase 3 | Completed | 32 | Galeno Desenvolvimento de Pesquisas Clinicas Ltda. | 2014-11-12 – 2015-02-04 |
+| [NCT02463552](https://clinicaltrials.gov/study/NCT02463552) | Naproxen on Tooth Sensitivity Caused by In-office Bleaching | N/A | Completed | 50 | Universidade Federal de Sergipe | 2015-05 – 2016-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-naproxen-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -110,7 +133,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 47 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Naproxen têm 47 registros: 21 vigentes e 26 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Naproxen têm 47 registros: 21 vigente(s) e 26 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -130,7 +153,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
 | Empresa detentora | mais 10 itens | 11 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-naproxen-1 -->
 
@@ -177,6 +200,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
 | 2026-11-24 | “do naproxeno no Brasil, já que não constam registros nos dados compilados” → “do naproxeno no Brasil” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

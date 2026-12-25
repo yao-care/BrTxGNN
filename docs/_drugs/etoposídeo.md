@@ -73,6 +73,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [33107372](https://pubmed.ncbi.nlm.nih.gov/33107372/) | 2020 | Relato de caso/Revisão | The Journal of International Medical Research | Caso de blastoma pulmonar bifásico clássico tratado com ressecção e quimioterapia adjuvante (nedaplatina + paclitaxel); destaca a ausência de diretrizes padronizadas de tratamento. Não é um estudo do etoposídeo nem da doença prevista. |
 
+<!-- review:begin br-lt-20261225-etoposídeo-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Etoposídeo como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00002823](https://clinicaltrials.gov/study/NCT00002823) | Combination Chemotherapy Compared With No Treatment Following Surgery in Treating Patients With Non-small Cell Lung Cancer | Phase 3 | Completed | 3300 | Instituto Nacional de Cancer · Porto Alegre Hospital · Hospital A.C. Camargo e mais 1 | 1995-02 |
+| [NCT01450761](https://clinicaltrials.gov/study/NCT01450761) | Trial in Extensive-Disease Small Cell Lung Cancer (ED-SCLC) Subjects Comparing Ipilimumab Plus Etoposide and Platinum Therapy to Etoposide and Platinu… | Phase 3 | Completed | 1351 | Local Institution | 2011-12-13 – 2017-05-17 |
+| [NCT03043872](https://clinicaltrials.gov/study/NCT03043872) | Durvalumab ± Tremelimumab in Combination With Platinum Based Chemotherapy in Untreated Extensive-Stage Small Cell Lung Cancer (CASPIAN) | Phase 3 | Active Not Recruiting | 987 | Research Site | 2017-03-27 – 2027-12-31 |
+| [NCT00363415](https://clinicaltrials.gov/study/NCT00363415) | Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 908 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-06 |
+| [NCT00043927](https://clinicaltrials.gov/study/NCT00043927) | Extensive Small Cell Lung Cancer Treatment Using An Investigational Drug Plus Chemotherapy In Chemotherapy-Naive Adults | Phase 3 | Completed | 760 | GSK Clinical Trials Call Center | 2001-04 |
+| [NCT07472517](https://clinicaltrials.gov/study/NCT07472517) | DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment… | Phase 3 | Recruiting | 670 | Hospital de Amor · Centro Gaucho Integrado de Oncologia, Hematologia, Ensino e Pesquisa Sociedade Simples · Irmandade da Santa Casa de Misericórdia de Porto Alegre e mais 1 | 2026-04-13 – 2029-07-30 |
+| [NCT05298423](https://clinicaltrials.gov/study/NCT05298423) | Study of Pembrolizumab/Vibostolimab (MK-7684A) in Combination With Concurrent Chemoradiotherapy Followed by Pembrolizumab/Vibostolimab Versus Concurre… | Phase 3 | Completed | 610 | Hospital Nossa Senhora da Conceição ( Site 0111) · Instituto de Educação, Pesquisa e Gestão em Saúde ( Site 0105) · A. C. Camargo Cancer Center-CAPEC ( Site 0102) | 2022-05-03 – 2026-06-15 |
+| [NCT00686959](https://clinicaltrials.gov/study/NCT00686959) | Chemotherapy and Radiation in Treating Participants With Stage 3 Non-Small Cell Lung Cancer | Phase 3 | Completed | 598 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-09 – 2014-11 |
+| [NCT06646276](https://clinicaltrials.gov/study/NCT06646276) | A Study to Compare the Efficacy and Safety of BMS-986489 (Atigotatug+ Nivolumab Fixed Dose Combination) in Combination With Carboplatin Plus Etoposide… | Phase 3 | Recruiting | 530 | Local Institution - 0166 · Local Institution - 0165 · Local Institution - 0169 e mais 4 | 2025-02-25 – 2031-07-14 |
+| [NCT02763579](https://clinicaltrials.gov/study/NCT02763579) | A Study of Carboplatin Plus Etoposide With or Without Atezolizumab in Participants With Untreated Extensive-Stage (ES) Small Cell Lung Cancer (SCLC) | Phase 3 | Completed | 503 | Santa Casa de Misericordia de Salvador · Hospital Bruno Born · Hospital das Clinicas - UFRGS e mais 1 | 2016-06-07 – 2022-07-07 |
+| [NCT04256421](https://clinicaltrials.gov/study/NCT04256421) | A Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab in Patients With Untreated Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 490 | Oncocentro Serviços Médicos e Hospitalares Ltda · Hospital Sao Rafael - HSR · Hospital de Clínicas de Passo Fundo e mais 3 | 2020-02-04 – 2025-07-31 |
+| [NCT07544654](https://clinicaltrials.gov/study/NCT07544654) | DAREON®-NEC-1: A Study in People With Advanced Extrapulmonary Neuroendocrine Cancer (epNEC) to Compare Obrixtamig Plus Carboplatin and Etoposide Treat… | Phase 3 | Recruiting | 390 | Hospital de Amor · Instituto D'Or de Pesquisa E Ensino - Pe · Fundacao Faculdade Regional de Medicina de Sao Jose do Rio Preto e mais 2 | 2026-07-10 – 2029-12-13 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 27 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-etoposídeo-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -109,7 +134,7 @@ Consulte as advertências e precauções na bula para detalhes.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etoposídeo têm 9 registros: 1 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etoposídeo têm 9 registros: 1 vigente(s) e 8 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -118,7 +143,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-etoposídeo-1 -->
 
@@ -147,7 +172,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

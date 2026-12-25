@@ -72,6 +72,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [42841395](https://pubmed.ncbi.nlm.nih.gov/42841395/) | 2026 | Revisão | Pain management | Revisão de escopo sobre cefaleia atribuída ao jejum, com foco no Ramadã e implicações clínicas. Não avalia o etoricoxibe na enxaqueca. |
 
+<!-- review:begin br-lt-20261225-etoricoxib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Etoricoxib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00525993](https://clinicaltrials.gov/study/NCT00525993) | Efficacy and Safety of Etoricoxib in Acute Ankle Sprain: A Double-Blind Comparative Study Among 2 Treatments Protocols | Phase 4 | Unknown | 50 | NEO | 2008-12 – 2009-09 |
+| [NCT05683574](https://clinicaltrials.gov/study/NCT05683574) | Fixed-dose Combination of Etoricoxib + Cyclobenzaprine for Pain Relief After Third Molar Extraction in Brazil | Phase 3 | Withdrawn | 0 | Eurofarma Laboratorios S.A | 2026-05-30 – 2028-02-28 |
+| [NCT00529594](https://clinicaltrials.gov/study/NCT00529594) | Analgesic Effect of Etoricoxib (ARCOXIA®) 120MG During Retinal Laser Photocoagulation | N/A | Completed | 44 | Clinica Oftalmologica do Hospital das Clinicas da Faculdade de Medicina da Universidade de São Paulo | 2006-08 – 2006-11 |
+| [NCT01300780](https://clinicaltrials.gov/study/NCT01300780) | Effect of an Anti-inflammatory on Tooth Sensitivity Caused by Bleaching | N/A | Completed | 30 | Universidade Estadual de Ponta Grossa | 2010-04 – 2011-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-etoricoxib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -129,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 33 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etoricoxib têm 33 registros: 30 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etoricoxib têm 33 registros: 30 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -146,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
 | Empresa detentora | mais 15 itens | 18 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-etoricoxib-1 -->
 
@@ -180,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “situação de comercialização consta como comercializado, com 17 registros válidos e 3 cancelados, mas a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Os dados de registro disponíveis são parciais. A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

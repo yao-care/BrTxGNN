@@ -80,6 +80,26 @@ Além da principal, o modelo previu outras indicações. Todas permanecem sem en
 
 A indicação urotelial (posição 9) é a que tem maior respaldo indireto. As pontuações das indicações de imunodeficiência (posições 5 a 8) vêm do modelo TxGNN (aprendizado profundo) e podem refletir semelhanças aprendidas entre doenças relacionadas, não evidência biológica, e podem representar risco.
 
+<!-- review:begin br-lt-20261225-avelumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Avelumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | CRIO - Centro Regional Integrado de Oncologia · NOB - Núcleo de Oncologia da Bahia · CEBROM - Centro Brasileiro de Radioterapia, Oncologia e Mastologia e mais 17 | 2015-10-29 – 2024-01-29 |
+| [NCT02395172](https://clinicaltrials.gov/study/NCT02395172) | Avelumab in Non-Small Cell Lung Cancer (JAVELIN Lung 200) | Phase 3 | Completed | 792 | Cenantron - Centro Avançado de Tratamento Oncológico S/C Ltda · CEPON - Centro de Pesquisas Oncológicas de Santa Catarina · Hospital de Caridade de Ijuí e mais 13 | 2015-03-24 – 2019-12-03 |
+| [NCT02603432](https://clinicaltrials.gov/study/NCT02603432) | A Study Of Avelumab In Patients With Locally Advanced Or Metastatic Urothelial Cancer (JAVELIN Bladder 100) | Phase 3 | Completed | 700 | Hospital da Bahia · CENOB Centro de Oncologia da Bahia S/S Ltda. / Oncovida · Instituto Nacional de Câncer - INCA e mais 18 | 2016-04-25 – 2023-03-28 |
+| [NCT02625610](https://clinicaltrials.gov/study/NCT02625610) | Avelumab in First-Line Maintenance Gastric Cancer (JAVELIN Gastric 100) | Phase 3 | Completed | 499 | Hospital Infanta Cristina · NOB - Núcleo de Oncologia da Bahia · Hospital São Lucas da PUCRS e mais 8 | 2015-12-24 – 2021-06-03 |
+| [NCT03815643](https://clinicaltrials.gov/study/NCT03815643) | Avelumab Program Rollover Study | Phase 3 | Active Not Recruiting | 205 | Hospital de Câncer de Barretos - Fundação Pio XII | 2019-03-22 – 2027-04-30 |
+| [NCT06225596](https://clinicaltrials.gov/study/NCT06225596) | Study BT8009-230 in Participants With Locally Advanced or Metastatic Urothelial Cancer (Duravelo-2) | Phase 2 | Active Not Recruiting | 375 | Fundacao PIO XII - Hospital de Amor · CEPEN - Centro de Pesquisa e Ensino em Oncologia de Santa Catarina · Hospital Alemao Oswaldo Cruz | 2024-01-24 – 2028-03 |
+| [NCT03787602](https://clinicaltrials.gov/study/NCT03787602) | Navtemadlin (KRT-232) With or Without Anti-PD-1/Anti-PD-L1 for the Treatment of Patients With Merkel Cell Carcinoma | Phase 1/2 | Unknown | 115 | Centro Catarinense de Pesquisa (CECAP) - Hospital Santa Catarina de Blumenau · Instituto Nacional do Cancer · Centro Intergado de Oncologia e mais 3 | 2019-03-19 – 2025-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-avelumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -104,7 +124,7 @@ A indicação urotelial (posição 9) é a que tem maior respaldo indireto. As p
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Avelumab têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Avelumab têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -113,7 +133,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 33069212000184 - MERCK S/A | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-avelumab-1 -->
 
@@ -163,7 +183,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e o registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o único registro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,31 @@ Na enxaqueca, a ropivacaína é aplicada de forma localizada em estruturas ligad
 | [17244105](https://pubmed.ncbi.nlm.nih.gov/17244105/) | 2007 | Coorte | Pain Medicine | Eficácia profilática da inativação de pontos-gatilho com ropivacaína em enxaqueca grave, ao longo de 12 semanas |
 | [24284858](https://pubmed.ncbi.nlm.nih.gov/24284858/) | 2013 | Série de casos | Pain Physician | Técnica transnasal revisada de bloqueio do gânglio esfenopalatino para cefaleia e dor facial |
 
+<!-- review:begin br-lt-20261225-ropivacaine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ropivacaine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01171885](https://clinicaltrials.gov/study/NCT01171885) | Bilateral Superficial Cervical Block for Thyroidectomy | Phase 4 | Unknown | 120 | Lifecenter Hospital | 2009-07 – 2011-12 |
+| [NCT03005808](https://clinicaltrials.gov/study/NCT03005808) | Choose the Best Concentration of Ropivacaine on TAP Block for Open Appendectomy in Children | Phase 4 | Completed | 40 | Hospital Infantil Albert Sabin | 2015-01 – 2016-11 |
+| [NCT07666178](https://clinicaltrials.gov/study/NCT07666178) | Continuous ESP Block in Patients Undergoing CABG Surgery. | Phase 3 | Recruiting | 78 | InCor | 2024-12-12 – 2027-12-12 |
+| [NCT04313959](https://clinicaltrials.gov/study/NCT04313959) | Comparison Erect Spine in Cardiac Surgery | Phase 3 | Unknown | 40 | Incor - Heart Institute - University of Sao Paulo | 2022-01-20 – 2023-04-17 |
+| [NCT03902925](https://clinicaltrials.gov/study/NCT03902925) | Pain During Pars Plana Vitrectomy With Sub-tenon Anesthesia | Phase 1/2 | Completed | 56 | School of Medicine - Clinical Hospital | 2019-01-01 – 2019-10-31 |
+| [NCT03212456](https://clinicaltrials.gov/study/NCT03212456) | Evaluation of Post-operative Biochemical Recurrence in Patients Submitted to Radical Prostatectomy Under General Opioid-free Anesthesia Compared to Co… | N/A | Unknown | 146 | Instituto do Cancer do Estado de Sao Paulo - Icesp | 2017-01-12 – 2020-12-30 |
+| [NCT01054547](https://clinicaltrials.gov/study/NCT01054547) | Topical Formulations of Liposomal Local Anesthetics | Phase 1 | Completed | 80 | Piracicaba Dental School | 2006-09 – 2007-04 |
+| [NCT05749367](https://clinicaltrials.gov/study/NCT05749367) | Lateral Cutaneous Nerve and PENG Blocks Versus Suprainguinal Fascia Iliaca Block in Post-op Analgesia of Hip Fractures | N/A | Unknown | 66 | Hospital Odilon Behrens | 2023-03-06 – 2023-10-10 |
+| [NCT04018690](https://clinicaltrials.gov/study/NCT04018690) | Project Arthritis Recovering Quality of Life Through Education - Hip | N/A | Unknown | 48 | Instituto de Ortopedia e Traumatologia do Hospital das Clinicas da Faculdade de Medicina da Universidade de São Paulo | 2019-09-01 – 2020-12-20 |
+| [NCT02208245](https://clinicaltrials.gov/study/NCT02208245) | Prospective Clinical Trial Comparing Infraclavicular Versus Axillary Approach to Brachial Plexus Block | N/A | Unknown | 46 | Federal University of Sao Paulo - Hospital Sao Paulo | 2014-02 – 2015-03 |
+| [NCT01307969](https://clinicaltrials.gov/study/NCT01307969) | Formulations of Liposomal Local Anesthetics | Phase 1 | Completed | 40 | Piracicaba Dental School | 2007-02 – 2007-06 |
+| [NCT07108465](https://clinicaltrials.gov/study/NCT07108465) | Comparative Experimental Study Between Bupivacaine and Ropivacaine Regarding Efficacy in Third Molar Removal Surgery Under General Anesthesia | Early Phase 1 | Recruiting | 15 | Hospital de Clínicas de Porto Alegre | 2025-07-01 – 2026-12-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ropivacaine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros **válidos** e cancelados (números atualizados no resumo rápido); o medicamento está comercializado.
@@ -120,7 +145,7 @@ Há registros **válidos** e cancelados (números atualizados no resumo rápido)
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ropivacaine têm 13 registros: 7 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ropivacaine têm 13 registros: 7 vigente(s) e 6 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -135,7 +160,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17174657000178 - HYPOFARMA - INSTITUTO DE HYPODERMIA E FARMÁCIA LTDA | 2 |
 | Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ropivacaine-1 -->
 
@@ -198,6 +223,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
 | 2026-11-24 | Removido: “Existem ainda outros 3 registros cancelados (NAROPIN, HYROVI e ROPI), não listados por limite de 5 itens.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

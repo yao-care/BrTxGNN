@@ -89,6 +89,31 @@ Esse mecanismo é mais relevante para microangiopatias mediadas por VWF, como a 
 | [32614622](https://pubmed.ncbi.nlm.nih.gov/32614622/) | 2021 | Revisão | Platelets | Novas estratégias antiplaquetárias dirigidas a VWF e GPIb |
 | [36410267](https://pubmed.ncbi.nlm.nih.gov/36410267/) | 2022 | Revisão | J Infect Public Health | NAC na COVID-19, incluindo o estado pró-trombótico |
 
+<!-- review:begin br-lt-20261225-acetylcysteine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Acetylcysteine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03018236](https://clinicaltrials.gov/study/NCT03018236) | Effect of N-acetylcysteine on Alcohol and Cocaine Use Disorders: A Double-Blind Randomized Controlled Trial. | Phase 4 | Unknown | 100 | Hospital de Clinicas de Porto Alegre - Unidade Alvaro Alvim | 2017-01 – 2018-12 |
+| [NCT01501110](https://clinicaltrials.gov/study/NCT01501110) | Effects of N-acetylcysteine on Low T3 Syndrome | Phase 4 | Completed | 83 | Hospital de Clínicas de Porto Alegre · Instituto de Cardiologia | 2011-11 – 2013-11 |
+| [NCT02241876](https://clinicaltrials.gov/study/NCT02241876) | THE USE OF N-ACETYLCYSTEINE ATTENUATING CISPLATIN-INDUCED TOXICITIES BY OXIDATIVE STRESS | Phase 4 | Unknown | 60 | State University of Campinas - UNICAMP, Hospital das Clinicas | 2014-10 |
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Fundação de Medicina Tropical Doutor Heitor Vieira Dourado (FMT-HVD) · Centro de Pesquisa em Medicina Tropical de Rondônia (CEPEM) / SESAU RO and Hospital de Doenças Tropicais de Rondônia (CEMETRON) · National Institute of Infectious Diseases (INI), Oswaldo Cruz Foundation (FIOCRUZ) e mais 2 | 2027-03-01 – 2031-07-31 |
+| [NCT00736866](https://clinicaltrials.gov/study/NCT00736866) | The Acetylcysteine for Contrast-Induced Nephropathy Trial | Phase 3 | Completed | 2300 | Hospital do Coração | 2008-08 – 2010-07 |
+| [NCT04928495](https://clinicaltrials.gov/study/NCT04928495) | Clinical Trial With N-acetylcysteine and Bromhexine for COVID-19 | Phase 3 | Unknown | 219 | Núcleo de Biomedicina - NUBIMED | 2021-07-15 – 2022-06-09 |
+| [NCT02124525](https://clinicaltrials.gov/study/NCT02124525) | N-acetylcysteine for Tobacco Smoking | Phase 3 | Unknown | 32 | Hospital das Clínicas da Universidade Estadual de Londrina (Londrina State University Clinical Hospital) | 2013-02 – 2014-05 |
+| [NCT00870883](https://clinicaltrials.gov/study/NCT00870883) | N-acetylcysteine Plus Deferoxamine for Patients With Hypotension | Phase 2 | Completed | 81 | São José Hospital | 2009-03 – 2015-05 |
+| [NCT04712435](https://clinicaltrials.gov/study/NCT04712435) | Efficacy of N-acetylcysteine Versus Placebo as Prophylaxis of Sinusoidal Obstruction Syndrome in Patients Undergoing Hematopoietic Stem Cell Transplan… | Phase 2 | Unknown | 80 | Jamilla Neves Cavalcante | 2021-04 – 2023-03-31 |
+| [NCT01555970](https://clinicaltrials.gov/study/NCT01555970) | Efficacy Study of add-on Therapy With N-Acetylcysteine in Resistant Obsessive-compulsive Disorder | Phase 2 | Completed | 40 | Instituto de Psiquiatria do Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo | 2012-03 – 2014-10 |
+| [NCT04015557](https://clinicaltrials.gov/study/NCT04015557) | Effect of Acetaminophen and N-Acetylcysteine on Liver Metabolism on Homocystinuria | Phase 1/2 | Suspended | 10 | Hospital de Clínicas de Porto Alegre | 2022-02-11 – 2022-12-01 |
+| [NCT00994305](https://clinicaltrials.gov/study/NCT00994305) | Protective Effect of N-acetylcysteine on Early Outcomes of Deceased Renal Transplant | N/A | Unknown | 74 | University of Sao Paulo General Hospital Kidney Transplant Unit | 2005-04 – 2009-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 17 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-acetylcysteine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado. Principais registros:
@@ -142,7 +167,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 68 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetylcysteine têm 68 registros: 32 vigentes e 36 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetylcysteine têm 68 registros: 32 vigente(s) e 36 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -161,7 +186,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 2 |
 | Empresa detentora | mais 10 itens | 15 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 32 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-acetylcysteine-1 -->
 
@@ -219,6 +244,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Avaliar a situação regulatória: há 20 registros válidos e o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 32 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

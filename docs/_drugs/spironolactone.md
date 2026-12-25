@@ -70,6 +70,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-spironolactone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Spironolactone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01643434](https://clinicaltrials.gov/study/NCT01643434) | Resistant Hypertension Optimal Treatment | Phase 4 | Unknown | 2000 | University of São Paulo General Hospital | 2012-08 – 2014-07 |
+| [NCT04676646](https://clinicaltrials.gov/study/NCT04676646) | Study to Assess Efficacy and Safety of SZC for the Management of High Potassium in Patients With Symptomatic HFrEF Receiving Spironolactone | Phase 4 | Completed | 366 | Research Site | 2021-03-08 – 2024-07-15 |
+| [NCT06005259](https://clinicaltrials.gov/study/NCT06005259) | Effect of Spironolactone in the Prevention of Anthracycline-induced Cardiotoxicity (SPIROTOX) | Phase 4 | Unknown | 264 | Instituto do Coração | 2023-10-01 – 2025-12-01 |
+| [NCT02832973](https://clinicaltrials.gov/study/NCT02832973) | Sequential Nephron Blockade vs. Dual Blockade Renin-angiotensin System + Bisoprolol in Resistant Arterial Hypertension | Phase 4 | Completed | 72 | Juan Carlos Yugar-Toledo | 2015-09 – 2018-03 |
+| [NCT01128101](https://clinicaltrials.gov/study/NCT01128101) | Effects of Spironolactone in Dialysis | Phase 4 | Unknown | 60 | Hospital of the Medical School of Botucatu | 2011-03 – 2013-12 |
+| [NCT00094302](https://clinicaltrials.gov/study/NCT00094302) | Aldosterone Antagonist Therapy for Adults With Heart Failure and Preserved Systolic Function | Phase 3 | Completed | 3445 | Hospital Felicio Rocho · Santa Casa De Belo Horizonte · HMCP PUC Campinas e mais 14 | 2006-08 – 2013-06 |
+| [NCT03020303](https://clinicaltrials.gov/study/NCT03020303) | Aldosterone bloCkade for Health Improvement EValuation in End-stage Renal Disease | Phase 3 | Completed | 2538 | Santa Casa de Misericordia de Belo Horizonte · Medical School of Botucatu of the Paulista State University - UNESP · Fundacao Pro-Rim e mais 13 | 2017-07-07 – 2025-03-14 |
+| [NCT03314493](https://clinicaltrials.gov/study/NCT03314493) | Prevention of the Progression of Coronary Calcification With Use of Spironolactone in Peritoneal Dialysis Patients | Phase 3 | Completed | 33 | Instituto de Medicina Integral Prof. Fernando Figueira | 2014-11-07 – 2016-11-10 |
+| [NCT00842140](https://clinicaltrials.gov/study/NCT00842140) | Safety of Hormonal Contraceptives Therapies in Polycystic Ovary Syndrome (PCOS) Women | N/A | Completed | 75 | University of Sao Paulo | 2006-02 – 2009-01 |
+| [NCT07415811](https://clinicaltrials.gov/study/NCT07415811) | Spironolactone and XPB-1 Integrity in the TFIIH Complex | N/A | Enrolling By Invitation | 12 | Grupo de Pesquisa Clínica em Moléstias Infecciosas | 2024-07-24 – 2027-07-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-spironolactone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento é comercializado no Brasil, com licenças válidas e canceladas (números atualizados no resumo rápido).
@@ -132,7 +155,7 @@ O medicamento é comercializado no Brasil, com licenças válidas e canceladas (
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Spironolactone têm 29 registros: 10 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Spironolactone têm 29 registros: 10 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +172,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 1 |
 | Empresa detentora | mais 4 itens | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-spironolactone-1 -->
 
@@ -204,6 +227,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “(Exibidos os 5 primeiros de 8 registros.)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

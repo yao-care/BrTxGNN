@@ -63,6 +63,25 @@ Uma ligação plausível, porém especulativa, seria a modulação da excitabili
 
 Há ainda uma preocupação importante: o torcicolo paroxístico benigno da infância é uma condição autolimitada, que costuma se resolver entre 2 e 3 anos de idade, e o zolpidem não é aprovado nem estabelecido para uso pediátrico. O equilíbrio entre risco e benefício é, portanto, desfavorável com as informações atuais.
 
+<!-- review:begin br-lt-20261225-zolpidem_hemitartrate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Zolpidem Hemitartrate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01920334](https://clinicaltrials.gov/study/NCT01920334) | Effects of Zolpidem CR® in Sleep and Heart Recovery in Cardiac Intensive Care Unit Patients | Phase 4 | Unknown | 100 | Hospital São Paulo | 2013-07 – 2014-01 |
+| [NCT01896336](https://clinicaltrials.gov/study/NCT01896336) | Efficacy and Safety of 5 mg Sublingual Zolpidem vs 10mg Oral Zolpidem in the Induction and Maintenance of Sleep in Patients With Primary Insomnia | Phase 4 | Completed | 67 | AFIP | 2013-02-18 – 2013-12-10 |
+| [NCT03075241](https://clinicaltrials.gov/study/NCT03075241) | Z-Drugs for Sleep Disorders in Alzheimer's Disease | Phase 3 | Completed | 62 | Geriatric Medical Centre | 2016-10 – 2020-04 |
+| [NCT03160404](https://clinicaltrials.gov/study/NCT03160404) | Zolpidem or Exercise for Insomnia? | Early Phase 1 | Completed | 34 | Hospital Padre Thiago | 2018-04-16 – 2020-02-15 |
+| [NCT02814058](https://clinicaltrials.gov/study/NCT02814058) | Pharmacokinetics Study of Zolpidem Hemitartarate Orodispersible Tablet 1.75 mg Formulation | Phase 1 | Completed | 28 | UNIFAG - Unidade Integrada de Farmacologia e Gastroenterologia | 2017-07-05 – 2018-02-22 |
+| [NCT02817750](https://clinicaltrials.gov/study/NCT02817750) | Pharmacokinetics Study of Zolpidem Hemitartarate Orodispersible Tablet 3.5 mg Formulation | Phase 1 | Completed | 28 | UNIFAG - Unidade Integrada de Farmacologia e Gastroenterologia | 2017-07-05 – 2018-02-22 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-zolpidem_hemitartrate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados trazem pelo menos 20 registros, e a lista pode estar incompleta. Entre os registros listados, 19 são válidos e 1 está cancelado. Principais registros:
@@ -100,7 +119,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zolpidem Hemitartrate têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zolpidem Hemitartrate têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -108,7 +127,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | HIPNÓTICOS E SEDATIVOS | 2 |
 | Classe terapêutica | HIPNÓTICOS E SEDATIVOS EM ASSOCIAÇÃO, EXCLUINDO BARBITÚRICOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-zolpidem_hemitartrate-1 -->
 
@@ -139,6 +158,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ambien Cr (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d934da3-bd77-4470-e063-6294a90a64f5) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

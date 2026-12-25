@@ -85,6 +85,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [10739446](https://pubmed.ncbi.nlm.nih.gov/10739446/) | 2000 | Relato de caso | Am J Psychiatry | Olanzapina e ataques de pânico |
 | [15470803](https://pubmed.ncbi.nlm.nih.gov/15470803/) | 2004 | Relato de caso | Pharmacopsychiatry | Remissão completa de transtorno de pânico com olanzapina associada à paroxetina |
 
+<!-- review:begin br-lt-20261225-olanzapine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Olanzapine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00036088](https://clinicaltrials.gov/study/NCT00036088) | Olanzapine Versus An Active Comparator in the Treatment of Schizophrenia | Phase 4 | Completed | 530 | Salvador · Aparecida de Goiânia · Pelotas e mais 2 | 2001-08 – 2002-07 |
+| [NCT00324051](https://clinicaltrials.gov/study/NCT00324051) | Patient's Preference Between Conventional Oral Olanzapine Tablet vs Olanzapine Orodispersible Tablet | Phase 4 | Completed | 284 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-05 – 2007-09 |
+| [NCT00486005](https://clinicaltrials.gov/study/NCT00486005) | Weight Gain Management in Patients With Schizophrenia | Phase 4 | Completed | 74 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2003-02 – 2003-10 |
+| [NCT02562287](https://clinicaltrials.gov/study/NCT02562287) | Clozapine Versus Other Atypical Antipsychotics for Bipolar Disorder | Phase 4 | Unknown | 54 | Hospital de Clínicas de Porto Alegre | 2015-10 – 2020-12 |
+| [NCT00088465](https://clinicaltrials.gov/study/NCT00088465) | Open-Label Study of Intramuscular Olanzapine Depot in Patients With Schizophrenia or Schizoaffective Disorder | Phase 3 | Completed | 931 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2004-08 – 2010-12 |
+| [NCT00320489](https://clinicaltrials.gov/study/NCT00320489) | Olanzapine Pamoate Depot Versus Oral Olanzapine on Treatment Outcomes in Outpatients With Schizophrenia | Phase 3 | Completed | 524 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-04 – 2009-09 |
+| [NCT02431702](https://clinicaltrials.gov/study/NCT02431702) | A Study to Compare Disease Progression and Modification Following Treatment With Paliperidone Palmitate Long-Acting Injection or Oral Antipsychotics i… | Phase 3 | Completed | 337 | Itapira · Rio de Janeiro · São José | 2015-07-08 – 2019-11-12 |
+| [NCT05303064](https://clinicaltrials.gov/study/NCT05303064) | Study to Evaluate Weight Gain as Assessed by Change in BMI Z-score in Pediatric Subjects With Schizophrenia or Bipolar I Disorder | Phase 3 | Recruiting | 220 | Alkermes Investigator Site | 2022-06-30 – 2027-12 |
+| [NCT00401973](https://clinicaltrials.gov/study/NCT00401973) | Assessment of Safety and Efficacy of Therapy for the Prevention of Weight Gain Associated With Olanzapine | Phase 3 | Completed | 199 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-11 – 2008-09 |
+| [NCT03631004](https://clinicaltrials.gov/study/NCT03631004) | Pre-operative Olanzapine as Prophylactic Antiemetic in Oncologic Patients | Phase 2/3 | Completed | 100 | Cancer Institute of the State of Sao Paulo - ICESP | 2018-10-01 – 2021-02-10 |
+| [NCT04669132](https://clinicaltrials.gov/study/NCT04669132) | Efficacy of Olanzapine, Netupitant and Palonosetron in Controlling Nausea and Vomiting Associated With Highly Emetogenic Chemotherapy in Patients With… | Phase 2 | Completed | 50 | IBCC Oncologia | 2020-12-17 – 2022-01-17 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Rio de Janeiro · Valinhos | 2014-02 – 2014-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 15 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-olanzapine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado.
@@ -144,7 +169,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 73 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Olanzapine têm 73 registros: 28 vigentes e 45 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Olanzapine têm 73 registros: 28 vigente(s) e 45 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -160,7 +185,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 15 itens | 17 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-olanzapine-1 -->
 
@@ -214,6 +239,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “Os cinco principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “confirmar a situação dos 20 registros vigentes” → “confirmar a situação dos registros vigentes” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

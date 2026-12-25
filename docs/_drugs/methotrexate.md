@@ -89,6 +89,31 @@ Atualmente não há literatura relacionada para Blastoma Pulmonar.
 
 ---
 
+<!-- review:begin br-lt-20261225-methotrexate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Methotrexate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02814175](https://clinicaltrials.gov/study/NCT02814175) | A Study of Subjects With Psoriatic Arthritis to Investigate the Effectiveness of Adalimumab Introduction Compared With Methotrexate Dose Escalation (C… | Phase 4 | Completed | 246 | Hospital de Clinicas de Porto Alegre /ID# 152345 · Faculdade de Medicina do ABC /ID# 152344 | 2016-08-05 – 2020-03-19 |
+| [NCT06354439](https://clinicaltrials.gov/study/NCT06354439) | Use of Letrozole for Ectopic Pregnancy | Phase 4 | Recruiting | 130 | Hospital de Clínicas de Porto Alegre | 2024-03-27 – 2026-12-31 |
+| [NCT01876004](https://clinicaltrials.gov/study/NCT01876004) | Effectiveness Of Expectant Management In The Tubal Ectopic Pregnancy | Phase 4 | Completed | 25 | Federal University of Sao Paulo | 2011-09 – 2013-06 |
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 076008 · Investigational Site Number 076012 · Investigational Site Number 076001 e mais 8 | 2010-03 – 2013-10 |
+| [NCT00106535](https://clinicaltrials.gov/study/NCT00106535) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Prevention of Structural Joint Damage in Patients With Moderate to Severe Active Rheumat… | Phase 3 | Completed | 1196 | Porto Alegre · Rio de Janeiro · São Paulo | 2005-01 – 2012-07 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | Centro Internacional de Pesquisa; Reumatologia · Hospital das Clinicas - UFG;Reumatologia · Centro Mineiro de Pesquisa - CMIP e mais 5 | 2009-10-31 – 2014-01-28 |
+| [NCT00022516](https://clinicaltrials.gov/study/NCT00022516) | Low-dose Oral Cyclophosphamide and Methotrexate Maintenance for Hormone Receptor-negative Early Breast Cancer | Phase 3 | Completed | 1086 | Hospital de Clinicas de Porto Alegre | 2000-11 – 2016-08 |
+| [NCT00122382](https://clinicaltrials.gov/study/NCT00122382) | Remission and Joint Damage Progression in Early Rheumatoid Arthritis | Phase 3 | Completed | 1052 | Local Institution | 2005-07 – 2009-02 |
+| [NCT01198002](https://clinicaltrials.gov/study/NCT01198002) | A Rheumatoid Arthritis Study in Participants on a Background Treatment of Methotrexate | Phase 3 | Terminated | 1041 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2014-01 |
+| [NCT02706873](https://clinicaltrials.gov/study/NCT02706873) | A Study to Compare Upadacitinib (ABT-494) Monotherapy to Methotrexate (MTX) Monotherapy in Adults With Rheumatoid Arthritis (RA) Who Have Not Previous… | Phase 3 | Completed | 1002 | CIP - Centro Internacional de Pesquisa /ID# 143171 · Ceti - Centro de Estudos Em Terapias Inovadoras Ltda /Id# 143169 · Hospital de Clinicas de Porto Alegre /ID# 143168 e mais 3 | 2016-02-23 – 2022-11-10 |
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Local Institution | 2015-09-03 – 2020-03-19 |
+| [NCT00476996](https://clinicaltrials.gov/study/NCT00476996) | A Study of Ocrelizumab Compared to Placebo in Patients With Active Rheumatoid Arthritis Who Don't Have a Response to Anti-TNF-α Therapy (SCRIPT) | Phase 3 | Terminated | 836 | Centro Internacional de Pesquisa; Reumatologia · Centro de Estudos em Terapias Inovadoras - CETI · Hospital Universitario Clementino Fraga Filho - UFRJ; Reumatologia e mais 2 | 2007-05-15 – 2018-05-14 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 54 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-methotrexate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O metotrexato está atualmente comercializado.
@@ -162,7 +187,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 35 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Methotrexate têm 35 registros: 10 vigentes e 25 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Methotrexate têm 35 registros: 10 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -180,7 +205,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 1 |
 | Empresa detentora | mais 1 itens | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-methotrexate-1 -->
 
@@ -239,6 +264,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Por outro lado, o medicamento está comercializado no Brasil, com 10 registros válidos de 10” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

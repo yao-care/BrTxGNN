@@ -93,6 +93,29 @@ Há ressalvas importantes: a norepinefrina não tem papel estabelecido como bron
 
 ---
 
+<!-- review:begin br-lt-20261225-norepinephrine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Norepinephrine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06934798](https://clinicaltrials.gov/study/NCT06934798) | Inotropic Effects of Vasopressin Versus Noradrenaline In Patients With Vasoplegic Syndrome After Cardiac Surgery | Phase 4 | Recruiting | 350 | Instituto do Coração HCFMUSP | 2024-04-01 – 2025-07-30 |
+| [NCT05506319](https://clinicaltrials.gov/study/NCT05506319) | Hypotension in the Weaning From Vasopressor Drugs | Phase 4 | Completed | 78 | Hospital Nossa Senhora da Conceicao | 2022-05-01 – 2023-06-30 |
+| [NCT00894621](https://clinicaltrials.gov/study/NCT00894621) | Norepinephrine as Early Vasopressor Therapy in Children Undergoing Mechanical Ventilation | Phase 4 | Unknown | 40 | Hospital Geral | 2008-11 |
+| [NCT02519699](https://clinicaltrials.gov/study/NCT02519699) | Microcirculation After MAP Increase in Septic Shock Patients With Previous Hypertension | Phase 4 | Completed | 40 | Hospital São Paulo - Universidade Federal de São Paulo | 2013-03 – 2017-01 |
+| [NCT06464510](https://clinicaltrials.gov/study/NCT06464510) | Norepinephrine and Vasopressin for Rescue Versus Early Vasopressin for Vasopressor Dependent Sepsis | Phase 3 | Recruiting | 2800 | Hospital Geral de Caxias do Sul · Hospital Nereu Ramos · Hospital SEPACO e mais 5 | 2024-11-21 – 2027-09 |
+| [NCT06559306](https://clinicaltrials.gov/study/NCT06559306) | Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms | Phase 3 | Active Not Recruiting | 788 | L2IP Instituto de Pesquisas Clinicas · CAEP Centro Avancado De Estudos E Pesquisas · Sociedade Literaria e Caritativa Santo Agostinho Hospital Sao Jose e mais 9 | 2024-07-25 – 2029-05-04 |
+| [NCT01505231](https://clinicaltrials.gov/study/NCT01505231) | Vasopressin Versus Norepinephrine for the Management of Shock After Cardiac Surgery | Phase 3 | Unknown | 300 | Instituto do Coração | 2012-01 – 2013-05 |
+| [NCT01718613](https://clinicaltrials.gov/study/NCT01718613) | Vasopressin Versus Norepinephrine for the Management of Septic Shock in Cancer Patients | Phase 3 | Completed | 250 | Instituto do Cancer do Estado de Sao Paulo | 2012-11 – 2018-05 |
+| [NCT03702400](https://clinicaltrials.gov/study/NCT03702400) | Norepinephrine or Phenylephrine in Bolus for Hypotension in Cesarean Delivery | Phase 2 | Completed | 72 | Hospital Federal Dos Servidores Do Estado | 2018-10-01 – 2020-10-01 |
+| [NCT00848770](https://clinicaltrials.gov/study/NCT00848770) | Manipulation of Arterial Pressure in Acute Ischemic Stroke | N/A | Unknown | 240 | Hospital de Clínicas de Porto Alegre/ UFRGS | 2008-01 – 2010-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-norepinephrine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -140,7 +163,7 @@ Há ressalvas importantes: a norepinefrina não tem papel estabelecido como bron
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Norepinephrine têm 20 registros: 9 vigentes e 11 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Norepinephrine têm 20 registros: 9 vigente(s) e 11 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -157,7 +180,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 19570720000110 - HIPOLABOR FARMACEUTICA LTDA | 2 |
 | Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-norepinephrine-1 -->
 
@@ -217,6 +240,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
 | 2026-11-24 | Removido: “Entre os demais constam produtos como Hyponor, Noradrem, Epikabi (vasoconstritores) e Xylestesin e Xylestesin com norepinefrina…” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

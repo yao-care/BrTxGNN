@@ -69,6 +69,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-vildagliptin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Vildagliptin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01679899](https://clinicaltrials.gov/study/NCT01679899) | Effect of Anti-diabetic Drugs on Bone Metabolism and Glycemic Variability | Phase 4 | Completed | 56 | Centro de Diabetes Curitiba | 2012-12 – 2015-10 |
+| [NCT02145611](https://clinicaltrials.gov/study/NCT02145611) | Vildagliptin vs. Glibenclamide in Endothelial Function in Type 2 Diabetes and Hypertension | Phase 4 | Completed | 50 | Fundação Faculdade Regional de Medicina de São José do Rio Preto | 2013-07 – 2016-05 |
+| [NCT01827280](https://clinicaltrials.gov/study/NCT01827280) | Acute and Short-term Chronic Effects of Galvus (Vildagliptin) in Diabetes Type 2 Obese Women | Phase 4 | Completed | 40 | Laboratory for Clinical and Experimental Research on Vascular Biology | 2013-04 – 2016-11 |
+| [NCT01867502](https://clinicaltrials.gov/study/NCT01867502) | Effects of Vildagliptin Versus Glibenclamide on Glycemia After Exercise in Patients With Type 2 Diabetes | Phase 4 | Unknown | 20 | Hospital de Clínicas de Porto Alegre Porto Alegre | 2014-04 – 2015-08 |
+| [NCT01559025](https://clinicaltrials.gov/study/NCT01559025) | Evaluation of Vildagliptin (Galvus®) as add-on to Insulin in New-onset Type 1 Diabetes Mellitus | Phase 3 | Unknown | 44 | Federal University of São Paulo | 2014-03 – 2017-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-vildagliptin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -114,7 +133,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 36 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vildagliptin têm 36 registros: 28 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vildagliptin têm 36 registros: 28 vigente(s) e 8 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -131,7 +150,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 48344725000719 - ALTHAIA S.A. INDUSTRIA FARMACEUTICA | 2 |
 | Empresa detentora | mais 11 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-vildagliptin-1 -->
 
@@ -161,6 +180,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

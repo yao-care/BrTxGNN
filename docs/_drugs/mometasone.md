@@ -69,6 +69,25 @@ Há, porém, uma ressalva importante: não existem dados de estudos específicos
 | [40821495](https://pubmed.ncbi.nlm.nih.gov/40821495/) | 2025 | Relato de caso | Proceedings (Baylor Univ. Med. Center) | Pseudolinfoma cutâneo refratário em mulher de 62 anos; sem resposta a mometasona e tacrolimo, tratado com tapinarof |
 | [25442255](https://pubmed.ncbi.nlm.nih.gov/25442255/) | 2015 | Relato de caso | J Cutan Pathol | Micose fungoide infantil com imunofenótipo citotóxico CD8+ CD56+ em menino de 11 anos; não avalia mometasona |
 
+<!-- review:begin br-lt-20261225-mometasone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mometasone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04271007](https://clinicaltrials.gov/study/NCT04271007) | Comparative Study:Topison (Mometasone Furoate) Versus Two Others Mometasone Furoates | Phase 4 | Completed | 32 | Dr Sérgio Sckalka | 2020-11-23 – 2023-07-10 |
+| [NCT01372865](https://clinicaltrials.gov/study/NCT01372865) | A Clinical Trial About Treatment of Mild to Moderate Persistent Alergic Rhinnitis With Test or Reference Mometasone (PUMA) | Phase 3 | Completed | 364 | IMA Brasil - Instituto de Pesquisa Clínica e Medicina Avançada | 2012-06 – 2013-03 |
+| [NCT06834347](https://clinicaltrials.gov/study/NCT06834347) | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic R… | Phase 3 | Active Not Recruiting | 231 | Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto- Site Number : 0760002 · Centro Internacional de Pesquisa Clínica (CIPES)- Site Number : 0760005 · Hospital Israelita Albert Einstein- Site Number : 0760001 | 2025-02-12 – 2027-03-26 |
+| [NCT06834360](https://clinicaltrials.gov/study/NCT06834360) | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic R… | Phase 3 | Active Not Recruiting | 216 | Private Practice - Dr. Nelson Rosário- Site Number : 0760001 · Centro de Pesquisa Clínica de Marília - CPCLIM- Site Number : 0760002 · Fundação Faculdade Regional de Medicina de São José do Rio Preto- Site Number : 0760005 e mais 1 | 2025-02-06 – 2027-02-17 |
+| [NCT00975741](https://clinicaltrials.gov/study/NCT00975741) | Efficacy and Safety of Two Dry Power Inhalers (DPIs) Used for the Application of Mometasone in the Treatment of Asthma | Phase 3 | Completed | 97 | Hospital Universitário da Universidade Federal de Juíz de Fora · UNIRIO · Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo e mais 2 | 2002-10 – 2003-08 |
+| [NCT00941798](https://clinicaltrials.gov/study/NCT00941798) | Safety of QMF149 Twisthaler® in Adolescent and Adult Patients With Asthma | Phase 2 | Completed | 2283 | Novartis Investigative Site | 2009-07 – 2011-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mometasone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento é comercializado no Brasil: há registros vigentes e cancelados (números atualizados no resumo rápido).
@@ -128,7 +147,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 58 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mometasone têm 58 registros: 26 vigentes e 32 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mometasone têm 58 registros: 26 vigente(s) e 32 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -150,7 +169,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 3 |
 | Empresa detentora | mais 5 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mometasone-1 -->
 
@@ -200,6 +219,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “(Exibidos os 5 primeiros de 9 registros cancelados.)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 26 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

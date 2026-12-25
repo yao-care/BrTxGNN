@@ -76,6 +76,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-ivosidenib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ivosidenib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06127407](https://clinicaltrials.gov/study/NCT06127407) | Ivosidenib in Participants With Locally Advanced or Metastatic Conventional Chondrosarcoma Untreated or Previously Treated With 1 or 2 Systemic Treatm… | Phase 3 | Recruiting | 156 | Liga Norte Riograndense Contra O Cancer · Hospital de Amor - Barretos · Hospital Das Clínicas Da Ufmg e mais 7 | 2024-07-09 – 2030-11-26 |
+| [NCT03173248](https://clinicaltrials.gov/study/NCT03173248) | Study of AG-120 (Ivosidenib) vs. Placebo in Combination With Azacitidine in Participants With Previously Untreated Acute Myeloid Leukemia With an IDH1… | Phase 3 | Active Not Recruiting | 146 | Unicamp Universidade Estadual de Campinas · Hospital Amaral Carvalho · Instituto Nacional de Cancer e mais 3 | 2017-06-26 – 2027-06-30 |
+| [NCT06465953](https://clinicaltrials.gov/study/NCT06465953) | Ivosidenib (IVO) Monotherapy and Azacitidine (AZA) Monotherapy in Patients With Hypomethylating Agent (HMA) Naive Myelodysplastic Syndromes (MDS) With… | Phase 3 | Recruiting | 48 | Liga Paranaense de Combate ao Câncer - Hospital Erasto Gaertner · Centro de Pesquisa Clínica - Hospital Nove de Julho · Real E Benemérita Associação Portuguesa de São Paulo e mais 5 | 2024-12-03 – 2028-12-01 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Hospital Sao Rafael - HSR · Hospital Nossa Senhora da Conceicao · Hospital de Cancer de Barretos e mais 2 | 2018-07-10 – 2024-11-07 |
+| [NCT06501625](https://clinicaltrials.gov/study/NCT06501625) | Ivosidenib Plus Durvalumab and Gemcitabine/Cisplatin as First-Line Therapy in Participants With Locally Advanced or Metastatic Cholangiocarcinoma With… | Phase 1/2 | Active Not Recruiting | 55 | Hospital de Amor - Barretos · Oncoclinicas Mg · CIONC e mais 1 | 2024-12-16 – 2027-09-13 |
+| [NCT07006688](https://clinicaltrials.gov/study/NCT07006688) | A Study of an IDH1m Inhibitor in Participants With IDH1-Mutated Malignancies and Hepatic or Renal Impairment | Phase 1 | Recruiting | 30 | Hospital de Base de Sao Jose do Rio Preto · Instituto do Cancer do Estado de Sao Paulo | 2026-01-14 – 2028-08-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ivosidenib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -100,7 +119,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivosidenib têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivosidenib têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -109,7 +128,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 42374207000176 - LABORATÓRIOS SERVIER DO BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ivosidenib-1 -->
 
@@ -151,7 +170,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tibsovo (ivosidenib) prescribing information, Servier Pharmaceutical LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 1 registro válido de 1.“ → „Além disso, o medicamento tem registro na ANVISA (situação e números atualizados no resumo“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

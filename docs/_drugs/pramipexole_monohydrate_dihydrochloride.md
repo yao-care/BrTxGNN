@@ -80,6 +80,24 @@ Nenhuma publicação estuda diretamente o TDAH como alvo de tratamento com prami
 | [24992083](https://pubmed.ncbi.nlm.nih.gov/24992083/) | 2014 | Estudo clínico (outro fármaco) | Clinical Neuropharmacology | Piribedil versus pramipexol e ropinirol na vigilância em doença de Parkinson; sem relação direta com TDAH |
 | [38649244](https://pubmed.ncbi.nlm.nih.gov/38649244/) | 2024 | Relato de caso | BMJ Case Reports | Hipocalemia por consumo excessivo de refrigerante de cola em paciente com TDAH que usava pramipexol; sem relevância terapêutica |
 
+<!-- review:begin br-lt-20261225-pramipexole_monohydrate_dihydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pramipexole Monohydrate Dihydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05763121](https://clinicaltrials.gov/study/NCT05763121) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma. | Phase 3 | Terminated | 1061 | Research Site 20055-012 · Research Site 20055-004 · Research Site 20055-014 e mais 9 | 2023-01-30 – 2025-12-08 |
+| [NCT05813288](https://clinicaltrials.gov/study/NCT05813288) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma (EXHALE-3) | Phase 3 | Terminated | 654 | Research Site 30055-036 · Research Site 30055-021 · Research Site 30055-035 e mais 1 | 2023-03-27 – 2025-12-08 |
+| [NCT05748600](https://clinicaltrials.gov/study/NCT05748600) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Eosinophilic Asthma | Phase 3 | Active Not Recruiting | 600 | Research Site 40055-015 · Research Site 40055-007 · Research Site 40055-011 e mais 10 | 2023-01-30 – 2025-12 |
+| [NCT06388889](https://clinicaltrials.gov/study/NCT06388889) | Phase III Long-Term Extension Study With Dexpramipexole | Phase 3 | Terminated | 509 | Research Site 20055-007 · Research Site 20055-004 · Research Site 20055-010 e mais 4 | 2024-06-12 – 2025-12-08 |
+| [NCT06705478](https://clinicaltrials.gov/study/NCT06705478) | Pramipexole Versus Escitalopram to Treat Major Depressive Disorder (MDD) and Comorbid MDD With Mild Neurocognitive Disorder (MND) in Persons With HIV | Phase 2 | Suspended | 186 | Instituto de Pesquisas em AIDS do Rio Grande do Sul - IPARGS CRS · Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2026-04-23 – 2028-11-17 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pramipexole_monohydrate_dihydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -112,13 +130,13 @@ Os dados compilados registram 17 registros, dos quais 16 válidos e 1 cancelado.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pramipexole Monohydrate Dihydrochloride têm 17 registros: 16 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pramipexole Monohydrate Dihydrochloride têm 17 registros: 16 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIPARKINSONIANOS | 16 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pramipexole_monohydrate_dihydrochloride-1 -->
 
@@ -149,6 +167,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

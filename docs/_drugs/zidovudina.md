@@ -84,6 +84,29 @@ Os estudos abaixo são os mais relevantes entre os disponíveis. Todos são pré
 | [24777106](https://pubmed.ncbi.nlm.nih.gov/24777106/) | 2014 | Estudo animal | Antimicrob Agents Chemother | Terapia antirretroviral intensificada melhorou a cinética de queda viral em macacos infectados com RT-SHIV |
 | [11020686](https://pubmed.ncbi.nlm.nih.gov/11020686/) | 2000 | Revisão | Ann Emerg Med | Profilaxia pós-exposição ao HIV, com apoio indireto de estudos em animais |
 
+<!-- review:begin br-lt-20261225-zidovudina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Zidovudina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS · Hospital Nossa Senhora da Conceicao | 2005-05 – 2010-05 |
+| [NCT01618305](https://clinicaltrials.gov/study/NCT01618305) | Evaluating the Response to Two Antiretroviral Medication Regimens in HIV-Infected Pregnant Women, Who Begin Antiretroviral Therapy Between 20 and 36 W… | Phase 4 | Completed | 408 | SOM Federal University Minas Gerais Brazil NICHD CRS · Univ. Caxias do Sul Brazil NICHD CRS · Hospital Nossa Senhora da Conceicao NICHD CRS e mais 4 | 2013-09-05 – 2018-12-11 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT00099359](https://clinicaltrials.gov/study/NCT00099359) | Trial of Three Neonatal Antiretroviral Regimens for Prevention of Intrapartum HIV Transmission | Phase 3 | Completed | 1735 | Federal University of Minas Gerais (UFMG) · Universidade de Sao Paulo (USP) , MD · Hospital Fêmina S.A. Unidade Perinatal de Transmissão Vertical e mais 5 | 2004-02 – 2011-02 |
+| [NCT00098293](https://clinicaltrials.gov/study/NCT00098293) | Trial of Maraviroc (UK-427,857) in Combination With Zidovudine/Lamivudine Versus Efavirenz in Combination With Zidovudine/Lamivudine | Phase 3 | Completed | 916 | Pfizer Investigational Site | 2004-11 – 2012-12 |
+| [NCT01352715](https://clinicaltrials.gov/study/NCT01352715) | Study of Options for Second-Line Effective Combination Therapy (SELECT) | Phase 3 | Completed | 515 | Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2012-03-13 – 2014-10-29 |
+| [NCT00017719](https://clinicaltrials.gov/study/NCT00017719) | Combination Treatment With and Without Protease Inhibitors for Women Who Begin Therapy for HIV Infection During Pregnancy | Phase 3 | Completed | 440 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hosp. dos Servidores Rio de Janeiro NICHD CRS · Hosp. dos Servidores do Estado CRS | 2002-05 – 2006-03 |
+| [NCT00004852](https://clinicaltrials.gov/study/NCT00004852) | Safety and Effectiveness of Lamivudine When Given Once a Day Versus Twice a Day in Combination With Other Anti-HIV Drugs in HIV-Infected Adults Who Ha… | Phase 2 | Completed | – | Universidade de Campinas · Hosp Evandro Chagas Fioernz · Hosp Univ Clementino Fraga Filho e mais 2 | 1999-09 |
+| [NCT00608569](https://clinicaltrials.gov/study/NCT00608569) | Determining the Effects of Observed and Self-Administered Drug Regimens in HIV Infected Adults | N/A | Completed | 529 | Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2009-03 – 2012-09 |
+| [NCT00002033](https://clinicaltrials.gov/study/NCT00002033) | A Third-Party Blinded, Placebo Controlled Comparative Study of AS-101 Administered Intravenously in HIV Positive Patients With Advanced Disease | N/A | Completed | – | Escola Paulista De-Medicina · Faculdade De-Ciencias Medica Da · Hosp De-Servidor Publico Estadual e mais 1 | – |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-zidovudina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de zidovudina isolada e em combinação com lamivudina. Os registros locais compilados não trazem texto de indicação aprovada nem forma farmacêutica. A lista abaixo mostra apenas os registros válidos de produtos de componente único.
@@ -131,7 +154,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zidovudina têm 37 registros: 5 vigentes e 32 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zidovudina têm 37 registros: 5 vigente(s) e 32 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -145,7 +168,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP | 1 |
 | Empresa detentora | 10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIG | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-zidovudina-1 -->
 
@@ -177,6 +200,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

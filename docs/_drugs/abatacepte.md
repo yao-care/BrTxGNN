@@ -85,6 +85,31 @@ Entretanto, a espondilite anquilosante é conduzida principalmente pelos eixos d
 | [29278210](https://pubmed.ncbi.nlm.nih.gov/29278210/) | 2017 | Review | Curr Pharm Biotechnol | Biológicos em artrites inflamatórias, incluindo espondilite anquilosante |
 | [33596386](https://pubmed.ncbi.nlm.nih.gov/33596386/) | 2022 | Série de casos | Ocul Immunol Inflamm | Uveíte induzida por biológicos; sem avaliação de eficácia na espondilite anquilosante |
 
+<!-- review:begin br-lt-20261225-abatacepte-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Abatacepte como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00559585](https://clinicaltrials.gov/study/NCT00559585) | Methotrexate-Inadequate Response Study | Phase 3 | Completed | 2492 | Local Institution | 2008-01 – 2014-09 |
+| [NCT04593940](https://clinicaltrials.gov/study/NCT04593940) | Immune Modulators for Treating COVID-19 | Phase 3 | Completed | 1971 | Hospital Brasília · Hospital Felício Rocho · Instituto DOR de Ensino e Pesquisa Hospital Glória D'Or e mais 4 | 2020-10-15 – 2022-03-05 |
+| [NCT00122382](https://clinicaltrials.gov/study/NCT00122382) | Remission and Joint Damage Progression in Early Rheumatoid Arthritis | Phase 3 | Completed | 1052 | Local Institution | 2005-07 – 2009-02 |
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Local Institution | 2015-09-03 – 2020-03-19 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT03086343](https://clinicaltrials.gov/study/NCT03086343) | A Phase 3 Study to Compare Upadacitinib to Abatacept in Subjects With Rheumatoid Arthritis on Stable Dose of Conventional Synthetic Disease- Modifying… | Phase 3 | Completed | 657 | CEDOES-Centro de Diagnóstico e Pesquisa da Osteoporose do Espírito Santo LTDA /ID# 155228 · Santa Casa de Belo Horizonte /ID# 154631 · CMiP - Centro Mineiro de Pesquisa Ltda - ME /ID# 154564 e mais 5 | 2017-05-09 – 2023-06-06 |
+| [NCT00410410](https://clinicaltrials.gov/study/NCT00410410) | A Study of Abatacept in Patients With Active Ulcerative Colitis | Phase 3 | Completed | 591 | Local Institution | 2006-12 – 2009-11 |
+| [NCT01350804](https://clinicaltrials.gov/study/NCT01350804) | Efficacy at 24 Weeks and Safety, Tolerability and Long Term Efficacy of Secukinumab (AIN457) in Patients With Active Rheumatoid Arthritis (RA) and an… | Phase 3 | Completed | 551 | Novartis Investigative Site | 2011-09 – 2015-02 |
+| [NCT01860976](https://clinicaltrials.gov/study/NCT01860976) | Efficacy and Safety of Subcutaneous Abatacept in Adults With Active Psoriatic Arthritis | Phase 3 | Completed | 489 | Local Institution | 2013-06-17 – 2020-06-30 |
+| [NCT00406653](https://clinicaltrials.gov/study/NCT00406653) | A Study of Abatacept in Patients With Active Crohn's Disease | Phase 3 | Terminated | 451 | Local Institution | 2006-12 – 2009-11 |
+| [NCT00095147](https://clinicaltrials.gov/study/NCT00095147) | Abatacept and Infliximab in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 3 | Completed | 431 | Local Institution | 2005-02 – 2009-07 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 17 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-abatacepte-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -99,7 +124,7 @@ Entretanto, a espondilite anquilosante é conduzida principalmente pelos eixos d
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Abatacepte têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Abatacepte têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -108,7 +133,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-abatacepte-1 -->
 
@@ -138,7 +163,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | „, comercializada no Brasil sob a marca ORENCIA“ → „; nos dados da ANVISA, consta com a marca ORENCIA“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

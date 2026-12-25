@@ -70,6 +70,27 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-cholecalciferol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cholecalciferol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01632514](https://clinicaltrials.gov/study/NCT01632514) | Vitamin D Deficiency and Postoperative Hypocalcemia | Phase 4 | Unknown | 90 | Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo | 2012-06 – 2017-06 |
+| [NCT02234544](https://clinicaltrials.gov/study/NCT02234544) | Effect of an Inhibitor of Cholesterol Absorption on Vitamin D Levels | Phase 4 | Completed | 52 | Hospital de Clínicas de Porto Alegre | 2014-10 – 2015-04 |
+| [NCT03063190](https://clinicaltrials.gov/study/NCT03063190) | Cholecalciferol Supplementation in Restless Leg Syndrome in Patients With Chronic Kidney Disease | Phase 4 | Withdrawn | 0 | Hospital das Clinicas | 2022-03-31 – 2023-03 |
+| [NCT01974245](https://clinicaltrials.gov/study/NCT01974245) | Supplementation With Cholecalciferol in Dialysis Patients | Phase 2 | Completed | 55 | Federal University of São Paulo | 2012-07 – 2014-07 |
+| [NCT02222649](https://clinicaltrials.gov/study/NCT02222649) | Evaluation of the High Dose Vitamin D3 Supplementation Effect and Influence of Polymorphism VDR Gene on Oxidative Stress and Inflammatory Process in E… | Phase 2 | Unknown | 40 | Program for Attention to Elderly, belonging to the Municipality of João Pessoa | 2014-07 – 2015-09 |
+| [NCT01892748](https://clinicaltrials.gov/study/NCT01892748) | Cholecalciferol Supplementation on Disease Activity, Fatigue and Bone Mass on Juvenile Systemic Lupus Erythematosus. | N/A | Completed | 60 | University of Sao Paulo - School of Medicine | 2012-07 – 2014-02 |
+| [NCT00968734](https://clinicaltrials.gov/study/NCT00968734) | Vitamin D Status After Single Oral Dose of Cholecalciferol in Low Fat Meal Compared to High-fat Meal | N/A | Completed | 30 | Hospital de Clínicas de Porto Alegre | 2009-08 – 2009-10 |
+| [NCT03920397](https://clinicaltrials.gov/study/NCT03920397) | Mesenchymal Stem Cells in Patients With Type 1 Diabetes Mellitus | N/A | Completed | 30 | Clementino Fraga Filho University Hospital of Rio de Janeiro | 2015-03-01 – 2021-05-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cholecalciferol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.
@@ -123,7 +144,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 298 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 72 vigentes e 226 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 72 vigente(s) e 226 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -146,7 +167,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
 | Empresa detentora | mais 31 itens | 48 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 72 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 72 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cholecalciferol-1 -->
 
@@ -183,6 +204,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-11-24 | “Foram identificados pelo menos 20 registros válidos de produtos com colecalciferol isolado, e a lista pode…” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 72 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

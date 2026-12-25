@@ -76,6 +76,23 @@ Como referência indireta, para outra indicação prevista (alopecia areata difu
 |------|-----|------|------|---------|
 | [41714473](https://pubmed.ncbi.nlm.nih.gov/41714473/) | 2026 | Revisão | American Journal of Clinical Dermatology | Revisão narrativa sobre fisiopatologia, avaliação clínica e tratamentos da alopecia androgenética em mulheres; afeta cerca de 50% das mulheres ao longo da vida. Trata de condição diferente e é apenas indireta |
 
+<!-- review:begin br-lt-20261225-dutasteride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dutasteride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00056407](https://clinicaltrials.gov/study/NCT00056407) | "REDUCE" - A Clinical Research Study To Reduce The Incidence Of Prostate Cancer In Men Who Are At Increased Risk | Phase 3 | Completed | 8231 | GSK Investigational Site | 2003-03 – 2009-04 |
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT06264414](https://clinicaltrials.gov/study/NCT06264414) | Efficacy and Safety of the DTT106 in the Treatment of Erectile Dysfunction Associated With Benign Prostatic Hyperplasia | Phase 3 | Not Yet Recruiting | 262 | EMS | 2025-02 – 2027-07 |
+| [NCT04729491](https://clinicaltrials.gov/study/NCT04729491) | EAT-DUTA AndroCoV Trial | Phase 2/3 | Completed | 138 | Corpometria Institute | 2020-06-30 – 2020-10-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dutasteride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos e cancelados (números atualizados no resumo rápido). Principais registros:
@@ -118,7 +135,7 @@ Há registros válidos e cancelados (números atualizados no resumo rápido). Pr
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dutasteride têm 21 registros: 15 vigentes e 6 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dutasteride têm 21 registros: 15 vigente(s) e 6 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -136,7 +153,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dutasteride-1 -->
 
@@ -180,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 13 registros encontram-se válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

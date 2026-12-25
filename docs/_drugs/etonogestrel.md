@@ -71,6 +71,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [33430924](https://pubmed.ncbi.nlm.nih.gov/33430924/) | 2021 | Protocolo de RCT (não relacionado) | Trials | Protocolo de estudo do BIO101 para prevenir deterioração respiratória em pacientes com pneumonia por COVID-19; não aborda etonogestrel nem amenorreia |
 
+<!-- review:begin br-lt-20261225-etonogestrel-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Etonogestrel como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02480647](https://clinicaltrials.gov/study/NCT02480647) | Clinical Trial the Use of Levonorgestrel-releasing Intrauterine System Versus Etonogestrel Implant in Endometriosis | Phase 4 | Completed | 100 | Nelsilene Mota Carvalho | 2016-05 – 2017-08 |
+| [NCT01388582](https://clinicaltrials.gov/study/NCT01388582) | The Effect of Hormonal Contraceptives on Breast-milk Production and Infant Growth | Phase 4 | Completed | 40 | University of Campinas | 2011-04 – 2011-08 |
+| [NCT02594462](https://clinicaltrials.gov/study/NCT02594462) | Contraception in Women With Sickle Cell Disease | Phase 4 | Completed | 29 | Bahiana School of Medicne and Public Health · University of Sao Paulo | 2015-01 – 2019-06 |
+| [NCT02416687](https://clinicaltrials.gov/study/NCT02416687) | Etonogestrel Implant and Postpartum Insertion | Phase 4 | Completed | 24 | Hospital das Clinica de Ribeirao Preto | 2014-03 – 2015-01 |
+| [NCT00828542](https://clinicaltrials.gov/study/NCT00828542) | Safety of the Etonogestrel-releasing Implant During the Puerperium of Healthy Women | N/A | Completed | 40 | University of Sao Paulo | 2007-07 – 2008-02 |
+| [NCT06775626](https://clinicaltrials.gov/study/NCT06775626) | Body Composition and Sport Performance Among Young Female Soccer Players Using Subdermic Etonogestrel | Early Phase 1 | Suspended | 40 | Department of Gynecology of Federal University of São Paulo | 2025-04-01 – 2025-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-etonogestrel-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -104,7 +123,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etonogestrel têm 8 registros: 5 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etonogestrel têm 8 registros: 5 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -117,7 +136,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA | 1 |
 | Empresa detentora | 19136432000152 - EXELTIS LABORATORIO FARMACEUTICO LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-etonogestrel-1 -->
 
@@ -153,6 +172,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados compilados indicam situação de comercialização "Comercializado", com 5 registros “ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

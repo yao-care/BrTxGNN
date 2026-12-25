@@ -92,6 +92,23 @@ Para a previsão de posição 8 (AIJ poliarticular FR-positiva), há uma publica
 |------|-----|------|------|---------|
 | [25057265](https://pubmed.ncbi.nlm.nih.gov/25057265/) | 2014 | Coorte/estudo de segurança (classe AINE) | Pediatric Rheumatology Online Journal | Registro de fase 4 que avaliou a segurança de longo prazo e dados de desenvolvimento em pacientes com AIJ tratados com celecoxibe ou AINEs não seletivos |
 
+<!-- review:begin br-lt-20261225-meloxicam-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Meloxicam como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00042068](https://clinicaltrials.gov/study/NCT00042068) | A Multi-Center Trial to Compare Three Doses of Meloxicam and Placebo in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 1000 | Av Anhanguera 6479 · Rua Ramiro Barcelos 2350 · Boehringer Ingelheim Investigational Site e mais 1 | 2002-06 – 2003-07 |
+| [NCT01147289](https://clinicaltrials.gov/study/NCT01147289) | Efficacy and Safety of Injectable Association of Dexamethasone, Dipyrone and Hydrocobalamin in Lumbar Sciatic Pain | Phase 3 | Completed | 280 | CEDOES · Sociedade Beneficente São Camilo · Instituto De Pesquisa Clínica De Campinas IPECC e mais 3 | 2011-02 – 2012-04 |
+| [NCT00034853](https://clinicaltrials.gov/study/NCT00034853) | Meloxicam [Mobic] in Juvenile Rheumatoid Arthritis (JRA) | Phase 3 | Completed | 180 | 107.235.61 · 107.235.62 · 107.235.60 | 2000-12 |
+| [NCT01587508](https://clinicaltrials.gov/study/NCT01587508) | Study Comparing A New Drug Containing The Combination Meloxicam And Cyclobenzaprine In The Treatment Of Acute Lumbago | Phase 3 | Withdrawn | 0 | CIP Pesquisas Médicas Ltda · Clínica de Ortopedia e Fraturas de Goiânia · Santa Casa de Misericórdia de Belo Horizonte e mais 8 | 2013-05 – 2013-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-meloxicam-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -137,7 +154,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 77 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Meloxicam têm 77 registros: 28 vigentes e 49 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Meloxicam têm 77 registros: 28 vigente(s) e 49 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -155,7 +172,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 02501297000102 - PHARLAB INDÚSTRIA FARMACÊUTICA S.A. | 2 |
 | Empresa detentora | mais 13 itens | 15 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 28 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-meloxicam-1 -->
 
@@ -204,6 +221,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zybic (meloxicam) prescribing information, Redmont Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a1c2d65f-ebb1-48bf-8fa1-c216f7d570ec) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

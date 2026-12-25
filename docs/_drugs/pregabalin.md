@@ -76,6 +76,31 @@ Atualmente não há ensaios clínicos relacionados registrados para a tendinite.
 | [37051935](https://pubmed.ncbi.nlm.nih.gov/37051935/) | 2023 | Relato de caso | Pain Pract | Lesão do nervo cutâneo femoral posterior após maratona, associada a tendinite dos isquiotibiais |
 | [39703364](https://pubmed.ncbi.nlm.nih.gov/39703364/) | 2024 | Pré-clínico (animal) | Adv Pharmacol Pharm Sci | Extrato de *Cissus quadrangularis* na neuropatia induzida por vincristina em ratos; sem relação direta com a pregabalina |
 
+<!-- review:begin br-lt-20261225-pregabalin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pregabalin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00156078](https://clinicaltrials.gov/study/NCT00156078) | A Study To Evaluate Pregabalin In Patients With Painful Diabetic Peripheral Neuropathy (DPN) | Phase 4 | Completed | 450 | Pfizer Investigational Site | 2005-01 – 2007-05 |
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Centro de Pesquisa Clínica do Hospital Universitário da Universidade Federal do Maranhão - CEPEC · Santa Casa de Misericórdia de Belo Horizonte · CMIP-Centro Mineiro de Pesquisa e mais 4 | 2013-10 – 2015-06 |
+| [NCT04495374](https://clinicaltrials.gov/study/NCT04495374) | Oral Pregabalin as Preemptive Analgesia in Abdominal Hysterectomy | Phase 4 | Terminated | 58 | Universidade Federal de Alfenas | 2019-09-02 – 2020-09-30 |
+| [NCT07712913](https://clinicaltrials.gov/study/NCT07712913) | Extended-release Pregabalin for the Treatment of Neuropathic Pain in Patients With Diabetic Peripheral Neuropathy and Postherpetic Neuralgia | Phase 3 | Recruiting | 348 | Cpec Obras Sociais Irmã Dulce · Instituto Anima de Extensão Universitária - Unibh · Centro de Ensino Superior de Vespasiano e mais 12 | 2026-06-18 – 2027-06-01 |
+| [NCT01450163](https://clinicaltrials.gov/study/NCT01450163) | Evaluate The Efficacy and Safety Of Pregabalin In Prevention, Reduction of Oxaliplatin-Induced Painful Neuropathy | Phase 3 | Completed | 200 | Instituto do Câncer do Estado de São Paulo ICESP | 2011-08 – 2014-12 |
+| [NCT04666714](https://clinicaltrials.gov/study/NCT04666714) | Efficacy and Safety of Praga Formulation in the Treatment of Neuropathic Pain | Phase 3 | Recruiting | 136 | Allegisa | 2023-05-15 – 2025-12-31 |
+| [NCT06180707](https://clinicaltrials.gov/study/NCT06180707) | Pregabalin Gel in Reducing Post-operative Tooth Sensitivity Surgery Caused by Bleaching With 35% Hydrogen Peroxide | Phase 3 | Unknown | 75 | Federal University of Pará School of Dentistry | 2024-01-05 – 2024-04-30 |
+| [NCT04173390](https://clinicaltrials.gov/study/NCT04173390) | PREemptive Analgesia With preGABAlin in HEART Surgery | Phase 2 | Unknown | 230 | Hospital João XXIII · Clínica Dom Rodrigo | 2021-03-01 – 2023-11-01 |
+| [NCT04181346](https://clinicaltrials.gov/study/NCT04181346) | Pregabalin for the Prevention of Chemotherapy Induced Nausea and Vomiting | Phase 2 | Unknown | 82 | IBCC Oncologia | 2019-09-01 – 2020-02-28 |
+| [NCT01529190](https://clinicaltrials.gov/study/NCT01529190) | Pregabalin on Interleukin-6 Levels in Living Donor Kidney | Phase 2 | Completed | 40 | Federal University of Sao Paulo | 2011-03 – 2011-12 |
+| [NCT01904097](https://clinicaltrials.gov/study/NCT01904097) | Functional Neuroimaging in Fibromyalgia Patients Receiving tDCS | Phase 2 | Unknown | 34 | Hospital de Clínicas de Porto Alegre | 2013-03 – 2014-12 |
+| [NCT03202459](https://clinicaltrials.gov/study/NCT03202459) | Prophylaxy of Postoperative Nausea and Vomiting in Patients Undergoing Laparoscopic Surgery | N/A | Unknown | 60 | Irmandade da Santa Casa de Misericórdia de São Paulo | 2017-03-02 – 2018-01-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pregabalin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -121,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 87 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 87 registros: 60 vigentes e 27 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 87 registros: 60 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -138,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 3 |
 | Empresa detentora | mais 29 itens | 40 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 60 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 60 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pregabalin-1 -->
 
@@ -192,6 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e a ausência de registro no Brasil limita o acesso” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o fármaco não tem registro no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 60 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

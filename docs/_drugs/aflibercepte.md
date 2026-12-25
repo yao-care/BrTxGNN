@@ -62,6 +62,31 @@ A esotropia é um desvio do alinhamento ocular, causado sobretudo por fatores ne
 
 Apesar da pontuação alta, a injeção intraocular de anti-VEGF não é um tratamento estabelecido para esotropia. A previsão deve ser tratada como hipótese, sem suporte clínico até o momento.
 
+<!-- review:begin br-lt-20261225-aflibercepte-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Aflibercepte como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02033018](https://clinicaltrials.gov/study/NCT02033018) | Aflibercept Intravitreal Injection for Myopic Choroidal Neovascularization | Phase 4 | Unknown | 20 | Instituto de Olhos de Goiania | 2013-10 – 2014-11 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Ribeirão Preto · São Paulo · Minas Gerais | 2008-04 – 2011-08 |
+| [NCT00561470](https://clinicaltrials.gov/study/NCT00561470) | Aflibercept Versus Placebo in Combination With Irinotecan and 5-FU in the Treatment of Patients With Metastatic Colorectal Cancer After Failure of an… | Phase 3 | Completed | 1226 | Sanofi-Aventis Investigational Site Number 076004 · Sanofi-Aventis Investigational Site Number 076005 · Sanofi-Aventis Investigational Site Number 076002 e mais 5 | 2007-11 – 2012-06 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT07705607](https://clinicaltrials.gov/study/NCT07705607) | A Clinical Trial of MK-8748 Compared to Aflibercept in Participants With Diabetic Macular Edema (MK-8748-005) | Phase 3 | Recruiting | 1104 | Instituto Lavinsky de Oftalmologia ( Site 0505) · Centro Brasileiro de Pesquisa Clinica Blumenau ( Site 0506) · Retina Clinic ( Site 0510) | 2026-09-25 – 2029-11-30 |
+| [NCT04757636](https://clinicaltrials.gov/study/NCT04757636) | OPT-302 With Aflibercept in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 998 | COAST Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT07496567](https://clinicaltrials.gov/study/NCT07496567) | A Clinical Trial of EYE201/MK-8748 in People With Macular Degeneration (MK-8748-003) | Phase 2/3 | Recruiting | 960 | Retina Prime · Retinapro · Centro de Ensino e Pesquisa do Instituto de Visao e mais 11 | 2026-04-15 – 2028-07-31 |
+| [NCT03622593](https://clinicaltrials.gov/study/NCT03622593) | A Study to Evaluate the Efficacy and Safety of Faricimab (RO6867461) in Participants With Diabetic Macular Edema | Phase 3 | Completed | 951 | Hospital de Olhos de Aparecida - HOA · Centro Brasileiro de Cirurgia · Hospital das Clinicas - UFRGS e mais 6 | 2018-10-09 – 2023-05-31 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT01571284](https://clinicaltrials.gov/study/NCT01571284) | Safety and Quality of Life Study of Aflibercept in Patients With Metastatic Colorectal Cancer Previously Treated With an Oxaliplatin-Based Regimen | Phase 3 | Completed | 781 | Investigational Site Number 008 · Investigational Site Number 009 · Investigational Site Number 012 e mais 8 | 2012-05-30 – 2017-01-31 |
+| [NCT04740931](https://clinicaltrials.gov/study/NCT04740931) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Macular Edema Secondary to Central Retinal or Hemiretinal Vein Occlusion | Phase 3 | Completed | 729 | Hospital de Olhos de Aparecida - HOA · Hospital das Clinicas - UFRGS · Botelho Hospital da Visao e mais 2 | 2021-03-02 – 2023-07-12 |
+| [NCT03823300](https://clinicaltrials.gov/study/NCT03823300) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Neovascular Age-Related Macular Degeneration (LUCERNE) | Phase 3 | Completed | 658 | Hospital de Olhos de Aparecida - HOA · Universidade Federal de Sao Paulo - UNIFESP*X | 2019-03-11 – 2022-01-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 20 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-aflibercepte-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -95,7 +120,7 @@ A tabela acima traz os registros do medicamento nos dados (situação e números
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aflibercepte têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aflibercepte têm 6 registros: 5 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -110,7 +135,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
 | Empresa detentora | 05452889000161 - CELLTRION HEALTHCARE DISTRIBUICAO DE PRODUTOS FARMACEUTICOS DOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-aflibercepte-1 -->
 
@@ -145,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “(um registro antigo do ZALTRAP, omitido da tabela acima)” → “(um registro antigo do ZALTRAP)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Há 6 registros no total, dos quais 5 estão válidos e 1 cancelado“ → „A tabela acima traz os registros do medicamento nos dados (situação e números atualizados “ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [28598826](https://pubmed.ncbi.nlm.nih.gov/28598826/) | 2017 | Ensaio clínico randomizado | Breast Dis | Estudo duplo-cego controlado por placebo sobre o efeito da **metformina** (não da progesterona) nas alterações fibrocísticas. |
 | [34537861](https://pubmed.ncbi.nlm.nih.gov/34537861/) | 2022 | Revisão | Virchows Arch | Revisão patológica das lesões apócrinas da mama, frequentes em cistos benignos. |
 
+<!-- review:begin br-lt-20261225-progesterone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Progesterone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01031017](https://clinicaltrials.gov/study/NCT01031017) | Prophylactic Administration of Natural Progesterone in the Prevention of Preterm Delivery in Twin Pregnancies | Phase 4 | Completed | 390 | Hospital das Clinicas | 2007-06 – 2014-06 |
+| [NCT02511574](https://clinicaltrials.gov/study/NCT02511574) | Comparison Between Natural Progesterone and Vaginal Pessary for the Prevention of Spontaneous Preterm Birth | Phase 4 | Completed | 203 | Hospital das Clínicas da Faculdade de Medicina da USP | 2015-08-03 – 2023-08-30 |
+| [NCT04209543](https://clinicaltrials.gov/study/NCT04209543) | Estetrol for the Treatment of Moderate to Severe Vasomotor Symptoms in Postmenopausal Women (E4Comfort Study I) | Phase 3 | Completed | 1570 | Centro De Medicina Reprodutiva Ltda - Clinica Origen · Faculdade de Medicina de Botucatu - UNESP · Centro De Pesquisa Clinica Do Brasil e mais 22 | 2019-12-30 – 2024-02-08 |
+| [NCT03058536](https://clinicaltrials.gov/study/NCT03058536) | Progesterone and Cervical Pessary in Twins | Phase 2/3 | Unknown | 312 | Hospital das Clinicas da FMUSP | 2017-02-21 – 2019-03 |
+| [NCT00422526](https://clinicaltrials.gov/study/NCT00422526) | Progesterone for Prevention of Preterm Birth in Women With Short Cervix: Randomized Controlled Trial | Phase 3 | Completed | 250 | Hospital do Servidor Publico Estadual-FMO | 2003-09 – 2006-11 |
+| [NCT02467673](https://clinicaltrials.gov/study/NCT02467673) | Nanoparticulate Versus Micronized Steroids Delivery for Transdermal Hormone Replacement Therapy | Phase 2 | Completed | 185 | Gynelogical Center · University Potiguar · Marco Botelho | 2012-01 – 2012-07 |
+| [NCT04128436](https://clinicaltrials.gov/study/NCT04128436) | The Effect of Luteal Blood Progesterone Levels on Ongoing Pregnancy Rates | N/A | Completed | 340 | Androfert | 2019-01-01 – 2022-08-11 |
+| [NCT01432028](https://clinicaltrials.gov/study/NCT01432028) | Pharmacogenetic Study of Different Hormone Therapies in Recent Menopause Women | N/A | Completed | 90 | Hospital de Clínicas de Porto Alegre | 2007-03 – 2011-04 |
+| [NCT04453332](https://clinicaltrials.gov/study/NCT04453332) | Effects of Hormone Replacement Therapy on Cardiovascular Risk and Body Composition Parameters | N/A | Unknown | 60 | Hospital de Clínicas de Porto Alegre | 2015-10-09 – 2021-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-progesterone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 A progesterona está comercializada no Brasil, com 7 registros válidos e 9 cancelados, num total de 16.
@@ -118,7 +140,7 @@ A progesterona está comercializada no Brasil, com 7 registros válidos e 9 canc
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Progesterone têm 16 registros: 7 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Progesterone têm 16 registros: 7 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -132,7 +154,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33069212000184 - MERCK S/A | 1 |
 | Empresa detentora | 19136432000152 - EXELTIS LABORATORIO FARMACEUTICO LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-progesterone-1 -->
 
@@ -167,6 +189,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
 | 2026-11-24 | Removido: “Abaixo estão cinco dos registros válidos de produto de princípio ativo único.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

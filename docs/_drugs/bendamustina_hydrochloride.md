@@ -95,6 +95,31 @@ Foram selecionados os ensaios mais relevantes (no máximo 10):
 | [41132246](https://pubmed.ncbi.nlm.nih.gov/41132246/) | 2025 | Diretriz | HemaSphere | Diretrizes europeias (EHA-EU MCL) para diagnóstico e tratamento |
 | [26755518](https://pubmed.ncbi.nlm.nih.gov/26755518/) | 2016 | Revisão | J Clin Oncol | Revisão sobre linfoma do manto, citando os benefícios de bendamustina e rituximabe de manutenção em pacientes mais velhos |
 
+<!-- review:begin br-lt-20261225-bendamustina_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Bendamustina Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | NOHC - Núcleo de Oncologia e Hematologia do Ceará · Hospital das Clinicas - UFRGS · Hospital Amaral Carvalho | 2019-02-26 – 2023-01-25 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | DF Star /ID# 260844 · Oncocentro de Minas Gerais /ID# 260973 · Hospital Erasto Gaertner /ID# 260871 e mais 7 | 2024-02-05 – 2037-11 |
+| [NCT01905943](https://clinicaltrials.gov/study/NCT01905943) | A Safety and Efficacy Study of Obinutuzumab Alone or in Combination With Chemotherapy in Participants With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 979 | Hospital das Clinicas - UFRGS · Hospital de Cancer de Barretos · Hospital Amaral Carvalho e mais 5 | 2013-11-04 – 2018-10-08 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | Ensino e Terapia de Inovacao Clinica Amo (Etica) · Instituto Mario Pena de Ensino Pesquisa e Inovacao · Liga Norte Riograndense Contra o Cancer e mais 14 | 2023-12-12 – 2029-11-30 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Belo Horizonte · Juiz de Fora · Varginha e mais 8 | 2012-12 – 2015-01 |
+| [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | A Study of BR Alone Versus in Combination With Acalabrutinib in Subjects With Previously Untreated MCL | Phase 3 | Active Not Recruiting | 635 | Research Site | 2017-04-05 – 2027-02-15 |
+| [NCT01611090](https://clinicaltrials.gov/study/NCT01611090) | A Study of Ibrutinib in Combination With Bendamustine and Rituximab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia or Small Lymp… | Phase 3 | Completed | 578 | Rio de Janeiro · Salvador · São Paulo | 2012-09-19 – 2019-01-23 |
+| [NCT02626455](https://clinicaltrials.gov/study/NCT02626455) | Study of Copanlisib in Combination With Standard Immunochemotherapy in Relapsed Indolent Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Terminated | 551 | Centro Integrado de Oncologia de Curitiba · Irmandade da Santa Casa de Misericordia de Porto Alegre \| Hospital Sao Francisco - Centro Medico Pesquisa Clinica Cardiologia · Hospital de Clinicas de Porto Alegre \| Clinical Research Center - Surgery Research Center e mais 7 | 2016-01-06 – 2023-11-10 |
+| [NCT01776840](https://clinicaltrials.gov/study/NCT01776840) | A Study of the Bruton's Tyrosine Kinase Inhibitor Ibrutinib Given in Combination With Bendamustine and Rituximab in Patients With Newly Diagnosed Mant… | Phase 3 | Completed | 523 | Barretos · Goiânia · Porto Alegre e mais 3 | 2013-05-16 – 2024-06-24 |
+| [NCT00877006](https://clinicaltrials.gov/study/NCT00877006) | Study of Bendamustine Hydrochloride and Rituximab (BR) Compared With R-CVP or R-CHOP in the First-Line Treatment of Patients With Advanced Indolent No… | Phase 3 | Completed | 447 | Teva Investigational Site 503 · Teva Investigational Site 504 · Teva Investigational Site 506 e mais 8 | 2009-04-30 – 2012-03-31 |
+| [NCT01974440](https://clinicaltrials.gov/study/NCT01974440) | A Study of PCI-32765 (Ibrutinib) in Combination With Either Bendamustine and Rituximab or Rituximab, Cyclophosphamide, Doxorubicin, Vincristine, and P… | Phase 3 | Completed | 403 | Porto Alegre · Rio de Janeiro · Salvador e mais 1 | 2014-01-31 – 2023-06-21 |
+| [NCT06911502](https://clinicaltrials.gov/study/NCT06911502) | A Study to Compare the Efficacy and Safety of Golcadomide in Combination With Rituximab (Golca + R) vs Investigator's Choice in Participants With Rela… | Phase 3 | Recruiting | 400 | Local Institution - 0159 · Local Institution - 0088 · Local Institution - 0087 e mais 4 | 2025-07-28 – 2030-07-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 20 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-bendamustina_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -124,13 +149,13 @@ Foram selecionados os ensaios mais relevantes (no máximo 10):
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bendamustina Hydrochloride têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bendamustina Hydrochloride têm 6 registros: 5 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-bendamustina_hydrochloride-1 -->
 
@@ -161,6 +186,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “A lista abaixo mostra 5 dos 6 registros. O sexto, RIBOMUSTIN (nº 112363413), está cancelado.” → “O registro RIBOMUSTIN (nº 112363413) está cancelado.” | Não aparece mais após a regeneração do relatório (2026-12-22: 報告重產（或頁面因報告中止下架）後原句已不在頁面; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

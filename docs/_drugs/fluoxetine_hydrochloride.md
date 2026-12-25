@@ -81,6 +81,27 @@ Nenhuma das publicações avalia a fluoxetina especificamente no transtorno de p
 | [21371699](https://pubmed.ncbi.nlm.nih.gov/21371699/) | 2011 | Coorte | Comprehensive Psychiatry | Características de depressão iniciada na infância, adolescência ou idade adulta; indireto |
 | [26703328](https://pubmed.ncbi.nlm.nih.gov/26703328/) | 2016 | Revisão | J Dev Behav Pediatr | Caso clínico sobre diagnósticos psiquiátricos e síndrome dos ovários policísticos; indireto |
 
+<!-- review:begin br-lt-20261225-fluoxetine_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Fluoxetine Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00680602](https://clinicaltrials.gov/study/NCT00680602) | Group Cognitive Behavioral Therapy Versus Fluoxetine for Obsessive-Compulsive Disorder: a Practical Trial | Phase 4 | Completed | 158 | Institute of Psychiatry, Clinics Hospital, University of São Paulo Medical School | 2006-01 – 2008-09 |
+| [NCT00466609](https://clinicaltrials.gov/study/NCT00466609) | Using Drug Augmentation to Treat Obsessive Compulsive Disorder Patients Who Did Not Respond to Previous Treatment | Phase 4 | Completed | 54 | Institute of Psychiatry | 2007-05 – 2010-04 |
+| [NCT04727424](https://clinicaltrials.gov/study/NCT04727424) | Repurposed Approved and Under Development Therapies for Patients With Early-Onset COVID-19 and Mild Symptoms | Phase 3 | Unknown | 7819 | CARDRESEARCH - Cardiologia Assistencial e de Pesquisa · City of Betim · City of Brumadinho e mais 9 | 2021-01-19 – 2024-07-01 |
+| [NCT05041907](https://clinicaltrials.gov/study/NCT05041907) | Finding Treatments for COVID-19: A Trial of Antiviral Pharmacodynamics in Early Symptomatic COVID-19 (PLATCOV) | Phase 2 | Recruiting | 3800 | Universidade Federal de Minas Gerais | 2021-09-30 – 2027-01 |
+| [NCT06898606](https://clinicaltrials.gov/study/NCT06898606) | Psilocybe Cubensis Mushrooms With or Without Fluoxetine for Refractory Depression | Phase 1/2 | Recruiting | 24 | Federal University of Latin American Integration | 2024-09-05 – 2026-11-20 |
+| [NCT03072264](https://clinicaltrials.gov/study/NCT03072264) | Randomized Clinical Trial of a Mindfulness Based Intervention in Generalized Anxiety Disorder | N/A | Completed | 200 | Hospital de Clínicas de Porto Alegre | 2016-10 – 2018-12 |
+| [NCT01148316](https://clinicaltrials.gov/study/NCT01148316) | Developing Adaptive Treatment Strategies for Children and Adolescents With Obsessive-compulsive Disorder. | N/A | Completed | 144 | Institue of Psychiatry - Hospital of Clinics - University of São Paulo | 2010-08 – 2013-12 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-fluoxetine_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -118,13 +139,13 @@ A lista de registros pode estar incompleta: há pelo menos 20 registros, e os da
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluoxetine Hydrochloride têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fluoxetine Hydrochloride têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIDEPRESSIVOS | 19 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-fluoxetine_hydrochloride-1 -->
 
@@ -155,6 +176,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: fluoxetine prescribing information, Unit Dose Solutions, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6239d247-c1f6-0a6f-e063-6394a90a4b91) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

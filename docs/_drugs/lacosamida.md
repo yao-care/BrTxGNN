@@ -78,6 +78,24 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [30275630](https://pubmed.ncbi.nlm.nih.gov/30275630/) | 2018 | Relato de caso | Indian Journal of Psychological Medicine | Neutropenia precipitada pela lacosamida em paciente com transtorno bipolar e epilepsia |
 | [38304661](https://pubmed.ncbi.nlm.nih.gov/38304661/) | 2024 | Relato de caso | Cureus | Paciente gestante com transtorno bipolar I e múltiplas comorbidades |
 
+<!-- review:begin br-lt-20261225-lacosamida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lacosamida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01964560](https://clinicaltrials.gov/study/NCT01964560) | A Clinical Study to Investigate the Efficacy and Safety of Lacosamide as an Add on Therapy in Children With Epilepsy With Partial-onset Seizures | Phase 3 | Completed | 540 | Ep0034 158 · Ep0034 150 · Ep0034 154 | 2014-08-13 – 2022-04-13 |
+| [NCT02477839](https://clinicaltrials.gov/study/NCT02477839) | Efficacy and Safety of Lacosamide as Adjunctive Therapy in Subjects ≥1 Month to <4 Years With Partial-onset Seizures | Phase 3 | Completed | 255 | Sp0967 158 · Sp0967 152 · Sp0967 150 e mais 1 | 2015-06-05 – 2020-05-28 |
+| [NCT02408523](https://clinicaltrials.gov/study/NCT02408523) | A Study to Assess the Safety and Efficacy of Lacosamide Versus Placebo (a Pill Without Active Medication) in Patients With Idiopathic Generalised Epil… | Phase 3 | Completed | 242 | Sp0982 181 · Sp0982 180 · Sp0982 186 e mais 4 | 2015-04 – 2019-06 |
+| [NCT02408549](https://clinicaltrials.gov/study/NCT02408549) | Safety and Efficacy of Lacosamide as Additional Therapy in Patients Suffering From Epileptic Tonic-Clonic Seizures | Phase 3 | Completed | 239 | Ep0012 181 · Ep0012 180 · Ep0012 186 e mais 3 | 2015-08-03 – 2023-03-30 |
+| [NCT07412132](https://clinicaltrials.gov/study/NCT07412132) | Evaluation of the Efficacy, Safety, and Tolerability of Lacosamide in Major Depressive Episodes of Bipolar Disorder Types I and II. | Phase 3 | Recruiting | 40 | Instituto de Psiquiatia (IPQ) | 2026-01-09 – 2027-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lacosamida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -114,7 +132,7 @@ Há registros de vários fabricantes, incluindo versões genéricas com o nome d
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lacosamida têm 21 registros: 20 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lacosamida têm 21 registros: 20 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -130,7 +148,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |
 | Empresa detentora | mais 7 itens | 8 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lacosamida-1 -->
 
@@ -164,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vimpat (lacosamide) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

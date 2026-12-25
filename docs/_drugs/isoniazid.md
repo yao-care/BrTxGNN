@@ -83,6 +83,31 @@ Não há ensaios randomizados entre as publicações. Estão listadas abaixo as 
 | [12226788](https://pubmed.ncbi.nlm.nih.gov/12226788/) | 2002 | Relato de caso | Dtsch Med Wochenschr | Artrite reativa crônica com conjuntivite após BCG |
 | [8136810](https://pubmed.ncbi.nlm.nih.gov/8136810/) | 1993 | Série de casos | Rev Rhum | Poliartrite em 4 pacientes tratados com BCG intravesical |
 
+<!-- review:begin br-lt-20261225-isoniazid-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Isoniazid como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01380080](https://clinicaltrials.gov/study/NCT01380080) | REMEMBER: Reducing Early Mortality & Morbidity by Empiric Tuberculosis (TB) Treatment | Phase 4 | Completed | 851 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2011-10 – 2016-04 |
+| [NCT03028129](https://clinicaltrials.gov/study/NCT03028129) | Prevention of Tuberculosis in Prisons | Phase 4 | Terminated | 467 | Roberto Oliveira | 2017-09-04 – 2019-08-10 |
+| [NCT00023452](https://clinicaltrials.gov/study/NCT00023452) | Three Months of Weekly Rifapentine and Isoniazid for M. Tuberculosis Infection | Phase 3 | Completed | 8053 | Universidade Federal do Rio de Janeiro | 2001-06 – 2013-09 |
+| [NCT00317330](https://clinicaltrials.gov/study/NCT00317330) | A Randomized Trial of DOTS Versus Enhanced DOTS for Community Control of Tuberculosis | Phase 3 | Completed | 6400 | Municipal Health Department | 2004-12 – 2005-06 |
+| [NCT00931736](https://clinicaltrials.gov/study/NCT00931736) | Randomized Clinical Trial Comparing 4RIF vs. 9INH for LTBI Treatment-effectiveness | Phase 3 | Completed | 6031 | Universidade Gama Filho, Centro de Ciências Biológicas e da Saúde | 2009-08 – 2017-04 |
+| [NCT03568383](https://clinicaltrials.gov/study/NCT03568383) | Protecting Households On Exposure to Newly Diagnosed Index Multidrug-Resistant Tuberculosis Patients | Phase 3 | Completed | 5832 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2019-06-13 – 2026-11-17 |
+| [NCT01404312](https://clinicaltrials.gov/study/NCT01404312) | Brief Rifapentine-Isoniazid Evaluation for TB Prevention (BRIEF TB) | Phase 3 | Completed | 3000 | Hospital Nossa Senhora da Conceicao CRS · Univ. of Sao Paulo Brazil NICHD CRS · Hospital Federal dos Servidores do Estado NICHD CRS e mais 3 | 2012-05-23 – 2017-11-14 |
+| [NCT00170209](https://clinicaltrials.gov/study/NCT00170209) | Rifampin Versus Isoniazid for the Treatment of Latent Tuberculosis Infection in Children (P4v9) | Phase 3 | Completed | 844 | Universidade Gama Filho, Centro de Ciências Biológicas e da Saúde | 2011-08 – 2015-05 |
+| [NCT00130247](https://clinicaltrials.gov/study/NCT00130247) | Tuberculosis Treatment Shortening Trial | Phase 3 | Completed | 394 | Universidade Federal do Espirito Santo - Duke Hubert-Yeargan Center | 2002-04-08 – 2008-11-28 |
+| [NCT07595042](https://clinicaltrials.gov/study/NCT07595042) | A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB) | Phase 2 | Not Yet Recruiting | 900 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS (Site #: 12101) · Instituto de Pesquisas em AIDS do Rio Grande do Sul - IPARGS CRS (Site # 12201) | 2027-06-30 – 2030-10-23 |
+| [NCT00144417](https://clinicaltrials.gov/study/NCT00144417) | TBTC Study 28: Moxifloxacin Versus Isoniazid for TB Treatment | Phase 2 | Completed | 433 | Hopital Universitario Clementino Fraga Filho | 2006-02 – 2007-12 |
+| [NCT06192160](https://clinicaltrials.gov/study/NCT06192160) | Trial of Novel Regimens for the Treatment of Pulmonary Tuberculosis | Phase 2 | Suspended | 341 | 12201, Instituto de Pesquisas em AIDS do Rio Grande do Sul - IPARGS CRS · 12101, Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2025-03-11 – 2028-01-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 19 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-isoniazid-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Dos 29 registros, 6 estão válidos no Brasil; o medicamento é comercializado.
@@ -127,7 +152,7 @@ Dos 29 registros, 6 estão válidos no Brasil; o medicamento é comercializado.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Isoniazid têm 29 registros: 6 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Isoniazid têm 29 registros: 6 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -141,7 +166,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 00394429009914 - LABORATORIO QUIMICO FARMACEUTICO DA AERONAUTICA | 1 |
 | Empresa detentora | 00394502007157 - LABORATÓRIO FARMACÊUTICO DA MARINHA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-isoniazid-1 -->
 
@@ -183,6 +208,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 6 registros válidos de 6.“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

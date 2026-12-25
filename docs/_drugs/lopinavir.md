@@ -73,6 +73,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [17350308](https://pubmed.ncbi.nlm.nih.gov/17350308/) | 2007 | Estudo pré-clínico em animais | Microbes and Infection | Construção de um SHIV com gene da protease do HIV-1, replicado em macacos rhesus; proposto como ferramenta para testar inibidores de protease in vivo |
 | [12951220](https://pubmed.ncbi.nlm.nih.gov/12951220/) | 2003 | Estudo pré-clínico em animais | Journal of Virological Methods | Macacos infectados com SHIV 89.6P tratados por via oral com AZT, 3TC e lopinavir/ritonavir por 28 dias; avaliação do efeito sobre o subtipo de células CD8 |
 
+<!-- review:begin br-lt-20261225-lopinavir-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lopinavir como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00160849](https://clinicaltrials.gov/study/NCT00160849) | Lopinavir/r Monotherapy as Maintenance Therapy After Long Term Viral Suppression | Phase 4 | Completed | 60 | Hospital Geral de Nova Iguaçu · Projeto Praça Onze | 2004-08 – 2007-03 |
+| [NCT00605098](https://clinicaltrials.gov/study/NCT00605098) | Pharmacokinetics of the Tablet Formulation of Lopinavir/r as Standard and Increased Dosage During Pregnancy | Phase 4 | Completed | 60 | Hospital Geral de Nova Iguaçu (HGNI) · Hospital dos Servidores do Estado · Instituto de Pesquisa Clínica Evandro Chagas | 2008-02 – 2012-07 |
+| [NCT00771498](https://clinicaltrials.gov/study/NCT00771498) | An Evaluation of the Pharmacological Interaction of Lopinavir/r and Rifampin | Phase 4 | Completed | 30 | University of Espirito Santo · Instituto de Pesquisa Clinica Evandro Chagas (IPEC) · Instituto Oswaldo Cruz (IOC) | 2008-11 – 2012-12 |
+| [NCT01700790](https://clinicaltrials.gov/study/NCT01700790) | Pharmacokinetic Study of Super-boosted Lopinavir/Ritonavir Given With Rifampin | Phase 4 | Terminated | 9 | Instituto Nacional de Infectologia Evandro Chagas - Fiocruz(INI), Laboratorio de Pesquisa Clinica em Micobacterioses(LAPCLINTB) | 2016-02 – 2018-12-31 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT04403100](https://clinicaltrials.gov/study/NCT04403100) | Hydroxychloroquine and Lopinavir/ Ritonavir to Improve the Health of People With COVID-19: "The Hope Coalition - 1" | Phase 3 | Unknown | 1968 | CARDRESEARCH - Cardiologia Assistencial e de Pesquisa · Pontificia Universidade Catolica de Minas Gerais · Fundo Municipal de Saúde de Betim e mais 1 | 2020-06-03 – 2021-02-01 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Hosp Evandro Chagas Fioernz · Castelo · Fundacao Zerbini Casa Da Aids e mais 2 | 1999-03 |
+| [NCT01352715](https://clinicaltrials.gov/study/NCT01352715) | Study of Options for Second-Line Effective Combination Therapy (SELECT) | Phase 3 | Completed | 515 | Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2012-03-13 – 2014-10-29 |
+| [NCT04364022](https://clinicaltrials.gov/study/NCT04364022) | Efficacy of Pragmatic Same-day COVID-19 Ring Prophylaxis for Adult Individuals Exposed to SARS-CoV-2 in Switzerland | Phase 3 | Completed | 326 | Instituto Nacional de Infectiologia Evandro Chagas, Fiocruz | 2020-04-23 – 2021-03-24 |
+| [NCT00004581](https://clinicaltrials.gov/study/NCT00004581) | A Study to Compare Two Anti-HIV Drug Combinations in HIV-Infected Patients Who Have Previously Received Anti-HIV Treatment | Phase 3 | Completed | 300 | Hosp Evandro Chagas Fioernz · Castelo · Fundacao Zerbini Casa Da Aids e mais 2 | – |
+| [NCT01172535](https://clinicaltrials.gov/study/NCT01172535) | A Phase II/III Trial of Lopinavir/Ritonavir Dosed According to the WHO Pediatric Weight Band Dosing Guidelines | Phase 2/3 | Completed | 97 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hosp. Santa Casa Porto Alegre Brazil NICHD CRS · Hospital Federal dos Servidores do Estado NICHD CRS e mais 4 | 2010-11 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 18 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lopinavir-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -90,7 +115,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lopinavir têm 4 registros: 2 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lopinavir têm 4 registros: 2 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -101,7 +126,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
 | Empresa detentora | 15800545000150 - ABBVIE FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lopinavir-1 -->
 
@@ -136,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

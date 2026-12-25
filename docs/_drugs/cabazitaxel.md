@@ -81,6 +81,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [30521787](https://pubmed.ncbi.nlm.nih.gov/30521787/) | 2019 | Pré-clínico | Chem Phys Lipids | Lipossomas com cabazitaxel e timoquinona como combinação sinérgica contra câncer de mama |
 | [33360926](https://pubmed.ncbi.nlm.nih.gov/33360926/) | 2021 | Pré-clínico | Colloids Surf B | Carreadores lipídicos nanoestruturados com cabazitaxel testados em linhagens de câncer de mama |
 
+<!-- review:begin br-lt-20261225-cabazitaxel-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cabazitaxel como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01649635](https://clinicaltrials.gov/study/NCT01649635) | Study of Cabazitaxel Combined With Prednisone and Prophylaxis of Neutropenia Complications in the Treatment of Patients With Metastatic Castration-res… | Phase 4 | Completed | 45 | Investigational Site Number 007 · Investigational Site Number 004 · Investigational Site Number 006 e mais 3 | 2012-07 – 2016-06 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 076016 · Investigational Site Number 076012 · Investigational Site Number 076015 e mais 9 | 2011-04 – 2015-08 |
+| [NCT01308567](https://clinicaltrials.gov/study/NCT01308567) | Cabazitaxel Versus Docetaxel Both With Prednisone in Patients With Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1168 | Investigational Site Number 076006 · Investigational Site Number 076001 · Investigational Site Number 076002 e mais 4 | 2011-05-05 – 2018-05 |
+| [NCT00417079](https://clinicaltrials.gov/study/NCT00417079) | XRP6258 Plus Prednisone Compared to Mitoxantrone Plus Prednisone in Hormone Refractory Metastatic Prostate Cancer | Phase 3 | Completed | 755 | sanofi-aventis Brazil | 2007-01 – 2009-09 |
+| [NCT07611110](https://clinicaltrials.gov/study/NCT07611110) | AZD2265 Compared With Standard of Care in PSMA-positive Metastatic Castration-resistant Prostate Cancer (VECTRA-01) | Phase 3 | Recruiting | 670 | Research Site | 2026-05-04 – 2030-06-06 |
+| [NCT01500720](https://clinicaltrials.gov/study/NCT01500720) | Cabazitaxel Compared to Topotecan for the Treatment of Small Cell Lung Cancer | Phase 2 | Completed | 179 | Investigational Site Number 076001 | 2012-03 – 2014-04 |
+| [NCT01576029](https://clinicaltrials.gov/study/NCT01576029) | Continued Treatment With Docetaxel Versus Switch to Cabazitaxel After Minor Prostate Specific Antigen Response to Docetaxel in Patients With Castratio… | Phase 2 | Completed | 2 | Investigational Site Number 004 · Investigational Site Number 008 · Investigational Site Number 009 e mais 5 | 2012-08 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cabazitaxel-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -124,7 +144,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cabazitaxel têm 8 registros: 7 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cabazitaxel têm 8 registros: 7 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -139,7 +159,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cabazitaxel-1 -->
 
@@ -175,6 +195,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “Os detalhes de cada registro (número, nome comercial e forma farmacêutica) não constam nos dados compilados para este relatório.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados compilados indicam situação de comercialização "Comercializado", com 7 registros “ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

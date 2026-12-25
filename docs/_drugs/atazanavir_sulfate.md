@@ -70,6 +70,28 @@ Por isso, embora a pontuação do modelo seja alta, o nível de evidência é L5
 
 Não há ensaios clínicos registrados relacionados a esta previsão.
 
+<!-- review:begin br-lt-20261225-atazanavir_sulfate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Atazanavir Sulfate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS · Hospital Nossa Senhora da Conceicao | 2005-05 – 2010-05 |
+| [NCT01691794](https://clinicaltrials.gov/study/NCT01691794) | Safety Sudy of Atazanavir Boosted With Ritonavir in the Treatment of HIV Infection in Pediatric Patients | Phase 4 | Completed | 108 | Local Institution | 2012-11-30 – 2017-02-20 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT04468087](https://clinicaltrials.gov/study/NCT04468087) | Antiviral Agents Against COVID-19 Infection | Phase 2/3 | Completed | 256 | Hospital do Coracao | 2021-02-15 – 2021-08-04 |
+| [NCT01335698](https://clinicaltrials.gov/study/NCT01335698) | Phase IIIB Study Evaluating the Effects of Atazanavir Powder With Ritonavir in HIV-infected Pediatric Patients | Phase 3 | Completed | 160 | Local Institution | 2011-05-27 – 2018-01-22 |
+| [NCT01099579](https://clinicaltrials.gov/study/NCT01099579) | PRINCE: Study of Atazanavir (ATV)/Ritonavir (RTV) | Phase 3 | Completed | 82 | Local Institution | 2010-10-13 – 2017-09-11 |
+| [NCT00028301](https://clinicaltrials.gov/study/NCT00028301) | Atazanavir Versus Lopinavir/Ritonavir (LPV/RTV) in Patients Who Have Not Had Success With Protease Inhibitor-Containing HAART Regimen(s) | Phase 3 | Completed | – | Hospital de Clinicas da Universidade Federal do Parana · Hospital Nossa Senhora da Conceicao-GCH · Instituto de Infectologia Emilio Ribas | 2001-02 – 2003-09 |
+| [NCT00007202](https://clinicaltrials.gov/study/NCT00007202) | Safety and Effectiveness of a Three-Drug Combination Treatment for Recently Infected or Converted HIV Patients | Phase 2 | Completed | 55 | Centro de Referencia Estadual de AIDS AIEDRP | 2006-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-atazanavir_sulfate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -84,13 +106,13 @@ Não há ensaios clínicos registrados relacionados a esta previsão.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atazanavir Sulfate têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atazanavir Sulfate têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIVIROTICOS (INIBE REPLICACAO VIROTICA) | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-atazanavir_sulfate-1 -->
 
@@ -121,7 +143,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Foram identificadas **lacunas críticas de dados** — incluindo ausência de registros regulatórios brasileiros e de mecanismo de ação document” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “e o fármaco não possui registros ativos na base de dados regulatória consultada — impossibilitando qualquer análise de indicação original, m” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

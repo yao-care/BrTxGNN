@@ -73,6 +73,23 @@ Assim, a previsão tem plausibilidade como terapia de suporte no transplante, e 
 |------|-----|------|------|---------|
 | [39891881](https://pubmed.ncbi.nlm.nih.gov/39891881/) | 2025 | Revisão | European Journal of Drug Metabolism and Pharmacokinetics | Modelo farmacocinético populacional e simulação de doses de micofenolato de mofetila fora da bula em crianças com talassemia submetidas a transplante, para prevenção da GVHD. Trata de dosagem, não de eficácia clínica. |
 
+<!-- review:begin br-lt-20261225-mycophenolate_sodium-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mycophenolate Sodium como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03468478](https://clinicaltrials.gov/study/NCT03468478) | Comparison of the Efficacy and Safety of Sirolimus Versus Everolimus Versus Mycophenolate in Kidney Transplantation | Phase 4 | Completed | 1209 | Hospital do Rim | 2017-06-18 – 2021-08-23 |
+| [NCT01822483](https://clinicaltrials.gov/study/NCT01822483) | A Prospective Study to Investigate Mycophenolic Acid (MPA) Exposure Through Area Under the Curve (AUC) in Renal Transplants Recipients Treated With My… | Phase 4 | Completed | 100 | Irmandade Da Santa Casa de Misericórdia de Porto Alegre | 2013-04 – 2015-03 |
+| [NCT01064791](https://clinicaltrials.gov/study/NCT01064791) | Efficacy, Safety, Tolerability, and Pharmacokinetics of Sotrastaurin Combined With Tacrolimus vs. a Mycophenolic Acid-tacrolimus Regimen in Renal Tran… | Phase 2 | Completed | 298 | Novartis Investigative Site | 2009-12 – 2012-08 |
+| [NCT02550652](https://clinicaltrials.gov/study/NCT02550652) | A Study to Evaluate the Safety and Efficacy of Obinutuzumab Compared With Placebo in Participants With Lupus Nephritis (LN) | Phase 2 | Completed | 126 | Ser Servicos Especializados Em Reumatologia · Hospital das Clinicas - UFMG · Centro Mineiro de Pesquisa - CMIP e mais 3 | 2015-11-13 – 2023-08-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mycophenolate_sodium-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -92,13 +109,13 @@ Assim, a previsão tem plausibilidade como terapia de suporte no transplante, e 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mycophenolate Sodium têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mycophenolate Sodium têm 6 registros: 6 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | AGENTE IMUNOSUPRESSOR | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mycophenolate_sodium-1 -->
 
@@ -129,6 +146,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Myfortic (mycophenolic acid) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eed26501-890d-4ff6-88e7-6dbea4726e53) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

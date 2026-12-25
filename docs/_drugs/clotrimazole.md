@@ -68,6 +68,23 @@ A sustentação é fraca. O único ensaio registrado testa uma combinação fixa
 |---------|------|------|------|---------|
 | [NCT01244256](https://clinicaltrials.gov/study/NCT01244256) | Phase 2/3 | Suspenso | 80 | Compara a eficácia da combinação de clotrimazol + gentamicina + beclometasona em dermatose contaminada com lesões bilaterais simétricas. Sem resultados divulgados; a combinação impede atribuir o efeito ao clotrimazol. |
 
+<!-- review:begin br-lt-20261225-clotrimazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Clotrimazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02582177](https://clinicaltrials.gov/study/NCT02582177) | Effectiveness Study of Ketoconazole and Betamethasone to Treat Fungal Infection and Dermatophytosis | Phase 3 | Completed | 125 | Centro de Pesquisa Clínica - CPEC / Associação Obras Sociais Irmã Dulce · Centro de Pesquisa Clínica do IMIP · Allergisa Pesquisa Dermato Cosmética Ltda. e mais 6 | 2019-06-11 – 2020-03-24 |
+| [NCT01105013](https://clinicaltrials.gov/study/NCT01105013) | Evaluate the Efficacy and Safety of Tolnaftate Cream in the Treatment of Patients With Fungal Infections | Phase 3 | Unknown | 90 | Faculdade de Medicina do ABC | 2012-04 – 2012-07 |
+| [NCT01244256](https://clinicaltrials.gov/study/NCT01244256) | Efficacy and Comparative of the Association Beclomethasone Clotrimzaol + Gentamicin in Patients With Acne Contaminated | Phase 2/3 | Suspended | 80 | LAL Clinica | 2007-04 – 2007-09 |
+| [NCT03024502](https://clinicaltrials.gov/study/NCT03024502) | Patients With Vulvovaginal Candidiasis | Phase 1/2 | Unknown | 90 | Clinical Hospital of Sao Paulo University | 2018-01-30 – 2020-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-clotrimazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.
@@ -121,7 +138,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 84 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clotrimazole têm 84 registros: 26 vigentes e 58 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clotrimazole têm 84 registros: 26 vigente(s) e 58 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -141,7 +158,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
 | Empresa detentora | mais 9 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 26 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-clotrimazole-1 -->
 
@@ -175,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
 | 2026-11-24 | “Há pelo menos 20 registros na ANVISA, mas a lista pode ser parcial. Principais registros:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 26 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

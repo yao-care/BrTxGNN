@@ -72,6 +72,27 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | Estudo exploratório (ensaio randomizado duplo-cego descrito no resumo) | The Journal of Dermatology | Avalia se o ciprofloxacino oral reduz a gravidade da esclerodermia, com foco em efeito antifibrótico na pele. O resumo disponível está truncado e não traz os resultados. |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | Estudo de coorte/diagnóstico | British Journal of Rheumatology | 24 pacientes com esclerose sistêmica e sintomas de má absorção investigados para supercrescimento bacteriano no intestino delgado, com avaliação do desfecho do tratamento; apenas 6 tinham a forma difusa. |
 
+<!-- review:begin br-lt-20261225-ciprofloxacin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ciprofloxacin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03692715](https://clinicaltrials.gov/study/NCT03692715) | Antibiotic Prophylaxis Before Shock Wave Lithotripsy | Phase 4 | Completed | 1732 | Hospital Sao Luiz | 2018-09-27 – 2024-12-31 |
+| [NCT01649635](https://clinicaltrials.gov/study/NCT01649635) | Study of Cabazitaxel Combined With Prednisone and Prophylaxis of Neutropenia Complications in the Treatment of Patients With Metastatic Castration-res… | Phase 4 | Completed | 45 | Investigational Site Number 007 · Investigational Site Number 004 · Investigational Site Number 006 e mais 3 | 2012-07 – 2016-06 |
+| [NCT01595438](https://clinicaltrials.gov/study/NCT01595438) | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections) | Phase 3 | Completed | 598 | Research Site | 2012-10 – 2014-08 |
+| [NCT02106832](https://clinicaltrials.gov/study/NCT02106832) | Ciprofloxacin Dry Powder for Inhalation (DPI) in Non-cystic Fibrosis Bronchiectasis (Non-CF BE) | Phase 3 | Completed | 521 | Belo Horizonte · Recife · Porto Alegre e mais 1 | 2014-04-30 – 2016-10-19 |
+| [NCT00670215](https://clinicaltrials.gov/study/NCT00670215) | BAYQ3939, 1000 mg Tablet in Transrectal Needle Biopsies of the Prostate (TRNBP) - Infection Prophylaxis | Phase 3 | Completed | 497 | Salvador · Belo Horizonte · Porto Alegre e mais 2 | 2004-04 – 2004-10 |
+| [NCT00980876](https://clinicaltrials.gov/study/NCT00980876) | A Comparative Study Between Two Formulations of the Ciprofloxacin Hydrochloride + Hydrocortisone Otic Suspension | Phase 3 | Completed | 224 | Clínica Quiron | 2012-04 – 2015-01 |
+| [NCT00431028](https://clinicaltrials.gov/study/NCT00431028) | Sub-Tenon's Injection of Triamcinolone and Ciprofloxacin in a Controlled-Release System for Cataract Surgery | Phase 1/2 | Terminated | 140 | Department of Ophthalmology, Federal University of Sao Paulo | 2005-09 – 2008-03 |
+| [NCT05162625](https://clinicaltrials.gov/study/NCT05162625) | Safety and Efficacy of Topical Moxifloxacin for Prevention of Post-Traumatic Endophthalmitis: Randomized Controlled Clinical Trial | Phase 2 | Unknown | 100 | University of Campinas | 2021-12-10 – 2023-12-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ciprofloxacin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -117,7 +138,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 188 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ciprofloxacin têm 188 registros: 61 vigentes e 127 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ciprofloxacin têm 188 registros: 61 vigente(s) e 127 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -137,7 +158,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 3 |
 | Empresa detentora | mais 28 itens | 42 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ciprofloxacin-1 -->
 
@@ -171,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -60,6 +60,30 @@ A anemia megaloblástica, porém, é por definição causada por falha na sínte
 
 Portanto, a plausibilidade biológica é baixa e a previsão deve ser tratada como hipótese a ser testada, não como oportunidade concreta de reposicionamento.
 
+<!-- review:begin br-lt-20261225-iron-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Iron como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02876835](https://clinicaltrials.gov/study/NCT02876835) | Anemia Studies in Chronic Kidney Disease: Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor Daprodustat-Non-Dialysis (ASCEND-ND) | Phase 3 | Completed | 3872 | GSK Investigational Site | 2016-09-27 – 2021-04-19 |
+| [NCT02879305](https://clinicaltrials.gov/study/NCT02879305) | Anemia Studies in Chronic Kidney Disease: Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor Daprodustat-Dialysis (ASCEND-D) | Phase 3 | Completed | 2964 | GSK Investigational Site | 2016-09-28 – 2020-11-09 |
+| [NCT00841126](https://clinicaltrials.gov/study/NCT00841126) | Phase III Study to Investigate the Safety and Efficacy of Fermagate and Lanthanum Carbonate | Phase 3 | Terminated | 657 | Hospital Universitario da Univ Federal de Juiz de Fora · Hospital Universitario Pedro Ernesto · Universidade Federal de Sao Paulo - UNIFESP e mais 1 | 2009-07 – 2011-07 |
+| [NCT03409107](https://clinicaltrials.gov/study/NCT03409107) | Anemia Studies in Chronic Kidney Disease (CKD): Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor (PHI) Daprodustat in Non-Dialysis Subjects Eva… | Phase 3 | Completed | 614 | GSK Investigational Site | 2018-03-05 – 2020-10-07 |
+| [NCT00727545](https://clinicaltrials.gov/study/NCT00727545) | Effect of Rice Fortification With Iron on Anemia Among Children | Phase 2/3 | Completed | 385 | Public day care centers | 2006-03 – 2006-12 |
+| [NCT00386126](https://clinicaltrials.gov/study/NCT00386126) | Iron Supplementation in Heart Failure Patients With Anemia: The IRON-HF Study | Phase 2/3 | Unknown | 117 | Cardiovascular Division, Hospital de Clínicas de Porto Alegre | 2006-08 |
+| [NCT06434025](https://clinicaltrials.gov/study/NCT06434025) | IV Iron and SGLT2 Inhibitor on Ventricular Function and Myocardial Iron Content in Heart Failure With Iron Deficiency | Phase 3 | Unknown | 99 | Hospital de Clínicas de Porto Alegre | 2024-05-24 – 2026-11-24 |
+| [NCT01857011](https://clinicaltrials.gov/study/NCT01857011) | Iron Supplementation for Acute Anemia After Postbariatric Abdominoplasty | Phase 3 | Completed | 56 | Federal University of São Paulo | 2014-04 – 2016-06 |
+| [NCT01414374](https://clinicaltrials.gov/study/NCT01414374) | Hibiscus Sabdariffa and Centella Asiatica in the Treatment of Anemia by Iron Deficiency | Phase 3 | Completed | 50 | Laboratorio M. F. Teixeira | 2012-01 – 2013-03 |
+| [NCT00839761](https://clinicaltrials.gov/study/NCT00839761) | The Use of Ultra Rice Compared to Iron Drops Consumed by Anemic Children | N/A | Completed | 175 | Federal University of Minas Gerais - UFMg | 2006-12 – 2008-03 |
+| [NCT00992823](https://clinicaltrials.gov/study/NCT00992823) | Iron Supplementation to Reduce Preschoolers Anemia: Comparison Between Intermittent and Cyclic Procedure | N/A | Completed | 99 | Public Day Care Centers | 2006-03 – 2008-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 11 registros encontrados, 11 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-iron-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -119,7 +143,7 @@ O ferro está comercializado no Brasil, com registros válidos e cancelados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Iron têm 54 registros: 3 vigentes e 51 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Iron têm 54 registros: 3 vigente(s) e 51 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -131,7 +155,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 00923140000131 - EMS SIGMA PHARMA LTDA | 1 |
 | Empresa detentora | 01858973000129 - AIRELA INDÚSTRIA FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-iron-1 -->
 
@@ -168,6 +192,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “com 4 registros válidos e 16 cancelados” → “com registros válidos e cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-25 | Removido: “Os dados disponíveis são parciais, portanto a lista de registros pode estar incompleta.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 11 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

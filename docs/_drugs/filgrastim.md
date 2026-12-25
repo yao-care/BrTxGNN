@@ -89,6 +89,28 @@ Para fins de contexto, o único item da lista com ensaios associados é o distú
 | [NCT00080925](https://clinicaltrials.gov/study/NCT00080925) | Phase 1 | Concluído | 20 | Transplante haploidêntico com depleção de células T e intensidade reduzida para neoplasias hematológicas |
 | [NCT00004904](https://clinicaltrials.gov/study/NCT00004904) | Phase 1 | Concluído | Não informado | Transplante de doador parcialmente compatível com depleção de células T e células CD34 "veto" em megadose, para doenças hematológicas de alto risco |
 
+<!-- review:begin br-lt-20261225-filgrastim-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Filgrastim como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Hospital Nossa Senhora da Conceicao ( Site 0203) · UOPECCAN - Uniao Oeste Paranaense de Estudos e Combate ao Cancer ( Site 0206) · Universidade de Caxias do Sul ( Site 0201) e mais 6 | 2017-03-07 – 2025-10-14 |
+| [NCT05722015](https://clinicaltrials.gov/study/NCT05722015) | A Study of Subcutaneous (SC) Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) vs Intravenous Pembrolizumab in Adult Participants With… | Phase 3 | Active Not Recruiting | 377 | CRIO - CENTRO REGIONAL INTEGRADO DE ONCOLOGIA-Pesquisa Clínica ( Site 1102) · Hospital de Cancer de Pernambuco ( Site 1107) · Hospital Nossa Senhora da Conceição-Centro Integrado de Pesquisa em Oncologia ( Site 1100) e mais 2 | 2023-02-14 – 2028-05-22 |
+| [NCT03197935](https://clinicaltrials.gov/study/NCT03197935) | A Study to Investigate Atezolizumab and Chemotherapy Compared With Placebo and Chemotherapy in the Neoadjuvant Setting in Participants With Early Stag… | Phase 3 | Completed | 333 | Santa Casa de Misericordia de Salvador · Hospital Araujo Jorge; Departamento de Ginecologia E Mama · CETUS Hospital Dia Oncologia e mais 5 | 2017-07-24 – 2022-09-28 |
+| [NCT01079676](https://clinicaltrials.gov/study/NCT01079676) | A Non-inferiority Study Comparing Two Filgrastim Preparations in Breast Cancer | Phase 3 | Completed | 220 | Hospital de Clinicas de Porto Alegre · Hospital Nossa Senhora da Conceição · CEPHO - Faculdade de Medicina do ABC e mais 3 | 2011-03 – 2012-10 |
+| [NCT00304070](https://clinicaltrials.gov/study/NCT00304070) | Cisplatin-Based Chemotherapy and/or Surgery in Treating Young Patients With Adrenocortical Tumor | Phase 3 | Completed | 78 | Boldrini Children's Cancer Center · Instituto De Oncologia Pediatrica | 2007-05-03 – 2023-06-30 |
+| [NCT00554788](https://clinicaltrials.gov/study/NCT00554788) | Combination Chemotherapy, Autologous Stem Cell Transplant, and/or Radiation Therapy in Treating Young Patients With Extraocular Retinoblastoma | Phase 3 | Completed | 60 | Instituto De Oncologia Pediatrica | 2008-05-06 – 2024-12-31 |
+| [NCT03860844](https://clinicaltrials.gov/study/NCT03860844) | Isatuximab in Combination With Chemotherapy in Pediatric Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia or Acute Myeloid Leukemia | Phase 2 | Terminated | 67 | Investigational Site Number :0760013 · Investigational Site Number :0760006 · Investigational Site Number :0760007 e mais 4 | 2019-08-06 – 2023-05-26 |
+| [NCT01549301](https://clinicaltrials.gov/study/NCT01549301) | Evaluation of Pharmacokinetic and Pharmacodynamic Parameters of Filgrastim (G-CSF)Produced by Blausiegel Indústria e Comércio Ltda. Compared to Granul… | Phase 1 | Completed | 128 | LAL Clinica Pesquisa e Desenvolvimento Ltda | 2012-08 – 2013-09 |
+| [NCT04584112](https://clinicaltrials.gov/study/NCT04584112) | A Study of the Safety, Efficacy, and Pharmacokinetics of Tiragolumab in Combination With Atezolizumab and Chemotherapy in Participants With Triple-Neg… | Phase 1 | Completed | 83 | Hospital Sao Rafael - HSR · Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Sírio-Libanês e mais 1 | 2020-09-28 – 2023-03-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-filgrastim-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -116,7 +138,7 @@ Para fins de contexto, o único item da lista com ensaios associados é o distú
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Filgrastim têm 14 registros: 6 vigentes e 8 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Filgrastim têm 14 registros: 6 vigente(s) e 8 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -130,7 +152,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | mais 1 itens | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-filgrastim-1 -->
 
@@ -176,6 +198,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registros ativos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

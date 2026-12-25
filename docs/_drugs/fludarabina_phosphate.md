@@ -95,6 +95,31 @@ Foram compilados 31 ensaios. Abaixo, os 10 mais relevantes. Nenhum testa a fluda
 
 A única publicação que avalia especificamente a fludarabina em mieloma é o estudo de mundo real sobre toxicidade da linfodepleção; ela não demonstra eficácia anti-mieloma.
 
+<!-- review:begin br-lt-20261225-fludarabina_phosphate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Fludarabina Phosphate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01905943](https://clinicaltrials.gov/study/NCT01905943) | A Safety and Efficacy Study of Obinutuzumab Alone or in Combination With Chemotherapy in Participants With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 979 | Hospital das Clinicas - UFRGS · Hospital de Cancer de Barretos · Hospital Amaral Carvalho e mais 5 | 2013-11-04 – 2018-10-08 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT07764978](https://clinicaltrials.gov/study/NCT07764978) | Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT | Phase 3 | Recruiting | 750 | Research Site | 2026-06-26 – 2034-05-12 |
+| [NCT04923893](https://clinicaltrials.gov/study/NCT04923893) | A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd) Followed by Cilta-cel, a CAR-T Therapy Directed Against BCMA Versus VRd Followed by Lenali… | Phase 3 | Active Not Recruiting | 743 | IDOR - Regional Bahia · Fundacao Antonio Prudente A C Camargo Cancer Center · Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein | 2021-08-19 – 2036-09-22 |
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | Local Institution - 0012 · A. C. Camargo Cancer Center · Instituto D'Or de Pesquisa e Ensino (IDOR) e mais 1 | 2025-03-12 – 2032-06-22 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Hospital Erasto Gaertner-CEPEP - Pesquisa Clínica ( Site 1317) · Hospital Amaral Carvalho-Centro de Pesquisas ( Site 1304) · A. C. Camargo Cancer Center ( Site 1318) e mais 3 | 2023-03-16 – 2031-03-17 |
+| [NCT07015983](https://clinicaltrials.gov/study/NCT07015983) | A Study of CC-97540 (BMS-986353 or Zola-cel), CD19-Targeted NEX-T CAR T Cells, in Participants With Active SLE Despite Immunosuppressants (Breakfree-S… | Phase 2 | Active Not Recruiting | 89 | Local Institution - 0021 · Local Institution - 0058 · Local Institution - 0022 | 2025-07-14 – 2032-06-15 |
+| [NCT03860844](https://clinicaltrials.gov/study/NCT03860844) | Isatuximab in Combination With Chemotherapy in Pediatric Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia or Acute Myeloid Leukemia | Phase 2 | Terminated | 67 | Investigational Site Number :0760013 · Investigational Site Number :0760006 · Investigational Site Number :0760007 e mais 4 | 2019-08-06 – 2023-05-26 |
+| [NCT06577025](https://clinicaltrials.gov/study/NCT06577025) | A Study of Different Sequences of Cilta-cel, Talquetamab in Combination With Daratumumab and Teclistamab in Combination With Daratumumab Following Ind… | Phase 2 | Active Not Recruiting | 43 | IDOR - Regional Bahia · Fundacao Antonio Prudente A C Camargo Cancer Center · Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein | 2024-08-20 – 2030-09-30 |
+| [NCT00453388](https://clinicaltrials.gov/study/NCT00453388) | Fludarabine Phosphate, Cyclophosphamide, and Total-Body Irradiation Followed by Donor Bone Marrow Transplant, Mycophenolate Mofetil, and Cyclosporine… | Phase 2 | Completed | 6 | Universidade Federal do Paraná | 2007-02 – 2013-06 |
+| [NCT01292603](https://clinicaltrials.gov/study/NCT01292603) | A Study to Compare Subcutaneous Versus Intravenous MabThera (Rituximab) in Combination With Chemotherapy in Patients With Chronic Lymphocytic Leukemia | Phase 1 | Completed | 240 | Hospital da Cidade de Passo Fundo; Centro de Pesquisa em Oncologia · Hospital Mae de Deus · Hospital Sirio Libanes; Centro de Oncologia e mais 1 | 2011-04-18 – 2017-11-17 |
+| [NCT07115745](https://clinicaltrials.gov/study/NCT07115745) | A Study of Healthy Donor CD19-targeted Allogeneic CAR T Cells in Participants With Severe, Refractory Autoimmune Diseases | Phase 1 | Recruiting | 125 | Local Institution - 0040 · Local Institution - 0039 · Local Institution - 0038 | 2025-09-04 – 2030-08-16 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 13 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-fludarabina_phosphate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -123,14 +148,14 @@ Consulte as advertências e precauções na bula para dados detalhados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fludarabina Phosphate têm 3 registros: 3 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fludarabina Phosphate têm 3 registros: 3 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIMETABOLICOS ANALOGOS DA PURINA | 2 |
 | Classe terapêutica | ANTINEOPLASICO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-fludarabina_phosphate-1 -->
 
@@ -162,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

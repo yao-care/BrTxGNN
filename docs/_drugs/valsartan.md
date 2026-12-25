@@ -72,6 +72,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [24368192](https://pubmed.ncbi.nlm.nih.gov/24368192/) | 2014 | Pré-clínico (outro fármaco: avosentan) | Pharmacological Research | Em ratos transgênicos que superexpressam renina e angiotensinogênio humanos, o avosentan (antagonista de endotelina) protegeu contra a nefropatia hipertensiva em doses que não causam retenção de líquidos. Não estuda a valsartana. |
 
+<!-- review:begin br-lt-20261225-valsartan-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Valsartan como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04023227](https://clinicaltrials.gov/study/NCT04023227) | Efficacy and Safety of Sacubitril/Valsartan Compared With Enalapril on Morbidity, Mortality, and NT-proBNP Change in Patients With CCC | Phase 4 | Completed | 922 | Novartis Investigative Site | 2019-12-10 – 2025-03-31 |
+| [NCT00400777](https://clinicaltrials.gov/study/NCT00400777) | Efficacy and Safety of Valsartan, Hydrochlorothiazide and Amlodipine Combination Therapy in Hypertension | Phase 4 | Completed | 460 | Novartis | 2006-08 – 2008-06 |
+| [NCT00097786](https://clinicaltrials.gov/study/NCT00097786) | Long-term Study of Nateglinide+Valsartan to Prevent or Delay Type II Diabetes Mellitus and Cardiovascular Complications | Phase 3 | Completed | 9306 | Investigative Site | 2002-01 – 2009-10 |
+| [NCT05155137](https://clinicaltrials.gov/study/NCT05155137) | Polypill and RiscOMeter to Prevent StrOke and CogniTive ImpairmEnt (PROMOTE) | Phase 3 | Recruiting | 8518 | Unidade de Saúde Santa Cecília / Hospital de Clínicas de Porto Alegre · Hospital Moinhos de Vento | 2021-12-20 – 2030-12-14 |
+| [NCT06930885](https://clinicaltrials.gov/study/NCT06930885) | Polypill and Colchicine for Risk Reduction in Atherosclerotic Cardiovascular Disease | Phase 3 | Recruiting | 7713 | Centro de Pesquisas Clínicas Dr. Marco Mota · Secretária da Saúde do Estado do Ceará - Hospital de Messejana Dr. Carlos Alberto Studart Gomes · Empresa Brasileira de Serviços Hospitalares - EBSERCH - Hospital de Ensino Dr. Washington Antônio de Barros- HU-UNIVASF e mais 10 | 2025-06-12 – 2031-05 |
+| [NCT02924727](https://clinicaltrials.gov/study/NCT02924727) | Prospective ARNI vs ACE Inhibitor Trial to DetermIne Superiority in Reducing Heart Failure Events After MI | Phase 3 | Completed | 5669 | Novartis Investigative Site | 2016-12-09 – 2021-02-26 |
+| [NCT01920711](https://clinicaltrials.gov/study/NCT01920711) | Efficacy and Safety of LCZ696 Compared to Valsartan, on Morbidity and Mortality in Heart Failure Patients With Preserved Ejection Fraction | Phase 3 | Completed | 4822 | Novartis Investigative Site | 2014-07-18 – 2019-06-07 |
+| [NCT03066804](https://clinicaltrials.gov/study/NCT03066804) | A Randomized, Double-blind Controlled Study Comparing LCZ696 to Medical Therapy for Comorbidities in HFpEF Patients | Phase 3 | Completed | 2572 | Novartis Investigative Site | 2017-08-22 – 2019-10-28 |
+| [NCT00696436](https://clinicaltrials.gov/study/NCT00696436) | An Efficacy and Safety Study of Azilsartan Medoxomil Compared to Valsartan and Olmesartan in Participants With Essential Hypertension. | Phase 3 | Completed | 1291 | Belo Horizonte · Campinas · Fortaleza e mais 6 | 2008-04 – 2009-08 |
+| [NCT05056727](https://clinicaltrials.gov/study/NCT05056727) | A Study to Evaluate the Effect of Sodium Zirconium Cyclosilicate on Chronic Kidney Disease (CKD) Progression in Participants With CKD and Hyperkalaemi… | Phase 3 | Terminated | 1112 | Research Site | 2021-09-30 – 2024-02-07 |
+| [NCT05920005](https://clinicaltrials.gov/study/NCT05920005) | Candesartan Cilexetil + Chlorthalidone + Amlodipine Versus Exforge HCT®️ for Systemic Arterial Hypertension | Phase 3 | Completed | 702 | Hospital de Urgência e Emergência de Rio Branco · Centro de Pesquisas Clinicas Dr. Marco Mota (Centro Universitario Cesmac/ Hospital do Coração de Alagoas) · Centro de Pesquisas em Diabetes e Doenças Endócrino Metabólicas LTDA e mais 19 | 2023-08-22 – 2025-05-01 |
+| [NCT04853758](https://clinicaltrials.gov/study/NCT04853758) | Angiotensin Receptor-Neprilysin Inhibition in Chagas Cardiomyopathy With Reduced Ejection Fraction: ANSWER-HF. | Phase 3 | Unknown | 200 | Heart Institute (Incor) University of Sao Paulo | 2021-05-06 – 2024-12-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 16 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-valsartan-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -117,7 +142,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 148 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Valsartan têm 148 registros: 48 vigentes e 100 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Valsartan têm 148 registros: 48 vigente(s) e 100 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -136,7 +161,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
 | Empresa detentora | mais 15 itens | 25 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 48 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 48 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-valsartan-1 -->
 
@@ -175,6 +200,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 48 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

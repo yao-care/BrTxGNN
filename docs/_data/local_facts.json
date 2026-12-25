@@ -21,14 +21,14 @@
   "items_current": 7713
  },
  "reviews": {
-  "records": 2615,
-  "pages": 917,
-  "public_pages_with_records": 823,
+  "records": 3215,
+  "pages": 919,
+  "public_pages_with_records": 825,
   "by_action": {
    "annotate": 7,
    "correct": 1041,
    "mechanism": 751,
-   "section": 816
+   "section": 1416
   }
  },
  "fhir": {
@@ -42,7 +42,7 @@
    "l": "L4",
    "lt": 497,
    "lv": 171,
-   "r": 2,
+   "r": 3,
    "i": "Mucinose folicular"
   },
   {
@@ -60,7 +60,7 @@
    "l": "L5",
    "lt": 361,
    "lv": 124,
-   "r": 3,
+   "r": 4,
    "i": "síndrome de hiperviscosidade policlonal"
   },
   {
@@ -69,7 +69,7 @@
    "l": "L5",
    "lt": 397,
    "lv": 102,
-   "r": 4,
+   "r": 5,
    "i": "Hipotricose simples do couro cabeludo"
   },
   {
@@ -78,7 +78,7 @@
    "l": "L5",
    "lt": 219,
    "lv": 102,
-   "r": 4,
+   "r": 5,
    "i": "displasia acromesomélica tipo Hunter-Thompson"
   },
   {
@@ -87,7 +87,7 @@
    "l": "L5",
    "lt": 263,
    "lv": 83,
-   "r": 5,
+   "r": 6,
    "i": "alopecia mucinosa"
   },
   {
@@ -96,7 +96,7 @@
    "l": "N/A",
    "lt": 192,
    "lv": 80,
-   "r": 1,
+   "r": 2,
    "i": ""
   },
   {
@@ -105,7 +105,7 @@
    "l": "L5",
    "lt": 282,
    "lv": 77,
-   "r": 4,
+   "r": 5,
    "i": "Doença da cavidade nasal"
   }
  ],
@@ -116,7 +116,7 @@
    "l": "N/A",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": ""
   },
   {
@@ -143,7 +143,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "16q24.1 microdeletion syndrome"
   },
   {
@@ -161,7 +161,7 @@
    "l": "L4",
    "lt": 4,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "Colangite Esclerosante"
   },
   {
@@ -177,6 +177,33 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "l": "L4",
+   "lt": 3,
+   "lv": 3,
+   "r": 10,
+   "i": "dry eye syndrome"
+  },
+  {
+   "t": "Doxycycline",
+   "u": "/drugs/doxycycline/",
+   "l": "L5",
+   "lt": 4,
+   "lv": 4,
+   "r": 10,
+   "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
+   "t": "Lenalidomida",
+   "u": "/drugs/lenalidomida/",
+   "l": "L1",
+   "lt": 12,
+   "lv": 10,
+   "r": 10,
+   "i": "Leucemia mieloide"
+  },
+  {
    "t": "Phenytoin",
    "u": "/drugs/phenytoin/",
    "l": "L5",
@@ -186,39 +213,12 @@
    "i": "Neoplasia do nervo trigêmeo"
   },
   {
-   "t": "Cysteine",
-   "u": "/drugs/cysteine/",
-   "l": "L4",
-   "lt": 3,
-   "lv": 3,
-   "r": 9,
-   "i": "dry eye syndrome"
-  },
-  {
-   "t": "Doxycycline",
-   "u": "/drugs/doxycycline/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 4,
-   "r": 9,
-   "i": "punctate epithelial keratoconjunctivitis"
-  },
-  {
-   "t": "Lenalidomida",
-   "u": "/drugs/lenalidomida/",
-   "l": "L1",
-   "lt": 12,
-   "lv": 10,
-   "r": 9,
-   "i": "Leucemia mieloide"
-  },
-  {
    "t": "Estradiol Cypionate",
    "u": "/drugs/estradiol-cypionate/",
    "l": "L5",
    "lt": 4,
    "lv": 3,
-   "r": 8,
+   "r": 9,
    "i": "symptomatic form of fragile X syndrome in female carrier"
   },
   {
@@ -227,7 +227,7 @@
    "l": "L2",
    "lt": 6,
    "lv": 6,
-   "r": 8,
+   "r": 9,
    "i": "alopecia areata"
   }
  ],
@@ -237,178 +237,160 @@
   "l": "L1",
   "lt": 78,
   "lv": 53,
-  "r": 3,
+  "r": 4,
   "i": "Transtorno de cefaleia"
  },
  "recent_reviews": [
   {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
    "t": "Zolpidem Hemitartrate",
    "u": "/drugs/zolpidem-hemitartrate/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Ziprasidona Monohydrate Hydrochloride",
    "u": "/drugs/ziprasidona-monohydrate-hydrochloride/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Zinc Oxide",
    "u": "/drugs/zinc-oxide/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Acetate",
-   "u": "/drugs/zinc-acetate/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Zidovudina",
    "u": "/drugs/zidovudina/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Warfarin Sodium",
    "u": "/drugs/warfarin-sodium/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vonoprazan",
-   "u": "/drugs/vonoprazan/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Volanesorsen",
    "u": "/drugs/volanesorsen/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamina E",
+   "u": "/drugs/vitamina-e/",
+   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamina B1",
    "u": "/drugs/vitamina-b1/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamina A",
    "u": "/drugs/vitamina-a/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vismodegib",
    "u": "/drugs/vismodegib/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinorelbina",
    "u": "/drugs/vinorelbina/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vincristine Sulfate",
    "u": "/drugs/vincristine-sulfate/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinblastine",
    "u": "/drugs/vinblastine/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 28 registros vigentes)",
+   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   },
   {
-   "t": "Verapamil Hydrochloride",
-   "u": "/drugs/verapamil-hydrochloride/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes)",
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vareniclina Tartrate",
+   "u": "/drugs/vareniclina-tartrate/",
+   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valproate De Sodium",
+   "u": "/drugs/valproate-de-sodium/",
+   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Selenium",
-   "u": "/drugs/selenium/",
-   "s": "„, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Nitrogen",
-   "u": "/drugs/nitrogen/",
-   "s": "„O fármaco não é comercializado no Brasil.“ → „A situação do registro nos dados da ANVISA está no resumo…",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Gemifloxacin",
    "u": "/drugs/gemifloxacin/",
    "s": "„Além disso, o único registro no Brasil está cancelado, o que limita a viabilidade prática.“ → „Além disso, a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Alectinibe Hydrochloride",
-   "u": "/drugs/alectinibe-hydrochloride/",
-   "s": "„, comercializado no Brasil com o nome ALECENSA“ → „; nos dados da ANVISA, consta com o nome ALECENSA“",
    "d": "2026-12-01"
   },
   {

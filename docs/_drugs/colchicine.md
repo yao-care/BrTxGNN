@@ -72,6 +72,28 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [23505424](https://pubmed.ncbi.nlm.nih.gov/23505424/) | 2013 | Estudo in vitro | PloS one | Curcumina (não colchicina) perturba os microtúbulos de P. falciparum; relevância apenas indireta |
 | [7511206](https://pubmed.ncbi.nlm.nih.gov/7511206/) | 1994 | Estudo in vitro/celular | Molecular and cellular biology | Expressão de pfmdr1 em células de mamíferos associada a maior suscetibilidade à cloroquina; não avalia eficácia da colchicina |
 
+<!-- review:begin br-lt-20261225-colchicine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Colchicine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06930885](https://clinicaltrials.gov/study/NCT06930885) | Polypill and Colchicine for Risk Reduction in Atherosclerotic Cardiovascular Disease | Phase 3 | Recruiting | 7713 | Centro de Pesquisas Clínicas Dr. Marco Mota · Secretária da Saúde do Estado do Ceará - Hospital de Messejana Dr. Carlos Alberto Studart Gomes · Empresa Brasileira de Serviços Hospitalares - EBSERCH - Hospital de Ensino Dr. Washington Antônio de Barros- HU-UNIVASF e mais 10 | 2025-06-12 – 2031-05 |
+| [NCT04324463](https://clinicaltrials.gov/study/NCT04324463) | Anti-Coronavirus Therapies to Prevent Progression of Coronavirus Disease 2019 (COVID-19) Trial | Phase 3 | Completed | 6667 | Hospital Adventista de Manaus · Hospital das Clinicas de Vitoria (Hospital Universitario Cassiano Antonio Moraes) · Prodal Saude S/A e mais 7 | 2020-04-21 – 2022-12-30 |
+| [NCT04774159](https://clinicaltrials.gov/study/NCT04774159) | Low Dose ColchicinE in pAtients With Peripheral Artery DiseasE to Address Residual Vascular Risk | Phase 3 | Recruiting | 6150 | Clínica Procárdio · Sociedade Hospitalar Angelina Caron · Hospital Universitário (CoraCentro Pesquisa Clinica) e mais 8 | 2021-05-06 – 2029-12 |
+| [NCT04322682](https://clinicaltrials.gov/study/NCT04322682) | Colchicine Coronavirus SARS-CoV2 Trial (COLCORONA) | Phase 3 | Terminated | 4506 | Instituto do Coração (InCor), School of Medicine, University of Sao Paulo · Hospital Universitário Bragança Paulista · Instituto Cruzaltense de Cardiologia e mais 3 | 2020-03-23 – 2021-01-21 |
+| [NCT04724629](https://clinicaltrials.gov/study/NCT04724629) | Survival TRial Using CytoKines in COVID-19 (STRUCK Trial) | Phase 3 | Completed | 60 | Faculdade de Medicina de Ribeirão Preto - USP · Hospital e Maternidade Christovão da Gama | 2021-01-05 – 2021-07-30 |
+| [NCT05726019](https://clinicaltrials.gov/study/NCT05726019) | Colchicine in Patients Undergoing Coronary Artery Bypass Grafting After Acute Coronary Syndrome | Phase 2 | Completed | 100 | Heart Institute - University of São Paulo | 2022-02-05 – 2025-12-21 |
+| [NCT03704181](https://clinicaltrials.gov/study/NCT03704181) | Colchicine for Patients With Chagas´ Disease( B1 Stage) | Phase 2 | Unknown | 60 | Fabio Fernandes | 2018-10-01 – 2021-01-05 |
+| [NCT05956145](https://clinicaltrials.gov/study/NCT05956145) | Effect of Low Dose of Colchicine on Platelet Reactivity | N/A | Completed | 80 | Heart Institute (InCor) / University of São Paulo | 2021-06-17 – 2024-04-03 |
+| [NCT05347316](https://clinicaltrials.gov/study/NCT05347316) | Colchicine Effect on Perivascular Inflammation Index on Coronary CTA | Phase 1 | Unknown | 40 | Heart Institute - University of São Paulo | 2022-03-07 – 2025-03-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-colchicine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -118,7 +140,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Colchicine têm 17 registros: 8 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Colchicine têm 17 registros: 8 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -133,7 +155,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
 | Empresa detentora | 33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-colchicine-1 -->
 
@@ -169,6 +191,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | Removido: “Foram listados 5 dos 7 registros de medicamentos de ingrediente único; a lista está limitada aos cinco principais.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

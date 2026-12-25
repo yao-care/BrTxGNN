@@ -80,6 +80,22 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [11379377](https://pubmed.ncbi.nlm.nih.gov/11379377/) | 2001 | Coorte | Climacteric | Efeito de diferentes esquemas de reposição hormonal sobre a densidade mamográfica |
 | [8603031](https://pubmed.ncbi.nlm.nih.gov/8603031/) | 1996 | Pré-clínico/mecanístico | J Steroid Biochem Mol Biol | Controle do crescimento de câncer de mama e endométrio mediado por receptor de androgênio (indireto) |
 
+<!-- review:begin br-lt-20261225-medroxyprogesterone_acetate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Medroxyprogesterone Acetate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00360490](https://clinicaltrials.gov/study/NCT00360490) | Study in Women With Idiopathic Menorrhagia to Determine the Reduction in Menstrual Blood Loss (MBL) After Treatment With the Levonorgestrel-releasing… | Phase 3 | Completed | 165 | Curitiba · Campinas | 2006-07 – 2008-06 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | Hospital Santa Rita de Cassia ( Site 3104) · Obras Sociais Irma Dulce ( Site 3112) · Hospital Felicio Rocho ( Site 3105) e mais 3 | 2025-08-11 – 2027-11-04 |
+| [NCT00828542](https://clinicaltrials.gov/study/NCT00828542) | Safety of the Etonogestrel-releasing Implant During the Puerperium of Healthy Women | N/A | Completed | 40 | University of Sao Paulo | 2007-07 – 2008-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-medroxyprogesterone_acetate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há 7 registros válidos, todos de produtos de ingrediente único.
@@ -103,14 +119,14 @@ Há 7 registros válidos, todos de produtos de ingrediente único.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Medroxyprogesterone Acetate têm 8 registros: 7 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Medroxyprogesterone Acetate têm 8 registros: 7 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | PROGESTAGENOS SIMPLES | 4 |
 | Classe terapêutica | ANTICONCEPCIONAIS | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 7 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-medroxyprogesterone_acetate-1 -->
 
@@ -146,6 +162,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 7 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -61,6 +61,25 @@ A pontuação alta (0,9912) vem exclusivamente de uma previsão computacional do
 
 Um ponto de atenção: alguns anti-histamínicos de primeira geração são listados como potencialmente inseguros ou de segurança incerta na porfiria, de modo que uma revisão de segurança seria indispensável antes de qualquer avanço.
 
+<!-- review:begin br-lt-20261225-dexchlorpheniramine_maleate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dexchlorpheniramine Maleate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01720485](https://clinicaltrials.gov/study/NCT01720485) | Comparison of Desloratadine Associated With Prednisolone (Tablet)Versus Dexchlorpheniramine Associated With Betamethasone (Tablet) for Adult Persisten… | Phase 3 | Unknown | 234 | IMA - Instituto de Pesquisa Clínica e Medicina Avançada | 2013-10 – 2014-03 |
+| [NCT01237925](https://clinicaltrials.gov/study/NCT01237925) | Non-inferiority Clinical Trial of Dexchlorpheniramine (Cream Versus Gel) in the Relief of Sunburn Related Symptoms | Phase 3 | Unknown | 124 | Medcin Instituto da Pele Ltda | – |
+| [NCT01233934](https://clinicaltrials.gov/study/NCT01233934) | Comparative Study of Two Forms of Topical Dexchlorpheniramine Maleate (Cream Versus Gel) for Insect Bites | Phase 3 | Unknown | 90 | Medcin Instituto da Pele Ltda. | 2011-02 – 2011-07 |
+| [NCT00995397](https://clinicaltrials.gov/study/NCT00995397) | Non-inferiority Clinical Trial of Dexchlorpheniramine (Cream Versus Lotion) in the Relief of Insect Bite Related Symptoms | Phase 3 | Unknown | 30 | Medcin Instituto da Pele Ltda. | – |
+| [NCT01085851](https://clinicaltrials.gov/study/NCT01085851) | Non-inferiority Clinical Trial of Dexchlorpheniramine (Cream Versus Lotion) in the Relief of Sunburn Related Symptoms | Phase 3 | Unknown | 30 | Medcin Instituto da Pele Ltda | – |
+| [NCT01529242](https://clinicaltrials.gov/study/NCT01529242) | Comparison of Desloratadine Associated With Prednisolone Oral Solution Versus Dexchlorpheniramine Associated With Betamethasone for Cutaneous Rash Tre… | Phase 3 | Terminated | 17 | Allergisa · Alergoalpha · Hospital Nipo Brasileiro | 2014-02 – 2016-10-20 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dexchlorpheniramine_maleate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados indicam situação de comercialização "Comercializado", com 20 registros na lista (que pode ser parcial). Os registros abaixo são uma amostra dos principais:
@@ -98,7 +117,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexchlorpheniramine Maleate têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexchlorpheniramine Maleate têm 20 registros: 20 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -106,7 +125,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTIALERGICOS | 7 |
 | Classe terapêutica | ANTIALERGICOS TOPICOS | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dexchlorpheniramine_maleate-1 -->
 
@@ -137,6 +156,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Corphena (dexchlorpheniramine maleate) prescribing information, BluCrest Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4694616b-4ef4-28a4-e063-6394a90ac5f6) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

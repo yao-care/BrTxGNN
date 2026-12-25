@@ -75,6 +75,31 @@ Os únicos relatos específicos da apixabana apontam em direções que não sust
 | [28960288](https://pubmed.ncbi.nlm.nih.gov/28960288/) | 2017 | Relato de caso | Headache | Mulher de 55 anos com remissão da enxaqueca com aura por 12 anos com varfarina; sintomas retornaram em 3 semanas com apixabana e cessaram com a volta da varfarina. |
 | [33402037](https://pubmed.ncbi.nlm.nih.gov/33402037/) | 2021 | Estudo retrospectivo (75 pacientes) | Lupus | Terapia antitrombótica em enxaqueca refratária com anticorpos antifosfolípides; o envolvimento da apixabana não está confirmado. |
 
+<!-- review:begin br-lt-20261225-apixaban-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Apixaban como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02415400](https://clinicaltrials.gov/study/NCT02415400) | A Study of Apixaban in Patients With Atrial Fibrillation, Not Caused by a Heart Valve Problem, Who Are at Risk for Thrombosis (Blood Clots) Due to Hav… | Phase 4 | Completed | 4614 | Local Institution | 2015-06-04 – 2018-11-10 |
+| [NCT04512079](https://clinicaltrials.gov/study/NCT04512079) | FREEDOM COVID-19 Anticoagulation Strategy | Phase 4 | Completed | 3460 | Instituto do Coração - INCOR · Instituto Prevent Senior - IPS | 2020-09-08 – 2022-12-30 |
+| [NCT04746339](https://clinicaltrials.gov/study/NCT04746339) | Apixaban for PrOphyLaxis of thromboemboLic Outcomes in COVID-19 | Phase 4 | Terminated | 411 | Hospital Maternidade São Vicente de Paulo · Hospital Universitário São Francisco de Assis · Hospital Israelita Albert Einstein e mais 1 | 2021-03-04 – 2022-05-30 |
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT05757869](https://clinicaltrials.gov/study/NCT05757869) | A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation | Phase 3 | Active Not Recruiting | 20284 | Hospital Felício Rocho · Hospital Vera Cruz · Cardresearch - Cardiologia Assistencial e mais 42 | 2023-04-11 – 2026-12-08 |
+| [NCT05643573](https://clinicaltrials.gov/study/NCT05643573) | A Study to Learn How Well the Study Treatment Asundexian Works and How Safe it is Compared to Apixaban to Prevent Stroke or Systemic Embolism in Peopl… | Phase 3 | Terminated | 14830 | Hospital Cardio Pulmonar \| Salvador, Brazil · Hospital das Clinicas da Universidade Federal de Goias \| Centro de Pesquisa em Cardiologia · Cardresearch Cardiologia Assistencial e de Pesquisa \| Belo Horizonte, Brazil e mais 23 | 2022-12-05 – 2024-01-31 |
+| [NCT00831441](https://clinicaltrials.gov/study/NCT00831441) | Phase III Acute Coronary Syndrome | Phase 3 | Terminated | 7484 | Local Institution | 2009-03 – 2011-03 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00371683](https://clinicaltrials.gov/study/NCT00371683) | Study of Apixaban for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3608 | Local Institution | 2006-11 – 2008-05 |
+| [NCT00452530](https://clinicaltrials.gov/study/NCT00452530) | Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3221 | Local Institution | 2007-06 – 2009-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 19 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-apixaban-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -134,7 +159,7 @@ Segundo os dados compilados, a apixabana está comercializada no Brasil, com reg
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Apixaban têm 37 registros: 30 vigentes e 7 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Apixaban têm 37 registros: 30 vigente(s) e 7 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -151,7 +176,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 16 itens | 20 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 30 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-apixaban-1 -->
 
@@ -193,6 +218,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-25 | “35 registros no total: 28 válidos e 7 cancelados.” → “registros válidos e cancelados (números atualizados no resumo rápido e na tabela acima).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 30 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

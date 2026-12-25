@@ -62,6 +62,25 @@ Mecanisticamente, os efeitos anti-inflamatórios e antiproliferativos de um cort
 
 Há uma ressalva importante: a ceratose folicular invertida costuma ser tratada por excisão, e não foram encontrados ensaios ou publicações que sustentem o uso de corticosteroides nessa condição. A previsão deve ser tratada como ponto de partida para investigação, não como evidência de benefício.
 
+<!-- review:begin br-lt-20261225-clobetasol_propionate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Clobetasol Propionate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00715975](https://clinicaltrials.gov/study/NCT00715975) | Effectiveness and Safety of Topical Halobetasol Propionate in the Treatment of Patients With Psoriasis | Phase 2/3 | Completed | 140 | Lal Clinica | 2008-07 – 2010-08 |
+| [NCT01699412](https://clinicaltrials.gov/study/NCT01699412) | Clinical Trial With Clobetasol and Dexamethasone for Topical Treatment of Oral Lesions of Chronic Graft-versus-host Disease | Phase 3 | Completed | 28 | Clementino Fraga Filho University Hospital · Hematology and Hemotherapy Center | 2008-08 – 2012-08 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | CTO Centro De Tratamento Oncologico LTDA · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 8 | 2024-02-16 – 2030-06-30 |
+| [NCT03386643](https://clinicaltrials.gov/study/NCT03386643) | Effect of Bifidobacterium Animalis Subsp. Lactis HN019 on Oral Lichen Planus | Phase 2 | Completed | 22 | School of Dentistry of Ribeirão Preto, University of São Paulo | 2017-11-06 – 2019-12-06 |
+| [NCT03320460](https://clinicaltrials.gov/study/NCT03320460) | Photobiomodulation in Oral Lichen Planus | N/A | Unknown | 44 | Scholl of Dentistry, University of São Paulo | 2018-11-01 – 2020-12 |
+| [NCT02416531](https://clinicaltrials.gov/study/NCT02416531) | Vulvar Lichen Sclerosus: Comparison Between Clobetasol Propionate, Photodynamic Therapy and Low-Intensity Laser | N/A | Completed | 30 | Hospital Pérola Byington | 2015-01 – 2017-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-clobetasol_propionate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -97,14 +116,14 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clobetasol Propionate têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Clobetasol Propionate têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | GLICOCORTICOIDES TOP. SIMP. EXC. USO OFTALM. | 18 |
 | Classe terapêutica | CORTICOSTEROIDES TOPICOS | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-clobetasol_propionate-1 -->
 
@@ -138,6 +157,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

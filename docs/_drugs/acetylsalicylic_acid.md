@@ -68,6 +68,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-acetylsalicylic_acid-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Acetylsalicylic Acid como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02415400](https://clinicaltrials.gov/study/NCT02415400) | A Study of Apixaban in Patients With Atrial Fibrillation, Not Caused by a Heart Valve Problem, Who Are at Risk for Thrombosis (Blood Clots) Due to Hav… | Phase 4 | Completed | 4614 | Local Institution | 2015-06-04 – 2018-11-10 |
+| [NCT03558854](https://clinicaltrials.gov/study/NCT03558854) | Evaluation of Effectiveness of Acetylsalicylic Acid on Markers of Vascular Dysfunction in Scleroderma Patients | Phase 4 | Completed | 70 | Systemic Sclerosis Outpatient Clinic, Hospital São Paulo | 2018-08-28 – 2021-10-26 |
+| [NCT05767723](https://clinicaltrials.gov/study/NCT05767723) | Platelet Sub-study of the Neomindset Trial | Phase 4 | Active Not Recruiting | 48 | Hospital Israelita Albert Einstein | 2023-02-06 – 2025-06-30 |
+| [NCT01813435](https://clinicaltrials.gov/study/NCT01813435) | GLOBAL LEADERS: A Clinical Study Comparing Two Forms of Anti-platelet Therapy After Stent Implantation | Phase 3 | Completed | 15991 | Research centre Rio de Janeiro, 5503 · Research centre Rio de Janeiro, 5504 · Research centre Sao Paulo, 5501 e mais 2 | 2013-07-01 – 2018-04-26 |
+| [NCT01994720](https://clinicaltrials.gov/study/NCT01994720) | [SOCRATES -Acute Stroke Or Transient IsChaemic Attack TReated With Aspirin or Ticagrelor and Patient OutcomES] | Phase 3 | Completed | 13307 | Research Site | 2014-01-07 – 2016-03-02 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Salvador · Belo Horizonte · Porto Alegre e mais 7 | 2014-12-23 – 2018-02-15 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT01012349](https://clinicaltrials.gov/study/NCT01012349) | Efficacy and Safety Clinical Trial of the Combination of Acetylsalicylic Acid, Sodium Bicarbonate and Citric Acid, Produced by Geolab Pharmaceutical I… | Phase 2/3 | Unknown | 152 | Lal Clinica Pesquisa E Desenvolvimento Ltda | 2011-02 – 2011-08 |
+| [NCT02846532](https://clinicaltrials.gov/study/NCT02846532) | Pharmacokinetic, Pharmacodynamic, Safety, and Efficacy Study of Rivaroxaban for Thromboprophylaxis in Pediatric Participants 2 to 8 Years of Age After… | Phase 3 | Completed | 112 | Curitiba · Porto Alegre · São Paulo | 2016-11-16 – 2020-07-16 |
+| [NCT03093246](https://clinicaltrials.gov/study/NCT03093246) | Omega-3 Plus Low-dose Aspirin Daily Supplementation in Non-surgical Therapy to Treat Aggressive Periodontitis | Phase 2/3 | Completed | 38 | College of Dentistry - São José dos Campos, Sao Paulo State University | 2017-05-15 – 2019-12-13 |
+| [NCT03093207](https://clinicaltrials.gov/study/NCT03093207) | Omega-3 Fatty Acids Plus Low-dose Aspirin Daily Supplementation in Surgical Therapy to Treat Aggressive Periodontitis | Phase 2/3 | Completed | 34 | College of Dentistry - São José dos Campos, Sao Paulo State University | 2017-05-15 – 2020-06-29 |
+| [NCT02293395](https://clinicaltrials.gov/study/NCT02293395) | A Study to Compare the Safety of Rivaroxaban Versus Acetylsalicylic Acid in Addition to Either Clopidogrel or Ticagrelor Therapy in Participants With… | Phase 2 | Completed | 3037 | Belo Horizonte · Blumenau · Campina Grande do Sul e mais 12 | 2015-04-20 – 2016-10-14 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 14 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-acetylsalicylic_acid-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados indicam situação de comercialização "Comercializado". As informações de registro, no entanto, são parciais, e a lista abaixo pode estar incompleta.
@@ -105,7 +130,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetylsalicylic Acid têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Acetylsalicylic Acid têm 20 registros: 20 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -114,7 +139,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANALGESICOS | 1 |
 | Classe terapêutica | OUTROS PRODUTOS PARA O APARELHO DIGESTIVO E METABOLISMO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-acetylsalicylic_acid-1 -->
 
@@ -147,6 +172,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | Estudo bioquímico/estrutural in vitro | Journal of Veterinary Science | Comparação de ITRNN (nevirapina, efavirenz e rilpivirina) frente às transcriptases reversas do FIV e do HIV, para avaliar o potencial desses fármacos no tratamento da infecção por FIV em gatos, para a qual não há tratamento eficaz estabelecido |
 
+<!-- review:begin br-lt-20261225-nevirapina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Nevirapina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00523458](https://clinicaltrials.gov/study/NCT00523458) | A Study to Determine the Best Dose of Antivirals in Patients With Both TB and HIV | Phase 4 | Terminated | 5 | Hospital Universitario Prof. Edgard Santos/Universidade Federal da Bahia | 2007-07 – 2008-03 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT00099359](https://clinicaltrials.gov/study/NCT00099359) | Trial of Three Neonatal Antiretroviral Regimens for Prevention of Intrapartum HIV Transmission | Phase 3 | Completed | 1735 | Federal University of Minas Gerais (UFMG) · Universidade de Sao Paulo (USP) , MD · Hospital Fêmina S.A. Unidade Perinatal de Transmissão Vertical e mais 5 | 2004-02 – 2011-02 |
+| [NCT00017719](https://clinicaltrials.gov/study/NCT00017719) | Combination Treatment With and Without Protease Inhibitors for Women Who Begin Therapy for HIV Infection During Pregnancy | Phase 3 | Completed | 440 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hosp. dos Servidores Rio de Janeiro NICHD CRS · Hosp. dos Servidores do Estado CRS | 2002-05 – 2006-03 |
+| [NCT00004581](https://clinicaltrials.gov/study/NCT00004581) | A Study to Compare Two Anti-HIV Drug Combinations in HIV-Infected Patients Who Have Previously Received Anti-HIV Treatment | Phase 3 | Completed | 300 | Hosp Evandro Chagas Fioernz · Castelo · Fundacao Zerbini Casa Da Aids e mais 2 | – |
+| [NCT02140255](https://clinicaltrials.gov/study/NCT02140255) | Very Early Intensive Treatment of Infants Living With HIV to Achieve HIV Remission | Phase 1/2 | Recruiting | 1120 | Hospital Nossa Senhora da Conceicao NICHD CRS · 5073, School of Medicine Federal University Minas Gerais Clinical Research Site · 5072, Hospital Federal dos Servidores do Estado Clinical Research Site e mais 3 | 2015-01-23 – 2031-12-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-nevirapina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -100,7 +119,7 @@ Dos 12 registros localizados, 2 estão válidos (medicamentos de ingrediente ún
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nevirapina têm 12 registros: 2 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Nevirapina têm 12 registros: 2 vigente(s) e 10 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -111,7 +130,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
 | Empresa detentora | 17503475000101 - FUNDAÇÃO EZEQUIEL DIAS - FUNED | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-nevirapina-1 -->
 
@@ -142,6 +161,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

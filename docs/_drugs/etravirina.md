@@ -70,6 +70,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-etravirina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Etravirina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01641367](https://clinicaltrials.gov/study/NCT01641367) | A5288/MULTI-OCTAVE: Management Using Latest Technologies to Optimize Combination Therapy After Viral Failure | Phase 4 | Completed | 545 | Hospital Nossa Senhora da Conceicao CRS (12201) · Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2013-02-22 – 2018-12-31 |
+| [NCT00980538](https://clinicaltrials.gov/study/NCT00980538) | TMC125-TiDP35-C239 - Continued Access to Etravirine (ETR) in Treatment Experienced HIV-1 Infected Participants | Phase 3 | Completed | 180 | Belo Horizonte · Ribeirão Preto · Rio de Janeiro | 2009-12-09 – 2026-04-08 |
+| [NCT01254656](https://clinicaltrials.gov/study/NCT01254656) | A Long Term Safety Study Of Lersivirine For The Treatment Of HIV-1 Infection In Subjects Who Have Completed Treatment With Lersivirine In Studies A527… | Phase 2 | Terminated | 108 | Pfizer Investigational Site | 2011-02 – 2013-04 |
+| [NCT00823979](https://clinicaltrials.gov/study/NCT00823979) | A Phase 2B Multicenter, Randomized, Comparative Trial Of UK-453,061 Versus Etravirine In Combination With Darunavir/Ritonavir And A Nucleos(t)Ide Reve… | Phase 2 | Terminated | 105 | Instituto A.Z. de Pesquisa e Ensino · Hospital Geral de Nova Iguacu · Hospital Nossa Senhora da Conceicao e mais 3 | 2009-03-25 – 2012-10-18 |
+| [NCT00665847](https://clinicaltrials.gov/study/NCT00665847) | TMC125-TiDP35-C213: Safety and Antiviral Activity of Etravirine (TMC125) in Treatment-Experienced, HIV Infected Children and Adolescents | Phase 2 | Completed | 103 | Belo Horizonte · Ribeirão Preto · Rio de Janeiro | 2008-11 – 2011-08 |
+| [NCT01504841](https://clinicaltrials.gov/study/NCT01504841) | Evaluating the Safety and Tolerability of Etravirine in HIV-1 Infected Infants and Children | Phase 1/2 | Completed | 26 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hospital Federal dos Servidores do Estado NICHD CRS · Instituto de Puericultura e Pediatria Martagao Gesteira - UFRJ NICHD CRS e mais 2 | 2013-03-14 – 2020-08-26 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-etravirina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -84,7 +103,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etravirina têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Etravirina têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -93,7 +112,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-etravirina-1 -->
 
@@ -123,7 +142,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

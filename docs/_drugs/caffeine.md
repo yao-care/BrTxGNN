@@ -74,6 +74,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [35579146](https://pubmed.ncbi.nlm.nih.gov/35579146/) | 2022 | Estudo pré-clínico de formulação | Current Drug Delivery | Gel intranasal termossensível de cafeína para melhorar a cognição após privação de sono (entrega nariz-cérebro) |
 | [9751618](https://pubmed.ncbi.nlm.nih.gov/9751618/) | 1998 | Estudo em animais | Cancer Research | Chá preto e cafeína inibiram a carcinogênese pulmonar induzida por NNK em ratos F344 |
 
+<!-- review:begin br-lt-20261225-caffeine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Caffeine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05454332](https://clinicaltrials.gov/study/NCT05454332) | The Caffeine Therapy in the Fetal to Neonatal Transition | Phase 4 | Unknown | 50 | Hospital de Clínicas de Porto Alegre | 2022-04-27 – 2026-08-30 |
+| [NCT02825199](https://clinicaltrials.gov/study/NCT02825199) | Effect of Caffeine Intake in Vestibular Function | Phase 4 | Completed | 32 | Instituto Brasiliense de Otorrinolaringologia (IBORL) | 2016-02 – 2016-05 |
+| [NCT01693809](https://clinicaltrials.gov/study/NCT01693809) | The Effects of Caffeine on Vestibular Evoked Myogenic Potentials in Healthy Subjects | Phase 4 | Unknown | 25 | Hospital do Servidor Publico Estadual | 2012-01 – 2013-01 |
+| [NCT07626437](https://clinicaltrials.gov/study/NCT07626437) | Fixed-dose Combination of 1000 mg Dipyrone Monohydrate + 60 mg Caffeine + 4 mg Chlorpheniramine Maleate in Improving Symptoms of the Common Cold and F… | Phase 3 | Recruiting | 620 | Instituto Anima de Extensão Universitária - Unibh · Centro de Ensino Superior de Vespasiano · Norte Pesquisa Clínica e mais 12 | 2026-05-08 – 2027-06-30 |
+| [NCT02862977](https://clinicaltrials.gov/study/NCT02862977) | Efficacy and Safety of the Combination of Ketoprofen and Cyclobenzaprine and Caffeine in Osteomuscular Treatment | Phase 3 | Completed | 414 | Associação dos funcionários públicos do estado do RGS · Centro de Medicina Reprodutiva Dr Carlos Isaia Filho · Allegisa e mais 3 | 2017-11-10 – 2019-12-20 |
+| [NCT02582996](https://clinicaltrials.gov/study/NCT02582996) | Cefalium® Compared to Tylenol® in the Treatment of Migraine Attacks | Phase 3 | Suspended | 336 | Centro de Pesquisa Clínica - CPEC / Associação Obras Sociais Irmã Dulce · Centro de Pesquisa Clínica Hospital São Lucas da PUCRS · Centro de Desenvolvimento em Estudos Clínicos Brasil - CDEC Brasil e mais 3 | 2020-04 – 2021-06 |
+| [NCT01738178](https://clinicaltrials.gov/study/NCT01738178) | Caffeine as a Therapy for Parkinson's Disease | Phase 3 | Completed | 119 | Parana Parkinson Association - Pontifical Catholic University of Parana | 2014-04 – 2016-12-01 |
+| [NCT03556917](https://clinicaltrials.gov/study/NCT03556917) | The Effects of Iontophoresis in Women With Gynoid Hidrolipodystrophy. | Phase 2/3 | Completed | 30 | Rodrigo Antonio Carvalho Andraus | 2018-06-14 – 2019-04-04 |
+| [NCT02045992](https://clinicaltrials.gov/study/NCT02045992) | Arrhythmic Effects of Hight Dose Caffeine | N/A | Unknown | 112 | Hospital de Clínicas de Porto Alegre | 2013-04 |
+| [NCT00628316](https://clinicaltrials.gov/study/NCT00628316) | Effects of Caffeine in Tinnitus | N/A | Completed | 50 | Faculdade de Medicina de Valença · OTOSUL Otorrinolaringologia Sul-Fluminense | 2008-01 – 2008-12 |
+| [NCT02917889](https://clinicaltrials.gov/study/NCT02917889) | Acute Caffeine Effects on Cardiac Autonomic and Cardiorespiratory Parameters Responses After Aerobic Exercise | N/A | Unknown | 35 | Universidade Estadual Paulista | 2015-02 |
+| [NCT03899675](https://clinicaltrials.gov/study/NCT03899675) | Impact of Caffeine Intake on Autonomic Parameters in the Exercise of Strength | N/A | Completed | 30 | Cicero Jonas Rodrigues Benjamim | 2018-12-19 – 2019-03-20 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 15 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-caffeine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado. Os cinco principais são:
@@ -127,7 +152,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 282 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caffeine têm 282 registros: 77 vigentes e 205 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caffeine têm 282 registros: 77 vigente(s) e 205 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -150,7 +175,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33173097000274 - CELLERA FARMACEUTICA S.A. | 3 |
 | Empresa detentora | mais 25 itens | 42 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 77 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 77 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-caffeine-1 -->
 
@@ -193,6 +218,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “dado que não há registros vigentes no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 77 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

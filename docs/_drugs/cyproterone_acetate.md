@@ -73,6 +73,22 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [12390622](https://pubmed.ncbi.nlm.nih.gov/12390622/) | 2002 | Coorte | Headache | Avalia o efeito de três esquemas de terapia hormonal oral sobre a evolução da enxaqueca em mulheres na pós-menopausa; efeitos diferentes conforme o esquema |
 | [10857213](https://pubmed.ncbi.nlm.nih.gov/10857213/) | 2000 | Revisão | Zentralblatt fur Gynakologie | Efeitos adversos de longo prazo de terapias com acetato de ciproterona em ginecologia; discute potencial mutagênico, sem dados sobre enxaqueca |
 
+<!-- review:begin br-lt-20261225-cyproterone_acetate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cyproterone Acetate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01103518](https://clinicaltrials.gov/study/NCT01103518) | Ethinyl Estradiol and Cyproterone Acetate in Irregular Menstruation | Phase 4 | Unknown | 100 | Hospital das Clínicas de Teresópolis | 2009-12 – 2011-01 |
+| [NCT07714616](https://clinicaltrials.gov/study/NCT07714616) | Evaluation of the Contraceptive Efficacy and Safety of a New Concentration of an Antiandrogenic Progestogen Combined With a Reduced-Dose Estrogen (LUN… | Phase 3 | Not Yet Recruiting | 1600 | Eurofarma Laboratórios S.A | 2027-05-31 – 2030-05-31 |
+| [NCT06905210](https://clinicaltrials.gov/study/NCT06905210) | Study of New Antiandrogenic Progestogen + Low-dose Estrogen for Moderate Acne Vulgaris | Phase 3 | Recruiting | 531 | Clinica Ibis Salvador · Instituto de Gestão Estratégica de Saúde do Distrito Federal-IGESDF · ICF Ciências Farmacêutica - Unidade Clínica e mais 15 | 2026-08-24 – 2027-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cyproterone_acetate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento tem registros na ANVISA (situação e números atualizados no resumo rápido e na tabela de registros).
@@ -122,7 +138,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyproterone Acetate têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyproterone Acetate têm 20 registros: 20 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -132,7 +148,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANDROGENOS SIMPLES | 2 |
 | Classe terapêutica | PRODUTOS ANTI-ACNE | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cyproterone_acetate-1 -->
 
@@ -185,6 +201,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „comercializado, com 20 registros válidos“ → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „comercializado, com 20 registros válidos“ (justificativa) → registros na ANVISA; situação e números no resumo rápido e na tabela | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

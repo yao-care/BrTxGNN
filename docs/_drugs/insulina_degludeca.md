@@ -71,6 +71,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-insulina_degludeca-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Insulina Degludeca como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02967224](https://clinicaltrials.gov/study/NCT02967224) | A "Real World" Trial to Determine Efficacy and Health Outcomes of Toujeo Compared to "Standard of Care" Basal Insulins in Insulin Naïve Patients Initi… | Phase 4 | Completed | 705 | Investigational Site Number 076-001 · Investigational Site Number 076005 · Investigational Site Number 076004 e mais 6 | 2015-11-05 – 2017-10-16 |
+| [NCT02967211](https://clinicaltrials.gov/study/NCT02967211) | A "Real World" Trial to Determine Efficacy and Health Outcomes of Toujeo Compared to "Standard of Care" Basal Insulin in Patients Already Using Basal… | Phase 4 | Completed | 609 | Investigational Site Number 076-001 · Investigational Site Number 076008 · Investigational Site Number 076004 e mais 6 | 2015-12-21 – 2017-10-20 |
+| [NCT04075513](https://clinicaltrials.gov/study/NCT04075513) | Comparison of Glucose Values and Variability Between TOUJEO and TRESIBA During Continuous Glucose Monitoring in Type 1 Diabetes Patients | Phase 4 | Completed | 343 | Investigational site BRAZIL | 2019-10-09 – 2021-09-16 |
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT03214367](https://clinicaltrials.gov/study/NCT03214367) | A Study of LY900014 in Participants With Type 1 Diabetes | Phase 3 | Completed | 1392 | For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2017-07-17 – 2019-08-22 |
+| [NCT02501161](https://clinicaltrials.gov/study/NCT02501161) | A 104 Week Clinical Trial Comparing Long Term Glycaemic Control of Insulin Degludec/Liraglutide (IDegLira) Versus Insulin Glargine Therapy in Subjects… | Phase 3 | Completed | 1012 | Novo Nordisk Investigational Site | 2016-01-31 – 2018-10-03 |
+| [NCT05362058](https://clinicaltrials.gov/study/NCT05362058) | A Study of Insulin Efsitora Alfa (LY3209590) Compared to Degludec in Adults With Type 2 Diabetes Who Are Starting Basal Insulin for the First Time | Phase 3 | Completed | 928 | CEDOES · Cline Research Center · Centro de Pesquisa Sao Lucas e mais 4 | 2022-06-03 – 2024-04-10 |
+| [NCT01849289](https://clinicaltrials.gov/study/NCT01849289) | A Trial Comparing Efficacy and Safety of Insulin Degludec and Insulin Glargine in Insulin naïve Subjects With Type 2 Diabetes | Phase 3 | Completed | 833 | Novo Nordisk Investigational Site | 2013-06-02 – 2014-05-15 |
+| [NCT03740919](https://clinicaltrials.gov/study/NCT03740919) | A Study Comparing LY900014 to Insulin Lispro (Humalog) in Children and Adolescents With Type 1 Diabetes | Phase 3 | Completed | 751 | Hospital das Clinicas da FMRP · CPCLIN · CPQuali Pesquisa Clínica | 2019-04-07 – 2021-07-02 |
+| [NCT04795531](https://clinicaltrials.gov/study/NCT04795531) | A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diab… | Phase 3 | Completed | 588 | Quanta Diagnóstico Nuclear / Medicina Nuclear Alto da XV · Centro de Diabetes Curitiba · Núcleo de Pesquisa Clínica do Rio Grande do Sul Ltda. e mais 1 | 2021-03-24 – 2022-06-23 |
+| [NCT01074268](https://clinicaltrials.gov/study/NCT01074268) | Comparison of NN1250 Plus Insulin Aspart With Insulin Detemir Plus Insulin Aspart in Type 1 Diabetes | Phase 3 | Completed | 456 | Novo Nordisk Investigational Site | 2010-02 – 2010-12 |
+| [NCT01835431](https://clinicaltrials.gov/study/NCT01835431) | A Trial Investigating the Efficacy and Safety of Insulin Degludec/Insulin Aspart Once Daily Plus Insulin Aspart for the Remaining Meals Versus Insulin… | Phase 3 | Completed | 362 | Novo Nordisk Investigational Site | 2013-10-17 – 2014-11-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 13 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-insulina_degludeca-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -89,7 +114,7 @@ Há outros dois registros que correspondem a produtos em combinação (XULTOPHY 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Degludeca têm 3 registros: 2 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Degludeca têm 3 registros: 2 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -99,7 +124,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Associação | 1 |
 | Empresa detentora | 82277955000155 - NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-insulina_degludeca-1 -->
 
@@ -129,6 +154,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

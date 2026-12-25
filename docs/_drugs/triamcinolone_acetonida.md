@@ -74,6 +74,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | Relato de caso | International Journal of Dermatology | Primeiro relato de mucinose folicular idiopática persistente, sem associação com linfoma cutâneo de células T, tratada com sucesso com bexaroteno em gel a 1%. Não envolve triamcinolona. |
 | [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | Relato de caso | Hifuka Kiyo (Acta Dermatologica) | Relato de um caso de alopecia mucinosa de Pinkus (mucinose folicular de Jablonska). Sem resumo disponível. |
 
+<!-- review:begin br-lt-20261225-triamcinolone_acetonida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Triamcinolone Acetonida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00737971](https://clinicaltrials.gov/study/NCT00737971) | Efficacy Study of Triamcinolone and Bevacizumab Intravitreal for Treatment of Diabetic Macular Edema | Phase 4 | Completed | 142 | Federal University of Sao Paulo - Dept. of Ophthalmology / Vision Institute | 2008-08 – 2013-12 |
+| [NCT03090698](https://clinicaltrials.gov/study/NCT03090698) | Outcomes of Injections in Patients Waiting for Total Knee Replacement | Phase 4 | Unknown | 120 | Hospital dos Servidores do Estado do Rio de Janeiro | 2015-09 – 2017-06 |
+| [NCT01335321](https://clinicaltrials.gov/study/NCT01335321) | Evaluation of the Effect of Adding Corticosteroid to Viscosupplementation | Phase 4 | Completed | 108 | Instituto de Ortopedia e Traumatologia do Hospital das Clínicas da Universidade de São Paulo | 2011-03 – 2012-07 |
+| [NCT02829281](https://clinicaltrials.gov/study/NCT02829281) | Intra-articular Botox Type A Versus Corticosteroids in Knee Osteoarthritis | Phase 4 | Unknown | 105 | Universidade Federal de Sao Paulo | 2016-07 – 2016-12 |
+| [NCT03086759](https://clinicaltrials.gov/study/NCT03086759) | Intra-Articular Platelet Rich Plasm Use in Osteoarthritis of Knee. | Phase 4 | Completed | 99 | Universidade Federal de Sao Paulo | 2017-01-02 – 2018-06-02 |
+| [NCT04498260](https://clinicaltrials.gov/study/NCT04498260) | Intralesional Steroid Injection Versus Oral Prednisolone in Prevention of Esophageal Stricture | Phase 4 | Completed | 30 | Instituto do Câncer do Estado de São Paulo - ICESP | 2019-01-21 – 2022-05-31 |
+| [NCT00717652](https://clinicaltrials.gov/study/NCT00717652) | Efficiency And Safety Of Association Arbutin, Triamcinolone And Tretinoin In Treatment Of Melasma | Phase 2/3 | Suspended | 110 | Lal Clinica Pesquisa E Desenvolvimento Ltda | 2008-07 – 2008-07 |
+| [NCT00780780](https://clinicaltrials.gov/study/NCT00780780) | Efficacy Study of Triamcinolone Associated With Nepafenac for Treatment of Diabetic Macular Edema | Phase 3 | Completed | 40 | Federal University of Sao Paulo - Dept. of Ophthalmology / Vision Institute | 2007-07 – 2012-10 |
+| [NCT00443521](https://clinicaltrials.gov/study/NCT00443521) | Triamcinolone as Adjunctive Treatment to Laser Panretinal Photocoagulation for Proliferative Diabetic Retinopathy | Phase 2/3 | Completed | 30 | Retina and Vitreous Service, Department of Ophthalmology. Hospital das Clínicas. University of São Paulo School of Medicine | 2005-03 – 2006-07 |
+| [NCT00997191](https://clinicaltrials.gov/study/NCT00997191) | Intravitreal Bevacizumab and Triamcinolone Associated to Laser Photocoagulation for Diabetic Macular Edema(IBeTA) | Phase 3 | Completed | 12 | Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto | 2009-10 – 2011-11 |
+| [NCT00431028](https://clinicaltrials.gov/study/NCT00431028) | Sub-Tenon's Injection of Triamcinolone and Ciprofloxacin in a Controlled-Release System for Cataract Surgery | Phase 1/2 | Terminated | 140 | Department of Ophthalmology, Federal University of Sao Paulo | 2005-09 – 2008-03 |
+| [NCT00407849](https://clinicaltrials.gov/study/NCT00407849) | Intravitreal Triamcinolone Acetonide for Treatment of Refractory Diffuse Diabetic Macular Edema | Phase 1/2 | Unknown | 50 | Vision Institute, Federal University of Sao Paulo | 2006-10 – 2008-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 22 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-triamcinolone_acetonida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros válidos de triamcinolona acetonida isolada e em combinação com neomicina, gramicidina e nistatina. Entre os registros válidos de produtos de ingrediente único, constam, por exemplo:
@@ -121,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 49 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Triamcinolone Acetonida têm 49 registros: 19 vigentes e 30 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Triamcinolone Acetonida têm 49 registros: 19 vigente(s) e 30 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -141,7 +166,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 5 itens | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-triamcinolone_acetonida-1 -->
 
@@ -175,6 +200,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

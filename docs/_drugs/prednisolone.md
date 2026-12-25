@@ -89,6 +89,31 @@ Foram selecionadas as 10 publicações mais relevantes (de 20 recuperadas).
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Estudo de mecanismo | J Cosmet Dermatol | Alteração dos níveis de TNF-α como possível mecanismo dos pulsos orais de corticoide |
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | Retrospectivo | J Eur Acad Dermatol Venereol | Azatioprina, metotrexato e ciclosporina como poupadores de corticoide em 138 pacientes com alopecia areata crônica |
 
+<!-- review:begin br-lt-20261225-prednisolone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Prednisolone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | NOHC - Núcleo de Oncologia e Hematologia do Ceará · Hospital das Clinicas - UFRGS · Hospital Amaral Carvalho | 2019-02-26 – 2023-01-25 |
+| [NCT00865540](https://clinicaltrials.gov/study/NCT00865540) | Effect of Anti-inflammatory Topical Prednisolone, Nepafenac and Ketorolac in Intra-operative Mydriasis in Facetectomies | Phase 4 | Unknown | 30 | Clínica Oftalmológica Zona Sul | 2009-03 – 2011-08 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 076016 · Investigational Site Number 076012 · Investigational Site Number 076015 e mais 9 | 2011-04 – 2015-08 |
+| [NCT03072238](https://clinicaltrials.gov/study/NCT03072238) | Ipatasertib Plus Abiraterone Plus Prednisone/Prednisolone, Relative to Placebo Plus Abiraterone Plus Prednisone/Prednisolone in Adult Male Patients Wi… | Phase 3 | Completed | 1101 | Hospital Luxemburgo · Liga Norte Riograndense Contra O Câncer · Hospital Nossa Senhora da Conceicao e mais 1 | 2017-06-30 – 2024-04-24 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | CEONC ( Site 0412) · Hospital Erasto Gaertner ( Site 0401) · Liga Norte Riograndense Contra o Cancer ( Site 0407) e mais 6 | 2025-01-27 – 2032-03-29 |
+| [NCT06764485](https://clinicaltrials.gov/study/NCT06764485) | A Study to Compare the Efficacy and Safety of BMS-986365 Versus the Investigator's Choice of Therapy in Participants With Metastatic Castration-resist… | Phase 3 | Active Not Recruiting | 960 | Local Institution - 0025 · Local Institution - 0035 · Local Institution - 0026 e mais 2 | 2025-03-13 – 2029-01-19 |
+| [NCT05288166](https://clinicaltrials.gov/study/NCT05288166) | A Study of Abemaciclib (LY2835219) With Abiraterone in Men With Prostate Cancer That Has Spread to Other Parts of the Body and is Expected to Respond… | Phase 3 | Active Not Recruiting | 925 | Centro de Pesquisa Clínica do Instituto do Câncer do Ceará · Nucleo de Oncologia da Bahia · Centro Avançado de Tratamento Oncológico- CENANTRON e mais 10 | 2022-04-14 – 2027-10 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | Ensino e Terapia de Inovacao Clinica Amo (Etica) · Hospital Sirio Libanes Brasilia · Instituto Mario Penna de Ensino Pesquisa e Inovacao e mais 18 | 2023-12-13 – 2029-09-12 |
+| [NCT04544436](https://clinicaltrials.gov/study/NCT04544436) | A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis (RMS) | Phase 3 | Active Not Recruiting | 864 | Instituto de Neurologia de Curitiba · IMV Pesquisa Neurológica · Clinica Neurologica e mais 1 | 2020-11-26 – 2027-04-01 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | Ensino e Terapia de Inovacao Clinica Amo (Etica) · Instituto Mario Pena de Ensino Pesquisa e Inovacao · Liga Norte Riograndense Contra o Cancer e mais 14 | 2023-12-12 – 2029-11-30 |
+| [NCT02043678](https://clinicaltrials.gov/study/NCT02043678) | Radium-223 Dichloride and Abiraterone Acetate Compared to Placebo and Abiraterone Acetate for Men With Cancer of the Prostate When Medical or Surgical… | Phase 3 | Completed | 806 | Belo Horizonte · Porto Alegre · Barretos/SP e mais 1 | 2014-03-30 – 2024-02-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 61 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-prednisolone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -134,7 +159,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 93 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prednisolone têm 93 registros: 46 vigentes e 47 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prednisolone têm 93 registros: 46 vigente(s) e 47 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -153,7 +178,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 4 |
 | Empresa detentora | mais 13 itens | 24 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 46 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 46 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-prednisolone-1 -->
 
@@ -203,6 +228,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Confirmar a situação regulatória: o medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 46 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

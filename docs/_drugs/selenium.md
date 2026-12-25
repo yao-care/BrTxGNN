@@ -93,6 +93,23 @@ Para a insuficiência cardíaca (literatura de maior relevância):
 | [40668353](https://pubmed.ncbi.nlm.nih.gov/40668353/) | 2025 | Estudo + meta-análise | Cardiovasc Toxicol | Níveis de selênio em 191 pacientes com ICC e metanálise de suplementação |
 | [40884837](https://pubmed.ncbi.nlm.nih.gov/40884837/) | 2025 | Transversal (NHANES) | J Int Med Res | Associação em U entre selênio sérico e risco de insuficiência cardíaca |
 
+<!-- review:begin br-lt-20261225-selenium-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Selenium como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00875173](https://clinicaltrials.gov/study/NCT00875173) | Selenium Treatment and Chagasic Cardiopathy (STCC) | Phase 3 | Unknown | 130 | Instituto Nacional de Infectologia/Instituto de Pesquisa Clínica Evandro Chagas | 2008-10 – 2020-12 |
+| [NCT01547377](https://clinicaltrials.gov/study/NCT01547377) | Zinc and Selenium Supplementation in Atherosclerosis | N/A | Completed | 76 | Onofre Lopes University Hospital | 2008-01 – 2009-11 |
+| [NCT02890212](https://clinicaltrials.gov/study/NCT02890212) | Selenium as Augmentation Treatment for Sertraline Resistant Major Depression | N/A | Suspended | 60 | Instituto de Psiquiatria - Hcfmusp | 2005-08 – 2025-12 |
+| [NCT02121457](https://clinicaltrials.gov/study/NCT02121457) | Brazil Nuts Effects on Selenium Status and Cognitive Performance | N/A | Completed | 31 | University Of são Paulo | 2011-05 – 2012-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-selenium-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -151,6 +168,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-01 | „O selênio não tem registro no Brasil, e os dados“ → „A situação dos registros do selênio no Brasil está no resumo rápido e na tabela de registr“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „, já que não há registro vigente“ → „ (situação dos registros no resumo rápido e na tabela de registros)“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

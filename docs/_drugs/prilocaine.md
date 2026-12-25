@@ -93,6 +93,23 @@ Publicações mais relevantes para neuralgia (a literatura para as demais indica
 
 Alertas de segurança vindos da literatura de outras indicações: em dermatite atópica, a pele com barreira comprometida aumenta a absorção sistêmica, com relato de convulsões e metemoglobinemia em criança após EMLA ([27397059](https://pubmed.ncbi.nlm.nih.gov/27397059/)), além de alergia de contato e púrpura. Para enxaqueca, a única publicação listada ([37400308](https://pubmed.ncbi.nlm.nih.gov/37400308/), 2023) trata de função microvascular em mulheres com SOP e não testa prilocaína.
 
+<!-- review:begin br-lt-20261225-prilocaine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Prilocaine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00932542](https://clinicaltrials.gov/study/NCT00932542) | Eutectic Mixture for Hemorrhoidectomy Postoperative | Phase 2/3 | Unknown | 144 | Clínica Reis Neto | 2010-04 – 2012-11 |
+| [NCT03366246](https://clinicaltrials.gov/study/NCT03366246) | Efficacy of a Topical Anesthetic Containing Lidocaine and Prilocaine in Treatment With CO2 Fractional Laser | Phase 3 | Completed | 120 | Clinica Gobbato de Medicina e Dermatologia | 2014-06-07 – 2014-07-25 |
+| [NCT03441841](https://clinicaltrials.gov/study/NCT03441841) | Pharmacokinetic Study of Nanoencapsulated Gel of Lidocaine, Prilocaine and Combination of Lidocaine and Prilocaine | Phase 1 | Completed | 48 | Galeno Desenvolvimento de Pesquisas Clinicas Ltda. - ME | 2016-02-28 – 2016-05-06 |
+| [NCT01073371](https://clinicaltrials.gov/study/NCT01073371) | Anesthetic Efficacy of Liposomal Prilocaine in Maxillary Infiltration Anesthesia | Phase 1 | Completed | 32 | Piracicaba Dental School | 2008-07 – 2009-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-prilocaine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento é comercializado no Brasil: há registros válidos e cancelados (números atualizados no resumo rápido).
@@ -134,7 +151,7 @@ O medicamento é comercializado no Brasil: há registros válidos e cancelados (
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prilocaine têm 14 registros: 5 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prilocaine têm 14 registros: 5 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -149,7 +166,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33112665000146 - DFL INDÚSTRIA E COMÉRCIO S/A | 1 |
 | Empresa detentora | 02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-prilocaine-1 -->
 
@@ -197,6 +214,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “os 5 registros existentes (5 de 5) estão válidos” → “há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Os 5 registros brasileiros (5 de 5) estão válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

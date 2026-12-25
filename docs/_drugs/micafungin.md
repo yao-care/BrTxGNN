@@ -83,6 +83,24 @@ Não há ensaios randomizados (RCT) entre as publicações. Estão listados os e
 | [33520520](https://pubmed.ncbi.nlm.nih.gov/33520520/) | 2020 | Relato de caso | Cureus | ITU por *Candida auris* em paciente de casa de repouso com múltiplas comorbidades |
 | [29109159](https://pubmed.ncbi.nlm.nih.gov/29109159/) | 2018 | Coorte retrospectiva | Antimicrob Agents Chemother | Candidúria assintomática é frequentemente tratada em excesso; as diretrizes não recomendam antifúngicos nesses casos |
 
+<!-- review:begin br-lt-20261225-micafungin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Micafungin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00105144](https://clinicaltrials.gov/study/NCT00105144) | Study of Micafungin in Patients With Invasive Candidiasis or Candidemia | Phase 3 | Completed | 611 | Belo Horizonte · Cunitiba · Rio de Janeiro e mais 5 | 2004-09 – 2006-04 |
+| [NCT00666185](https://clinicaltrials.gov/study/NCT00666185) | Comparative Trial of Micafungin Versus Fluconazole for Treating Esophageal Candidiasis | Phase 3 | Completed | 523 | Abadia Uberaba · Barretos · 5 Sites e mais 11 | 2003-08 – 2004-02 |
+| [NCT00665639](https://clinicaltrials.gov/study/NCT00665639) | Trial of Two Dosing Regimens of Micafungin Versus Caspofungin for the Treatment of Esophageal Candidiasis | Phase 3 | Completed | 454 | Barretos · 3 Sites · Boqueirao-Santos e mais 5 | 2004-06 – 2004-12 |
+| [NCT00815516](https://clinicaltrials.gov/study/NCT00815516) | Study to Compare the Efficacy and Safety of Micafungin Versus Conventional Amphotericin B for the Treatment of Neonatal Candidiasis | Phase 3 | Terminated | 30 | Irmandade da Santa Casa de Misericórdia de Belo Horizonte · Hospital de Base da Faculdade de Medicina | 2013-02 – 2014-12 |
+| [NCT00376337](https://clinicaltrials.gov/study/NCT00376337) | Micafungin Salvage Mono-therapy in Invasive Aspergillosis | Phase 2 | Terminated | 17 | Belo Horizonte · Campinas · Curitiba e mais 7 | 2006-06 – 2008-09 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-micafungin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -100,13 +118,13 @@ Não há ensaios randomizados (RCT) entre as publicações. Estão listados os e
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Micafungin têm 4 registros: 4 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Micafungin têm 4 registros: 4 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTI-FUNGICOS | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-micafungin-1 -->
 
@@ -164,6 +182,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 de 4 registros válidos, e não “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -59,6 +59,23 @@ Segundo o ChEMBL (EMBL-EBI), o mecanismo de ação registrado para Imipenem é (
 
 A esclerodermia difusa é uma doença autoimune e fibrosante, sem causa bacteriana conhecida. Não há ligação mecanística plausível entre a ação antibacteriana do imipenem e os processos de fibrose e autoimunidade dessa doença. A pontuação alta do TxGNN (0,9999) é apenas uma previsão computacional e não é sustentada por ensaios clínicos nem por publicações. Por isso, o nível de evidência é L5.
 
+<!-- review:begin br-lt-20261225-imipenem-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Imipenem como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06059846](https://clinicaltrials.gov/study/NCT06059846) | A Study of Oral Tebipenem Pivoxil Hydrobromide (TBP-PI-HBr) Compared to Intravenous Imipenem-cilastatin in Participants With Complicated Urinary Tract… | Phase 3 | Completed | 1690 | Medical Facility | 2023-12-21 – 2025-02-06 |
+| [NCT00589693](https://clinicaltrials.gov/study/NCT00589693) | To Compare Safety and Efficacy of Doripenem Versus Imipenem-Cilastatin in Patients With Ventilator-Associated Pneumonia | Phase 3 | Terminated | 274 | Belo Horizonte · Curitiba · Fortaleza e mais 5 | 2008-04 – 2011-06 |
+| [NCT03894046](https://clinicaltrials.gov/study/NCT03894046) | Study to Evaluate the Efficacy and Safety of Intravenous Sulbactam-ETX2514 in the Treatment of Patients With Infections Caused by Acinetobacter Bauman… | Phase 3 | Completed | 207 | Entasis Research Site | 2019-09-05 – 2021-07-26 |
+| [NCT00707239](https://clinicaltrials.gov/study/NCT00707239) | Study Evaluating Safety and Efficacy of Tigecycline Versus Imipenem/Cilastatin Subjects With Hospital-Acquired Pneumonia | Phase 2 | Terminated | 108 | Pfizer Investigational Site | 2008-12 – 2011-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-imipenem-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Entre os registros válidos de produtos com imipenem (em associação com cilastatina) estão:
@@ -103,7 +120,7 @@ No total, são 21 registros, dos quais 8 estão válidos e 13 cancelados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imipenem têm 21 registros: 8 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Imipenem têm 21 registros: 8 vigente(s) e 13 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -120,7 +137,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 73663650000190 - RANBAXY FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-imipenem-1 -->
 
@@ -155,6 +172,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
 | 2026-11-24 | Removido: “A lista acima mostra apenas parte dos registros.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,31 @@ Observação: apenas dois ensaios (NCT00552097 e NCT00129402) têm a sinvastatin
 | [28437620](https://pubmed.ncbi.nlm.nih.gov/28437620/) | 2017 | Diretriz | Endocr Pract | Diretrizes AACE/ACE para manejo da dislipidemia e prevenção de doença cardiovascular |
 | [35629051](https://pubmed.ncbi.nlm.nih.gov/35629051/) | 2022 | Estudo transversal | J Clin Med | Imunidade celular em crianças com hipercolesterolemia familiar tratadas com sinvastatina 10 mg (n=26) |
 
+<!-- review:begin br-lt-20261225-simvastatin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Simvastatin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02428374](https://clinicaltrials.gov/study/NCT02428374) | Role of Immune Responses After Acute Myocardial Infarction | Phase 4 | Unknown | 300 | Hospital Sao Paulo - UNIFESP | 2015-05 – 2019-07 |
+| [NCT00704548](https://clinicaltrials.gov/study/NCT00704548) | Antihypertensive Effect of Simvastatin in Hypertensive Patients | Phase 4 | Unknown | 92 | Hospital de Clinicas de Porto Alegre | 2008-06 – 2009-09 |
+| [NCT00906451](https://clinicaltrials.gov/study/NCT00906451) | Simvastatin Effect on Inflammation and Endothelial Function After Myocardial Infarction | Phase 4 | Completed | 58 | Hospital de Base do Distrito Federal | 2008-11 – 2009-05 |
+| [NCT01061450](https://clinicaltrials.gov/study/NCT01061450) | Simvastatin and Diastolic Dysfunction | Phase 4 | Completed | 55 | Instituto de Cardiologia do Distrito Federal | 2006-11 – 2009-08 |
+| [NCT00905905](https://clinicaltrials.gov/study/NCT00905905) | Additive Effect of Ezetimibe Upon Simvastatin During Myocardial Infarction | Phase 4 | Completed | 40 | Hospital de Base do Distrito Federal | 2009-05 – 2010-01 |
+| [NCT00291863](https://clinicaltrials.gov/study/NCT00291863) | Simvastatin Effect on End Stage Renal Failure Patients Treated by Peritoneal Dialysis | Phase 4 | Unknown | 30 | São Lucas Hospital | 2006-02 – 2006-02 |
+| [NCT01205347](https://clinicaltrials.gov/study/NCT01205347) | Effect of Statin Treatment on Insulin Sensitivity During Myocardial Infarction | Phase 4 | Completed | 27 | Hospital de Base do Distrito Federal | 2010-10 – 2013-09 |
+| [NCT01321255](https://clinicaltrials.gov/study/NCT01321255) | Fixed Dose Combination Drug (Polypill)for Secondary Cardiovascular Prevention. | Phase 3 | Completed | 2118 | INOVAR Pesquisas clínicas · Centro de Pesquisa SeÇão de Hipeertensão e Nefrología - Instituto Dante Pazzanese · Nefrología Centro de Pesquisa Clínica do Hospital do Rim e Hipertensão e mais 2 | 2012-01 – 2014-06 |
+| [NCT00525824](https://clinicaltrials.gov/study/NCT00525824) | 12-week Open-label, Phase IIIb Comparing Efficacy and Safety of Rosuvastatin (CRESTOR™) in Combination With Ezetimibe | Phase 3 | Completed | 1743 | Research Site | 2007-08 – 2008-09 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :0760004 · Investigational Site Number :0760001 | 2018-05-31 – 2022-08-05 |
+| [NCT01420549](https://clinicaltrials.gov/study/NCT01420549) | Efficacy/Safety of Rosuvastatin+Ezetimibe in High Risk Patients With Primary Hypercholesterolemia/Mixed Dyslipidemia | Phase 3 | Completed | 129 | Centro de Pesquisas em Diabetes e Doenças Endócrino-Metabólicas- UFC · Centro de Pesquisas Médicas Básica e Clínica · CCBR Brasil Centro de Pesquisas e Análises Clínicas e mais 4 | 2013-03 – 2014-11 |
+| [NCT02134626](https://clinicaltrials.gov/study/NCT02134626) | Simvastatin Effect on Portal Hypertension | Phase 3 | Completed | 34 | Federal University of Rio de Janeiro | 2010-08 – 2014-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 18 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-simvastatin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os cinco principais:
@@ -148,7 +173,7 @@ Outros nomes comerciais entre os registros cancelados: Clinfar, Simlip, Sinvasta
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Simvastatin têm 110 registros: 39 vigentes e 71 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Simvastatin têm 110 registros: 39 vigente(s) e 71 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -165,7 +190,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 2 |
 | Empresa detentora | mais 15 itens | 21 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-simvastatin-1 -->
 
@@ -218,6 +243,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Verificar a situação regulatória: o medicamento está comercializado, com 20 registros válidos no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 39 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

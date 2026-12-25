@@ -41,10 +41,12 @@ TEXT = {
              "Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. "
              "O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não "
              "altera o nível de evidência nem a recomendação desta página."),
+    "units": {"total": ("registro encontrado", "registros encontrados"),
+              "shown": ("exibido", "exibidos")},
     "fac_sep": " · ",
     "fac_more": " e mais {n}",
     "tail": ("Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); "
-             "{total} registros encontrados, {shown} exibidos, ordenados por fase e número de participantes. "
+             "{total_w}, {shown_w}, em ordem de fase e número de participantes. "
              "Consultado em {accessed}."),
     "summary": "Ensaios registrados no {country}: {n} (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
     "finding": ("在地差異化（2026-12-25 用戶決定）：本站沒有可程式取得的在地仿單，差異化靠 CTG 國別篩選的在地試驗表。"

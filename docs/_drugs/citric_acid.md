@@ -82,6 +82,23 @@ Nenhum dos estudos recuperados avalia o ácido cítrico como tratamento de doen�
 | [9889978](https://pubmed.ncbi.nlm.nih.gov/9889978/) | 1998 | Revisão | Adv Microb Physiol | Fisiologia e metabolismo do Helicobacter pylori; sem avaliação terapêutica do ácido cítrico |
 | [35900644](https://pubmed.ncbi.nlm.nih.gov/35900644/) | 2022 | Observacional | Metabolomics | Níveis séricos elevados de ácido cítrico e L-carnitina antes do câncer gástrico em coreanos; achado de biomarcador, não terapêutico |
 
+<!-- review:begin br-lt-20261225-citric_acid-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Citric Acid como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02386449](https://clinicaltrials.gov/study/NCT02386449) | A Study Comparing Picoprep With Mannitol and Bisacodyl for Colon Cleansing in Preparation for Colonoscopy | Phase 4 | Completed | 184 | Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (there may be other sites in this country) | 2015-02 – 2015-12 |
+| [NCT01012349](https://clinicaltrials.gov/study/NCT01012349) | Efficacy and Safety Clinical Trial of the Combination of Acetylsalicylic Acid, Sodium Bicarbonate and Citric Acid, Produced by Geolab Pharmaceutical I… | Phase 2/3 | Unknown | 152 | Lal Clinica Pesquisa E Desenvolvimento Ltda | 2011-02 – 2011-08 |
+| [NCT02259543](https://clinicaltrials.gov/study/NCT02259543) | Root Biomodification With Citric Acid and Tetracycline Improves the Outcomes of Root Coverage | N/A | Completed | 36 | School of Dentistry at Bauru- University of São Paulo; Clinics of Periodontics | 2011-08 – 2013-03 |
+| [NCT03095378](https://clinicaltrials.gov/study/NCT03095378) | Evaluation of Root Coverage by Connective Graft and Different Root Conditioning Methods | N/A | Completed | 14 | Bauru School of Dentistry | 2014-03-10 – 2017-03-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-citric_acid-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros são de produtos de ingrediente único; a situação de cada um está na tabela abaixo e os números atualizados, no resumo rápido.
@@ -120,7 +137,7 @@ Os registros são de produtos de ingrediente único; a situação de cada um est
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citric Acid têm 11 registros: 11 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Citric Acid têm 11 registros: 11 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -129,7 +146,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | LAXANTES IRRITANTES OU ESTIMULANTES | 1 |
 | Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS SIMPLES | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-citric_acid-1 -->
 
@@ -167,6 +184,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | Indicação Original: «ANTICONVULSIVANTES; ANTIACIDO; LAXANTES » → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | description: «ANTICONVULSIVANTES» → «Não consta nos dados locais» | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

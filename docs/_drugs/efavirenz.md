@@ -71,6 +71,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | Estudo bioquímico/estrutural in vitro | Journal of Veterinary Science | Compara nevirapina, efavirenz e rilpivirina contra a transcriptase reversa do FIV e do HIV, para avaliar o potencial dos ITRNN no tratamento da infecção felina; não há tratamento eficaz estabelecido para gatos infectados. |
 
+<!-- review:begin br-lt-20261225-efavirenz-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Efavirenz como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS · Hospital Nossa Senhora da Conceicao | 2005-05 – 2010-05 |
+| [NCT01380080](https://clinicaltrials.gov/study/NCT01380080) | REMEMBER: Reducing Early Mortality & Morbidity by Empiric Tuberculosis (TB) Treatment | Phase 4 | Completed | 851 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2011-10 – 2016-04 |
+| [NCT01618305](https://clinicaltrials.gov/study/NCT01618305) | Evaluating the Response to Two Antiretroviral Medication Regimens in HIV-Infected Pregnant Women, Who Begin Antiretroviral Therapy Between 20 and 36 W… | Phase 4 | Completed | 408 | SOM Federal University Minas Gerais Brazil NICHD CRS · Univ. Caxias do Sul Brazil NICHD CRS · Hospital Nossa Senhora da Conceicao NICHD CRS e mais 4 | 2013-09-05 – 2018-12-11 |
+| [NCT00533390](https://clinicaltrials.gov/study/NCT00533390) | Randomized Clinical Trial to Assess the Efficacy and Safety of Concomitant Use of Rifampicin and Efavirenz 600 X 800mg | Phase 4 | Terminated | 130 | Universidade Federal do Espirito Santo · FIOCRUZ Instituto de Pesquisa Clinica Evandro Chagas | 2007-01 – 2012-10 |
+| [NCT00442962](https://clinicaltrials.gov/study/NCT00442962) | HIV Treatment Reinitiation in Women Who Received Anti-HIV Drugs to Prevent Mother-to-Child Transmission of HIV | Phase 4 | Completed | 54 | Instituto de Pesquisa Clinica Evandro Chagas Fiocruz, Fundacao Oswaldo Cruz | 2007-05 – 2010-12 |
+| [NCT00523458](https://clinicaltrials.gov/study/NCT00523458) | A Study to Determine the Best Dose of Antivirals in Patients With Both TB and HIV | Phase 4 | Terminated | 5 | Hospital Universitario Prof. Edgard Santos/Universidade Federal da Bahia | 2007-07 – 2008-03 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Hospital Geral de Nova Iguaçu CRS (HGNI CRS) · Hospital Nossa Senhora da Conceicao CRS · HSE-Hospital dos Servidores do Estado CRS e mais 1 | 2005-02 – 2015-05 |
+| [NCT00098293](https://clinicaltrials.gov/study/NCT00098293) | Trial of Maraviroc (UK-427,857) in Combination With Zidovudine/Lamivudine Versus Efavirenz in Combination With Zidovudine/Lamivudine | Phase 3 | Completed | 916 | Pfizer Investigational Site | 2004-11 – 2012-12 |
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Federal University of Minas, Dept. of Pediatrics · Universidade Estadual de Botucatu · Ricardo Leite Hayden e mais 2 | 2000-06 – 2002-04 |
+| [NCT00540449](https://clinicaltrials.gov/study/NCT00540449) | TMC278-TiDP6-C209: A Clinical Trial in Treatment Naive HIV-1 Patients Comparing TMC278 to Efavirenz in Combination With Tenofovir + Emtricitabine. | Phase 3 | Completed | 694 | Curitiba · Nova Iguaçu · Rio de Janeiro e mais 2 | 2008-05 – 2011-12 |
+| [NCT00543725](https://clinicaltrials.gov/study/NCT00543725) | TMC278-TiDP6-C215: A Clinical Trial in Treatment Naive HIV-subjects Patients Comparing TMC278 to Efavirenz in Combination With 2 Nucleoside/Nucleotide… | Phase 3 | Completed | 680 | Campinas · Distrito Barao Geraldo-Campina · Pinheiros e mais 2 | 2008-06 – 2012-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 22 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-efavirenz-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -90,7 +115,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Efavirenz têm 6 registros: 3 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Efavirenz têm 6 registros: 3 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -105,7 +130,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
 | Empresa detentora | 53359824000119 - BLANVER FARMOQUIMICA E FARMACEUTICA S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-efavirenz-1 -->
 
@@ -138,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

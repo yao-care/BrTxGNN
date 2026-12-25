@@ -82,6 +82,28 @@ Não há RCTs nem revisões; todos os itens são pré-clínicos ou relato de cas
 | [8194696](https://pubmed.ncbi.nlm.nih.gov/8194696/) | 1994 | Pré-clínico (rato) | Gastroenterology | Anafilaxia alimentar retarda o esvaziamento gástrico em ratos (indireto) |
 | [33867519](https://pubmed.ncbi.nlm.nih.gov/33867519/) | 2021 | Relato de caso | Am J Case Rep | Normalização do lactato sérico com mudanças de estilo de vida em portador de m.3243A>G (indireto) |
 
+<!-- review:begin br-lt-20261225-l-arginina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam L-Arginina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07871786](https://clinicaltrials.gov/study/NCT07871786) | Efficacy of a Sonic Toothbrush and 8% Arginine Toothpaste in Reducing Dentinal Hypersensitivity | Phase 4 | Completed | 80 | The Federal University of Rio Grande do Sul | 2021-12-06 – 2022-02-14 |
+| [NCT00785811](https://clinicaltrials.gov/study/NCT00785811) | Effect of Chronic Supplementation of L-arginine in the Muscular Performance | Phase 4 | Terminated | 36 | Sanofi-Aventis Administrative Office | 2008-10 – 2008-12 |
+| [NCT07664592](https://clinicaltrials.gov/study/NCT07664592) | Comparative Efficacy of Different Dentin Occluding Toothpaste Technologies | Phase 3 | Recruiting | 132 | IEAPOM | 2026-06-29 – 2028-12 |
+| [NCT01142219](https://clinicaltrials.gov/study/NCT01142219) | L-Arginine and Sickle Cell Disease | Phase 3 | Completed | 40 | Hospital de Clínicas de Porto Alegre | 2006-09 – 2009-10 |
+| [NCT07939620](https://clinicaltrials.gov/study/NCT07939620) | Non-inferiority Study of a Hydroxyapatite and Calcium Hypophosphite Toothpaste Compared With Two Comparator Toothpastes in Dentin Hypersensitivity | N/A | Recruiting | 186 | Kosmoscience | 2026-11-09 – 2027-02 |
+| [NCT03572166](https://clinicaltrials.gov/study/NCT03572166) | Use of Copeptin Measurement After Arginine Infusion for the Differential Diagnosis of Diabetes Insipidus - the CARGOx Study | N/A | Completed | 177 | Hospital das clinicas Minas Gerais | 2018-09-03 – 2022-12-31 |
+| [NCT04112875](https://clinicaltrials.gov/study/NCT04112875) | Effect of L-arginine on Microcirculation, Myogenesis and Angiogenesis Associated With Aging, Sarcopenia and Diabetes | N/A | Completed | 120 | State University of Rio de Janeiro | 2016-04 – 2019-09 |
+| [NCT06405477](https://clinicaltrials.gov/study/NCT06405477) | EFFECTS OF L-ARGININE SUPPLEMENTATION ON THE RECOVERY OF CARDIORESPIRATORY PARAMETERS AFTER SUBMAXIMAL EXERCISE TEST | N/A | Unknown | 35 | UNESP | 2024-02-15 – 2024-08-15 |
+| [NCT03378596](https://clinicaltrials.gov/study/NCT03378596) | Impact of Citrulline and Arginine Supplementation on the Post-exercise Hypotension (PEH) | N/A | Unknown | 20 | Juliano Casonatto | 2018-01-02 – 2018-02-28 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-l-arginina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -122,7 +144,7 @@ Há 25 registros no total, dos quais 6 estão válidos (1 de produto isolado e 5
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de L-Arginina têm 25 registros: 6 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de L-Arginina têm 25 registros: 6 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -135,7 +157,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 49351786000261 - BAXTER HOSPITALAR LTDA | 1 |
 | Empresa detentora | 05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-l-arginina-1 -->
 
@@ -168,6 +190,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

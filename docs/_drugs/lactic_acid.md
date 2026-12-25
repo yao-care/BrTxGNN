@@ -88,6 +88,31 @@ Para a segunda indicação prevista (malformação aórtica), foram recuperadas 
 
 Os demais trabalhos recuperados tratam de endocardite, biomarcadores perioperatórios e fatores de risco em cirurgia cardíaca, sem relação terapêutica com o ácido lático.
 
+<!-- review:begin br-lt-20261225-lactic_acid-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lactic Acid como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00881374](https://clinicaltrials.gov/study/NCT00881374) | Dermacyd Infantile (Lactic Acid)- Compatibility. | Phase 4 | Completed | 50 | Sanofi-Aventis Administrative Office | 2009-02 – 2009-03 |
+| [NCT00881270](https://clinicaltrials.gov/study/NCT00881270) | Dermacyd Infantile - Acceptability. | Phase 4 | Completed | 31 | Sanofi-Aventis Administrative Office | 2009-03 – 2009-03 |
+| [NCT00881348](https://clinicaltrials.gov/study/NCT00881348) | Dermacyd Infantile (Lactic Acid) - Photo Evaluation. | Phase 4 | Completed | 25 | Sanofi-Aventis Administrative Office | 2009-02 – 2009-03 |
+| [NCT01158365](https://clinicaltrials.gov/study/NCT01158365) | Dermacyd in Odor Reducing. | Phase 3 | Completed | 230 | Sanofi-Aventis Investigational Site Number 076-001 | 2010-07 – 2010-12 |
+| [NCT01126606](https://clinicaltrials.gov/study/NCT01126606) | Comparative Safety and Efficacy Evaluation Between Dermacyd Silver and Glycerine Vegetal Soap Granado Traditional | Phase 3 | Completed | 70 | Sanofi-Aventis Administrative Office | 2010-08 – 2010-11 |
+| [NCT00933504](https://clinicaltrials.gov/study/NCT00933504) | Dermacyd Silver Floral (Lactic Acid) - Compatibility - Stay on Floral | Phase 3 | Completed | 55 | Sanofi-Aventis Administrative Office | 2009-06 – 2009-07 |
+| [NCT00933712](https://clinicaltrials.gov/study/NCT00933712) | Dermacyd Silver Floral (Lactic Acid) - Compatibility. | Phase 3 | Completed | 55 | Sanofi-Aventis Administrative Office | 2009-06 – 2009-07 |
+| [NCT00933907](https://clinicaltrials.gov/study/NCT00933907) | Dermacyd PH_DESILSTY_FR (Lactic Acid) - Compatibility - Stay on Frutal | Phase 3 | Completed | 55 | Sanofi-Aventis Administrative Office | 2009-06 – 2009-07 |
+| [NCT00933946](https://clinicaltrials.gov/study/NCT00933946) | Dermacyd Silver Frutal (Lactic Acid) - Compatibility. | Phase 3 | Completed | 55 | Sanofi-Aventis Administrative Office | 2009-06 – 2009-07 |
+| [NCT00783861](https://clinicaltrials.gov/study/NCT00783861) | Dermacyd Femina (Lactic Acid) Pocket BR - Compatibility | Phase 3 | Completed | 54 | Sanofi-Aventis Administrative Office | 2008-10 |
+| [NCT00784121](https://clinicaltrials.gov/study/NCT00784121) | Dermacyd Breeze (Lactic Acid) Pocket BR - Compatibility | Phase 3 | Completed | 54 | Sanofi-Aventis Administrative Office | 2008-10 |
+| [NCT00784160](https://clinicaltrials.gov/study/NCT00784160) | Dermacyd PH_DETINBACK Tangerine Mix (Lactic Acid)- Compatibility | Phase 3 | Completed | 53 | Sanofi-Aventis Administrative Office | 2008-07 – 2008-09 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 52 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lactic_acid-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -102,13 +127,13 @@ Os demais trabalhos recuperados tratam de endocardite, biomarcadores perioperat�
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lactic Acid têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lactic Acid têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | DEMULCENTES E OUTROS MEDS. USO ORAL P/ TRATAM. OROFARINGE | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lactic_acid-1 -->
 
@@ -151,7 +176,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o único registro no Brasil está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-12 | Tabela: registro 101430024 (MALVATRICIN) está ativo, não cancelado | Substituído pela tabela de registros gerada por programa (antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

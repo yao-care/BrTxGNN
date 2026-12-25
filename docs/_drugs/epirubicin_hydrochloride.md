@@ -77,6 +77,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [1866500](https://pubmed.ncbi.nlm.nih.gov/1866500/) | 1991 | Relato de caso | Rev Invest Clin | Caso de linfoma não Hodgkin primário do pulmão |
 | [36237246](https://pubmed.ncbi.nlm.nih.gov/36237246/) | 2022 | Relato de caso | Transl Cancer Res | Erro diagnóstico de linfoma MALT primário da pleura |
 
+<!-- review:begin br-lt-20261225-epirubicin_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Epirubicin Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Centro Goiano de oncologia · Lifecenter Sistema de Saude S/A · Instituto Nacional de Cancer e mais 10 | 2008-04 – 2014-07 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | PRONUTRIR ( Site 6120) · Hospital Araújo Jorge ( Site 6100) · Liga Norte Riograndense Contra o Câncer ( Site 6111) e mais 7 | 2025-06-30 – 2034-12-29 |
+| [NCT03498716](https://clinicaltrials.gov/study/NCT03498716) | A Study Comparing Atezolizumab (Anti PD-L1 Antibody) In Combination With Adjuvant Anthracycline/Taxane-Based Chemotherapy Versus Chemotherapy Alone In… | Phase 3 | Terminated | 2199 | Crio - Centro Regional Integrado de Oncologia · Nucleo de Oncologia da Bahia - NOB · Instituto Nacional de Cancer - INCa; Oncologia e mais 11 | 2018-08-02 – 2023-08-14 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Sao Lucas - PUCRS · Hospital Nossa Senhora da Conceicao e mais 5 | 2014-01-31 – 2021-06-04 |
+| [NCT03725059](https://clinicaltrials.gov/study/NCT03725059) | Study of Pembrolizumab (MK-3475) Versus Placebo in Combination With Neoadjuvant Chemotherapy & Adjuvant Endocrine Therapy in the Treatment of Early-St… | Phase 3 | Active Not Recruiting | 1240 | Hospital Araujo Jorge Associacao de Combate ao Cancer de Goias ( Site 0205) · ONCOSITE - Centro de Pesquisa Clinica em Oncologia ( Site 0206) · Associacao Hospitalar Moinhos de Vento ( Site 0201) e mais 7 | 2018-12-27 – 2031-01-24 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Hospital Nossa Senhora da Conceicao ( Site 0203) · UOPECCAN - Uniao Oeste Paranaense de Estudos e Combate ao Cancer ( Site 0206) · Universidade de Caxias do Sul ( Site 0201) e mais 6 | 2017-03-07 – 2025-10-14 |
+| [NCT01697072](https://clinicaltrials.gov/study/NCT01697072) | First-Line Treatment for Locally Advanced or Metastatic Mesenchymal Epithelial Transition Factor (MET) - Positive Gastric, Lower Esophageal, or Gastro… | Phase 3 | Terminated | 609 | Research Site | 2012-10 – 2015-08 |
+| [NCT00950300](https://clinicaltrials.gov/study/NCT00950300) | A Study to Compare Subcutaneous (SC) Versus Intravenous (IV) Administration of Herceptin (Trastuzumab) in Women With Human Epidermal Growth Factor Rec… | Phase 3 | Completed | 596 | Hospital Sao Rafael - HSR · Hospital das Clinicas - UFPR; Quimioterapia · Liga Norte Riograndense Contra O Câncer e mais 5 | 2009-10-16 – 2017-01-24 |
+| [NCT00097383](https://clinicaltrials.gov/study/NCT00097383) | Study of Alimta and Epirubicin Administered in Patients With Locally Advanced or Metastatic Breast Cancer | Phase 1/2 | Completed | – | For additional information regarding investigative sites for this trial, contact the Clinical Trials Support Center at 1-877-CTLILLY (1-877-285-4559) or speak with your personal physician. | – |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-epirubicin_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -102,13 +125,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Epirubicin Hydrochloride têm 2 registros: 2 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Epirubicin Hydrochloride têm 2 registros: 2 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIBIOTICOS ANTINEOPLASICOS | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-epirubicin_hydrochloride-1 -->
 
@@ -141,6 +164,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ellence (epirubicin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

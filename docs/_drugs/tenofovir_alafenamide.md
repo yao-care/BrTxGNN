@@ -81,6 +81,22 @@ Todos os estudos abaixo são pré-clínicos (macacos ou camundongos humanizados)
 | [41342257](https://pubmed.ncbi.nlm.nih.gov/41342257/) | 2026 | Estudo animal pré-clínico (inserto tópico, macaco) | J Infect Dis | Insertos retais de TAF/elvitegravir conferiram proteção pós-exposição parcial (82,9%) contra SHIV |
 | [31730629](https://pubmed.ncbi.nlm.nih.gov/31730629/) | 2019 | Metodologia pré-clínica (macaco) | PLoS One | Protocolo de treinamento de macacos-rhesus para tomar antirretrovirais orais diariamente, com alta adesão |
 
+<!-- review:begin br-lt-20261225-tenofovir_alafenamide-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tenofovir Alafenamide como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hospital Federal dos Servidores do Estado NICHD CRS · Instituto de Puericultura e Pediatria Martagao Gesteira - UFRJ NICHD CRS e mais 1 | 2018-01-19 – 2020-10-03 |
+| [NCT02859558](https://clinicaltrials.gov/study/NCT02859558) | Early ART to Limit Infection and Establishment of Reservoir | Phase 2 | Completed | 195 | Hospital Nossa Senhora da Conceicao CRS (12201) · Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2017-01-24 – 2025-04-16 |
+| [NCT04535544](https://clinicaltrials.gov/study/NCT04535544) | A Study of JNJ-73763989 + Nucleos(t)Ide Analog in Participants Co-Infected With Hepatitis B and Hepatitis D Virus | Phase 2 | Completed | 52 | Centro Oncológico De Roraima · Fundacao De Medicina Tropical Doutor Heitor Vieira Dourado · Cepem - Centro de Pesquisa Em Medicina Tropical | 2020-09-17 – 2025-03-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tenofovir_alafenamide-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros **válidos** e cancelados (números atualizados no resumo rápido).
@@ -113,7 +129,7 @@ Há registros **válidos** e cancelados (números atualizados no resumo rápido)
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenofovir Alafenamide têm 5 registros: 4 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenofovir Alafenamide têm 5 registros: 4 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -124,7 +140,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 15670288000189 - GILEAD SCIENCES FARMACEUTICA DO BRASIL LTDA | 3 |
 | Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tenofovir_alafenamide-1 -->
 
@@ -169,6 +185,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Os 4 registros abaixo constam como **válidos**; atualmente há 4 registros válidos de 4.” → “Há registros **válidos** e cancelados (números atualizados no resumo rápido).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “; os 4 registros constam como válidos (4 de 4)” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

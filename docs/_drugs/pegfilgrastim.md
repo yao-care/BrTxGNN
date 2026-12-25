@@ -61,6 +61,25 @@ Uma hipótese especulativa é que a mobilização de células progenitoras poder
 
 A pontuação muito alta do TxGNN (0,9989) é apenas uma previsão do modelo e não é respaldada por evidências clínicas ou de literatura. A segunda previsão, retinopatia diabética (termo mais amplo), compartilha a mesma racionalidade especulativa (pontuação de 0,9973).
 
+<!-- review:begin br-lt-20261225-pegfilgrastim-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pegfilgrastim como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Hospital Nossa Senhora da Conceicao ( Site 0203) · UOPECCAN - Uniao Oeste Paranaense de Estudos e Combate ao Cancer ( Site 0206) · Universidade de Caxias do Sul ( Site 0201) e mais 6 | 2017-03-07 – 2025-10-14 |
+| [NCT03197935](https://clinicaltrials.gov/study/NCT03197935) | A Study to Investigate Atezolizumab and Chemotherapy Compared With Placebo and Chemotherapy in the Neoadjuvant Setting in Participants With Early Stag… | Phase 3 | Completed | 333 | Santa Casa de Misericordia de Salvador · Hospital Araujo Jorge; Departamento de Ginecologia E Mama · CETUS Hospital Dia Oncologia e mais 5 | 2017-07-24 – 2022-09-28 |
+| [NCT01735175](https://clinicaltrials.gov/study/NCT01735175) | Phase III Study Comparing the Efficacy and Safety of LA-EP2006 and Neulasta® | Phase 3 | Completed | 316 | Sandoz Investigational Site | 2012-06 – 2014-02 |
+| [NCT00304070](https://clinicaltrials.gov/study/NCT00304070) | Cisplatin-Based Chemotherapy and/or Surgery in Treating Young Patients With Adrenocortical Tumor | Phase 3 | Completed | 78 | Boldrini Children's Cancer Center · Instituto De Oncologia Pediatrica | 2007-05-03 – 2023-06-30 |
+| [NCT06528691](https://clinicaltrials.gov/study/NCT06528691) | Entrectinib as a Single Agent in Upfront Therapy for Children <3 Years of Age With NTRK1/2/3 or ROS1-FUSED CNS Tumors | Phase 2 | Recruiting | 52 | Hospital de Câncer de Barretos · GRAACC Hospital (Grupo de Apoio ao Adolescente e à Criança com Câncer) · Hospital Santa Marcelina | 2026-05-01 – 2032-11 |
+| [NCT02589301](https://clinicaltrials.gov/study/NCT02589301) | Pharmacokinetics and Pharmacodynamics Comparison Study Between Two Pegfilgrastim Formulations | Phase 1 | Completed | 100 | Unidade Integrada de Farmacologia e Gastroenterologia | 2015-11 – 2016-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pegfilgrastim-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -86,7 +105,7 @@ A pontuação muito alta do TxGNN (0,9989) é apenas uma previsão do modelo e n
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pegfilgrastim têm 12 registros: 9 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pegfilgrastim têm 12 registros: 9 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -100,7 +119,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 1 |
 | Empresa detentora | mais 4 itens | 4 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pegfilgrastim-1 -->
 
@@ -145,6 +164,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O fármaco também não possui registro comercializado no Brasil, e a” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

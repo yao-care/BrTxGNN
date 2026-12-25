@@ -77,6 +77,31 @@ Há um sinal clínico direto: um estudo de fase Ib/II combinou lenvatinibe com e
 | [39103896](https://pubmed.ncbi.nlm.nih.gov/39103896/) | 2024 | Biomarcador/pré-clínico | Exp Hematol Oncol | CDK4 como biomarcador prognóstico em sarcomas e efeito sinérgico de sua inibição em lipossarcoma desdiferenciado; contexto mecanístico, sem evidência direta para lenvatinibe |
 | [34326745](https://pubmed.ncbi.nlm.nih.gov/34326745/) | 2021 | Relato de caso | Case Rep Oncol | Redução tumoral em lipossarcoma desdiferenciado com metástase pulmonar sob tratamento individualizado |
 
+<!-- review:begin br-lt-20261225-lenvatinib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lenvatinib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | Hospital São Carlos-Oncocentro Ce ( Site 1029) · CRIO - CENTRO REGIONAL INTEGRADO DE ONCOLOGIA-Pesquisa Clínica ( Site 1024) · Centro de Pesquisa Clínica do Instituto do Câncer do Ceará ( Site 1016) e mais 25 | 2018-08-21 – 2043-08-04 |
+| [NCT04736706](https://clinicaltrials.gov/study/NCT04736706) | A Study of Pembrolizumab (MK-3475) in Combination With Belzutifan (MK-6482) and Lenvatinib (MK-7902), or Pembrolizumab/Quavonlimab (MK-1308A) in Combi… | Phase 3 | Active Not Recruiting | 1688 | Oncocentro Ceara ( Site 0309) · Centro de Pesquisas Clinicas em Oncologia ( Site 0306) · Centro Avançado de Tratamento Oncológico- CENATRON-Clinical Research ( Site 0303) e mais 5 | 2021-04-14 – 2027-04-22 |
+| [NCT03884101](https://clinicaltrials.gov/study/NCT03884101) | Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for Endometrial Carcinoma (ENGOT-en9 / MK-7902-001) | Phase 3 | Completed | 842 | Instituto do Cancer do Ceara ( Site 2703) · Hospital Araujo Jorge Associacao de Combate ao Cancer de Goias ( Site 2702) · Faculdade de Medicina da Universidade Federal de Minas Gerais ( Site 2708) e mais 7 | 2019-04-11 – 2025-02-05 |
+| [NCT03517449](https://clinicaltrials.gov/study/NCT03517449) | Lenvatinib in Combination With Pembrolizumab Versus Treatment of Physician's Choice in Participants With Advanced Endometrial Cancer (MK-3475-775/E708… | Phase 3 | Completed | 827 | Hospital Araujo Jorge · Instituto Nacional do Cancer II · Hospital de Clinicas de Porto Alegre e mais 5 | 2018-06-11 – 2025-02-26 |
+| [NCT05301842](https://clinicaltrials.gov/study/NCT05301842) | Evaluate Durvalumab and Tremelimumab +/- Lenvatinib in Combination With TACE in Patients With Locoregional HCC | Phase 3 | Active Not Recruiting | 760 | Research Site | 2022-03-28 – 2027-09-03 |
+| [NCT04586231](https://clinicaltrials.gov/study/NCT04586231) | A Study of Belzutifan (MK-6482) in Combination With Lenvatinib Versus Cabozantinib for Treatment of Renal Cell Carcinoma (MK-6482-011) | Phase 3 | Active Not Recruiting | 747 | Liga Norte Riograndense Contra o Cancer ( Site 0313) · Centro Gaucho Integrado de Oncologia ( Site 0304) · BP - A Beneficencia Portuguesa de São Paulo-Medical Oncology ( Site 0311) e mais 1 | 2021-02-25 – 2027-02-11 |
+| [NCT04039607](https://clinicaltrials.gov/study/NCT04039607) | A Study of Nivolumab in Combination With Ipilimumab in Participants With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Local Institution - 0278 · Local Institution · Local Institution - 0061 e mais 10 | 2019-09-30 – 2026-07-09 |
+| [NCT03820986](https://clinicaltrials.gov/study/NCT03820986) | Safety and Efficacy Study of Pembrolizumab (MK-3475) Combined With Lenvatinib (MK-7902/E7080) as First-line Intervention in Adults With Advance Melano… | Phase 3 | Completed | 674 | PERSONAL - Oncologia de Precisao e Personalizada ( Site 0399) · Hospital de Caridade de Ijui ( Site 0391) · Hospital Sao Vicente de Paulo ( Site 0396) e mais 2 | 2019-03-12 – 2024-11-01 |
+| [NCT04770896](https://clinicaltrials.gov/study/NCT04770896) | A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezoliz… | Phase 3 | Completed | 557 | Hospital Felicio Rocho · Hospital Moinhos de Vento · Hospital Sao Lucas - PUCRS e mais 3 | 2021-04-26 – 2026-11-13 |
+| [NCT04199104](https://clinicaltrials.gov/study/NCT04199104) | A Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (E7080/MK-7902) as First Line (1L) Intervention in a Programmed Cell Death-ligand 1 (PD-… | Phase 3 | Completed | 511 | Oncocentro Ceara ( Site 0412) · Fundacao Sao Francisco Xavier ( Site 0409) · ELO Pesquisa Clinica ( Site 0405) e mais 4 | 2020-02-05 – 2025-03-31 |
+| [NCT04246177](https://clinicaltrials.gov/study/NCT04246177) | Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participa… | Phase 3 | Terminated | 480 | Liga Norte Riograndense Contra o Câncer-Centro de Pesquisa Clínica ( Site 0057) · Hospital Nossa Senhora da Conceição-Centro Integrado de Pesquisa em Oncologia ( Site 0056) · Clinica de Oncologia Reichow ( Site 0052) e mais 5 | 2020-05-22 – 2026-03-26 |
+| [NCT07405164](https://clinicaltrials.gov/study/NCT07405164) | Extension Study for Participants in Studies That Include Belzutifan (MK-6482-043/LITESPARK-043) | Phase 3 | Recruiting | 450 | BP - A Beneficencia Portuguesa de São Paulo ( Site 0200) | 2026-03-23 – 2034-04-22 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 16 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lenvatinib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e na tabela abaixo).
@@ -114,7 +139,7 @@ Há registros de lenvatinibe na ANVISA (situação e números atualizados no res
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 6 registros: 5 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 6 registros: 5 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -128,7 +153,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |
 | Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lenvatinib-1 -->
 
@@ -162,6 +187,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-01 | „Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros “ → „Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

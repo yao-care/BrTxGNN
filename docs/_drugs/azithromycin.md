@@ -80,6 +80,31 @@ Atualmente não há literatura relacionada.
 
 ---
 
+<!-- review:begin br-lt-20261225-azithromycin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Azithromycin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02215460](https://clinicaltrials.gov/study/NCT02215460) | Treatment of Periodontitis by Conventional 4 Weekly Sections or Within 24 Hours | Phase 4 | Completed | 130 | Nucleus of periodontal research of University of Taubate | 2012-04 – 2014-04 |
+| [NCT00315003](https://clinicaltrials.gov/study/NCT00315003) | TELI COM - Telithromycin in Children With Otitis Media | Phase 3 | Terminated | 1500 | Sanofi-Aventis | 2006-01 – 2006-07 |
+| [NCT04322123](https://clinicaltrials.gov/study/NCT04322123) | Safety and Efficacy of Hydroxychloroquine Associated With Azithromycin in SARS-Cov-2 Virus (COVID-19) | Phase 3 | Completed | 667 | Hospital Maternidade São José - UNESC - Fundação Social Rural de Colatina · Hospital Geral Clériston Andrade · Hospital Ana Nery - HAN/SESAB e mais 25 | 2020-04-01 – 2020-06-02 |
+| [NCT00644449](https://clinicaltrials.gov/study/NCT00644449) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Levofloxacin for the Treatment of Acute Symptoms of Chron… | Phase 3 | Completed | 551 | Pfizer Investigational Site | 2003-01 – 2004-03 |
+| [NCT04321278](https://clinicaltrials.gov/study/NCT04321278) | Safety and Efficacy of Hydroxychloroquine Associated With Azithromycin in SARS-CoV2 Virus (Coalition Covid-19 Brasil II) | Phase 3 | Completed | 440 | Hospital de Urgência e Emergência de Rio Branco · Hospital Maternidade São Vicente de Paulo · Hospital de Messejana Dr. Carlos Alberto Studart Gomes e mais 54 | 2020-03-28 – 2020-06-14 |
+| [NCT04729491](https://clinicaltrials.gov/study/NCT04729491) | EAT-DUTA AndroCoV Trial | Phase 2/3 | Completed | 138 | Corpometria Institute | 2020-06-30 – 2020-10-07 |
+| [NCT00682656](https://clinicaltrials.gov/study/NCT00682656) | Safety and Efficacy of Azithromycin to Treat Cutaneous Leishmaniasis | Phase 2/3 | Terminated | 48 | Núcleo de Medicina Tropical University of Brasília - Health Center Corte de Pedras · Centro de Pesquisas René Rachou - Fiocruz · University Estadual de Montes Claros | 2008-06 – 2012-09 |
+| [NCT01721694](https://clinicaltrials.gov/study/NCT01721694) | Antibiotic Steroid Combination Compared With Individual Administration in the in the Treatment of Ocular Inflammation and Infection | Phase 3 | Withdrawn | 0 | Department of Ophthalmology of Hospital São Paulo | 2012-12 – 2013-05 |
+| [NCT04361461](https://clinicaltrials.gov/study/NCT04361461) | Use of Hydroxychloroquine Alone or Associated for Inpatients With SARS-CoV2 Virus (COVID-19) | Phase 3 | Withdrawn | 0 | Apsen Farmacêutica S.A. | 2020-04-30 – 2020-11-04 |
+| [NCT04575558](https://clinicaltrials.gov/study/NCT04575558) | HOPE: A Trial of Hydroxichloroquine Plus Azithromycin in High Risk COVID-19 | Phase 2 | Withdrawn | 0 | Núcleo de Oncologia da Bahia - NOB · Oncoclínicas BH · Centro Oncológico do Triângulo - COT e mais 4 | 2020-06-30 – 2020-10-30 |
+| [NCT04329572](https://clinicaltrials.gov/study/NCT04329572) | Efficacy and Safety of Hydroxychloroquine and Azithromycin for Patients With Moderate to Severe COVID-19 | Early Phase 1 | Suspended | 400 | Prevent Senior Private Operadora de Saúde LTDA. | 2020-04-23 – 2023-06-30 |
+| [NCT04348474](https://clinicaltrials.gov/study/NCT04348474) | Efficacy and Safety of Hydroxychloroquine and Azithromycin for the Treatment of Ambulatory Patients With Mild COVID-19 | Early Phase 1 | Suspended | 200 | Prevent Senior Private Operadora de Saúde LTDA. | 2020-04-20 – 2023-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 13 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-azithromycin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -135,7 +160,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 134 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Azithromycin têm 134 registros: 53 vigentes e 81 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Azithromycin têm 134 registros: 53 vigente(s) e 81 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -152,7 +177,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
 | Empresa detentora | mais 22 itens | 32 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-azithromycin-1 -->
 
@@ -208,6 +233,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(medicamento comercializado, com 20 registros válidos)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

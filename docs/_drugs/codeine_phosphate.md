@@ -72,6 +72,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [17315836](https://pubmed.ncbi.nlm.nih.gov/17315836/) | 2007 | Relato de caso | Ear, Nose, & Throat Journal | Homem de 21 anos com obstrução nasal e rinorreia purulenta recorrente; o rinólito formou-se em torno de um corpo estranho composto por mistura endurecida de codeína e ópio ("opioma"), extraído sob anestesia local. Não indica benefício terapêutico. |
 
+<!-- review:begin br-lt-20261225-codeine_phosphate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Codeine Phosphate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04641338](https://clinicaltrials.gov/study/NCT04641338) | Fixed Combination of Dipyrone and Codeine for Controlling Pain After Pelvic-abdominal Surgery | Phase 3 | Completed | 491 | Associação Hospital de Caridade Ijuí - Núcleo de Ensino e Pesquisa · Hospital Universitário São Francisco na Providência de Deus · Santa Casa de Misericórdia de Votuporanga | 2023-03-16 – 2024-05-17 |
+| [NCT04972292](https://clinicaltrials.gov/study/NCT04972292) | Fixed Dose Combination of COdeine + DIpyrone to Mitigate Moderate to Intense Pain Post-impacted Third Lower Molar Extraction | Phase 3 | Completed | 288 | Eurofarma Laboratórios S.A · Eurofarma Laboratorios S.A | 2023-11-08 – 2024-05-30 |
+| [NCT02625753](https://clinicaltrials.gov/study/NCT02625753) | Codeine Plus Paracetamol Versus Placebo for PRK Post-operative Pain | Phase 3 | Completed | 40 | Universidade de São Paulo (USP) - Refractive surgery department | 2014-11 – 2015-10 |
+| [NCT02665533](https://clinicaltrials.gov/study/NCT02665533) | Evaluation of Two Pharmacological Protocols for Pre-emptive Analgesia in Impacted Third Molar Surgery | N/A | Completed | 18 | Universidade Federal dos Vales do Jequitinhonha e Mucuri | 2016-01 – 2016-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-codeine_phosphate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -106,13 +123,13 @@ A lista acima mostra 5 dos registros principais; há 19 registros no total, dos 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Codeine Phosphate têm 19 registros: 16 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Codeine Phosphate têm 19 registros: 16 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANALGESICOS NARCOTICOS | 16 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 16 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-codeine_phosphate-1 -->
 
@@ -142,6 +159,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 16 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

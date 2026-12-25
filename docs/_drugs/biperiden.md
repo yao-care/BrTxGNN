@@ -62,6 +62,22 @@ A encefalite de Rasmussen é uma doença inflamatória crônica, de provável or
 
 A pontuação do modelo é muito alta (0,9994), mas não é acompanhada por nenhum ensaio clínico ou publicação. Deve ser tratada como hipótese a ser testada, não como indício de eficácia.
 
+<!-- review:begin br-lt-20261225-biperiden-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Biperiden como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04945213](https://clinicaltrials.gov/study/NCT04945213) | Biperiden Trial for Epilepsy Prevention | Phase 3 | Unknown | 312 | Instituto Doutor José Frota · Santa Casa de Misericórdia de Sobral · Hospital Estadual Urgencia e Emergencia -HEUE e mais 7 | 2023-01-10 – 2026-12-20 |
+| [NCT01048138](https://clinicaltrials.gov/study/NCT01048138) | Use of Biperiden for the Prevention of Post-traumatic Epilepsy | Phase 3 | Terminated | 123 | Federal University of São Paulo | 2018-01-31 – 2022-12-02 |
+| [NCT01251393](https://clinicaltrials.gov/study/NCT01251393) | Cocaine/Crack and Reduction of Compulsion With Biperiden | Phase 3 | Completed | 111 | UDED - Drug Dependence Unit | 2011-05 – 2012-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-biperiden-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -97,7 +113,7 @@ A pontuação do modelo é muito alta (0,9994), mas não é acompanhada por nenh
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Biperiden têm 10 registros: 5 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Biperiden têm 10 registros: 5 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -112,7 +128,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
 | Empresa detentora | 04748181000947 - LABORATÓRIOS BAGÓ DO BRASIL S/A | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-biperiden-1 -->
 
@@ -149,6 +165,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “Os dados compilados para este relatório não trazem o detalhamento dos registros (nome comercial, forma farmacêutica), por isso não é apresentada tabela.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O medicamento consta como comercializado no Brasil, com 5 registros válidos e 5 cancelados“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

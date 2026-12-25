@@ -73,6 +73,22 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [7915305](https://pubmed.ncbi.nlm.nih.gov/7915305/) | 1994 | Série de casos | The Journal of Pediatrics | Triagem de erros inatos da síntese de ácidos biliares por espectrometria de massas na urina de 30 crianças com colestase intra-hepática progressiva (doença de Byler); identificou a deficiência de 3-beta-hidroxi-C27-esteroide desidrogenase/isomerase como nova causa. Não avalia a vitamina E. |
 
+<!-- review:begin br-lt-20261225-vitamina_e-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Vitamina E como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01523574](https://clinicaltrials.gov/study/NCT01523574) | Vitamin E for Oxaliplatin-induced Peripheral Neuropathy Prophylaxis | Phase 2 | Completed | 38 | Faculdade de Medicina do ABC | 2009-08 – 2010-12 |
+| [NCT02922491](https://clinicaltrials.gov/study/NCT02922491) | Effect of Vitamin E Supplementation in Methylation and microRNAs Profile | N/A | Completed | 55 | Rafaella Cristhine Pordeus Luna | 2016-06-01 – 2016-12-10 |
+| [NCT03749070](https://clinicaltrials.gov/study/NCT03749070) | Effect of Silymarin in Patients With Steatotic Liver Disease Associated With Metabolic Dysfunction - The SILIVER Trial | N/A | Completed | 48 | Hospital Universitário Professor Edgard Santos | 2019-01-29 – 2020-03-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-vitamina_e-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -122,6 +138,19 @@ Consulte a bula para informações de segurança.
 - Dados do mecanismo de ação (MOA) da vitamina E
 - Informações de segurança da bula da ANVISA (advertências e contraindicações)
 - Esclarecimento da situação regulatória atual no Brasil, incluindo a lista completa de registros
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Aviso de isenção de responsabilidade
 
 Este conteúdo é apenas para fins de pesquisa e não constitui aconselhamento médico.

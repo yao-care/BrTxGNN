@@ -77,6 +77,31 @@ Nenhuma das publicações encontradas testa o sirolimo diretamente em lipossarco
 | [16434506](https://pubmed.ncbi.nlm.nih.gov/16434506/) | 2006 | RCT | Journal of the American Society of Nephrology | Em transplante renal, a troca para sirolimo após retirada precoce de ciclosporina reduziu o risco de câncer (relevância apenas indireta). |
 | [26093731](https://pubmed.ncbi.nlm.nih.gov/26093731/) | 2015 | Revisão | Transplantation Proceedings | Rastreamento de câncer em transplantados renais sob imunossupressão de longo prazo (relevância indireta). |
 
+<!-- review:begin br-lt-20261225-sirolimus-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Sirolimus como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01368627](https://clinicaltrials.gov/study/NCT01368627) | The E-SERIES Registry for Supralimus® Coronary Stent for the Treatment of Unselected Patients With Coronary Lesions | Phase 4 | Completed | 1274 | CIAS- Unimed Vitória · Centro de Cardiologia e Radiologia · Hospital Luxemburgo e mais 4 | 2008-01 – 2011-12 |
+| [NCT03468478](https://clinicaltrials.gov/study/NCT03468478) | Comparison of the Efficacy and Safety of Sirolimus Versus Everolimus Versus Mycophenolate in Kidney Transplantation | Phase 4 | Completed | 1209 | Hospital do Rim | 2017-06-18 – 2021-08-23 |
+| [NCT01802268](https://clinicaltrials.gov/study/NCT01802268) | Planned Conversion From TAC to SRL-based Regimen in de Novo Kidney Transplant Recipients | Phase 4 | Completed | 320 | Hospital University Evangélico de Curitiba, Curitiba, Parana, Brazil · Nephrology Service, Bonsucesso General Hospital. Rio de Janeiro, Brazil · Kidney & Pancreas Transplant Unit, Santa Casa de Misericordia, Porto Alegre, Brazil e mais 3 | 2008-02 – 2012-10 |
+| [NCT00895583](https://clinicaltrials.gov/study/NCT00895583) | Study Evaluating A Planned Transition From Tacrolimus To Sirolimus In Kidney Transplant Recipients | Phase 4 | Completed | 254 | Pfizer Investigational Site | 2009-06 – 2013-08 |
+| [NCT02671318](https://clinicaltrials.gov/study/NCT02671318) | Conversion to Sirolimus: Effects in Cytomegalovirus Infection Recurrence | Phase 4 | Unknown | 250 | Hospital do Rim | 2015-09 – 2020-08 |
+| [NCT00195429](https://clinicaltrials.gov/study/NCT00195429) | A Study Comparing the Withdrawal of Steroids or Tacrolimus in Kidney Transplant Recipients | Phase 4 | Completed | 47 | São Paulo | 2005-08 – 2007-10 |
+| [NCT02208791](https://clinicaltrials.gov/study/NCT02208791) | Effects of the Quadruple Immunosuppression on Peripheral Blood Lymphocytes and Development of Anti-HLA Antibodies in Kidney Transplant | Phase 4 | Unknown | 45 | Hospital das Clinicas - Faculdade de Medicina da Universidade de São Paulo | 2014-07 – 2017-07 |
+| [NCT02504307](https://clinicaltrials.gov/study/NCT02504307) | OCT Evaluation 3 Months After Sirolimus Eluting Stent Implantation | Phase 4 | Completed | 36 | Instituto Nacional de Cardiologia | 2015-07 – 2017-09 |
+| [NCT00917163](https://clinicaltrials.gov/study/NCT00917163) | SERIES III RUN-IN Clinical Trial: A Comparison of the Supralimus® Stent With the Xience V™ Stent | Phase 4 | Terminated | 13 | Incor Hospital · Hospital Meridional · Centro de Cardiologia e Radiologia Intervencionista e mais 9 | 2009-07 – 2010-05 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | Centro Goiano de Oncologia · Centro Goiano de Oncologia - CGO · ProCura - Centro Goiano de Pesquisa Clínica Ltda e mais 10 | 2008-04 – 2015-04 |
+| [NCT01646021](https://clinicaltrials.gov/study/NCT01646021) | Study of Ibrutinib (a Bruton's Tyrosine Kinase Inhibitor), Versus Temsirolimus in Patients With Relapsed or Refractory Mantle Cell Lymphoma Who Have R… | Phase 3 | Completed | 280 | Goiânia · Porto Alegre · Ribeirão Preto e mais 2 | 2012-12-10 – 2016-12-15 |
+| [NCT00980460](https://clinicaltrials.gov/study/NCT00980460) | Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer | Phase 3 | Completed | 236 | Instituto De Oncologia Pediatrica | 2009-09-15 – 2026-03-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 24 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-sirolimus-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -94,7 +119,7 @@ Nenhuma das publicações encontradas testa o sirolimo diretamente em lipossarco
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sirolimus têm 4 registros: 1 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sirolimus têm 4 registros: 1 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -103,7 +128,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 61072393000133 - PFIZER BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-sirolimus-1 -->
 
@@ -136,7 +161,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

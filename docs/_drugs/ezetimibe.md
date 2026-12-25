@@ -72,6 +72,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [40911366](https://pubmed.ncbi.nlm.nih.gov/40911366/) | 2025 | Revisão | European Heart Journal | Panorama dos alvos de terapias hipolipemiantes (LDL-C, triglicerídeos, apoB, Lp(a)); não trata diretamente da deficiência de CETP |
 | [31779098](https://pubmed.ncbi.nlm.nih.gov/31779098/) | 2019 | Estudo animal | Int J Mol Sci | Hamster com Ldlr heterozigoto como modelo para testar anticorpo anti-PCSK9 em hiperlipidemia e aterosclerose; menciona CETP apenas como característica do modelo |
 
+<!-- review:begin br-lt-20261225-ezetimibe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ezetimibe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02642159](https://clinicaltrials.gov/study/NCT02642159) | Efficacy and Safety of Alirocumab Versus Usual Care on Top of Maximally Tolerated Statin Therapy in Patients With Type 2 Diabetes and Mixed Dyslipidem… | Phase 4 | Completed | 413 | Investigational Site Number 076103 · Investigational Site Number 076104 · Investigational Site Number 076105 e mais 3 | 2016-03-15 – 2017-05-15 |
+| [NCT02234544](https://clinicaltrials.gov/study/NCT02234544) | Effect of an Inhibitor of Cholesterol Absorption on Vitamin D Levels | Phase 4 | Completed | 52 | Hospital de Clínicas de Porto Alegre | 2014-10 – 2015-04 |
+| [NCT00905905](https://clinicaltrials.gov/study/NCT00905905) | Additive Effect of Ezetimibe Upon Simvastatin During Myocardial Infarction | Phase 4 | Completed | 40 | Hospital de Base do Distrito Federal | 2009-05 – 2010-01 |
+| [NCT00525824](https://clinicaltrials.gov/study/NCT00525824) | 12-week Open-label, Phase IIIb Comparing Efficacy and Safety of Rosuvastatin (CRESTOR™) in Combination With Ezetimibe | Phase 3 | Completed | 1743 | Research Site | 2007-08 – 2008-09 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :0760004 · Investigational Site Number :0760001 | 2018-05-31 – 2022-08-05 |
+| [NCT01420549](https://clinicaltrials.gov/study/NCT01420549) | Efficacy/Safety of Rosuvastatin+Ezetimibe in High Risk Patients With Primary Hypercholesterolemia/Mixed Dyslipidemia | Phase 3 | Completed | 129 | Centro de Pesquisas em Diabetes e Doenças Endócrino-Metabólicas- UFC · Centro de Pesquisas Médicas Básica e Clínica · CCBR Brasil Centro de Pesquisas e Análises Clínicas e mais 4 | 2013-03 – 2014-11 |
+| [NCT02089867](https://clinicaltrials.gov/study/NCT02089867) | Plant Sterols Effect on Previous Statin Therapy | Phase 2/3 | Completed | 47 | Jose Rocha Faria Neto | 2006-10 – 2008-01 |
+| [NCT03510715](https://clinicaltrials.gov/study/NCT03510715) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Homozygous Familial Hypercholesterolemia | Phase 3 | Completed | 18 | Investigational Site Number 0760001 | 2018-08-31 – 2020-02-17 |
+| [NCT00474123](https://clinicaltrials.gov/study/NCT00474123) | Antiplatelet and Anti-inflammatory Effects of Statins and Ezetimibe | N/A | Completed | 78 | Heart Institute (InCor) HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DA UNIVERSIDADE DE SAO PAULO (HCFMUSP) | 2006-01 – 2009-08 |
+| [NCT01241097](https://clinicaltrials.gov/study/NCT01241097) | Pleiotropism of Statin Therapy in High Dose Versus Low Dose Combined With Ezetimibe | N/A | Unknown | 60 | Escola Bahiana de Medicina e Saúde Púiblica | 2010-03 – 2011-12 |
+| [NCT01103648](https://clinicaltrials.gov/study/NCT01103648) | Effect of Simvastatin and Ezetimibe on Lipid and Inflammation | N/A | Completed | 50 | Hospital do Rim e Hipertensao da UNIFESP | 2005-06 – 2007-11 |
+| [NCT00475826](https://clinicaltrials.gov/study/NCT00475826) | Evaluation of Chylomicrons Metabolism in Sub-Clinical Atherosclerosis in Patients Whit Heterozigous Familial Hypercholesterolemia (FH) Treated With St… | N/A | Unknown | – | Heart Institute | 2007-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ezetimibe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -125,7 +150,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 66 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ezetimibe têm 66 registros: 36 vigentes e 30 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ezetimibe têm 66 registros: 36 vigente(s) e 30 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +167,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA | 3 |
 | Empresa detentora | mais 14 itens | 19 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 36 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 36 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ezetimibe-1 -->
 
@@ -177,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-11-24 | “Lista parcial (pelo menos 20 registros; abaixo, os 5 principais):” → “Principais registros:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 36 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

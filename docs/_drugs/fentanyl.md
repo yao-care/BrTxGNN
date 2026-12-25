@@ -73,6 +73,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-fentanyl-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Fentanyl como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00906139](https://clinicaltrials.gov/study/NCT00906139) | Propofol and Fentanyl Versus Midazolam and Fentanyl for Endoscopy Sedation in Cirrhotic Patients | Phase 4 | Unknown | 210 | Federal University of São Paulo | 2008-03 – 2009-11 |
+| [NCT07650552](https://clinicaltrials.gov/study/NCT07650552) | Fentanyl With or Without Rocuronium for Tracheal Intubation in Newborns | Phase 4 | Not Yet Recruiting | 150 | Maternidade Ana Braga - UTI Neonatal | 2027-03-01 – 2029-06-01 |
+| [NCT03813303](https://clinicaltrials.gov/study/NCT03813303) | Comparison of Post Anesthetic Recovery Time in Sedated Patients for Colonoscopy | Phase 4 | Completed | 50 | Luxemburgo Hospital | 2018-03-20 – 2018-06-25 |
+| [NCT02953210](https://clinicaltrials.gov/study/NCT02953210) | Laparoscopic Cholecystectomy: General Anesthesia With Opioid Versus General Opioid Free Anesthesia | Phase 4 | Unknown | 40 | Faculdade de Ciências Médicas da Santa Casa de São Paulo | 2016-11 – 2017-03 |
+| [NCT02775474](https://clinicaltrials.gov/study/NCT02775474) | Does Intraoperative Methadone Prevent Postoperative Pain in Bariatric Surgery? | Phase 4 | Completed | 32 | Hospital das Clínicas da FMUSP | 2016-06 – 2017-01 |
+| [NCT00713726](https://clinicaltrials.gov/study/NCT00713726) | Tramadol Versus Fentanyl for Post-Operative Analgesia in Newborn Infants | Phase 3 | Completed | 160 | Albert Sabin Hospital | 2006-01 – 2008-07 |
+| [NCT04621110](https://clinicaltrials.gov/study/NCT04621110) | Intranasal Versus Intravenous Drug in Painful Procedure for Outpatient Oncologic Participants | Phase 3 | Unknown | 60 | ITACI - Instituto de Tratamento do Câncer Infantil/ ICR HCFMUSP | 2021-06-01 – 2021-12 |
+| [NCT03000413](https://clinicaltrials.gov/study/NCT03000413) | Ketamine Efficacy for Acute Severe Bronchospasm in ICU: MACANUDO Trial | Phase 2/3 | Completed | 45 | Hospital Nossa Senhora da Conceição | 2015-06-04 – 2018-01-29 |
+| [NCT04908345](https://clinicaltrials.gov/study/NCT04908345) | Methadone Anesthesia For Kidney Transplant Receptors | Phase 3 | Unknown | 32 | Hospital das Clínicas da FMUSP | 2021-05-17 – 2022-01 |
+| [NCT00959400](https://clinicaltrials.gov/study/NCT00959400) | Efficacy and Safety Study of Fentanyl Transdermal (Fentanest®) | Phase 3 | Withdrawn | 0 | Hospital Universitario da Universidade Federal do Maranhao · Instituto Nacional de Cancer - Hospital do Cancer I · Hospital das Clinicas da Faculdade de Medicina da Universidade Estadual Paulista "Julio de Mesquita Filho" - Campus de Botucatu - Unesp e mais 2 | 2009-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-fentanyl-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros **válidos** e cancelados (números atualizados no resumo rápido).
@@ -129,7 +152,7 @@ Há registros **válidos** e cancelados (números atualizados no resumo rápido)
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fentanyl têm 29 registros: 10 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fentanyl têm 29 registros: 10 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -147,7 +170,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 59088333000167 - NEWCOM FARMACEUTICA LTDA. | 1 |
 | Empresa detentora | mais 1 itens | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-fentanyl-1 -->
 
@@ -190,6 +213,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 | 2026-11-24 | Removido: “Os cinco principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -61,6 +61,22 @@ A sinalização PPAR tem papel teórico na regulação metabólica e endócrina.
 
 Por isso, a plausibilidade mecanística é frágil e hipotética. Ela exigiria investigação pré-clínica específica antes de qualquer avanço.
 
+<!-- review:begin br-lt-20261225-elafibranor-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Elafibranor como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07387549](https://clinicaltrials.gov/study/NCT07387549) | A Study to Assess How Well and Safely Elafibranor Works in Adult Participants With Primary Sclerosing Cholangitis | Phase 3 | Recruiting | 350 | Hospital Universitario Cassiano Antonio de Moraes · Hospital Universitario Cassiano · Instituto D'Or de Pesquisa e Ensino - Hospital Aliança e mais 9 | 2026-05-14 – 2031-05-31 |
+| [NCT06016842](https://clinicaltrials.gov/study/NCT06016842) | A Long-Term Study of Elafibranor in Adult Participants With Primary Biliary Cholangitis | Phase 3 | Recruiting | 276 | NUPEC Cardio · Universidade Federal de Goias · Hospital de Clinicas de Porto Alegre (HCPA) e mais 4 | 2023-08-31 – 2029-05-31 |
+| [NCT04526665](https://clinicaltrials.gov/study/NCT04526665) | Study of Elafibranor in Patients With Primary Biliary Cholangitis (PBC) | Phase 3 | Active Not Recruiting | 161 | Hospital de Clínicas de Porto Alegre · Hospital das Clinicas da Faculdade de Medicina da Universidade de Sao Paulo-HCFMUSP | 2020-09-24 – 2028-12-01 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-elafibranor-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -89,7 +105,7 @@ Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicaç
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Elafibranor têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Elafibranor têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -98,7 +114,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-elafibranor-1 -->
 
@@ -131,7 +147,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-24 | “Não há detalhes de nome comercial, forma farmacêutica ou texto de indicação nos dados locais disponíveis.” → “Os dados abertos da ANVISA não trazem forma farmacêutica nem texto de indicação; o registro está na tabela acima.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os dados compilados indicam situação de comercialização "Comercializado", com 1 registro v“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

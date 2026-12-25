@@ -87,6 +87,23 @@ A inibição da angiogênese e da sinalização por PDGFR é plausível em sarco
 | [27434055](https://pubmed.ncbi.nlm.nih.gov/27434055/) | 2016 | Revisão | Cancer | Quimioterapia em sarcoma de partes moles; doxorrubicina e ifosfamida seguem como principais opções |
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | Revisão | Ann Oncol | Terapia guiada por histologia em sarcomas de partes moles, incluindo lipossarcoma |
 
+<!-- review:begin br-lt-20261225-pazopanibe_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Pazopanibe Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01235962](https://clinicaltrials.gov/study/NCT01235962) | A Study to Evaluate Pazopanib as an Adjuvant Treatment for Localized Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 1538 | Novartis Investigative Site | 2010-11-30 – 2019-04-15 |
+| [NCT00334282](https://clinicaltrials.gov/study/NCT00334282) | Safety and Efficacy of GW786034 (Pazopanib) In Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 435 | GSK Investigational Site | 2006-04 – 2014-12 |
+| [NCT03260894](https://clinicaltrials.gov/study/NCT03260894) | Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) | Phase 3 | Completed | 129 | Centro de pesquisa Porto Alegre · Fundacao Pio XII - Hospital de Cancer de Barretos · Instituto do Cancer de Sao Paulo - ICESP e mais 3 | 2017-12-07 – 2025-06-04 |
+| [NCT00387764](https://clinicaltrials.gov/study/NCT00387764) | Extension Study to VEG105192 to Assess Pazopanib in Patients With Advanced/Metastatic Renal Cell Cancer | Phase 3 | Completed | 80 | GSK Investigational Site | 2006-09 – 2012-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-pazopanibe_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -115,13 +132,13 @@ A inibição da angiogênese e da sinalização por PDGFR é plausível em sarco
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pazopanibe Hydrochloride têm 5 registros: 5 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pazopanibe Hydrochloride têm 5 registros: 5 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINEOPLASICO | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-pazopanibe_hydrochloride-1 -->
 
@@ -151,6 +168,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

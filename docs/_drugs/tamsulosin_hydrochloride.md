@@ -71,6 +71,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada para esta indicação.
 
+<!-- review:begin br-lt-20261225-tamsulosin_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tamsulosin Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT06264414](https://clinicaltrials.gov/study/NCT06264414) | Efficacy and Safety of the DTT106 in the Treatment of Erectile Dysfunction Associated With Benign Prostatic Hyperplasia | Phase 3 | Not Yet Recruiting | 262 | EMS | 2025-02 – 2027-07 |
+| [NCT00796614](https://clinicaltrials.gov/study/NCT00796614) | Study to Evaluate the Efficacy and Safety of Tamsulosin in Children With Neurogenic Bladder | Phase 2/3 | Completed | 231 | Santo André · São Paulo | 2008-01 – 2009-02 |
+| [NCT01215708](https://clinicaltrials.gov/study/NCT01215708) | Effects of the Use of Adjuvant Drugs After Extracorporeal Shockwave Lithotripsy (ESWL) in Renal Calculus | Phase 3 | Unknown | 136 | Clinics Hospital of University of Sao Paulo | 2006-08 – 2010-12 |
+| [NCT01203371](https://clinicaltrials.gov/study/NCT01203371) | Efficacy And Safety Study Of Naftopidil to Patients Treatment With LUTS | Phase 3 | Withdrawn | 0 | Hospital das Clínicas da Faculdade de Medicina da USP | 2011-01-01 – 2012-01-01 |
+| [NCT00340704](https://clinicaltrials.gov/study/NCT00340704) | PK/PD, Long-term Safety and Efficacy of Tamsulosin Treatment in Children With Neurogenic Bladder | Phase 2 | Completed | 143 | Santo André · São Paulo | 2006-04 – 2009-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tamsulosin_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há registros de produtos de tansulosina isolada, todos válidos, na lista compilada (20 registros listados; a lista pode estar incompleta). Principais exemplos:
@@ -108,13 +127,13 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tamsulosin Hydrochloride têm 20 registros: 20 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tamsulosin Hydrochloride têm 20 registros: 20 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | OUTROS PRODUTOS COM ACAO NO TRATO URINARIO | 20 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tamsulosin_hydrochloride-1 -->
 
@@ -144,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: tamsulosin hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14db58df-7584-410b-8cf4-4b928dada859) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

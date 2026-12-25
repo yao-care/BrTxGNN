@@ -68,6 +68,23 @@ Essa relação é **teórica**: nenhum estudo testou o orlistate como estratégi
 
 ---
 
+<!-- review:begin br-lt-20261225-orlistat-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Orlistat como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01755676](https://clinicaltrials.gov/study/NCT01755676) | Evaluation of Orlistat as Adjuvant Treatment of Obesity in Adults | Phase 3 | Completed | 638 | Centro de Medicina Reprodutiva Dr Carlos Isaia Filho · Loema · Allergisa e mais 2 | 2016-09 – 2017-12-21 |
+| [NCT01047657](https://clinicaltrials.gov/study/NCT01047657) | Effects of Weight Loss in Obese Difficult-to-treat Asthmatics | Phase 3 | Completed | 33 | University of São Paulo - Heart Institute and Hospital das Clínicas | 2009-11 – 2010-12 |
+| [NCT01170806](https://clinicaltrials.gov/study/NCT01170806) | Study of Fat Malabsorption by Lipiblock Versus Xenical | N/A | Completed | 20 | LIMED (Laboratory of Investigation of Metabolism and Diabetes)/GASTROCENTRO/University of Campinas (UNICAMP) | 2009-10 – 2010-04 |
+| [NCT01414465](https://clinicaltrials.gov/study/NCT01414465) | Orlistat Induced Modulation on the Fatty Acid Composition in Obese Females | N/A | Completed | 17 | LIMED (Laboratory of Investigation of Metabolism and Diabetes)/GASTROCENTRO/University of Campinas (UNICAMP) | 2009-10 – 2011-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-orlistat-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado. Principais registros:
@@ -129,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 41 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Orlistat têm 41 registros: 17 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Orlistat têm 41 registros: 17 vigente(s) e 24 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -145,7 +162,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 73856593000166 - PRATI DONADUZZI & CIA LTDA | 2 |
 | Empresa detentora | mais 6 itens | 7 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-orlistat-1 -->
 
@@ -200,6 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Principais registros (5 de 20):” → “Principais registros:” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

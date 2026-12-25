@@ -87,6 +87,28 @@ Além disso, estudos em ratos sugerem que o bloqueio ácido na presença de refl
 
 Não aplicável: omeprazol não é antineoplásico, portanto esta seção foi omitida.
 
+<!-- review:begin br-lt-20261225-omeprazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Omeprazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00141102](https://clinicaltrials.gov/study/NCT00141102) | Study Of Celecoxib Or Diclofenac And Omeprazole For Gastrointestinal (GI) Safety In High GI Risk Patients With Arthritis | Phase 4 | Completed | 4484 | Pfizer Investigational Site | 2005-10 – 2009-05 |
+| [NCT02730026](https://clinicaltrials.gov/study/NCT02730026) | Comparison of the Clinical Efficacy of Ketoprofen, Associated or Not With Omeprazole in Lower Third Molar Removal | Phase 4 | Completed | 50 | University of Sao Paulo | 2015-06 – 2017-03 |
+| [NCT01661101](https://clinicaltrials.gov/study/NCT01661101) | Management of Myocardial Injury After Noncardiac Surgery Trial | Phase 3 | Completed | 1754 | Hospital Maternidade · Sociendade Hospitalar Angelina Caron · Hospital Lifecenter e mais 3 | 2013-01 – 2018-03-01 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Hospital da Bahia · Instituto D?Or de Pesquisa e Ensino ? Hospital DF STAR · NUPEC e mais 9 | 2023-06-07 – 2029-03-30 |
+| [NCT00404534](https://clinicaltrials.gov/study/NCT00404534) | Helicobacter Eradication Relief of Dyspeptic Symptoms | Phase 3 | Completed | 407 | Hospital de Clinicas de Porto Alegre | 2006-10 – 2009-06 |
+| [NCT01471925](https://clinicaltrials.gov/study/NCT01471925) | Study Comparing Esomeprazole Associated With Sodium Bicarbonate From Eurofarma and Esomeprazole in Treatment of Gastroesophageal Reflux Disease ESOBIC | Phase 3 | Withdrawn | 0 | Instituto Goiano de Gastroenterologia · Centro de pesquisa Clínica do Serviço de gastroenterologia · Mãe de Deus Center e mais 3 | – |
+| [NCT02609386](https://clinicaltrials.gov/study/NCT02609386) | IRX-2 Regimen in Patients With Newly Diagnosed Stage II, III, or IVA Squamous Cell Carcinoma of the Oral Cavity | Phase 2 | Completed | 105 | Hospital Erasto Gaertner · Instituto Goiano de Oncologia e Hematologia (INGOH) · Instituto do Câncer de Londrina e mais 4 | 2016-01-11 – 2022-02-28 |
+| [NCT01408849](https://clinicaltrials.gov/study/NCT01408849) | Use of Maytenus Ilicifolia in the Treatment of Dyspepsia | Phase 2 | Terminated | 4 | Hospital das Clinicas FMRP-USP | 2015-02 – 2016-01 |
+| [NCT05487235](https://clinicaltrials.gov/study/NCT05487235) | A Study to Evaluate the Safety, Pharmacokinetics, and Activity of GDC-1971 in Combination With Atezolizumab in Participants With Locally Advanced or M… | Phase 1 | Completed | 57 | Liga Paranaense de Combate Ao Cancer - Hospital Erasto Gaertner · Hospital de Clinicas de Porto Alegre HCPA PPDS · ONCOSITE Centro de Pesquisa Clínica Em Oncologia e mais 5 | 2022-08-17 – 2025-06-23 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-omeprazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -132,7 +154,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 128 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Omeprazole têm 128 registros: 39 vigentes e 89 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Omeprazole têm 128 registros: 39 vigente(s) e 89 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -153,7 +175,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 48113906000149 - 1FARMA INDUSTRIA FARMACEUTICA LTDA | 2 |
 | Empresa detentora | mais 18 itens | 26 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 39 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-omeprazole-1 -->
 
@@ -203,6 +225,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que os dados compilados indicam 0 registros” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 39 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

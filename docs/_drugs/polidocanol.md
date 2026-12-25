@@ -83,6 +83,24 @@ Foram selecionadas as publicações de maior nível de evidência (RCT > compara
 | [36509625](https://pubmed.ncbi.nlm.nih.gov/36509625/) | 2023 | Coorte | Arch Pediatr | Escleroterapia endoscópica paravariceal com polidocanol para varizes cárdicas em crianças e adolescentes |
 | [6609102](https://pubmed.ncbi.nlm.nih.gov/6609102/) | 1984 | Coorte (eventos adversos) | Gut | Em 34 pacientes tratados com polidocanol 3%, 59% desenvolveram estenose ou disfagia esofágica |
 
+<!-- review:begin br-lt-20261225-polidocanol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Polidocanol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02657252](https://clinicaltrials.gov/study/NCT02657252) | Polidocanol Versus Glucose Treatment of Telangiectasia Trial | Phase 4 | Completed | 115 | Vascular Lab | 2015-01 – 2016-11 |
+| [NCT02054325](https://clinicaltrials.gov/study/NCT02054325) | Study Protocol Comparing Polidocanol Versus Hypertonic Glucose for Treatment of Reticular Veins | Phase 4 | Completed | 106 | School of Medicine at Botucatu- Paulista State University- UNESP, São Paulo, Brazil | 2012-09 – 2014-12 |
+| [NCT07793630](https://clinicaltrials.gov/study/NCT07793630) | Foam Sclerotherapy With or Without Transdermal Laser for Reticular Veins and Telangiectasias | Phase 4 | Recruiting | 70 | Clínica Civil - FAEPA USP | 2026-09-01 – 2027-05 |
+| [NCT07561320](https://clinicaltrials.gov/study/NCT07561320) | Mechanochemical Ablation Versus Ultrasound-Guided Foam Sclerotherapy of the Great Saphenous Vein | Phase 4 | Recruiting | 50 | Hospital da Clínicas da FMUSP | 2026-05 – 2027-11 |
+| [NCT07276243](https://clinicaltrials.gov/study/NCT07276243) | Polidocanol Foam With or Without Transdermal Laser in Varicose Veins | N/A | Recruiting | 102 | Hospital Universitário Pedro Ernesto - UERJ | 2026-03-24 – 2027-12-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-polidocanol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -98,7 +116,7 @@ Foram selecionadas as publicações de maior nível de evidência (RCT > compara
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Polidocanol têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Polidocanol têm 2 registros: 1 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -107,7 +125,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Associação | 1 |
 | Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-polidocanol-1 -->
 
@@ -146,7 +164,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “(não há registros ativos)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Asclera (polidocanol) prescribing information, Methapharm, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb1f342b-5352-4059-a0b2-e60fd652fd28) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

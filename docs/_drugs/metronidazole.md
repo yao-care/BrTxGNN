@@ -92,6 +92,31 @@ Prioridade para os tipos de estudo mais robustos; nenhum é RCT.
 
 ---
 
+<!-- review:begin br-lt-20261225-metronidazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Metronidazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00195351](https://clinicaltrials.gov/study/NCT00195351) | Study Comparing Tigecycline Versus Ceftriaxone Sodium Plus Metronidazole in Complicated Intra-abdominal Infection | Phase 4 | Completed | 467 | Curitiba · São Paulo | 2005-09 – 2008-02 |
+| [NCT02735395](https://clinicaltrials.gov/study/NCT02735395) | Dose and Duration of Metronidazole and Amoxicillin for Treatment of Chronic Periodontitis | Phase 4 | Unknown | 110 | Guarulhos University | 2011-07 – 2020-12 |
+| [NCT01837199](https://clinicaltrials.gov/study/NCT01837199) | MTZ Plus AMX in the Treatment of Smokers and Non-smokers | Phase 4 | Completed | 64 | University of Guarulhos | 2011-07 |
+| [NCT00376493](https://clinicaltrials.gov/study/NCT00376493) | Prolonged Treatment for Infected Abortion After Hospital Discharge. | Phase 4 | Terminated | 56 | Hospital de Clínicas de Porto Alegre | 2006-05 – 2007-12 |
+| [NCT04580355](https://clinicaltrials.gov/study/NCT04580355) | Impact of Non-surgical Periodontal Therapy on Oral and Gut Microbiome | Phase 4 | Unknown | 30 | University of Campinas, UNICAMP | 2021-07 – 2022-10 |
+| [NCT03733379](https://clinicaltrials.gov/study/NCT03733379) | Systemic Probiotics in the Periodontal Treatment | Phase 3 | Unknown | 176 | Federal University of Paraná · University of Guarulhos | 2018-11-05 – 2021-12-30 |
+| [NCT02186145](https://clinicaltrials.gov/study/NCT02186145) | Efficacy and Safety Study of Metronidazole, Nystatin and Dexamethasone Combination Therapy in Bacterial and Fungal Vaginal Infections | Phase 3 | Unknown | 160 | Faculty of Medicine of ABC (FMABC) | 2016-01 – 2017-01 |
+| [NCT02969928](https://clinicaltrials.gov/study/NCT02969928) | Two Different Antibiotic Agents to Treat Generalized Aggressive Periodontitis | Phase 2/3 | Completed | 46 | College of Dentistry - São José dos Campos, Sao Paulo State University | 2015-03 – 2016-12 |
+| [NCT03132714](https://clinicaltrials.gov/study/NCT03132714) | Periodontal Debridement Associated With Systemic Antibiotics and Single/Repeated PDT to Treat Aggressive Periodontitis | Phase 2/3 | Completed | 46 | College of Dentistry - São José dos Campos, São Paulo State University | 2015-03 – 2016-10 |
+| [NCT02394821](https://clinicaltrials.gov/study/NCT02394821) | Odor Management in Fungating Wounds Comparing Metronidazole and Polihexanide | Phase 3 | Completed | 24 | EEUSP | 2013-09 – 2015-09 |
+| [NCT06793137](https://clinicaltrials.gov/study/NCT06793137) | Intestinal Microbiome Modulation With Antibiotics in the Neoadjuvant Treatment of Locally Advanced Rectal Cancer | Phase 2 | Recruiting | 100 | A.C Camargo Cancer Center | 2024-07-22 – 2026-04-30 |
+| [NCT03217136](https://clinicaltrials.gov/study/NCT03217136) | MK-7625A Plus Metronidazole Versus Meropenem in Pediatric Participants With Complicated Intra-Abdominal Infection (cIAI) (MK-7625A-035) | Phase 2 | Completed | 94 | Hospital Pequeno Principe ( Site 0200) · Inst de Medicina Integral Professor Fernando Figueira- IMIP ( Site 0201) · Hospital Tacchini ( Site 0203) | 2018-04-03 – 2020-03-16 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 21 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-metronidazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 O medicamento está comercializado.
@@ -153,7 +178,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 143 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metronidazole têm 143 registros: 43 vigentes e 100 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metronidazole têm 143 registros: 43 vigente(s) e 100 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -176,7 +201,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 19136432000152 - EXELTIS LABORATORIO FARMACEUTICO LTDA | 3 |
 | Empresa detentora | mais 20 itens | 26 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 43 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 43 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-metronidazole-1 -->
 
@@ -231,6 +256,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-11-24 | Removido: “Listados os cinco principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 43 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

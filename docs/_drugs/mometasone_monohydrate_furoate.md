@@ -73,6 +73,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [40821495](https://pubmed.ncbi.nlm.nih.gov/40821495/) | 2025 | Relato de caso | Proceedings (Baylor University Medical Center) | Pseudolinfoma cutâneo refratário (condição que imita linfoma) em mulher de 62 anos; mometasona e tacrolimus não funcionaram, e o paciente foi tratado com tapinarofe |
 | [25442255](https://pubmed.ncbi.nlm.nih.gov/25442255/) | 2015 | Relato de caso | Journal of Cutaneous Pathology | Micose fungoide infantil com imunofenótipo citotóxico CD8+CD56+ em menino de 11 anos; sem dados de eficácia da mometasona |
 
+<!-- review:begin br-lt-20261225-mometasone_monohydrate_furoate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mometasone Monohydrate Furoate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04271007](https://clinicaltrials.gov/study/NCT04271007) | Comparative Study:Topison (Mometasone Furoate) Versus Two Others Mometasone Furoates | Phase 4 | Completed | 32 | Dr Sérgio Sckalka | 2020-11-23 – 2023-07-10 |
+| [NCT01372865](https://clinicaltrials.gov/study/NCT01372865) | A Clinical Trial About Treatment of Mild to Moderate Persistent Alergic Rhinnitis With Test or Reference Mometasone (PUMA) | Phase 3 | Completed | 364 | IMA Brasil - Instituto de Pesquisa Clínica e Medicina Avançada | 2012-06 – 2013-03 |
+| [NCT06834347](https://clinicaltrials.gov/study/NCT06834347) | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic R… | Phase 3 | Active Not Recruiting | 231 | Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto- Site Number : 0760002 · Centro Internacional de Pesquisa Clínica (CIPES)- Site Number : 0760005 · Hospital Israelita Albert Einstein- Site Number : 0760001 | 2025-02-12 – 2027-03-26 |
+| [NCT06834360](https://clinicaltrials.gov/study/NCT06834360) | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic R… | Phase 3 | Active Not Recruiting | 216 | Private Practice - Dr. Nelson Rosário- Site Number : 0760001 · Centro de Pesquisa Clínica de Marília - CPCLIM- Site Number : 0760002 · Fundação Faculdade Regional de Medicina de São José do Rio Preto- Site Number : 0760005 e mais 1 | 2025-02-06 – 2027-02-17 |
+| [NCT00975741](https://clinicaltrials.gov/study/NCT00975741) | Efficacy and Safety of Two Dry Power Inhalers (DPIs) Used for the Application of Mometasone in the Treatment of Asthma | Phase 3 | Completed | 97 | Hospital Universitário da Universidade Federal de Juíz de Fora · UNIRIO · Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo e mais 2 | 2002-10 – 2003-08 |
+| [NCT00941798](https://clinicaltrials.gov/study/NCT00941798) | Safety of QMF149 Twisthaler® in Adolescent and Adult Patients With Asthma | Phase 2 | Completed | 2283 | Novartis Investigative Site | 2009-07 – 2011-05 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mometasone_monohydrate_furoate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -100,13 +119,13 @@ Há 12 registros válidos de produtos de componente único; a tabela mostra apen
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mometasone Monohydrate Furoate têm 12 registros: 12 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mometasone Monohydrate Furoate têm 12 registros: 12 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | PRODUTOS PARA TERAPIA NASAL DE ACAO ESPECIFICA | 12 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 12 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mometasone_monohydrate_furoate-1 -->
 
@@ -138,6 +157,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 12 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

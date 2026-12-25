@@ -76,6 +76,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [15247538](https://pubmed.ncbi.nlm.nih.gov/15247538/) | 2004 | Revisão | Curr Opin Neurol | Causas não genéticas de coreia; relevância indireta |
 | [39086469](https://pubmed.ncbi.nlm.nih.gov/39086469/) | 2024 | Revisão | Palliat Care Soc Pract | Novos fármacos para dor neuropática em câncer avançado; relevância indireta |
 
+<!-- review:begin br-lt-20261225-methadone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Methadone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03045133](https://clinicaltrials.gov/study/NCT03045133) | QUALITY OF RECOVERY AFTER INTRAOPERATIVE MORPHINE OR METHADONE | Phase 4 | Completed | 70 | Santa Lucinda Hospital | 2016-06-20 – 2017-04-20 |
+| [NCT02233452](https://clinicaltrials.gov/study/NCT02233452) | Methadone and Ketamine for Neuropathic Pain Treatment | Phase 4 | Completed | 37 | University Hospital in Santa Maria | 2012-01 – 2012-08 |
+| [NCT02775474](https://clinicaltrials.gov/study/NCT02775474) | Does Intraoperative Methadone Prevent Postoperative Pain in Bariatric Surgery? | Phase 4 | Completed | 32 | Hospital das Clínicas da FMUSP | 2016-06 – 2017-01 |
+| [NCT05235191](https://clinicaltrials.gov/study/NCT05235191) | Effectiveness and Safety of Methadone Versus Placebo for the Control of Neuropathic Pain in Different Etiologies | Phase 3 | Completed | 80 | University of São Paulo | 2019-09-06 – 2023-01-20 |
+| [NCT00525967](https://clinicaltrials.gov/study/NCT00525967) | Switching From Morphine to Oral Methadone Plus Acetaminophen in the Treatment of Cancer Pain | Phase 2/3 | Unknown | 50 | Disciplina de Oncologia, Faculdade de Medicina do ABC | 2006-02 – 2007-10 |
+| [NCT04908345](https://clinicaltrials.gov/study/NCT04908345) | Methadone Anesthesia For Kidney Transplant Receptors | Phase 3 | Unknown | 32 | Hospital das Clínicas da FMUSP | 2021-05-17 – 2022-01 |
+| [NCT03324815](https://clinicaltrials.gov/study/NCT03324815) | Methadone Associated With Morphine for Cancer Pain | N/A | Unknown | 40 | Rioko K Sakata | 2017-03-02 – 2018-08-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-methadone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -90,7 +110,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Methadone têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Methadone têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -99,7 +119,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-methadone-1 -->
 
@@ -145,7 +165,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

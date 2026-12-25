@@ -71,6 +71,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-insulina_asparte-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Insulina Asparte como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT01165684](https://clinicaltrials.gov/study/NCT01165684) | Efficacy and Safety of Basal-bolus Therapy, Comparing Stepwise Addition of Insulin Aspart Versus Complete Basal-bolus Regimen | Phase 4 | Completed | 401 | Novo Nordisk Investigational Site | 2010-10 – 2012-04 |
+| [NCT00592969](https://clinicaltrials.gov/study/NCT00592969) | Efficacy and Safety of Metformin Plus Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 4 | Completed | 164 | Novo Nordisk Investigational Site | 2003-12-03 – 2004-11-02 |
+| [NCT00309244](https://clinicaltrials.gov/study/NCT00309244) | Efficacy and Safety in Subjects With Type 2 Diabetes Receiving Subcutaneous Basal Insulin and Prandial Inhalation of Technosphere/Insulin Versus Subcu… | Phase 3 | Completed | 677 | Hospital de Clinicas de Porto Alegre · Hospital Sao Lucas da PUCRS · CPClin-Centro de Pesquisas Clinicas e mais 9 | 2006-02 – 2008-09 |
+| [NCT00331604](https://clinicaltrials.gov/study/NCT00331604) | Safety and Efficacy of Inhaled Insulin in Type 2 Diabetes | Phase 3 | Terminated | 618 | Novo Nordisk Investigational Site | 2006-08-31 – 2008-05-05 |
+| [NCT01445951](https://clinicaltrials.gov/study/NCT01445951) | Clinical Trial Evaluating Technosphere® Insulin Versus Insulin Aspart in Subjects With Type 1 Diabetes Mellitus Over a 24-week Treatment Period | Phase 3 | Completed | 518 | Porto Alegre · São Paulo | 2011-09 – 2013-06 |
+| [NCT00474045](https://clinicaltrials.gov/study/NCT00474045) | Efficacy and Safety of Insulin Detemir Versus Neutral Protamine Hagedorn (NPH) Insulin in Pregnant Women With Type 1 Diabetes | Phase 3 | Completed | 470 | Novo Nordisk Investigational Site | 2007-05 – 2010-08 |
+| [NCT01074268](https://clinicaltrials.gov/study/NCT01074268) | Comparison of NN1250 Plus Insulin Aspart With Insulin Detemir Plus Insulin Aspart in Type 1 Diabetes | Phase 3 | Completed | 456 | Novo Nordisk Investigational Site | 2010-02 – 2010-12 |
+| [NCT01835431](https://clinicaltrials.gov/study/NCT01835431) | A Trial Investigating the Efficacy and Safety of Insulin Degludec/Insulin Aspart Once Daily Plus Insulin Aspart for the Remaining Meals Versus Insulin… | Phase 3 | Completed | 362 | Novo Nordisk Investigational Site | 2013-10-17 – 2014-11-07 |
+| [NCT03377699](https://clinicaltrials.gov/study/NCT03377699) | Research Study Comparing Insulin Degludec to Insulin Detemir, Together With Insulin Aspart, in Pregnant Women With Type 1 Diabetes | Phase 3 | Completed | 225 | Novo Nordisk Investigational Site | 2017-11-22 – 2020-12-17 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-insulina_asparte-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros abaixo correspondem aos produtos de insulina asparte isolada com registro válido. As indicações aprovadas não constam nos dados locais.
@@ -96,7 +119,7 @@ Os registros abaixo correspondem aos produtos de insulina asparte isolada com re
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Asparte têm 10 registros: 5 vigentes e 5 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Insulina Asparte têm 10 registros: 5 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -109,7 +132,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 04752991000110 - BIOMM SA | 1 |
 | Empresa detentora | 41897436000102 - GAN & LEE PHARMACEUTICALS DO BRASIL COMERCIO E IMPORTADORA DE M | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-insulina_asparte-1 -->
 
@@ -140,6 +163,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Não aparece mais após a regeneração do relatório (2026-12-22: Relatório regenerado em 2026-12-22; a frase original já não consta da página.; antes: Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte) | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ead74453-dd15-4836-8ad6-5b14ac168d02) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

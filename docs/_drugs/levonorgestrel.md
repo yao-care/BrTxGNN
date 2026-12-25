@@ -78,6 +78,27 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [8489751](https://pubmed.ncbi.nlm.nih.gov/8489751/) | 1993 | Review | Ann Med | Dispositivos intrauterinos hormonais com levonorgestrel: eficácia e segurança comparadas ao DIU de cobre |
 | [1324552](https://pubmed.ncbi.nlm.nih.gov/1324552/) | 1992 | Estudo clínico/revisão | Acta Obstet Gynecol Scand Suppl | Seletividade e androgenicidade mínima do norgestimato em contraceptivos orais |
 
+<!-- review:begin br-lt-20261225-levonorgestrel-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Levonorgestrel como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02480647](https://clinicaltrials.gov/study/NCT02480647) | Clinical Trial the Use of Levonorgestrel-releasing Intrauterine System Versus Etonogestrel Implant in Endometriosis | Phase 4 | Completed | 100 | Nelsilene Mota Carvalho | 2016-05 – 2017-08 |
+| [NCT01320917](https://clinicaltrials.gov/study/NCT01320917) | Levonorgestrel-releasing Intrauterine Device on Obese Women: Effects on Hemostatic and Arterial Function | Phase 4 | Unknown | 88 | Hospital das Clinicas de Ribeirao Preto, Departamento Ginecologia e Obstetricia | 2009-02 – 2011-09 |
+| [NCT02158845](https://clinicaltrials.gov/study/NCT02158845) | Levonorgestrel-releasing Intrauterine System in Patients With Endometriosis | Phase 4 | Completed | 44 | Hospital das Clinica de Ribeirao Preto | 2010-02 – 2012-09 |
+| [NCT00195559](https://clinicaltrials.gov/study/NCT00195559) | Study Evaluating Combination of Levonorgestrel and Ethinyl Estradiol in Pre-Menstrual Dysphoric Disorder | Phase 3 | Completed | 526 | Curitiba · Goiânia · Porto Alegre e mais 3 | 2005-09 – 2007-12 |
+| [NCT00360490](https://clinicaltrials.gov/study/NCT00360490) | Study in Women With Idiopathic Menorrhagia to Determine the Reduction in Menstrual Blood Loss (MBL) After Treatment With the Levonorgestrel-releasing… | Phase 3 | Completed | 165 | Curitiba · Campinas | 2006-07 – 2008-06 |
+| [NCT00922233](https://clinicaltrials.gov/study/NCT00922233) | Pericoital Oral Contraception With Levonorgestrel | Phase 3 | Completed | 72 | CEMICAMP | 2010-01 – 2010-11 |
+| [NCT03359057](https://clinicaltrials.gov/study/NCT03359057) | Trial Evaluating Folic Acid Supplementation by Concomitant Administration of Ethinyl Estradiol + Levonorgestrel | Phase 3 | Completed | 36 | Galeno Desenvolvimento de Pesquisas Clinicas Ltda. - ME | 2013-02-26 – 2013-09-17 |
+| [NCT03819114](https://clinicaltrials.gov/study/NCT03819114) | Pharmacokinetic Study to Evaluate Double-Dose Levonorgestrel Emergency Contraception in Combination With Efavirenz-Based Antiretroviral Therapy or Rif… | Phase 2 | Completed | 122 | 12101 Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2019-05-06 – 2020-11-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-levonorgestrel-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -131,7 +152,7 @@ Há 96 registros no total, dos quais 34 válidos e 62 cancelados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levonorgestrel têm 96 registros: 34 vigentes e 62 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levonorgestrel têm 96 registros: 34 vigente(s) e 62 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -150,7 +171,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 73663650000190 - RANBAXY FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | mais 9 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-levonorgestrel-1 -->
 
@@ -185,6 +206,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-11-24 | Removido: “O detalhamento por registro não está disponível nos dados compilados para este relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

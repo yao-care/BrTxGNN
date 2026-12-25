@@ -72,6 +72,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [29621248](https://pubmed.ncbi.nlm.nih.gov/29621248/) | 2018 | Coorte | PloS one | Adesão à rivaroxabana versus apixabana em fibrilação atrial não valvar. Não relacionado à artrite reumatoide. |
 | [41918541](https://pubmed.ncbi.nlm.nih.gov/41918541/) | 2026 | Relato de caso | Cureus | Infarto cerebral tromboembólico perioperatório em paciente idosa com artrite reumatoide em uso de corticoide oral; a artrite é apenas comorbidade. |
 
+<!-- review:begin br-lt-20261225-rivaroxaban-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Rivaroxaban como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04757857](https://clinicaltrials.gov/study/NCT04757857) | COVID-19 Antithrombotic Rivaroxaban Evaluation | Phase 4 | Terminated | 660 | Hospital Maternidade São Vicente de Paulo · Clínica Senhor do Bonfim · Hospital de Base do Distrito Federal e mais 33 | 2020-09-29 – 2022-08-30 |
+| [NCT04394377](https://clinicaltrials.gov/study/NCT04394377) | Full Anticoagulation Versus Prophylaxis in COVID-19: COALIZAO ACTION Trial | Phase 4 | Completed | 615 | Hospital Maternidade São Vicente de Paulo · Centro de Ensino e Aperfeiçoamento em Pesquisa - CEAP · Centro de Estudos Clínicos do Hospital Cárdio Pulmonar e mais 33 | 2020-06-21 – 2021-05-30 |
+| [NCT06873321](https://clinicaltrials.gov/study/NCT06873321) | VTE Incidence After Rivaroxaban + Aspirin or SAPT After Lower-limb Revascularization | Phase 4 | Recruiting | 100 | Hospital das Clínicas, Federal University of Pernambuco | 2024-02-24 – 2025-07-30 |
+| [NCT04853719](https://clinicaltrials.gov/study/NCT04853719) | Rivaroxaban 2.5 mg BID and Aspirin for Intermittent Claudication in PAD Patients | Phase 4 | Completed | 88 | Hospital e Maternidade Christovão da Gama - Science Valley clinical site · Science Valley Research Institute | 2021-04-20 – 2022-11-01 |
+| [NCT05303818](https://clinicaltrials.gov/study/NCT05303818) | Chemoprophylaxis With Rivaroxaban for Lower Limb Deep Vein Thrombosis in Colorectal Cancer | Phase 4 | Unknown | 68 | Hospital do Servidor Público Estadual de São Paulo | 2022-06-01 – 2024-06-01 |
+| [NCT05300555](https://clinicaltrials.gov/study/NCT05300555) | Cost-effectiveness Analysis Between Two Anticoagulation Strategies for Atrial Fibrillation in the Postoperative Period of Coronary Artery Bypass Graft… | Phase 4 | Unknown | 50 | Heart Institute - University of São Paulo | 2021-01-05 – 2022-11-01 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Goiânia · Belo Horizonte · Uberaba e mais 12 | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Belo Horizonte · Blumenau · Campina Grande do Sul e mais 9 | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Belo Horizonte · Blumenau · Brasília e mais 20 | 2006-12 – 2010-09 |
+| [NCT02111564](https://clinicaltrials.gov/study/NCT02111564) | A Study of Rivaroxaban (JNJ-39039039) on the Venous Thromboembolic Risk in Post-Hospital Discharge Patients | Phase 3 | Completed | 12024 | Belo Horizonte · Blumenau · Brasília e mais 15 | 2014-01-07 – 2018-05-03 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Curitiba · Porto Alegre · Campinas e mais 2 | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Salvador · Belo Horizonte · Porto Alegre e mais 7 | 2014-12-23 – 2018-02-15 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 38 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-rivaroxaban-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -117,7 +142,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 59 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Rivaroxaban têm 59 registros: 49 vigentes e 10 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Rivaroxaban têm 59 registros: 49 vigente(s) e 10 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -135,7 +160,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 57507378000365 - EMS S/A | 2 |
 | Empresa detentora | mais 24 itens | 35 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 49 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 49 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-rivaroxaban-1 -->
 
@@ -175,6 +200,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, o fármaco não tem registro vigente no Brasil nos dados compilados, e a segurança em artrite reumatoide (risco de sangramento, in” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 49 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

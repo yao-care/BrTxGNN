@@ -77,6 +77,31 @@ A lógica biológica é coerente, mas a evidência clínica disponível é um ú
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | Pré-clínico | Anticancer Res | Atividade antitumoral de eribulina em combinação com outros agentes; relevância indireta ao everolimo |
 | [41991999](https://pubmed.ncbi.nlm.nih.gov/41991999/) | 2026 | Pré-clínico | Oncogene | O inibidor de XPO1 KPT-330 compromete a viabilidade de células de lipossarcoma desdiferenciado; relevância indireta ao everolimo |
 
+<!-- review:begin br-lt-20261225-everolimus-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Everolimus como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03468478](https://clinicaltrials.gov/study/NCT03468478) | Comparison of the Efficacy and Safety of Sirolimus Versus Everolimus Versus Mycophenolate in Kidney Transplantation | Phase 4 | Completed | 1209 | Hospital do Rim | 2017-06-18 – 2021-08-23 |
+| [NCT01354301](https://clinicaltrials.gov/study/NCT01354301) | Efficacy and Safety of Induction Strategies Combined With Low Tacrolimus Exposure in Kidney Transplant Recipients Receiving Everolimus or Sodium Mycop… | Phase 4 | Completed | 300 | Hospital do rim e Hipertensao | 2011-05 – 2014-12 |
+| [NCT01895049](https://clinicaltrials.gov/study/NCT01895049) | Comparison Between Two Tacrolimus-based Immunosuppressant Regimens and Induction With Thymoglobulin in Kidney Transplants From Deceased Donors With Ex… | Phase 4 | Completed | 171 | Hospital do Rim e Hipertensao | 2013-08 – 2017-03-07 |
+| [NCT01608412](https://clinicaltrials.gov/study/NCT01608412) | A Clinical Trial to Assess the Efficacy and Safety of the Conversion to Everolimus | Phase 4 | Unknown | 120 | Hospital de Clínicas de Porto Alegre | 2012-02 – 2014-07 |
+| [NCT02084446](https://clinicaltrials.gov/study/NCT02084446) | Everolimus + Very Low Tacrolimus vs Enteric-coated Mycophenolate Sodium + Low Tacrolimus in de Novo Renal Transplant | Phase 4 | Completed | 120 | Hospital Geral de Fortaleza | 2012-12 – 2017-07 |
+| [NCT01631058](https://clinicaltrials.gov/study/NCT01631058) | Renal Transplantation in the Elderly - nEverOld Study | Phase 4 | Unknown | 90 | Clinical Hospital of the School of Medicine, University of Sao Paulo | 2012-07 – 2019-06 |
+| [NCT01663805](https://clinicaltrials.gov/study/NCT01663805) | Effects of the Use of "de Novo" Everolimus in Renal Tranplant Population | Phase 4 | Unknown | 80 | Instituto de Urologia e Nefrologia | 2012-01 – 2015-06 |
+| [NCT06584773](https://clinicaltrials.gov/study/NCT06584773) | Efficacy of a Quadruple Immunosuppressor Regimen With mTOR Inhibitors in Sensitized Kidney Transplant Patients | Phase 4 | Unknown | 80 | Renal Transplantation Service | 2015-06 – 2025-07 |
+| [NCT02493465](https://clinicaltrials.gov/study/NCT02493465) | Effects of Everolimus in Left Ventricular Hypertrophy After Conversion From Azathioprine: A Pilot Study | Phase 4 | Unknown | 50 | Instituto de Urologia e Nefrologia | 2015-07 – 2017-07 |
+| [NCT01653041](https://clinicaltrials.gov/study/NCT01653041) | Certican (Everolimus) for Recipients of Kidney From HLA-identical Living Donors | Phase 4 | Completed | 47 | Hospital do Rim e Hipertensão | 2012-08 – 2015-04 |
+| [NCT01239472](https://clinicaltrials.gov/study/NCT01239472) | Cytokines Evaluation in Early Calcineurin Inhibitors Withdrawn on Renal Transplant | Phase 4 | Completed | 30 | Santa Casa de Misericórdia de Belo Horizonte | 2011-01 – 2015-06 |
+| [NCT01455649](https://clinicaltrials.gov/study/NCT01455649) | Study to Evaluate the Safety and Efficacy of Switching Calcineurin Inhibitor to Everolimus After Kidney Transplantation in Adults | Phase 4 | Unknown | 30 | Hospital federal de Bonsucesso | 2011-11 – 2013-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 43 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-everolimus-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.
@@ -122,7 +147,7 @@ Os registros estão na tabela abaixo (os ativos primeiro); os números atualizad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Everolimus têm 14 registros: 11 vigentes e 3 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Everolimus têm 14 registros: 11 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -140,7 +165,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 57507378000365 - EMS S/A | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-everolimus-1 -->
 
@@ -188,6 +213,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-11-24 | “Todos os 11 registros constam como válidos. Os cinco principais:” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

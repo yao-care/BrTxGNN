@@ -80,6 +80,27 @@ Atualmente não há literatura relacionada para a pseudoacondroplasia.
 
 ---
 
+<!-- review:begin br-lt-20261225-lithium_carbonate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lithium Carbonate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00261443](https://clinicaltrials.gov/study/NCT00261443) | A Study of Aripiprazole (Abilify) in Patients With Bipolar Mania | Phase 4 | Completed | 1270 | Local Institution | 2005-09 – 2009-10 |
+| [NCT01710163](https://clinicaltrials.gov/study/NCT01710163) | Potentiation of Quetiapine Treatment With Lithium or Aripiprazole in Bipolar 1 Nonresponders Patients | Phase 4 | Unknown | 50 | Institute of Psychiatry, University of São Paulo · Institute of Psychiatry | 2012-06 – 2015-06 |
+| [NCT00976794](https://clinicaltrials.gov/study/NCT00976794) | Efficacy of Combined Treatment for Young Bipolar I Disorder | Phase 4 | Completed | 40 | Institute of Psychiatry - University of São Paulo | 2009-01 – 2012-06 |
+| [NCT01919892](https://clinicaltrials.gov/study/NCT01919892) | Longitudinal Study on the Neuroprotective and Neurotrophic Effects of Lithium | Phase 4 | Completed | 30 | Institute of Psychiatry, University of Sao Paullo | 2010-09 – 2012-11 |
+| [NCT00883493](https://clinicaltrials.gov/study/NCT00883493) | Efficacy and Safety of Quetiapine Versus Quetiapine Plus Lithium in Bipolar Depression | Phase 3 | Completed | 421 | Research Site | 2009-04 – 2011-03 |
+| [NCT01096082](https://clinicaltrials.gov/study/NCT01096082) | Safety and Efficacy of Lithium Carbonate in Patients With Spinocerebellar Ataxia Type 3 | Phase 2/3 | Completed | 62 | Hospital de Clínicas de Porto Alegre | 2011-05 – 2013-01 |
+| [NCT01055392](https://clinicaltrials.gov/study/NCT01055392) | Disease-modifying Properties of Lithium in the Neurobiology of Alzheimer's Disease | Phase 2 | Unknown | 80 | Institute of Psychiatry, Faculty of Medicine - University of Sao Paulo | 2007-03 |
+| [NCT01896349](https://clinicaltrials.gov/study/NCT01896349) | Interpersonal Psychotherapy for Treatment Resistant Depression | N/A | Unknown | 74 | Federal University of Rio Grande do Sul / Hospital de Clínicas de Porto Alegre (HCPA) | 2013-04 – 2014-11 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lithium_carbonate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido). A forma farmacêutica não consta nos dados compilados.
@@ -119,13 +140,13 @@ A situação de cada registro está na tabela abaixo (números atualizados no re
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lithium Carbonate têm 10 registros: 10 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lithium Carbonate têm 10 registros: 10 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIDEPRESSIVOS | 10 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lithium_carbonate-1 -->
 
@@ -181,6 +202,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | „Além disso, o medicamento está comercializado no Brasil, com 10 de 10 registros válidos, e“ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Os 10 registros encontram-se válidos (10 de 10 licenças válidas).“ → „A situação de cada registro está na tabela abaixo (números atualizados no resumo rápido).“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

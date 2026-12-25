@@ -71,6 +71,25 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [19585710](https://pubmed.ncbi.nlm.nih.gov/19585710/) | 2009 | Relato de caso | Therapie | Relato de parada cardíaca associada à vareniclina (sem resumo disponível). Trata-se de sinal de segurança, não de evidência de eficácia em enxaqueca. |
 
+<!-- review:begin br-lt-20261225-vareniclina_tartrate-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Vareniclina Tartrate como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01456936](https://clinicaltrials.gov/study/NCT01456936) | Study Evaluating The Safety And Efficacy Of Varenicline and Bupropion For Smoking Cessation In Subjects With And Without A History Of Psychiatric Diso… | Phase 4 | Completed | 8144 | Hospital de Messejana Dr. Carlos Alberto Studart Gomes · Irmandade da Santa Casa de Misericórdia Porto Alegre · Hospital Sao Lucas da PUCRS - Uniao Brasileira de Educacao e Assistencia e mais 2 | 2011-11 – 2015-01 |
+| [NCT01574703](https://clinicaltrials.gov/study/NCT01574703) | Study To Evaluate Cardiac Assessments Following Different Treatments Of Smoking Cessation Medications In Subjects With And Without Psychiatric Disorde… | Phase 4 | Completed | 4595 | Hospital Sao Lucas da PUCRS - Uniao Brasileira de Educacao e Assistencia · Hospital e Maternidade Celso Pierro - Pontifícia Universidade Católica de Campinas - Campus II · Jaqueline Scholz Issa e Mario Issa de cardiologia Ltda | 2012-05 – 2015-07 |
+| [NCT00691483](https://clinicaltrials.gov/study/NCT00691483) | Randomized Study Comparing the Efficacy and Safety of Varenicline Tartrate to Placebo in Smoking Cessation When Subjects Are Allowed to Set Their Own… | Phase 4 | Completed | 659 | Pfizer Investigational Site | 2008-09 – 2009-12 |
+| [NCT00594204](https://clinicaltrials.gov/study/NCT00594204) | Assessment of Safety and Efficacy of Varenicline in Patients That Wish to Stop Smoking | Phase 4 | Completed | 593 | Pfizer Investigational Site | 2008-04 – 2009-08 |
+| [NCT03362099](https://clinicaltrials.gov/study/NCT03362099) | Efficacy of the Use of Genetic Markers in the Choice of the Pharmacological Treatment of Smoking (GENTSMOKING) | Phase 4 | Completed | 361 | Ambulatório de Tratamento Tabagismo - Incor HCFMUSP | 2016-11-01 – 2022-04-15 |
+| [NCT00282984](https://clinicaltrials.gov/study/NCT00282984) | Efficacy and Safety of Varenicline in Smokers With Cardiovascular Disease Who Wish to Quit Smoking | Phase 3 | Completed | 714 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 6 registros encontrados, 6 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-vareniclina_tartrate-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -85,13 +104,13 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vareniclina Tartrate têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vareniclina Tartrate têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTITABAGICO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-vareniclina_tartrate-1 -->
 
@@ -121,7 +140,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-ibuprofen-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ibuprofen como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00346216](https://clinicaltrials.gov/study/NCT00346216) | Prospective Randomized Evaluation Of Celecoxib Integrated Safety Vs Ibuprofen Or Naproxen | Phase 4 | Completed | 24081 | CLINCOR - Clinica de Exames Cardiologicos e Ecografia S/C Ltda · Hospital do Coracao de Alagoas · CIP - Centro Internacional de Pesquisas e mais 30 | 2006-10-04 – 2016-04-12 |
+| [NCT01359020](https://clinicaltrials.gov/study/NCT01359020) | Ibuprofen, Acetaminophen and Dipyrone to Fever Control in Children | Phase 4 | Completed | 396 | Instituto de Medicina Integral Professor Fernando Figueira | 2007-01 – 2008-03 |
+| [NCT03169127](https://clinicaltrials.gov/study/NCT03169127) | Clinical Pharmacogenetic of Ibuprofen After Lower Third Molar Surgeries | Phase 4 | Unknown | 200 | University of São Paulo | 2016-04-01 – 2020-07-01 |
+| [NCT03568721](https://clinicaltrials.gov/study/NCT03568721) | Postoperative Effects of Chewing Gum, Ibuprofen and Acetaminophen on Pain After Initial Archwire Placement | Phase 4 | Completed | 81 | Rio de Janeiro State University | 2015-01-25 – 2018-05-20 |
+| [NCT01466517](https://clinicaltrials.gov/study/NCT01466517) | A Relative BioavailabilityStudy Of Ibuprofen 40mg/ml (laboratórios Pfizer Ltda) In The Oral Suspension Form. | Phase 4 | Completed | 70 | Pfizer Investigational Site | 2011-11 – 2011-11 |
+| [NCT01350596](https://clinicaltrials.gov/study/NCT01350596) | A Bioequivalence Study Of Ibuprofen 50mg/ml (laboratórios Pfizer Ltda) In The Oral Suspension Form. | Phase 4 | Completed | 24 | Pfizer Investigational Site | 2011-05 – 2011-05 |
+| [NCT05081102](https://clinicaltrials.gov/study/NCT05081102) | Fixed-dose Combination of Oxycodone [OXIcodona] + IbuproFEN in Pain Relief After Third Molar Extraction | Phase 3 | Completed | 288 | Eurofarma Laboratorios S.A | 2024-03-27 – 2024-09-30 |
+| [NCT02904304](https://clinicaltrials.gov/study/NCT02904304) | Desloratadine,Phenylephrine Hcl,Ibuprofen Compared to Placebo in Treatment of Symptoms Associated With Common Cold/Flu | Phase 3 | Suspended | 150 | Allergisa Pesquisa Dermato Cosmética Ltda. | 2020-12 – 2021-09 |
+| [NCT01373697](https://clinicaltrials.gov/study/NCT01373697) | Study to Assess the Efficacy and Safety of Ibuprofen 50 mg/g Gel Compared to Profenid 25mg/g Gel | Phase 3 | Unknown | 144 | ABC School of Medicine | 2011-06 – 2011-08 |
+| [NCT04772781](https://clinicaltrials.gov/study/NCT04772781) | Efficacy and Safety of S (+) - Ibuprofen in the Treatment of Mechanical Low Back Pain | Phase 2 | Completed | 177 | Apsen Farmacêutica S.A. | 2022-06-03 – 2023-05-25 |
+| [NCT04637529](https://clinicaltrials.gov/study/NCT04637529) | Efficacy and Safety of S (+) - Ibuprofen in Osteoarthritis Pain | Phase 2 | Completed | 176 | Apsen Farmacêutica S.A. | 2022-08-05 – 2023-06-30 |
+| [NCT02155166](https://clinicaltrials.gov/study/NCT02155166) | Effect of Intracervical on the Pain Associated With the Insertion of the LNG-IUS | N/A | Completed | 100 | University of Sao Paulo | 2012-02 – 2013-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 15 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ibuprofen-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -127,7 +152,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 219 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 219 registros: 102 vigentes e 117 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 219 registros: 102 vigente(s) e 117 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -147,7 +172,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |
 | Empresa detentora | mais 30 itens | 70 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 102 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 102 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ibuprofen-1 -->
 
@@ -186,6 +211,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-11-24 | Removido: “Os dados de registro são parciais, e a lista detalhada de registros não está disponível neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 102 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

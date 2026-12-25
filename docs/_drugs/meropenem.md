@@ -80,6 +80,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [37713001](https://pubmed.ncbi.nlm.nih.gov/37713001/) | 2024 | Estudo observacional | Eur J Orthop Surg Traumatol | Antibiograma para tratamento empírico de infecções ortopédicas não espinhais, incluindo artrite séptica |
 | [33857030](https://pubmed.ncbi.nlm.nih.gov/33857030/) | 2021 | Estudo in vitro | J Bone Joint Surg Am | Estabilidade térmica e cinética de eluição do meropeném e outros antibióticos em cimento ósseo PMMA |
 
+<!-- review:begin br-lt-20261225-meropenem-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Meropenem como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06342115](https://clinicaltrials.gov/study/NCT06342115) | Ceftolozane/Tazobactam Versus Meropenem for Febrile Neutropenia on Patients Colonized With or at Risk for Infection With Extended Spectrum Beta Lactam… | Phase 4 | Recruiting | 55 | A Beneficência Portuguesa de São Paulo | 2025-03-26 – 2027-12 |
+| [NCT01808092](https://clinicaltrials.gov/study/NCT01808092) | A Study Comparing Ceftazidime-Avibactam Versus Meropenem in Hospitalized Adults With Nosocomial Pneumonia | Phase 3 | Completed | 969 | Research Site | 2013-04 – 2016-01 |
+| [NCT03840148](https://clinicaltrials.gov/study/NCT03840148) | Safety and Efficacy Study of Cefepime/VNRX-5133 in Patients With Complicated Urinary Tract Infections | Phase 3 | Completed | 661 | Site 107601 · Site 107608 | 2019-08-07 – 2021-12-14 |
+| [NCT02166476](https://clinicaltrials.gov/study/NCT02166476) | Efficacy/Safety of Meropenem-Vaborbactam Compared to Piperacillin-Tazobactam in Adults With cUTI and AP | Phase 3 | Completed | 550 | São José do Rio Preto · Belo Horizonte · Campinas e mais 2 | 2014-11-20 – 2016-04-28 |
+| [NCT01110382](https://clinicaltrials.gov/study/NCT01110382) | A Safety and Tolerability Study of Doripenem Compared With Meropenem in Children Hospitalized With Complicated Intra-abdominal Infections | Phase 3 | Terminated | 41 | Passo Fundo · São Paulo | 2010-12 – 2013-09 |
+| [NCT04876430](https://clinicaltrials.gov/study/NCT04876430) | Best Available Therapy With or Without Meropenem for Bloodstream Infections by Enterobacterales With High Level of Resistance to Carbapenems | Phase 2/3 | Terminated | 13 | Hospital de Clínicas de Porto Alegre · Hospital São Lucas da Pontifícia Universidade Católica do Rio Grande do Sul | 2021-05-04 – 2022-03-07 |
+| [NCT03217136](https://clinicaltrials.gov/study/NCT03217136) | MK-7625A Plus Metronidazole Versus Meropenem in Pediatric Participants With Complicated Intra-Abdominal Infection (cIAI) (MK-7625A-035) | Phase 2 | Completed | 94 | Hospital Pequeno Principe ( Site 0200) · Inst de Medicina Integral Professor Fernando Figueira- IMIP ( Site 0201) · Hospital Tacchini ( Site 0203) | 2018-04-03 – 2020-03-16 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-meropenem-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -116,7 +136,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Meropenem têm 23 registros: 10 vigentes e 13 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Meropenem têm 23 registros: 10 vigente(s) e 13 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -132,7 +152,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | mais 3 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-meropenem-1 -->
 
@@ -164,6 +184,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

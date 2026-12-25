@@ -72,6 +72,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [9157801](https://pubmed.ncbi.nlm.nih.gov/9157801/) | 1997 | Série de casos | Anales Españoles de Pediatría | Revisão de 14 casos de síndrome de Sturge-Weber, com características clínicas, evolução e resposta terapêutica. Não aborda neoplasia do nervo trigêmeo. |
 
+<!-- review:begin br-lt-20261225-valproate_de_sodium-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Valproate De Sodium como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00976794](https://clinicaltrials.gov/study/NCT00976794) | Efficacy of Combined Treatment for Young Bipolar I Disorder | Phase 4 | Completed | 40 | Institute of Psychiatry - University of São Paulo | 2009-01 – 2012-06 |
+| [NCT00681980](https://clinicaltrials.gov/study/NCT00681980) | Use Of Valproid Acid To Treat Tropical Spastic Paraparesis/HTLV-1-Associated Myelopathy (TSP/HAM) | Phase 3 | Completed | 60 | Institute of Tropical Medicine at Sao Paulo University | 2008-02 – 2015-12 |
+| [NCT01695122](https://clinicaltrials.gov/study/NCT01695122) | Valproic Acid and Platinum-based Chemoradiation in Locally Advanced Head and Neck Squamous Cell Carcinoma | Phase 2 | Completed | 14 | Instituto do Cancer do Estado de Sao Paulo | 2012-09 – 2014-11 |
+| [NCT02608736](https://clinicaltrials.gov/study/NCT02608736) | Chemoprevention of Head and Neck Squamous Cell Carcinoma (HNSCC) With Valproic Acid | Early Phase 1 | Completed | 42 | Barretos Cancer Hospital | 2015-12 – 2017-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-valproate_de_sodium-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -95,14 +112,14 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Valproate De Sodium têm 10 registros: 10 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Valproate De Sodium têm 10 registros: 10 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTICONVULSIVANTES | 9 |
 | Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-valproate_de_sodium-1 -->
 
@@ -133,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Valproic (valproic acid) prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cef3e335-5891-412f-89c4-79fcd2f145b7) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

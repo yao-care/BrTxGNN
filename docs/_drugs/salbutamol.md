@@ -67,6 +67,27 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-salbutamol-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Salbutamol como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03044938](https://clinicaltrials.gov/study/NCT03044938) | Acute Effect of Salbutamol on Heart Rate and Blood Pressure During Exercise in Patients With Moderate or Severe Asthma and Healthy Subjects | Phase 4 | Completed | 15 | Jaqueline Ribas de Melo | 2016-08-06 – 2016-11-21 |
+| [NCT02414854](https://clinicaltrials.gov/study/NCT02414854) | Evaluation of Dupilumab in Patients With Persistent Asthma (Liberty Asthma Quest) | Phase 3 | Completed | 1902 | Investigational Site Number 076009 · Investigational Site Number 076007 · Investigational Site Number 076001 e mais 6 | 2015-04-27 – 2017-11-23 |
+| [NCT02528214](https://clinicaltrials.gov/study/NCT02528214) | Evaluation of Dupilumab in Patients With Severe Steroid Dependent Asthma | Phase 3 | Completed | 210 | Investigational Site Number 076013 · Investigational Site Number 076011 · Investigational Site Number 076002 | 2015-10-15 – 2017-11-13 |
+| [NCT02299375](https://clinicaltrials.gov/study/NCT02299375) | Safety and Efficacy Study of Losmapimod (GW856553) in Frequently Exacerbating Participants With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2 | Completed | 184 | GSK Investigational Site | 2014-12-09 – 2016-06-30 |
+| [NCT01521572](https://clinicaltrials.gov/study/NCT01521572) | Effect of the Salbutamol on Mechanical Properties of Respiratory System | N/A | Unknown | 200 | Laboratory biomedical instrumentation - State University of Rio de Janeiro | 2011-06 – 2012-09 |
+| [NCT03430505](https://clinicaltrials.gov/study/NCT03430505) | Effects of Noninvasive Ventilation Compared to Salbutamol | N/A | Completed | 30 | Nove de Julho University | 2017-06-10 – 2018-12-20 |
+| [NCT02523833](https://clinicaltrials.gov/study/NCT02523833) | Small Airway Involvement in Patients With Chronic Hypersensitivity Pneumonitis | N/A | Completed | 27 | Olívia Meira Dias | 2015-09-01 – 2017-11-20 |
+| [NCT03271905](https://clinicaltrials.gov/study/NCT03271905) | Influence of Mechanical Ventilation Modes on the Efficacy of Nebulized Bronchodilator | N/A | Unknown | 10 | Cibelle Andrade Lima | 2017-04-10 – 2019-12-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-salbutamol-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -124,7 +145,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 98 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Salbutamol têm 98 registros: 17 vigentes e 81 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Salbutamol têm 98 registros: 17 vigente(s) e 81 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -142,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 18324343000177 - BELFAR LTDA | 1 |
 | Empresa detentora | mais 9 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 17 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-salbutamol-1 -->
 
@@ -178,6 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “Os dados compilados para este relatório não trazem o detalhamento individual dos registros (número, nome comercial e forma farmacêutica), por isso a tabela não é apresentada.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „O fármaco consta como comercializado no Brasil, com 98 registros no total: 17 válidos e 81“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 17 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

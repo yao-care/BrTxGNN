@@ -83,6 +83,31 @@ Foram selecionadas as publicações mais diretamente ligadas ao dolutegravir e a
 | [32506843](https://pubmed.ncbi.nlm.nih.gov/32506843/) | 2021 | Revisão | The FEBS Journal | Estruturas dos intassomas de HIV/SIV esclarecem a ligação dos inibidores da integrase e os mecanismos de escape viral |
 | [32166319](https://pubmed.ncbi.nlm.nih.gov/32166319/) | 2020 | Estudo experimental | Clinical Infectious Diseases | Dolutegravir e raltegravir tiveram efeitos pró-adipogênicos e pró-fibróticos e induziram resistência à insulina em tecido adiposo humano/símio |
 
+<!-- review:begin br-lt-20261225-dolutegravir_sodium-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Dolutegravir Sodium como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | Laboratório de Pesquisa Clinica Em Hiv/Aids - Instituto Nacional de Infectologia - Fiocruz | 2017-11-23 – 2023-10-31 |
+| [NCT04880395](https://clinicaltrials.gov/study/NCT04880395) | Dolutegravir-Lamivudine for naïve HIV-Infected Patients With ≤200 CD4/mm3 | Phase 4 | Completed | 265 | Fundação Bahiana de Infectologia · HUOC - Hospital Universitário Oswal do Cruz - Universidade de Pernambuco · Hospital Geral de Nova Iguaçu e mais 3 | 2021-05-17 – 2024-05-07 |
+| [NCT07616739](https://clinicaltrials.gov/study/NCT07616739) | Dolutegravir/Lamivudine in Treatment-Naïve Pregnant Women | Phase 4 | Recruiting | 210 | Fundação Bahiana de Infectologia · Complexo do Hospital de Clínicas da UFPR/Ebserh · Hospital Geral de Nova Iguaçu e mais 2 | 2026-09-10 – 2028-10-15 |
+| [NCT02519777](https://clinicaltrials.gov/study/NCT02519777) | Integrase and Maraviroc Intensification in Neurocognitive Dysfunction (InMIND) | Phase 4 | Completed | 191 | Instituto de Pesquisa Clinica Evandro Chagas (IPEC) CRS | 2016-04-21 – 2021-01-05 |
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | SOM Federal University Minas Gerais Brazil NICHD CRS · Hospital Federal dos Servidores do Estado NICHD CRS · Instituto de Puericultura e Pediatria Martagao Gesteira - UFRJ NICHD CRS e mais 1 | 2018-01-19 – 2020-10-03 |
+| [NCT06203132](https://clinicaltrials.gov/study/NCT06203132) | DORAvirine Versus DOlutegravir Based Antiretroviral Regimens in Treatment-naïve People Living With HIV-1 Infection | Phase 3 | Recruiting | 610 | Hospital Geral de Nova Iguaçu · Laboratory on Clinical research on AIDS-INI FIOCRUZ | 2025-01-27 – 2029-01 |
+| [NCT01837277](https://clinicaltrials.gov/study/NCT01837277) | Impact of a Dolutegravir-based Regimen on Early Mortality of AIDS Patients | Phase 2/3 | Completed | 186 | Fundação Bahiana de Infectologia/SEI · Universidade Federal do Rio de Janeiro · Hospital de Clinicas de Porto Alegre | 2017-12-15 – 2021-09-30 |
+| [NCT06497465](https://clinicaltrials.gov/study/NCT06497465) | Dolutegravir/Lamivudine Dual Therapy for ART-naïve People With HIV and TB Receiving Rifampin-based TB Treatment | Phase 3 | Recruiting | 150 | Instituto Tropical de Doenças Infecciosas Manaus · Universidade Federal da Bahia · FIOCruz e mais 2 | 2025-09-18 – 2029-01-31 |
+| [NCT03016533](https://clinicaltrials.gov/study/NCT03016533) | Dolutegravir Study in HIV-1 Participants Completing IMPAACT Studies P1093 and P2019 | Phase 3 | Completed | 100 | GSK Investigational Site | 2017-06-06 – 2024-12-24 |
+| [NCT04808973](https://clinicaltrials.gov/study/NCT04808973) | DTG Plus 3TC for Prophylaxis of Mother-to-child Transmission of HIV Infection in Pregnant Women | Phase 3 | Completed | 20 | Fundação Bahiana de Infectologia | 2021-07-01 – 2023-09-10 |
+| [NCT02140255](https://clinicaltrials.gov/study/NCT02140255) | Very Early Intensive Treatment of Infants Living With HIV to Achieve HIV Remission | Phase 1/2 | Recruiting | 1120 | Hospital Nossa Senhora da Conceicao NICHD CRS · 5073, School of Medicine Federal University Minas Gerais Clinical Research Site · 5072, Hospital Federal dos Servidores do Estado Clinical Research Site e mais 3 | 2015-01-23 – 2031-12-31 |
+| [NCT07555431](https://clinicaltrials.gov/study/NCT07555431) | Dolutegravir Versus Dolutegravir in Combination With Tenofovir for the Treatment of HTLV-1 Infection | Phase 2 | Recruiting | 146 | Hospital Universitário Professor Edgard Santos | 2026-05-07 – 2028-06 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 16 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-dolutegravir_sodium-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -109,13 +134,13 @@ Foram selecionadas as publicações mais diretamente ligadas ao dolutegravir e a
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dolutegravir Sodium têm 13 registros: 13 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dolutegravir Sodium têm 13 registros: 13 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTIRETROVIRAL | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-dolutegravir_sodium-1 -->
 
@@ -145,6 +170,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

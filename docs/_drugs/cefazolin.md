@@ -72,6 +72,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [39567876](https://pubmed.ncbi.nlm.nih.gov/39567876/) | 2025 | Relato de caso | Ann Otol Rhinol Laryngol | Terapia empírica com ceftazidima + cefazolina na síndrome de Gradenigo pediátrica, complicação rara da otite média aguda (petrosite apical) |
 | [3742953](https://pubmed.ncbi.nlm.nih.gov/3742953/) | 1986 | Revisão | Clin Pharm | Caso e revisão sobre síndrome de Stevens-Johnson, em criança tratada previamente para otite média; não avalia a eficácia da cefazolina na otite |
 
+<!-- review:begin br-lt-20261225-cefazolin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cefazolin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01845363](https://clinicaltrials.gov/study/NCT01845363) | Antibiotic Prophylaxis in Bariatric Surgery With Cefazolin: Concentration in Adipose Tissue | Phase 4 | Completed | 18 | Universidade Federal de Pernambuco - Hospital das Clínicas | 2011-06 – 2012-05 |
+| [NCT01479283](https://clinicaltrials.gov/study/NCT01479283) | Prophylactic Antibiotic Regimens in Tumor Surgery (PARITY) | Phase 3 | Completed | 602 | Hospital de Clínicas de Porto Alegre · Instituto de Ortopedia e Traumatologia | 2013-01 – 2021-03 |
+| [NCT01993134](https://clinicaltrials.gov/study/NCT01993134) | Efficacy Assessment of Two Antibiotic Prophylaxis Regimens in Oral and Maxillofacial Trauma Surgery | Phase 2 | Unknown | 75 | Oral and Maxillofacial Surgery and Traumatology services of the Onofre Lopes University Hospital | 2011-12 – 2014-12 |
+| [NCT02809729](https://clinicaltrials.gov/study/NCT02809729) | Antibiotic Prophylaxis in Oncological Surgery of Breast | N/A | Completed | 124 | Universidade Do Vale Do Sapucai | 2015-01 – 2017-04 |
+| [NCT01991834](https://clinicaltrials.gov/study/NCT01991834) | Antibiotic Prophylaxis in Gynecologic Laparoscopy | N/A | Completed | 114 | Hospital das Clinicas Samuel Libanio · Hospital e Maternidade Santa Paula | 2013-09 – 2015-04 |
+| [NCT00787553](https://clinicaltrials.gov/study/NCT00787553) | Tinidazole Versus Cefazolin Antibiotic Prophylaxis of Vaginal and Abdominal Hysterectomy | N/A | Unknown | 75 | University of Campinas | 2006-07 – 2008-12 |
+| [NCT00850122](https://clinicaltrials.gov/study/NCT00850122) | An Open Label Study to Describe the Pharmacokinetics of Cefazolin in Preterm Neonates | Phase 1 | Completed | 9 | Federal University of Sao Paulo | 2013-07 – 2018-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cefazolin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -129,7 +149,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 32 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cefazolin têm 32 registros: 8 vigentes e 24 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cefazolin têm 32 registros: 8 vigente(s) e 24 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -145,7 +165,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | mais 1 itens | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 8 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cefazolin-1 -->
 
@@ -183,6 +203,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-11-24 | Removido: “A lista pode ser parcial. Os dados compilados não trazem o detalhamento dos registros (número, nome comercial, forma farmacêutica), por isso a tabela não é apresentada.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 8 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

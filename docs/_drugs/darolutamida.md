@@ -70,6 +70,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-darolutamida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Darolutamida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06627530](https://clinicaltrials.gov/study/NCT06627530) | COACTION Trial - COmbination Androgen bloCkade in inTermediate to hIgh-risk prOstate caNcer | Phase 4 | Active Not Recruiting | 144 | Santa Casa de Misericórdia de Feira de Santana · Hospital Ophir Loyola · Hospital São Marcos e mais 3 | 2025-02-17 – 2027-03 |
+| [NCT06120491](https://clinicaltrials.gov/study/NCT06120491) | Saruparib (AZD5305) vs Placebo in Men With Metastatic Castration-Sensitive Prostate Cancer Receiving Physician's Choice New Hormonal Agents | Phase 3 | Active Not Recruiting | 1898 | Research Site | 2023-11-21 – 2031-04-30 |
+| [NCT02200614](https://clinicaltrials.gov/study/NCT02200614) | Efficacy and Safety Study of Darolutamide (ODM-201) in Men With High-risk Non-metastatic Castration-resistant Prostate Cancer | Phase 3 | Completed | 1509 | Fortaleza · Salvador · Goiânia e mais 13 | 2014-09-12 – 2021-06-14 |
+| [NCT07711002](https://clinicaltrials.gov/study/NCT07711002) | Saruparib in Combination With Physician's Choice of ARPI in Patients With mHSPC Previously Treated With Docetaxel or 177Lu-PSMA Therapy Without Diseas… | Phase 3 | Recruiting | 1330 | Research Site | 2026-09-15 – 2033-05-27 |
+| [NCT02799602](https://clinicaltrials.gov/study/NCT02799602) | Darolutamide in Addition to Standard Androgen Deprivation Therapy and Docetaxel in Metastatic Hormone-Sensitive Prostate Cancer | Phase 3 | Completed | 1306 | Cachoeiro de Itapemirim · Salvador · Belo Horizonte e mais 6 | 2016-11-30 – 2023-04-11 |
+| [NCT05794906](https://clinicaltrials.gov/study/NCT05794906) | A Study to Compare Darolutamide Given With Androgen Deprivation Therapy (ADT) and Placebo Given With ADT in Men With Hormone Sensitive Prostate Cancer… | Phase 3 | Active Not Recruiting | 985 | Oncocentro - Fortaleza · Assistência Multidisciplinar em Oncologia (AMO) · Hospital Moinhos de Vento-Centro Clínico e mais 14 | 2023-04-03 – 2030-03-29 |
+| [NCT04464226](https://clinicaltrials.gov/study/NCT04464226) | Study to Continue Treatment With Darolutamide in Patients Who Have Been Participating in Previous Darolutamide Studies Supported by Bayer | Phase 3 | Active Not Recruiting | 774 | Instituto do Cancer do Ceará · Hospital Evangélico de Cachoeiro de Itapemirim · Hosp. Araujo Jorge da Associação de Combate ao Câncer e mais 14 | 2020-10-20 – 2028-06-26 |
+| [NCT07611110](https://clinicaltrials.gov/study/NCT07611110) | AZD2265 Compared With Standard of Care in PSMA-positive Metastatic Castration-resistant Prostate Cancer (VECTRA-01) | Phase 3 | Recruiting | 670 | Research Site | 2026-05-04 – 2030-06-06 |
+| [NCT04736199](https://clinicaltrials.gov/study/NCT04736199) | Darolutamide in Addition to ADT Versus ADT in Metastatic Hormone-sensitive Prostate Cancer | Phase 3 | Completed | 669 | Assistência Multidisciplinar em Oncologia (AMO) · Hosp. Araujo Jorge da Associação de Combate ao Câncer · Hospital da Universidade Federal de Minas Gerais e mais 13 | 2021-02-23 – 2026-01-23 |
+| [NCT07190300](https://clinicaltrials.gov/study/NCT07190300) | TulmiSTAR-02: A Phase I/II Open-label Study of Tulmimetostat in Combination With Darolutamide vs. Darolutamide, and Tulmimetostat With Abiraterone in… | Phase 1/2 | Recruiting | 181 | Novartis Investigative Site | 2026-01-13 – 2032-08-02 |
+| [NCT04558866](https://clinicaltrials.gov/study/NCT04558866) | Extreme Bipolar Androgen Therapy With Darolutamide and Testosterone Cypionate in Patients With Metastatic Castration-Resistant Prostate Cancer (ExBAT… | Phase 2 | Completed | 51 | Hospital São Rafael - Oncologia D'Or BA · Hospital Sírio-Libanês DF · CTTB - Centro de Tratamento de Tumores Botafogo (Oncoclínicas) e mais 3 | 2021-06-09 – 2024-04-02 |
+| [NCT05900973](https://clinicaltrials.gov/study/NCT05900973) | A Phase 2 Trial of Darolutamide as a Prostate-Specific Membrane Antigen (PSMA) Expression Enhancer in Patients With Localized Prostate Cancer | Phase 2 | Unknown | 19 | Instituto D'Or de Pesquisa e Ensino | 2023-07-20 – 2025-05-24 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-darolutamida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -94,7 +119,7 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Darolutamida têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Darolutamida têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -103,7 +128,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 18459628000115 - BAYER S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-darolutamida-1 -->
 
@@ -133,7 +158,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Nubeqa (darolutamide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

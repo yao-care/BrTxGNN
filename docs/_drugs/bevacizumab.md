@@ -60,6 +60,31 @@ Segundo a seção “Mechanism of Action” da bula aprovada pela FDA dos EUA (P
 
 Tumores de cabeça e pescoço, região a que pertence a epiglote, costumam depender de vascularização, de modo que o bloqueio do VEGF-A é mecanisticamente plausível. Porém, a pontuação alta (0,9990) é apenas uma previsão computacional: não foram fornecidos ensaios clínicos nem literatura para esta doença, e a similaridade com as indicações originais ainda não foi avaliada.
 
+<!-- review:begin br-lt-20261225-bevacizumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Bevacizumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00451906](https://clinicaltrials.gov/study/NCT00451906) | A Study of Avastin (Bevacizumab) in Combination With Platinum-Containing Chemotherapy in Patients With Advanced or Recurrent Non-Squamous Cell Lung Ca… | Phase 4 | Completed | 2252 | Fortaleza · Vitória · Salvador, Bahia e mais 11 | 2006-08 – 2009-06 |
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Liga Norte Riograndense Contra o Câncer · ONCOSITE - Centro de Pesquisa Clinica em Oncologia · Hospital de Clinicas de Porto Alegre e mais 3 | 2022-07-05 – 2032-06-30 |
+| [NCT00737971](https://clinicaltrials.gov/study/NCT00737971) | Efficacy Study of Triamcinolone and Bevacizumab Intravitreal for Treatment of Diabetic Macular Edema | Phase 4 | Completed | 142 | Federal University of Sao Paulo - Dept. of Ophthalmology / Vision Institute | 2008-08 – 2013-12 |
+| [NCT01588184](https://clinicaltrials.gov/study/NCT01588184) | An Extension Study to Provide Continued Bevacizumab Therapy to Participants With Solid Tumors Who Were Previously Enrolled in a Roche/Genentech Sponso… | Phase 4 | Completed | 95 | Hospital Araujo Jorge; Departamento de Ginecologia E Mama · Hospital Sao Lucas - PUCRS · Hospital de Cancer de Barretos e mais 4 | 2012-07-13 – 2019-09-27 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Centro Goiano de oncologia · Lifecenter Sistema de Saude S/A · Instituto Nacional de Cancer e mais 10 | 2008-04 – 2014-07 |
+| [NCT00528567](https://clinicaltrials.gov/study/NCT00528567) | BEATRICE Study: A Study of Bevacizumab (Avastin) Adjuvant Therapy in Triple Negative Breast Cancer | Phase 3 | Completed | 2591 | Goiânia · Ijuí · Jaú e mais 5 | 2007-12 – 2014-06 |
+| [NCT00448591](https://clinicaltrials.gov/study/NCT00448591) | A Study of Avastin (Bevacizumab) Plus Taxane-Based Therapy in Patients With Locally Recurrent or Metastatic Breast Cancer. | Phase 3 | Completed | 2296 | Belo Horizonte · Campinas · Curitiba e mais 16 | 2006-09 – 2013-02 |
+| [NCT00069095](https://clinicaltrials.gov/study/NCT00069095) | A Study of Capecitabine (Xeloda) and Bevacizumab as a First-line Therapy in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 2035 | Jaú · Rio de Janeiro · São Paulo | 2003-07 – 2009-04 |
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | CPAM - Centro de Pesquisas da Amazônia · Oncocentro de Minas Gerais · CEPEN - Centro de Pesquisa e Ensino em Oncologia de Santa Catarina e mais 5 | 2025-10-22 – 2031-08 |
+| [NCT03737643](https://clinicaltrials.gov/study/NCT03737643) | Durvalumab Treatment in Combination With Chemotherapy and Bevacizumab, Followed by Maintenance Durvalumab, Bevacizumab and Olaparib Treatment in Advan… | Phase 3 | Active Not Recruiting | 1407 | Research Site | 2019-01-04 – 2026-12-23 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Instituto do Cancer do Ceara ( Site 2707) · Hospital Araujo Jorge Associacao de Combate ao Cancer de Goias ( Site 2708) · Hospital Erasto Gaertner ( Site 2716) e mais 7 | 2018-12-18 – 2026-06-16 |
+| [NCT03038100](https://clinicaltrials.gov/study/NCT03038100) | A Study of Atezolizumab Versus Placebo in Combination With Paclitaxel, Carboplatin, and Bevacizumab in Participants With Newly-Diagnosed Stage III or… | Phase 3 | Completed | 1301 | Instituto Nacional de Cancer - INCa; Oncologia · Clinica de Pesquisa e Centro de Estudos em Oncologia Ginecologica e Mamaria Ltda | 2017-03-08 – 2022-08-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 94 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-bevacizumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -97,7 +122,7 @@ Tumores de cabeça e pescoço, região a que pertence a epiglote, costumam depen
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bevacizumab têm 12 registros: 10 vigentes e 2 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bevacizumab têm 12 registros: 10 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -113,7 +138,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 38108988000180 - BIOCON BIOLOGICS DO BRASIL LTDA | 1 |
 | Empresa detentora | mais 5 itens | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-bevacizumab-1 -->
 
@@ -155,6 +180,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | Removido: “A lista detalhada de registros (nome comercial, forma farmacêutica) não está disponível nos dados compilados.” | Corrigido (revisado em 2026-12-01; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | „Segundo os dados compilados, o medicamento consta como comercializado, com 10 registros vá“ → removido | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,26 @@ Como referência, as publicações recuperadas para previsões vizinhas (infarto
 
 Nenhuma delas fornece evidência direta de eficácia para o infarto posteroinferior como indicação distinta.
 
+<!-- review:begin br-lt-20261225-tenecteplase-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Tenecteplase como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00168792](https://clinicaltrials.gov/study/NCT00168792) | A Trial Evaluating the Efficacy and Safety of Tenecteplase Together With Unfractionated Heparin Prior to Early Percutaneous Coronary Intervention (PCI… | Phase 4 | Terminated | 1671 | Boehringer Ingelheim Investigational Site | 2003-11 |
+| [NCT02777580](https://clinicaltrials.gov/study/NCT02777580) | STrategic Reperfusion in Elderly Patients Early After Myocardial Infarction | Phase 4 | Completed | 609 | Centro de Pesquisa São Lucas - Hospital E Maternidade Celso Pierro | 2017-08-01 – 2023-09-30 |
+| [NCT00623623](https://clinicaltrials.gov/study/NCT00623623) | STREAM-Strategic Reperfusion (With Tenecteplase and Antithrombotic Treatment) Early After Myocardial Infarction | Phase 3 | Completed | 1899 | 1123.28.55010 Boehringer Ingelheim Investigational Site · 1123.28.55020 Boehringer Ingelheim Investigational Site · 1123.28.55008 Boehringer Ingelheim Investigational Site e mais 8 | 2008-03-01 – 2012-09-01 |
+| [NCT02398656](https://clinicaltrials.gov/study/NCT02398656) | A Randomized Controlled Trial of TNK-tPA Versus Standard of Care for Minor Ischemic Stroke With Proven Occlusion | Phase 3 | Completed | 1274 | Hospital de Clínicas de Botucatu · Instituto Hospital de Base do Distrito Federal · Hospital Universitário Maria Aparecida Pedrossian e mais 11 | 2015-04-01 – 2024-04-10 |
+| [NCT05105633](https://clinicaltrials.gov/study/NCT05105633) | Extending the Time Window for Tenecteplase by Recanalization of Basilar Artery Occlusion in Posterior Circulation Stroke | Phase 2/3 | Recruiting | 688 | Hospital Geral de Fortaleza | 2021-11-29 – 2029-12 |
+| [NCT05199662](https://clinicaltrials.gov/study/NCT05199662) | Randomization to Extend Stroke Intravenous ThromboLysis In Evolving Non-Large Vessel Occlusion With TNK (RESILIENT | Phase 3 | Recruiting | 466 | Hospital Moinhos de Vento · Hospital das Clínicas Botucatu · Hospital das Clínicas - UNICAMP e mais 11 | 2022-01-20 – 2027-07 |
+| [NCT05199194](https://clinicaltrials.gov/study/NCT05199194) | Randomization to Endovascular Treatment Alone or Preceded by Systemic Thrombolysis With Tenecteplase in Ischemic Stroke | Phase 3 | Recruiting | 398 | Hospital Moinhos de Vento · Hospital das Clínicas Botucatu · Hospital de Base do Distrito Federal e mais 10 | 2022-05-27 – 2027-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-tenecteplase-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -95,7 +115,7 @@ Nenhuma delas fornece evidência direta de eficácia para o infarto posteroinfer
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenecteplase têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenecteplase têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -104,7 +124,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 60831658000177 - BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-tenecteplase-1 -->
 
@@ -151,7 +171,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “O fármaco não possui registro comercializado no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “(não há registros vigentes)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

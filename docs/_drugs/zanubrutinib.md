@@ -84,6 +84,28 @@ A pontuação elevada do TxGNN (0,9965) provavelmente reflete a proximidade na r
 
 Observação: nenhuma publicação trata especificamente de leucemia mieloide. Os estudos sólidos referem-se a neoplasias linfoides.
 
+<!-- review:begin br-lt-20261225-zanubrutinib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Zanubrutinib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05100862](https://clinicaltrials.gov/study/NCT05100862) | A Study of Zanubrutinib Plus Anti-CD20 Versus Lenalidomide Plus Rituximab in Participants With Relapsed/Refractory Follicular or Marginal Zone Lymphom… | Phase 3 | Active Not Recruiting | 799 | Hospital de Amor Barretos · Clinica de Oncologia Reichow · Unesp Faculdade de Medicina Da Universidade Estadual Paulista Campus Botucatu e mais 19 | 2022-03-10 – 2030-06 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | Unesp Faculdade de Medicina Da Universidade Estadual Paulista Campus Botucatu · Hospital Erasto Gaertner · Centro Gaucho Integrado de Oncologia Hospital Mae de Deus e mais 3 | 2023-11-11 – 2032-12 |
+| [NCT04662255](https://clinicaltrials.gov/study/NCT04662255) | Study of BTK Inhibitor LOXO-305 Versus Approved BTK Inhibitor Drugs in Patients With Mantle Cell Lymphoma (MCL) | Phase 3 | Active Not Recruiting | 500 | Hospital São Lucas Copacabana · Hospital Beneficência Portuguesa de São Paulo · Centro de Oncologia e Hematologia do Ceará LTDA e mais 13 | 2021-04-08 – 2030-06 |
+| [NCT07277231](https://clinicaltrials.gov/study/NCT07277231) | A Study to Investigate Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Acalabrutinib in Adults With Previously Untr… | Phase 3 | Recruiting | 500 | Instituto Dor de Pesquisa E Ensino Distrito Federal · Centro Gaucho Integrado de Oncologia Hospital Mae de Deus · Ensino E Terapia de Inovacao Clinica Amo Etica e mais 2 | 2026-01-22 – 2031-11 |
+| [NCT06742996](https://clinicaltrials.gov/study/NCT06742996) | A Study to Investigate the Efficacy and Safety of Sonrotoclax Plus Zanubrutinib Compared With Placebo Plus Zanubrutinib in Adults With Relapsed/Refrac… | Phase 3 | Recruiting | 300 | Fundacao Pio Xii Hospital de Amor de Barretos · Hospital Felicio Rocho · Universidade de Campinas Centro de Hematologia E Hemoterapia e mais 7 | 2025-03-05 – 2032-03-30 |
+| [NCT05707377](https://clinicaltrials.gov/study/NCT05707377) | A Study to Examine the Efficacy and Safety of Zanubrutinib Given to Adults With Primary Membranous Nephropathy | Phase 2/3 | Active Not Recruiting | 178 | Instituto Pro Renal Brasil | 2023-04-17 – 2027-10 |
+| [NCT06697184](https://clinicaltrials.gov/study/NCT06697184) | A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers. | Phase 1/2 | Recruiting | 258 | Hospital Erasto Gaertner · Hcfmusp Pesquisa Clinica Do Servico de Hematologia E Terapia Celular · Hospital Santa Rita de Cassia Afecc | 2025-01-23 – 2032-11-30 |
+| [NCT06637501](https://clinicaltrials.gov/study/NCT06637501) | A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic… | Phase 2 | Active Not Recruiting | 94 | Centro de Pesquisas Oncologicas Cepon · Hospital de Clinicas de Porto Alegre · Instituto Dor de Pesquisa E Ensino Sao Paulo e mais 1 | 2024-11-14 – 2029-09 |
+| [NCT06634589](https://clinicaltrials.gov/study/NCT06634589) | A Study to Investigate Safety and Effectiveness of Tacabrutideg (BGB-16673) in Combination With Other Agents in Participants With Relapsed or Refracto… | Phase 1/2 | Recruiting | 80 | Hospital Sirio Libanes Brasilia · Ensino E Terapia de Inovacao Clinica Amo Etica · Fundacao Faculdade Regional de Medicina de Sao Jose Do Rio Preto e mais 1 | 2024-11-27 – 2029-12-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-zanubrutinib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -109,7 +131,7 @@ Observação: nenhuma publicação trata especificamente de leucemia mieloide. O
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zanubrutinib têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zanubrutinib têm 2 registros: 1 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -118,7 +140,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 30763301000308 - BEONE MEDICINES BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-zanubrutinib-1 -->
 
@@ -166,7 +188,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-10-31 | Removido: “(registro cancelado)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

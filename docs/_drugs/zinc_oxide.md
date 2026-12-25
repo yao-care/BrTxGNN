@@ -83,6 +83,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin br-lt-20261225-zinc_oxide-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Zinc Oxide como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04942158](https://clinicaltrials.gov/study/NCT04942158) | Non-instrumentation Root Canal Treatment of Primary Molars | N/A | Completed | 180 | Iguaçu University · Rio de Janeiro State University · Santa Catarina Federal University e mais 1 | 2021-10-04 – 2025-04-30 |
+| [NCT03309059](https://clinicaltrials.gov/study/NCT03309059) | Comparison of Barrier Products in the Prevention of Incontinence-associated Dermatitis in Hospitalized Elderly | N/A | Completed | 138 | Risoleta Tolentino Neves Hospital | 2016-05 – 2018-08-01 |
+| [NCT03200938](https://clinicaltrials.gov/study/NCT03200938) | Clinical Applicability of PBS® CIMMO Cement in Pulpotomies | N/A | Completed | 30 | Fernanda Valadão Moysés · Univás | 2016-10 – 2017-10 |
+| [NCT03437655](https://clinicaltrials.gov/study/NCT03437655) | Influence of the Composition of Temporary Restorative Material in Vital Teeth | N/A | Unknown | 25 | Federal University of Uberlandia | 2018-03-20 – 2018-10-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-zinc_oxide-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -138,7 +155,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 187 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zinc Oxide têm 187 registros: 34 vigentes e 153 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Zinc Oxide têm 187 registros: 34 vigente(s) e 153 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -161,7 +178,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17115437000173 - LABORATÓRIO GLOBO SA | 2 |
 | Empresa detentora | mais 18 itens | 22 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-zinc_oxide-1 -->
 
@@ -213,6 +230,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-12-01; versão anterior guardada no registro) | [ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900) |
 | 2026-12-01 | „Esclarecer a situação regulatória: não há produto de óxido de zinco com registro válido no“ → „Esclarecer a situação regulatória dos produtos de óxido de zinco no Brasil (situação e núm“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

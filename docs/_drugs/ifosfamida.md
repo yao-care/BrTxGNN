@@ -89,6 +89,26 @@ A evidência, porém, é antiga e quase toda baseada em combinações, o que imp
 | [17541936](https://pubmed.ncbi.nlm.nih.gov/17541936/) | 2007 | Revisão | Cancer | Características e desfechos de angiossarcomas primários da mama |
 | [39074497](https://pubmed.ncbi.nlm.nih.gov/39074497/) | 2024 | Coorte | J Natl Compr Canc Netw | Impacto da quimioterapia adjuvante em tumores filoides malignos da mama |
 
+<!-- review:begin br-lt-20261225-ifosfamida-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ifosfamida como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01168791](https://clinicaltrials.gov/study/NCT01168791) | Study of Palifosfamide-tris in Combination With Doxorubicin in Patients With Front-line Metastatic Soft Tissue Sarcoma | Phase 3 | Terminated | 447 | Institution name: Hospital de Câncer de Barretos - Fundação PIOXII · Belo Horizonte · Santa Casa da Misericórdia de Curitiba e mais 7 | 2010-08-16 – 2013-03-13 |
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | Hospital Santa Izabel - Santa Casa de Misericordia da Bahia · Hospital Sao Rafael · Ensino e Terapia de Inovacao Clinica Amo (Etica) e mais 12 | 2024-02-15 – 2028-05-29 |
+| [NCT02393859](https://clinicaltrials.gov/study/NCT02393859) | Phase 3 Trial of Blinatumomab vs Standard Chemotherapy in Pediatric Subjects With HIgh-Risk (HR) First Relapse B-precursor Acute Lymphoblastic Leukemi… | Phase 3 | Completed | 111 | Research Site | 2015-11-10 – 2022-11-21 |
+| [NCT02703272](https://clinicaltrials.gov/study/NCT02703272) | A Safety and Efficacy Study of Ibrutinib in Pediatric and Young Adult Participants With Relapsed or Refractory Mature B-cell Non-Hodgkin Lymphoma | Phase 3 | Terminated | 72 | Barretos · Curitiba · São Paulo | 2016-07-01 – 2021-06-11 |
+| [NCT00002565](https://clinicaltrials.gov/study/NCT00002565) | Combination Chemotherapy in Treating Patients With Intermediate-Grade or Immunoblastic Non-Hodgkin's Lymphoma | Phase 3 | Completed | 61 | Faculdade de Medicina do ABC | 1994-05-25 – 2007-02-05 |
+| [NCT02812654](https://clinicaltrials.gov/study/NCT02812654) | Ifosfamide, Doxorubicin and Hypofractionated Radiotherapy in Neoadjuvant Sarcoma Treatment | Phase 2 | Unknown | 70 | A.C.Camargo Cancer Center | 2015-03 – 2019-03 |
+| [NCT05533775](https://clinicaltrials.gov/study/NCT05533775) | A Study to Evaluate Glofitamab Monotherapy and Glofitamab + Chemoimmunotherapy in Pediatric and Young Adult Participants With Relapsed/Refractory Matu… | Phase 1/2 | Recruiting | 65 | Hospital Erasto Gaertner · Graacc-Grupo de Apoio ao adolescente e a crianca com cancer | 2022-11-16 – 2032-11-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ifosfamida-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -130,7 +150,7 @@ Há 4 registros válidos entre os 16 listados; os demais estão cancelados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ifosfamida têm 16 registros: 4 vigentes e 12 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ifosfamida têm 16 registros: 4 vigente(s) e 12 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +163,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 | Empresa detentora | 58635830000175 - FARMARIN INDUSTRIA E COMERCIO LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ifosfamida-1 -->
 
@@ -177,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ifex (ifosfamide) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

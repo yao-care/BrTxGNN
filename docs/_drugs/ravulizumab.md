@@ -61,6 +61,29 @@ Na análise dos dados compilados, **não foi identificada ligação mecanística
 
 Outras previsões do modelo seguem o mesmo padrão: ocupam as posições 2 a 10 a ciclicidade hematopoiética (neutropenia cíclica), a hiperoxalúria primária, a neutropenia congênita grave, a neutropenia por deficiência de CXCR2, a imunodeficiência por deficiência de p14, a doença de von Willebrand tipo plaquetário, a neutropenia congênita ligada ao X, o distúrbio primário de liberação plaquetária e a anemia megaloblástica. Todas têm nível de evidência L5, sem ensaios nem publicações, e também com recomendação Hold. A hiperoxalúria primária é a única com um vínculo apenas especulativo (cristais de oxalato de cálcio podem ativar o inflamassoma NLRP3 e, possivelmente, o complemento renal), sem evidência de que o bloqueio de C5 altere a evolução da doença.
 
+<!-- review:begin br-lt-20261225-ravulizumab-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ravulizumab como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT06291376](https://clinicaltrials.gov/study/NCT06291376) | Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN) | Phase 3 | Active Not Recruiting | 584 | Research Site | 2024-03-29 – 2030-07-18 |
+| [NCT05746559](https://clinicaltrials.gov/study/NCT05746559) | ARTEMIS: Ravulizumab to Protect Patients With CKD From CSA-AKI and MAKE | Phase 3 | Terminated | 555 | Research Site | 2023-04-06 – 2026-05-07 |
+| [NCT06830798](https://clinicaltrials.gov/study/NCT06830798) | Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult… | Phase 3 | Terminated | 279 | Research Site | 2025-05-19 – 2026-10-30 |
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | Centro de Estudos e Pesquisas em Hematologia e Oncologia · A Beneficencia Portuguesa de Sao Paulo, BP Mirante · Casa de Saude Santa Marcelina | 2022-08-01 – 2026-10-29 |
+| [NCT04543591](https://clinicaltrials.gov/study/NCT04543591) | Ravulizumab in Thrombotic Microangiopathy After Hematopoietic Stem Cell Transplant | Phase 3 | Completed | 148 | Research Site | 2020-12-10 – 2026-03-20 |
+| [NCT03748823](https://clinicaltrials.gov/study/NCT03748823) | Ravulizumab Subcutaneous (SC) Versus Ravulizumab Intravenous (IV) in Adults With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Ecul… | Phase 3 | Completed | 139 | Research Site | 2019-02-19 – 2023-08-31 |
+| [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) | Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment | Phase 3 | Completed | 97 | Novartis Investigative Site | 2021-01-25 – 2023-03-06 |
+| [NCT04999020](https://clinicaltrials.gov/study/NCT04999020) | Ravulizumab Versus Placebo in Adult Participants With Dermatomyositis | Phase 2/3 | Terminated | 38 | Research Site | 2021-11-19 – 2024-05-08 |
+| [NCT04743804](https://clinicaltrials.gov/study/NCT04743804) | Ravulizumab in Thrombotic Microangiopathy Associated With a Trigger | Phase 3 | Terminated | 16 | Research Site | 2021-06-29 – 2022-12-22 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ravulizumab-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -76,7 +99,7 @@ Outras previsões do modelo seguem o mesmo padrão: ocupam as posições 2 a 10 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ravulizumab têm 2 registros: 1 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ravulizumab têm 2 registros: 1 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -85,7 +108,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 60318797000100 - ASTRAZENECA DO BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ravulizumab-1 -->
 
@@ -128,7 +151,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “O único registro brasileiro está cancelado, e h” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

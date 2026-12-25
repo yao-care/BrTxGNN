@@ -63,6 +63,31 @@ Essa é uma hipótese plausível, porém especulativa: não há dados clínicos 
 
 A ausência de dados de mecanismo de ação formalmente registrados também limita a verificação mecanística da previsão.
 
+<!-- review:begin br-lt-20261225-guselcumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Guselcumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | MK Blumenau Pesquisa Clínica · Universidade Estadual Paulista 'Julio De Mesquita Filho' · L2IP Instituto de Pesquisas Clinicas e mais 21 | 2018-04-13 – 2028-01-28 |
+| [NCT04033445](https://clinicaltrials.gov/study/NCT04033445) | A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2/3 | Active Not Recruiting | 1064 | L2IP Instituto de Pesquisas Clinicas · Sociedade Campineira de Educacao e Instrucao Hospital e Maternidade Celso Pierro · CDC - Centro Digestivo de Curitiba e mais 11 | 2019-09-26 – 2027-07-16 |
+| [NCT07577856](https://clinicaltrials.gov/study/NCT07577856) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Recruiting | 644 | Faculdade de Medicina Universidade Federal de Minas Gerais · UNESP - Faculdade de Medicina da Universidade Estadual Paulista - Campus Botucatu · CDC - Centro Digestivo de Curitiba e mais 12 | 2026-05-23 – 2030-10-16 |
+| [NCT07577843](https://clinicaltrials.gov/study/NCT07577843) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Recruiting | 460 | Faculdade de Medicina Universidade Federal de Minas Gerais · UNESP - Faculdade de Medicina da Universidade Estadual Paulista - Campus Botucatu · L2IP Instituto de Pesquisas Clinicas e mais 16 | 2026-05-22 – 2030-07-12 |
+| [NCT05528510](https://clinicaltrials.gov/study/NCT05528510) | A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Active Not Recruiting | 418 | UNESP - Faculdade de Medicina da Universidade Estadual Paulista - Campus Botucatu · L2IP Instituto de Pesquisas Clinicas · Sociedade Campineira de Educacao e Instrucao Hospital e Maternidade Celso Pierro e mais 11 | 2022-09-13 – 2028-10-06 |
+| [NCT05197049](https://clinicaltrials.gov/study/NCT05197049) | A Study of Guselkumab Subcutaneous Therapy in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Active Not Recruiting | 350 | Universidade Estadual Paulista 'Julio De Mesquita Filho' · CCB Centro Cardiologico de Brasilia Ltda - CCB Cardiologia · Chronos Clinica Medica Ltda e mais 25 | 2022-01-19 – 2028-03-27 |
+| [NCT06663332](https://clinicaltrials.gov/study/NCT06663332) | A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants | Phase 3 | Recruiting | 196 | Hospital das Clinicas - UFG · INTEGRAL Pesquisa e Ensino | 2024-10-29 – 2032-02-25 |
+| [NCT05923073](https://clinicaltrials.gov/study/NCT05923073) | A Study of Guselkumab in Pediatric Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Recruiting | 120 | Sociedade Campineira de Educacao e Instrucao Hospital e Maternidade Celso Pierro · Associacao Hospitalar de Protecao a Infancia Dr. Raul Carneiro · Universidade Federal de Goias - Hospital das Clinicas da UFG e mais 4 | 2024-03-13 – 2028-08-14 |
+| [NCT06408935](https://clinicaltrials.gov/study/NCT06408935) | Transmural Healing and Disease-Modifying Effect of Guselkumab in Crohn's Disease Patients | Phase 3 | Active Not Recruiting | 120 | Cliged · Instituto Mederi de Pesquisa e Saude · NPCRS Nucleo de Pesquisa Clinica do Rio Grande do Sul e mais 1 | 2024-04-17 – 2028-03-06 |
+| [NCT05242471](https://clinicaltrials.gov/study/NCT05242471) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2 | Active Not Recruiting | 703 | Hospital Das Clinicas Da Ufmg · Fundacao para o Desenvolvimento Medico Hospitalar (UNESP Botucatu) · Impar Servicos Hospitalares S/A - Hospital Brasilia e mais 20 | 2022-07-22 – 2029-11-05 |
+| [NCT05242484](https://clinicaltrials.gov/study/NCT05242484) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2 | Recruiting | 550 | Universidade Estadual Paulista 'Julio De Mesquita Filho' · L2IP Instituto de Pesquisas Clinicas · Chronos Clinica Medica LTDA Chronos Pesquisa Clinica e mais 13 | 2022-09-19 – 2029-03-27 |
+| [NCT03662542](https://clinicaltrials.gov/study/NCT03662542) | A Study of Efficacy and Safety of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Coli… | Phase 2 | Completed | 214 | Hospital Das Clinicas Da Ufmg · Universidade Estadual Paulista 'Julio De Mesquita Filho' · Inst Goiano Gastroenterologia e Endoscopia Digest Ltda - Clinica de Gastro e mais 7 | 2018-11-20 – 2021-11-15 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 12 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-guselcumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -77,7 +102,7 @@ A ausência de dados de mecanismo de ação formalmente registrados também limi
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Guselcumabe têm 1 registros: 1 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Guselcumabe têm 1 registro: 1 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -86,7 +111,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Monofármaco | 1 |
 | Empresa detentora | 51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-guselcumabe-1 -->
 
@@ -116,7 +141,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tremfya (guselkumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

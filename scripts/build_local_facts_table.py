@@ -47,15 +47,17 @@ TEXT = {
     "country": "Brasil",
     "cols": ["Categoria", "Item (como consta na ANVISA)", "Registros vigentes"],
     "lead": ("Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste "
-             "relatório. Os dados de {drug} têm {total} registros: {valid} vigentes e {cancelled} cancelados. "
+             "relatório. Os dados de {drug} têm {total_w}: {valid} vigente(s) e {cancelled} cancelado(s). "
              "Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito "
              "da ANVISA, sem tradução."),
     "other": "mais {n} itens",
     "names": {"single": "Monofármaco", "combo": "Associação"},
+    "units": {"total": ("registro", "registros"),
+              "valid": ("registro vigente", "registros vigentes")},
     "tail": ("Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; "
-             "contagem sobre os {valid} registros vigentes. O programa recalcula esta tabela sempre que os dados "
+             "contagem sobre {valid_w}. O programa recalcula esta tabela sempre que os dados "
              "de registro mudam. Consultado em {accessed}."),
-    "summary": "Resumo dos fatos dos registros da ANVISA no {country} (contagem sobre {valid} registros vigentes)",
+    "summary": "Resumo dos fatos dos registros da ANVISA no {country} (contagem sobre {valid_w})",
     "finding": ("在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；"
                 "資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），"
                 "不需要新來源。模型預測、證據等級與其他正文不動。"),

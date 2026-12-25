@@ -86,6 +86,26 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin br-lt-20261225-darunavir-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Darunavir como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | Laboratório de Pesquisa Clinica Em Hiv/Aids - Instituto Nacional de Infectologia - Fiocruz | 2017-11-23 – 2023-10-31 |
+| [NCT01641367](https://clinicaltrials.gov/study/NCT01641367) | A5288/MULTI-OCTAVE: Management Using Latest Technologies to Optimize Combination Therapy After Viral Failure | Phase 4 | Completed | 545 | Hospital Nossa Senhora da Conceicao CRS (12201) · Instituto de Pesquisa Clinica Evandro Chagas (12101) | 2013-02-22 – 2018-12-31 |
+| [NCT00524368](https://clinicaltrials.gov/study/NCT00524368) | A Study to Compare Effectiveness and Safety of Darunavir/Ritonavir (DRV/Rtv) 800mg/100mg Once Daily Versus DRV/Rtv 600mg/100mg Twice Daily in Early Tr… | Phase 3 | Completed | 590 | Curitiba · Distrito Barao Geraldo-Campina · Pinheiros e mais 4 | 2007-10 – 2011-10 |
+| [NCT01281813](https://clinicaltrials.gov/study/NCT01281813) | TMC114IFD3001 - Study Providing Continued Access to Treatment With Darunavir (DRV)/Ritonavir(Rtv) in HIV1 Infected Adults, Adolescents and Children Ag… | Phase 3 | Completed | 145 | Rio de Janeiro | 2011-08-08 – 2021-07-29 |
+| [NCT00355524](https://clinicaltrials.gov/study/NCT00355524) | A Phase 2 Study to Evaluate Pharmacokinetics, Safety and Efficacy of TMC114/Ritonavir (Rtv) in Human Immunodeficiency Virus (HIV)-1 Infected Children… | Phase 2 | Completed | 80 | Belo Horizonte · Nova Iguaçu · Ribeirão Preto e mais 1 | 2006-06 – 2011-03 |
+| [NCT01138605](https://clinicaltrials.gov/study/NCT01138605) | TMC114-TiDP29-C232 - Study Providing Continued Access to Treatment With Darunavir (DRV)/Ritonavir (Rtv) for Children Coming From Any of the Three Ongo… | Phase 2 | Completed | 46 | Ribeirão Preto · Rio de Janeiro · São Paulo | 2010-10-13 – 2017-11-23 |
+| [NCT00919854](https://clinicaltrials.gov/study/NCT00919854) | A Safety Study to Evaluate the Antiviral Activity of Darunavir in Combination With Ritonavir in HIV 1 Infected Children | Phase 2 | Completed | 27 | Rio de Janeiro · São Paulo | 2009-09 – 2011-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 7 registros encontrados, 7 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-darunavir-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -115,7 +135,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Darunavir têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Darunavir têm 6 registros: 6 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -132,7 +152,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 00394429009914 - LABORATORIO QUIMICO FARMACEUTICO DA AERONAUTICA | 1 |
 | Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-darunavir-1 -->
 
@@ -173,6 +193,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
 | 2026-11-24 | Removido: “Há ainda o registro 102980571 (Darvyr, Cristália), totalizando 6 registros válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

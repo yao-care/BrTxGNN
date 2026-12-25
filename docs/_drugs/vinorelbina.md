@@ -82,6 +82,31 @@ Esses dados, porém, vêm de populações mistas de tumores sólidos pediátrico
 | [26260582](https://pubmed.ncbi.nlm.nih.gov/26260582/) | 2016 | Pré-clínico | Int J Cancer | Apoptose sinérgica entre inibidor de PLK1 e fármacos que interferem nos microtúbulos (incluindo vinorelbina) em células de sarcoma de Ewing |
 | [36451163](https://pubmed.ncbi.nlm.nih.gov/36451163/) | 2022 | Relato de caso | BMC Urol | Sarcoma de Ewing extraósseo do rim; sem relação direta com a eficácia da vinorelbina |
 
+<!-- review:begin br-lt-20261225-vinorelbina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Vinorelbina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00002823](https://clinicaltrials.gov/study/NCT00002823) | Combination Chemotherapy Compared With No Treatment Following Surgery in Treating Patients With Non-small Cell Lung Cancer | Phase 3 | Completed | 3300 | Instituto Nacional de Cancer · Porto Alegre Hospital · Hospital A.C. Camargo e mais 1 | 1995-02 |
+| [NCT00148798](https://clinicaltrials.gov/study/NCT00148798) | Study of Cisplatin/Vinorelbine +/- Cetuximab as First-line Treatment of Advanced Non Small Cell Lung Cancer (FLEX) | Phase 3 | Completed | 1861 | Research Site | 2004-10 – 2012-05 |
+| [NCT05104866](https://clinicaltrials.gov/study/NCT05104866) | A Phase-3, Open-Label, Randomized Study of Dato-DXd Versus Investigator's Choice of Chemotherapy (ICC) in Participants With Inoperable or Metastatic H… | Phase 3 | Active Not Recruiting | 732 | Research Site | 2021-10-18 – 2026-12-31 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | Instituto do Câncer e Transplante de Curitiba ( Site 0205) · Hospital Moinhos de Vento-Centro de Pesquisa Clínica ( Site 0204) · Hospital do Câncer Mãe de Deus ( Site 0201) e mais 4 | 2024-07-24 – 2028-06-15 |
+| [NCT00686959](https://clinicaltrials.gov/study/NCT00686959) | Chemotherapy and Radiation in Treating Participants With Stage 3 Non-Small Cell Lung Cancer | Phase 3 | Completed | 598 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-09 – 2014-11 |
+| [NCT06435429](https://clinicaltrials.gov/study/NCT06435429) | A Study Comparing the Efficacy and Safety of Zanidatamab to Trastuzumab, Each in Combination With Physician's Choice Chemotherapy, for the Treatment o… | Phase 3 | Recruiting | 550 | Hospital Nossa Senhora Da Conceição · IEPE Unimed Sorocaba · DASA Hospital Brasilia e mais 9 | 2024-08-13 – 2030-10-18 |
+| [NCT01125566](https://clinicaltrials.gov/study/NCT01125566) | LUX-Breast 1: BIBW 2992 (Afatinib) in HER2-positive Metastatic Breast Cancer Patients After One Prior Herceptin Treatment | Phase 3 | Completed | 508 | Centro de Pesquisas Clínicas em Oncología · Hospital Santa Cruz · Associacao Hospital de Caridade de Ijui e mais 6 | 2010-06-22 – 2018-07-06 |
+| [NCT02998528](https://clinicaltrials.gov/study/NCT02998528) | A Neoadjuvant Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Versus Chemotherapy Alone in Early Stage Non-Small Cell Lung Cancer (N… | Phase 3 | Completed | 505 | Local Institution - 0079 · Local Institution - 0077 · Local Institution - 0076 e mais 3 | 2017-03-04 – 2024-12-06 |
+| [NCT04697628](https://clinicaltrials.gov/study/NCT04697628) | Tisotumab Vedotin vs Chemotherapy in Recurrent or Metastatic Cervical Cancer | Phase 3 | Completed | 502 | ONCOSITE - Centro de Pesquisa Clinica em Oncologia · Hospital Mae de Deus · Hospital de Sao Lucas da Pontificia Universidade CatoIica do Rio Grande do Sul -PUCRS e mais 6 | 2021-02-22 – 2026-01-15 |
+| [NCT03191786](https://clinicaltrials.gov/study/NCT03191786) | A Study of Atezolizumab Compared With a Single-Agent Chemotherapy in Treatment Naïve Participants With Locally Advanced or Recurrent or Metastatic Non… | Phase 3 | Completed | 453 | Hospital Nossa Senhora da Conceicao · Hospital Sao Lucas - PUCRS · Instituto do Cancer do Estado de Sao Paulo - ICESP | 2017-09-11 – 2023-10-25 |
+| [NCT06564844](https://clinicaltrials.gov/study/NCT06564844) | A Phase III, Randomised Study of Adjuvant Dato-DXd in Combination With Rilvegostomig or Rilvegostomig Monotherapy Versus Standard of Care, Following C… | Phase 3 | Active Not Recruiting | 25 | Research Site | 2024-10-15 – 2027-03-31 |
+| [NCT01565083](https://clinicaltrials.gov/study/NCT01565083) | A Study to Assess Efficacy and Safety of Pertuzumab Given in Combination With Trastuzumab and Vinorelbine in Participants With Metastatic or Locally A… | Phase 2 | Completed | 213 | Rio de Janeiro · Barretos · São Paulo | 2012-04 – 2015-10 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 14 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-vinorelbina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -125,7 +150,7 @@ Esses dados, porém, vêm de populações mistas de tumores sólidos pediátrico
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vinorelbina têm 20 registros: 4 vigentes e 16 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Vinorelbina têm 20 registros: 4 vigente(s) e 16 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -139,7 +164,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA | 1 |
 | Empresa detentora | 58635830000175 - FARMARIN INDUSTRIA E COMERCIO LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-vinorelbina-1 -->
 
@@ -171,6 +196,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

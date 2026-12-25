@@ -89,6 +89,31 @@ Foram selecionadas as publicações mais relevantes. Não há ensaios clínicos 
 | [40654398](https://pubmed.ncbi.nlm.nih.gov/40654398/) | 2024 | Relato de caso | JNMA | Síndrome de Sjögren manifestada por hipopotassemia grave com acidose; tratada com cloreto de potássio intravenoso |
 | [1468597](https://pubmed.ncbi.nlm.nih.gov/1468597/) | 1992 | Relato de caso | Nihon Naibunpi Gakkai Zasshi | Tireoidite de Hashimoto com ATR distal e Sjögren; paciente recebeu cloreto de potássio oral por hipopotassemia |
 
+<!-- review:begin br-lt-20261225-potassium_chloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Potassium Chloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT04422184](https://clinicaltrials.gov/study/NCT04422184) | Comparative Clinical Evaluation of Three Different Agents in Reducing Dental Hypersensitivity in Periodontal Patients | Phase 4 | Completed | 33 | Bauru School of Denstistry | 2019-07-29 – 2023-05-03 |
+| [NCT00284128](https://clinicaltrials.gov/study/NCT00284128) | AVE7688 in Patients With Mild to Moderate Blood Pressure | Phase 2/3 | Completed | 1940 | Sanofi-Aventis Administrative Office | 2005-12 – 2008-03 |
+| [NCT01257243](https://clinicaltrials.gov/study/NCT01257243) | Comparison Between Oxomemazine, Guaifenesin and Potassium Iodate Versus Guaifenesin Monotherapy in Acute Cough Treatment | Phase 3 | Completed | 260 | Beneficência Nipo Brasileira de São Paulo - Hospital Nipo Brasileiro | 2012-10-01 – 2013-10-25 |
+| [NCT07469722](https://clinicaltrials.gov/study/NCT07469722) | POcus INTERvention for Tailoring Diuretic Strategy in Acute Decompensated Heart Failure | Phase 2/3 | Not Yet Recruiting | 128 | Hospital de Clínicas de Porto Alegre | 2026-03-23 – 2028-07-01 |
+| [NCT02128633](https://clinicaltrials.gov/study/NCT02128633) | Effectiveness of a Homecare Dentin Hypersensitivity Gel | Phase 2/3 | Completed | 126 | Fabricio Batistin Zanatta | 2009-11 – 2014-03 |
+| [NCT06180707](https://clinicaltrials.gov/study/NCT06180707) | Pregabalin Gel in Reducing Post-operative Tooth Sensitivity Surgery Caused by Bleaching With 35% Hydrogen Peroxide | Phase 3 | Unknown | 75 | Federal University of Pará School of Dentistry | 2024-01-05 – 2024-04-30 |
+| [NCT07478640](https://clinicaltrials.gov/study/NCT07478640) | Bioadhesive Film of Acmella Oleracea (Jambu) in the Reduction of Post-bleaching Dental Sensitivity Caused by Bleaching With 35% Hydrogen Peroxide. | Phase 3 | Completed | 72 | Faculdade de Odontologia da Universidade Federal do Pará | 2024-04-01 – 2026-03-02 |
+| [NCT01110382](https://clinicaltrials.gov/study/NCT01110382) | A Safety and Tolerability Study of Doripenem Compared With Meropenem in Children Hospitalized With Complicated Intra-abdominal Infections | Phase 3 | Terminated | 41 | Passo Fundo · São Paulo | 2010-12 – 2013-09 |
+| [NCT01110408](https://clinicaltrials.gov/study/NCT01110408) | A Safety and Tolerability Study of Doripenem Compared With Cefepime in Children Hospitalized With Complicated Urinary Tract Infections | Phase 3 | Terminated | 41 | Belo Horizonte · Caxias do Sul · Passo Fundo e mais 1 | 2010-12 – 2013-06 |
+| [NCT01110421](https://clinicaltrials.gov/study/NCT01110421) | A Safety and Tolerability Study of Doripenem Compared With Cefepime in Hospitalized Children With Bacterial Pneumonia | Phase 3 | Terminated | 7 | Belo Horizonte · Porto Alegre · São Paulo | 2010-12 – 2012-03 |
+| [NCT02707549](https://clinicaltrials.gov/study/NCT02707549) | Fluid Therapy During Brain Tumor Resection in Children | Phase 2 | Completed | 53 | Federal University of Sao Paulo | 2015-08 – 2017-06 |
+| [NCT02931734](https://clinicaltrials.gov/study/NCT02931734) | Assessment of Different Protocols for Cervical Dentin Hypersensitivity Treatment | N/A | Completed | 140 | Federal University of Uberlandia | 2014-10 – 2015-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 26 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-potassium_chloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -134,7 +159,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 231 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Potassium Chloride têm 231 registros: 61 vigentes e 170 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Potassium Chloride têm 231 registros: 61 vigente(s) e 170 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -156,7 +181,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 49324221000104 - FRESENIUS KABI BRASIL LTDA | 4 |
 | Empresa detentora | mais 19 itens | 33 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-potassium_chloride-1 -->
 
@@ -208,6 +233,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

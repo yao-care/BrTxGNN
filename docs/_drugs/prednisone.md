@@ -81,6 +81,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 | [4571041](https://pubmed.ncbi.nlm.nih.gov/4571041/) | 1973 | Coorte/estudo imunológico | Archives of Dermatology | Estudos imunológicos e tratamento com prednisona |
 | [8996277](https://pubmed.ncbi.nlm.nih.gov/8996277/) | 1997 | Estudo clínico | Journal of the American Academy of Dermatology | Ciclosporina sistêmica com prednisona em baixa dose na alopecia areata crônica grave |
 
+<!-- review:begin br-lt-20261225-prednisone-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Prednisone como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01895049](https://clinicaltrials.gov/study/NCT01895049) | Comparison Between Two Tacrolimus-based Immunosuppressant Regimens and Induction With Thymoglobulin in Kidney Transplants From Deceased Donors With Ex… | Phase 4 | Completed | 171 | Hospital do Rim e Hipertensao | 2013-08 – 2017-03-07 |
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | NOHC - Núcleo de Oncologia e Hematologia do Ceará · Hospital das Clinicas - UFRGS · Hospital Amaral Carvalho | 2019-02-26 – 2023-01-25 |
+| [NCT00597064](https://clinicaltrials.gov/study/NCT00597064) | Inflammatory, Functional and Image Composite Measure to Define Asthma Control | Phase 4 | Unknown | 70 | Rua Botucatu 740 3 ° and - Pneumologia | 2006-07 – 2008-03 |
+| [NCT00195429](https://clinicaltrials.gov/study/NCT00195429) | A Study Comparing the Withdrawal of Steroids or Tacrolimus in Kidney Transplant Recipients | Phase 4 | Completed | 47 | São Paulo | 2005-08 – 2007-10 |
+| [NCT01649635](https://clinicaltrials.gov/study/NCT01649635) | Study of Cabazitaxel Combined With Prednisone and Prophylaxis of Neutropenia Complications in the Treatment of Patients With Metastatic Castration-res… | Phase 4 | Completed | 45 | Investigational Site Number 007 · Investigational Site Number 004 · Investigational Site Number 006 e mais 3 | 2012-07 – 2016-06 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT01193244](https://clinicaltrials.gov/study/NCT01193244) | Study Comparing Orteronel Plus Prednisone in Participants With Chemotherapy-Naive Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1560 | Bairro Nazare - Salvador · Barretos/sp · Belo Horizonte e mais 18 | 2010-10-01 – 2016-04-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Hospital Mario Penna ( Site 0179) · Hospital Universitário Evangélico Mackenzie ( Site 0181) · Irmandade da Santa Casa de Misericórdia de Porto Alegre ( Site 0184) e mais 3 | 2025-05-13 – 2031-01-06 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Hospital Mae de Deus · Hospital Sao Lucas - PUCRS · Centro de Pesquisas Oncologicas - CEPON e mais 2 | 2011-07-26 – 2018-01-31 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | CRIO - CENTRO REGIONAL INTEGRADO DE ONCOLOGIA ( Site 0256) · Hospital Santa Rita de Cassia ( Site 0271) · Obras Sociais Irma Dulce ( Site 0255) e mais 11 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Hospital Santa Rita de Cassia-Centro de Pesquisa Clínica ( Site 0320) · Obras Sociais Irma Dulce ( Site 0302) · Hospital Felicio Rocho ( Site 0317) e mais 5 | 2023-12-31 – 2030-03-29 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 79 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-prednisone-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Há 66 registros no total, dos quais 23 válidos e 43 cancelados.
@@ -134,7 +159,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 66 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prednisone têm 66 registros: 23 vigentes e 43 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Prednisone têm 66 registros: 23 vigente(s) e 43 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -151,7 +176,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
 | Empresa detentora | mais 12 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 23 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-prednisone-1 -->
 
@@ -186,6 +211,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 | 2026-11-24 | Removido: “Abaixo, os principais registros válidos.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 23 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

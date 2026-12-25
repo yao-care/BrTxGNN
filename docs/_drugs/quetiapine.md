@@ -82,6 +82,28 @@ Literatura referente à tricotilomania (única previsão com publicações):
 
 Os resultados são heterogêneos: há relatos favoráveis, mas também um relato de piora de sintomas obsessivo-compulsivos com quetiapina.
 
+<!-- review:begin br-lt-20261225-quetiapine-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Quetiapine como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00466609](https://clinicaltrials.gov/study/NCT00466609) | Using Drug Augmentation to Treat Obsessive Compulsive Disorder Patients Who Did Not Respond to Previous Treatment | Phase 4 | Completed | 54 | Institute of Psychiatry | 2007-05 – 2010-04 |
+| [NCT02562287](https://clinicaltrials.gov/study/NCT02562287) | Clozapine Versus Other Atypical Antipsychotics for Bipolar Disorder | Phase 4 | Unknown | 54 | Hospital de Clínicas de Porto Alegre | 2015-10 – 2020-12 |
+| [NCT00564564](https://clinicaltrials.gov/study/NCT00564564) | Quetiapine Augmentation Versus Clomipramine Augmentation of SSRI for Obsessive-compulsive Disorder Patients | Phase 4 | Completed | 21 | Institute of Psychiatry, Clinics Hospital, University of São Paulo Medical School | 2006-01 – 2007-12 |
+| [NCT00600756](https://clinicaltrials.gov/study/NCT00600756) | Comparison of the Subjective Well-being and Tolerability of Quetiapine XR to Risperidone | Phase 3 | Completed | 798 | Research Site | 2008-01 – 2009-10 |
+| [NCT04338321](https://clinicaltrials.gov/study/NCT04338321) | A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor… | Phase 3 | Completed | 676 | CPN - Centro de Pesquisa em Neurociências Ltda · Trial Tech Tecnologia em Pesquisas com Medicamentos · Ruschel Medicina e Pesquisa Clínica Ltda e mais 2 | 2020-08-21 – 2022-07-15 |
+| [NCT00883493](https://clinicaltrials.gov/study/NCT00883493) | Efficacy and Safety of Quetiapine Versus Quetiapine Plus Lithium in Bipolar Depression | Phase 3 | Completed | 421 | Research Site | 2009-04 – 2011-03 |
+| [NCT02431702](https://clinicaltrials.gov/study/NCT02431702) | A Study to Compare Disease Progression and Modification Following Treatment With Paliperidone Palmitate Long-Acting Injection or Oral Antipsychotics i… | Phase 3 | Completed | 337 | Itapira · Rio de Janeiro · São José | 2015-07-08 – 2019-11-12 |
+| [NCT00879307](https://clinicaltrials.gov/study/NCT00879307) | Brain Derived Neurotrophic Factor as a Predictor of Response to Treatment in Bipolar Depression and Mania: 16-weeks Follow-up With Quetiapine XR | Phase 3 | Unknown | 100 | Hospital de Clinicas de Porto Alegre | 2009-03 – 2011-09 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Rio de Janeiro · Valinhos | 2014-02 – 2014-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-quetiapine-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Principais registros:
@@ -135,7 +157,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 73 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Quetiapine têm 73 registros: 40 vigentes e 33 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Quetiapine têm 73 registros: 40 vigente(s) e 33 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -152,7 +174,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |
 | Empresa detentora | mais 19 itens | 22 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 40 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 40 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-quetiapine-1 -->
 
@@ -203,6 +225,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “e o medicamento é comercializado no Brasil com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 40 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

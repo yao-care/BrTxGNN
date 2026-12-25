@@ -71,6 +71,23 @@ Atualmente não há ensaios clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [16934027](https://pubmed.ncbi.nlm.nih.gov/16934027/) | 2006 | Relato de caso/Revisão | Binocular Vision & Strabismus Quarterly | Descreve as características clínicas e os tratamentos de diplopia e estrabismo persistentes após cirurgia de catarata com anestesia local; o estrabismo aparece como complicação, não como indicação de tratamento. |
 
+<!-- review:begin br-lt-20261225-hyaluronidase-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Hyaluronidase como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01719978](https://clinicaltrials.gov/study/NCT01719978) | Hemodynamic and Electrocardiographic Effects of Hyaluronidase Associated With Local Anaesthetics | Phase 4 | Completed | 20 | Stomatology Department, FOUSP | 2007-10 – 2011-12 |
+| [NCT00198497](https://clinicaltrials.gov/study/NCT00198497) | Safety and Efficacy Study of Vitrase for Clearance of Severe Vitreous Hemorrhage | Phase 3 | Completed | 510 | Universidade Federal de Goiania · Universidade Federal de Minas Gerais · Universidade Federal do Parana e mais 3 | 1999-06 – 2003-06 |
+| [NCT02715804](https://clinicaltrials.gov/study/NCT02715804) | A Study of PEGylated Recombinant Human Hyaluronidase in Combination With Nab-Paclitaxel Plus Gemcitabine Compared With Placebo Plus Nab-Paclitaxel and… | Phase 3 | Terminated | 492 | CENANTRON - Centro Avançado de Tratamento Oncologico · Hospital da Cidade de Passo Fundo · Hospital de Clinicas de Porto Alegre - UFRGS e mais 8 | 2016-03-14 – 2019-11-04 |
+| [NCT05388669](https://clinicaltrials.gov/study/NCT05388669) | A Study of Lazertinib With Subcutaneous Amivantamab Compared With Intravenous Amivantamab in Participants With Epidermal Growth Factor Receptor (EGFR)… | Phase 3 | Active Not Recruiting | 418 | Fundacao Pio XII · Cetus Oncologia · Instituto Cionc de Ensino e Pesquisa S/S e mais 13 | 2022-08-05 – 2027-06-30 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-hyaluronidase-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -91,7 +108,7 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hyaluronidase têm 7 registros: 3 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Hyaluronidase têm 7 registros: 3 vigente(s) e 4 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -102,7 +119,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Associação | 3 |
 | Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-hyaluronidase-1 -->
 
@@ -133,6 +150,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Hylenex Recombinant (hyaluronidase) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3023cc56-ed4b-4e87-b3a1-81b20943f658) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

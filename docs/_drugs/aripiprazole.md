@@ -62,6 +62,27 @@ A doença prevista é um distúrbio raro, de origem genética (relacionado ao ge
 
 Não foram identificados ensaios clínicos nem publicações que estudem aripiprazol nesta doença. A previsão deve, portanto, ser tratada como exploratória.
 
+<!-- review:begin br-lt-20261225-aripiprazole-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Aripiprazole como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00261443](https://clinicaltrials.gov/study/NCT00261443) | A Study of Aripiprazole (Abilify) in Patients With Bipolar Mania | Phase 4 | Completed | 1270 | Local Institution | 2005-09 – 2009-10 |
+| [NCT01710163](https://clinicaltrials.gov/study/NCT01710163) | Potentiation of Quetiapine Treatment With Lithium or Aripiprazole in Bipolar 1 Nonresponders Patients | Phase 4 | Unknown | 50 | Institute of Psychiatry, University of São Paulo · Institute of Psychiatry | 2012-06 – 2015-06 |
+| [NCT00305370](https://clinicaltrials.gov/study/NCT00305370) | Aripiprazole Associated With Methylphenidate in Children and Adolescents With Bipolar Disorder and ADHD | Phase 4 | Completed | 20 | ADHD Outpatient Program | 2005-08 – 2008-03 |
+| [NCT02431702](https://clinicaltrials.gov/study/NCT02431702) | A Study to Compare Disease Progression and Modification Following Treatment With Paliperidone Palmitate Long-Acting Injection or Oral Antipsychotics i… | Phase 3 | Completed | 337 | Itapira · Rio de Janeiro · São José | 2015-07-08 – 2019-11-12 |
+| [NCT00095524](https://clinicaltrials.gov/study/NCT00095524) | Effects of Aripiprazole in Overweight Patients Treated With Olanzapine for Schizophrenia or Schizoaffective Disorder | Phase 3 | Completed | 300 | Local Institution | 2004-03 – 2006-08 |
+| [NCT07843056](https://clinicaltrials.gov/study/NCT07843056) | A Clinical Trial to Compare the Efficacy and Safety of WAS123 Versus Daily Aripiprazole in the Maintenance Treatment of Patients With Schizophrenia. | Phase 2 | Completed | 121 | Clinica Viver | 2022-05-10 – 2026-03-23 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Rio de Janeiro · Valinhos | 2014-02 – 2014-12 |
+| [NCT00116259](https://clinicaltrials.gov/study/NCT00116259) | Aripiprazole in Children and Adolescents With Bipolar Disorder and Attention Deficit Hyperactivity Disorder (ADHD) | N/A | Completed | 50 | ADHD outpatient program | 2005-03 – 2008-02 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-aripiprazole-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os registros locais indicam que o aripiprazol está comercializado no Brasil, com registros válidos e outros cancelados. Alguns exemplos de registros:
@@ -109,7 +130,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aripiprazole têm 40 registros: 31 vigentes e 9 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Aripiprazole têm 40 registros: 31 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -125,7 +146,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 2 |
 | Empresa detentora | mais 13 itens | 13 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 31 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 31 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-aripiprazole-1 -->
 
@@ -160,6 +181,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 31 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

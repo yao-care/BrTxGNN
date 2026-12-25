@@ -68,6 +68,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-amoxicillin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Amoxicillin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00656747](https://clinicaltrials.gov/study/NCT00656747) | Moxifloxacin Versus Amoxicillin Clavulanic Acid in Treatment of Acute Exacerbation of Chronic Bronchitis | Phase 4 | Completed | 1372 | Juiz de Fora · Porto Alegre · São Paulo | 2008-03 – 2010-12 |
+| [NCT01200706](https://clinicaltrials.gov/study/NCT01200706) | Clinical Efficacy of Amoxicillin Given Twice or Three Times a Day Among Children With Non-severe Pneumonia | Phase 4 | Completed | 820 | Professor Hosannah de Oliveira Pediatric Center | 2006-11 – 2011-05 |
+| [NCT07275580](https://clinicaltrials.gov/study/NCT07275580) | Antibiotic Prophylaxis After Simple Tooth Extraction in Immunosuppressed Patients With Autoimmune Rheumatic Diseases | Phase 4 | Recruiting | 352 | Rheumatology Division, Faculdade de Medicina da USP, São Paulo, SP, São Paulo, Sao paulo 01246-903 | 2026-10-07 – 2029-12-30 |
+| [NCT02735395](https://clinicaltrials.gov/study/NCT02735395) | Dose and Duration of Metronidazole and Amoxicillin for Treatment of Chronic Periodontitis | Phase 4 | Unknown | 110 | Guarulhos University | 2011-07 – 2020-12 |
+| [NCT00799838](https://clinicaltrials.gov/study/NCT00799838) | Evaluation of Inflammatory Symptoms Reduction With Amoxicillin + Ketoprofen in Acute Pharyngeal Tonsillitis in Pediatric Patients | Phase 4 | Terminated | 106 | Sanofi-Aventis Administrative Office | 2008-11 – 2013-06 |
+| [NCT01837199](https://clinicaltrials.gov/study/NCT01837199) | MTZ Plus AMX in the Treatment of Smokers and Non-smokers | Phase 4 | Completed | 64 | University of Guarulhos | 2011-07 |
+| [NCT04580355](https://clinicaltrials.gov/study/NCT04580355) | Impact of Non-surgical Periodontal Therapy on Oral and Gut Microbiome | Phase 4 | Unknown | 30 | University of Campinas, UNICAMP | 2021-07 – 2022-10 |
+| [NCT01933698](https://clinicaltrials.gov/study/NCT01933698) | Bioequivalence of Two Commercial Amoxicillin Suspensions | Phase 4 | Completed | 25 | BIOAGRI Laboratórios Ltda | 2005-02 – 2005-07 |
+| [NCT02552641](https://clinicaltrials.gov/study/NCT02552641) | Food Effect on the Eradication Rate of H. Pylori With Triple Therapy With Esomeprazole | Phase 4 | Withdrawn | 0 | Universidade de São Paulo | 2015-09 – 2016-09 |
+| [NCT00404534](https://clinicaltrials.gov/study/NCT00404534) | Helicobacter Eradication Relief of Dyspeptic Symptoms | Phase 3 | Completed | 407 | Hospital de Clinicas de Porto Alegre | 2006-10 – 2009-06 |
+| [NCT03733379](https://clinicaltrials.gov/study/NCT03733379) | Systemic Probiotics in the Periodontal Treatment | Phase 3 | Unknown | 176 | Federal University of Paraná · University of Guarulhos | 2018-11-05 – 2021-12-30 |
+| [NCT02969928](https://clinicaltrials.gov/study/NCT02969928) | Two Different Antibiotic Agents to Treat Generalized Aggressive Periodontitis | Phase 2/3 | Completed | 46 | College of Dentistry - São José dos Campos, Sao Paulo State University | 2015-03 – 2016-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 27 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-amoxicillin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 Os dados compilados indicam situação de comercialização "Comercializado".
@@ -121,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 361 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amoxicillin têm 361 registros: 124 vigentes e 237 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Amoxicillin têm 361 registros: 124 vigente(s) e 237 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -143,7 +168,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 7 |
 | Empresa detentora | mais 29 itens | 70 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 124 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 124 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-amoxicillin-1 -->
 
@@ -179,6 +204,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 | 2026-11-24 | “, com 20 registros listados (a lista pode ser parcial). Os registros abaixo são produtos de ingrediente único.” → “.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 124 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

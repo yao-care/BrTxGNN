@@ -70,6 +70,31 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-lidocaine_monohydrate_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Lidocaine Monohydrate Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02238288](https://clinicaltrials.gov/study/NCT02238288) | Randomized Clinical Trial With Aminocaproic Acid in the Prevention of Exodontic Bleeding in Anticoagulants Patients | Phase 4 | Unknown | 154 | Clementino Fraga Filho University Hospital | 2013-12 – 2015-07 |
+| [NCT02309879](https://clinicaltrials.gov/study/NCT02309879) | Effect of Infusion of Lidocaine, Magnesium and Remifentanil Perioperatively in Patients Undergoing Mastectomy | Phase 4 | Completed | 120 | Hospital de Base do Distrito Federal | 2014-08 – 2015-07 |
+| [NCT03196817](https://clinicaltrials.gov/study/NCT03196817) | Non-surgical Treatment of Carpal Tunnel Syndrome: Night Splint Versus Local Corticosteroid Infiltration | Phase 4 | Unknown | 84 | Jesus Queiroz junior | 2016-08-01 – 2017-12 |
+| [NCT03612492](https://clinicaltrials.gov/study/NCT03612492) | The Effects of Lidocaine and Esmolol on Attenuation of Hemodynamic Response to Orotracheal Intubation | Phase 4 | Unknown | 80 | Hospital de Base do Distrito Federal | 2018-07-01 – 2019-07-31 |
+| [NCT05443009](https://clinicaltrials.gov/study/NCT05443009) | Self-Reported Pain in Children Submitted to Single Infiltration of Articaine During Primary Molar Extraction | Phase 4 | Completed | 76 | Centro de Especialidades Odontológicas (CEO) · Universidade Federal de Santa Catarina - USFC | 2022-06-30 – 2024-11-21 |
+| [NCT04609020](https://clinicaltrials.gov/study/NCT04609020) | Study to Evaluate Subject Satisfaction With Facial Appearance and Impact of Combined Facial Treatment | Phase 4 | Completed | 64 | Hospital Regional da Asa Norte - Brasilia /ID# 239161 · Hospital do Servidor Publico Municipal - Sao Paulo /ID# 239165 · Universidade de Sao Paulo - Sao Paulo /ID# 239163 e mais 3 | 2023-02-15 – 2024-05-10 |
+| [NCT02102620](https://clinicaltrials.gov/study/NCT02102620) | Corticosteroid Intra-articular Injection in Hands Osteoarthritis | Phase 4 | Completed | 60 | Federal University of São Paulo | 2011-08 – 2013-06 |
+| [NCT01912755](https://clinicaltrials.gov/study/NCT01912755) | Anesthetic Efficacy of Articaine and Lidocaine in Lower Molars With Irreversible Pulpits | Phase 4 | Completed | 50 | Piracicaba Dental School - UNICAMP | 2010-02 – 2011-01 |
+| [NCT03725228](https://clinicaltrials.gov/study/NCT03725228) | Lidocaine Compared to Magnesium Sulfate to Prolong Spinal Anesthesia: Non-inferiority Randomized Clinical Trial | Phase 4 | Completed | 44 | Hospital Universitário de Brasilia | 2018-11-07 – 2019-04-01 |
+| [NCT02953210](https://clinicaltrials.gov/study/NCT02953210) | Laparoscopic Cholecystectomy: General Anesthesia With Opioid Versus General Opioid Free Anesthesia | Phase 4 | Unknown | 40 | Faculdade de Ciências Médicas da Santa Casa de São Paulo | 2016-11 – 2017-03 |
+| [NCT00628355](https://clinicaltrials.gov/study/NCT00628355) | Lidocaine Injection and Ischemic Compression on Chronic Pelvic Pain Treatment | Phase 4 | Terminated | 30 | Center of Chronic Pelvic Pain and Gynecologic Endoscopy of Ribeirao Preto Medical School, University of Sao Paulo | 2008-02 – 2010-03 |
+| [NCT01774396](https://clinicaltrials.gov/study/NCT01774396) | Use Of Three Commercial Preparations Of Injectable Hyaluronic Acid In Hands Rejuvenation | Phase 4 | Completed | 30 | Brazilian center of Dermatology Studies | 2013-01 – 2013-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 38 registros encontrados, 12 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-lidocaine_monohydrate_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 A lista abaixo pode ser parcial, pois há pelo menos 20 registros e a relação compilada é incompleta. Nem todos os registros listados correspondem necessariamente à lidocaína isolada em sua descrição comercial.
@@ -107,7 +132,7 @@ Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lidocaine Monohydrate Hydrochloride têm 20 registros: 19 vigentes e 1 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lidocaine Monohydrate Hydrochloride têm 20 registros: 19 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -118,7 +143,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | CEFALOSPORINAS | 1 |
 | Classe terapêutica | ANTISSEPTICO | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-lidocaine_monohydrate_hydrochloride-1 -->
 
@@ -153,6 +178,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: lidocaine hydrochloride prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a36a6de-40d5-41ba-bb5f-39d36c267b7f) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

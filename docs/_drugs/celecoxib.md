@@ -69,6 +69,29 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-celecoxib-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Celecoxib como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00346216](https://clinicaltrials.gov/study/NCT00346216) | Prospective Randomized Evaluation Of Celecoxib Integrated Safety Vs Ibuprofen Or Naproxen | Phase 4 | Completed | 24081 | CLINCOR - Clinica de Exames Cardiologicos e Ecografia S/C Ltda · Hospital do Coracao de Alagoas · CIP - Centro Internacional de Pesquisas e mais 30 | 2006-10-04 – 2016-04-12 |
+| [NCT00141102](https://clinicaltrials.gov/study/NCT00141102) | Study Of Celecoxib Or Diclofenac And Omeprazole For Gastrointestinal (GI) Safety In High GI Risk Patients With Arthritis | Phase 4 | Completed | 4484 | Pfizer Investigational Site | 2005-10 – 2009-05 |
+| [NCT00139776](https://clinicaltrials.gov/study/NCT00139776) | Study Of "Continuous Use" Of Celecoxib Vs. "Usual or Intermittent Use" | Phase 4 | Completed | 875 | Pfizer Investigational Site | 2005-07 – 2008-02 |
+| [NCT00446797](https://clinicaltrials.gov/study/NCT00446797) | Open Label Comparative Study On Celecoxib Efficacy And Safety Vs Non-Selective NSAID In Acute Pain Due To Ankle Sprain | Phase 4 | Completed | 278 | Pfizer Investigational Site | 2007-05 – 2008-04 |
+| [NCT00640432](https://clinicaltrials.gov/study/NCT00640432) | Safety And Efficacy Of Celecoxib Versus Sodium Diclofenac In The Treatment Of Acute Low Back Pain | Phase 4 | Completed | 244 | Pfizer Investigational Site | 2003-10 – 2004-10 |
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Centro de Pesquisa Clínica do Hospital Universitário da Universidade Federal do Maranhão - CEPEC · Santa Casa de Misericórdia de Belo Horizonte · CMIP-Centro Mineiro de Pesquisa e mais 4 | 2013-10 – 2015-06 |
+| [NCT00141193](https://clinicaltrials.gov/study/NCT00141193) | Prevention of Colorectal Sporadic Adenomatous Polyps (PRESAP) | Phase 3 | Completed | 1561 | Pfizer Investigational Site | 2001-02 – 2007-05 |
+| [NCT00652925](https://clinicaltrials.gov/study/NCT00652925) | A Study to Evaluate the Efficacy and Safety of Celecoxib Suspension Compared to Naproxen Suspension in Patients With JRA | Phase 3 | Completed | 225 | Pfizer Investigational Site | 2002-10 – 2005-04 |
+| [NCT00639483](https://clinicaltrials.gov/study/NCT00639483) | Efficacy and Safety of Celecoxib as Add-on Therapy to Risperidone Versus Risperidone Alone in Patients With Schizophrenia | Phase 2 | Completed | 270 | Pfizer Investigational Site | 2003-03 – 2004-01 |
+| [NCT00038103](https://clinicaltrials.gov/study/NCT00038103) | Open-Label Study Of Exemestane With Or Without Celecoxib In Postmenopausal Women With ABC Having Progressed On Tamoxifen | Phase 2 | Completed | 111 | Pfizer Investigational Site | 2002-01 – 2008-03 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 10 registros encontrados, 10 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-celecoxib-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -114,7 +137,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 39 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Celecoxib têm 39 registros: 20 vigentes e 19 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Celecoxib têm 39 registros: 20 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -130,7 +153,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA | 2 |
 | Empresa detentora | mais 8 itens | 8 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-celecoxib-1 -->
 
@@ -181,6 +204,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro vigente” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

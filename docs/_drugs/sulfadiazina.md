@@ -83,6 +83,22 @@ Foram selecionadas as publicações mais relevantes para a pneumocistose. A maio
 | [2958710](https://pubmed.ncbi.nlm.nih.gov/2958710/) | 1987 | Estudo clínico | N Engl J Med | Trimetrexato com leucovorina em 49 pacientes com AIDS e pneumonia por Pneumocystis (outro fármaco, não a sulfadiazina) |
 | [7598298](https://pubmed.ncbi.nlm.nih.gov/7598298/) | 1995 | Estudo clínico | Ann Intern Med | Sulfadiazina-pirimetamina como manutenção contra encefalite toxoplásmica em AIDS (outra doença) |
 
+<!-- review:begin br-lt-20261225-sulfadiazina-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Sulfadiazina como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT02108535](https://clinicaltrials.gov/study/NCT02108535) | Comparative Analysis of Cost-effectiveness of Silver Dressing in Burns | Phase 4 | Completed | 100 | Clinic of the Burn Treatment of Sorocaba's Hospital Complex | 2013-11 – 2014-10 |
+| [NCT04202289](https://clinicaltrials.gov/study/NCT04202289) | Use of Nile Tilapia Fish Skin as a Xenograft for Burn Treatment: Phase III Study | Phase 3 | Completed | 115 | Burn Treatment Center, Dr. José Frota Institute · Drug Research and Development Center (NPDM), Federal University of Ceará (UFC) | 2017-04-03 – 2018-10-24 |
+| [NCT04391582](https://clinicaltrials.gov/study/NCT04391582) | Pediatric Burn Treatment Using Tilapia Skin as a Xenograft for Superficial-Partial Thickness Wounds | Phase 2 | Completed | 30 | Burn Treatment Center, Dr. José Frota Institute | 2017-05-01 – 2018-04-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-sulfadiazina-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -130,7 +146,7 @@ A lista acima mostra 5 dos 33 registros; há 10 registros válidos (9 de produto
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sulfadiazina têm 33 registros: 10 vigentes e 23 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Sulfadiazina têm 33 registros: 10 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -151,7 +167,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 06597801000162 - THEODORO F SOBRAL & CIA LTDA | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-sulfadiazina-1 -->
 
@@ -181,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,22 @@ Para a indicação principal (hiperfosfatemia), atualmente não há literatura r
 | [19146888](https://pubmed.ncbi.nlm.nih.gov/19146888/) | 2009 | Revisão | Biochimica et Biophysica Acta | Revisão dos mecanismos moleculares de doenças lisossômicas causadas por defeito no transporte através da membrana lisossômica, incluindo a cistinose. Não avalia a cobalamina como tratamento. |
 | [39294696](https://pubmed.ncbi.nlm.nih.gov/39294696/) | 2024 | Relato de caso | Italian Journal of Pediatrics | Pancitopenia grave na apresentação da síndrome de Imerslund-Gräsbeck (má absorção de cobalamina) em um menino de 23 meses. Trata de deficiência de cobalamina, não de tratamento da cistinose. |
 
+<!-- review:begin br-lt-20261225-cobalamin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Cobalamin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05221892](https://clinicaltrials.gov/study/NCT05221892) | Evaluation of Aminobutyric Acid, Glutamic Acid, Calcium, Thiamine, Pyridoxine and Cyanocobalamin as Therapy for Vertigo | Phase 4 | Completed | 334 | Centro Universitário Serra dos Órgãos - UNIFESO | 2021-11-22 – 2023-03-31 |
+| [NCT03790345](https://clinicaltrials.gov/study/NCT03790345) | Vitamin B6 and B12 in the Treatment of Movement Disorders Induced by Antipsychotics | Phase 2/3 | Unknown | 45 | Núcleo de Pesquisa e Desenvolvimento de Medicamentos - UFC | 2019-09-03 – 2021-11-03 |
+| [NCT00606502](https://clinicaltrials.gov/study/NCT00606502) | Study of Pralatrexate vs. Erlotinib for Non-Small Cell Lung Cancer After at Least 1 Prior Platinum-based Treatment | Phase 2 | Completed | 201 | Associação Hospital de Caridade de Ijuí · Hospital de Clínicas de Porto Alegre · Clinionco - Clínica de Oncologia de Porto Alegre e mais 3 | 2008-01 – 2010-06-24 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 3 registros encontrados, 3 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-cobalamin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -92,7 +108,7 @@ Para a indicação principal (hiperfosfatemia), atualmente não há literatura r
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cobalamin têm 5 registros: 1 vigentes e 4 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cobalamin têm 5 registros: 1 vigente(s) e 4 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -101,7 +117,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Composição | Associação | 1 |
 | Empresa detentora | 49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 1 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 1 registro vigente. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-cobalamin-1 -->
 
@@ -148,7 +164,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “Além disso, o único registro brasileiro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que o registro está cancelado” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 1 registro vigente) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

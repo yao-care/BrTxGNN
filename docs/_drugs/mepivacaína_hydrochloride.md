@@ -68,6 +68,24 @@ Atualmente não há ensaios clínicos relacionados registrados.
 
 Atualmente não há literatura relacionada.
 
+<!-- review:begin br-lt-20261225-mepivacaína_hydrochloride-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Mepivacaína Hydrochloride como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT05252117](https://clinicaltrials.gov/study/NCT05252117) | Uterovaginal Plexus Block With Articaine for Intrauterine Device Placement Patients Who Are Indicated for the Use of Copper IUD as a Contraceptive Met… | Phase 4 | Unknown | 240 | Universidade do Vale do Sapucaí | 2021-02-01 – 2022-12-10 |
+| [NCT01719978](https://clinicaltrials.gov/study/NCT01719978) | Hemodynamic and Electrocardiographic Effects of Hyaluronidase Associated With Local Anaesthetics | Phase 4 | Completed | 20 | Stomatology Department, FOUSP | 2007-10 – 2011-12 |
+| [NCT06128590](https://clinicaltrials.gov/study/NCT06128590) | Photobiomodulation for Controlling Pre-Local Anesthetic Injection Pain | N/A | Completed | 50 | Anna Carolina R.T. Horliana | 2023-02-15 – 2024-02-20 |
+| [NCT01032798](https://clinicaltrials.gov/study/NCT01032798) | Local Anesthetics New Formulations: From Development to Clinical Tests | Phase 1 | Completed | 30 | University of Campinas | 2007-05 – 2008-05 |
+| [NCT02603198](https://clinicaltrials.gov/study/NCT02603198) | 2%-Mepivacaine With Two Different Vasoconstrictors Solutions in Third Molar Surgery a Comparative Study | N/A | Unknown | 30 | Maria Cristina Zindel Deboni | 2014-08 – 2016-07 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 5 registros encontrados, 5 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-mepivacaína_hydrochloride-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -87,13 +105,13 @@ Atualmente não há literatura relacionada.
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mepivacaína Hydrochloride têm 6 registros: 6 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Mepivacaína Hydrochloride têm 6 registros: 6 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANESTESICOS LOCAIS | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-mepivacaína_hydrochloride-1 -->
 
@@ -123,6 +141,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

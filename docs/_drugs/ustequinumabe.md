@@ -89,6 +89,28 @@ O encaixe de via mais forte ocorre em dermatites do espectro psoriásico. Já a 
 | [29320765](https://pubmed.ncbi.nlm.nih.gov/29320765/) | 2017 | Revisão | Dermatology | Terapias sistêmicas emergentes na dermatite atópica |
 | [32075269](https://pubmed.ncbi.nlm.nih.gov/32075269/) | 2020 | Revisão | Int J Mol Sci | Papel das citocinas relacionadas a Th17 na dermatite atópica |
 
+<!-- review:begin br-lt-20261225-ustequinumabe-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Ustequinumabe como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT07116967](https://clinicaltrials.gov/study/NCT07116967) | Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK) | Phase 3 | Recruiting | 3040 | Clinica Ibis · Centro Mineiro de Pesquisa (CMiP) · Pontificia Universidade Catolica do Parana e mais 12 | 2025-09-22 – 2031-01-16 |
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | MK Blumenau Pesquisa Clínica · Universidade Estadual Paulista 'Julio De Mesquita Filho' · L2IP Instituto de Pesquisas Clinicas e mais 21 | 2018-04-13 – 2028-01-28 |
+| [NCT01369355](https://clinicaltrials.gov/study/NCT01369355) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Maintenance Therapy in Patients With Moderately to Severely Active Crohn's Disease (IM-UNIT… | Phase 3 | Completed | 1282 | Goiânia · Porto Alegre · Rio de Janeiro e mais 1 | 2011-09-13 – 2019-10-01 |
+| [NCT03926130](https://clinicaltrials.gov/study/NCT03926130) | A Study of Mirikizumab (LY3074828) in Participants With Crohn's Disease | Phase 3 | Completed | 1158 | HUWC - UFC - Hospital Universitário Walter Cantídio - Universidade Federal do Ceará · Cliagen - Clinica de Atencao em Gastroenterologia, Especialidades e Nutricao · L2IP - Instituto de Pesquisas Clinicas Ltda. e mais 23 | 2019-07-23 – 2023-10-02 |
+| [NCT01369329](https://clinicaltrials.gov/study/NCT01369329) | A Study to Evaluate the Safety and Efficacy of Ustekinumab in Patients With Moderately to Severely Active Crohn's Disease Who Have Failed or Are Intol… | Phase 3 | Completed | 769 | Rio de Janeiro | 2011-07 – 2013-07 |
+| [NCT01369342](https://clinicaltrials.gov/study/NCT01369342) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction Therapy in Patients With Moderately to Severely Active Crohn's Disease (UNITI-2) | Phase 3 | Completed | 640 | Goiânia · Porto Alegre · Rio de Janeiro e mais 1 | 2011-07 – 2014-10 |
+| [NCT04524611](https://clinicaltrials.gov/study/NCT04524611) | Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adul… | Phase 3 | Active Not Recruiting | 527 | Faculdade de Medicina do ABC /ID# 223231 · Upeclin Fmb - Unesp /Id# 223234 · Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto /ID# 223233 e mais 1 | 2020-09-30 – 2028-02 |
+| [NCT03464136](https://clinicaltrials.gov/study/NCT03464136) | Safety and Efficacy of Adalimumab Versus Ustekinumab for One Year | Phase 3 | Completed | 386 | Hospital Das Clinicas Da Ufmg · Inst Goiano Gastroenterologia e Endoscopia Digest Ltda - Clinica de Gastro · Endogastro Clínica de Gastroenterologia e Endoscopia Digestiva Lida e mais 5 | 2018-03-29 – 2021-05-21 |
+| [NCT02438787](https://clinicaltrials.gov/study/NCT02438787) | A Study to Evaluate the Efficacy and Safety of Ustekinumab in the Treatment of Anti-TNF(Alpha) Refractory Participants With Active Radiographic Axial… | Phase 3 | Terminated | 315 | Campinas · Curitiba · Goiânia e mais 5 | 2015-07-31 – 2017-08-31 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 9 registros encontrados, 9 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-ustequinumabe-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -111,7 +133,7 @@ O encaixe de via mais forte ocorre em dermatites do espectro psoriásico. Já a 
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ustequinumabe têm 9 registros: 9 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ustequinumabe têm 9 registros: 9 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -127,7 +149,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 38108988000180 - BIOCON BIOLOGICS DO BRASIL LTDA | 1 |
 | Empresa detentora | mais 3 itens | 3 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-ustequinumabe-1 -->
 
@@ -158,6 +180,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

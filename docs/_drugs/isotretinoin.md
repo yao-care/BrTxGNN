@@ -62,6 +62,23 @@ O único apoio é a pontuação elevada do modelo TxGNN (0,9901). Essa pontuaç�
 
 Como não há estudo clínico nem publicação que avalie diretamente esta doença, o nível de evidência é L5. Também convém revisar se há erro de mapeamento na indicação original registrada nos dados antes de qualquer avanço.
 
+<!-- review:begin br-lt-20261225-isotretinoin-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Isotretinoin como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT01139749](https://clinicaltrials.gov/study/NCT01139749) | Efficacy and Safety of Low-dose Oral Isotretinoin for Seborrhea | Phase 4 | Unknown | 50 | Federal University of Sao Paulo - Dermatology Department - Cosmetic Dermatology Unit | 2011-10 – 2012-12 |
+| [NCT02278861](https://clinicaltrials.gov/study/NCT02278861) | Oral Isotretinoin Versus Topical Tretinoin for Actinic Keratosis | Phase 2 | Completed | 60 | Dermatology Outpatient Clinic - Hospital das Clínicas - Federal University of Goias (UFG) | 2011-11 – 2014-05 |
+| [NCT00701740](https://clinicaltrials.gov/study/NCT00701740) | Oral Isotretinoin for Photoaging: Results of a Randomized Controlled Phase II Trial | Phase 2 | Completed | 32 | Federal University of Sao Paulo | 2007-07 – 2008-06 |
+| [NCT00842907](https://clinicaltrials.gov/study/NCT00842907) | Efficacy and Safety of Oral Isotretinoin for Cutaneous Photodamage | Phase 2 | Unknown | 20 | Federal University of Sao Paulo | 2009-05 – 2010-08 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 4 registros encontrados, 4 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-isotretinoin-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -119,7 +136,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 44 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Isotretinoin têm 44 registros: 13 vigentes e 31 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Isotretinoin têm 44 registros: 13 vigente(s) e 31 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -135,7 +152,7 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 1 |
 | Empresa detentora | mais 6 itens | 6 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 13 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-isotretinoin-1 -->
 
@@ -180,6 +197,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
 | 2026-11-24 | Removido: “A lista detalhada de registros não está disponível nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 13 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

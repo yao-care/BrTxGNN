@@ -84,6 +84,27 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 ---
 
+<!-- review:begin br-lt-20261225-doxycycline-1 -->
+
+## Ensaios clínicos registrados no Brasil
+
+Esta tabela lista os ensaios clínicos intervencionais registrados no ClinicalTrials.gov que indicam Doxycycline como intervenção estudada e que têm pelo menos um centro de pesquisa no Brasil. Ela não é a mesma coisa que a seção “Evidências de Ensaios Clínicos” desta página: aquela seção trata dos ensaios das indicações previstas pelo modelo, sem filtro de país, enquanto esta tabela responde se o medicamento tem ensaios registrados no Brasil. Os títulos dos ensaios e os nomes dos centros são transcritos do registro e não foram traduzidos. O registro de um ensaio não é evidência de que o medicamento funcione para aquela indicação e não altera o nível de evidência nem a recomendação desta página.
+
+| Número de registro | Título do ensaio | Fase | Situação | Participantes | Centro de pesquisa no Brasil | Período |
+|------|------|------|------|------|------|------|
+| [NCT00376493](https://clinicaltrials.gov/study/NCT00376493) | Prolonged Treatment for Infected Abortion After Hospital Discharge. | Phase 4 | Terminated | 56 | Hospital de Clínicas de Porto Alegre | 2006-05 – 2007-12 |
+| [NCT07658976](https://clinicaltrials.gov/study/NCT07658976) | Duo: A Phase IIIb Individual-Level Randomized Controlled Trial of an Integrated Strategy | Phase 3 | Not Yet Recruiting | 400 | Instituto de Pesquisa Clinicaq Evandro Chagas CRS | 2026-09-01 – 2029-09-01 |
+| [NCT02220751](https://clinicaltrials.gov/study/NCT02220751) | Diagnostic Biomarkers Related to Periodontal Disease Activity in Diabetic | Phase 3 | Completed | 56 | Mario Taba Jr | 2009-03 – 2012-06 |
+| [NCT01595594](https://clinicaltrials.gov/study/NCT01595594) | Comparison Between aPDT and Systemic Doxycycline on Non-surgical Periodontal Therapy in Type 2 Diabetics | Phase 3 | Completed | 30 | Faculdade de Odontologia de Ribeirão Preto | 2010-03 – 2012-10 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | CTO Centro De Tratamento Oncologico LTDA · Santa Casa de Misericordia de Belo Horizonte · Liga Paranaense de Combate ao Cancer e mais 8 | 2024-02-16 – 2030-06-30 |
+| [NCT02726646](https://clinicaltrials.gov/study/NCT02726646) | Evaluation of Local Doxycycline in Smokers With Chronic Periodontitis | Phase 2 | Completed | 40 | Piracicaba Dental School, State University of Campinas | 2015-06 – 2017-03 |
+| [NCT07500415](https://clinicaltrials.gov/study/NCT07500415) | Doxi-Rio: Study on the Use of Doxycycline to Prevent Sexually Transmitted Infections in Rio de Janeiro | N/A | Recruiting | 200 | Instituto Nacional de Infectologia Evandro Chagas | 2025-10-28 – 2028-05 |
+| [NCT00353743](https://clinicaltrials.gov/study/NCT00353743) | The Use of Antibiotics After Hospital Discharge in Septic Abortion | N/A | Terminated | 56 | Hospital de Clínias de Porto Alegre | 2006-05 – 2007-12 |
+
+Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType]INTERVENTIONAL); 8 registros encontrados, 8 exibidos, em ordem de fase e número de participantes. Consultado em 2026-12-25.
+
+<!-- review:end br-lt-20261225-doxycycline-1 -->
+
 ## Informações de Comercialização no Brasil
 
 <!-- licenses:begin -->
@@ -103,14 +124,14 @@ Atualmente não há ensaios clínicos relacionados registrados para esta indica�
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Doxycycline têm 4 registros: 4 vigentes e 0 cancelados. Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Doxycycline têm 4 registros: 4 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | CLASSE DAS TETRACICLINAS | 3 |
 | Classe terapêutica | ANTIBIOTICOS SISTEMICOS SIMPLES | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre os 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
 
 <!-- review:end br-lf-20261225-doxycycline-1 -->
 
@@ -187,6 +208,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
 | 2026-12-01 | „Além disso, o medicamento é comercializado no Brasil, com 4 dos 4 registros válidos, e os “ → „Além disso, o medicamento tem registros na ANVISA (situação e números atualizados no resum“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
