@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Cladribina. 7 indicações previstas."
 permalink: /news/cladribina/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Cladribina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cladribina?">
-<strong>Cladribina</strong> tem atualmente <strong>7 notícias</strong> e 7 indicações previstas.
+<strong>Cladribina</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Cladribina com as not
 <p><a href="{{ '/drugs/cladribina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Diagnosticada inesperadamente com câncer de fígado, apesar da função hepática normal.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer de fígado” → indicação prevista «liver sarcoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5)
+
+---
 
 ### [Substâncias PFAS podem afetar vias ligadas ao câncer de fígado - Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxNREtWbTNpT3ptQmdPcDB0bjR6WTAtVzJhNU44dDUxOTM1NFVCOFBqOXhmQ3NMUF9OcUxMa2NMeVAtTkhXTXVrUkxoRzlxVzVMSHQ0VDBJTWxCdUtmVUE2Wi02ZC1GZTlRcWFuRHc2Z015UUVOMUtTTzlrZ3g5MWxpX1ctaUd5SXlkekZ3clptSVkwTlNsVU1neFF2WG9tTU5BY1BXWkYxb01GR0VhcHJj0gG0AUFVX3lxTFA3c2g1RFhud3YyejJqVlUtbDZka0lBTjl3ajVVTGVkZmFLMTRGM0xRRnhnMWNQM2ZYX0stLWpYb3RVOWxxd2pBYkFwU2tSN1lFTXBFNjNBdnVUdGVjN0Zxdm9SV3M0Q250THBwVGRhWklnTXNzSEZMQ2tvbDFtdmZaV1NIMnJoVlByam82UHQ5UFBZSmQzcUtZaU0zNUdZVzYyMElZc19nbTE2ckJqbk5qcGtHaQ?oc=5)
 

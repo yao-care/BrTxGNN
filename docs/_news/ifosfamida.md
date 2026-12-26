@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ifosfamida. 10 indicações previstas."
 permalink: /news/ifosfamida/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Ifosfamida
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Ifosfamida com as not
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
+
+---
 
 ### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [UOL](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlZIYWdHZGJwTW
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
 
 Fonte: [SEGS Portal Nacional](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenBUQjhhZk00UnRWWUhXb1pOVUstVUctU3podC1qai1QWGlJUFFKXzNQNllMOXdYaUNKa0Y1NjNmczNoSXhodUtFSmF2ZW9zeTVfdjNrV0NiYzJ5Q2lLVVgtRjdleDFscmJjaDd0MHpIc0ItckJUaHZlbkpVNWpiWXNHRG0tSGs0X1F4R3d5MVVnRy04TkJxQjFLN2lnUlhLbzQzWlFHSWZsOEhLWjM0eTUtWjlmWFVvZ0I0THh30gHDAUFVX3lxTE0ya29sREw1MFBrbHE0dC1OSF9mcnFyRmtZZ3RrUFdfZDBVMHRzZmRXNWdBcmpkQ3QtMnFsZHhHM3hUdFNMNkV5S3VZZ2F1bnZBejVOS3J1VXJsUENZZTVfUzUtaGNpanFGRExRM3VaNnBST0c2M1g2RThhNHRtMGI5T29aUmNTZEx1b1RlSFNPd2VHeFdzemNUaU41SFJERi1YclVNWDVhZGhJQ1M0a0pYN2N2ZC05dl9xcU96YmdXMFgzbw?oc=5)
-
----
-
-### [Após vencer leucemia, Bella comemora conquista com buzinaço](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGpKQjBaWXo3enkwbWFJVWQ0ZktIR1R1Q2tvVEI3Q3FPRjZlTmtFWDk1YzFDc1VKa3BneWtSUVBPZXNBNGktOGxvSndGOUkyZXJpN0ozSG9mVXQzN3NTU29wZS1kMldmV204U1JNQTFzNEpfVTJNQjV2OVRCZGpwVHJsSFpZRTdqWUhSOGYtb2I0TnVY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [SCC10](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGpKQjBaWXo3enkwbWFJVWQ0ZktIR1R1Q2tvVEI3Q3FPRjZlTmtFWDk1YzFDc1VKa3BneWtSUVBPZXNBNGktOGxvSndGOUkyZXJpN0ozSG9mVXQzN3NTU29wZS1kMldmV204U1JNQTFzNEpfVTJNQjV2OVRCZGpwVHJsSFpZRTdqWUhSOGYtb2I0TnVY?oc=5)
 
 ---
 

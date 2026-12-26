@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clopidogrel. 7 indicações previstas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tem atualmente <strong>18 notícias</strong> e 7 indicações previstas.
+<strong>Clopidogrel</strong> tem atualmente <strong>21 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (21)
 
 ### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
 
@@ -48,6 +48,36 @@ Esta página combina as indicações previstas por IA para Clopidogrel com as no
 <span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+---
+
+### [Retatrutida reduz dor da osteoartrite de joelho na obesidade - Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+---
+
+### [Novo projeto procura identificar biomarcadores para melhorar o diagnóstico da osteoartrite equina - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+---
+
+### [Estalos frequentes nos joelhos: Devo praticar exercícios físicos se tiver osteoartrite?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
 
 ---
 

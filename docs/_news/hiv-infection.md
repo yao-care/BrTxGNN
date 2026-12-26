@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre AIDS (HIV infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AIDS (HIV infection). 26 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AIDS (HIV infection). 27 notícias, 3 medicamentos relacionados."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre AIDS (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> tem atualmente <strong>26 notícias</strong> e 3 medicamentos relacionados.
+<strong>AIDS (HIV infection)</strong> tem atualmente <strong>27 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «AIDS» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (27)
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -55,6 +55,14 @@ Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV9
 2026-12-21
 
 Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
+
+---
+
+### [O Centro de Detenção nº 3 realiza campanhas de conscientização sobre a prevenção e o controle do HIV/AIDS.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVEyTkNEWXdYNTB4TDd1YU1OVXAwRHZ1bUlsNHY1a0ZOenNZTU04Vk5ZdjIwSmgwRVJYQ1JmR0dYX1ZWRzh4SEZOOGY1T0pQZXJVZjhUNnVLa3p4aTk1LUZabEJOb01qRFVudFdNaXZENVIyandLOWc3RnhLZXR1YzdfVkdlUjlWM0VZREw5Qmc?oc=5)
+
+2026-12-21
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVEyTkNEWXdYNTB4TDd1YU1OVXAwRHZ1bUlsNHY1a0ZOenNZTU04Vk5ZdjIwSmgwRVJYQ1JmR0dYX1ZWRzh4SEZOOGY1T0pQZXJVZjhUNnVLa3p4aTk1LUZabEJOb01qRFVudFdNaXZENVIyandLOWc3RnhLZXR1YzdfVkdlUjlWM0VZREw5Qmc?oc=5)
 
 ---
 

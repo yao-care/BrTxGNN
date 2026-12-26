@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com LOPINAVIR. 3 indicações previstas."
 permalink: /news/lopinavir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre LOPINAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre LOPINAVIR?">
-<strong>LOPINAVIR</strong> tem atualmente <strong>28 notícias</strong> e 3 indicações previstas.
+<strong>LOPINAVIR</strong> tem atualmente <strong>29 notícias</strong> e 3 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina as indicações previstas por IA para LOPINAVIR com as not�
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (29)
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -64,6 +64,16 @@ Fonte: [Diário Sul Maranhense](https://news.google.com/rss/articles/CBMiyAFBVV9
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Agência Aids](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkE2X3EtWHd2Z0FwUTJ2TGdyUkFDZ2hSS2laTHgxWDY5T0tkTEFnR2hTMkQxYVh3MDVlWE84cGdPN2h2WEV5RUhEQzAwYi1HZVNYamJROTNvM1VrM2prMzc5UWxrMUFHV3lVeFdsZ0VkeVYxaDZ2bkFaRGE1WXgtMUFGUGtBNXVnN2VoUXIxR1dzMzJYbmktdEs0VWN2Z2JaTDc3cG9OV1RoUVpoVV9xQ0hQMUZqSXFRbV9xNnNUNmlXdVkxTzByYkRZMmtiNjB6SkFrNkVHS3ZPRzBnN0h1azNIQXFPMGw4ZEhDbGFjYzZCYlR2QjJlVGlB?oc=5)
+
+---
+
+### [O Centro de Detenção nº 3 realiza campanhas de conscientização sobre a prevenção e o controle do HIV/AIDS.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVEyTkNEWXdYNTB4TDd1YU1OVXAwRHZ1bUlsNHY1a0ZOenNZTU04Vk5ZdjIwSmgwRVJYQ1JmR0dYX1ZWRzh4SEZOOGY1T0pQZXJVZjhUNnVLa3p4aTk1LUZabEJOb01qRFVudFdNaXZENVIyandLOWc3RnhLZXR1YzdfVkdlUjlWM0VZREw5Qmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVEyTkNEWXdYNTB4TDd1YU1OVXAwRHZ1bUlsNHY1a0ZOenNZTU04Vk5ZdjIwSmgwRVJYQ1JmR0dYX1ZWRzh4SEZOOGY1T0pQZXJVZjhUNnVLa3p4aTk1LUZabEJOb01qRFVudFdNaXZENVIyandLOWc3RnhLZXR1YzdfVkdlUjlWM0VZREw5Qmc?oc=5)
 
 ---
 

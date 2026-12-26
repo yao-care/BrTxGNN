@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Dasatinibe. 9 indicações previstas."
 permalink: /news/dasatinibe/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Dasatinibe
@@ -273,6 +273,16 @@ Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT
 
 ---
 
+### [Professor da Unoeste lança livro sobre sua experiência com câncer raro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWsxUFROOVlwZm0yRkViZU1KU0VYMFhlYzBoSmtNTFVJb2J3cnRDSkFReTVibWpDeS1LOWFxYWJZb0JEM2ZIbjgta0xPQjF6T21QMGNFNDdYcElLUDZfMHVHdTNUbTE3MXRoOTRzZExOcTcyRDRnQkp3TEwwZXUtb3Z5TXhqaEF0TlU2ZGpIaUZ6WTRVanRoNEJnRkE0RC0yMExJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [sentidohorario.com.br](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWsxUFROOVlwZm0yRkViZU1KU0VYMFhlYzBoSmtNTFVJb2J3cnRDSkFReTVibWpDeS1LOWFxYWJZb0JEM2ZIbjgta0xPQjF6T21QMGNFNDdYcElLUDZfMHVHdTNUbTE3MXRoOTRzZExOcTcyRDRnQkp3TEwwZXUtb3Z5TXhqaEF0TlU2ZGpIaUZ6WTRVanRoNEJnRkE0RC0yMExJ?oc=5)
+
+---
+
 ### [Câncer de pele exige atenção redobrada com a chegada do verão - Fique Sabendo PE](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3hFbVlDbkhLU21ORzVubzdtTk5QaXpuemhVdV8tV2RrOEJzaXo3LVhXcHBuZGdnRV9wVnNxMXpFQmhBd2JZb3UzRHd4Rmo3bzF6U3laTmxQSlJfbl9tY2tvcjBNZUtOaXVZOVl2S2FybE5OWHlXNG9DRGE5Nzg5T2ozR2hYME1hMTdfUWJsTTNPYzQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">câncer</span>
@@ -300,6 +310,16 @@ Fonte: [Hoje Cidades](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlZTa
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzU2U29RZEZIdkNnc1ZnREJ4MXRnaGdpZFBDYWc0NzI0UnVWMU9yUEVidkt4OUN5Vm9hVmZMWE96SmdTcmY3UGo3eXVyTEZ5YUZRb3RvQU1mR3lpbXh5dk1rNi16THVJLV9SdlhQVkVnUVZRTm9zRFJEMkpzZFQzY0J4WVpQZDYzNTFSWHlYTi1sckJWVVVRSDBES3l4RzA2dDNfd0EyT0VoSUtIVklvVEZPaWhuQ05KTkpYRC1Lc2tqMVpMX2ZHN25kc3F2QdIB0wFBVV95cUxQUE9fMmZpb1l6ZENJdXdWTUMycFdhUU43c3VydmtuckhZR3IzUFpNcjJ4WV96M3JncHZQT0JMSmF1YVVVeHZvdUJ4T244TjJiRHFRWUM3MzBrTmZSTHhqTWhKb2tlY01vajEzZkZNbW13ZkFOTWlPcENEcnVHaXhFeXh4WVpiOS1JUlFZRVNIYXJqVFVWOFl6a1JzaVd1OERuVjNiOVE0MU9LbE1aTTNvUFFhQTJmeWJ6TjZNWXlTSnpHZ05PU0RkYm9OUHlsRkNxUnhJ?oc=5)
+
+---
+
+### [Em livro, professor da Unoeste inspira apoio a pacientes com câncer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTBxa2RZclpMSTFtWWQ4bTZIRHdCTFBwT0JSN1JTQktkbl92S1NzNm5tVXA5c0Q4WndoVnR0VmwtOV83T1FYeXJMV0pFVy1aa2FCX19Hb0Y3UVRKTEpIdmxRZHhWQ2Q1V2VyeWM1MW1SZnRBYWM0QS1YVlR5VXJRc2JsZXp5ZjVQSUo2WVhlTFJzT1RsdnIyZ2UzNDJNNzRfOURsRGdWdUxjNloxX0Rn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [www.imparcial.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTBxa2RZclpMSTFtWWQ4bTZIRHdCTFBwT0JSN1JTQktkbl92S1NzNm5tVXA5c0Q4WndoVnR0VmwtOV83T1FYeXJMV0pFVy1aa2FCX19Hb0Y3UVRKTEpIdmxRZHhWQ2Q1V2VyeWM1MW1SZnRBYWM0QS1YVlR5VXJRc2JsZXp5ZjVQSUo2WVhlTFJzT1RsdnIyZ2UzNDJNNzRfOURsRGdWdUxjNloxX0Rn?oc=5)
 
 ---
 
@@ -433,6 +453,16 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDJHaWRyZ2
 
 ---
 
+### [Diagnosticada inesperadamente com câncer de fígado, apesar da função hepática normal.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5)
+
+---
+
 ### [Filha de Cristiana Oliveira exalta a mãe após retirar tumor no cérebro: 'Pensa em um amor grande?!'](https://news.google.com/rss/articles/CBMihAJBVV95cUxQSGJHQ3lDMV9wN0NRVi02eFdnSV9kc0lLaWxIVEwzZTBvd3pZYzB5N1B1N2syOVI5RkRrVjl2Y3BGLWtvUHRKeGZSR2w0VFVSNVZoNGtpWVpKOS1GNmZoV3JXc2wzWjhKMGJLOUlLV2M3ak1QS0pkWk5JczJFN2JHSnFHMnZKd2U4Q1B3NzZobXpkYm42eEw3ME0xV0RVb2Vtazd0WkFLa08zbW8yYkh1NHFmdzRUTXk2dDlkYW5ZNmRqRUxELUJidFRVYnAtYzhZTm9sWE1nd21qQm81ZWJVMHlJYUZnNlB5VVlOUGRxZDdhS3RJUmMyeFk3cDJTYm5CNW4xdNIBkwJBVV95cUxPU1ZReGZYcVRLWXNwby1EQmc5bUhyZTh0TlNPcTBlakxVMEtQenJvdzlLd1dtMFo1U1RKX2JkQ2JSNzJkT3gxenQzQ0dDcjQyRExFZUdwZzZRcFQwc0t1anZlNzFqRUlCQll4WDBROUxmQWJGb2dmNy13SkgyZ0VfMHc4TS1ETVlQaUtyeTJYelJoSHo3TTN6ZG9zWjZiVDdoYTdLSG5sZWRRTndySmxMODJUckZxUEFaTmVhUE9WMFlDOS1oTU9oNko3OEkwQnpwdFN6TXgtajFGMVJFVDJwN2ExX0ZtUFk3LTNhM01HNmFQcXhVMmY1eEN0clhVWUF2cWx4Zk1UX1kzbnJTY2NSM2pUYw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">tumor</span>
@@ -510,36 +540,6 @@ Fonte: [PPNews](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWTU0OEVDYnZ
 <span class="news-basis">Relação: “tumor” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [RTP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZDBURmVGRFh2aTByWlFlbmpqTHp6WVlSUU5kaEcyX1dGMF8zenE5enNTT040MHFyRklXc19wT01lTktvdXhUck5LM0dqTXpHNmsxTVpRYTB6YmtvNFJxLTNkMmU4NEM2SW1pRmNyRHFNQ0FMNFZQVGJrU1p0bGlZTXc3bm1WY2JnMmd4RkhFc3hUZ29fTHRDVGZIRWNZUlBFcWFOZk1GdndVQQ?oc=5)
-
----
-
-### [Bruna Furlan conclui tratamento contra câncer de mama e retira cateter antes de completar um ano do diagnóstico - BH 24 Horas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVR3d0IyaVczeGs5cjlPLWRkMjk4WklHZGNvV1c0MTNVUDA2RzZwSkh5RHdvUmhCUEs5UEliajIyblBwMW9GMmVYTG1PYnpMMmxxLXI1NnVJRmhfQlpJUVVlMEVMcDdWSUE2RGxpdDZsSGgxRTQwTHJ3ek9PajA3SzVYNDdzalVpZ0dXSlRYS21IeEpHZ2ZuQ3FRZGFLb0tEWUFxd0N1Vkl5aGc1LTlBOGhYYWRBR1FrQ0dfU3lWeHUtTGFNYmFRb0JCc2JXalJuV0p1Yng5SXZXdnBjeVMwOXVONEZrSDQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [BH 24 Horas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVR3d0IyaVczeGs5cjlPLWRkMjk4WklHZGNvV1c0MTNVUDA2RzZwSkh5RHdvUmhCUEs5UEliajIyblBwMW9GMmVYTG1PYnpMMmxxLXI1NnVJRmhfQlpJUVVlMEVMcDdWSUE2RGxpdDZsSGgxRTQwTHJ3ek9PajA3SzVYNDdzalVpZ0dXSlRYS21IeEpHZ2ZuQ3FRZGFLb0tEWUFxd0N1Vkl5aGc1LTlBOGhYYWRBR1FrQ0dfU3lWeHUtTGFNYmFRb0JCc2JXalJuV0p1Yng5SXZXdnBjeVMwOXVONEZrSDQ?oc=5)
-
----
-
-### [Vacina experimental de mRNA atinge meta preliminar em teste contra câncer de bexiga - Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmN2cG1SN3Vibmo5djlwWjNJdmR4MVY3VGRadEVVVDNrQy1oQ2oxZmEyV2RJZmFBSGNFMjNxS0NwUm1QeTA2cTBmUGI5ZDdvb1VNYU55bEpqTWFLOHhzaktzREFmQ1lDR21ZZVk3VlFXYmRKaW1VM19naUxmVU1ySXVlNGlmYzRsVi1xNFVrYWVTcy1ucnlSUzQzR3BleFBneldHaktVeW5jenJwQ0g4NUZudm8wSllHdGEyVVB0NVc4dw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmN2cG1SN3Vibmo5djlwWjNJdmR4MVY3VGRadEVVVDNrQy1oQ2oxZmEyV2RJZmFBSGNFMjNxS0NwUm1QeTA2cTBmUGI5ZDdvb1VNYU55bEpqTWFLOHhzaktzREFmQ1lDR21ZZVk3VlFXYmRKaW1VM19naUxmVU1ySXVlNGlmYzRsVi1xNFVrYWVTcy1ucnlSUzQzR3BleFBneldHaktVeW5jenJwQ0g4NUZudm8wSllHdGEyVVB0NVc4dw?oc=5)
-
----
-
-### [Substâncias PFAS podem afetar vias ligadas ao câncer de fígado - Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxNREtWbTNpT3ptQmdPcDB0bjR6WTAtVzJhNU44dDUxOTM1NFVCOFBqOXhmQ3NMUF9OcUxMa2NMeVAtTkhXTXVrUkxoRzlxVzVMSHQ0VDBJTWxCdUtmVUE2Wi02ZC1GZTlRcWFuRHc2Z015UUVOMUtTTzlrZ3g5MWxpX1ctaUd5SXlkekZ3clptSVkwTlNsVU1neFF2WG9tTU5BY1BXWkYxb01GR0VhcHJj0gG0AUFVX3lxTFA3c2g1RFhud3YyejJqVlUtbDZka0lBTjl3ajVVTGVkZmFLMTRGM0xRRnhnMWNQM2ZYX0stLWpYb3RVOWxxd2pBYkFwU2tSN1lFTXBFNjNBdnVUdGVjN0Zxdm9SV3M0Q250THBwVGRhWklnTXNzSEZMQ2tvbDFtdmZaV1NIMnJoVlByam82UHQ5UFBZSmQzcUtZaU0zNUdZVzYyMElZc19nbTE2ckJqbk5qcGtHaQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxNREtWbTNpT3ptQmdPcDB0bjR6WTAtVzJhNU44dDUxOTM1NFVCOFBqOXhmQ3NMUF9OcUxMa2NMeVAtTkhXTXVrUkxoRzlxVzVMSHQ0VDBJTWxCdUtmVUE2Wi02ZC1GZTlRcWFuRHc2Z015UUVOMUtTTzlrZ3g5MWxpX1ctaUd5SXlkekZ3clptSVkwTlNsVU1neFF2WG9tTU5BY1BXWkYxb01GR0VhcHJj0gG0AUFVX3lxTFA3c2g1RFhud3YyejJqVlUtbDZka0lBTjl3ajVVTGVkZmFLMTRGM0xRRnhnMWNQM2ZYX0stLWpYb3RVOWxxd2pBYkFwU2tSN1lFTXBFNjNBdnVUdGVjN0Zxdm9SV3M0Q250THBwVGRhWklnTXNzSEZMQ2tvbDFtdmZaV1NIMnJoVlByam82UHQ5UFBZSmQzcUtZaU0zNUdZVzYyMElZc19nbTE2ckJqbk5qcGtHaQ?oc=5)
 
 ---
 

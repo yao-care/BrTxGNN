@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Daptomicina. 9 indicações previstas."
 permalink: /news/daptomicina/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Daptomicina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Daptomicina?">
-<strong>Daptomicina</strong> tem atualmente <strong>47 notícias</strong> e 9 indicações previstas.
+<strong>Daptomicina</strong> tem atualmente <strong>50 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Daptomicina com as no
 <p><a href="{{ '/drugs/daptomicina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (47)
+## Notícias relacionadas (50)
 
 ### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
 
@@ -63,6 +63,16 @@ Fonte: [SAPO](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzS
 
 ---
 
+### [Retatrutida reduz dor da osteoartrite de joelho na obesidade - Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+---
+
 ### [5 dias sem uma gota: moradores de Matozinhos fazem banner e cobram a Copasa - Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">gota</span>
@@ -70,6 +80,26 @@ Fonte: [SAPO](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzS
 <span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
 
 Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+---
+
+### [Novo projeto procura identificar biomarcadores para melhorar o diagnóstico da osteoartrite equina - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+---
+
+### [Estalos frequentes nos joelhos: Devo praticar exercícios físicos se tiver osteoartrite?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
 
 ---
 

@@ -1,7 +1,850 @@
 {
-  "generated": "2026-12-25T18:59:00.386108+00:00",
-  "count": 882,
+  "generated": "2026-12-26T06:29:38.661101+00:00",
+  "count": 889,
   "news": [
+    {
+      "id": "336cca2cb3c8",
+      "title": "Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'",
+      "published": "2026-12-25T10:59:19+00:00",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamida",
+              "name": "Ifosfamida",
+              "url": "/drugs/ifosfamida/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c671eca318cb",
+      "title": "Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual",
+      "published": "2026-12-24T09:26:52+00:00",
+      "sources": [
+        {
+          "name": "Veterinaria Atual",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoartrite",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomicina",
+              "name": "Daptomicina",
+              "url": "/drugs/daptomicina/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazina",
+              "name": "Mesalazina",
+              "url": "/drugs/mesalazina/"
+            },
+            {
+              "slug": "sulfassalazina",
+              "name": "Sulfassalazina",
+              "url": "/drugs/sulfassalazina/"
+            },
+            {
+              "slug": "tretinoína",
+              "name": "Tretinoína",
+              "url": "/drugs/tretinoína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5c37802e0d7",
+      "title": "Retatrutida reduz dor da osteoartrite de joelho na obesidade - Afya | Home",
+      "published": "2026-12-23T13:15:02+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoartrite",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomicina",
+              "name": "Daptomicina",
+              "url": "/drugs/daptomicina/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazina",
+              "name": "Mesalazina",
+              "url": "/drugs/mesalazina/"
+            },
+            {
+              "slug": "sulfassalazina",
+              "name": "Sulfassalazina",
+              "url": "/drugs/sulfassalazina/"
+            },
+            {
+              "slug": "tretinoína",
+              "name": "Tretinoína",
+              "url": "/drugs/tretinoína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ea7d48db71d",
+      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "published": "2026-12-22T16:01:30+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoríase",
+          "related_drugs": [
+            {
+              "slug": "natalizumabe",
+              "name": "Natalizumabe",
+              "url": "/drugs/natalizumabe/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "267dd5933c8c",
+      "title": "Professor da Unoeste lança livro sobre sua experiência com câncer raro",
+      "published": "2026-12-22T12:51:36+00:00",
+      "sources": [
+        {
+          "name": "sentidohorario.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWsxUFROOVlwZm0yRkViZU1KU0VYMFhlYzBoSmtNTFVJb2J3cnRDSkFReTVibWpDeS1LOWFxYWJZb0JEM2ZIbjgta0xPQjF6T21QMGNFNDdYcElLUDZfMHVHdTNUbTE3MXRoOTRzZExOcTcyRDRnQkp3TEwwZXUtb3Z5TXhqaEF0TlU2ZGpIaUZ6WTRVanRoNEJnRkE0RC0yMExJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a30d9c65400",
+      "title": "DGAV alerta: Medicamento para a calvície pode ser fatal para cães e gatos - Veterinaria Atual",
+      "published": "2026-12-22T11:06:31+00:00",
+      "sources": [
+        {
+          "name": "Veterinaria Atual",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b0e12441f5b",
+      "title": "Em livro, professor da Unoeste inspira apoio a pacientes com câncer",
+      "published": "2026-12-22T10:34:00+00:00",
+      "sources": [
+        {
+          "name": "www.imparcial.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTBxa2RZclpMSTFtWWQ4bTZIRHdCTFBwT0JSN1JTQktkbl92S1NzNm5tVXA5c0Q4WndoVnR0VmwtOV83T1FYeXJMV0pFVy1aa2FCX19Hb0Y3UVRKTEpIdmxRZHhWQ2Q1V2VyeWM1MW1SZnRBYWM0QS1YVlR5VXJRc2JsZXp5ZjVQSUo2WVhlTFJzT1RsdnIyZ2UzNDJNNzRfOURsRGdWdUxjNloxX0Rn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "594177f5e807",
+      "title": "Novo projeto procura identificar biomarcadores para melhorar o diagnóstico da osteoartrite equina - Veterinaria Atual",
+      "published": "2026-12-21T10:11:13+00:00",
+      "sources": [
+        {
+          "name": "Veterinaria Atual",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoartrite",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomicina",
+              "name": "Daptomicina",
+              "url": "/drugs/daptomicina/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazina",
+              "name": "Mesalazina",
+              "url": "/drugs/mesalazina/"
+            },
+            {
+              "slug": "sulfassalazina",
+              "name": "Sulfassalazina",
+              "url": "/drugs/sulfassalazina/"
+            },
+            {
+              "slug": "tretinoína",
+              "name": "Tretinoína",
+              "url": "/drugs/tretinoína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96a7d9054a67",
+      "title": "O Centro de Detenção nº 3 realiza campanhas de conscientização sobre a prevenção e o controle do HIV/AIDS.",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVEyTkNEWXdYNTB4TDd1YU1OVXAwRHZ1bUlsNHY1a0ZOenNZTU04Vk5ZdjIwSmgwRVJYQ1JmR0dYX1ZWRzh4SEZOOGY1T0pQZXJVZjhUNnVLa3p4aTk1LUZabEJOb01qRFVudFdNaXZENVIyandLOWc3RnhLZXR1YzdfVkdlUjlWM0VZREw5Qmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc43a6261e81",
+      "title": "Estalos frequentes nos joelhos: Devo praticar exercícios físicos se tiver osteoartrite?",
+      "published": "2026-12-21T01:29:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoartrite",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "AZATHIOPRINE",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomicina",
+              "name": "Daptomicina",
+              "url": "/drugs/daptomicina/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazina",
+              "name": "Mesalazina",
+              "url": "/drugs/mesalazina/"
+            },
+            {
+              "slug": "sulfassalazina",
+              "name": "Sulfassalazina",
+              "url": "/drugs/sulfassalazina/"
+            },
+            {
+              "slug": "tretinoína",
+              "name": "Tretinoína",
+              "url": "/drugs/tretinoína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd2db6616d16",
+      "title": "Ex-MasterChef, Lorena Dayse faz apelo pela filha de 15 anos com leucemia",
+      "published": "2026-12-20T20:09:32+00:00",
+      "sources": [
+        {
+          "name": "UOL",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamida",
+              "name": "Ifosfamida",
+              "url": "/drugs/ifosfamida/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "PLERIXAFOR",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2eb02cf5141b",
+      "title": "Diagnosticada inesperadamente com câncer de fígado, apesar da função hepática normal.",
+      "published": "2026-12-20T13:27:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "câncer de fígado",
+          "related_drugs": [
+            {
+              "slug": "cladribina",
+              "name": "Cladribina",
+              "url": "/drugs/cladribina/"
+            },
+            {
+              "slug": "fluoruracila",
+              "name": "Fluoruracila",
+              "url": "/drugs/fluoruracila/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2883172ecbce",
       "title": "Aposentado em tratamento contra o câncer descobre que a aposentadoria é isenta de Imposto de Renda e que pode pedir de volta o imposto descontado nos últimos cinco anos - O Antagonista",
@@ -97,71 +940,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c671eca318cb",
-      "title": "Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual",
-      "published": "2026-12-24T09:26:52+00:00",
-      "sources": [
-        {
-          "name": "Veterinaria Atual",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoartrite",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "AZATHIOPRINE",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomicina",
-              "name": "Daptomicina",
-              "url": "/drugs/daptomicina/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromida",
-              "name": "Iopromida",
-              "url": "/drugs/iopromida/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "mesalazina",
-              "name": "Mesalazina",
-              "url": "/drugs/mesalazina/"
-            },
-            {
-              "slug": "sulfassalazina",
-              "name": "Sulfassalazina",
-              "url": "/drugs/sulfassalazina/"
-            },
-            {
-              "slug": "tretinoína",
-              "name": "Tretinoína",
-              "url": "/drugs/tretinoína/"
             }
           ]
         }
@@ -380,31 +1158,6 @@
               "slug": "flunitrazepam",
               "name": "Flunitrazepam",
               "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5ea7d48db71d",
-      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "published": "2026-12-22T16:01:30+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoríase",
-          "related_drugs": [
-            {
-              "slug": "natalizumabe",
-              "name": "Natalizumabe",
-              "url": "/drugs/natalizumabe/"
             }
           ]
         }
@@ -4595,71 +5348,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5a30d9c65400",
-      "title": "DGAV alerta: Medicamento para a calvície pode ser fatal para cães e gatos - Veterinaria Atual",
-      "published": "2026-12-22T11:06:31+00:00",
-      "sources": [
-        {
-          "name": "Veterinaria Atual",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVklkMTNqd3loSWhaX3lPQ1Zaa1hIeDB5SlQxLXQyLVhfanJkYVdZcG1Wc1U4cGNoUWlCY2RMMUJjdmlXVE4wb0Z2X1F6RzJ2c296SGFLSjJxVDBocFRjanNwaDVaejJnUDFEWA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvície",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromida",
-              "name": "Iopromida",
-              "url": "/drugs/iopromida/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
         }
       ]
     },
@@ -11032,76 +11720,6 @@
         {
           "name": "GP1",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjI2ZHU0V1hteXpvcVpMSS02TU02U1ZpWWxHVFhqU3I0LXRBeUtENXVDZjBNUkVPZDNsMzIzeVpQZGlVNV9GTS1nVzREemZ3RC1FRzZWdmlhM0dTMjg5anZ3MU4wcHNaQjNTLVNiUzFTZUoyMUhoZzZGUDhoZkFHUkhUcEZRR3REM3J1WXkzQjhGc0xfa0dRV1lnbEd0blVjTkEtRVpyYlNsTG9nN001dFloTDRYTld3QV9tRDgzWmU4WnZEcTcyUzluRURodXFyQklLbUpSTjNUN1pYeVNn0gHkAUFVX3lxTE5UYVhOWFRKZnRrRmhFVm5wWUZIdGtZWmYwRUlmT0g5alB0YzdPeE8tLUZfQlY5YjdkNE5ZTHNyRXVFb3E0SDNqbUNHMEtLblBpZDY3anZJb0dJX0xjcEdDVmxndnRaeEttcUlHdm52SjVNVFYtV19VVURGUElkWEd2RndvNzdzemw0MXIxX2JCMzNuMmJvUVZyWWJPQThKOG5LQUVGUDQ0VXE1RzlKUURjYUF1RzFkWFgxZHRha0hrNlJRWEtEMEFCSFFVbkRYazJOS0p0NHp5OWJUQjVKRHJUbElOag?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "Hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "ifosfamida",
-              "name": "Ifosfamida",
-              "url": "/drugs/ifosfamida/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "plerixafor",
-              "name": "PLERIXAFOR",
-              "url": "/drugs/plerixafor/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dd2db6616d16",
-      "title": "Ex-MasterChef, Lorena Dayse faz apelo pela filha de 15 anos com leucemia",
-      "published": "2026-12-20T20:09:32+00:00",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW5YV1VrWm9pdGtzS2JQVm9XaF9POG8xUHE5ellzU2VHdE40clNzWHdzbnpzcUJ0ZDNQbjFjTTl1NGprNmhkaVktU2JXVThTQmUwOVpnajlISVV3Znk5TW9VOTNCSkdxbmtROFZLSlNudUc3Z05EM2ZOb0c4WWlzZVlzN2o0elBPRTk4c3NfbEtHc1NJVC1ReWVjY3YtZ2VVc1pCYnpXdHc3UmE0aVFweERTTXkwUzBvN3ZkalZBTndBdmlu?oc=5"
         }
       ],
       "keywords": [
@@ -51450,133 +52068,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a5bd9e4123bb",
-      "title": "Câncer de intestino: 6 sintomas que você pode não se dar conta",
-      "published": "2026-11-26T02:42:01+00:00",
-      "sources": [
-        {
-          "name": "DOL",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjh1cTdfY3RhNnZPbHllTjBPZUlBVXBKX01hUVBDa2w0WXZERWZ3dUxweTg2T2c5LXNQaXU3eGoxQm9td21Bc2hVQzAzbjczc2RfV2U4Y240MTdEa3IzY3lMbVZ5M1ZPWTZFbVpYTVBZbTZ0QTFhOGNjd1R5WWc3eGdHcnJIcGZyeng5MzdzS0Zya3E2eGJoY1N1X0lfemhHWG1LSEhPTkLSAbABQVVfeXFMUGJsYWk4OHU0YUlIUDdBdE5EUGprOGZTQVY5eWxJLURYV3h4UHNyUlV5RFlONUVLVEJ5Y0hGeU8tTENuT0cwdFAtb1JZS2NVQUFTVDhseHpfVEpldl9vcTFlVl9laG1mRVd4STBEMVl2VzJ1aTBMS2hQZWRXR2w5RWFncmNIMTFJZGhwQ0ZueGs1LXR4RENvd1V0eEZFcm9WU1FSaGlFUFd6T3NYZ3gzZTU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "dasatinibe",
-              "name": "Dasatinibe",
-              "url": "/drugs/dasatinibe/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "ofatumumabe",
-              "name": "Ofatumumabe",
-              "url": "/drugs/ofatumumabe/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenibe",
-              "name": "Regorafenibe",
-              "url": "/drugs/regorafenibe/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "câncer colorretal",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "hidroxiureia",
-              "name": "Hidroxiureia",
-              "url": "/drugs/hidroxiureia/"
-            },
-            {
-              "slug": "melphalan",
-              "name": "Melphalan",
-              "url": "/drugs/melphalan/"
             }
           ]
         }

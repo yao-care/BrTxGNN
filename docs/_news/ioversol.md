@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Ioversol
@@ -35,7 +35,7 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 <li>Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
 <li>myosclerosis</li>
 <li>Síndrome de microftalmia colobomatosa com displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 calvície</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 queda de cabelo</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
@@ -113,6 +113,16 @@ Fonte: [Porto Alegre 24 Horas](https://news.google.com/rss/articles/CBMizgFBVV95
 
 ---
 
+### [Retatrutida reduz dor da osteoartrite de joelho na obesidade - Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+---
+
 ### [Mounjaro e queda de cabelo: médica explica quando investigar e quais cuidados ajudam](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWFd5dlFZYTNKaHo4VWE1OEFOMzl1bEZxemZlbDdrX0doaEZJYjkyQ0F4SWdLZzZZa0RnM29oSVlfcE10MkI0LVNOanJySDdmcjV3Rk5tb3lHSTl3UHNiWmhHX180LW54WEtJdXNqRTJtcDZybUFmYld0MHMwM0tTbU1LVTdhT1NZakJVTDg3eEhxUkpPSWxheUJuWkp6c0dQMXNUMndqTE1WdFI4YnJHM3JXVGFBMUgwbXVTdE1UTEFWWkFTaklhSUZjekNuRUN6dzNZ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">queda de cabelo</span>
@@ -150,6 +160,26 @@ Fonte: [Rádio Sampaio FM](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQ
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBtM1RQeWtEV3pGbVVWblRvVG9TdGFza21CYmpVWWNTNmRYWFhjQVpaT3Eyekc1ZFF3cWViajdoc2x1dWdqQUxrVEg1U0xTT2wyMmcxS29QOXlRTC1UaFJMQ1MyZXk4dV9kb2JORU1EUDNlSlA5OUFTNTFHR2F5OU1jYXBxNHJiVUZPa2pDeVY1dlJOLTgySUJHTHpBMWUtSkxvMWxaMkUwb2VaT2NSU1NTWQ?oc=5)
+
+---
+
+### [Novo projeto procura identificar biomarcadores para melhorar o diagnóstico da osteoartrite equina - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+---
+
+### [Estalos frequentes nos joelhos: Devo praticar exercícios físicos se tiver osteoartrite?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">osteoartrite</span>
+
+<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Fonte: [Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwd
 <span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
-
----
-
-### [Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">osteoartrite</span>
-
-<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
-
----
-
-### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

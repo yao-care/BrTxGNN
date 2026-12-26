@@ -1,19 +1,79 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-25T18:55:07.585577+00:00",
-  "total_fetched": 87,
-  "unique_count": 87,
-  "health_related_count": 30,
+  "fetched_at": "2026-12-26T06:26:33.709778+00:00",
+  "total_fetched": 85,
+  "unique_count": 85,
+  "health_related_count": 27,
   "news": [
+    {
+      "id": "2723118894e8",
+      "title": "Interromper e retomar Ozempic pode reduzir efeito do remédio, diz estudo - GazetaWeb",
+      "published": "2026-12-25T20:39:45+00:00",
+      "summary": "Interromper e retomar Ozempic pode reduzir efeito do remédio, diz estudo&nbsp;&nbsp;GazetaWeb",
+      "sources": [
+        {
+          "name": "GazetaWeb",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1RaLXVxaHJncDRWNktUYVZvZkM4WnluT1F0enFpYWRPVy1iQjlCVnZtVEV2cW5KM01SeE5aVWFjUXVPWTZnY19KVTVnSG54Mzk0S1p2ZDVDM3h3cWFGZjc5bHBLVmJxUTItVWwwd2k1Sll1X1FPMGE3dFI2MHZ5YS04ZVpqNUlFeVAxdlFUS3JDM0RkbUFvUzgyUDFQc0xkcXIwWFluak1veERtQVVDMjE3N0lQZF9tdldVSmxDbFFTTzNYQkFybNIB0AFBVV95cUxNdU1VQlBCZlRockVpMWZuUVgzR3R2QkxBYmlqcndUb245ZUs2Z2dHMnFyZ2xrZm8xN2oyaURQYkpIemdhZzVzMFk5eW1uZVlQV3V4NEUxQ09rRElacDJYcmpNTGtyaGhaVFNydzl4dmYzTTUtV3N4STgwMksyRnlEQVAxUzF4eWF5bkdIek9GNEFjeU9Va2ZuYW95SFMzSDFmemppNUMzTXJJU1Bxc2NsRGdMYm1Wd2RyRVhrMDFCLWhTUWdyMUpaUWtoMGJ6WkZZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d425bc49959b",
+      "title": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes - O Dia",
+      "published": "2026-12-25T15:47:13+00:00",
+      "summary": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes&nbsp;&nbsp;O DiaCerca de 95% dos idosos e gestantes estão com vacina da covid atrasada&nbsp;&nbsp;Agência BrasilCovid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano&nbsp;&nbsp;Governo FederalMinistério da Saúde faz alerta sobre a Covid-19&nbsp;&nbsp;G1Mesmo com alta de casos de covid-19, vacinação está abaixo da meta&nbsp;&nbsp;GZH",
+      "sources": [
+        {
+          "name": "O Dia",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdjRtdGFFVkdkVno3dzVOOHlxcVJLWFdROXQwN2NPNGZUYWhHSXV3cVZLcW1JYVlDVDJJSjNNZEFXTERDN0dDbWZ6cFNqT1BKU3ZJcmQ5MmR2cHRKLTFyR2VUUURVRG1aTEVUSEZzN2hscTJ4VExyMVB3MjBZMTBGaUFmX1FLX1BfcjhCcFZYLWZuMjlNWjgwWGRReHJGTExsZ1RTa0VwS2p0dE5UeUs4akVlVlBfZ0VRZGxZTtIBwgFBVV95cUxNQVc3M0dfT3VxS1llZGpJblZ4LUNDZzNBNUZGZmF2clF0cXJqVks2Wkp5SFoxMUdkUl9HZWxSYkZ3TURvSnBSbkVBekdvck9lSnlubTMyaHpGaHkxcjhsTVRXNl9fY3d1S2c3N2M0ci0tVzVSWVg0WTlwRGVVTm1RRWdjbnVPcFRfQjFucjE2V3Y2SWRUek55Rlk2UV9OdHduNTdpa09mTWc3UDJSeEViQk1mRmZmMEc1N0FIZXNBc2ozdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "28c8876f91c6",
+      "title": "Conheça cinco alimentos que ajudam a reforçar as defesas do organismo e afastar doenças - ICL Notícias",
+      "published": "2026-12-25T13:40:40+00:00",
+      "summary": "Conheça cinco alimentos que ajudam a reforçar as defesas do organismo e afastar doenças&nbsp;&nbsp;ICL Notícias",
+      "sources": [
+        {
+          "name": "ICL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WcVZETDhzSkhFQl9fQVBsZWhBc3JSUUxLVlV1b05IV2szNXV5eHpxeEdfQTVrRW41UEF6WGtmbnF1RFpFbG5KUTJyakV5dmlQalh5MXllVk1FSXRUbjYyaGhtQWpRU2xHOUVYbFI2X2dIWHB1c09HT3ln?oc=5"
+        }
+      ]
+    },
     {
       "id": "647e4b1bca2c",
       "title": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos - UOL",
       "published": "2026-12-25T13:40:00+00:00",
-      "summary": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos&nbsp;&nbsp;UOLCerveja e cannabis podem aumentar atração por mosquitos, aponta estudo&nbsp;&nbsp;Diário do Centro do MundoPessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo&nbsp;&nbsp;Folha de S.Paulo",
+      "summary": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos&nbsp;&nbsp;UOLCerveja pode tornar você mais atraente para os mosquitos? Pesquisa revela resultado curioso&nbsp;&nbsp;BnewsCerveja e cannabis podem aumentar atração por mosquitos, aponta estudo&nbsp;&nbsp;Diário do Centro do MundoPessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo&nbsp;&nbsp;Folha de S.Paulo",
       "sources": [
         {
           "name": "UOL",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa01YODJQU0k5N1VmT2F6VXl4YW84SDVsZFBkMlZVS0xSeFhsa3c5VEFkQ0YtMnl2OTczQWxMUVV4UU5QQlNOQXA4X1VnaW5NZmhoNlMzcTR3LUVqR3VUd3ZPTGNmS2JydnQ2N2lQWFY2UVRWbDlqOF9UaGRnRWhxSmpCZnFvOUtKbC11ZThQQmp3V2o1TEgwQWhPaFhlOHloRm5qY1NleVdDRzAtS0RLNDQ5eExnSUp4cDFjLWhSSEJYakZJLU81Wg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2ff70917228f",
+      "title": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação - G1",
+      "published": "2026-12-25T13:34:43+00:00",
+      "summary": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação&nbsp;&nbsp;G1De 13 a 61 anos: saiba o perfil dos pacientes diagnosticados com mpox em Alagoas&nbsp;&nbsp;CadaminutoCriança de 3 anos é internada por suspeita de Mpox em Maceió&nbsp;&nbsp;Alagoas 24 HorasArapiraca registra primeiro caso de Mpox em meio a cinco confirmações em Alagoas&nbsp;&nbsp;7SegundosSesau capacita profissionais de saúde dos 102 municípios para identificação e atendimento de casos suspeitos de mpox&n",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDFrcWNXVUl5dTZ2WDh0eHA1WXJpVjZDZVFaUnpKek1icXdrT2JpOXVla1NSbmpzQmd1UGhfUzhudHI4QXJwRmE1OFJ5NlRsWmZxWTc5MVFoNUpIMy1wOE85ZkRlOGlydTh1LVktTEZtWGljb2VYSnRQTUNGeHV1bHRZQ3NpR2NtYVJCVG5TUHVOd0VyZlpURWZfUXRhaGFrM2hWVWJlUGdRX3lJQmhiZmJHOUpmZVc3YU1ROG5RbHFiNHRxVkNNSTNKYjZ3d9IB3AFBVV95cUxOeWlaSDcxenZ2QUdCNHNkVmRJZmZTeW5nUzJ2aER4a1NpWUpwS1plb2tObEZiNlNkTzQyQS04LTl0enJsWUViZFVlSHdwc0RvNGxSSnkybVdjZ2lneVM3cjNEMEVqY0hLdGxEeGhVSnBiaFJCTXkxX0RNeGhEQzlRYlptWTVZN280QTVqUXBPRGdNME1QTVFtUTJOcTdrWmwzNm1BczJZUVFjLVNrVklzYk5yamVGcENzMkNzaVZvWU5LYmI4ZC1DMFhIQ1JzMk5UVXZQeGpsUlotd1pP?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "844517d74a4c",
+      "title": "Estudo encontra outros estudos com dados gerados \"aleatoriamente\" - Tecnoblog",
+      "published": "2026-12-25T13:26:00+00:00",
+      "summary": "Estudo encontra outros estudos com dados gerados \"aleatoriamente\"&nbsp;&nbsp;Tecnoblog",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmEtR0NpUmhtblp1VG1sR0VjcVhVVjB2Z2xTa1BCbHF2RGR3ODNsWnBneDlnTlBuVHdxYU1oeFhXMXFKc1NhMkp1djZXMllzQmNwMzhVdmJ5RHNIQmJaUFFhdVNyYjBEUWt5NnNyZDA1QmNKZGdaRC1DcHlUMElXMEt1Uk5kZ01yYmVSakVnUlBaZFVHYkw4LTNiYw?oc=5"
         }
       ]
     },
@@ -30,10 +90,22 @@
       ]
     },
     {
+      "id": "1e8bac271750",
+      "title": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer - Poder360",
+      "published": "2026-12-25T11:35:26+00:00",
+      "summary": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer&nbsp;&nbsp;Poder360",
+      "sources": [
+        {
+          "name": "Poder360",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVp2S3RFb20yVEVmdy1SVEZ2YktXdXdoVmJ4b3ppeEJEWG1qWWdBUXBPdnhFTEk4ZzkxSjlYZUFIZFliVmRRbmNCd0hId1FuQjBkNEI2RUpfZlNnWFlHMEk0ajZINFRDdWRpZWJSS1d0WHFYc3p6QnZqa1Mxd05MYW9MdkNncWZQbzhUYXdWXzNpeUtPekZUZUZSSWdiVnVKc01USFRoQ3dwZEU?oc=5"
+        }
+      ]
+    },
+    {
       "id": "cd96f126d023",
       "title": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool - CNN Brasil",
       "published": "2026-12-25T11:30:47+00:00",
-      "summary": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool&nbsp;&nbsp;CNN BrasilTomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo&nbsp;&nbsp;O GLOBOJJ: Como aliviar o mal-estar depois da ceia de Natal&nbsp;&nbsp;sampi.net.brExagerou nas festas de fim de ano? Veja como aliviar os sintomas da ressaca&nbsp;&nbsp;DOLVocê já ouviu falar em “Ressaca de Noel”?&nbsp;&nbsp;niddedigital.com",
+      "summary": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool&nbsp;&nbsp;CNN BrasilTomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo&nbsp;&nbsp;O GLOBOCafé, banho e mais uma dose não curam a ressaca: os especialistas do instituto de saúde dos EUA explicam que só o tempo resolve, e o único jeito de evitar é beber pouco&nbsp;&nbsp;Jornal do BrasilExagerou nas festas de fim de ano? Veja como aliviar os sintomas da r",
       "sources": [
         {
           "name": "CNN Brasil",
@@ -81,7 +153,7 @@
       "id": "63fc54d7ec93",
       "title": "Novo caso de mpox é confirmado em Vitória da Conquista - Jornal Correio",
       "published": "2026-12-24T21:33:00+00:00",
-      "summary": "Novo caso de mpox é confirmado em Vitória da Conquista&nbsp;&nbsp;Jornal CorreioJerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da Mpox&nbsp;&nbsp;G1Salvador registra transmissão local de mpox e Secretaria da Saúde reforça cuidados&nbsp;&nbsp;Bahia NotíciasBahia recebe 1.000 vacinas contra mpox; Ministério solicita mais 127 mil frascos&nbsp;&nbsp;Rádio MetrópoleSaúde de Feira capacita profissionais das redes pública e privada sobre Mpox&nbsp;&nbsp;Pref",
+      "summary": "Novo caso de mpox é confirmado em Vitória da Conquista&nbsp;&nbsp;Jornal CorreioJerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da Mpox&nbsp;&nbsp;G1Salvador registra transmissão local de mpox e Secretaria da Saúde reforça cuidados&nbsp;&nbsp;Bahia NotíciasFeira de Santana chega a oito casos confirmados de Mpox; Bahia registra quase 100 infectados&nbsp;&nbsp;Rádio MetrópoleSaúde de Feira capacita profissionais das redes pública e privada sobre Mpox&nbs",
       "sources": [
         {
           "name": "Jornal Correio",
@@ -90,10 +162,22 @@
       ]
     },
     {
+      "id": "a65024c17dd3",
+      "title": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo - G1",
+      "published": "2026-12-24T20:01:02+00:00",
+      "summary": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo&nbsp;&nbsp;G1",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbmVHUlhaLXJrR3ZwVmU5SXo4VGh0LUFjN01PR0Y4RzgtX0RETDBxVDN5V3BpNDhqU1paTFZab09iV3NtdnJwQU1hQWJURlhYVEx1SDVnOWZFMkZuSWhYSHViSG0wUW5MUFEwMWc0TGdiM3prek42Tm1LOHppQk5RUzZHeHJsZnhjVmFSNVhZZHZtdEE4ZWNkT1FmTU54Q3BnYWtJeWdTcmh1YS1pV19xOFpkcTFDdG54U0NYM1p2N0pNR2dQQi13OW5ob2owYWVPZ3dpNHdxMzRGNlRySlZpbmJB0gHwAUFVX3lxTE8yV2JhM2hMXzB1WEJxMllTSnE5UlBqR0hSQnRza3dOaEt1Q25Wb3FXYnFZc1VLX1A0Zzg2TWFnVzhvTlJyblN1UFdLR1FfYm41ZWtQdl9VaC0wV2o1MGF3ZnB2emh1eDFrZTFoNk1FVkJTWW9yamhFbXEySTZnZ00za0NXUi1TbWFTYnAtQXlYOGlpcEItb1NROGh1V0Zua1AzdUxWMTF2dk9acld6SnM2VWFJbW9HUEN4enRNQWdHcmQxMnNHRXczUDI1THJzNXZ0c1pEVFcwYXVEaWxHV1VCWTAxc3gzMWQ3WHlBZHZJUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "900d23eb01fd",
       "title": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém - G1",
       "published": "2026-12-24T19:12:10+00:00",
-      "summary": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém&nbsp;&nbsp;G1Santarém confirma caso de Mpox&nbsp;&nbsp;G1SMS: Com três casos confirmados de Mpox, Secretaria de Saúde orienta sobre sintomas e fluxo de atendimento&nbsp;&nbsp;Prefeitura de MarabáMarabá confirma três casos de Mpox e orienta população sobre sintomas e atendimento&nbsp;&nbsp;O LiberalPrefeitura confirma três casos da \"varíola dos macacos\" em Marabá&nbsp;&nbsp;Portal Debate",
+      "summary": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém&nbsp;&nbsp;G1Prefeitura de Marabá, no PA, confirma três casos da Mpox e investiga quarto suposto caso&nbsp;&nbsp;G1SMS: Com três casos confirmados de Mpox, Secretaria de Saúde orienta sobre sintomas e fluxo de atendimento&nbsp;&nbsp;Prefeitura de MarabáNovo caso de Mpox em Santarém é confirmado e acompanhado por Secretaria Municipal de Saúde&nbsp;&nbsp;O LiberalPrefeitura confirma três casos da \"varíola dos mac",
       "sources": [
         {
           "name": "G1",
@@ -117,7 +201,7 @@
       "id": "2d0f01299c63",
       "title": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros - O GLOBO",
       "published": "2026-12-24T18:17:22+00:00",
-      "summary": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBONúmero de mortos por Mpox sobe para seis no Brasil | Edição 7h30&nbsp;&nbsp;EBC - Empresa Brasil de ComunicaçãoMpox: Saúde fecha parceria com Grindr e reforça prevenção para festas&nbsp;&nbsp;SBT NewsApp de encontros passa a alertar usuários sobre riscos da mpox&nbsp;&nbsp;Campo Grande NewsMpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do",
+      "summary": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOAeroportos terão alertas sobre mpox neste fim de ano e no Carnaval&nbsp;&nbsp;Poder360Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame&nbsp;&nbsp;CNN BrasilAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsMinistério da Saúde reforça medidas de prevenção à mpox&nbsp;&nbsp;Agência Brasil",
       "sources": [
         {
           "name": "O GLOBO",
@@ -126,22 +210,10 @@
       ]
     },
     {
-      "id": "b079fdddfcd9",
-      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada - Agência Brasil",
-      "published": "2026-12-24T17:51:00+00:00",
-      "summary": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada&nbsp;&nbsp;Agência BrasilAlerta contra a Covid-19: mais de 95% dos idosos e gestantes estão com doses em atraso&nbsp;&nbsp;G1Mesmo com alta de casos de covid-19, vacinação está abaixo da meta&nbsp;&nbsp;GZHCovid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano&nbsp;&nbsp;Governo FederalIdosos e gestantes estão com vacinação contra Covid atrasada&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNVQXlYMlJXaXcwZ2t0MFVzQmh3NDlMVFpjb3JiZGxnR29GeXNPZGloZGFSYW5IZkN6SkVGd2xKNDd4bkttOXF1MkdLRHlOYmV1LXAzSXNmQW94cHExZ1l6blBVQmMwOWlwOXlfSUxicmU4c3FoLU83ejNFVEp3UTVCOS1HU3UxMGMwcTZ0b3VQMmdYYk9ybllDU1ZsWUI3VzBYR1pFVHdwajRYU3RrdkFyQW15MVoxa0dPRURjUTJodw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "702140aeb1ad",
       "title": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma - G1",
       "published": "2026-12-24T17:43:20+00:00",
-      "summary": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1A saga da vacina contra a mpox&nbsp;&nbsp;EstadãoMpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsPor enquanto, vacinação não será em massa&nbsp;&nbsp;O POVOSaúde amplia público apto a receber a vacina contra Mpox na Capital&nbsp;&nbsp;Prefeitura de Porto Alegre",
+      "summary": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)&nbsp;&nbsp;Prefeitura de Belo HorizonteMpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsCom alta procura, falta vacina contra mpox nos serviços públicos de São Paulo&nbsp;&nbsp;Folha de S.PauloA saga da vacina contra a mpox&nbsp;&nb",
       "sources": [
         {
           "name": "G1",
@@ -162,18 +234,6 @@
       ]
     },
     {
-      "id": "a08a15fc0e44",
-      "title": "Covid: casos graves sobem em 13 estados e nova PJ.2.1 se espalha pelo país - Metrópoles",
-      "published": "2026-12-24T14:33:00+00:00",
-      "summary": "Covid: casos graves sobem em 13 estados e nova PJ.2.1 se espalha pelo país&nbsp;&nbsp;MetrópolesCovid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz&nbsp;&nbsp;CNN BrasilInfoGripe coloca Maranhão entre seis estados em alerta, risco ou alto risco para SRAG&nbsp;&nbsp;G1Síndrome Respiratória Aguda Grave mantém aumento no país&nbsp;&nbsp;Agência BrasilCovid-19 impulsiona alta de casos graves de síndrome respiratória em MS&",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkFTdW9MTndNeGxwemVhRFJPZkhRMjVzUkV4R2tSV1JQRGZMb0F4RjZNcXVBdjNwMlpQb084ZnZacUgwTzZLLTVjTWtibHliaUt6bkR1R0JrTlpZUkg4NmtpUGJHN0g5aXVlWTZjMjZwTTFCaWVuaUVaLUVsLV96RXQyZ2wzRXR2T043WEZORTY3N0QwNnU1aG5MWlhuMEtyS1l5My1yWTc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7f8191f720e1",
       "title": "Claude Opus 5.6 da Anthropic está deixando pesquisadores matemáticos irritados - TudoCelular.com",
       "published": "2026-12-24T13:57:19+00:00",
@@ -186,62 +246,14 @@
       ]
     },
     {
-      "id": "890cd447fde3",
-      "title": "Três dicas para se manter saudável durante o Natal sem abrir mão das delícias festivas - O GLOBO",
-      "published": "2026-12-24T11:55:56+00:00",
-      "summary": "Três dicas para se manter saudável durante o Natal sem abrir mão das delícias festivas&nbsp;&nbsp;O GLOBOExageros da ceia desafiam coração, glicose e pressão no fim de ano&nbsp;&nbsp;BandFestas de fim de ano: 3 dicas para manter a pressão arterial sob controle&nbsp;&nbsp;CartaCapitalÁlcool e coração: o que é a síndrome do coração de feriado?&nbsp;&nbsp;Jovem PanO perigo não está na ceia de Natal, mas no que você faz até o Ano-Novo&nbsp;&nbsp;Repórter MT",
+      "id": "112809711c4f",
+      "title": "Josias de Souza: Novo plano golpista expõe riscos da acusação oca e da dosimetria - UOL Notícias",
+      "published": "2026-12-23T20:30:26+00:00",
+      "summary": "Josias de Souza: Novo plano golpista expõe riscos da acusação oca e da dosimetria&nbsp;&nbsp;UOL Notícias",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmk4OHhsNW16ZVV3NTZ2OUR6TERfMGthMHBwYVFsYzFwbUtqNXZoc2Q5b3EtSTRDZWp1bG92cEJmUGlqcW1JUWQ5MUxyUWU2TWZicTZLRkZjZVluVmpvRTdGd3JrenoySkJDdDZmQ0dNMEVrQ3VnVWxwQm9LM0p3UzFQTE5BZjNVOTBaalRNbjhTTGNzMTJzeUFJRXRDalhtMS1CMC1rRXRmZmhJcXVXZWRNVnVPeUlYZktRZHdFOHB0ZHZKUTVQTVQ5RHpDTFBWTnRtLWtJMXRFQdIB6AFBVV95cUxPamx0R0xxb25sWTkyLVhyT1dVNGlkVjBtZXY1S1d4ZTFpVHhrUkN1V09Dc3ZWNDlFMGpUTF91ZlRFQ3YwNFE5enBsbDNHcWlHeEhsZ29nQ1cxWjRIVmV2bURneXFYblpFeDN5NFltTDNZdWN0clhVQzJ6eEt0ZnJBd1NUTi0zYUJES2FseG9GenlyaE10U0h0eEp6TEdzYXFia3IwWkFnbzVIVkZRcjg0a2RzY3VqQ3VtUG1FZVFUWlRKN3VaXzNJZ2didTlKdS14ZHBDV2hFMUlqV2tnM3dmN2g1X1lKR0Y2?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0aa089266651",
-      "title": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone - G1",
-      "published": "2026-12-24T07:00:01+00:00",
-      "summary": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone&nbsp;&nbsp;G1Pressão estética na adolescência: limites da cirurgia plástica&nbsp;&nbsp;guairanews.comLipo e silicone na adolescência: especialistas alertam para riscos e recomendam esperar&nbsp;&nbsp;Rede Onda Digital",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXdjM25JQWlGYnlMN3ZkRlBHSDlsa0FPZXJfckM3QU9oX1NMMW1iRFN3YW9OUlYzLTFQM21tVmQxYl9jVVducDJZVnlQNllrQjZRM0tGS1FTbFJHOTBHSTR2amViNU81Y3pEOGdYUFJYN1ZuRWtUem9lck5Pck56T3k3Q0ZvN0Y0b0xpenM1WHljQkxBMHR5WjN4cktWbGZzZ1YzZzBVWE9STi02MmEzMDNjdEMybXBkN3c3X2JMZmhLR3ZhUEcwMXljVTJhTVJ5NlJ1QzExRjNpNW5i0gHrAUFVX3lxTE1zRzIwMTg2YjVNODZTdGFfZ2JwT3RKUk5LMFVQWWdibXdIclg3WFNsWUF3UGRnMmhxbUMweTFaWnk5blNsNTBkWThhT0JkYmRvOGdtZW9FdHk2aEI2NW13dEtwWERLRnQ0SDBiZ0lVbmtrRzRrb2RlQzQtTTBZMXBzVUw1NmFiZmhSOW9sUnVscW8yUlpQVklobnVwZlcyaWlRYnJXSXBpOXptckpubGV5ZVAxZHBGWjFuRko3aVZhckpwU2lOTE1JZFM4azFVTUFub3pCazZPVjRNOUxBd3ZpcXZOQjlzaEVzaFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fca5e24bfe7c",
-      "title": "Pesquisadora levou quase dois anos só para colher as flores de uma árvore do Cerrado e ajudou a identificar uma espécie nova para a ciência - Portal 6",
-      "published": "2026-12-24T05:35:15+00:00",
-      "summary": "Pesquisadora levou quase dois anos só para colher as flores de uma árvore do Cerrado e ajudou a identificar uma espécie nova para a ciência&nbsp;&nbsp;Portal 6",
-      "sources": [
-        {
-          "name": "Portal 6",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdmd6QVhTYWVib1NnNTJrekNBYWt1clJOWDNGQUFoUmhjQkZjRzNsbkNDMTNfVnZ2dm9oZjAyX3hSZ2pYbHpvWndnR0x0NFlhYllyQ0RnUFNTRW5jMmV1eUhlTnNEOE05RTVYYnMyOE13enFzcHdycDhtSUpEYjg4dlVMbnl2NlFrQ01PZ1lNRkFvTTVOMnpSdHVFLUlxUVFNeC1paVJxcE5qaGRQUWpQOFZ1UWlzT0t6NkVILTdVaW9GaldGVGFOck8tMGY4MGpHMHRzc253YjNkSk5TU1UybDNEQmxMeHM1bURJakdIUEJGYS1SNWFZem9teTRncFd0WjFRXw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cd1f596bba5e",
-      "title": "Mais lida do R7 em maio: menino de 8 anos faz descoberta e muda teoria centenária da biologia - R7",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "Mais lida do R7 em maio: menino de 8 anos faz descoberta e muda teoria centenária da biologia&nbsp;&nbsp;R7",
-      "sources": [
-        {
-          "name": "R7",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTk1wX1BSRUM4RjZkdHloVkwxcmNkYzNrN1NxNXpYaXhQbEJudjV2cGJKQkVGbzhMY0V2TnJxbXlraW5ZbUFfcU91dlo0dTRHYmVOLXF0eXc4Rk1vOE5uNTNmeXdYRFZqOGMwZ0dTLVJJNC1UY3FCR0VBcjRfMVNiSTU4YjhISkhxbDlMc1BBRkJ6WjhvcGw1ZjJ1Rk80RldlZFliMXdld0U0WWQxLTBINVBPWTBtRWdWVFNDSk5Yd0ZTb1U2bVU5OEJOb19CeGM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ffe8e1be468a",
-      "title": "Peixe-diabo-negro das profundezas é mantido vivo em tanque e surpreende pesquisadores ao engolir outro peixe diante das câmeras - CNN Brasil",
-      "published": "2026-12-23T23:03:38+00:00",
-      "summary": "Peixe-diabo-negro das profundezas é mantido vivo em tanque e surpreende pesquisadores ao engolir outro peixe diante das câmeras&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOWhycGl1SGdZNEI1Zk1nOHRwWEVzUG9WdmxUS2ZsWDdfcEQ3eGppcl9oZmZKWHh3XzNhN3BPS2dOZHFhSkFVc21YU09pSmRpMlMtQW9ZN1cyNDk2M0JuOGVjcXBsOHZic3FYcUpHd0NXSjN3Q3FxTmZ1cmtzbDExdFViVzdCUXhaamRIM29pWS1kUkJWQU1NNUJ6YWNxSjJtNy12dHB6dTJjblZCX3ZGTTU0MVJkV3gzWXNlQkd3dFdMM2hxUkIxLVBGcG96bThkaHVFWHJ0cWFzZTZoaEhOS3AzRnpmaW5BZ2xuQ1RnZVNKcmZiWVpzWA?oc=5"
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTnJ5SkdMaV9aVjkyMTRLSlpWN3l1aGc0MnY0d2ZUR2R2ZW5UVERtT1RrdXRQQU16czBlTlpPRGc3dENEWUluUkQtcmd3NU04eS1TUU15d0tQeEdLVlJFUjdWZFNIMVA3VllkMHdpQ04tLThjcGRpVFBQcTlLM1NFTWdfSEFIOWxhOWxfbWdxZWJPYmVBSV9ZbFRTOFdQT1hWWlIxZjFSamZsR05sUnRsUHpadU9UdFRSVURvX0kzdWE4WHhMR1Q5RGdqVQ?oc=5"
         }
       ]
     },
@@ -258,30 +270,6 @@
       ]
     },
     {
-      "id": "112809711c4f",
-      "title": "Josias de Souza: Novo plano golpista expõe riscos da acusação oca e da dosimetria - UOL Notícias",
-      "published": "2026-12-23T15:30:26+00:00",
-      "summary": "Josias de Souza: Novo plano golpista expõe riscos da acusação oca e da dosimetria&nbsp;&nbsp;UOL Notícias",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTnJ5SkdMaV9aVjkyMTRLSlpWN3l1aGc0MnY0d2ZUR2R2ZW5UVERtT1RrdXRQQU16czBlTlpPRGc3dENEWUluUkQtcmd3NU04eS1TUU15d0tQeEdLVlJFUjdWZFNIMVA3VllkMHdpQ04tLThjcGRpVFBQcTlLM1NFTWdfSEFIOWxhOWxfbWdxZWJPYmVBSV9ZbFRTOFdQT1hWWlIxZjFSamZsR05sUnRsUHpadU9UdFRSVURvX0kzdWE4WHhMR1Q5RGdqVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3db8beaa6109",
-      "title": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet - O GLOBO",
-      "published": "2026-12-23T14:30:13+00:00",
-      "summary": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet&nbsp;&nbsp;O GLOBOViver mais não é viver bem: 35,4 anos separam o envelhecimento entre países&nbsp;&nbsp;jornaltribuna.com.brEstudo revela desigualdade global no envelhecimento e doenças&nbsp;&nbsp;Correio do Povo PenedoEstudo global revela países onde o envelhecimento é mais saudável&nbsp;&nbsp;Euronews.comDiferenças na saúde durante o envelhecimento alargam-se para 35 anos, revel",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMjVEdHZfeDYxdlhmWXBpZlpkeWhhbXE1S0pHZFVYbEduenhWNDFxdVpsRDRDWjZWQnZYb19CYkFQMThtZ2g2eDVuODlTMVNIVTF0Q29JbVhCUHNiNEU3ZmdRdXpFZ2d4YjhTYlZaR1JFdTlTVVkwb3QwWEpsdUV3eXJhZnZnOWoxTUxmRllTdnVIRjZGdVBZWWdWemN5QlRycXBFSlNxT25mWVRlY0d4eVhkeFNHMk03a0N1S29QMHZiN0tKOEFnaGhaQ1Vrc19Pb1RkdGgyaV92WmNWVkctOXdaNkhCOTA2RVZOWWVvaWYyMEpwdE1LQklMY1ZkZ9IBjAJBVV95cUxQZEc5ZDZ0LVVYakpSbW1XVEJJd1FIVlR0R3VNYkNjSm1BN2dTY0x1aWY0XzFrWGJxSUtlaVFWZzljSXNENkxPZXlVZHgzRWRqLTViNVgzZkFpRTBDSllqYUJlUHhYY1hNMWRia2Z5bjh1aExjRC1sM3FfbDJPUG52TUZxbUdGdURJWDFBUmhqSy1veEtHY281M29uTnFjbVZGMkNsQ3diT3Z3aTBOSy1PUEVYUVRuR0JTYTczSGtuOUZMbVktc1BZblVKUmFLRmVUYkt0ZnFJYW9wbThaa19lQWdudXBacEsxU0xJWlJKLVRqUWhvaFhsSHhHZVp1OFl5NXFCZUZNNDZ4TkRl?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2a8ff99d5856",
       "title": "Andar rápido nem sempre significa estar com pressa: a psicologia explica o que isso revela sobre a sua personalidade. - Minha Vida Saúde",
       "published": "2026-12-23T11:06:12+00:00",
@@ -294,22 +282,10 @@
       ]
     },
     {
-      "id": "588faa6a57b5",
-      "title": "VÍDEO: Onça é flagrada em habitat natural durante estudo sobre queimadas e mudanças climáticas na Amazônia - G1",
-      "published": "2026-12-23T08:35:49+00:00",
-      "summary": "VÍDEO: Onça é flagrada em habitat natural durante estudo sobre queimadas e mudanças climáticas na Amazônia&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm5uczdkN2FCM19LQkxXRElvUkM0NFRKZEVHaTJNMm1uSTFYTXZLRmVpQzBlWkFpSFkxLUtmZ0o3RVN3cTd0RGhOUjRtNVh3V05rNW9IOWtrN2FxR0pJVVg2YkgxVnN0d3o2cFpSTVBsZEktc0liVFZSSVRobzdodlRab0ZLOVl2TDRNS0p6M1pWU205LVNTcHFjeUZZdHl0VHVobWRyUlJTQXZfeHVBcWFGQ2tSVVNvSTU0X3Fld0x6RHJnN1NOYmg3THlXaXdiQUc0cnltWWJkQ2o4a0NVZlcwR0oxRjJEME5CRVg0RDYwd9IBgAJBVV95cUxOeHFEWUNnS0Njd1lMeGlXcnJfcnN4ZER6QU5oQ1ctZm91bW1OTjA5XzNVMW9QWnNwWi1wV2lnQ0x0bzVOZU1TX3c0eG00ejVmSHJnNW9pNVhDOGhQSEc2N1lnMlpxZGRWblpWcHNmdHdUdGpNbXNRQi1DS0c3V3d1X0JJdzAzT3RQMUF5ZFp3R1J0ekZpQ3pNUlRyN3k0WUZ2S2d0R0tsSnM3dk5JQmNnQ3ZNMVl2M1VHYUxLbUVBaHZBcFBGSHR4S3FIdkZ4Y05DSnNRaDJndWJSMkdYZWNEb2pLQm1aMEllWTBnYTZibzZUdkVUWmtHQjhTSXNpQTNX?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5ea7d48db71d",
       "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva - BBC",
       "published": "2026-12-22T16:01:30+00:00",
-      "summary": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva&nbsp;&nbsp;BBC29 avanços da ciência em 2026: Retrospectiva do Bem SNB&nbsp;&nbsp;Só Notícia BoaOs 5 avanços médicos de 2026: das novas canetas emagrecedoras a uma revolução contra a psoríase e a cegueira&nbsp;&nbsp;VEJAVacina sob medida e edição genética marcam 2026 na medicina&nbsp;&nbsp;SpaceMoneyPesquisa Nacional de Saúde 2026: da produção de dados a inovação em saúde&nbsp;&nbsp;Jornal Tradição Regional",
+      "summary": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva&nbsp;&nbsp;BBC29 avanços da ciência em 2026: Retrospectiva do Bem SNB&nbsp;&nbsp;Só Notícia BoaOs 5 avanços médicos de 2026: das novas canetas emagrecedoras a uma revolução contra a psoríase e a cegueira&nbsp;&nbsp;VEJAVacina sob medida e edição genética marcam 2026 na medicina&nbsp;&nbsp;SpaceMoneyGestão em saúde e os aprendizados de 2026&nbsp;&nbsp;Saúde Business",
       "sources": [
         {
           "name": "BBC",
@@ -345,23 +321,11 @@
       "id": "330b05039419",
       "title": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização - JM Online",
       "published": "2026-12-21T21:34:58+00:00",
-      "summary": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização&nbsp;&nbsp;JM OnlineVacinas contra a Mpox acabam no primeiro dia de vacinação em Uberaba&nbsp;&nbsp;G1BH recebe novo lote de vacinas contra mpox e retoma imunização na 2ª feira; veja quem pode receber&nbsp;&nbsp;Hoje em DiaMG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasUberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha Uberaba",
+      "summary": "Vacinação contra mpox já começou em Uberaba; veja como funciona a imunização&nbsp;&nbsp;JM OnlineVacinação contra Mpox em BH&nbsp;&nbsp;G1BH recebe novas doses de vacina contra mpox e retoma imunização na segunda&nbsp;&nbsp;Portal do HolandaMG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasMinas Gerais recebe vacinas contra MPOX e inicia distribuição&nbsp;&nbsp;R7",
       "sources": [
         {
           "name": "JM Online",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm14VHM0YjEtUHhKdXlxeGFSQVVwRVZlSkNmZGJhUW5oRk1Ib3JPakFkVVppeU4wNmpBQ19BYmE5UEJ0c2NFajQ2TnZoM01PbFlOeTMzei15T1owYkptZmdJTDlPeHVmM2NrV0hBX1pIU1Zta1Z4LTNway1taE84OXNZTENXal9fVVRZdmZGZy1kRjluZUZpTkwwaFd5cFRWQVpsT2ZwY29zeHRUbFUyVnBvLTlGd9IBvgFBVV95cUxOVlRQYW5DSHl0aWllUi1jMVAwVHNxVS1fTWN5dVhzS1BRa0pTQXBLZGhSY2I1SmloVE9zUVhoa0R3ZFRfOXlSRWVnUHI5dmZLZlZiMTEzdWk5Si1KUFZ0SUdVaW44T2FtYXhEQ21ybVREcmF2MUpUa1pnb0dXUzV4SUZ1cHFKZWYwbkppa2Y2YkExbFlzTGlPbk9rYkxVa1pNRGdaRmxtd1NLakpUa2RJYWFSNTUwRXRWOGdNVlV3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b4c084c46d36",
-      "title": "Tela, insônia e zolpidem: por que a Gen Z sonha dormir em 2027 - UOL",
-      "published": "2026-12-20T08:40:00+00:00",
-      "summary": "Tela, insônia e zolpidem: por que a Gen Z sonha dormir em 2027&nbsp;&nbsp;UOL",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0d3bTd3dzc4UlNTZmZmMGFTeVJ5N1dmNUlybFZyd05aZmVHV1lyUVl4MFlGNUxqaXhHMk01dFpDUTAydXFra0s1MEk0d215d3FqSzVMU3FPUHE2TjFpc0RNc1pZb3VHMmFmcnNYc1NMSlVERDJwNFdKOXBqSFhqUjRKazg1bV9MX0Q0bE9xVDd0N0VSRlR3aTl1U1VBNTJQcy12TUcwTlNPX3Vjd09OQk53M1lueEtSWHZMOGRVVGk?oc=5"
         }
       ]
     }
