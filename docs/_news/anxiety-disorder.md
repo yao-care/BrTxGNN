@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 35 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 37 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>35 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>37 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (35)
+## Notícias relacionadas (37)
+
+### [Festas de fim de ano podem agravar medo e ansiedade, diz psiquiatra - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxOM210T29HdGtfVHRGdFN1NDluQkYybHFnZWpfV29rSHdDZG9QTHZJSHB4TE1rOTh2SmlXbl93b245T3ZwNHRfdENHeWJBV1RESHpRZkpXQmJmNGt6WkFmUkQ3UnBob2wxRV9EcHdaQmZXYkhROVVqMVZrS0hsRmx4cTFQQjB2c3U3Y2J0czdaUGhtMTFNQzlfeW9CendWZVQxM05wQTg4TXdXdWppSXZra0hsT2MySG5FR295OVRB?oc=5)
+
+2026-12-24
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxOM210T29HdGtfVHRGdFN1NDluQkYybHFnZWpfV29rSHdDZG9QTHZJSHB4TE1rOTh2SmlXbl93b245T3ZwNHRfdENHeWJBV1RESHpRZkpXQmJmNGt6WkFmUkQ3UnBob2wxRV9EcHdaQmZXYkhROVVqMVZrS0hsRmx4cTFQQjB2c3U3Y2J0czdaUGhtMTFNQzlfeW9CendWZVQxM05wQTg4TXdXdWppSXZra0hsT2MySG5FR295OVRB?oc=5)
+
+---
+
+### [Ansiedade Infantil: Como a Cultura Maker Pode Ajudar](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MNVdWT3Q3Mk1PTUpLTnprbzJWeDBQU0tFVTZRM1pfN3B4ZnJtVkFXTDh3NFBpRzhGRDE1SjVURXFTbEFZR0ZPWDFjc3VYLUw3LXlKdGxBYUVRT0JfNW9RSUJ2SHQ5Wk5BeXdRbWNKOEoxVmI4WFE?oc=5)
+
+2026-12-23
+
+Fonte: [Educacional](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MNVdWT3Q3Mk1PTUpLTnprbzJWeDBQU0tFVTZRM1pfN3B4ZnJtVkFXTDh3NFBpRzhGRDE1SjVURXFTbEFZR0ZPWDFjc3VYLUw3LXlKdGxBYUVRT0JfNW9RSUJ2SHQ5Wk5BeXdRbWNKOEoxVmI4WFE?oc=5)
+
+---
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>36 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>38 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (38)
+
+### [Festas de fim de ano podem agravar medo e ansiedade, diz psiquiatra - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxOM210T29HdGtfVHRGdFN1NDluQkYybHFnZWpfV29rSHdDZG9QTHZJSHB4TE1rOTh2SmlXbl93b245T3ZwNHRfdENHeWJBV1RESHpRZkpXQmJmNGt6WkFmUkQ3UnBob2wxRV9EcHdaQmZXYkhROVVqMVZrS0hsRmx4cTFQQjB2c3U3Y2J0czdaUGhtMTFNQzlfeW9CendWZVQxM05wQTg4TXdXdWppSXZra0hsT2MySG5FR295OVRB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxOM210T29HdGtfVHRGdFN1NDluQkYybHFnZWpfV29rSHdDZG9QTHZJSHB4TE1rOTh2SmlXbl93b245T3ZwNHRfdENHeWJBV1RESHpRZkpXQmJmNGt6WkFmUkQ3UnBob2wxRV9EcHdaQmZXYkhROVVqMVZrS0hsRmx4cTFQQjB2c3U3Y2J0czdaUGhtMTFNQzlfeW9CendWZVQxM05wQTg4TXdXdWppSXZra0hsT2MySG5FR295OVRB?oc=5)
+
+---
+
+### [Ansiedade Infantil: Como a Cultura Maker Pode Ajudar](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MNVdWT3Q3Mk1PTUpLTnprbzJWeDBQU0tFVTZRM1pfN3B4ZnJtVkFXTDh3NFBpRzhGRDE1SjVURXFTbEFZR0ZPWDFjc3VYLUw3LXlKdGxBYUVRT0JfNW9RSUJ2SHQ5Wk5BeXdRbWNKOEoxVmI4WFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Educacional](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MNVdWT3Q3Mk1PTUpLTnprbzJWeDBQU0tFVTZRM1pfN3B4ZnJtVkFXTDh3NFBpRzhGRDE1SjVURXFTbEFZR0ZPWDFjc3VYLUw3LXlKdGxBYUVRT0JfNW9RSUJ2SHQ5Wk5BeXdRbWNKOEoxVmI4WFE?oc=5)
+
+---
 
 ### [Qual é a idade do seu cérebro? Em jovens com ansiedade, ele pode parecer mais velho](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUJ0SVFKVWdEUER6UkFWa1RLT2pNUE9kMUZkajBaYjJaT1BORWI2cjk3bVRGN0dyVFBlRHJ1SWY3WmduN0xwQWM3Q2x1c21GbFNTWTR6QTdiY183cGFnSEo3ZkVtM3BMZ2Q4QzRBWXcyN2FRUmJ4TEhQWmJlOV9EcEd0c3JhTTJmd2U2MnRQVTRmU0c4T3NneXJial83OTF4VlNIcnFYbzJzWGN2?oc=5)
 

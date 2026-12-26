@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Inclisiran. 9 indicações previstas."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Inclisiran?">
-<strong>Inclisiran</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
+<strong>Inclisiran</strong> tem atualmente <strong>3 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Inclisiran com as not
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
+
+### [Tenha cuidado com doenças autoimunes, incluindo a síndrome de Raynaud, que pode causar gangrena em climas extremamente frios.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1QVjJ6RnlidTIzQWhKOWtvX01LX0Jrc0hyTEJZbEU4dlhaV1FYN05UUEVfbzZYLWw4VkpMV0M4LWktTzBSS2U3WnRMSlU0UFU3Sld6M0NLbFVkZ3dXUkRvZTcyRDcyZExtSzc1cExDd09KY0NnSE00OVNYRk1pUjRiUTZpRWQ3WmRQU2hvMWVmbXBxWGloNmozQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">síndrome de Raynaud</span>
+
+<span class="news-basis">Relação: “síndrome de Raynaud” → indicação prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1QVjJ6RnlidTIzQWhKOWtvX01LX0Jrc0hyTEJZbEU4dlhaV1FYN05UUEVfbzZYLWw4VkpMV0M4LWktTzBSS2U3WnRMSlU0UFU3Sld6M0NLbFVkZ3dXUkRvZTcyRDcyZExtSzc1cExDd09KY0NnSE00OVNYRk1pUjRiUTZpRWQ3WmRQU2hvMWVmbXBxWGloNmozQQ?oc=5)
+
+---
 
 ### [Dedos que ficam brancos e depois roxos no frio ou no ar-condicionado: o que é o fenômeno de Raynaud - Tua Saúde](https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0I1dmRTQndwcEtGaWNoc04yZVdGbnJ0R05sSUllZ002X3Z0M0tQazJqRUp3d293bFdlUmNIell3Q19UYjlHbjlOcWhPakh5RmIyQjd4cE9CLW1hY1FGZzNuLXF4bWdjOUpHZExsWEtWb0FGNk5VakY1VkgxTGpOQTZGcjhwTWdBNWVXYmEySl9FNzlSS2lHT2Q5MA?oc=5)
 

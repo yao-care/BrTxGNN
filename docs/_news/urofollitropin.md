@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Urofollitropin. 9 indicações previstas."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Urofollitropin?">
-<strong>Urofollitropin</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
+<strong>Urofollitropin</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Urofollitropin com as
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Tenha cuidado com doenças autoimunes, incluindo a síndrome de Raynaud, que pode causar gangrena em climas extremamente frios.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1QVjJ6RnlidTIzQWhKOWtvX01LX0Jrc0hyTEJZbEU4dlhaV1FYN05UUEVfbzZYLWw4VkpMV0M4LWktTzBSS2U3WnRMSlU0UFU3Sld6M0NLbFVkZ3dXUkRvZTcyRDcyZExtSzc1cExDd09KY0NnSE00OVNYRk1pUjRiUTZpRWQ3WmRQU2hvMWVmbXBxWGloNmozQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">síndrome de Raynaud</span>
+
+<span class="news-basis">Relação: “síndrome de Raynaud” → indicação prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1QVjJ6RnlidTIzQWhKOWtvX01LX0Jrc0hyTEJZbEU4dlhaV1FYN05UUEVfbzZYLWw4VkpMV0M4LWktTzBSS2U3WnRMSlU0UFU3Sld6M0NLbFVkZ3dXUkRvZTcyRDcyZExtSzc1cExDd09KY0NnSE00OVNYRk1pUjRiUTZpRWQ3WmRQU2hvMWVmbXBxWGloNmozQQ?oc=5)
+
+---
 
 ### [NIFTY Spot: Do You Know TWAP? [TWC] para NSE:NIFTY de ARGunaSundar](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGpLekFSRVNmaThRSHFmbUY0dGMxN3R6T20yblVLNE5PbWZxUnAzaDhLaHdpN3ZTUHRva0RBOVhZOElqZ3hRV0dfWjZndFE1c19pX0E1VVJ3eXZtYmZWM2dpcGtCNmgxaE1iam1DY1JtdmZhM3NiVnNoUGtCejFVYzhTUkVMbjQ?oc=5)
 

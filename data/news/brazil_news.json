@@ -1,19 +1,43 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-26T13:36:02.262674+00:00",
-  "total_fetched": 88,
-  "unique_count": 87,
+  "fetched_at": "2026-12-26T22:14:51.373257+00:00",
+  "total_fetched": 92,
+  "unique_count": 90,
   "health_related_count": 30,
   "news": [
     {
-      "id": "bc80503ba665",
-      "title": "Todos a Bordo: Por que ligar radar de avião no solo é risco para quem está à sua frente? - UOL Economia",
-      "published": "2026-12-26T13:03:01+00:00",
-      "summary": "Todos a Bordo: Por que ligar radar de avião no solo é risco para quem está à sua frente?&nbsp;&nbsp;UOL Economia",
+      "id": "2f963a35aac5",
+      "title": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor - O GLOBO",
+      "published": "2026-12-26T14:35:55+00:00",
+      "summary": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor&nbsp;&nbsp;O GLOBODezembro Laranja: especialista alerta para prevenção e diagnóstico precoce do câncer de pele&nbsp;&nbsp;D24AM58% dos brasileiros não usam protetor solar no rosto diariamente&nbsp;&nbsp;SBT NewsCampanha busca conscientizar sobre riscos do câncer de pele&nbsp;&nbsp;Agência BrasilCirurgias para tratar câncer de pele sobem 61,8% em três anos&nbsp;&nbsp;agenciasp.sp.gov.br",
       "sources": [
         {
-          "name": "UOL Economia",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmhadGJCLWxlZHFZaWEtbTVhUVRjeGFkMER3UC1WNXlZT2tvd2pjS2p3OXRsQVEwNDgtMGZyaVNHMy1fX3VkMkRMWG1MYThFSDZXUnRHQzJUaGNNQTZPOEZYRFlCTTJHZ0xkV1kxamU1ZGdZaTRmWm11TmduOEUwZHJaVFBaLWprVnkxU3ZBdkRHOWNmeElwUjFKMmx2TkZnWFFScTJPVWNlRzhnOEN3YVpzYldvZnlNaTZvVm50eW9JOTZTUGNvSlhTMjdZNEs1Ylc4?oc=5"
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSm1hNldxMUR5dURMczFLMmNBNmdhNUlQZ0lWcjFUMzVGbDRJNzVfZ0c3SWVlb2xKSmlObk1FdEJUZTdEbkRlbHVWaWxuNzZtTE56ZFE3azZ3dzd1MG5rS1RLVDZhc0Rmc0hXaW9aQkFXZzdWZG93bWRfTFJLN1NmeGRuX1BoVFBIZUNyaXRLbHVOeVE3dXpOaEVPR0xtZW5hT0FwbkdkRVgwUlk3eURxODdWOVBPVHhpcVVUYWZIaS1jWG9RWW5mYjAzS0ljSDky0gHfAUFVX3lxTE5keFZIZlRUUTczNmloMEhjZVZNdVV4S3ZzTkdWdFRnVHJhbUUxcWUtMGVuaE4tLWFsa2hNVUR3M2M0bVRJU2JkdFpaOWp0UG9uSFh0bWNiX2ptbWkxN1plT044S2dXU0dVTGpvMGxSSzZNa2xGbkZCYVh4NnZmcUk1NkloZjR0M3A2OWptd3E1U1NjdlVFNDNiNXVHN0NKZmZwQ3VGR2xSSHkteXpheHN6M2ZTMEx1aXJUR3Q0aGFkbl9UV2s2YzhhZm9ZQjBIdDZCR04tb3JvRTY3MDlFT1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5343dc6c7870",
+      "title": "Mudanças climáticas potencializam El Niño e ampliam riscos para Mato Grosso do Sul - Midiamax",
+      "published": "2026-12-26T11:20:00+00:00",
+      "summary": "Mudanças climáticas potencializam El Niño e ampliam riscos para Mato Grosso do Sul&nbsp;&nbsp;Midiamax",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1gwaDNuQ3NoMFVNOUVpOXZKTTBlZG1TbmFzN2FXeVNjQ0owZzZuVnhhU3hmWmhhWXdlT1NDMVBxRTViUVJQRHdBM1B3TkgtVHNmc0xlQ2hwblZrWng0MjBYbk93Z1UweWxXdEppMUU4VjhBcDYzNnNYZ0FPWnR0VVY5ZUNGWE5sQUc1RHY4VmROWmxoQ0l5Y3FaNXU0RDhzY2J2aE5ZZ1RVcXliNUhVMkZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cb9f156083f6",
+      "title": "Felipe Isidro, professor de Educação Física: \"Uma mulher de 45 anos deve levar cerca de 7 segundos para se levantar cinco vezes de uma cadeira.\" - Minha Vida Saúde",
+      "published": "2026-12-26T10:12:43+00:00",
+      "summary": "Felipe Isidro, professor de Educação Física: \"Uma mulher de 45 anos deve levar cerca de 7 segundos para se levantar cinco vezes de uma cadeira.\"&nbsp;&nbsp;Minha Vida Saúde",
+      "sources": [
+        {
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tM2JVbjJCeUU1R2F3Z3Q2NTN6a3VISXZZTTNoekwwSUNSbzA3b1lOQy1iT2kxSy1QRkp5RUZRQ1BOc2ZkZmhTMWYwM2IwYWNBcTdWLVlSdDRXakplY0xJVtIBZkFVX3lxTE1SeER4OEhESERTdTFxdVB5WU0tbkhxdG9udUdpWk1jTTBFQXE1RXdRb1JTU0k2VGEyTEI1NW0tVXdiYmJtSjFkb0p3ZDNocGFoeHM5dTZybExsbnIzTl94a0I1QXFNdw?oc=5"
         }
       ]
     },
@@ -66,10 +90,22 @@
       ]
     },
     {
+      "id": "f43e173b939d",
+      "title": "Fenômeno raro altera nuvens altas nos trópicos, que surgem mais à noite do que de dia, e cientistas alertam para risco maior de calor na superfície - Diário do Litoral",
+      "published": "2026-12-26T02:23:00+00:00",
+      "summary": "Fenômeno raro altera nuvens altas nos trópicos, que surgem mais à noite do que de dia, e cientistas alertam para risco maior de calor na superfície&nbsp;&nbsp;Diário do Litoral",
+      "sources": [
+        {
+          "name": "Diário do Litoral",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeVR4OHQ0b2VmUWhOcVUtVUxhOWQzX0F5RDVTXzVIM090WEhpd2FqWDcxMkxwTFdjMFdROHpHWVRGMXEtWmtYZ1hOVEtyVGlNZXRKT3oyR0ZhN2R3cWJ5Q2Jid3pfLUhmWmZKX2dKWmVZajRCMHZ0VGZkczNiSVpiT1N1aG1GeEhwVjlmWFZNLVhPazY5SDBJLXBjcERMRi1xWUJiamZ6R3RxTWp4Y192YVFFUFYxTjJNaG44VlhLaUxZR2VqU1gyNzlESlV4MnhXclY5eWRDbC1CY1FjclI3TFNKMjB1WXAtTTBNczJFdmYyRGIyWC1Da0Z1MjJaeVpCZ25LLWpJQTFqc05GNmtFV243NFVqdw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c3941429683c",
       "title": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados - G1",
       "published": "2026-12-25T23:22:14+00:00",
-      "summary": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados&nbsp;&nbsp;G1Mpox: notificações sobem 35% em cinco dias no Maranhão, e São Luís concentra 67,7% dos casos confirmados&nbsp;&nbsp;O ImparcialMaranhão tem aumento de 35% nas notificações de mpox em cinco dias&nbsp;&nbsp;Imirante.comMaranhão registra 238 casos notificados de Mpox&nbsp;&nbsp;John CutrimSão Luís concentra 67,7% dos casos de mpox no Maranhão&nbsp;&nbsp;Jornal Pequeno",
+      "summary": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados&nbsp;&nbsp;G1Maranhão tem aumento de 35% nas notificações de mpox em cinco dias&nbsp;&nbsp;Imirante.comCasos de mpox crescem 35% em cinco dias no Maranhão&nbsp;&nbsp;G1Maranhão registra 238 casos notificados de Mpox&nbsp;&nbsp;John CutrimMpox avança no Maranhão e vacinação chega a Balsas e outros 22 municípios&nbsp;&nbsp;Diário Sul Maranhense",
       "sources": [
         {
           "name": "G1",
@@ -90,30 +126,6 @@
       ]
     },
     {
-      "id": "5975bb88136f",
-      "title": "Parece decoração de Natal, mas é uma árvore de estrelas registrada pela Nasa no espaço; veja em detalhes - CNN Brasil",
-      "published": "2026-12-25T19:51:38+00:00",
-      "summary": "Parece decoração de Natal, mas é uma árvore de estrelas registrada pela Nasa no espaço; veja em detalhes&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVYzaVNlSzNYVzJBdnVfRDJZVTVVMmc1MWFyYTZteWdOQU8zOXY1TW9acXE1ZllNeUducC1mT3l2NThkYlVtYUVLRXlzMkt2dDVVR0F4R05KVDhxUEJfWGdENk82VWlYQktTM2pZdy1nR2liQVZ5V3gxa1BoRGxaemxPVE5JMEpkVnpEVzFSRGpuSXpDNTR5akJHeE5hME5BeGtmVGFLVDk1ajN5VVVGZk1CU3J5NGt1Vmc0d3VTeEUxcHlUaU92cGIxaEFlVkQ1Zm1leGdmMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d425bc49959b",
-      "title": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes - O Dia",
-      "published": "2026-12-25T15:47:13+00:00",
-      "summary": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes&nbsp;&nbsp;O DiaVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "O Dia",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdjRtdGFFVkdkVno3dzVOOHlxcVJLWFdROXQwN2NPNGZUYWhHSXV3cVZLcW1JYVlDVDJJSjNNZEFXTERDN0dDbWZ6cFNqT1BKU3ZJcmQ5MmR2cHRKLTFyR2VUUURVRG1aTEVUSEZzN2hscTJ4VExyMVB3MjBZMTBGaUFmX1FLX1BfcjhCcFZYLWZuMjlNWjgwWGRReHJGTExsZ1RTa0VwS2p0dE5UeUs4akVlVlBfZ0VRZGxZTtIBwgFBVV95cUxNQVc3M0dfT3VxS1llZGpJblZ4LUNDZzNBNUZGZmF2clF0cXJqVks2Wkp5SFoxMUdkUl9HZWxSYkZ3TURvSnBSbkVBekdvck9lSnlubTMyaHpGaHkxcjhsTVRXNl9fY3d1S2c3N2M0ci0tVzVSWVg0WTlwRGVVTm1RRWdjbnVPcFRfQjFucjE2V3Y2SWRUek55Rlk2UV9OdHduNTdpa09mTWc3UDJSeEViQk1mRmZmMEc1N0FIZXNBc2ozdw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "28c8876f91c6",
       "title": "Conheça cinco alimentos que ajudam a reforçar as defesas do organismo e afastar doenças - ICL Notícias",
       "published": "2026-12-25T13:40:40+00:00",
@@ -129,7 +141,7 @@
       "id": "2ff70917228f",
       "title": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação - G1",
       "published": "2026-12-25T13:34:43+00:00",
-      "summary": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação&nbsp;&nbsp;G1De 13 a 61 anos: saiba o perfil dos pacientes diagnosticados com mpox em Alagoas&nbsp;&nbsp;CadaminutoSesau capacita profissionais de saúde dos 102 municípios para identificação e atendimento de casos suspeitos de mpox&nbsp;&nbsp;Secretaria de Estado da Saúde de AlagoasAlagoas confirma mais dois casos de mpox; estado chega a sete&nbsp;&nbsp;Alagoas 24 HorasAlagoas confirma cinco casos de mpox em 2026 e Est",
+      "summary": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação&nbsp;&nbsp;G1De 13 a 61 anos: saiba o perfil dos pacientes diagnosticados com mpox em Alagoas&nbsp;&nbsp;CadaminutoSesau capacita profissionais de saúde dos 102 municípios para identificação e atendimento de casos suspeitos de mpox&nbsp;&nbsp;Secretaria de Estado da Saúde de AlagoasAlagoas confirma mais dois casos de mpox; estado chega a sete&nbsp;&nbsp;Alagoas 24 HorasMpox: Alagoas fecha 51ª semana epidemiológica com ",
       "sources": [
         {
           "name": "G1",
@@ -177,7 +189,7 @@
       "id": "cd96f126d023",
       "title": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool - CNN Brasil",
       "published": "2026-12-25T11:30:47+00:00",
-      "summary": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool&nbsp;&nbsp;CNN BrasilTomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo&nbsp;&nbsp;O GLOBOCafé, banho e mais uma dose não curam a ressaca: os especialistas do instituto de saúde dos EUA explicam que só o tempo resolve, e o único jeito de evitar é beber pouco&nbsp;&nbsp;Jornal do BrasilJJ: Como aliviar o mal-estar depois da ceia de Natal&nbsp;&nbsp;sampi",
+      "summary": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool&nbsp;&nbsp;CNN BrasilTomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo&nbsp;&nbsp;O GLOBOCafé, banho e mais uma dose não curam a ressaca: os especialistas do instituto de saúde dos EUA explicam que só o tempo resolve, e o único jeito de evitar é beber pouco&nbsp;&nbsp;Jornal do BrasilRessaca: alimentos que podem piorar os sintomas&nbsp;&nbsp;Correio do",
       "sources": [
         {
           "name": "CNN Brasil",
@@ -189,7 +201,7 @@
       "id": "647e4b1bca2c",
       "title": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos - UOL",
       "published": "2026-12-25T08:40:00+00:00",
-      "summary": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos&nbsp;&nbsp;UOLPor que os mosquitos picam algumas pessoas mais do que outras? A ciência explica&nbsp;&nbsp;Diário GoianienseCerveja pode tornar você mais atraente para os mosquitos? Pesquisa revela resultado curioso&nbsp;&nbsp;BnewsCerveja e cannabis podem aumentar atração por mosquitos, aponta estudo&nbsp;&nbsp;Diário do Centro do MundoPessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo&nbsp;&nbsp;F",
+      "summary": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos&nbsp;&nbsp;UOLVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
           "name": "UOL",
@@ -222,6 +234,18 @@
       ]
     },
     {
+      "id": "5a3c93985e6d",
+      "title": "Como identificar os sinais de que a saúde mental está em risco na terceira idade - O GLOBO",
+      "published": "2026-12-25T07:00:00+00:00",
+      "summary": "Como identificar os sinais de que a saúde mental está em risco na terceira idade&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLU1KQjllcW5YRkV3NjVLX2N0Q1Ywdml5NXI4T0t3NUUtbUc5Ulc5cEhVeHZiRTcyX19ZQzhLZWs0ZjNtbi1QM0pNYlZXMVF3OHFTT2FSbk9xUU05bXN0RnQ2ay13NlBpTVdkNDBSMmY0dVlUSDdQY1pFeXNtZlNudngxWVVteTFvQWl0MEU5VXlJcW0wN2RTVWJwS2xydUFiUEE3ZmR6T2RQZXhmZG5Yek5PWVE1MEx1Rmh2bUpmRUpXY2p3em1NNkZfemNUdWJOTFHSAeABQVVfeXFMUGRYa2F4UGJIQUtxTE92ZHdlZnRna1VTckVtdXNxT1lPMGxva3ZTZDNFWlFkd1JoYWhGcFVrNHg5NFJDSmwyVjRJNW1CcEtBb2dRaGtXWkRyNmdPYlEtQVZpTHVZdXdXdnIyZFBUNFNCUjBzWV9fcE1vY05VMllncWFCeDNKY1hkQ1F6dThtQ1ZfaFlMcVdwTFA2VEhUM1g5YjRlY3h2cTdfNTR1RktnMTBnWF9MUE9WckpFaXltajBfanZJYVZkMDRMUXljWEJ4VXNKckNZQ2hMSUV1WnR1YlA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "6cd2292d1826",
       "title": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026 - G1",
       "published": "2026-12-25T05:00:00+00:00",
@@ -234,22 +258,10 @@
       ]
     },
     {
-      "id": "a65024c17dd3",
-      "title": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo - G1",
-      "published": "2026-12-24T20:01:02+00:00",
-      "summary": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbmVHUlhaLXJrR3ZwVmU5SXo4VGh0LUFjN01PR0Y4RzgtX0RETDBxVDN5V3BpNDhqU1paTFZab09iV3NtdnJwQU1hQWJURlhYVEx1SDVnOWZFMkZuSWhYSHViSG0wUW5MUFEwMWc0TGdiM3prek42Tm1LOHppQk5RUzZHeHJsZnhjVmFSNVhZZHZtdEE4ZWNkT1FmTU54Q3BnYWtJeWdTcmh1YS1pV19xOFpkcTFDdG54U0NYM1p2N0pNR2dQQi13OW5ob2owYWVPZ3dpNHdxMzRGNlRySlZpbmJB0gHwAUFVX3lxTE8yV2JhM2hMXzB1WEJxMllTSnE5UlBqR0hSQnRza3dOaEt1Q25Wb3FXYnFZc1VLX1A0Zzg2TWFnVzhvTlJyblN1UFdLR1FfYm41ZWtQdl9VaC0wV2o1MGF3ZnB2emh1eDFrZTFoNk1FVkJTWW9yamhFbXEySTZnZ00za0NXUi1TbWFTYnAtQXlYOGlpcEItb1NROGh1V0Zua1AzdUxWMTF2dk9acld6SnM2VWFJbW9HUEN4enRNQWdHcmQxMnNHRXczUDI1THJzNXZ0c1pEVFcwYXVEaWxHV1VCWTAxc3gzMWQ3WHlBZHZJUQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "900d23eb01fd",
       "title": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém - G1",
       "published": "2026-12-24T19:12:10+00:00",
-      "summary": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém&nbsp;&nbsp;G1Santarém confirma caso de Mpox&nbsp;&nbsp;G1Nota oficial: Secretaria de Saúde de Marabá confirma quarto caso de Mpox&nbsp;&nbsp;Prefeitura de MarabáMarabá confirma três casos de Mpox e investiga quarto&nbsp;&nbsp;Correio do Povo PenedoMarabá. Os Quatro Registros de Mpox. O Pará e os 21 Casos&nbsp;&nbsp;O Antagônico",
+      "summary": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém&nbsp;&nbsp;G1Santarém confirma caso de Mpox&nbsp;&nbsp;G1Nota oficial: Secretaria de Saúde de Marabá confirma quarto caso de Mpox&nbsp;&nbsp;Prefeitura de MarabáMarabá confirma quatro casos de mpox e investiga uma quinta suspeita; população deve ficar atenta aos sintomas&nbsp;&nbsp;Portal Pebinha de AçúcarMarabá confirma três casos de Mpox e investiga quarto&nbsp;&nbsp;Correio do Povo Penedo",
       "sources": [
         {
           "name": "G1",
@@ -258,14 +270,14 @@
       ]
     },
     {
-      "id": "2d0f01299c63",
-      "title": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros - O GLOBO",
-      "published": "2026-12-24T18:17:22+00:00",
-      "summary": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOMinistério da Saúde reforça medidas de prevenção à mpox&nbsp;&nbsp;Agência BrasilAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsPará confirma cinco novos casos de Mpox&nbsp;&nbsp;G1Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame&nbsp;&nbsp;CNN Brasil",
+      "id": "b079fdddfcd9",
+      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada - Agência Brasil",
+      "published": "2026-12-24T17:51:00+00:00",
+      "summary": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada&nbsp;&nbsp;Agência BrasilVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5"
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNVQXlYMlJXaXcwZ2t0MFVzQmh3NDlMVFpjb3JiZGxnR29GeXNPZGloZGFSYW5IZkN6SkVGd2xKNDd4bkttOXF1MkdLRHlOYmV1LXAzSXNmQW94cHExZ1l6blBVQmMwOWlwOXlfSUxicmU4c3FoLU83ejNFVEp3UTVCOS1HU3UxMGMwcTZ0b3VQMmdYYk9ybllDU1ZsWUI3VzBYR1pFVHdwajRYU3RrdkFyQW15MVoxa0dPRURjUTJodw?oc=5"
         }
       ]
     },
@@ -285,35 +297,11 @@
       "id": "d5cb318ba115",
       "title": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças - Campo Grande News",
       "published": "2026-12-23T22:06:00+00:00",
-      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsBH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)&nbsp;&nbsp;Prefeitura de Belo HorizonteCom alta procura, falta vacina contra mpox nos serviços públicos de São Paulo&nbsp;&nbsp;Folha de S.PauloA saga da vacina contra a mpox&nbsp;&nb",
+      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsBH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1A saga da vacina contra a mpox&nbsp;&nbsp;EstadãoPBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)&nbsp;&nbsp;Prefeitura de Belo HorizonteMpox: com 12 casos confirmados, Alagoas recebe vacinas e capacita municípios&nbsp;&nbsp;TNH1",
       "sources": [
         {
           "name": "Campo Grande News",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUhnMDRXWTFlZjlFYnRpc0pna1BCN3RTb2FwbWdxR2k4T3NMbVY5d1R5ZVB1cWxmYTVjc1M4azZsU3F3YzBoUndMNEROMk9wek9FdGxwYTVVZ05EMHg3czROY2J6LXVsOS1nQmg3c3R3YVNhRWtTSUF1UVlybTJUNEltdHpKN2N3N0FzNFV3UFprVmlLbFd3VmRabW1CQlAxcGl5NHAtLTRKQVVBYUo0SXlvN2drMzNvZ0pjeElDUDk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fd78bf9143f8",
-      "title": "Cura para o Alzheimer? Medicamento experimental desenvolvido por cientistas da University College London renova as esperanças - O GLOBO",
-      "published": "2026-12-23T15:58:45+00:00",
-      "summary": "Cura para o Alzheimer? Medicamento experimental desenvolvido por cientistas da University College London renova as esperanças&nbsp;&nbsp;O GLOBOJP1: Injeção experimental reduz em 73% substância ligada ao Alzheimer&nbsp;&nbsp;sampi.net.br",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMm42dWNLc1JSSzdrVjhVM3BMSmFFNHZBNDZBRkx6UlBaNHFGckJmTnpwWEV2Z3dhcGJXUEtDOUd4LVdfY2xzMTdaa1gwamNROHBEN2JfMFhtTlBCc3BtYjl5YUtOenVPSm13Qm9wUU5GdUlzcmxOU2tpM2xyZ2RTWGRvcDNad0J4MU9RX2RMMjNqaGMxOG5uN2lGRFhpMG1QdmZILWhPczdZNFdWOFJDbGtYT015TFUyT1hoOThORXd3RERxQ1YwRXFZN082QTJLMzZGaVdyYVdSZVkyb3JFdXlveGNfaENMNjFNNXBDdlJLSUxpUXMxd0ZOV1Z2VkFFb3FSM1AyakRYTTVl0gGbAkFVX3lxTFBnbjRGMWR0OVpXWnhFTTU5S3lfb2plRGNQZzcwT1dPTV9QQlRkLUdiWi1XYkhjbDgtalB5QklDOU8wakNwZmxRa0t2OE03Q19hejFfczBvaTRrWVc2R1dkVThGazFKX3dfTl8xaXg5UFJ1M2puUTRBYlp0blZtS29mcFBiUC1LYmhvZ2dkY285SHUwaERfbHVqTnlnSExjc0NBZ2QtRVRsZ0xxOXp1dDBmS0wwQVpKS1E1WkpnZTRwM1hBdFZsRi15eVQ3bVctbHdIeG9lZ2NETm9OcnVHMkFzelE5OWNEYzRoY0NLNzQ1N2hpMEdRdG5DakJyYkQ4Rkh1RDRGd0tpVWtzdnd0T1NDZHZLaUhPSFhnRVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5ea7d48db71d",
-      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva - BBC",
-      "published": "2026-12-22T16:01:30+00:00",
-      "summary": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nd3FMVmFtU2dHR2tZVTdwa2VFeWd5elF2S2ltNUU0YWFnQzFvbGdtc3czOXllazlMUTFaUlZjZkdKeWFiRDBfY0U3aXRhVjZSOFZEUXZwYURGS3dNZ19XNGJQZ9IBaEFVX3lxTE1ucWVYdlh6LXlJMEcwMmx6NzBpM05LelBuZVlPcHMyYXdwUUpMX1RPdDF1aDFzR3Z0VFB2bC03WlRuUldOQ0p0WWRDYVlETWNoTllOS1dnSmMxMmRaSC1sTFVrSDFYdVVj?oc=5"
         }
       ]
     },
@@ -354,14 +342,26 @@
       ]
     },
     {
-      "id": "bda92a4ef90e",
-      "title": "Novo tipo de força é medido diretamente pela primeira vez - Superinteressante",
-      "published": "2026-12-20T11:00:00+00:00",
-      "summary": "Novo tipo de força é medido diretamente pela primeira vez&nbsp;&nbsp;Superinteressante",
+      "id": "ccc3d4825bac",
+      "title": "Silvio Garattini, oncologista de 98 anos: \"Os governos parecem mais interessados ​​em produzir câncer do que em zelar pelos interesses dos pacientes.\" - Minha Vida Saúde",
+      "published": "2026-12-21T16:04:17+00:00",
+      "summary": "Silvio Garattini, oncologista de 98 anos: \"Os governos parecem mais interessados ​​em produzir câncer do que em zelar pelos interesses dos pacientes.\"&nbsp;&nbsp;Minha Vida Saúde",
       "sources": [
         {
-          "name": "Superinteressante",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOHhGV0toYkdTdWdldmVHNHpiQ0F4cHhDTGhBOEkyRWxSd1g3TkxPYTRxODdpWnhweGJtMVlCSWcyd29CWmVOVlhBOUZKQ2NucXk3amhBUFZMUTZDcGVZcDhUNU1BUElvMmpMWGY0WW9xWWhXRldQVzZ2aC01RUFaVDlDeVF1Ym93enJNRFpsTHllWDA3ODBQTQ?oc=5"
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbld4NlRyRDZWT1QtMzZ3dmtSMHVfdFhxQWZLTEZKdU9EcjZOUF93RWV4dXZsallSbkRNSlJ5YXU1aTdUTFcwN2EtbmpfRDdQNEZZMVZFRHR3a1BmTXdfNtIBZkFVX3lxTE9KdUV2T0Y1YU53NS1wcW5jcUJOQzc1dTN2VE5tamF1MUl0S2hCTGQyTFZZby1MaGhhMVYxekFHX1Q4U0ZXSkJxbklmMXdnQXFyLU9vWkN2UUFYek0xeFJmRDVUNWdBQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "772d9685ba81",
+      "title": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger - G1",
+      "published": "2026-12-20T23:50:02+00:00",
+      "summary": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger&nbsp;&nbsp;G1Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsCarnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyGoverno Lula fecha acordo com o Grindr, aplicativo de encontros LGBTQIA+, para alertar sobre a mpox",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeDBBWTJicnJkSXFIekJKVnRBaW5zUmhSaTBWYjQ4TE85b0ZPUS1HSi1INUM3YWJUYVNvNlkyYzFtbUtNQTM3OUM4eFJ5RlVtdUZMckNCdGx1Qk5NV1RZSzJtS1lRYnlEajhMV2dFbUc4RWxOeXFzRGdRTDJWV2VVRmxaaU02LUlfd0taT2xMeV9jTTZ1VDBEWEd2LWxKOENfX3V3UW1TTlZ5VlJHdGdiak90dTJBZWVkTWxuUUl2WEhmczZrOXRHTWlpdWV3Z3k3MVRNNjFkWDVMcFpZTFAwS2pkUXg3QlhKalV2aDc4SEZzdjBzblFLR2MyUTJTV2QzS1hfbHlmZmTSAZcCQVVfeXFMTUFkXzZIb1hVZVBGeVdPVERtSlUzUmtGOElWWmJTVjItQ0NHLXptdm1kdl9xUEFrUXFiR2NkeFFES0NjMDhTYXFvUHFBVDhwWDNZcmpBTlpaajFlV3hMMlRZcU8wMnpsNUR5UnFsS0laVXY2MzJ1STdNaVd4Yk01bkhpTExDakk3MTJZcWlubHRDY2pQR2JSQlZqdThuQWtPNldNdExjckxmaFREckFZQm5aSWhtNmZZcWp6MW5ObHdrS0pZZWZ1aXJ4eElnVlpwczBMRGl0NWRkRGRaVXR5OGNESGJzZ1BvVU82MXBaRTBxWTJwc014MDB2VG52cm5hbXY2d3p6X3hvWm5kVzRVQXU4VnJVbWUw?oc=5"
         }
       ]
     }

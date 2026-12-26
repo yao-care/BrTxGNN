@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre varizes (varicose disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre varizes (varicose disease). 11 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre varizes (varicose disease). 14 notícias, 2 medicamentos relacionados."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre varizes (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre varizes (varicose disease)?">
-<strong>varizes (varicose disease)</strong> tem atualmente <strong>11 notícias</strong> e 2 medicamentos relacionados.
+<strong>varizes (varicose disease)</strong> tem atualmente <strong>14 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,37 @@ Esta página reúne as notícias de saúde mais recentes sobre «varizes» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (14)
+
+### [Mutirão de varizes apoiado por Mailza Assis ultrapassa 250 cirurgias em Brasiléia e reduz fila de espera em 30% - o rio branco](https://news.google.com/rss/articles/CBMizwFBVV95cUxPejR4aERTcFRYcHo5Y1BtQ0RvOV9IeUt4dUgzRVg1a2UxMVVKNDVnRThRUDhkRnNQd1pTRU5VdjNXdTM5dzc5S0NnM1Rkam56elU4dUVvY2tWUTZmX1pjMGdwRS1tZzZWUHlVbkVnem0za1hzSVlRQzNSOGlJNE1mbGpHUy04a09MUE1WUVBnUTFLeEFUYzNnVkdITE1ldHBrSWdSREdOU2VPQnlucl9FcFB6Mm45S1lDY2JSbFYwNTdkcUlhQmdsSUsxS0hYZUE?oc=5)
+
+2026-12-26
+
+Fonte: [o rio branco](https://news.google.com/rss/articles/CBMizwFBVV95cUxPejR4aERTcFRYcHo5Y1BtQ0RvOV9IeUt4dUgzRVg1a2UxMVVKNDVnRThRUDhkRnNQd1pTRU5VdjNXdTM5dzc5S0NnM1Rkam56elU4dUVvY2tWUTZmX1pjMGdwRS1tZzZWUHlVbkVnem0za1hzSVlRQzNSOGlJNE1mbGpHUy04a09MUE1WUVBnUTFLeEFUYzNnVkdITE1ldHBrSWdSREdOU2VPQnlucl9FcFB6Mm45S1lDY2JSbFYwNTdkcUlhQmdsSUsxS0hYZUE?oc=5)
+
+---
+
+### [Varizes: causada por uma doença crônica elas surgem mesmo em pessoas saudáveis - A Hora do Sul](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdsUmxHc256czF2dFcxZHJmeHA0X2Zhb1QwY3M2T3NMaWlDZm5idVl5c20yWmVrVHBYc0J2dFBRR0hvNEw0Rm5WOWNoYnVyeUxkaTB2eXZYdlhsakFIV2FWRnY0Z18tSXg0QzFxTlkyTmFGWGF2S29WZEMwMEZhU1VTUUJQQTBHSFB6bDI4a3FFOHFWRi1Yb29tbG45NUxuazFic2dkSno5NnotbWdDLTNIYngzSW9QcURmbXlzVXBkamc?oc=5)
+
+2026-12-26
+
+Fonte: [A Hora do Sul](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdsUmxHc256czF2dFcxZHJmeHA0X2Zhb1QwY3M2T3NMaWlDZm5idVl5c20yWmVrVHBYc0J2dFBRR0hvNEw0Rm5WOWNoYnVyeUxkaTB2eXZYdlhsakFIV2FWRnY0Z18tSXg0QzFxTlkyTmFGWGF2S29WZEMwMEZhU1VTUUJQQTBHSFB6bDI4a3FFOHFWRi1Yb29tbG45NUxuazFic2dkSno5NnotbWdDLTNIYngzSW9QcURmbXlzVXBkamc?oc=5)
+
+---
 
 ### [Manchas nas pernas e sol de verão: cuidados para quem tem varizes ou fez um procedimento recente - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHN0ZnNJa3FXSVM1RC10MXVrN3N1ZHM0QWJQUFBzd0NJN3Jwb0dmYUpkNFl3Y3dRRjNHX2lneERGdFRpQTItNE1nTWo0ZElZSFh0V2tSZVFNdHZwRzh4M1pSWU9abG1Yc3FERTh1OHJ4U1hBQVNuMnMtNGpFOWh5d0xxdzh3UTl2clR0dTM3bWhTWDJaalRLOFo2TmljeXZPdjg4V2NfN05IRVlydlhXNFJGRkpCQWdXSmx6cFVFR3hESHhYQUs5dkxGcW5vV2E4S3ctSkg4WQ?oc=5)
 
 2026-12-23
 
 Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHN0ZnNJa3FXSVM1RC10MXVrN3N1ZHM0QWJQUFBzd0NJN3Jwb0dmYUpkNFl3Y3dRRjNHX2lneERGdFRpQTItNE1nTWo0ZElZSFh0V2tSZVFNdHZwRzh4M1pSWU9abG1Yc3FERTh1OHJ4U1hBQVNuMnMtNGpFOWh5d0xxdzh3UTl2clR0dTM3bWhTWDJaalRLOFo2TmljeXZPdjg4V2NfN05IRVlydlhXNFJGRkpCQWdXSmx6cFVFR3hESHhYQUs5dkxGcW5vV2E4S3ctSkg4WQ?oc=5)
+
+---
+
+### [Viagens longas de fim de ano: que cuidados quem tem varizes deve planejar? - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaWhJeEFxaW1Zc1JXM2g5VlBZbG1TZEhvd2tqcVB6elFKX2V3TFNfV0JKWVNnbFlYcEgtVzl6ZFRKdmlNRFBFWU5qQXdicDY0OHZ1QXhNalcwWVVkSXZUZ1BxLXp4NUZfalVYVmhyTVdGbUxsV2xyUjl6aTE2c1hhSmtXNXdGQ3lUR3d3TXVXLUhHZkpRbjRvNlNnOENSQkkyeDhDMXgwZ0VqN0dleGllUEJwVEJtQ0Et?oc=5)
+
+2026-12-22
+
+Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaWhJeEFxaW1Zc1JXM2g5VlBZbG1TZEhvd2tqcVB6elFKX2V3TFNfV0JKWVNnbFlYcEgtVzl6ZFRKdmlNRFBFWU5qQXdicDY0OHZ1QXhNalcwWVVkSXZUZ1BxLXp4NUZfalVYVmhyTVdGbUxsV2xyUjl6aTE2c1hhSmtXNXdGQ3lUR3d3TXVXLUhHZkpRbjRvNlNnOENSQkkyeDhDMXgwZ0VqN0dleGllUEJwVEJtQ0Et?oc=5)
 
 ---
 

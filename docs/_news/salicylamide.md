@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Salicylamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>36 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>37 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (37)
+
+### [Hospitais gregos sob pressão com gripe e covid, 33 mortos numa semana](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkJNcnBaSjQzRGZOOFdyWmlzX2M5THVIVTctcU1wZ3YxTlhESEdkN1JhTWIwSXJYV1lSbjJkM09nOU92N2JtcDdqUFNDR01hVWFzT1FCeE9OajFBV25NbTBCQmhTMlhLWXF2RTkteERPakM1QkpRQmJwVjZMOS1kWm1FRXg0LUxrVlNtejA0Q3pZXzRKYmMwaDdXdUlMSk1VQ1Nxc0xB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkJNcnBaSjQzRGZOOFdyWmlzX2M5THVIVTctcU1wZ3YxTlhESEdkN1JhTWIwSXJYV1lSbjJkM09nOU92N2JtcDdqUFNDR01hVWFzT1FCeE9OajFBV25NbTBCQmhTMlhLWXF2RTkteERPakM1QkpRQmJwVjZMOS1kWm1FRXg0LUxrVlNtejA0Q3pZXzRKYmMwaDdXdUlMSk1VQ1Nxc0xB?oc=5)
+
+---
 
 ### [Gripe começa a subir e DGS apela para prevenção e vacinação dos mais vulneráveis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTktVk5iU0ZEWWoyYmNpam56aU9nX3hDdUoxamRlRThKMWw0d0ZrWUpwWFpiVmlPX0o0X2dvQmZpQTNndDMwcDhTdUF4Mk9oOHlYcXVqRFdFRVFJYmhCeW53S3dWc0MwckF0c2dRWXZlVG94RHllVHowR0hIMDY0VFZObUI3cW4tMkU3bVVLeFlPM1ZIUVRxUF9DX25zdXFsVDZsQ3lrTEZlNkVKZzk2ME9nNVM3N1ViLXh5YzNfTWJhZw?oc=5)
 

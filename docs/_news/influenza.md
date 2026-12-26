@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gripe (influenza)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gripe (influenza). 31 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre gripe (influenza). 32 notícias, 3 medicamentos relacionados."
 permalink: /news/influenza/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre gripe (influenza)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gripe (influenza)?">
-<strong>gripe (influenza)</strong> tem atualmente <strong>31 notícias</strong> e 3 medicamentos relacionados.
+<strong>gripe (influenza)</strong> tem atualmente <strong>32 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «gripe» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (32)
+
+### [Hospitais gregos sob pressão com gripe e covid, 33 mortos numa semana](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkJNcnBaSjQzRGZOOFdyWmlzX2M5THVIVTctcU1wZ3YxTlhESEdkN1JhTWIwSXJYV1lSbjJkM09nOU92N2JtcDdqUFNDR01hVWFzT1FCeE9OajFBV25NbTBCQmhTMlhLWXF2RTkteERPakM1QkpRQmJwVjZMOS1kWm1FRXg0LUxrVlNtejA0Q3pZXzRKYmMwaDdXdUlMSk1VQ1Nxc0xB?oc=5)
+
+2026-12-25
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkJNcnBaSjQzRGZOOFdyWmlzX2M5THVIVTctcU1wZ3YxTlhESEdkN1JhTWIwSXJYV1lSbjJkM09nOU92N2JtcDdqUFNDR01hVWFzT1FCeE9OajFBV25NbTBCQmhTMlhLWXF2RTkteERPakM1QkpRQmJwVjZMOS1kWm1FRXg0LUxrVlNtejA0Q3pZXzRKYmMwaDdXdUlMSk1VQ1Nxc0xB?oc=5)
+
+---
 
 ### [Gripe começa a subir e DGS apela para prevenção e vacinação dos mais vulneráveis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTktVk5iU0ZEWWoyYmNpam56aU9nX3hDdUoxamRlRThKMWw0d0ZrWUpwWFpiVmlPX0o0X2dvQmZpQTNndDMwcDhTdUF4Mk9oOHlYcXVqRFdFRVFJYmhCeW53S3dWc0MwckF0c2dRWXZlVG94RHllVHowR0hIMDY0VFZObUI3cW4tMkU3bVVLeFlPM1ZIUVRxUF9DX25zdXFsVDZsQ3lrTEZlNkVKZzk2ME9nNVM3N1ViLXh5YzNfTWJhZw?oc=5)
 

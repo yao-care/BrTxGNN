@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 12 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>12 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (12)
 
 ### [Estudantes goianos desenvolvem solução contra tabagismo e disputam vaga em feira internacional de ciências - Jornal Opção](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOENGSmp4UjlPQ0xMbnhHd0ZQZFM2dFJnVkJCdXh4bFpnazFiQTY5dzdWdVZFdFkzUHRyYmdBQUhjTGpkNGVvbDJ2VHdkR05IUE9xLW5aOTJSOFBGUElWU0NZUG5VbnoxbGtzdVVfR1lEYlhqT1NFTVd0T0s0dVZ6ZWNmekpUTHpJWU9PY1lfd1dXc2lkcjdBak1SN2lIdHY2aWFHWFNzSDBtOUFVUUhqRndzWVlmZDFaVFF4anJ5OTlkZ25sYVYxTS1UVkhSZ2tXMEJsT1N0Tjk5TFd0UXByQnlXQjMzYmxaVDFaUGFVTjVWTThI?oc=5)
 
@@ -125,14 +125,6 @@ Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV
 2026-11-28
 
 Fonte: [Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
-
----
-
-### [Cigarro eletrônico e tabagismo acendem alerta para risco de AVC entre jovens; entenda os perigos - Agência GBC](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVZHUFlIbnkydVlJSGVLN3FQT3N5VmhGaDNXM3JoRWxWU2FreHpsOWNoZW9ib1RwVDA1TEdBQm1keE5PcVdIOGt6Zk12Ym8xMXpySzNnZ0c5ZzAwcGxpaUhuaDdweS1JYm5ud2JLVmFRUldNRDdLTS12ZC1pQmF5MXBiUzhGbW1xVDJFM3BYMmstZFVvWmhxUEJUTmM3QTBJa0oyNmhMbmt6ZVNRc2M1OE96R1BIWUp0WlNMZ1d5aTczVlYwM2lGbE1n?oc=5)
-
-2026-11-26
-
-Fonte: [Agência GBC](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVZHUFlIbnkydVlJSGVLN3FQT3N5VmhGaDNXM3JoRWxWU2FreHpsOWNoZW9ib1RwVDA1TEdBQm1keE5PcVdIOGt6Zk12Ym8xMXpySzNnZ0c5ZzAwcGxpaUhuaDdweS1JYm5ud2JLVmFRUldNRDdLTS12ZC1pQmF5MXBiUzhGbW1xVDJFM3BYMmstZFVvWmhxUEJUTmM3QTBJa0oyNmhMbmt6ZVNRc2M1OE96R1BIWUp0WlNMZ1d5aTczVlYwM2lGbE1n?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>33 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>32 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (32)
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 
@@ -353,16 +353,6 @@ Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUm
 <span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
 
 Fonte: [Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
-
----
-
-### [Cigarro eletrônico e tabagismo acendem alerta para risco de AVC entre jovens; entenda os perigos - Agência GBC](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVZHUFlIbnkydVlJSGVLN3FQT3N5VmhGaDNXM3JoRWxWU2FreHpsOWNoZW9ib1RwVDA1TEdBQm1keE5PcVdIOGt6Zk12Ym8xMXpySzNnZ0c5ZzAwcGxpaUhuaDdweS1JYm5ud2JLVmFRUldNRDdLTS12ZC1pQmF5MXBiUzhGbW1xVDJFM3BYMmstZFVvWmhxUEJUTmM3QTBJa0oyNmhMbmt6ZVNRc2M1OE96R1BIWUp0WlNMZ1d5aTczVlYwM2lGbE1n?oc=5)
-
-2026-11-26 <span class="news-indication-tag">tabagismo</span>
-
-<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
-
-Fonte: [Agência GBC](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVZHUFlIbnkydVlJSGVLN3FQT3N5VmhGaDNXM3JoRWxWU2FreHpsOWNoZW9ib1RwVDA1TEdBQm1keE5PcVdIOGt6Zk12Ym8xMXpySzNnZ0c5ZzAwcGxpaUhuaDdweS1JYm5ud2JLVmFRUldNRDdLTS12ZC1pQmF5MXBiUzhGbW1xVDJFM3BYMmstZFVvWmhxUEJUTmM3QTBJa0oyNmhMbmt6ZVNRc2M1OE96R1BIWUp0WlNMZ1d5aTczVlYwM2lGbE1n?oc=5)
 
 ---
 
