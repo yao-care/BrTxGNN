@@ -60,6 +60,16 @@ Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XT
 
 ---
 
+### [Giredestranto reduz recorrência no câncer de mama inicial - Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+---
+
 ### [Novo tratamento contra câncer de mama metastático alcança sobrevida recorde](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
@@ -87,6 +97,16 @@ Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVm
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
+
+---
+
+### [Estudo avalia interrupção da terapia anti-HER2 no câncer de mama - Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
 
 ---
 
@@ -207,26 +227,6 @@ Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
-
----
-
-### [“Eu quero ver minha sobrinha crescer”: a história de Maria Paula e o acesso ao tratamento do câncer de mama no SUS - Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
-
----
-
-### [Estudo de aluna da UMC aponta relação entre amamentação e redução do risco de câncer de mama - Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
 
 ---
 

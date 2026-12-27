@@ -84,6 +84,16 @@ Fonte: [Gazeta de São Paulo](https://news.google.com/rss/articles/CBMi9gFBVV95c
 
 ---
 
+### [Giredestranto reduz recorrência no câncer de mama inicial - Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+---
+
 ### [Novo tratamento contra câncer de mama metastático alcança sobrevida recorde](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
@@ -141,6 +151,16 @@ Fonte: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVW5Hdz
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE80UEcyN09pdnJxMHZJWnIwUWlkQW1kU3VKUGNNbUdXNC16NnFrYU04cHM4ajVybTBmY01MeGg5OGRta0JjNVlmNHFKNnlMam1vWll5dXFHZnBQWkUxZkRHLTRmTFZlN19QdTN2WmcwZ21SNE13OXpZVg?oc=5)
+
+---
+
+### [Estudo avalia interrupção da terapia anti-HER2 no câncer de mama - Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «Carcinoma de mama feminina (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fonte: [Bnews](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDJCb2Z1UFRq
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Repórter Maceió](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbll6VGF3ZVY4RUtUNlk1MTlBQ0FZQ3pLZHRTVnJmT3pHZHA5SGo1Ry1qSDljOUhjdmF0dV9jXzVpM2hnRlZSdG5kN3FxYmt6ekFXeE9KTzFlVmpFUnpDLUZfZWdhMVV3OTdrTFQyVldBV29nOXZOMVVVUmVLeUgyb2FIbEw1bDR1YVdwaUYybkdUdlB6c01BVHMxRDlFQlNMTWlHdkF0WkF4cXVSVHZ6dmRRQ01RRWs5Wk5KcTZDUEpHcGs5RkppV0pGQ09sYmpjNXZOMzNmUmg4RmFxeGh3SVg4dTVRRVJrMzFlbjFB?oc=5)
-
----
-
-### [Plano de saúde nega medicamento a jovem com leucemia e é condenado a pagar indenização na Bahia - Jornal Correio](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRia0RGSXJUc1lkcGZfWndQd2RNaGVZakdwcUpDQnNFSGMtR0JBSDU3bWFCNUZEOFRfcXlrNEhlS1U1R0huOVhFUmI0MU53aGpFXzRtRjhIa1k4T3hhSDZFN2RCNTYwT2lsTjNJd3FmNVRocGdIVVh2ei04cGxjLW5Yc3dla1pndUdGZmsyZ0ExTnRzOHhRR25JV2s4SEw0TDBOazlmbGpZcjY4RHFUbVZheTBaV1ZqcWxUVDI2WUNvN3VsMTVtRm0teEdaUkttR0V0SXZSdw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRia0RGSXJUc1lkcGZfWndQd2RNaGVZakdwcUpDQnNFSGMtR0JBSDU3bWFCNUZEOFRfcXlrNEhlS1U1R0huOVhFUmI0MU53aGpFXzRtRjhIa1k4T3hhSDZFN2RCNTYwT2lsTjNJd3FmNVRocGdIVVh2ei04cGxjLW5Yc3dla1pndUdGZmsyZ0ExTnRzOHhRR25JV2s4SEw0TDBOazlmbGpZcjY4RHFUbVZheTBaV1ZqcWxUVDI2WUNvN3VsMTVtRm0teEdaUkttR0V0SXZSdw?oc=5)
-
----
-
-### [Estudo investiga perfil imune e estratégias para suspender tratamento da leucemia mieloide crônica - Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">leucemia mieloide crônica</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [Jornal da USP](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkNRZDNsWUNrWDFjbDJQblQ0UUtPR3RWVkV6YnRUVWhvV2hTbnBSTFZLYzdVb3poNHBSOWtrWk1zRUdqMmM5UVN6WnM0LUZPYlpPTVFxODJZMFdVMnZmTEpqREZrQVhpYzV6Mk44U1RSOG5rb2U2TmVDU2gxTmdpVTNOQW92eGpWRmg5OEdER2dBeU11Q3VJWi0tbXlwUWxvd0o0TGRJSkNNOFFoYzlfSUxNTkdlQV96OGJwNjB4OTdlWEZUc3d3NW5n?oc=5)
 
 ---
 

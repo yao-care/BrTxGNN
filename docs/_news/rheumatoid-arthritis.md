@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre artrite (rheumatoid arthritis)"
+title: "Notícias sobre artrite reumatoide (rheumatoid arthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrite (rheumatoid arthritis). 5 notícias, 28 medicamentos relacionados."
+description: "Notícias de saúde sobre artrite reumatoide (rheumatoid arthritis). 9 notícias, 28 medicamentos relacionados."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# Notícias sobre artrite (rheumatoid arthritis)
+# Notícias sobre artrite reumatoide (rheumatoid arthritis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre artrite (rheumatoid arthritis)?">
-<strong>artrite (rheumatoid arthritis)</strong> tem atualmente <strong>5 notícias</strong> e 28 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre artrite reumatoide (rheumatoid arthritis)?">
+<strong>artrite reumatoide (rheumatoid arthritis)</strong> tem atualmente <strong>9 notícias</strong> e 28 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «artrite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «artrite reumatoide» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -58,7 +58,39 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrite» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (9)
+
+### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+2026-12-27
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Abuso na infância ligado a artrite décadas depois, revela estudo canadiano](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+2026-12-27
+
+Fonte: [HealthNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+---
+
+### [Aos 78 anos, uma fazendeira americana trocou o bordado pela pintura por causa da artrite e chegou a ter um quadro na coleção da Casa Branca - Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+2026-12-23
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+---
+
+### [Dr. Reddy's cai após FDA dos EUA se recusar a aprovar biossimilar para artrite](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
+
+2026-12-21
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
+
+---
 
 ### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
 

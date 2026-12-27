@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre queda de cabelo (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre queda de cabelo (alopecia). 34 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre queda de cabelo (alopecia). 36 notícias, 16 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre queda de cabelo (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre queda de cabelo (alopecia)?">
-<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>34 notícias</strong> e 16 medicamentos relacionados.
+<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>36 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «queda de cabelo
 </ul>
 </div>
 
-## Notícias relacionadas (34)
+## Notícias relacionadas (36)
+
+### [Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5)
+
+2026-12-26
+
+Fonte: [Novabrasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5)
+
+---
 
 ### [Lizzo revela transplante capilar após anos de vergonha com queda de cabelo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjhnc2RBMlE1WUlWdFJvejFfQjJoVGFRLW1pTlAtM25CSUVWTWZTOWpfcDh4UjdBS3JkYWhmRWloTXMyYkc0dUUyZkZXSzBKbHJpTllXWUkxMlFSSDRrb1NxX290Z2hWZ0VmUGhlemxOdHlMc182VFJkOTJYbWxMSnZJM19UNGgzb3Z3X1ZYZC1FWmZFYk1zY1FXRkRoQmRkb19yempBcjllaXpDYUNrdi1XSXVJUFNBVGc4?oc=5)
 
@@ -53,6 +61,14 @@ Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjhnc2
 2026-12-24
 
 Fonte: [Estadão Blue Studio](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWGcxd2ZhRlg1VjlydUExS2kyTnFURk9WT3l2LXB5RDdkd1h2aUVycmJraW1FdTdKSjRiclA2YTdTR0lzbF9VcEw2T0ItUXl1R2wwOC1UV3RwMWVPUm9ad0VKeXRFSmw1d3NHd0NxbHpKNHFwWDFRT1U1SDhPSzFkdGpHQzROWDVHa1BTell3T2FrZE9YV0gyS2ZMTkNDTUlLT1pQR1pSS1R2aWRXZTlFZm5hYUZ1aGtkYUZJOHk4SGdhdTQ3cUFONmpLX2hSSF9ndWJKSVphMklsT0ZLdkJkVmVYYkFJSS1oZDNwaDZsdGtpWHE2?oc=5)
+
+---
+
+### [Pente experimental tem resultado promissor contra calvície em ratos - Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1d4RF9yd2dzNEVUNFRnanNNZlV5eG5uUEI1REpDbkRoWGRCT0R0ckZqcTh0cVFxZUVsTWFTUmQ2enZqOUxScWJDSXdHU2J4Vmh3eFB5dEhhczlPU1BieDh6WnJhQ3U2dnlDUzBvRmRJYUJjTEEtajNNQUtFY3BnbWl6a2Y3eXgyTXVxcGt4RVdfU1diclZlMWw5TQ?oc=5)
+
+2026-12-24
+
+Fonte: [Diário do Centro do Mundo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1d4RF9yd2dzNEVUNFRnanNNZlV5eG5uUEI1REpDbkRoWGRCT0R0ckZqcTh0cVFxZUVsTWFTUmQ2enZqOUxScWJDSXdHU2J4Vmh3eFB5dEhhczlPU1BieDh6WnJhQ3U2dnlDUzBvRmRJYUJjTEEtajNNQUtFY3BnbWl6a2Y3eXgyTXVxcGt4RVdfU1diclZlMWw5TQ?oc=5)
 
 ---
 

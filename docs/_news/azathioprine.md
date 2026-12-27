@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com AZATHIOPRINE. 7 indicações previstas."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre AZATHIOPRINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AZATHIOPRINE?">
-<strong>AZATHIOPRINE</strong> tem atualmente <strong>13 notícias</strong> e 7 indicações previstas.
+<strong>AZATHIOPRINE</strong> tem atualmente <strong>20 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Esta página combina as indicações previstas por IA para AZATHIOPRINE com as n
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (20)
+
+### [Ortopedistas e protocolos clínicos alertam que a artrose desgasta a cartilagem das articulações ao longo dos anos e ensinam exercícios leves que ajudam a manter mobilidade - Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
+
+---
+
+### [Entenda como a musculação pode aliviar as dores da artrose](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
+
+---
+
+### [Deodato dá uma raquetada nas dores da artrose aos 72 anos - Boca do Povo News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd21FNGhYa3ZNS2hDMjh5S184ZWF6WnBTVXNBUHJSNUV5U25LQW1XUEoxVG1Vb29aNVkxdVlEaW54SG1mUXJlc1hHeDVESmNXTE03dGtSb1dWblZvQkJ3QnBWQlJPcUMySXR2Y0FZSFVvRGoxZkVrd3NVUmcySmxJb2hOMUlhM2hoRE16cWNXWjQwQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Boca do Povo News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd21FNGhYa3ZNS2hDMjh5S184ZWF6WnBTVXNBUHJSNUV5U25LQW1XUEoxVG1Vb29aNVkxdVlEaW54SG1mUXJlc1hHeDVESmNXTE03dGtSb1dWblZvQkJ3QnBWQlJPcUMySXR2Y0FZSFVvRGoxZkVrd3NVUmcySmxJb2hOMUlhM2hoRE16cWNXWjQwQQ?oc=5)
+
+---
 
 ### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
 
@@ -51,6 +81,16 @@ Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9C
 
 ---
 
+### [Aos 72 anos, Deodato vence dores da artrose e volta às quadras de tênis - Top Mídia News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmlMUU1CUnBIYjNZV00zcU9zRm1CeVdEdm9Dd3hTSTY1YnEzelcyWVRYQ05OOHhQejNHRDJKV2l1SF9YQXdoM3YxVHdZalBKRzRGS19vazBLSlBJOEZIdHdmd3hoY2N6N21Id3M3M3h2OFNib0Jnb0t1SmNTdEtiODhNdG9qWk1Zbjd3Y1NtTHZabzFETjZHanhlQmlZN1BwNUQwVk5EcWJ5UGNlWnlzN0Z0eklrc1hfZi1wRnJaN1lkMVdxMEdv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Top Mídia News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmlMUU1CUnBIYjNZV00zcU9zRm1CeVdEdm9Dd3hTSTY1YnEzelcyWVRYQ05OOHhQejNHRDJKV2l1SF9YQXdoM3YxVHdZalBKRzRGS19vazBLSlBJOEZIdHdmd3hoY2N6N21Id3M3M3h2OFNib0Jnb0t1SmNTdEtiODhNdG9qWk1Zbjd3Y1NtTHZabzFETjZHanhlQmlZN1BwNUQwVk5EcWJ5UGNlWnlzN0Z0eklrc1hfZi1wRnJaN1lkMVdxMEdv?oc=5)
+
+---
+
 ### [Retatrutida reduz dor da osteoartrite de joelho na obesidade - Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">osteoartrite</span>
@@ -58,6 +98,36 @@ Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9C
 <span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQThVczNzeVNaZTNqbmhIQk9WWlRjVmpnamQ5T0hDc1hpSlhqZzhjbnJyZE1NVTdrNWlOdUJTVjBWNVlMYjhiWGw4Ym5lWFMyQ0VxOGFRWTZWd192M3VnMlhmX2MyamFvV1ZlWUpJbjJGazJyeTI4czVhSEo5U0hERlFGT09BZkJCNFR2RjFRUWtwTFF3emJjMTFnYW9UUDZyaFA0Rg?oc=5)
+
+---
+
+### [Células da gordura podem aliviar a dor da artrose no joelho?](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3p4VHpsUGFWNzUtYkV5N01BYk1vLU9OQ09ZRldPbHZ4YW5yU1cyb1BaSE1uemlrT0QydUZRZEwzd3VqOTQtVEVieGx4dDdiVlF1MG45c2RQMm9oLTF1M1V6M2NKMUgtWWx4VEpaZEE5d1YyU3lRX1BPX1kxenNUSVpzcnpfVDA0TGhpbmNB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3p4VHpsUGFWNzUtYkV5N01BYk1vLU9OQ09ZRldPbHZ4YW5yU1cyb1BaSE1uemlrT0QydUZRZEwzd3VqOTQtVEVieGx4dDdiVlF1MG45c2RQMm9oLTF1M1V6M2NKMUgtWWx4VEpaZEE5d1YyU3lRX1BPX1kxenNUSVpzcnpfVDA0TGhpbmNB?oc=5)
+
+---
+
+### [Aos 72 anos, aposentado supera dores da artrose no joelho e volta a jogar tênis - Notícias do Cerrado](https://news.google.com/rss/articles/CBMiywFBVV95cUxQLU1PSmtXdE82UDlVTERqM0VoUjktR1Zja2J5WnpWV01GNWtPWmdkQUI4MVltZEd5RjlvWHFmNF8yQlZOMGtsMy02RnJmbWUwSW5PX1ZuUWVqa2o4bFh0RWJVM2ZESDF2aGk2SmJUbDNneHNybGpvYWFSLVdZdGFvajhYYWoxWnA0YlRYWl8yOTY4VzR6dUd5NDR5MmxEWkJWOFAxcUJ2bkxGZDRTRWdLUUJMRUJ5ZEVCWHVhRDlWNU5IZTRlemVFTzYyRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Notícias do Cerrado](https://news.google.com/rss/articles/CBMiywFBVV95cUxQLU1PSmtXdE82UDlVTERqM0VoUjktR1Zja2J5WnpWV01GNWtPWmdkQUI4MVltZEd5RjlvWHFmNF8yQlZOMGtsMy02RnJmbWUwSW5PX1ZuUWVqa2o4bFh0RWJVM2ZESDF2aGk2SmJUbDNneHNybGpvYWFSLVdZdGFvajhYYWoxWnA0YlRYWl8yOTY4VzR6dUd5NDR5MmxEWkJWOFAxcUJ2bkxGZDRTRWdLUUJMRUJ5ZEVCWHVhRDlWNU5IZTRlemVFTzYyRQ?oc=5)
+
+---
+
+### [Artrose no joelho: por que a musculação faz parte do tratamento - BOA FORMA](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSTd0Wm5JaXVEdnRjR0YyZGh2TjVBZ2cwLTlFTUNQaUl5MFN2Q2tJa1lKRnJIQU9xTlh4YlFRRlpiNHgxWmp4cFduOGlnX1Z2cGlTSWs4WEY2ckQ4UEF2YTVtX1pKWUlnNlkwLWhTT2p1ZFN4WTNDM1NjaG1yZnPSAX9BVV95cUxPSUk3dFpuSWl1RHZ0Y0dGMmRodk41QWdnMC05RU1DUGlJeTBTdkNrSWtZSkZySEFPcU5YeGJRUUZaYjR4MVpqeHBXbjhpZ19WdnBpU0lrOFhGNnJEOFBBdmE1bV9aSllJZzZZMC1oU09qdWRTeFkzQzNTY2htcmZz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [BOA FORMA](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSTd0Wm5JaXVEdnRjR0YyZGh2TjVBZ2cwLTlFTUNQaUl5MFN2Q2tJa1lKRnJIQU9xTlh4YlFRRlpiNHgxWmp4cFduOGlnX1Z2cGlTSWs4WEY2ckQ4UEF2YTVtX1pKWUlnNlkwLWhTT2p1ZFN4WTNDM1NjaG1yZnPSAX9BVV95cUxPSUk3dFpuSWl1RHZ0Y0dGMmRodk41QWdnMC05RU1DUGlJeTBTdkNrSWtZSkZySEFPcU5YeGJRUUZaYjR4MVpqeHBXbjhpZ19WdnBpU0lrOFhGNnJEOFBBdmE1bV9aSllJZzZZMC1oU09qdWRTeFkzQzNTY2htcmZz?oc=5)
 
 ---
 

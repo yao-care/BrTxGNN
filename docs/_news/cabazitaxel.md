@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cabazitaxel?">
-<strong>Cabazitaxel</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
+<strong>Cabazitaxel</strong> tem atualmente <strong>31 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Cabazitaxel com as no
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (31)
+
+### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Abuso na infância ligado a artrite décadas depois, revela estudo canadiano](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [HealthNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+---
 
 ### [Novos medicamentos contra câncer de mama, estômago e sangue chegam ao mercado russo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
 
@@ -64,6 +84,16 @@ Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XT
 
 ---
 
+### [Giredestranto reduz recorrência no câncer de mama inicial - Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUU2ZmlJa3pJb3dZZ0FWZW03TVFiaDl0LUMzOFQ1WVVkck1yUVZIS1cwY0ZrbThmZ2VWWi1KaUFOU0hGdV8yY1piZHk0NjZ6UjgzNFBtUWhpdWxDSnd0OWRxTzVUWHRRN01NTjVlNWVmLWFYakI0RXM1cGo1T1dLQkR5NlMzUEc2NVBTWmkyV2tSX0wydURwY1RR?oc=5)
+
+---
+
 ### [Novo tratamento contra câncer de mama metastático alcança sobrevida recorde](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
@@ -71,6 +101,16 @@ Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XT
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Exame](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
+
+---
+
+### [Aos 78 anos, uma fazendeira americana trocou o bordado pela pintura por causa da artrite e chegou a ter um quadro na coleção da Casa Branca - Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
 
 ---
 
@@ -91,6 +131,26 @@ Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVm
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnByT3NMdWNhTHVWUVdjRzRhaTltX21yN2pRc0lQcDBMbHd2RGtfLXNmQWFQdWdWMFpNQURTbHplZ1JqaWR6V3BwdTh0dkxoWWhRT3NHaElJSHp5X0FPMHZrQ3FzUVh0VDJPajdoaDJ6aTdHeXdXYW42TTNRUk1uVjFRWG9WTjJWRUtiNGFtb2lsS000ZjN5bG5zekdGTmczeUd3OHRCNA?oc=5)
+
+---
+
+### [Estudo avalia interrupção da terapia anti-HER2 no câncer de mama - Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2RvU3FNTlNmLU9haHVGUXdJQ3ctTFBLeDgwLWcxVVhOdTJpUEY1V2tTQUJnSm9qYzdjVUxzdjBNSU43Z013cW5IMXlRQ0NlNmxrQUpkRDBoS3lzOVFzcEZmOC1nVS10MFhHZ2t0Tlh6TFc0ai13VkVqNHJFdVkzdFZLVWt5WXFMNFhFdXN6eUNJWHdiNzlVTXJIUEFxZkpkeUtV?oc=5)
+
+---
+
+### [Dr. Reddy's cai após FDA dos EUA se recusar a aprovar biossimilar para artrite](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
 
 ---
 
@@ -291,26 +351,6 @@ Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
-
----
-
-### [“Eu quero ver minha sobrinha crescer”: a história de Maria Paula e o acesso ao tratamento do câncer de mama no SUS - Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFpTER0VFJ6c0JXS05lZXhpX0Q3bXg0Z3Y0SHlHTF9Rb2gtQmxRcnhkdUVXUk04MWxVTEtQRmgxRmJjTFNoSldJNzhYaTY4RnhhUUtaUEY1SEJVZVlwc2ZMeDluU25vdlZ3WG13ekNQRjk5RzFfOXFUREJFVmZwaUExRXRiWW5TNVdPTWZRaVZMZ1hVbi1ObzBJWUQwQ2pqVU42RXBXUnpUSnQ4S21GSHpEU2NxVElZaWYtQlAxNHVmUXpFYzRJNEZvQzVMb25wOGc3QXFqMG1tdHFz?oc=5)
-
----
-
-### [Estudo de aluna da UMC aponta relação entre amamentação e redução do risco de câncer de mama - Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
 
 ---
 

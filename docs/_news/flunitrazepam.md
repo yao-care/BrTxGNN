@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Flunitrazepam. 8 indicações previstas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tem atualmente <strong>38 notícias</strong> e 8 indicações previstas.
+<strong>Flunitrazepam</strong> tem atualmente <strong>45 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ Esta página combina as indicações previstas por IA para Flunitrazepam com as 
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (38)
+## Notícias relacionadas (45)
+
+### [Ansiedade pode nascer no coração? Estudo liga batimentos e cérebro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M3SWh0WnlFVDJOYnFpSzh6aFAwenVyR0syNGc0eEhqRTlaZlFaYk9XWVNtaDE1UFdYYWZGaVcyandfTmV1LWtrcHM3NHlJaFpzZGEwck9KTnpsTmpGLU5JRXlqdlhkUk93bjYtQ2xNcVVweXAza3lGNDFkeEVZR0ZNc2FJVElIelROM052T1pUUXlqXzZwU2h1ZjBzd3RUbGlZZDJ0WDI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [www.bra1.com.br](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M3SWh0WnlFVDJOYnFpSzh6aFAwenVyR0syNGc0eEhqRTlaZlFaYk9XWVNtaDE1UFdYYWZGaVcyandfTmV1LWtrcHM3NHlJaFpzZGEwck9KTnpsTmpGLU5JRXlqdlhkUk93bjYtQ2xNcVVweXAza3lGNDFkeEVZR0ZNc2FJVElIelROM052T1pUUXlqXzZwU2h1ZjBzd3RUbGlZZDJ0WDI?oc=5)
+
+---
+
+### [Cerâmica vira aliada contra o estresse e a ansiedade - Tribuna Online](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDdkZU9wOGRXdzlPcExDT00zZW1Ya1lIVDJJcHp6UV9IdUUxZ2E5SlZoODZSZ2Q1LWlXUGZDQlF6V0JyOTlqeDNRdDRsaV9mNUo0ZWsxMGMxalVPZVp1QTI1QVZISzRNcmhmQ1NZSE9FX194Z2Q1c1NscUNRaHpZcGUyY3BTQUhFbjU4M0pvaXJENDFMZUNz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDdkZU9wOGRXdzlPcExDT00zZW1Ya1lIVDJJcHp6UV9IdUUxZ2E5SlZoODZSZ2Q1LWlXUGZDQlF6V0JyOTlqeDNRdDRsaV9mNUo0ZWsxMGMxalVPZVp1QTI1QVZISzRNcmhmQ1NZSE9FX194Z2Q1c1NscUNRaHpZcGUyY3BTQUhFbjU4M0pvaXJENDFMZUNz?oc=5)
+
+---
+
+### [A ansiedade não me larga. 4 estratégias para a acalmar](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVpfejN1dm5mMzFhRENxdzZVVVdhbkVoTVZKMm1lODNXQnJ2MFFpb2tEMHRFcGl4T0ItbHRWQ21seUluLXFZa0FubUZ6N0lSZllQMXRvRlB4UWptYWJGWmtoeF9kTVREcmI4OUxLSDhtM1FINWpSOUYxTzBIS1VXcEd3cVVIbHh3Z2J3d1FXSlJOR1VDUUtpZTVQbFZvR0FneUcwQ3JlM0ZFWldVX3VodThVN3Vaa2xIeVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Observador](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVpfejN1dm5mMzFhRENxdzZVVVdhbkVoTVZKMm1lODNXQnJ2MFFpb2tEMHRFcGl4T0ItbHRWQ21seUluLXFZa0FubUZ6N0lSZllQMXRvRlB4UWptYWJGWmtoeF9kTVREcmI4OUxLSDhtM1FINWpSOUYxTzBIS1VXcEd3cVVIbHh3Z2J3d1FXSlJOR1VDUUtpZTVQbFZvR0FneUcwQ3JlM0ZFWldVX3VodThVN3Vaa2xIeVE?oc=5)
+
+---
+
+### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+---
+
+### [El Niño “está a projetar imensa ansiedade sobre o que vai acontecer no mundo do café"](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXotaXZjMXJRbzBLdWlzMGhYQWptcWVFbFFCQ0twOVU2OWpiLTRIa2dmQWtfMmk3T1hPXzljV2FIVk9uV0pDekdEb0pnRTNLcXY3elV5XzJOaV9lLTM5a0ZFZUUwVEN2ZGdkOUd5VTdnWV9PMEpyd3p5Mm5zUmc0YV9ReTMzc0gyUndTMmVEZ3FQa3lrc0ExU0l2U3hFYlE3Y3lrTkpBZUJLZjZDeUhiWGtTdDVYcEZR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Observador](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXotaXZjMXJRbzBLdWlzMGhYQWptcWVFbFFCQ0twOVU2OWpiLTRIa2dmQWtfMmk3T1hPXzljV2FIVk9uV0pDekdEb0pnRTNLcXY3elV5XzJOaV9lLTM5a0ZFZUUwVEN2ZGdkOUd5VTdnWV9PMEpyd3p5Mm5zUmc0YV9ReTMzc0gyUndTMmVEZ3FQa3lrc0ExU0l2U3hFYlE3Y3lrTkpBZUJLZjZDeUhiWGtTdDVYcEZR?oc=5)
+
+---
+
+### [Obra explora como o cérebro antecipa perigos e alimenta o ciclo da ansiedade](https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3hyWVlXdG9SQzcwMGwzSzJyZHk5MTlSSjcweU5KbHdDMk5rdjB3eWFzRDJOYk44b0lqc0QzUTVnZTdHMmZ0LXMyV0d5d1U0akFnYVppbkJiRHBRRHRWdTliNlZ5TW8yOXlZNklQZHRxZ2VIWUlIUmNDWlZVUk1DU3RNRm5SdHlfRFMxRlo3TURVd3dKOHNmWXkxTDlydUxlNlU0bmp5ajdYNVUzbV9ZMQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [D24AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3hyWVlXdG9SQzcwMGwzSzJyZHk5MTlSSjcweU5KbHdDMk5rdjB3eWFzRDJOYk44b0lqc0QzUTVnZTdHMmZ0LXMyV0d5d1U0akFnYVppbkJiRHBRRHRWdTliNlZ5TW8yOXlZNklQZHRxZ2VIWUlIUmNDWlZVUk1DU3RNRm5SdHlfRFMxRlo3TURVd3dKOHNmWXkxTDlydUxlNlU0bmp5ajdYNVUzbV9ZMQ?oc=5)
+
+---
+
+### [Mulheres presas sofreram mais ansiedade por COVID-19 que homens - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1NvTWFvdGc1WHpMRUVKYVRJdG93VGtwR1ZEbkdxTENOajFvTUdLUlpaOWRsQThEb0NSd2RFcS02dzMxQ3ZEQkE1VDNtVldzVkVQeVpzZnNreE9YVWJBOFI3R3lZWWZQazhibkl6dVJua1BlZlc2bVZpMlFiNEl3bUNsT2xqMUZ4djY1NkVaSDMwaVlnQzBsZ196VE1ZUXdEZGlBbXpQSFpscEpfdDNSWtIBtgFBVV95cUxOaUtSdDBKelk3NVBMOC05cm0zcEhQVWI3dUVLT2Z0X1UzdVgwS3hvdmVWb0dQYTJKUnQ0dDVhREZiNDNpLVNDQUlyamk2bmppTkR1OERpWlJZVEZIZm81MldOY1EtTmoxajBoMUk0cDZESGlfT1hHYnA1ZGtIbGw2NUx0WFZHUW4zUlBFUE9zTVBwanNpQmN6Skx4ckdsUkdsV05PWVBkNG9KMHZ3WE9BbDlxU3A1UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span>
+
+<span class="news-basis">Relação: “ansiedade” → indicação prevista «anxiety disorder» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1NvTWFvdGc1WHpMRUVKYVRJdG93VGtwR1ZEbkdxTENOajFvTUdLUlpaOWRsQThEb0NSd2RFcS02dzMxQ3ZEQkE1VDNtVldzVkVQeVpzZnNreE9YVWJBOFI3R3lZWWZQazhibkl6dVJua1BlZlc2bVZpMlFiNEl3bUNsT2xqMUZ4djY1NkVaSDMwaVlnQzBsZ196VE1ZUXdEZGlBbXpQSFpscEpfdDNSWtIBtgFBVV95cUxOaUtSdDBKelk3NVBMOC05cm0zcEhQVWI3dUVLT2Z0X1UzdVgwS3hvdmVWb0dQYTJKUnQ0dDVhREZiNDNpLVNDQUlyamk2bmppTkR1OERpWlJZVEZIZm81MldOY1EtTmoxajBoMUk0cDZESGlfT1hHYnA1ZGtIbGw2NUx0WFZHUW4zUlBFUE9zTVBwanNpQmN6Skx4ckdsUkdsV05PWVBkNG9KMHZ3WE9BbDlxU3A1UQ?oc=5)
+
+---
 
 ### [Festas de fim de ano podem agravar medo e ansiedade, diz psiquiatra - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxOM210T29HdGtfVHRGdFN1NDluQkYybHFnZWpfV29rSHdDZG9QTHZJSHB4TE1rOTh2SmlXbl93b245T3ZwNHRfdENHeWJBV1RESHpRZkpXQmJmNGt6WkFmUkQ3UnBob2wxRV9EcHdaQmZXYkhROVVqMVZrS0hsRmx4cTFQQjB2c3U3Y2J0czdaUGhtMTFNQzlfeW9CendWZVQxM05wQTg4TXdXdWppSXZra0hsT2MySG5FR295OVRB?oc=5)
 

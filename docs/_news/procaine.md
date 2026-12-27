@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Procaine?">
-<strong>Procaine</strong> tem atualmente <strong>49 notícias</strong> e 10 indicações previstas.
+<strong>Procaine</strong> tem atualmente <strong>50 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (49)
+## Notícias relacionadas (50)
 
 ### [Tomar um banho frio pode desencadear uma reação anafilática em pessoas com urticária ao frio.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
 
@@ -71,6 +71,26 @@ Fonte: [Cassel Ruzzarin Advogados](https://news.google.com/rss/articles/CBMickFV
 <span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+---
+
+### [Anafilaxia na infância: saiba quais sinais exigem atenção - Jornal O Sul](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmFkcmNiY09NQkpSanFtREJWZVl3Mk0tdmtSdjN0RW9ZcDlHVXRJa1V2b3J5VmU3OFBrbUh3NW5JWUVCdUlGNmQ3Q2liUUh3b0JoWG90czJuTmhPNWhxYnZyanlBQUs0UlI3Y0QtWHZJaHhXNkFXMTZqSU9HYXZSUTV0NVB3ckk10gGOAUFVX3lxTE54YVE1U3k0c0tSVVRfeDJ3ZE10QkFrZUFqR2g2M2YwRWNtNkpDSThqcWR4VkRrdWxiWXpXWUNKVlVPSGtfMlp4WWtleWFDd3B0Q0syOXh6Wlp3SkhHOVVNckNIakV6R1lrQm1EQUpQT0FQTUdKLW9sVGRaMEZxbjFudHU4Nk5WYmtqZXNsQnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmFkcmNiY09NQkpSanFtREJWZVl3Mk0tdmtSdjN0RW9ZcDlHVXRJa1V2b3J5VmU3OFBrbUh3NW5JWUVCdUlGNmQ3Q2liUUh3b0JoWG90czJuTmhPNWhxYnZyanlBQUs0UlI3Y0QtWHZJaHhXNkFXMTZqSU9HYXZSUTV0NVB3ckk10gGOAUFVX3lxTE54YVE1U3k0c0tSVVRfeDJ3ZE10QkFrZUFqR2g2M2YwRWNtNkpDSThqcWR4VkRrdWxiWXpXWUNKVlVPSGtfMlp4WWtleWFDd3B0Q0syOXh6Wlp3SkhHOVVNckNIakV6R1lrQm1EQUpQT0FQTUdKLW9sVGRaMEZxbjFudHU4Nk5WYmtqZXNsQnc?oc=5)
+
+---
+
+### [AEPNAA busca que mais comunidades aprovem medidas escolares contra a anafilaxia em 2027](https://news.google.com/rss/articles/CBMivwFBVV95cUxPODd0Sk5NRmdmTTFvZGdQTUJOaVhUVDU0NG9rODRWTjNEY0k0X19SdnM2a19sdzJjLWg5OElsNzdZLUZibmJMOXBjUGJLM2J0eGVDZlNUQXcxLXNDRW1QcmZWNVdGU2l6V2FIZFVGYTg4YUZnSU1MTG5yZkRTcWhTSGc3dmdmcUJxQVVmTnl5S0tqcTRkZkk4aXZtbG9xQmJLVjNsRDhpSTVRMHlJMzRCNlJ3a2lIS3VlcFlGQXdhTdIBxAFBVV95cUxPd1d2QXZsOGxtRzlkZXhlUndoQjdXQlBLdnpOSjNHdVBFMmhlZE8xZHFMdElHRmNXSzJ6WGhFVXhIWDdTa3hCUnFuZk5IZnhyZWJIQ0k1QnR3TFZsc3lYbFpTQWZIZ1pJckFNdXBiRkZmd3RrcGxWdy1BdVdBZGQtc2JxSWFzMFVIZXNoLWlBUTJFcjZuQ0NUY1hKdl9MNWdMRUVMS24zb0RCdFJCMGRxU05rSkprRGF5MHNxY2JUZkpjWXpy?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxPODd0Sk5NRmdmTTFvZGdQTUJOaVhUVDU0NG9rODRWTjNEY0k0X19SdnM2a19sdzJjLWg5OElsNzdZLUZibmJMOXBjUGJLM2J0eGVDZlNUQXcxLXNDRW1QcmZWNVdGU2l6V2FIZFVGYTg4YUZnSU1MTG5yZkRTcWhTSGc3dmdmcUJxQVVmTnl5S0tqcTRkZkk4aXZtbG9xQmJLVjNsRDhpSTVRMHlJMzRCNlJ3a2lIS3VlcFlGQXdhTdIBxAFBVV95cUxPd1d2QXZsOGxtRzlkZXhlUndoQjdXQlBLdnpOSjNHdVBFMmhlZE8xZHFMdElHRmNXSzJ6WGhFVXhIWDdTa3hCUnFuZk5IZnhyZWJIQ0k1QnR3TFZsc3lYbFpTQWZIZ1pJckFNdXBiRkZmd3RrcGxWdy1BdVdBZGQtc2JxSWFzMFVIZXNoLWlBUTJFcjZuQ0NUY1hKdl9MNWdMRUVMS24zb0RCdFJCMGRxU05rSkprRGF5MHNxY2JUZkpjWXpy?oc=5)
 
 ---
 
@@ -521,16 +541,6 @@ Fonte: [TV Gazeta](https://news.google.com/rss/articles/CBMiakFVX3lxTE10dTkzdXdD
 <span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
 
 Fonte: [Portal da Cidade - Umuarama / PR](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJsTkh0NWpBVWtObkVqSVY3TXlmTW1Ed3A0WFBvUXdULTc4a21Ka1gzdE1vYlpGbDEtYmR5MjlJVzBNZEpuV2RTVWJMNW9WSmpfQzByaF9HTzVRLUh1RzJVcllpOC1BRnptRzVjQWJ5Ujk1WG1VMm5DTFNSc0VfUnpNalJCWjVSd0RHbm9GUFRiMTFuSUFjNElCbnotanBXWld5RFVtYWFvU0Rkd0pyUTZXYmxaZEVhZ2hpQTI2aHJtb0FqZWNlZGRDd3ZjWXlTVW5UcW5B?oc=5)
-
----
-
-### [Umuarama aprova orçamento de 2027 e projeto em defesa das pessoas com fibromialgia](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTVBR3NfZUs2OHBVTTV0TEU1czVGX3hDa0dJZDBFYnpRRGUydm1ha01EWUpTdjJmeG15eHFkLVBNc0xud1UtX3ZKNk5qWTU0em5kWjI4Q19vZEJIWUd5U1d0Rm9Od3ZqR0dxZm1QSHhBNmdzcGJMTVlkWGpiMF95NUtn0gGHAUFVX3lxTE16aU5iakdWczFOanE2MGVjVE1wRFVKZWhiYUVHRFlPeDNVLW9DUU9WY1RYMHdSM2tubXhYNk02bEJEZUwzcTlBaU9PYjUxMTB1UUwteXFzZThqTDlLcFhGVlJUemwxTHRrLU91SlIxUXNNbTFjM3duYWo5QVdSYVgzZ3MtWE5tNA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
-
-Fonte: [OBemdito](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTVBR3NfZUs2OHBVTTV0TEU1czVGX3hDa0dJZDBFYnpRRGUydm1ha01EWUpTdjJmeG15eHFkLVBNc0xud1UtX3ZKNk5qWTU0em5kWjI4Q19vZEJIWUd5U1d0Rm9Od3ZqR0dxZm1QSHhBNmdzcGJMTVlkWGpiMF95NUtn0gGHAUFVX3lxTE16aU5iakdWczFOanE2MGVjVE1wRFVKZWhiYUVHRFlPeDNVLW9DUU9WY1RYMHdSM2tubXhYNk02bEJEZUwzcTlBaU9PYjUxMTB1UUwteXFzZThqTDlLcFhGVlJUemwxTHRrLU91SlIxUXNNbTFjM3duYWo5QVdSYVgzZ3MtWE5tNA?oc=5)
 
 ---
 

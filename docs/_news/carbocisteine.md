@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Carbocisteine. 1 indicações previstas."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Carbocisteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Carbocisteine?">
-<strong>Carbocisteine</strong> tem atualmente <strong>33 notícias</strong> e 1 indicações previstas.
+<strong>Carbocisteine</strong> tem atualmente <strong>34 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina as indicações previstas por IA para Carbocisteine com as 
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (34)
+
+### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
+
+Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+---
 
 ### [O Juke de 2027 não leva uma gota de gasolina](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
 

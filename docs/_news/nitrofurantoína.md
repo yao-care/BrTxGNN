@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Nitrofurantoína. 10 indicações previstas."
 permalink: /news/nitrofurantoína/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Nitrofurantoína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Nitrofurantoína?">
-<strong>Nitrofurantoína</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
+<strong>Nitrofurantoína</strong> tem atualmente <strong>42 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Nitrofurantoína com 
 <p><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (42)
+
+### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
+
+Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+---
+
+### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Abuso na infância ligado a artrite décadas depois, revela estudo canadiano](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [HealthNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+---
 
 ### [O Juke de 2027 não leva uma gota de gasolina](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzSEtVejFkWnhfNGlqektmRzI0OTAzVW1QSWJOOHotSEpVVG1XcUU2ZTBwT2dWVEFybnFFbGRjYUhTbUdoZTNtWnNGM0kyRkNIQy1JRnlVcGdEaThTZDgyd05ZTEgxTHBkRWQ2TGIzNmZuMWJCUjBCM1VrRERMVnNfeVZqTHZoQkQyNmZCSDVV?oc=5)
 
@@ -61,6 +91,26 @@ Fonte: [SAPO](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWt6c1c2UVRzS
 <span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
 
 Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdfMFBfVV9FbGNkUS1HZ05RaFV5aXptODk2SWJxX2dCd25jTEVzNjdCTENvemxaT2lieEtGa05lMDFyUjFUdENlalRmQmp6ZU0yUWNGd21BNVpwXzh5c1pSY05nU1JrYlVocGZSNGpUWlVzQUlycFpnOFNzOGZ5dDQ2aURWWUlsY3J0ZzN5dzRoQ2c?oc=5)
+
+---
+
+### [Aos 78 anos, uma fazendeira americana trocou o bordado pela pintura por causa da artrite e chegou a ter um quadro na coleção da Casa Branca - Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+---
+
+### [Dr. Reddy's cai após FDA dos EUA se recusar a aprovar biossimilar para artrite](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
 
 ---
 

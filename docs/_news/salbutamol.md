@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salbutamol. 8 indicações previstas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salbutamol?">
-<strong>Salbutamol</strong> tem atualmente <strong>14 notícias</strong> e 8 indicações previstas.
+<strong>Salbutamol</strong> tem atualmente <strong>16 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (16)
 
 ### [O norte do Vietnã enfrenta um frio intenso: médicos do Hospital Bach Mai alertam que um AVC pode ser facilmente confundido com um resfriado comum.](https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5)
 
@@ -79,6 +79,26 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx
 <span class="news-basis">Relação: “choque anafilático” → indicação prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNaE1lbzRkOERTd2JmTUx2dWh6XzR4ZHFaVlZhQkg1a2RqU2xUYjBSa0tfR0tkTlFnbTJHMXY2Xzg3cU94V1ZPRDRaMlNrNFpyckJVcElHNWw4OHpBT0xLZm5DaUg1R2UteDZVYThla2xtWlY5Y1dobkpORU5pN0p4WkhhRHJPY0Fabnl0VFNYblJlejh4TUZCRzJIbkdLUQ?oc=5)
+
+---
+
+### [Anafilaxia na infância: saiba quais sinais exigem atenção - Jornal O Sul](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmFkcmNiY09NQkpSanFtREJWZVl3Mk0tdmtSdjN0RW9ZcDlHVXRJa1V2b3J5VmU3OFBrbUh3NW5JWUVCdUlGNmQ3Q2liUUh3b0JoWG90czJuTmhPNWhxYnZyanlBQUs0UlI3Y0QtWHZJaHhXNkFXMTZqSU9HYXZSUTV0NVB3ckk10gGOAUFVX3lxTE54YVE1U3k0c0tSVVRfeDJ3ZE10QkFrZUFqR2g2M2YwRWNtNkpDSThqcWR4VkRrdWxiWXpXWUNKVlVPSGtfMlp4WWtleWFDd3B0Q0syOXh6Wlp3SkhHOVVNckNIakV6R1lrQm1EQUpQT0FQTUdKLW9sVGRaMEZxbjFudHU4Nk5WYmtqZXNsQnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmFkcmNiY09NQkpSanFtREJWZVl3Mk0tdmtSdjN0RW9ZcDlHVXRJa1V2b3J5VmU3OFBrbUh3NW5JWUVCdUlGNmQ3Q2liUUh3b0JoWG90czJuTmhPNWhxYnZyanlBQUs0UlI3Y0QtWHZJaHhXNkFXMTZqSU9HYXZSUTV0NVB3ckk10gGOAUFVX3lxTE54YVE1U3k0c0tSVVRfeDJ3ZE10QkFrZUFqR2g2M2YwRWNtNkpDSThqcWR4VkRrdWxiWXpXWUNKVlVPSGtfMlp4WWtleWFDd3B0Q0syOXh6Wlp3SkhHOVVNckNIakV6R1lrQm1EQUpQT0FQTUdKLW9sVGRaMEZxbjFudHU4Nk5WYmtqZXNsQnc?oc=5)
+
+---
+
+### [AEPNAA busca que mais comunidades aprovem medidas escolares contra a anafilaxia em 2027](https://news.google.com/rss/articles/CBMivwFBVV95cUxPODd0Sk5NRmdmTTFvZGdQTUJOaVhUVDU0NG9rODRWTjNEY0k0X19SdnM2a19sdzJjLWg5OElsNzdZLUZibmJMOXBjUGJLM2J0eGVDZlNUQXcxLXNDRW1QcmZWNVdGU2l6V2FIZFVGYTg4YUZnSU1MTG5yZkRTcWhTSGc3dmdmcUJxQVVmTnl5S0tqcTRkZkk4aXZtbG9xQmJLVjNsRDhpSTVRMHlJMzRCNlJ3a2lIS3VlcFlGQXdhTdIBxAFBVV95cUxPd1d2QXZsOGxtRzlkZXhlUndoQjdXQlBLdnpOSjNHdVBFMmhlZE8xZHFMdElHRmNXSzJ6WGhFVXhIWDdTa3hCUnFuZk5IZnhyZWJIQ0k1QnR3TFZsc3lYbFpTQWZIZ1pJckFNdXBiRkZmd3RrcGxWdy1BdVdBZGQtc2JxSWFzMFVIZXNoLWlBUTJFcjZuQ0NUY1hKdl9MNWdMRUVMS24zb0RCdFJCMGRxU05rSkprRGF5MHNxY2JUZkpjWXpy?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivwFBVV95cUxPODd0Sk5NRmdmTTFvZGdQTUJOaVhUVDU0NG9rODRWTjNEY0k0X19SdnM2a19sdzJjLWg5OElsNzdZLUZibmJMOXBjUGJLM2J0eGVDZlNUQXcxLXNDRW1QcmZWNVdGU2l6V2FIZFVGYTg4YUZnSU1MTG5yZkRTcWhTSGc3dmdmcUJxQVVmTnl5S0tqcTRkZkk4aXZtbG9xQmJLVjNsRDhpSTVRMHlJMzRCNlJ3a2lIS3VlcFlGQXdhTdIBxAFBVV95cUxPd1d2QXZsOGxtRzlkZXhlUndoQjdXQlBLdnpOSjNHdVBFMmhlZE8xZHFMdElHRmNXSzJ6WGhFVXhIWDdTa3hCUnFuZk5IZnhyZWJIQ0k1QnR3TFZsc3lYbFpTQWZIZ1pJckFNdXBiRkZmd3RrcGxWdy1BdVdBZGQtc2JxSWFzMFVIZXNoLWlBUTJFcjZuQ0NUY1hKdl9MNWdMRUVMS24zb0RCdFJCMGRxU05rSkprRGF5MHNxY2JUZkpjWXpy?oc=5)
 
 ---
 

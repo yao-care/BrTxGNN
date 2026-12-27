@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre transtorno bipolar (bipolar disorder)"
+title: "Notícias sobre bipolar (bipolar disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre transtorno bipolar (bipolar disorder). 6 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre bipolar (bipolar disorder). 8 notícias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
-# Notícias sobre transtorno bipolar (bipolar disorder)
+# Notícias sobre bipolar (bipolar disorder)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre transtorno bipolar (bipolar disorder)?">
-<strong>transtorno bipolar (bipolar disorder)</strong> tem atualmente <strong>6 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre bipolar (bipolar disorder)?">
+<strong>bipolar (bipolar disorder)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipolar» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «bipolar» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «transtorno bipo
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (8)
+
+### [Jatos do microquasar 1E 1740.7−2942 impulsionam um fluxo molecular bipolar - Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
+
+2026-12-26
+
+Fonte: [Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
+
+---
+
+### [Governo federal aprova novo protocolo clínico para tratamento do transtorno bipolar - O Tempo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWIxcUY1dzl3eWlIMEUxUnh5dGxZUFRfRTdMRHhWTFUwR1diUTVrUE1BUVBDckZMWnQ2RnZ1Z1ZfZFpjN0RPcWpyVUlRYkk0bTU3UklsVHZXbU1xWG9QWlQtb0ZzSkRmMmp5Y0FEbkdmUjliQm9JWEJub0x0NVFPQktsM3FWUnl5dXpiM1U1akVoMnc5NVBMZnIxeEQ0NldnSmU1OGRZSzdrZEhPOTRoZHp2MVpaVEdJVkl0clE5SXE5N3NxNnREdw?oc=5)
+
+2026-12-24
+
+Fonte: [O Tempo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWIxcUY1dzl3eWlIMEUxUnh5dGxZUFRfRTdMRHhWTFUwR1diUTVrUE1BUVBDckZMWnQ2RnZ1Z1ZfZFpjN0RPcWpyVUlRYkk0bTU3UklsVHZXbU1xWG9QWlQtb0ZzSkRmMmp5Y0FEbkdmUjliQm9JWEJub0x0NVFPQktsM3FWUnl5dXpiM1U1akVoMnc5NVBMZnIxeEQ0NldnSmU1OGRZSzdrZEhPOTRoZHp2MVpaVEdJVkl0clE5SXE5N3NxNnREdw?oc=5)
+
+---
 
 ### [Renata Del Bianco revela transtorno bipolar, e Fran Almeida revê cena em que chama Duda de ‘submissa’: ‘Errei, admito!’](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
 

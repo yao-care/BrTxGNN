@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Daptomicina. 9 indicações previstas."
 permalink: /news/daptomicina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Daptomicina
@@ -28,7 +28,7 @@ Esta página combina as indicações previstas por IA para Daptomicina com as no
 <li><strong>Nível de evidência</strong>: L5</li>
 <li><strong>Indicações previstas (9)</strong>:<ul>
 <li>Osteoartrite (osteoarthritis)</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite reumatoide</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gota</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
@@ -43,6 +43,66 @@ Esta página combina as indicações previstas por IA para Daptomicina com as no
 
 ## Notícias relacionadas (50)
 
+### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ansiedade</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
+
+Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+---
+
+### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Ortopedistas e protocolos clínicos alertam que a artrose desgasta a cartilagem das articulações ao longo dos anos e ensinam exercícios leves que ajudam a manter mobilidade - Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
+
+---
+
+### [Abuso na infância ligado a artrite décadas depois, revela estudo canadiano](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [HealthNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+---
+
+### [Entenda como a musculação pode aliviar as dores da artrose](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
+
+---
+
+### [Deodato dá uma raquetada nas dores da artrose aos 72 anos - Boca do Povo News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd21FNGhYa3ZNS2hDMjh5S184ZWF6WnBTVXNBUHJSNUV5U25LQW1XUEoxVG1Vb29aNVkxdVlEaW54SG1mUXJlc1hHeDVESmNXTE03dGtSb1dWblZvQkJ3QnBWQlJPcUMySXR2Y0FZSFVvRGoxZkVrd3NVUmcySmxJb2hOMUlhM2hoRE16cWNXWjQwQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Boca do Povo News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd21FNGhYa3ZNS2hDMjh5S184ZWF6WnBTVXNBUHJSNUV5U25LQW1XUEoxVG1Vb29aNVkxdVlEaW54SG1mUXJlc1hHeDVESmNXTE03dGtSb1dWblZvQkJ3QnBWQlJPcUMySXR2Y0FZSFVvRGoxZkVrd3NVUmcySmxJb2hOMUlhM2hoRE16cWNXWjQwQQ?oc=5)
+
+---
+
 ### [Osteoartrite felina: A doença invisível e discreta - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">osteoartrite</span>
@@ -50,6 +110,16 @@ Esta página combina as indicações previstas por IA para Daptomicina com as no
 <span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Cel95VzBqa01nMjQ2c0xEbjVvVFN4NTFNVDJKSmRJRWhTWGJpcUFua3Z2RWcyYkZoazRIZk11dEJVdHlsRGJNdTlUUTkzay1lU3VhY3VZZFJZYnBwdElETVpqc1NHdUxKc19IZzh2N0dwOVVmWFh1UmlHNA?oc=5)
+
+---
+
+### [Aos 72 anos, Deodato vence dores da artrose e volta às quadras de tênis - Top Mídia News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmlMUU1CUnBIYjNZV00zcU9zRm1CeVdEdm9Dd3hTSTY1YnEzelcyWVRYQ05OOHhQejNHRDJKV2l1SF9YQXdoM3YxVHdZalBKRzRGS19vazBLSlBJOEZIdHdmd3hoY2N6N21Id3M3M3h2OFNib0Jnb0t1SmNTdEtiODhNdG9qWk1Zbjd3Y1NtTHZabzFETjZHanhlQmlZN1BwNUQwVk5EcWJ5UGNlWnlzN0Z0eklrc1hfZi1wRnJaN1lkMVdxMEdv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Top Mídia News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmlMUU1CUnBIYjNZV00zcU9zRm1CeVdEdm9Dd3hTSTY1YnEzelcyWVRYQ05OOHhQejNHRDJKV2l1SF9YQXdoM3YxVHdZalBKRzRGS19vazBLSlBJOEZIdHdmd3hoY2N6N21Id3M3M3h2OFNib0Jnb0t1SmNTdEtiODhNdG9qWk1Zbjd3Y1NtTHZabzFETjZHanhlQmlZN1BwNUQwVk5EcWJ5UGNlWnlzN0Z0eklrc1hfZi1wRnJaN1lkMVdxMEdv?oc=5)
 
 ---
 
@@ -83,6 +153,46 @@ Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUx
 
 ---
 
+### [Células da gordura podem aliviar a dor da artrose no joelho?](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3p4VHpsUGFWNzUtYkV5N01BYk1vLU9OQ09ZRldPbHZ4YW5yU1cyb1BaSE1uemlrT0QydUZRZEwzd3VqOTQtVEVieGx4dDdiVlF1MG45c2RQMm9oLTF1M1V6M2NKMUgtWWx4VEpaZEE5d1YyU3lRX1BPX1kxenNUSVpzcnpfVDA0TGhpbmNB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [tmc.com.br](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3p4VHpsUGFWNzUtYkV5N01BYk1vLU9OQ09ZRldPbHZ4YW5yU1cyb1BaSE1uemlrT0QydUZRZEwzd3VqOTQtVEVieGx4dDdiVlF1MG45c2RQMm9oLTF1M1V6M2NKMUgtWWx4VEpaZEE5d1YyU3lRX1BPX1kxenNUSVpzcnpfVDA0TGhpbmNB?oc=5)
+
+---
+
+### [Aos 78 anos, uma fazendeira americana trocou o bordado pela pintura por causa da artrite e chegou a ter um quadro na coleção da Casa Branca - Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUZZWXAwTEloVHAxR1YwR040RXRsT1JCc1RmVnZjbER1aWpPUjI2WHdVbDJ2ZkZWVEFYVjJOYUZudlRndmdyZ25OaXBodnNtdGhsSl8teGpKM1Z1MEZFTWZrdzIxcWhPb2kzbzFQcU5MUThOSDJkYWJnV0ZSSmUzRi1EUkdxSk9nclZxWGtaUElrb1pCTGMxazJ3VUVkQXBpY0dHZ2Fybw?oc=5)
+
+---
+
+### [Aos 72 anos, aposentado supera dores da artrose no joelho e volta a jogar tênis - Notícias do Cerrado](https://news.google.com/rss/articles/CBMiywFBVV95cUxQLU1PSmtXdE82UDlVTERqM0VoUjktR1Zja2J5WnpWV01GNWtPWmdkQUI4MVltZEd5RjlvWHFmNF8yQlZOMGtsMy02RnJmbWUwSW5PX1ZuUWVqa2o4bFh0RWJVM2ZESDF2aGk2SmJUbDNneHNybGpvYWFSLVdZdGFvajhYYWoxWnA0YlRYWl8yOTY4VzR6dUd5NDR5MmxEWkJWOFAxcUJ2bkxGZDRTRWdLUUJMRUJ5ZEVCWHVhRDlWNU5IZTRlemVFTzYyRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Notícias do Cerrado](https://news.google.com/rss/articles/CBMiywFBVV95cUxQLU1PSmtXdE82UDlVTERqM0VoUjktR1Zja2J5WnpWV01GNWtPWmdkQUI4MVltZEd5RjlvWHFmNF8yQlZOMGtsMy02RnJmbWUwSW5PX1ZuUWVqa2o4bFh0RWJVM2ZESDF2aGk2SmJUbDNneHNybGpvYWFSLVdZdGFvajhYYWoxWnA0YlRYWl8yOTY4VzR6dUd5NDR5MmxEWkJWOFAxcUJ2bkxGZDRTRWdLUUJMRUJ5ZEVCWHVhRDlWNU5IZTRlemVFTzYyRQ?oc=5)
+
+---
+
+### [Artrose no joelho: por que a musculação faz parte do tratamento - BOA FORMA](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSTd0Wm5JaXVEdnRjR0YyZGh2TjVBZ2cwLTlFTUNQaUl5MFN2Q2tJa1lKRnJIQU9xTlh4YlFRRlpiNHgxWmp4cFduOGlnX1Z2cGlTSWs4WEY2ckQ4UEF2YTVtX1pKWUlnNlkwLWhTT2p1ZFN4WTNDM1NjaG1yZnPSAX9BVV95cUxPSUk3dFpuSWl1RHZ0Y0dGMmRodk41QWdnMC05RU1DUGlJeTBTdkNrSWtZSkZySEFPcU5YeGJRUUZaYjR4MVpqeHBXbjhpZ19WdnBpU0lrOFhGNnJEOFBBdmE1bV9aSllJZzZZMC1oU09qdWRTeFkzQzNTY2htcmZz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [BOA FORMA](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSTd0Wm5JaXVEdnRjR0YyZGh2TjVBZ2cwLTlFTUNQaUl5MFN2Q2tJa1lKRnJIQU9xTlh4YlFRRlpiNHgxWmp4cFduOGlnX1Z2cGlTSWs4WEY2ckQ4UEF2YTVtX1pKWUlnNlkwLWhTT2p1ZFN4WTNDM1NjaG1yZnPSAX9BVV95cUxPSUk3dFpuSWl1RHZ0Y0dGMmRodk41QWdnMC05RU1DUGlJeTBTdkNrSWtZSkZySEFPcU5YeGJRUUZaYjR4MVpqeHBXbjhpZ19WdnBpU0lrOFhGNnJEOFBBdmE1bV9aSllJZzZZMC1oU09qdWRTeFkzQzNTY2htcmZz?oc=5)
+
+---
+
 ### [Novo projeto procura identificar biomarcadores para melhorar o diagnóstico da osteoartrite equina - Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">osteoartrite</span>
@@ -90,6 +200,16 @@ Fonte: [Por Dentro de Tudo](https://news.google.com/rss/articles/CBMikwFBVV95cUx
 <span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
+
+---
+
+### [Dr. Reddy's cai após FDA dos EUA se recusar a aprovar biossimilar para artrite](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
 
 ---
 
@@ -420,126 +540,6 @@ Fonte: [Trivela](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWFIYWRzWW
 <span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
 
 Fonte: [Grande Ponto](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHYwNmRlbG5WYXMtdXlCc1V1MXBwSzctTEQwYW8xa0hQWVFNUU1QQkdycHZjZkJ3UXZ5RnNYQmZTNC1JcTRyQXBqMmZyR01TRW9sZ3ZQXzhwME9ndDZSR25xMHNoTkY0V2FLVEs1Z3FCNjRMMmhPZTFvYk5RQWw1bnZHYmVZejBiOVZKSGtHc1h0eVJ2T293dFJUMWd4WG43?oc=5) · [ContilNet](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWRCaE1DdnZQZXBEQlE4TGhJWGtWeGJUR1RoSWlzd3BOMERBUTh5SmpwNk9BZHdIak41aU1YblVvRWI1MTl2c29uOEU0eU9ibmdjd3VyaXFuLVpudE5QazBxYUlQS0lRc3YzQTBpY2swX2NBVVB6blQ1UzFOOWpoblY1Uy10cFI1cXZqcWNsSGoxLTM0dXVPSUJaYmVqRzJXQnZkUzcyWGN2R2c?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXB4eDZFeU51WFQxZUVrQU5OWE1UczRLNkRsWks0aGNOUHpNZ0FFMm15UDhhZXZ0R041NkVKRXBVT2dtVHpsNkhQT0FidWkxR2hoRFM3ZV9YMzZFZ2wzUVVaM2ZQZ1l4M0Z2ZjRGaGE1bm5Fb0JOclZUc3VXMTB3eVhMTkFVYTI4V3ZwYnpfY0RQTFdUaHNsYWlMejJZbm1qanVfXzRNQy1nZlk?oc=5)
-
----
-
-### [O deserto mais seco do mundo: em partes do Atacama, no Chile, já passaram anos sem uma gota de chuva - Catraca Livre](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0lPbnBIdFdYVFlCWGVjYzN4ZWxlZlMtaVRBLXJURUZhdmNtbmdRekN5WWFrZkxoOTlVekJtZ2dPMFN6VDFpd3dmejFHVWsta0Y0cWxDUVFQNnNFMHNXQkVoYjdNNFBNc2F4X1ZMNFBvakgxZGlQVnVxRXY3X3I1ZkpMRFRLNjBsTFRrVkVQWWpSRDA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0lPbnBIdFdYVFlCWGVjYzN4ZWxlZlMtaVRBLXJURUZhdmNtbmdRekN5WWFrZkxoOTlVekJtZ2dPMFN6VDFpd3dmejFHVWsta0Y0cWxDUVFQNnNFMHNXQkVoYjdNNFBNc2F4X1ZMNFBvakgxZGlQVnVxRXY3X3I1ZkpMRFRLNjBsTFRrVkVQWWpSRDA?oc=5)
-
----
-
-### ["Isto, para mim, é a gota de água": Daniela Santos responde a Cláudio Alegre e fala em "telhados de vidro" - Hiper Fm](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExBSkh0Slk4VVJuZWVJSFI2QVQtclVoQWViOVphZXFaS0hwWjczczJpNVlMM3BHc0ZhNnYyNlJTTGJxWF8wc3labmhYMXJnN2tfR1lMaUZPTDg0VHNwcE43Mmc0cE5HM2RLM3pFVklpTTFTRXpOS3NPNTJ1M3F0dXRHbFloSFVhRUNRbTIyblpidVpiYUtOVzNDSEo2Wno0QUhnR09JWU1SZ05ZdHp4X3ZabVBkMWxsUkJFLTd3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Hiper Fm](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExBSkh0Slk4VVJuZWVJSFI2QVQtclVoQWViOVphZXFaS0hwWjczczJpNVlMM3BHc0ZhNnYyNlJTTGJxWF8wc3labmhYMXJnN2tfR1lMaUZPTDg0VHNwcE43Mmc0cE5HM2RLM3pFVklpTTFTRXpOS3NPNTJ1M3F0dXRHbFloSFVhRUNRbTIyblpidVpiYUtOVzNDSEo2Wno0QUhnR09JWU1SZ05ZdHp4X3ZabVBkMWxsUkJFLTd3?oc=5)
-
----
-
-### [Nem uma única gota: como o acordo entre Trump e Putin sobre o gasóleo se desmoronou](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkxEOElLZW1tQmZnU084NExVc21ZMVlsNnFlVldyUUg2WThiMGRXVEwzSk1QRlhCU08xUXVPODk3czZVNmE5VDY0MEdaLWdZREdzZzZCSG9pY3NGemdNZ21zNWFDS3BNRjFZYVhUT1ZzcERuMi1YNEQtZ2MwQ2lEVW43c3RHa0RTVUotbDBRdG1pT3FOX2pYYVhZLUN0RWlhZ0xpdms5RTJFWnVKTXlKa2ZtRjdFYng1?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkxEOElLZW1tQmZnU084NExVc21ZMVlsNnFlVldyUUg2WThiMGRXVEwzSk1QRlhCU08xUXVPODk3czZVNmE5VDY0MEdaLWdZREdzZzZCSG9pY3NGemdNZ21zNWFDS3BNRjFZYVhUT1ZzcERuMi1YNEQtZ2MwQ2lEVW43c3RHa0RTVUotbDBRdG1pT3FOX2pYYVhZLUN0RWlhZ0xpdms5RTJFWnVKTXlKa2ZtRjdFYng1?oc=5)
-
----
-
-### [Elvas: Gota d’Arte recorda Luís Pires em gala solidária - Linhas de Elvas](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktKdmZkQmE2aHVVVlpKWHhFZUVrb0hoUWdLMkktY29vNFRYZDlzRHc2b2FqeEtTQUMtOG0zMmdYU3QzaGRZdzJ5RlgxQllPbU9aalpINTdIZGtoaTNTTHRnWU13c2UxOEp2Zk45RzJOc0ZTczI0ZU1VZWdBNDkyLVVZQU1ra0YzRjdFajVGQ2RxcGxu?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Linhas de Elvas](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUktKdmZkQmE2aHVVVlpKWHhFZUVrb0hoUWdLMkktY29vNFRYZDlzRHc2b2FqeEtTQUMtOG0zMmdYU3QzaGRZdzJ5RlgxQllPbU9aalpINTdIZGtoaTNTTHRnWU13c2UxOEp2Zk45RzJOc0ZTczI0ZU1VZWdBNDkyLVVZQU1ra0YzRjdFajVGQ2RxcGxu?oc=5)
-
----
-
-### [H.C. Wainwright mantém recomendação de compra para Monte Rosa Therapeutics com avanço em estudo de gota - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGZZaDZJZHBNMmlSRHljSl9vRVpaelNFeG16M2hIcTc1cDh4eG9zVElvQkJCZVg3RDgwRlJtUjJMMk9STXNjbEljMHJzSU0wcC1EeTEwSkFqT09QRG51a3VFUFR0UUZONWZQMzF0Zm5TN0NJNzl1bDZPakk0Ri12U0ptT3lCUHJEYWNZbG14VFpITEF6T3FlQ3U2Wkx6OEJlaDlIeXllQzg5YWcyM2JsZV9ZY2NZMnJQRVhwV056YURxV2lnLWZSY25SMkg1M0ZhOW0wZl9ROEM5em9oSVZuSWU1ejAzVlFrQUsyZlBMaDdaUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGZZaDZJZHBNMmlSRHljSl9vRVpaelNFeG16M2hIcTc1cDh4eG9zVElvQkJCZVg3RDgwRlJtUjJMMk9STXNjbEljMHJzSU0wcC1EeTEwSkFqT09QRG51a3VFUFR0UUZONWZQMzF0Zm5TN0NJNzl1bDZPakk0Ri12U0ptT3lCUHJEYWNZbG14VFpITEF6T3FlQ3U2Wkx6OEJlaDlIeXllQzg5YWcyM2JsZV9ZY2NZMnJQRVhwV056YURxV2lnLWZSY25SMkg1M0ZhOW0wZl9ROEM5em9oSVZuSWU1ejAzVlFrQUsyZlBMaDdaUQ?oc=5)
-
----
-
-### [Por que a artrose causa tanta dor? Uma proteína pode ajudar a encontrar novos tratamentos](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JKZ0ZpS0Q2M3QxZTRhdXlsaVZmNmxXY05GRmJQMjRfeXU0MUg5Q2M5MnV5NVp0WjFEZmlkNzBWbTFVU3lDdmc3SndnODhsOEdSclBMOFVKekdJSUFxWEUxZllOQUgyZDZnTk05cmJOOTFDWDJheEhNTVVkUWhwNjhiSnFmU2lvMWM1MmRqOWI3MGdTb1hkdU5hMGRJYl9tRlp1a0FsRm9IemxVQlhtbjlhTVZXRTItUTFWcHJvcw?oc=5) · [G1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRThDTHVESFhxclNYNUJISnlISmdZV1VlWEM5WlVtSEpzVzBNTVdSdUI4bzI3dUpLbTVtZVlfd0sxOU02OGQyaVVQWGpaR1V0Y3FQNVgtallaYzVoTmU0cXpRSjlrX1pQUkxIZk9HdTJOTzMwc3pSem54TlluYXFpS1RaY29WQ3l0bWhnN1ZmYkVvaDh1Q1doczVlYTBpdlZ2QkNtZzgtMDh4RER5UW55b1FoaUxHMmdCUUZYSWNpSDVBUEpjemxTc3htNHdYeW1OT1ZVYVNnQQ?oc=5)
-
----
-
-### [Exames com só uma gota de sangue: por que proposta de Elizabeth Holmes não fazia o menor sentido](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUZETDZ0SXhpMWYxWVVvRnRRbzFGWFhudXpWZnFTbm1XZDAwMkNET0o1b2Z5ZW5tS19UcE1sTXVwOW9ueDVkSHZNdVFweTJ3MlM3NWVXV2JLWFFFNlpfWlRlVGhpYnlIa2lzWWVlOHBycUY3WTd0bWxwUENBb1drbEVpR2JTbkxrWWpCd1ltN0VfVWlaVXpiM3ZqdzIzTWpCMjBYOU5vcGxRcWJnMDd2Zi0yQVA4dzlYRWlvNWpaQ09yZkZmSW5LUnpkQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUZETDZ0SXhpMWYxWVVvRnRRbzFGWFhudXpWZnFTbm1XZDAwMkNET0o1b2Z5ZW5tS19UcE1sTXVwOW9ueDVkSHZNdVFweTJ3MlM3NWVXV2JLWFFFNlpfWlRlVGhpYnlIa2lzWWVlOHBycUY3WTd0bWxwUENBb1drbEVpR2JTbkxrWWpCd1ltN0VfVWlaVXpiM3ZqdzIzTWpCMjBYOU5vcGxRcWJnMDd2Zi0yQVA4dzlYRWlvNWpaQ09yZkZmSW5LUnpkQQ?oc=5)
-
----
-
-### [Moradores de Jardim Camburi estão há três dias sem água: ‘nem uma gota na torneira’ - ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF9YdkFrUDdRMHUyZXo4SFNZRHNzX01QR0NEekJuNVBhajdQWGdtVEZnalVfMU9hcmhkVF9mVDV4R0Y5eS1HRkJoVVUwcDZrMTlTRDRiTlNXa016MGtFTGhNdHo5SDdJR0tEMW9wV21UNElEVUxqeE1UU2E4MnNRNHU4aUFWVDNIX2JYejBCVWZjNHRucWQ3cVN3YkZSWmpkYnU1NFFPOUt5cDBIa05FYy1fZG1WM0JwS2hqbmJj?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [ES Hoje](https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTdXY2VyUF9YdkFrUDdRMHUyZXo4SFNZRHNzX01QR0NEekJuNVBhajdQWGdtVEZnalVfMU9hcmhkVF9mVDV4R0Y5eS1HRkJoVVUwcDZrMTlTRDRiTlNXa016MGtFTGhNdHo5SDdJR0tEMW9wV21UNElEVUxqeE1UU2E4MnNRNHU4aUFWVDNIX2JYejBCVWZjNHRucWQ3cVN3YkZSWmpkYnU1NFFPOUt5cDBIa05FYy1fZG1WM0JwS2hqbmJj?oc=5)
-
----
-
-### [Cada gota conta: Por que o mundo está reunido em Abu Dhabi para falar sobre água? - Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmZycFVIV2RXUzBWMl9QNHBNOS12RDZ0S29aSFVRSUxLVDkxeUJ6czJNa2hucTRYRlkxVEx3SzFyS2F2ZWVPMkV4cjFPeUtINVJvZ3p5akp1QmdYdnNXNHpJQnA3aTB1aktPaVJzSXVmOTRjcmpQOTV3bWFUTnFMWnpuXzVxOVg2bFJYc1NiOVdGeU1TcWs0cFMybGFMckZuVkdLd2hVUFpSWmhYVHk1MXRDdjJRcVZoQkJqNHpwX3pJQQ?oc=5)
-
----
-
-### [Monte Rosa inicia fase 2 de estudo com MRT-8102 para tratamento de gota - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
-
----
-
-### [Anticoagulante pode reduzir danos à cartilagem e aliviar a dor da osteoartrite](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">osteoartrite</span>
-
-<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [News.med.br](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaW1HQUhGSkxUdjBFb1BMaDhNTl9mcUR1cDVNekRDUXVrbmtmUzZ1S0s3cnJLTVA1dV9RczZUbjRsQkhHQkhKSm96OFRreXF5TnJEMmRtZnN6a0JmdElNUVBRVzNfd0NUZzhVNE90UWxJOGc2WlBoakp5U3otMV9hOXJyb3VMTEpfcjVDRW9YdjlUQXowVGl2YUYybm5HbmU5ejdnTlYtSnlmM2JfTXI0UmhsOVA0MmFuNmc?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

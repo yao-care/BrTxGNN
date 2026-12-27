@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Enflurane. 8 indicações previstas."
 permalink: /news/enflurane/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Enflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Enflurane?">
-<strong>Enflurane</strong> tem atualmente <strong>22 notícias</strong> e 8 indicações previstas.
+<strong>Enflurane</strong> tem atualmente <strong>24 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina as indicações previstas por IA para Enflurane com as not�
 <p><a href="{{ '/drugs/enflurane/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (24)
+
+### [Jatos do microquasar 1E 1740.7−2942 impulsionam um fluxo molecular bipolar - Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Relação: “bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
+
+---
+
+### [Governo federal aprova novo protocolo clínico para tratamento do transtorno bipolar - O Tempo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWIxcUY1dzl3eWlIMEUxUnh5dGxZUFRfRTdMRHhWTFUwR1diUTVrUE1BUVBDckZMWnQ2RnZ1Z1ZfZFpjN0RPcWpyVUlRYkk0bTU3UklsVHZXbU1xWG9QWlQtb0ZzSkRmMmp5Y0FEbkdmUjliQm9JWEJub0x0NVFPQktsM3FWUnl5dXpiM1U1akVoMnc5NVBMZnIxeEQ0NldnSmU1OGRZSzdrZEhPOTRoZHp2MVpaVEdJVkl0clE5SXE5N3NxNnREdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">transtorno bipolar</span>
+
+<span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
+
+Fonte: [O Tempo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWIxcUY1dzl3eWlIMEUxUnh5dGxZUFRfRTdMRHhWTFUwR1diUTVrUE1BUVBDckZMWnQ2RnZ1Z1ZfZFpjN0RPcWpyVUlRYkk0bTU3UklsVHZXbU1xWG9QWlQtb0ZzSkRmMmp5Y0FEbkdmUjliQm9JWEJub0x0NVFPQktsM3FWUnl5dXpiM1U1akVoMnc5NVBMZnIxeEQ0NldnSmU1OGRZSzdrZEhPOTRoZHp2MVpaVEdJVkl0clE5SXE5N3NxNnREdw?oc=5)
+
+---
 
 ### [Renata Del Bianco revela transtorno bipolar, e Fran Almeida revê cena em que chama Duda de ‘submissa’: ‘Errei, admito!’](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcnVXTmdoeU1iWXZXQzE3YjRvcVNhNVZfUG4zTzBKMk15WE9fZU1aekFEUmxaV3d0dU9GazFtQWUxN1ZHUnBPRnhhenVRY0ZOekV6RmlkR2hZYnVUUHJqOW9LejNaWl9ObFEzRHR3M0lvLU0zdUFPS1RlVlN0M0NiaGdndDIyQXNaQ3lRaEg2V3d5QUJRYWt1aGtrRWRzZ3BvdzBpS2p1RnVaMzBfNlNuQ3dzUUdiNkFzLUNKd2JoaXhOR1dTWmVGaFFqZkZDbzM1SjFkaHdQa2ZzQnN6bW5DMnRXMlIyZjhSSU9GOWNNNUFiWjF4QjJ4bDBmcW1XdmdCNW1BUG1rbw?oc=5)
 

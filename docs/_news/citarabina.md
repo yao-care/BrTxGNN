@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Citarabina?">
-<strong>Citarabina</strong> tem atualmente <strong>20 notícias</strong> e 9 indicações previstas.
+<strong>Citarabina</strong> tem atualmente <strong>19 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Citarabina com as not
 <p><a href="{{ '/drugs/citarabina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (19)
 
 ### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
 
@@ -230,16 +230,6 @@ Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW
 <span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «Carcinoma pulmonar de pequenas células (small cell lung carcinoma)» (L5)</span>
 
 Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZ9IBkgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZw?oc=5)
-
----
-
-### [Dia Nacional de Combate ao Câncer: médicos discutem avanços no diagnóstico precoce do câncer de pulmão - Repórter Ceará](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0c3NmYtMm1wNGdXZzlNaTY0MndZWWxHWHNBRndTQmdXSkJTRnJYT3NXS2NXdU5uMUVPZTlmS1JNckJzNUkwamZFZ295TFNLQXhfN09DTTlFTGJUS0lnZE96RHdOSlFaS25yMFNxV0x4X0MwNFFQSHNWc1ZhUW4yc3Iyd0hxcGlMYm42S3VxLWd1M2JzUFBpVW8tMngwTjhQQ2xqOU96dkJCMXFsaENvNnJ5TlVQZEZFX2R3ZzdDSzMybmxoMEV4SEt5WEM5aTZlV05wS3B1OEF2Z9IB2gFBVV95cUxPU0c3NmYtMm1wNGdXZzlNaTY0MndZWWxHWHNBRndTQmdXSkJTRnJYT3NXS2NXdU5uMUVPZTlmS1JNckJzNUkwamZFZ295TFNLQXhfN09DTTlFTGJUS0lnZE96RHdOSlFaS25yMFNxV0x4X0MwNFFQSHNWc1ZhUW4yc3Iyd0hxcGlMYm42S3VxLWd1M2JzUFBpVW8tMngwTjhQQ2xqOU96dkJCMXFsaENvNnJ5TlVQZEZFX2R3ZzdDSzMybmxoMEV4SEt5WEM5aTZlV05wS3B1OEF2Zw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «Carcinoma pulmonar de pequenas células (small cell lung carcinoma)» (L5)</span>
-
-Fonte: [Repórter Ceará](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0c3NmYtMm1wNGdXZzlNaTY0MndZWWxHWHNBRndTQmdXSkJTRnJYT3NXS2NXdU5uMUVPZTlmS1JNckJzNUkwamZFZ295TFNLQXhfN09DTTlFTGJUS0lnZE96RHdOSlFaS25yMFNxV0x4X0MwNFFQSHNWc1ZhUW4yc3Iyd0hxcGlMYm42S3VxLWd1M2JzUFBpVW8tMngwTjhQQ2xqOU96dkJCMXFsaENvNnJ5TlVQZEZFX2R3ZzdDSzMybmxoMEV4SEt5WEM5aTZlV05wS3B1OEF2Z9IB2gFBVV95cUxPU0c3NmYtMm1wNGdXZzlNaTY0MndZWWxHWHNBRndTQmdXSkJTRnJYT3NXS2NXdU5uMUVPZTlmS1JNckJzNUkwamZFZ295TFNLQXhfN09DTTlFTGJUS0lnZE96RHdOSlFaS25yMFNxV0x4X0MwNFFQSHNWc1ZhUW4yc3Iyd0hxcGlMYm42S3VxLWd1M2JzUFBpVW8tMngwTjhQQ2xqOU96dkJCMXFsaENvNnJ5TlVQZEZFX2R3ZzdDSzMybmxoMEV4SEt5WEM5aTZlV05wS3B1OEF2Zw?oc=5) · [Diário do Nordeste](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS0VDbGViUGh3MTM2RTQ5NF9mUEdRMm5OQkl0SVZwb3pKaHF6NzZpVTRaNXNMcnl0WUEwQ0p2SGNpNGE2LVRxbFhQNVVFNDdiNDRWdnhQckw2Mjc0ZTdUQ0RzMDdlVHdCVXcxTkMxNGFpWWlidG1UaVlXR3lvQVpjN2NHMzJPTkVHMnVzNTdyQ1owZk1KNmFpU0hlWXlNWlY2enZUWFVzUzhzR0c5czhIMFZmdk1RR3JXNU9BNndJeEFOWHdsYzF1aVNoWXdPTG40ZjE4QW1SeVZZTzBpa3E5WDRjTE15dUU1a3hqX3k3QTE?oc=5)
 
 ---
 
