@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Carboplatin. 9 indicações previstas."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Carboplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Carboplatin?">
-<strong>Carboplatin</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Carboplatin</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Esta página combina as indicações previstas por IA para Carboplatin com as no
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (16)
+
+### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
+
+---
+
+### [Não espere até a meia-idade para se preocupar com o câncer colorretal, alertam médicos com base no caso de um paciente de 17 anos.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbW5obF9DalVCVmwwS2M2OXg5TVZidzlIN2NQVkJ6UkJqc0d4RzUxVi1rQ3lXRnNUbjN2NjVjX0pjaVdmZkU1ZGVOeFo5ZE5mRzl6SGRPOHF0V0FvZ3ExLXNNSUtVeEozSUs0NkpoMTRDZThyZGRodlFBbk9LRjVzbmlSUDNUUmg5RjJvbnVOeUZnMVpwTDJHR0xJejVGTjhPZUh2UmxJTnJ4ckV5OF9J?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbW5obF9DalVCVmwwS2M2OXg5TVZidzlIN2NQVkJ6UkJqc0d4RzUxVi1rQ3lXRnNUbjN2NjVjX0pjaVdmZkU1ZGVOeFo5ZE5mRzl6SGRPOHF0V0FvZ3ExLXNNSUtVeEozSUs0NkpoMTRDZThyZGRodlFBbk9LRjVzbmlSUDNUUmg5RjJvbnVOeUZnMVpwTDJHR0xJejVGTjhPZUh2UmxJTnJ4ckV5OF9J?oc=5)
+
+---
+
+### [Câncer de intestino que atingiu Lua Blanco pode avançar sem sintomas iniciais - Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWVubHlUcGVjd1pUM1B6amxBaWFSeVpieHFSQjcxRVdMNEpfeVhGeFdWc3prTGx0ZDdSU3hYYm4xY1M1RmttR2pzTlhZS3Vaai1BTHAzSTRrWXpFZFpja0N6WmlhUGZSaTVPT05LYUIydEZDRG4xUVlQTHRlWUhFUWIyZWluZGlPMDh6LXBraElGM2g4eE1RWm5ucE5nWmlDVlJHdl9iTmpWcHF5al84UzRGeVZQbUs1VlE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWVubHlUcGVjd1pUM1B6amxBaWFSeVpieHFSQjcxRVdMNEpfeVhGeFdWc3prTGx0ZDdSU3hYYm4xY1M1RmttR2pzTlhZS3Vaai1BTHAzSTRrWXpFZFpja0N6WmlhUGZSaTVPT05LYUIydEZDRG4xUVlQTHRlWUhFUWIyZWluZGlPMDh6LXBraElGM2g4eE1RWm5ucE5nWmlDVlJHdl9iTmpWcHF5al84UzRGeVZQbUs1VlE?oc=5)
+
+---
+
+### [Após apresentar fezes com sangue, um rapaz de 17 anos foi diagnosticado com câncer retal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpGeXdhWXJXWXZHUDBlRHpEcGNCUlV3S3hBVVNMWERvbVU3ZTJxR3A2RkZyT0M3cWVJQ1pGeWNOV08yTVNCTm1QTl84bzlGai1DMU8xekY2dDNfVi1HcVRDWW9YbmtzVUJ1eGd6RFNRdUVnUTZnT2VCdmxxYjlxTkFBNDNoQlM0eksyT2hMZUg5X28?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer retal</span>
+
+<span class="news-basis">Relação: “câncer retal” → indicação prevista «adenocarcinoma mucinoso do reto (rectum mucinous adenocarcinoma)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpGeXdhWXJXWXZHUDBlRHpEcGNCUlV3S3hBVVNMWERvbVU3ZTJxR3A2RkZyT0M3cWVJQ1pGeWNOV08yTVNCTm1QTl84bzlGai1DMU8xekY2dDNfVi1HcVRDWW9YbmtzVUJ1eGd6RFNRdUVnUTZnT2VCdmxxYjlxTkFBNDNoQlM0eksyT2hMZUg5X28?oc=5)
+
+---
+
+### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcUtDdVZxWUNWdkdYYmRUWXJyOU54VUU0R1l4LXJnWi1RTnd3YnZuS2hNbWRqWjFzNWVJZjlZc0hFbWpOclVUcmlUWnFBMktEUlAzZTI3Z2p4RTNreGllUjBPZkhmRVZKZ1hKcA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcUtDdVZxWUNWdkdYYmRUWXJyOU54VUU0R1l4LXJnWi1RTnd3YnZuS2hNbWRqWjFzNWVJZjlZc0hFbWpOclVUcmlUWnFBMktEUlAzZTI3Z2p4RTNreGllUjBPZkhmRVZKZ1hKcA?oc=5)
+
+---
+
+### [Especialistas alertam para o câncer colorretal em jovens: 3 sinais facilmente confundidos com problemas digestivos.](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVllUWFUazRXdlEtS0xWM2xDZUJDNnN5X0VTTFVTanJIT2I0dl92ODI0eXUzZUdtUUc0a0Jyb21FazYyWnNDTDdtR2pnbEJfZGdERmZzV1c0aUVLU1ZGNW5WcFdZWDFDSUdieUtKUHItUVpVOHkzUXpSdzhmZlhnenk2a3A1TDJlMlNZcUJua3FKRmhuOVhwWHBJLTU4M19jbmY5NC1neVcxMkhtUFh0cTdZdkw4WkJ4dTd2Vg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVllUWFUazRXdlEtS0xWM2xDZUJDNnN5X0VTTFVTanJIT2I0dl92ODI0eXUzZUdtUUc0a0Jyb21FazYyWnNDTDdtR2pnbEJfZGdERmZzV1c0aUVLU1ZGNW5WcFdZWDFDSUdieUtKUHItUVpVOHkzUXpSdzhmZlhnenk2a3A1TDJlMlNZcUJua3FKRmhuOVhwWHBJLTU4M19jbmY5NC1neVcxMkhtUFh0cTdZdkw4WkJ4dTd2Vg?oc=5)
+
+---
+
+### [Câncer de intestino: veja riscos da dieta inadequada e como prevenir](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVpU040dU1hcXRiUG5WeE91UnpKc2wtUGNCQzJFNjFhRXljQTYtcVNPVXFsRWZqZmFIVVVFLWZ4a1ZsV3R5TzYySWMzZVpPME1XSzhQLU9xcWh0UWcxdVVIZlR4U2FiNm9VZTFoZE9YamZEX01iMWNXcUFyZXVxZm01SDF1cHNHQjgzMmN5S21MS2UwOUY4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [D24AM](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVpU040dU1hcXRiUG5WeE91UnpKc2wtUGNCQzJFNjFhRXljQTYtcVNPVXFsRWZqZmFIVVVFLWZ4a1ZsV3R5TzYySWMzZVpPME1XSzhQLU9xcWh0UWcxdVVIZlR4U2FiNm9VZTFoZE9YamZEX01iMWNXcUFyZXVxZm01SDF1cHNHQjgzMmN5S21MS2UwOUY4?oc=5)
+
+---
 
 ### [Estudo mostra os sintomas mais comuns de câncer colorretal em jovens; confira lista - O GLOBO](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtlNC1DMG1CVzhWRnNiSk9HN2hMSUpCenZtc0VibVcyUW5TWWxUNmxQV21ScExYWDJ2d1pVU0lGbUE3S1VJZWRHd1plYnBVRjQ5ZjRuQlZ1Qnc3ekRSeGU3RjdIOXcxMm1kQW9JSVU2N0l1bERFTS1IUDJhd3Q4Wmw1bGVjcWtpYmc5dXdXZllOUUt2VDdRdHpzTndlYm42UkpHYTdna0ZuOXlBUWRfMDdkX2tLdC1SYjVHOXlqOGkzbER2RVdfeEFGel8tTTFGRVJxT9IB4wFBVV95cUxQR2NWVEZXTHVUemp1dmxka2wyQ0FJdm8zeTRfY2F0REJFT3d4TGNrZlZoZVMwSGtwcnhicTBfd19OWjNubi1HZnVVa2NrdVd0NE1HWlJCeUY2d0Z4V3d1QjNVWVRycXFZRUZMNzNpM20wWkhyYkJHNVkzZ2xXUFN4MGVUWVNHZjNWeHBsMllGamNVSW4wSUdvUTZENU90TFhGUGJndnc3cmRhX1hHWDhqbE1qdEZuenNoUmxVTlFrOS1LczhkVmtfd3NhTGRZS2FBNjN1SEQxaGptZk9QS1NhWUxmMA?oc=5)
 

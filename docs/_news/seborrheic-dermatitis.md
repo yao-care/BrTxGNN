@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre Dermatite seborreica (seborrheic dermatitis)"
+title: "Notícias sobre caspa (seborrheic dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite seborreica (seborrheic dermatitis). 4 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre caspa (seborrheic dermatitis). 5 notícias, 2 medicamentos relacionados."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
-# Notícias sobre Dermatite seborreica (seborrheic dermatitis)
+# Notícias sobre caspa (seborrheic dermatitis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre Dermatite seborreica (seborrheic dermatitis)?">
-<strong>Dermatite seborreica (seborrheic dermatitis)</strong> tem atualmente <strong>4 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre caspa (seborrheic dermatitis)?">
+<strong>caspa (seborrheic dermatitis)</strong> tem atualmente <strong>5 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «Dermatite seborreica» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «caspa» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite sebor
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Motivos pelos quais você ainda tem caspa mesmo tomando banho regularmente.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pekE4b0hXd3Y3OHV0UC00WExQWGFGWU1ROVgyb0Z0VFV2ZkVsNjF1emtwODVNN3p2X1VIWjNFOUJEUlBLNGxVdGJEeElHdUQ3Qi1FX2tPYjVvVC13MEx4UU04ZFNPR2N3WnlMbnp5Y09pdzA?oc=5)
+
+2026-12-26
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pekE4b0hXd3Y3OHV0UC00WExQWGFGWU1ROVgyb0Z0VFV2ZkVsNjF1emtwODVNN3p2X1VIWjNFOUJEUlBLNGxVdGJEeElHdUQ3Qi1FX2tPYjVvVC13MEx4UU04ZFNPR2N3WnlMbnp5Y09pdzA?oc=5)
+
+---
 
 ### [Caspa e descamação no couro cabeludo pioram com estresse e água quente, explica a SBD sobre dermatite seborreica - Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
 

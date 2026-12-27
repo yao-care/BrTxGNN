@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de mama (female breast carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 18 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 21 notícias, 10 medicamentos relacionados."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre câncer de mama (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de mama (female breast carcinoma)?">
-<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>18 notícias</strong> e 10 medicamentos relacionados.
+<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>21 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de mama
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (21)
+
+### [Novos medicamentos contra câncer de mama, estômago e sangue chegam ao mercado russo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
+
+2026-12-25
+
+Fonte: [pravdapt.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
+
+---
+
+### [UFMT destaca leitamento como prevenção contra câncer de mama](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XTjZEYTRhLVQ0eWNiTHhWdTVzb2VlRU02RWpCa25uOGJaUkhZUVFZQXhEcm9OZWQwelU5YzZRaFlQRTljU1o0RFpBRGhJeWRSMXZBckJSaENQTnVCSDBVSU1LLTZBYklOTTlqWW9VMmQxNVJjXzdLM1M1VHllWGU5MVB1aElTSkJGNTRXTlh0eC1rSHV2QlNudnVtZUE?oc=5)
+
+2026-12-25
+
+Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XTjZEYTRhLVQ0eWNiTHhWdTVzb2VlRU02RWpCa25uOGJaUkhZUVFZQXhEcm9OZWQwelU5YzZRaFlQRTljU1o0RFpBRGhJeWRSMXZBckJSaENQTnVCSDBVSU1LLTZBYklOTTlqWW9VMmQxNVJjXzdLM1M1VHllWGU5MVB1aElTSkJGNTRXTlh0eC1rSHV2QlNudnVtZUE?oc=5)
+
+---
+
+### [Novo tratamento contra câncer de mama metastático alcança sobrevida recorde](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
+
+2026-12-23
+
+Fonte: [Exame](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
+
+---
 
 ### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
 

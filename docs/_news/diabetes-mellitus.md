@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 17 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 18 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>17 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>18 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5)
+
+2026-12-25
+
+Fonte: [TV Brasil |](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5)
+
+---
 
 ### [Ceias de Natal e Ano-Novo exigem cuidado extra de quem tem diabetes - Folha de S.Paulo](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQm9ITXdKVWFySjBxZUhBakdKYmFBYUVJTTBQaFVuaU9yTlZwU2lvbzdRbWdTRWdsQ3BJMk5PTHc2TTZZY0l3enRnbHd2TWtlQXp4U29xcEhxYkFzeGYwbmZnQm0yLUtqQ0pjUmhPZGZwVU9uMUxzcWlxRmViTTNWM0QyTElOMVpKbEV0ZHg4c3Q4WDdIQjV0Ykx1c3BzNllRQXlxV1JIM3VBZVo2OE5nV1RieFVhV3F3SGtZbnhDYjdQTExPR1k4?oc=5)
 

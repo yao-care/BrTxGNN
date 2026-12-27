@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 8 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 9 notícias, 3 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre câncer de fígado (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>8 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>9 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 </ul>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [Microplásticos podem estar ligados ao câncer de fígado, diz estudo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTl0Ymhjc0dWdjVCd3djVE9TYjJNSFpBVWdEcndUMFJkN00zb1p4RmFXUWhnaHZpSWtaVkNNOVc3d3RjVC0yeDAtWHNacTBycDc2R0ZBRXF1OU5vRkFTczdDOFNuLTJfOUVoTmZtT0lIVFlGS3JSbVVJdnBUYlFOZHNTMjEteXhDbjRPNXVuZWQ4anUyU3VIVmFrUmtUYjR6QVFVZFdaSTJ0S3ozM2RVb05OQdIBuAFBVV95cUxPcGhOZE54TjY2N2dkVFBFT1NsS2c0Zk9jbE9iMHFYY3FUaDZQbUNDdW1ZbXZfZno2cHRqUDVGZEVHUkhvSXZuWk42OTd0V21xTnd2UnF6VS04S1Y0YkdKZC1rb21IeklUelFRcGlCUDJQWkxUNnNKSmxDOWZMWTYtUm1qaEhNTzZmMmVtbmtZQThpWTFLLTFVRGZIcnBzZWY4NUp0eDZqajdwa1hRR0pqb2tTRXcxMnd1?oc=5)
+
+2026-12-24
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTl0Ymhjc0dWdjVCd3djVE9TYjJNSFpBVWdEcndUMFJkN00zb1p4RmFXUWhnaHZpSWtaVkNNOVc3d3RjVC0yeDAtWHNacTBycDc2R0ZBRXF1OU5vRkFTczdDOFNuLTJfOUVoTmZtT0lIVFlGS3JSbVVJdnBUYlFOZHNTMjEteXhDbjRPNXVuZWQ4anUyU3VIVmFrUmtUYjR6QVFVZFdaSTJ0S3ozM2RVb05OQdIBuAFBVV95cUxPcGhOZE54TjY2N2dkVFBFT1NsS2c0Zk9jbE9iMHFYY3FUaDZQbUNDdW1ZbXZfZno2cHRqUDVGZEVHUkhvSXZuWk42OTd0V21xTnd2UnF6VS04S1Y0YkdKZC1rb21IeklUelFRcGlCUDJQWkxUNnNKSmxDOWZMWTYtUm1qaEhNTzZmMmVtbmtZQThpWTFLLTFVRGZIcnBzZWY4NUp0eDZqajdwa1hRR0pqb2tTRXcxMnd1?oc=5)
+
+---
 
 ### [Diagnosticada inesperadamente com câncer de fígado, apesar da função hepática normal.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWFxTzA5SHVOcDhPTlowR0ZEOVNZWFZod1VnUi1ZQzFwRmtxZDFDT1RWQ2ZhQV80dmF1TEtUQ2EySmJ6VjQtUzBUVUhYTXJKeWY2Q1pTSjlPZmZYeEw3OEc0VlJRWjFnZVNDZU95MmtEUmNvdVRUT0xFSHo5LWNTMWhTbUxIWHVuUjlUVk1SVENaZw?oc=5)
 

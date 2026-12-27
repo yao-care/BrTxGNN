@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre ACARBOSE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (18)
+
+### [Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Relação: “diabetes” → indicação original</span>
+
+Fonte: [TV Brasil |](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5)
+
+---
 
 ### [Ceias de Natal e Ano-Novo exigem cuidado extra de quem tem diabetes - Folha de S.Paulo](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQm9ITXdKVWFySjBxZUhBakdKYmFBYUVJTTBQaFVuaU9yTlZwU2lvbzdRbWdTRWdsQ3BJMk5PTHc2TTZZY0l3enRnbHd2TWtlQXp4U29xcEhxYkFzeGYwbmZnQm0yLUtqQ0pjUmhPZGZwVU9uMUxzcWlxRmViTTNWM0QyTElOMVpKbEV0ZHg4c3Q4WDdIQjV0Ykx1c3BzNllRQXlxV1JIM3VBZVo2OE5nV1RieFVhV3F3SGtZbnhDYjdQTExPR1k4?oc=5)
 

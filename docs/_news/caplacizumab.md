@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Caplacizumab. 9 indicações previstas."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
+<strong>Caplacizumab</strong> tem atualmente <strong>20 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Caplacizumab com as n
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (20)
 
 ### [Anvisa amplia uso de remédios para lúpus e hemofilia - TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina as indicações previstas por IA para Caplacizumab com as n
 <span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
 
 Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnlPdEIxMnNyYzZybGx2TllsVUNOcnNnanc2RGdaWE53SjZhRDYzTWVaWHBselZfODA0NW94bEtGS2ViSG1MbnIzMkc1a1JCSzRIbkVXRlVpaTN5MUJ2b1hHMGJjenVJcGt3TVQ0aFBzSGdmb0M2dGpCVlVVUGc0TUNOMFpzc2sxMklPNGIyQlJWT25XVllkQmVNTmhtRXhEV3Vn?oc=5)
+
+---
+
+### [Anvisa aprova novos usos de remédios para crianças com lúpus e hemofilia - A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmhUb0VpbVRFdkk1RjNqOWpFMExQTjd6MkNaNkFqZXdYbUU5QUM3VE1IMVBqUWp2bU82S3pzRDh2b28tX1VxOEQ4VEpUSmlrQ2ZHUkF4V04takxOblVmX0dFRFBkNkROV25CZm1hQkhlZVg2bV9SNFhLU2U1WWtZeml5NlhZNkh5UXhnR28ySllZcHlnMmctdXVobUlIT3phb2c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmhUb0VpbVRFdkk1RjNqOWpFMExQTjd6MkNaNkFqZXdYbUU5QUM3VE1IMVBqUWp2bU82S3pzRDh2b28tX1VxOEQ4VEpUSmlrQ2ZHUkF4V04takxOblVmX0dFRFBkNkROV25CZm1hQkhlZVg2bV9SNFhLU2U1WWtZeml5NlhZNkh5UXhnR28ySllZcHlnMmctdXVobUlIT3phb2c?oc=5)
 
 ---
 
@@ -70,6 +80,16 @@ Fonte: [Francês News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI5
 <span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
 
 Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTERRWDVLZ3hSNHBmRG9kVGhhZHFzQ1E0MG9abVJ2cWVPMnlhX2pFVjJpNHdzelMxeDZ5LTEwcm5SUGtQXzVDazdmckZlZVFMSGlUNjFBcTNaVENTOWpBR1VNUUNnelBWakZXSFJFRFlJNm5ETWdVSVBLRnJFdS1PbWRwRzBWTEkyR2gtUVJhZ1hjUndPa1pMSWlGNWhrSzRYcmFGQnR2OWZSY3pIM0FZ?oc=5)
+
+---
+
+### [Anvisa amplia uso de medicamentos para crianças com hemofilia e lúpus - Fala Você Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGVHRWlwRWtTRkFUMG9laEZRWlZuemFTN3k0UV95WkRTREFxMkZhLUd3R1ZBaUZObnZMOE1INnVJSHB5SjR2R0psUmNYQ3dZTXpIWGptNVdxcThhZmRpd0RwRlJEa2VjWGlFN1hrMEpOVlZDRjZGbmJmS0xSVW9RZ1VTMHpQRXFuU2RsN001c0t3bEZfTlJYSXdYVExXX0xDSHhYUlVyemxLVzN5NFJFQXIydjVSelRoeWdPT3NqZUg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relação: “hemofilia” → indicação prevista «hemophilia» (L5)</span>
+
+Fonte: [Fala Você Notícias](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGVHRWlwRWtTRkFUMG9laEZRWlZuemFTN3k0UV95WkRTREFxMkZhLUd3R1ZBaUZObnZMOE1INnVJSHB5SjR2R0psUmNYQ3dZTXpIWGptNVdxcThhZmRpd0RwRlJEa2VjWGlFN1hrMEpOVlZDRjZGbmJmS0xSVW9RZ1VTMHpQRXFuU2RsN001c0t3bEZfTlJYSXdYVExXX0xDSHhYUlVyemxLVzN5NFJFQXIydjVSelRoeWdPT3NqZUg?oc=5)
 
 ---
 

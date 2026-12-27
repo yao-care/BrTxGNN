@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Melphalan. 6 indicações previstas."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Melphalan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Melphalan?">
-<strong>Melphalan</strong> tem atualmente <strong>27 notícias</strong> e 6 indicações previstas.
+<strong>Melphalan</strong> tem atualmente <strong>37 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,107 @@ Esta página combina as indicações previstas por IA para Melphalan com as not�
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (37)
+
+### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
+
+---
+
+### [Não espere até a meia-idade para se preocupar com o câncer colorretal, alertam médicos com base no caso de um paciente de 17 anos.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbW5obF9DalVCVmwwS2M2OXg5TVZidzlIN2NQVkJ6UkJqc0d4RzUxVi1rQ3lXRnNUbjN2NjVjX0pjaVdmZkU1ZGVOeFo5ZE5mRzl6SGRPOHF0V0FvZ3ExLXNNSUtVeEozSUs0NkpoMTRDZThyZGRodlFBbk9LRjVzbmlSUDNUUmg5RjJvbnVOeUZnMVpwTDJHR0xJejVGTjhPZUh2UmxJTnJ4ckV5OF9J?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbW5obF9DalVCVmwwS2M2OXg5TVZidzlIN2NQVkJ6UkJqc0d4RzUxVi1rQ3lXRnNUbjN2NjVjX0pjaVdmZkU1ZGVOeFo5ZE5mRzl6SGRPOHF0V0FvZ3ExLXNNSUtVeEozSUs0NkpoMTRDZThyZGRodlFBbk9LRjVzbmlSUDNUUmg5RjJvbnVOeUZnMVpwTDJHR0xJejVGTjhPZUh2UmxJTnJ4ckV5OF9J?oc=5)
+
+---
+
+### [Câncer de intestino que atingiu Lua Blanco pode avançar sem sintomas iniciais - Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWVubHlUcGVjd1pUM1B6amxBaWFSeVpieHFSQjcxRVdMNEpfeVhGeFdWc3prTGx0ZDdSU3hYYm4xY1M1RmttR2pzTlhZS3Vaai1BTHAzSTRrWXpFZFpja0N6WmlhUGZSaTVPT05LYUIydEZDRG4xUVlQTHRlWUhFUWIyZWluZGlPMDh6LXBraElGM2g4eE1RWm5ucE5nWmlDVlJHdl9iTmpWcHF5al84UzRGeVZQbUs1VlE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWVubHlUcGVjd1pUM1B6amxBaWFSeVpieHFSQjcxRVdMNEpfeVhGeFdWc3prTGx0ZDdSU3hYYm4xY1M1RmttR2pzTlhZS3Vaai1BTHAzSTRrWXpFZFpja0N6WmlhUGZSaTVPT05LYUIydEZDRG4xUVlQTHRlWUhFUWIyZWluZGlPMDh6LXBraElGM2g4eE1RWm5ucE5nWmlDVlJHdl9iTmpWcHF5al84UzRGeVZQbUs1VlE?oc=5)
+
+---
+
+### [Novos medicamentos contra câncer de mama, estômago e sangue chegam ao mercado russo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [pravdapt.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
+
+---
+
+### [UFMT destaca leitamento como prevenção contra câncer de mama](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XTjZEYTRhLVQ0eWNiTHhWdTVzb2VlRU02RWpCa25uOGJaUkhZUVFZQXhEcm9OZWQwelU5YzZRaFlQRTljU1o0RFpBRGhJeWRSMXZBckJSaENQTnVCSDBVSU1LLTZBYklOTTlqWW9VMmQxNVJjXzdLM1M1VHllWGU5MVB1aElTSkJGNTRXTlh0eC1rSHV2QlNudnVtZUE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [FOLHAMAX](https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1dMVS1XTjZEYTRhLVQ0eWNiTHhWdTVzb2VlRU02RWpCa25uOGJaUkhZUVFZQXhEcm9OZWQwelU5YzZRaFlQRTljU1o0RFpBRGhJeWRSMXZBckJSaENQTnVCSDBVSU1LLTZBYklOTTlqWW9VMmQxNVJjXzdLM1M1VHllWGU5MVB1aElTSkJGNTRXTlh0eC1rSHV2QlNudnVtZUE?oc=5)
+
+---
+
+### [Após apresentar fezes com sangue, um rapaz de 17 anos foi diagnosticado com câncer retal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpGeXdhWXJXWXZHUDBlRHpEcGNCUlV3S3hBVVNMWERvbVU3ZTJxR3A2RkZyT0M3cWVJQ1pGeWNOV08yTVNCTm1QTl84bzlGai1DMU8xekY2dDNfVi1HcVRDWW9YbmtzVUJ1eGd6RFNRdUVnUTZnT2VCdmxxYjlxTkFBNDNoQlM0eksyT2hMZUg5X28?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer retal</span>
+
+<span class="news-basis">Relação: “câncer retal” → indicação prevista «adenocarcinoma mucinoso do reto (rectum mucinous adenocarcinoma)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpGeXdhWXJXWXZHUDBlRHpEcGNCUlV3S3hBVVNMWERvbVU3ZTJxR3A2RkZyT0M3cWVJQ1pGeWNOV08yTVNCTm1QTl84bzlGai1DMU8xekY2dDNfVi1HcVRDWW9YbmtzVUJ1eGd6RFNRdUVnUTZnT2VCdmxxYjlxTkFBNDNoQlM0eksyT2hMZUg5X28?oc=5)
+
+---
+
+### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcUtDdVZxWUNWdkdYYmRUWXJyOU54VUU0R1l4LXJnWi1RTnd3YnZuS2hNbWRqWjFzNWVJZjlZc0hFbWpOclVUcmlUWnFBMktEUlAzZTI3Z2p4RTNreGllUjBPZkhmRVZKZ1hKcA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcUtDdVZxWUNWdkdYYmRUWXJyOU54VUU0R1l4LXJnWi1RTnd3YnZuS2hNbWRqWjFzNWVJZjlZc0hFbWpOclVUcmlUWnFBMktEUlAzZTI3Z2p4RTNreGllUjBPZkhmRVZKZ1hKcA?oc=5)
+
+---
+
+### [Especialistas alertam para o câncer colorretal em jovens: 3 sinais facilmente confundidos com problemas digestivos.](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVllUWFUazRXdlEtS0xWM2xDZUJDNnN5X0VTTFVTanJIT2I0dl92ODI0eXUzZUdtUUc0a0Jyb21FazYyWnNDTDdtR2pnbEJfZGdERmZzV1c0aUVLU1ZGNW5WcFdZWDFDSUdieUtKUHItUVpVOHkzUXpSdzhmZlhnenk2a3A1TDJlMlNZcUJua3FKRmhuOVhwWHBJLTU4M19jbmY5NC1neVcxMkhtUFh0cTdZdkw4WkJ4dTd2Vg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVllUWFUazRXdlEtS0xWM2xDZUJDNnN5X0VTTFVTanJIT2I0dl92ODI0eXUzZUdtUUc0a0Jyb21FazYyWnNDTDdtR2pnbEJfZGdERmZzV1c0aUVLU1ZGNW5WcFdZWDFDSUdieUtKUHItUVpVOHkzUXpSdzhmZlhnenk2a3A1TDJlMlNZcUJua3FKRmhuOVhwWHBJLTU4M19jbmY5NC1neVcxMkhtUFh0cTdZdkw4WkJ4dTd2Vg?oc=5)
+
+---
+
+### [Novo tratamento contra câncer de mama metastático alcança sobrevida recorde](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
+
+<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
+
+Fonte: [Exame](https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZ1eXJwREJnTlVKYXBzV2NRSkgzZVRHVDFGd053MFBUVHZoTlhZWG8wZ1h3Nm5veE9OandFZFhORTZzYUxOWXNiTk1ManJ0SXlib0lWak9keWs2UTlVWjFfNS14d05NRkl4M1ZqV3JZZkhKdEdsTGJBTjE1RENyOTZCYzRLTndTZ184bFN5TV81UXppX1M3TmE4SWlKdlhtdlJMbg?oc=5)
+
+---
+
+### [Câncer de intestino: veja riscos da dieta inadequada e como prevenir](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVpU040dU1hcXRiUG5WeE91UnpKc2wtUGNCQzJFNjFhRXljQTYtcVNPVXFsRWZqZmFIVVVFLWZ4a1ZsV3R5TzYySWMzZVpPME1XSzhQLU9xcWh0UWcxdVVIZlR4U2FiNm9VZTFoZE9YamZEX01iMWNXcUFyZXVxZm01SDF1cHNHQjgzMmN5S21MS2UwOUY4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [D24AM](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVpU040dU1hcXRiUG5WeE91UnpKc2wtUGNCQzJFNjFhRXljQTYtcVNPVXFsRWZqZmFIVVVFLWZ4a1ZsV3R5TzYySWMzZVpPME1XSzhQLU9xcWh0UWcxdVVIZlR4U2FiNm9VZTFoZE9YamZEX01iMWNXcUFyZXVxZm01SDF1cHNHQjgzMmN5S21MS2UwOUY4?oc=5)
+
+---
 
 ### [Homem com câncer de mama enfrenta estigma nos EUA: 'doença feminina' - UOL Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVmdTR5YVU1bUlTM1JTTDhQczR3NEdkd2JiX0RTcHVnUktsYTBfNFZZWU12RlhNV3VWNERKUHlBRk52MGp3OV9keVAtQ2U1MGxxU0FHQU5ndWVhc1VMSFlQaU55OVg4alotSDhRbi1RZVI3UFlRZk11WmhpdXV0bEIyNVA5aC13bVdLdHZLR1YwQm00dDRHN1ZpT09FYzZVQ3dxUVhLNlV2a05Yc3FFdmN6SzZjSlNJeXc?oc=5)
 

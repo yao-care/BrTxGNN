@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>15 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>16 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (16)
+
+### [Papa Leão XIV celebra 2º Natal no Vaticano após cirurgia contra câncer no pulmão](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa252c19LNkVVZ1lrdVdISDdUekxGWmFVZ0pUTDJUYUpHeGE2aWNnRVVMbEUyWUFoMUw3aUFJdVdJZUFubWxqZTdfRmJ0ZWJiSFk4OHVSTVRrRW1NWUh2bHV3RUR4NWpUVmc2S0paUHo0Uk1kczFWbmJmdFVFTE9OdV93WlBOeWJlNk9yS2dkcWx6YnJLWTdrbm1kS3pjQVZXSTYxQTZOM3dFOXRlMm9Pa0p5NEljOVA2czJN?oc=5)
+
+2026-12-25 <span class="news-drug-tag">CELECOXIB</span> <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa252c19LNkVVZ1lrdVdISDdUekxGWmFVZ0pUTDJUYUpHeGE2aWNnRVVMbEUyWUFoMUw3aUFJdVdJZUFubWxqZTdfRmJ0ZWJiSFk4OHVSTVRrRW1NWUh2bHV3RUR4NWpUVmc2S0paUHo0Uk1kczFWbmJmdFVFTE9OdV93WlBOeWJlNk9yS2dkcWx6YnJLWTdrbm1kS3pjQVZXSTYxQTZOM3dFOXRlMm9Pa0p5NEljOVA2czJN?oc=5)
+
+---
 
 ### [Menino de 10 anos celebra fim da quimioterapia com carreata em Rio Preto após superar tumor cerebral - Região Noroeste](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1pCREJyWVlKQUF5bTBPZzdiN25fTTlnOUM3WUw5UERRNzRreEhtUmw0VWpHakZ3Z0NfMkQ0QXJLdV91dm1ZaEhrR3UzTlVlT3hRWFQtYnRfQ1BRUmpxUjVFd2dMLUFJbHVjV1J1SE1zZlZLM2k5Ym9TTHBsUV8tdlMwdERLM204b0tJSjBxX1ExakhKNkgtdTNEZ0Q4eWVVTnA2V1JFb3dVSm5oRmxYRmV2ZklscUdHNU8yd3pMVVV1YjJGdW0w?oc=5)
 

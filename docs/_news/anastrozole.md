@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Anastrozole. 5 indicações previstas."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Anastrozole?">
-<strong>Anastrozole</strong> tem atualmente <strong>45 notícias</strong> e 5 indicações previstas.
+<strong>Anastrozole</strong> tem atualmente <strong>49 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Anastrozole com as no
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (45)
+## Notícias relacionadas (49)
 
 ### [Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
 
@@ -46,6 +46,46 @@ Esta página combina as indicações previstas por IA para Anastrozole com as no
 <span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
+
+---
+
+### [Após entrar em remissão da leucemia, Roman Reigns, de 41 anos, acumula fortuna de R$ 198 milhões e teve reinado de 1.316 dias na WWE - Gazeta de São Paulo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdXRwSlFraGZpWU9Ld0g2N19OVU95WnlpLXZCaktkMVVDdEFLbUNzTlBPY3F2OUhZYTFsWVlDNk0xV2lpT0dJLXo2MWQ2VXRraDdSOU84ZjB6NElzaGVENGlJSWVnTVpRdUF1bUdxeEY4R213TGkwb3RYdFFCQ25MWDItMFNDSTJ2aC1EVHZKQWtEa3U4TFMwdHBDTDdGNk5iSHpFVUNwOE5uU2drX0d2QTdaaEFqNVFtRXlWclVLNWF0VVlock96THlJR1R5bE1hOVpjR3BLaGJDVTFZNlRlMzJsbDJCSk9ySWhxa3B3YW0xSmNKaFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leucemia</span>
+
+<span class="news-basis">Relação: “leucemia” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [Gazeta de São Paulo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdXRwSlFraGZpWU9Ld0g2N19OVU95WnlpLXZCaktkMVVDdEFLbUNzTlBPY3F2OUhZYTFsWVlDNk0xV2lpT0dJLXo2MWQ2VXRraDdSOU84ZjB6NElzaGVENGlJSWVnTVpRdUF1bUdxeEY4R213TGkwb3RYdFFCQ25MWDItMFNDSTJ2aC1EVHZKQWtEa3U4TFMwdHBDTDdGNk5iSHpFVUNwOE5uU2drX0d2QTdaaEFqNVFtRXlWclVLNWF0VVlock96THlJR1R5bE1hOVpjR3BLaGJDVTFZNlRlMzJsbDJCSk9ySWhxa3B3YW0xSmNKaFE?oc=5)
+
+---
+
+### [Gilead sobe após obter aprovação nos EUA para nova terapia contra câncer no sangue](https://news.google.com/rss/articles/CBMid0FVX3lxTE81dnFncUgzdEhlZG5ZV3NBVHpCVlJuREpHdG9ZOE9COU5vdnN0RFRzTzVlNDdSMFc5dk1BRUQxRXJ2RGN1d0pPS2tYSUc2MF9VYXA4dm9FYkFYQ0VRQTU1N05Pa0l3Wm1WM3lsVThFTTZJOS1pMDFN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE81dnFncUgzdEhlZG5ZV3NBVHpCVlJuREpHdG9ZOE9COU5vdnN0RFRzTzVlNDdSMFc5dk1BRUQxRXJ2RGN1d0pPS2tYSUc2MF9VYXA4dm9FYkFYQ0VRQTU1N05Pa0l3Wm1WM3lsVThFTTZJOS1pMDFN?oc=5)
+
+---
+
+### [FDA dos EUA aprova terapia celular da Gilead para câncer no sangue após acordo de quase US$ 8 bilhões](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVW5HdzFBYm1MM2x3N0FxakgzZEgtMEVfalB6dTJtZjFuUUJSSjV3OXotVmR0bnJvaWE2VFNNUnNvV3o2Q3NuQXdHZlNsbHpJcVZaR3F4ZFRBRGZkSWQ3LVJ6VTY3RlJzcDh4TkVFMlhtS3RrNzc0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVW5HdzFBYm1MM2x3N0FxakgzZEgtMEVfalB6dTJtZjFuUUJSSjV3OXotVmR0bnJvaWE2VFNNUnNvV3o2Q3NuQXdHZlNsbHpJcVZaR3F4ZFRBRGZkSWQ3LVJ6VTY3RlJzcDh4TkVFMlhtS3RrNzc0?oc=5)
+
+---
+
+### [FDA dos EUA aprova terapia celular da Gilead para câncer no sangue](https://news.google.com/rss/articles/CBMieEFVX3lxTE80UEcyN09pdnJxMHZJWnIwUWlkQW1kU3VKUGNNbUdXNC16NnFrYU04cHM4ajVybTBmY01MeGg5OGRta0JjNVlmNHFKNnlMam1vWll5dXFHZnBQWkUxZkRHLTRmTFZlN19QdTN2WmcwZ21SNE13OXpZVg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
+
+<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE80UEcyN09pdnJxMHZJWnIwUWlkQW1kU3VKUGNNbUdXNC16NnFrYU04cHM4ajVybTBmY01MeGg5OGRta0JjNVlmNHFKNnlMam1vWll5dXFHZnBQWkUxZkRHLTRmTFZlN19QdTN2WmcwZ21SNE13OXpZVg?oc=5)
 
 ---
 

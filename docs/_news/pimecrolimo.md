@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Pimecrolimo. 3 indicações previstas."
 permalink: /news/pimecrolimo/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Pimecrolimo
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Pimecrolimo?">
-<strong>Pimecrolimo</strong> tem atualmente <strong>4 notícias</strong> e 3 indicações previstas.
+<strong>Pimecrolimo</strong> tem atualmente <strong>5 notícias</strong> e 3 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina as indicações previstas por IA para Pimecrolimo com as no
 <p><a href="{{ '/drugs/pimecrolimo/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (5)
+
+### [Motivos pelos quais você ainda tem caspa mesmo tomando banho regularmente.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pekE4b0hXd3Y3OHV0UC00WExQWGFGWU1ROVgyb0Z0VFV2ZkVsNjF1emtwODVNN3p2X1VIWjNFOUJEUlBLNGxVdGJEeElHdUQ3Qi1FX2tPYjVvVC13MEx4UU04ZFNPR2N3WnlMbnp5Y09pdzA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">caspa</span>
+
+<span class="news-basis">Relação: “caspa” → indicação prevista «Dermatite seborreica (seborrheic dermatitis)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pekE4b0hXd3Y3OHV0UC00WExQWGFGWU1ROVgyb0Z0VFV2ZkVsNjF1emtwODVNN3p2X1VIWjNFOUJEUlBLNGxVdGJEeElHdUQ3Qi1FX2tPYjVvVC13MEx4UU04ZFNPR2N3WnlMbnp5Y09pdzA?oc=5)
+
+---
 
 ### [Caspa e descamação no couro cabeludo pioram com estresse e água quente, explica a SBD sobre dermatite seborreica - Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de pulmão (small cell lung carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 15 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 20 notícias, 6 medicamentos relacionados."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre câncer de pulmão (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de pulmão (small cell lung carcinoma)?">
-<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>15 notícias</strong> e 6 medicamentos relacionados.
+<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>20 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de pulm
 </ul>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (20)
+
+### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
+
+2026-12-27
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
+
+---
+
+### [Atualização de notícias médicas, 27 de dezembro: Complicações cardiovasculares perigosas em pacientes com câncer de pulmão.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZLZ1hDdTRXX0g5MmJKdVIwbFFWWmNySUxJcUxqUEhTOGZmR2FXUlRPNllpbVBqZmVTbDk5Wkw3Rkl4LVFmUWR6dTA4TmI3azdtSTEyeFE5S2dKR044R3ROTHZ1cl9iSnNiZXFhcFBzUEtMaTV6blBSdjNrVGxKOTFGZUNjSUtHSTdkU216UldVUzEwMjladnp0bkl4MFNsWHpsakhYVkI?oc=5)
+
+2026-12-27
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZLZ1hDdTRXX0g5MmJKdVIwbFFWWmNySUxJcUxqUEhTOGZmR2FXUlRPNllpbVBqZmVTbDk5Wkw3Rkl4LVFmUWR6dTA4TmI3azdtSTEyeFE5S2dKR044R3ROTHZ1cl9iSnNiZXFhcFBzUEtMaTV6blBSdjNrVGxKOTFGZUNjSUtHSTdkU216UldVUzEwMjladnp0bkl4MFNsWHpsakhYVkI?oc=5)
+
+---
+
+### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
+
+2026-12-26
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
+
+---
+
+### [O fumo passivo infiltra-se pelas frestas das portas e até mesmo os não fumantes podem desenvolver câncer de pulmão.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXFuTURhNUJJTGNTU3pobUNFY1FxNHJNSXJNekZzOGc1QnZjT0N4UVJIQU8zODJBaWJuNlhUR3c5VkVGbzJUSW8tQ3pJb1VmLWQyNzhKR3pVallTdFJhNHY4akJORmVaQ1pENy1KWHBKem9KX0Z5YUc5ZnBkay05aDBCNHdYMFRnNUhYdkJTNzltZkVadU55RzNvTF9JUUNqdWsxbVZHQnQ?oc=5)
+
+2026-12-26
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXFuTURhNUJJTGNTU3pobUNFY1FxNHJNSXJNekZzOGc1QnZjT0N4UVJIQU8zODJBaWJuNlhUR3c5VkVGbzJUSW8tQ3pJb1VmLWQyNzhKR3pVallTdFJhNHY4akJORmVaQ1pENy1KWHBKem9KX0Z5YUc5ZnBkay05aDBCNHdYMFRnNUhYdkJTNzltZkVadU55RzNvTF9JUUNqdWsxbVZHQnQ?oc=5)
+
+---
+
+### [Tomografia computadorizada de baixa dose dos pulmões: uma solução eficaz e segura para o rastreio precoce do câncer de pulmão.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNM004UEtOaTBJRHc3YVgtQ01naXBzWFAzU2NhelF3MmZDQ0lkbkh5TnR4emtrUWFEVk9hNFAwQl94ZTBpNGFTZVJyM0Q5T21STUMwbmZaZ2MwbHVlemx3UlJsc1dHUUE3VmZnSVFfZ3U0UmxTMW9MSUQxOEhGMkVrVXJZaVlWeFIxTDZpSkJOMmRneFhGWXp3ek5IY1d4bzUzdFRScVIybw?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNM004UEtOaTBJRHc3YVgtQ01naXBzWFAzU2NhelF3MmZDQ0lkbkh5TnR4emtrUWFEVk9hNFAwQl94ZTBpNGFTZVJyM0Q5T21STUMwbmZaZ2MwbHVlemx3UlJsc1dHUUE3VmZnSVFfZ3U0UmxTMW9MSUQxOEhGMkVrVXJZaVlWeFIxTDZpSkJOMmRneFhGWXp3ek5IY1d4bzUzdFRScVIybw?oc=5)
+
+---
 
 ### [5 grupos de pessoas que devem fazer exames de rastreio de câncer de pulmão.](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHRzOVVQcTd4VmZaMlZKbi12MkxjSnBZdHQ5bzNzNFJXZlNZVG5iSm5sMWsxcUtoUU1PbEJjUmp0Ry1vbGJhWV9kZHBXS3pPUjJJOTE3dzBnNkdVUTl4ZjZYWXBKWEFXaExnMmw4ZjBtSkJBanNjNEJMVHRSQQ?oc=5)
 

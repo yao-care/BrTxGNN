@@ -1,15 +1,27 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-26T22:14:51.373257+00:00",
-  "total_fetched": 92,
-  "unique_count": 90,
-  "health_related_count": 30,
+  "fetched_at": "2026-12-27T06:17:08.425164+00:00",
+  "total_fetched": 89,
+  "unique_count": 88,
+  "health_related_count": 27,
   "news": [
+    {
+      "id": "233ce5fb47d2",
+      "title": "Resíduos de plástico podem dar origem a ingredientes alimentares: MIT produziu barras proteicas em laboratório - Expresso",
+      "published": "2026-12-26T17:54:47+00:00",
+      "summary": "Resíduos de plástico podem dar origem a ingredientes alimentares: MIT produziu barras proteicas em laboratório&nbsp;&nbsp;Expresso",
+      "sources": [
+        {
+          "name": "Expresso",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMjQ0MWlBbnk5NzZ5M1FyTkVUWVFsZE9QMDdROGtWSTR6YkR5cUhCaldqOEVlUk5rWFl5anhDZGNaWWFUb29EbVF5V3R6MmNHUEtOeWNwQWZfZGt3T0NCTnBJNTM4N1NrSmd0NEVzNkxvdkJtelhtMEo5OXRxcUZpd3dXbjFEc1FYN241b0hyZ3pWMHpvWEMwODNJdktXVmxFQ2xvN1Zqb2tVTjNRV2FQWFd4VDllSHgzR2NMN29FWWszOTU5MGZxMUJtVmU5c0dBQnVZLUx0QUw0MldrWHF3VXVrVThPYlkzX2F6ZFF1TktXWFhfc3ZxU2tISQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "2f963a35aac5",
       "title": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor - O GLOBO",
       "published": "2026-12-26T14:35:55+00:00",
-      "summary": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor&nbsp;&nbsp;O GLOBODezembro Laranja: especialista alerta para prevenção e diagnóstico precoce do câncer de pele&nbsp;&nbsp;D24AM58% dos brasileiros não usam protetor solar no rosto diariamente&nbsp;&nbsp;SBT NewsCampanha busca conscientizar sobre riscos do câncer de pele&nbsp;&nbsp;Agência BrasilCirurgias para tratar câncer de pele sobem 61,8% em três anos&nbsp;&nbsp;agenciasp.sp.gov.br",
+      "summary": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor&nbsp;&nbsp;O GLOBOCirurgias para tratar câncer de pele sobem 61,8% em três anos&nbsp;&nbsp;agenciasp.sp.gov.brDezembro Laranja: especialista alerta para prevenção e diagnóstico precoce do câncer de pele&nbsp;&nbsp;D24AM58% dos brasileiros não usam protetor solar no rosto diariamente&nbsp;&nbsp;SBT NewsFotoproteção de dentro para fora: 12 substâncias que ajudam a cuidar da pele no verão&nbsp;&nbsp;GPS Brasília",
       "sources": [
         {
           "name": "O GLOBO",
@@ -38,6 +50,18 @@
         {
           "name": "Minha Vida Saúde",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tM2JVbjJCeUU1R2F3Z3Q2NTN6a3VISXZZTTNoekwwSUNSbzA3b1lOQy1iT2kxSy1QRkp5RUZRQ1BOc2ZkZmhTMWYwM2IwYWNBcTdWLVlSdDRXakplY0xJVtIBZkFVX3lxTE1SeER4OEhESERTdTFxdVB5WU0tbkhxdG9udUdpWk1jTTBFQXE1RXdRb1JTU0k2VGEyTEI1NW0tVXdiYmJtSjFkb0p3ZDNocGFoeHM5dTZybExsbnIzTl94a0I1QXFNdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2924e7cb558e",
+      "title": "Estudo revela que alterações climáticas estão a mudar sabor do Queijo da Serra - TV RECORD Europa",
+      "published": "2026-12-26T10:00:00+00:00",
+      "summary": "Estudo revela que alterações climáticas estão a mudar sabor do Queijo da Serra&nbsp;&nbsp;TV RECORD Europa",
+      "sources": [
+        {
+          "name": "TV RECORD Europa",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ2UzZ3gzdXhZZFJDTWxLdU5aN2lhTTE0NDhCeE9jOGtjYVZOR1VQNi1ZRXJFNVJ2SkxMaFN4LXdEZGZJWUVWQW5TTE0xME1xNklTdlREMXEzVXRsNjM5QVJJWC1aT0l0d05yQ20xSWVUVEQzdjlIbmdmdGNKaFhhWklxOFF1QktwQnprYjhRekF5cEJ6LVhrRjhnNnpSaFhqRHR5ckdkZUhHYXVqcVE5b1hRSXotVzc0VkFRanc0VkVEcmdFdlcyaEp0TDBpaFNhTjBCNERR?oc=5"
         }
       ]
     },
@@ -102,6 +126,18 @@
       ]
     },
     {
+      "id": "7ca9523b7c37",
+      "title": "Estudo com ossos de 57 mil anos desmonta teoria antiga sobre canibalismo, revela que neandertais estocavam carne de rena e expõe tratamento aos mortos - Diário do Litoral",
+      "published": "2026-12-26T00:39:00+00:00",
+      "summary": "Estudo com ossos de 57 mil anos desmonta teoria antiga sobre canibalismo, revela que neandertais estocavam carne de rena e expõe tratamento aos mortos&nbsp;&nbsp;Diário do Litoral",
+      "sources": [
+        {
+          "name": "Diário do Litoral",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPN095OTNtU21ZVDJPRDhyX2g0OUZHeDFMZlpnRkxNb09adGxERFBFN1V4LU8td0FDZDNXTnp3YWNVbUlJbXBhVlNqVU1EelVJWjd0TGZzSjJQR2lHbk1yWGhDVTU2TUp6ZDBNcHAyWHN5LUp6NlJhWm5CbzhQaEFmS2IydkR5empfTFBHQUNGb2NESW5jRml5OEdXMG8tUDNPa3lIbVVtUTljVUlyZTVncnZiajRKMDlsbmowaFdwS29XTTNKWlNiYXN1TURkTEM0MDhtYzc1V1BjQ2tJOWZ3LWh4MVVUNy1iOUVUbFVhd1MwT0s5Z3JGbmlCOXZiTXpYdmY4eEl1VkNLa1ZJTUFzVmFWa05aV1N1akVJ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c3941429683c",
       "title": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados - G1",
       "published": "2026-12-25T23:22:14+00:00",
@@ -110,6 +146,18 @@
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd29FYlBNeEUxS3ZjbkxyTE4tWDQtNmZGSklaQWQ1UUJBYjJlRlN0NG0zTkFReHRaMF9ab2ZzRHJNSXJfb0tpVllZTHRCT0dfa1J4OGhKZ0hqdTFkWVcwN3FPeGxydDdFTVQxYmVOeUwwS29FdkFSbGxDRG5xZVVqQmxwTGZPdlJvamRSSlZ1OHk0MGh6ZExUaUFteHRqSExjNzg4X0ViSDB3Si1rTWliSlRlcmtlRWdlWUpVQUFBbzk5U0c1NGxNdGVHckx0TFpMaE14ZG1iZi1UdkZyd0VIb3FWaDBxcUdHY0dR0gH6AUFVX3lxTE5NZkdScEtiSW9ZSXZIbVpJVmhUVHZlSnRzWTFBLUo0VTdfMFdVQmI0aFFqUjRrWk83cWxSSFBUeUJWa3pka19GVUp2aEVtc2RRX1R4YnJCdFZ1QmdFb2xKbHRISGlhUVc2MDdiRU9SYjEzS0JlRUV6WWd3TEFxcW1MSF9lUE1nbDN5MFcxNlN3ZkxSaEhjOWgzeUxHbVlzYWN5aGZvVTBBTjg2Z3BiZ2EwZWFLSE14U3gyMV9pYk9fWHNnNjJTdnVrM09pTlppcjBOdGljWG96SGt1SmRBV0tEdFZ2R3lyUEFIZkN5SVNUOFBzeWphZ2hMZFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "48a46e230130",
+      "title": "Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |",
+      "published": "2026-12-25T22:00:00+00:00",
+      "summary": "Tratamento do diabetes avança com novas tecnologias e apoio do SUS&nbsp;&nbsp;TV Brasil |Promover a pesquisa de tratamentos para pessoas com diabetes tipo 1.&nbsp;&nbsp;Vietnam.vnNova terapia gênica contra diabetes tipo 1 aposta nos músculos | SEGS Portal Nacional de Seguros, Saúde,...&nbsp;&nbsp;SEGS Portal NacionalDiabetes tipo 1: terapia gênica nos músculos é testada em humanos&nbsp;&nbsp;Gazeta Culturismo",
+      "sources": [
+        {
+          "name": "TV Brasil |",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5"
         }
       ]
     },
@@ -134,18 +182,6 @@
         {
           "name": "ICL Notícias",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WcVZETDhzSkhFQl9fQVBsZWhBc3JSUUxLVlV1b05IV2szNXV5eHpxeEdfQTVrRW41UEF6WGtmbnF1RFpFbG5KUTJyakV5dmlQalh5MXllVk1FSXRUbjYyaGhtQWpRU2xHOUVYbFI2X2dIWHB1c09HT3ln?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2ff70917228f",
-      "title": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação - G1",
-      "published": "2026-12-25T13:34:43+00:00",
-      "summary": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação&nbsp;&nbsp;G1De 13 a 61 anos: saiba o perfil dos pacientes diagnosticados com mpox em Alagoas&nbsp;&nbsp;CadaminutoSesau capacita profissionais de saúde dos 102 municípios para identificação e atendimento de casos suspeitos de mpox&nbsp;&nbsp;Secretaria de Estado da Saúde de AlagoasAlagoas confirma mais dois casos de mpox; estado chega a sete&nbsp;&nbsp;Alagoas 24 HorasMpox: Alagoas fecha 51ª semana epidemiológica com ",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDFrcWNXVUl5dTZ2WDh0eHA1WXJpVjZDZVFaUnpKek1icXdrT2JpOXVla1NSbmpzQmd1UGhfUzhudHI4QXJwRmE1OFJ5NlRsWmZxWTc5MVFoNUpIMy1wOE85ZkRlOGlydTh1LVktTEZtWGljb2VYSnRQTUNGeHV1bHRZQ3NpR2NtYVJCVG5TUHVOd0VyZlpURWZfUXRhaGFrM2hWVWJlUGdRX3lJQmhiZmJHOUpmZVc3YU1ROG5RbHFiNHRxVkNNSTNKYjZ3d9IB3AFBVV95cUxOeWlaSDcxenZ2QUdCNHNkVmRJZmZTeW5nUzJ2aER4a1NpWUpwS1plb2tObEZiNlNkTzQyQS04LTl0enJsWUViZFVlSHdwc0RvNGxSSnkybVdjZ2lneVM3cjNEMEVqY0hLdGxEeGhVSnBiaFJCTXkxX0RNeGhEQzlRYlptWTVZN280QTVqUXBPRGdNME1QTVFtUTJOcTdrWmwzNm1BczJZUVFjLVNrVklzYk5yamVGcENzMkNzaVZvWU5LYmI4ZC1DMFhIQ1JzMk5UVXZQeGpsUlotd1pP?oc=5"
         }
       ]
     },
@@ -177,23 +213,11 @@
       "id": "1e8bac271750",
       "title": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer - Poder360",
       "published": "2026-12-25T11:35:26+00:00",
-      "summary": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer&nbsp;&nbsp;Poder360Alterações do Alzheimer podem ser detetadas até 20 anos antes dos sintomas, segundo médico&nbsp;&nbsp;Notícias de hoje - IOL",
+      "summary": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer&nbsp;&nbsp;Poder360",
       "sources": [
         {
           "name": "Poder360",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVp2S3RFb20yVEVmdy1SVEZ2YktXdXdoVmJ4b3ppeEJEWG1qWWdBUXBPdnhFTEk4ZzkxSjlYZUFIZFliVmRRbmNCd0hId1FuQjBkNEI2RUpfZlNnWFlHMEk0ajZINFRDdWRpZWJSS1d0WHFYc3p6QnZqa1Mxd05MYW9MdkNncWZQbzhUYXdWXzNpeUtPekZUZUZSSWdiVnVKc01USFRoQ3dwZEU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cd96f126d023",
-      "title": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool - CNN Brasil",
-      "published": "2026-12-25T11:30:47+00:00",
-      "summary": "Exagerou na bebida e acordou de ressaca? Saiba como ajudar o fígado após o consumo de álcool&nbsp;&nbsp;CNN BrasilTomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo&nbsp;&nbsp;O GLOBOCafé, banho e mais uma dose não curam a ressaca: os especialistas do instituto de saúde dos EUA explicam que só o tempo resolve, e o único jeito de evitar é beber pouco&nbsp;&nbsp;Jornal do BrasilRessaca: alimentos que podem piorar os sintomas&nbsp;&nbsp;Correio do",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUkJtUkR2RVJmdUlGWnhYRkc1N1ZqZFRSaVpHRVlEU3lfbktFS21fSHVmelotT2JCME50V1ZCM0tfUUNteWR3ZkJ0WnlmX2N6R2t4WFd2dG5hdlhBa1RVMzU2U19ZZUg4VmowMUNCVnc4OHdJTzJqaDVpZ2trTFQxbW5NV3Z6eEZ3SjZIQXFoTVpFbnptZVlURWpONDVpNFVlMWxwdW15NDFST3FfRk4yVzZEbWhlRGFXY1FuazNaNjA2V1FtaVE?oc=5"
         }
       ]
     },
@@ -246,42 +270,6 @@
       ]
     },
     {
-      "id": "6cd2292d1826",
-      "title": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026 - G1",
-      "published": "2026-12-25T05:00:00+00:00",
-      "summary": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUYwcmJjZWlrdlhtMy1oRTgtLVBKSW1XY3NMdlo3cHQ4SjlRSDRsY3F0SGtXWmFpb18walBOS1A5TDBnY3kxNmdBLUp5Z3RMdUg1R3B3RVZOVld4eWlWcnp5UWNickpTUF9KTGZha1JldEtEWXNiUWdkX0ZGLUZUTWZzdEpRWjB5YW5YbDBNN1NoV2EzUzk4U05EQUUweGdvRDBXcVdBMDA0ZU9SU0hUMGJ5dzgwN0kybkpjajJpdDc5MzdsOTJteFUtcUHSAdsBQVVfeXFMTVVjWk5LY3NkTzBkRjdBSzV3ajZEck80R2M4VTIwTXZWWndxT293dnNMLWRTZEd3ZTlJWnZpSGlCUFFSR1dISW1uOHFKbTVHUjBQbl9ZQUJpLTVBbXBTUzBwbGx3QlJkZjBFcHBYd0p1eDVOcnBKajNhWEFnaDhhako2U1NGOWJXdnQzbE5JTXFadFlIRE1HbnpVYjBqNlRQblNlOXJVUWxHZFc0d3Znd3pRVVZQV1FMSVF3UEtqRHVlRmFxeTYzQWstZnRPcGMwYW51UXlabms0c0RV?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "900d23eb01fd",
-      "title": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém - G1",
-      "published": "2026-12-24T19:12:10+00:00",
-      "summary": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém&nbsp;&nbsp;G1Santarém confirma caso de Mpox&nbsp;&nbsp;G1Nota oficial: Secretaria de Saúde de Marabá confirma quarto caso de Mpox&nbsp;&nbsp;Prefeitura de MarabáMarabá confirma quatro casos de mpox e investiga uma quinta suspeita; população deve ficar atenta aos sintomas&nbsp;&nbsp;Portal Pebinha de AçúcarMarabá confirma três casos de Mpox e investiga quarto&nbsp;&nbsp;Correio do Povo Penedo",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOclQyeXJkRVFWU29PYXc5WDRldUlKcTlOS1paMS1SaEVCRno3VFFQT1plZUVCQ25BOVZPcjdrQlZIZXhQTnJGTjBLUDdHaDdibjRDTG9aTjJLZW9CZmlBVm9pZDJNRTIycUVhcWs2c2dPTTNyZG9adElPWmJnOC1xR2pPaVprQlV3VHhFNzNaNVJWbi1OcjJzek1HbzZFcjExZ0lSVV9NZEk1QzVac3puaEtoY250elc1OWFjakQyUVlwMnVpWHhVS2ZBeV85V0dYSzRyaG8zUndHNVljMHNWbWFLUdIB8gFBVV95cUxQejgteDlhTW5pVDdwRTNEbEY0djBlYmxjTUo1T0JlamxEVE4ydEdwNXpxXzRWX1ZDQnNjS0UwVjZkU0I3SkVaa2J0dklKdVJtdnBNNGFZU1hyTUZaQ0NrcExvUmw5UkFOZUdUdlFFaWJ0TFdXUzNkYVFRQV9UWnowaURpRVZtb3VxYVJXeXg3SEJlQmhJV1N2cFU1WlRuSThxUDdwY2FFQ3Y0MEZZaFZTcWJHTjJiM0ZXQkswTXRqRXBFbE9fUDVJclp3UU1jQ0NzMkw5ZE4tMDNfanZMLXQ5UE9FdFZ4TUZsNldVLWpkR3ZOUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b079fdddfcd9",
-      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada - Agência Brasil",
-      "published": "2026-12-24T17:51:00+00:00",
-      "summary": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada&nbsp;&nbsp;Agência BrasilVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNVQXlYMlJXaXcwZ2t0MFVzQmh3NDlMVFpjb3JiZGxnR29GeXNPZGloZGFSYW5IZkN6SkVGd2xKNDd4bkttOXF1MkdLRHlOYmV1LXAzSXNmQW94cHExZ1l6blBVQmMwOWlwOXlfSUxicmU4c3FoLU83ejNFVEp3UTVCOS1HU3UxMGMwcTZ0b3VQMmdYYk9ybllDU1ZsWUI3VzBYR1pFVHdwajRYU3RrdkFyQW15MVoxa0dPRURjUTJodw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "317d787cb41a",
       "title": "Desafio Diagnóstico: Dor torácica súbita após comer pizza - Medscape",
       "published": "2026-12-24T14:33:56+00:00",
@@ -297,35 +285,11 @@
       "id": "d5cb318ba115",
       "title": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças - Campo Grande News",
       "published": "2026-12-23T22:06:00+00:00",
-      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsBH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1A saga da vacina contra a mpox&nbsp;&nbsp;EstadãoPBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)&nbsp;&nbsp;Prefeitura de Belo HorizonteMpox: com 12 casos confirmados, Alagoas recebe vacinas e capacita municípios&nbsp;&nbsp;TNH1",
+      "summary": "Mpox chega a 60 casos em MS e registra primeiras infecções em crianças&nbsp;&nbsp;Campo Grande NewsSecretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local&nbsp;&nbsp;G1A saga da vacina contra a mpox&nbsp;&nbsp;EstadãoPBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários na próxima segunda-feira (28)&nbsp;&nbsp;Prefeitura de Belo HorizonteMpox: com 12 casos confirmados, Alagoas recebe vacinas e capacita municípios&nbsp;&nbsp;TNH1",
       "sources": [
         {
           "name": "Campo Grande News",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUhnMDRXWTFlZjlFYnRpc0pna1BCN3RTb2FwbWdxR2k4T3NMbVY5d1R5ZVB1cWxmYTVjc1M4azZsU3F3YzBoUndMNEROMk9wek9FdGxwYTVVZ05EMHg3czROY2J6LXVsOS1nQmg3c3R3YVNhRWtTSUF1UVlybTJUNEltdHpKN2N3N0FzNFV3UFprVmlLbFd3VmRabW1CQlAxcGl5NHAtLTRKQVVBYUo0SXlvN2drMzNvZ0pjeElDUDk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e6987c2ea731",
-      "title": "A psicologia afirma que as pessoas que limpam a casa quando estão estressadas não estão preocupadas com a sujeira, mas sim tentando retomar o controle de suas vidas - Minha Vida Saúde",
-      "published": "2026-12-22T13:19:50+00:00",
-      "summary": "A psicologia afirma que as pessoas que limpam a casa quando estão estressadas não estão preocupadas com a sujeira, mas sim tentando retomar o controle de suas vidas&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlNG5YWld5c1BsTTBKSF80QzFGX0RCeXlYczF2YW5wWDFVYlhkdXVSNHc4aFBOTTJDZW9yeDl0M3RCek1UOEI3QVdnQTNhT0pna3M1TjMyOEotZzZvam0tOdIBZkFVX3lxTE1oYzBFdzhHZjBmSUx0TjFMU1ZKZG5MRTYwNFF6MkFKeXNmMXhNVTlWRUhOeVQtdm9YMFJocVZoQ2NvcGQwbi00dUtPVVYzN3ViV2UyeHBNeDlFZHQxZVRKRnZXZzlrdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8554b6182258",
-      "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem - BBC",
-      "published": "2026-12-22T09:11:01+00:00",
-      "summary": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zU2w0bENyV0czSzR3WGxjUWdjZnA5QmNWOFRwVkotUGhqVzh2aUp6a1RqSjZlMEp0QTg2QVRNeGhBMHJuNkJXclJDVEFoSXE2NjlsZDZlZ3J1ekJKOE1wNnBYb9IBaEFVX3lxTE8tUU13Y3c5cTgtSTE2OW01WW1OdVMwS2ZMWVBLdUtweFdPMDc5QktOb1o4RHNVOWhQZ3VXSGJvNHZTdlJ1T3hjQW01c3d2blVhRWg1dEppRGkyRGxtN2NIcS1zWk85dWlD?oc=5"
         }
       ]
     },
@@ -357,7 +321,7 @@
       "id": "772d9685ba81",
       "title": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger - G1",
       "published": "2026-12-20T23:50:02+00:00",
-      "summary": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger&nbsp;&nbsp;G1Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsCarnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyGoverno Lula fecha acordo com o Grindr, aplicativo de encontros LGBTQIA+, para alertar sobre a mpox",
+      "summary": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger&nbsp;&nbsp;G1Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros&nbsp;&nbsp;O GLOBOCarnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsGoverno Lula fecha acordo com o Grindr, aplicativo de encontros LGBTQIA+, para alertar sobre a mpox",
       "sources": [
         {
           "name": "G1",
