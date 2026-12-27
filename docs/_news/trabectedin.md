@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Trabectedin?">
-<strong>Trabectedin</strong> tem atualmente <strong>21 notícias</strong> e 1 indicações previstas.
+<strong>Trabectedin</strong> tem atualmente <strong>19 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina as indicações previstas por IA para Trabectedin com as no
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (19)
 
 ### [Novos medicamentos contra câncer de mama, estômago e sangue chegam ao mercado russo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
 
@@ -222,26 +222,6 @@ Fonte: [Biored Brasil](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHFp
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Notícias de Mogi](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjBRYk5tNjFqSVNhc0JwYzRzT2lqSm1vWWZ1UDVwWkZ4SlBfOTZDaWtCMGpnODRSMTRSTV9HX1VkU25oZllRVDNQcDdTRDBDaG9mQmEzalBjY3JkQ1J4Mk5ERWd3cGRFUWhyRGwxamN0am1rdmFITmo0MGdxaUx1dDZqMGZYc2tZNFBfNEVxc0llUE51YXluVHdLLVVYMHlzdUxqYkZPbF9ZV011OHRLNFpHak8wUmFwV0VQbGZPNUk?oc=5)
-
----
-
-### [Dia Nacional de Combate ao Câncer: 6 alimentos que ajudam a reduzir o risco da doença - O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYUNGWjNmd3RvNlFINmQ4SU9DYmRPOHN0YjFpM2F4ekdZdXpDQjdoQXdrdjd4akZCbVV6akNOM1R1NV9OeXZuZG04Vm9jM3NHdmNxdzlERm40YnBBVF95V004ZF9qbXg4NU1Lc1hzSDgwQm5NNGNtNVJPSkFSOENWUGx1YjRUczBLOXR6NFE2c2dSaEZzTHZZeWYzd3lIbFZuREpMVmItQXNQLUE3MWpBQUwzZFA1NHk3empMMkw1QXcwRm0wVHJicjUxUGxSMUFwTERYeTZJWdIB5gFBVV95cUxQbVMxa3N3MHNjTVMycEpwSTJXZ2ZwR3JSalM2S1FoX2xONFRIVVVpUDM2MmROd2xHOUpQc1EwaF8xdXZhV0dWMzhQQ3ZlZGRtZGRhVXJHUkFRVkpURWVRWmE0QlppTGQtY2xSU05KTjNnUExZU29Ea2ZzM3NEdzdtWWwzVEhvMDRYQWxGNFNsVVQxZGxvUW5ad2pNbWZXYVVNQTdmc2p4eFhvbmNuTVRKanJqdjI2cFp3VG9mN1p4NE1DSDVVY1BCT0gxajlWVkdtT3MyRDV4cm9OOE9rRDVUcEEyMEtMQQ?oc=5)
-
----
-
-### [FDA aprova primeiro remédio novo em 20 anos para câncer de mama em fase inicial; preço pode chegar a R$ 120 mil por mês](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEQyRm5KQkRiSk5uc1JuUzNVcFNGS1ZDQVp0dXgxZzhpMUxhaW82UGI3N3VjakVMejJpZFQ0Nk9zWGZlbm94NzFXdldpSmNiZUozRkdpaVRZVDdxUGg5dndhMWl2ZDlySlNvckJtcGlZWkRrTzBvV2wtSFhzZzZyUkE4dDJ0Rnp3RnlnRDlwdVE0aFhQcEdrLUY5WmQyZjFkTVNRXzlRZE4yM1Q0aElIZEdSbVNnVjBMN2hWbnVnRkxzaExCallhUU1Yby1zVXMwLXQyWFFFZndBZ0tLbHRvT1hvaVJ5MWxwRzJYdTlqcUNFeGJHdUQ0NHJHd0tBZ9IBjAJBVV95cUxQS2JXcmdWZlNHR0xxbXh2SnEycHpZTWxoOW1ielJhTmxwYzFHLUNUOEJMc2JuT01ub29ZcldVY3hZVUV1X09kU1Qtd0o1alozRVBobzVuMHpBazBzdXhpZkRPVmNremh3VDF6ekJEXzhyaXhCenNMM0VrcUJxVWZZWHUzTFpMSUNWWU41djdMRWstMENJWU84QnF4RXBQMlRIRmRweTI2X3NwS3RWMVFjWjA0UGpBbll3SVFWeUE4eFF0bTB3c1RPQk1JcTkwLUZWdmMwcFNjS09OSExESVduZlVrMm9sY2o0Q2lQTkRWMEUxbkt0emJDMkhsZjBEdEJXTzNWMDFEN3ZOS1VR?oc=5)
 
 ---
 

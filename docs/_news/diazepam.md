@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>29 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>30 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (29)
+## Notícias relacionadas (30)
+
+### [Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração - O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3NaZWgtNDlKblpfWVdHWDNXcVNhVUxNWkc3QXBJU0JHSnJJMm1QUGwtWUJneGNSa2Q4OVEwYS02SFBwU0dwd2N2MUlWYVcyU2tiRDAyTWNiY1RyNktlZWtoajZHYm11Z1h0RUdGQ213amRDVzNZVXktVnRNcm5Rek9nd2ZDSTZhNk9UeG9pVEJ2T0h0Z19qWlR6aVFPM0hXY0NIaUlzRkxseUFVSHJEemFNOWFKdzMyRjZYcTJxUkN6QkZzSndQdHRPbjA5WkR5Skg2QkZ6MEc1d0xzdkxSdHk3OFRsUdIB9AFBVV95cUxOZjR1TG1FNjU5RDMyQlZrSlpaREh1c2xRbXlxeU5Va0FOT0pLWklnRURUYU9ldWdkclE3b1h5bWc2WU9MYlR1ejRZenJadnU2dEh2LVJYYzZmZ29WcTZlZXBsX1R2UTNTWU0xLV9xWFVtNW55c3JKX3N3dzVVbzM3M0xhUGFrWGdnd0p4bDdRNE55TDhkVVl2UzVJUUVYWV9sa1ByQjBuRHNtLWg0V3BEOEk5eTVleExRdEF1eW9GTFVEWkNjUzFReUFfdTdpWmp3VU5nMEE3V1J0c0xQTVh1bklHaHpFN3h2UGtGcmJGWVBKMU03?oc=5)
+
+2026-12-27 <span class="news-indication-tag">insônia</span>
+
+<span class="news-basis">Relação: “insônia” → indicação prevista «Insônia (insomnia (disease))» (L2)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3NaZWgtNDlKblpfWVdHWDNXcVNhVUxNWkc3QXBJU0JHSnJJMm1QUGwtWUJneGNSa2Q4OVEwYS02SFBwU0dwd2N2MUlWYVcyU2tiRDAyTWNiY1RyNktlZWtoajZHYm11Z1h0RUdGQ213amRDVzNZVXktVnRNcm5Rek9nd2ZDSTZhNk9UeG9pVEJ2T0h0Z19qWlR6aVFPM0hXY0NIaUlzRkxseUFVSHJEemFNOWFKdzMyRjZYcTJxUkN6QkZzSndQdHRPbjA5WkR5Skg2QkZ6MEc1d0xzdkxSdHk3OFRsUdIB9AFBVV95cUxOZjR1TG1FNjU5RDMyQlZrSlpaREh1c2xRbXlxeU5Va0FOT0pLWklnRURUYU9ldWdkclE3b1h5bWc2WU9MYlR1ejRZenJadnU2dEh2LVJYYzZmZ29WcTZlZXBsX1R2UTNTWU0xLV9xWFVtNW55c3JKX3N3dzVVbzM3M0xhUGFrWGdnd0p4bDdRNE55TDhkVVl2UzVJUUVYWV9sa1ByQjBuRHNtLWg0V3BEOEk5eTVleExRdEF1eW9GTFVEWkNjUzFReUFfdTdpWmp3VU5nMEE3V1J0c0xQTVh1bklHaHpFN3h2UGtGcmJGWVBKMU03?oc=5)
+
+---
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Carboplatin?">
-<strong>Carboplatin</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
+<strong>Carboplatin</strong> tem atualmente <strong>15 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Carboplatin com as no
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (15)
 
 ### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
 
@@ -190,16 +190,6 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01
 <span class="news-basis">Relação: “câncer de cólon” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
----
-
-### [Câncer de intestino: 6 sintomas que você pode estar ignorando - GMC Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3JqSU5mbThWZFU2VHNSeTJPUWlLeDNzaTltVV9EYkNGc2JLZFJQeXJqOHdvZTJQc0ZXQkVUb2ZickNQRVRHc3lQVXpZeEtCQlVTNXFNQjIzdzI3NEVwQTJ2cUQ0bXA1WkdVVGJWcXRQVUJwLXZvVW53bVZKU0tyUmFsc0pEU3hxQkszc0tSNDBmc0daTTU5YjZ1RTduRHRoeUtn0gGoAUFVX3lxTE9KYUs2cDBtdVFzdzBTZUh4WmRVSW4tUHNDUVVzMVZGcjdhTkdBNl9mZmVSbE1wMWlmUjdPZ1FaUjVTeGFfMVdjU0wzN1RJUHJMOWFEYklYVEhWZ0ZFS0NEeHFZaTlaeWR1QWpsT3FjVFZQNXNkUHF3NjVYSXk1R1lXY3ZuejM4aU1LVTdLRHlQdllPbXhzUkZRaVBhaHJUcDhvM0s5Zk01VQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
-
-<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
-
-Fonte: [GMC Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3JqSU5mbThWZFU2VHNSeTJPUWlLeDNzaTltVV9EYkNGc2JLZFJQeXJqOHdvZTJQc0ZXQkVUb2ZickNQRVRHc3lQVXpZeEtCQlVTNXFNQjIzdzI3NEVwQTJ2cUQ0bXA1WkdVVGJWcXRQVUJwLXZvVW53bVZKU0tyUmFsc0pEU3hxQkszc0tSNDBmc0daTTU5YjZ1RTduRHRoeUtn0gGoAUFVX3lxTE9KYUs2cDBtdVFzdzBTZUh4WmRVSW4tUHNDUVVzMVZGcjdhTkdBNl9mZmVSbE1wMWlmUjdPZ1FaUjVTeGFfMVdjU0wzN1RJUHJMOWFEYklYVEhWZ0ZFS0NEeHFZaTlaeWR1QWpsT3FjVFZQNXNkUHF3NjVYSXk1R1lXY3ZuejM4aU1LVTdLRHlQdllPbXhzUkZRaVBhaHJUcDhvM0s5Zk01VQ?oc=5)
 
 ---
 

@@ -126,7 +126,7 @@
     {
       "url": "/news/alprazolam/",
       "title": "Notícias sobre ALPRAZOLAM",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -136,7 +136,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/aminophylline/": [
@@ -177,12 +177,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Notícias sobre Ampicillin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/anastrozole/": [
@@ -201,24 +201,24 @@
     {
       "url": "/news/armodafinil/",
       "title": "Notícias sobre Armodafinil",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/artemether/": [
     {
       "url": "/news/artemether/",
       "title": "Notícias sobre Artemether",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/atosiban/": [
@@ -255,6 +255,18 @@
       "url": "/news/osteoarthritis/",
       "title": "Notícias sobre osteoartrite (osteoarthritis)",
       "count": 13
+    }
+  ],
+  "/drugs/bacitracin/": [
+    {
+      "url": "/news/bacitracin/",
+      "title": "Notícias sobre Bacitracin",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notícias sobre otite externa (otitis externa)",
+      "count": 1
     }
   ],
   "/drugs/baclofen/": [
@@ -312,12 +324,12 @@
     {
       "url": "/news/bicalutamida/",
       "title": "Notícias sobre BICALUTAMIDA",
-      "count": 35
+      "count": 33
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/leprosy/",
@@ -416,12 +428,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Notícias sobre Cabazitaxel",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -573,12 +585,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -602,12 +614,12 @@
     {
       "url": "/news/carisoprodol/",
       "title": "Notícias sobre CARISOPRODOL",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/cefalotin/": [
@@ -744,12 +756,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Notícias sobre CLONAZEPAM",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/clopidogrel/": [
@@ -778,12 +790,12 @@
     {
       "url": "/news/clordiazepóxido/",
       "title": "Notícias sobre Clordiazepóxido",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/clotrimazole/": [
@@ -974,7 +986,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Notícias sobre Diazepam",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -984,7 +996,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/diazoxide/": [
@@ -1062,6 +1074,18 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Notícias sobre leucemia (myeloid leukemia)",
       "count": 49
+    }
+  ],
+  "/drugs/doxycycline/": [
+    {
+      "url": "/news/doxycycline/",
+      "title": "Notícias sobre Doxycycline",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notícias sobre otite externa (otitis externa)",
+      "count": 1
     }
   ],
   "/drugs/droperidol/": [
@@ -1272,6 +1296,18 @@
       "count": 1
     }
   ],
+  "/drugs/fluorometholone/": [
+    {
+      "url": "/news/fluorometholone/",
+      "title": "Notícias sobre Fluorometholone",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notícias sobre otite externa (otitis externa)",
+      "count": 1
+    }
+  ],
   "/drugs/fluoruracila/": [
     {
       "url": "/news/fluoruracila/",
@@ -1346,12 +1382,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1457,17 +1493,17 @@
     {
       "url": "/news/hidroxiureia/",
       "title": "Notícias sobre Hidroxiureia",
-      "count": 37
+      "count": 34
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1501,7 +1537,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     }
   ],
   "/drugs/imipenem/": [
@@ -1649,12 +1685,12 @@
     {
       "url": "/news/isoniazid/",
       "title": "Notícias sobre Isoniazid",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/tuberculosis/",
@@ -1804,6 +1840,18 @@
       "count": 3
     }
   ],
+  "/drugs/lanadelumab/": [
+    {
+      "url": "/news/lanadelumab/",
+      "title": "Notícias sobre Lanadelumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "Notícias sobre pancreatite (pancreatitis)",
+      "count": 1
+    }
+  ],
   "/drugs/ledipasvir/": [
     {
       "url": "/news/ledipasvir/",
@@ -1895,12 +1943,12 @@
     {
       "url": "/news/loperamide/",
       "title": "Notícias sobre Loperamide",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/lopinavir/": [
@@ -1970,17 +2018,17 @@
     {
       "url": "/news/melphalan/",
       "title": "Notícias sobre Melphalan",
-      "count": 37
+      "count": 34
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -2152,12 +2200,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Notícias sobre MIDAZOLAM",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/milrinone/": [
@@ -2188,12 +2236,12 @@
     {
       "url": "/news/modafinil/",
       "title": "Notícias sobre Modafinil",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/mometasone/": [
@@ -2777,7 +2825,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notícias sobre Rifampicin",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/acne/",
@@ -2787,7 +2835,7 @@
     {
       "url": "/news/conjunctivitis/",
       "title": "Notícias sobre Conjuntivite (conjunctivitis)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3037,12 +3085,12 @@
     {
       "url": "/news/sorafenib/",
       "title": "Notícias sobre Sorafenib",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     }
   ],
   "/drugs/sotatercept/": [
@@ -3213,12 +3261,12 @@
     {
       "url": "/news/thiocolchicoside/",
       "title": "Notícias sobre Thiocolchicoside",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/tiabendazol/": [
@@ -3279,6 +3327,18 @@
       "count": 16
     }
   ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Notícias sobre Tobramycin",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notícias sobre otite externa (otitis externa)",
+      "count": 1
+    }
+  ],
   "/drugs/tocilizumabe/": [
     {
       "url": "/news/tocilizumabe/",
@@ -3295,12 +3355,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Notícias sobre Trabectedin",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 21
+      "count": 19
     }
   ],
   "/drugs/tranylcypromine/": [
@@ -3372,12 +3432,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Notícias sobre Tryptophan",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/insomnia/",
       "title": "Notícias sobre insônia (insomnia)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/tyrosine/": [

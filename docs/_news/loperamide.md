@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Loperamide. 10 indicações previstas."
 permalink: /news/loperamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Loperamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Loperamide?">
-<strong>Loperamide</strong> tem atualmente <strong>8 notícias</strong> e 10 indicações previstas.
+<strong>Loperamide</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Loperamide com as not
 <p><a href="{{ '/drugs/loperamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (9)
+
+### [Verão: atenção à otite, conjuntivite e micose; entenda - GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
+
+---
 
 ### [Otite, conjuntivite e micose: conheça as infecções típicas do verão](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXVsZ1RQYWVqM2trWGczNGd5R2pXWTJyWHc2emFJeXdHYl9NZFh5dTUwUTBOcExWekpxY09jZFJFdUJBZXM2WWdUcUl4Vm5MR3JGQnZiSDc1VG9LZGt0UEZ6Wkw1YWN0UHMydjNrT3hESVBJaVJWSGpzcXJwQnN2Mld0bVpGTndGNDBKYXRtWU9WQkZwOTMwMEFoZE9UX0VKV3ZyN3hyMzA?oc=5)
 

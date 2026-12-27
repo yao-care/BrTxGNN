@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Notícias sobre pancreatite (pancreatitis)"
+parent: Notícias de Saúde
+nav_exclude: true
+description: "Notícias de saúde sobre pancreatite (pancreatitis). 1 notícias, 1 medicamentos relacionados."
+permalink: /news/pancreatitis/
+last_modified_at: 2026-12-27
+---
+
+# Notícias sobre pancreatite (pancreatitis)
+
+[← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Que notícias há sobre pancreatite (pancreatitis)?">
+<strong>pancreatite (pancreatitis)</strong> tem atualmente <strong>1 notícias</strong> e 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne as notícias de saúde mais recentes sobre «pancreatite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos com uma indicação prevista relacionada</strong>
+<p>As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Lanadelumab</a></li>
+</ul>
+</div>
+
+## Notícias relacionadas (1)
+
+### [Thorzao luta contra doenças do carrapato e pancreatite](https://news.google.com/rss/articles/CBMilAFBVV95cUxQazhUY3NlSGlEZFVIQ0xTdzQxZTVSTTlwS0xvcGdVZXBfOUtMaEhGU0swNEtpT2EwbDJnWU14YWUxa1R6dXlQMld0bHQwaGJJYl9zRTJrbUlEdjctaUdCOWxBU1BxMVM4MHB0eEtyVUxUQkRGc1oyYjJwNU94NXlXZk1fdkdaQnRiaS01Zm8xNzJpZEhi?oc=5)
+
+2026-12-23
+
+Fonte: [Vakinha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQazhUY3NlSGlEZFVIQ0xTdzQxZTVSTTlwS0xvcGdVZXBfOUtMaEhGU0swNEtpT2EwbDJnWU14YWUxa1R6dXlQMld0bHQwaGJJYl9zRTJrbUlEdjctaUdCOWxBU1BxMVM4MHB0eEtyVUxUQkRGc1oyYjJwNU94NXlXZk1fdkdaQnRiaS01Zm8xNzJpZEhi?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Aviso de isenção de responsabilidade</strong>: As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.
+</div>

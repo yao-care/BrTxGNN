@@ -141,6 +141,16 @@ Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2t
 
 ---
 
+### [Aposentado com câncer discute o resgate da previdência privada na Justiça e tem o direito à isenção do Imposto de Renda confirmado](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KejRKdlpwYmNibkVTSndrUnBWRmRjNjZ6ZU96LUkyZkY2bUdWQTJLOV9ZUUhhZTlOXzZ5X3BQLS1mdm0yN3pyTS1YdVREb3h6ZS0tRDNkVm03MU5DMTZrT0l0OGNWaHRaZkppZDR3a1NwS3RUaTNhVDdzVWF1Vlk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Crusoé](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KejRKdlpwYmNibkVTSndrUnBWRmRjNjZ6ZU96LUkyZkY2bUdWQTJLOV9ZUUhhZTlOXzZ5X3BQLS1mdm0yN3pyTS1YdVREb3h6ZS0tRDNkVm03MU5DMTZrT0l0OGNWaHRaZkppZDR3a1NwS3RUaTNhVDdzVWF1Vlk?oc=5)
+
+---
+
 ### [Tumor de Vinícius diminui com quimioterapia e cirurgia robótica é marcada](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEp6aWdEeDN0eExSZi11WU03OWZwZTkzNk9xNkRpM2x6SjZaYWpzaktGNnBDdEt6am90X0RwUmwxX19hWUIwR0VWX1BnNzBFQ0c3XzIxT1dwdU1aUkJlakVUMEdQVUNjWmxHYzB2N2hjRDZfbUcxQWduWFRXOWViTnpxLTg1VWNOMk9hOHBwdjlLZ3gwUm8tM0hHSWNmdGY5dDBmMWc4TzhlT284YmdsV0F3eC1VZU5KbWJLUm5TMHpWTEpXUTVJQ2laQTRlTEp1ZE5QUUdIYWEwZFNfLVVHOEN2ellKclVO?oc=5)
 
 2026-12-26 <span class="news-indication-tag">tumor</span>
@@ -228,6 +238,16 @@ Fonte: [Portal do Dog](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMUF3
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [AGÊNCIA CENARIUM](https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2tNRE5uU2hoMzI1QXdFV1JDQlRQVk1pX3R0REVCSnpTc0U3TW1UU3MwVzZ3TVpwTjBwazZwTlBwOWppbUFROU1MUk1FZlg2RWthek5MNzVqOUwwT3UwbGdiMURRVWpodFRoWnNFdnU0X1Z3UVFaZ0NKbUVTTGpxRlF6OGJ5ZzJfRTlLejhPcEpSbzNfZkhxV3pmZkFCaV8tNUdoQg?oc=5)
+
+---
+
+### [Vacina experimental demonstra potencial para proteger contra o câncer de estômago - O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHZ0RGptMnpPLU1TMkhRR0lETkgybDQ4dmRBUVlUX0JhUzRUMUdqMGVnWXdYT19yZzE0ZEJORXBvNU5yUkVtcnFGSXRJaFZFTkRPMldyR1RtWEh6czRPVG9mOWNxaS1rNVZocnlmbDVETWJPUXFZRmNjVGxrcGZZUFFQQW9kRkpXYmNNcUVCd094aXJnenh5NVpHZDZKcFI2YmJiVGFUTnRZd0t2QW1ualFneXk5eW9hYms4QXpVV2hQUmlISG5XenBKVzBNc0lSYVNz0gHiAUFVX3lxTFBDM1NzeEVabGNURmFDckx5TWZjQXNkUlJaUmtjdmtFVzRNcDRSMWlhci1BU1cwZi1jNG92SDJrbTN0Sjd3SVJOemNxQWFaalZDSHZiX3hsdGlCZXdUQ2FkMHJMZ1RheHM5MXlSTEdNWXh0c0ZsckU5ajQtWjFuRnlWcUxVRXgtTHhRYm4xVUtYRGhrVkRXOFRFeTE3ekd4LVJ4dV9OY1NFb3BsZHUxbDZOdU14bWEyVlo5OU5qNDVsY0NTbEZmMU5pVlhZZDFuM0VWZzJfTWVydXRDeHU2b3RCS0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHZ0RGptMnpPLU1TMkhRR0lETkgybDQ4dmRBUVlUX0JhUzRUMUdqMGVnWXdYT19yZzE0ZEJORXBvNU5yUkVtcnFGSXRJaFZFTkRPMldyR1RtWEh6czRPVG9mOWNxaS1rNVZocnlmbDVETWJPUXFZRmNjVGxrcGZZUFFQQW9kRkpXYmNNcUVCd094aXJnenh5NVpHZDZKcFI2YmJiVGFUTnRZd0t2QW1ualFneXk5eW9hYms4QXpVV2hQUmlISG5XenBKVzBNc0lSYVNz0gHiAUFVX3lxTFBDM1NzeEVabGNURmFDckx5TWZjQXNkUlJaUmtjdmtFVzRNcDRSMWlhci1BU1cwZi1jNG92SDJrbTN0Sjd3SVJOemNxQWFaalZDSHZiX3hsdGlCZXdUQ2FkMHJMZ1RheHM5MXlSTEdNWXh0c0ZsckU5ajQtWjFuRnlWcUxVRXgtTHhRYm4xVUtYRGhrVkRXOFRFeTE3ekd4LVJ4dV9OY1NFb3BsZHUxbDZOdU14bWEyVlo5OU5qNDVsY0NTbEZmMU5pVlhZZDFuM0VWZzJfTWVydXRDeHU2b3RCS0E?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Fonte: [VEJA](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NDX3RvLXIyY
 <span class="news-basis">Relação: “tumor” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Jornal Metropolitan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTNjRGV1M002UnRtVGNvUEtvYktfMGV5NzJmMzhNNWRkV0QxV1FJMTZWd1BQQVh6RzVqWGRPRUtNNnNzXzBFT2Z5MXpaLVBRMmVDdkhRQW1acVFoWmlqLWdod0xXLXNZeGRQeXduU3JTaTRvaGU4c1llREdobE8xNlUxQWtCZVZhcmRmVHprWG0tbWIwdFFsdG9EN054SGpJb2dTQlVPSmI?oc=5)
-
----
-
-### [Previsão de 780 mil casos de câncer em 2027 reforça importância do diagnóstico precoce](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGRUUVAyR0pkUldBd2RORUlRREJVNms5QzFzS0dmbWt3N2Y1QnRxd0FnakxvdnNKOEpBMHRDYUlVS2lTa0gtaHRGdGRUSGc5WUptV1pzdEVsdjByLUR5blFjTlh3eUV0U0RIbVJMTXBnV2M3aWptT0hqRl9MZEtySFQwcVpWYjFfZVNaRzA1SG1SblRNcXNVQXQ4cnJnS0s5NUcwRUFWTnNCVnZLOGZ1ZmRCNWVvbTcx?oc=5)
-
-2026-12-24 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [cnf.net.br](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGRUUVAyR0pkUldBd2RORUlRREJVNms5QzFzS0dmbWt3N2Y1QnRxd0FnakxvdnNKOEpBMHRDYUlVS2lTa0gtaHRGdGRUSGc5WUptV1pzdEVsdjByLUR5blFjTlh3eUV0U0RIbVJMTXBnV2M3aWptT0hqRl9MZEtySFQwcVpWYjFfZVNaRzA1SG1SblRNcXNVQXQ4cnJnS0s5NUcwRUFWTnNCVnZLOGZ1ZmRCNWVvbTcx?oc=5)
-
----
-
-### [Médico explica tumor ósseo diagnosticado em Sandra Annenberg e detalha tratamento e prognóstico - Jornal Opção](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU1NiLVFZWFY4eGdPX0RldFhiLUNURVZSTjEzOE9qOGlSYmU4OV9UWjM4eFNibXR3ZVpkRF9iRk0zM3RreDVRSmNnVVluaU40QzZVemw2WGw0TnlIN3NIcWdpYnRHTTlKbGQ1STFEb3pwaDZCQlE2XzdvOE9uN05XSkMxTE1YaVZ3em1jTWhCczFURTBtNkM1eTJmazcta2pzS01paFJ0T0tFdlc5cV9mSzJHNFNUU3VCWnVyR0VVTTZTcDhiVGZ1MVp0SDNOd09RMktEUGN6a21xdDRHbWJWOVVydjZDUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relação: “tumor” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU1NiLVFZWFY4eGdPX0RldFhiLUNURVZSTjEzOE9qOGlSYmU4OV9UWjM4eFNibXR3ZVpkRF9iRk0zM3RreDVRSmNnVVluaU40QzZVemw2WGw0TnlIN3NIcWdpYnRHTTlKbGQ1STFEb3pwaDZCQlE2XzdvOE9uN05XSkMxTE1YaVZ3em1jTWhCczFURTBtNkM1eTJmazcta2pzS01paFJ0T0tFdlc5cV9mSzJHNFNUU3VCWnVyR0VVTTZTcDhiVGZ1MVp0SDNOd09RMktEUGN6a21xdDRHbWJWOVVydjZDUQ?oc=5)
 
 ---
 

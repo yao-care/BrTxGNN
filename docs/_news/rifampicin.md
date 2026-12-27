@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (33)
+
+### [Verão: atenção à otite, conjuntivite e micose; entenda - GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
+
+---
 
 ### [Sem espinhas: Brighton esmaga Ipswich e consolida lugar no pódio (resumo) - A Bola](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb21FUUEtY0g4WnY4dHc3eVlXNURqUzAwdEVXaW9rZ3FnRWFsZnRBQmRRQnVLRGJSU3BnOS1NcFAxeXlzdWtLZDcta3lHaVFyOTExdWhXZmJQRVoxU05VR3dYZDVnZDVpdmVOQkhHYVVHOXM1cFpXX0NZMEFQTGRwY1l4X0lrNVRBWjhoeVEyUW9teXN0R0l0NEVXd3NQbnVTT1lCOEVBbUEtcFloZjdULTVwQ0dyMlM3?oc=5)
 
