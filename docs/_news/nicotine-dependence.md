@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 12 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>12 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (12)
 
 ### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
 
@@ -125,14 +125,6 @@ Fonte: [Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFB
 2026-12-03
 
 Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
-
----
-
-### [Alagoas avalia ações de combate ao tabagismo e planeja estratégias para 2027 - Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
-
-2026-11-28
-
-Fonte: [Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
 
 ---
 

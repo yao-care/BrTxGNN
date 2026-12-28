@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre melanoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre melanoma. 5 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre melanoma. 6 notícias, 1 medicamentos relacionados."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre melanoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre melanoma?">
-<strong>melanoma</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
+<strong>melanoma</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «melanoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Tratamentos contra o câncer avançam em 2026: vacina de mRNA mira aprovação contra melanoma em 2027 - Mix Vale](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0hMYXh5YUVDanh1MUVGZ19YVXI0dktYdnhQRUdHdG1ocjJiOVl2NWlkZkdrWmlFeHRTa1liUEFiRzJhdDVrbm9uSUNyR3JUdTdfOTJYY0t4TXk4LUtRX0Z0MWoyMElyMks1ajlaQ2dZTkp3VHB4RjQzampDM2R5c1dzWVgxYzVCVk1VWDhTajRSUm1Iclp2Umh1NGIycG9UZ3JpWXpuRUc3NkNYMWdoVlFIdFdHeERRN1lua08xdzBicnYxT3ByckxEU1NCaUllNHc?oc=5)
+
+2026-12-28
+
+Fonte: [Mix Vale](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0hMYXh5YUVDanh1MUVGZ19YVXI0dktYdnhQRUdHdG1ocjJiOVl2NWlkZkdrWmlFeHRTa1liUEFiRzJhdDVrbm9uSUNyR3JUdTdfOTJYY0t4TXk4LUtRX0Z0MWoyMElyMks1ajlaQ2dZTkp3VHB4RjQzampDM2R5c1dzWVgxYzVCVk1VWDhTajRSUm1Iclp2Umh1NGIycG9UZ3JpWXpuRUc3NkNYMWdoVlFIdFdHeERRN1lua08xdzBicnYxT3ByckxEU1NCaUllNHc?oc=5)
+
+---
 
 ### [Novos perfis de expressão gênica ampliam o apoio ao diagnóstico e ao manejo do melanoma cutâneo](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHd3MDAwYzBCRUVTTWxSQ1c1cTgtRVhrNk41UVRfV294R0duQXIzd0xwUWlzLXFTaXNldXg1UUJMSHM5SThRNXRNLXdPYmZvdWVPVEpacHREZWF1bmdqb1dkTlRxenVGR21vRzZZWEQtYmhnYkZiaEJKYXk4azI1U3pQb1dITGxTc01EX0ZyTkZuMm1GMy1PRDRJVHpLTU9xVGY5aEpxb0FoZ1pXMXNOWnJRTjROcnNVbWttbVdGS3d6Vk91eHNzRDA3aU5QYVp1al9J?oc=5)
 

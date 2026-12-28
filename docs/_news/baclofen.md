@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>33 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>32 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (33)
+## Notícias relacionadas (32)
 
 ### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
 
@@ -353,16 +353,6 @@ Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxP
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
-
----
-
-### [Alagoas avalia ações de combate ao tabagismo e planeja estratégias para 2027 - Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tabagismo</span>
-
-<span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
-
-Fonte: [Em Tempo Notícias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEd6UU03OVExMVcxNEVFZUo2ZlVIS254czB6RW9jRmNMZ2lTTkZoX2c2UHdaU3I4VXc3Rld1Z1luVjVSeUNOVmdReGVWcWRjWVJOR1FSR1BJaXEwbThleU9wTUJicmdiYUV3UGhJZWpCUi1PWGFHN3hNWGJpYmZaUmpJZi1Lbk1CXzFULWhraHhBRUdDMDU0RnM0V2VGYzdMQXNrNzlzQ012V29vWTNIYkZ1dm5EMHJU?oc=5)
 
 ---
 

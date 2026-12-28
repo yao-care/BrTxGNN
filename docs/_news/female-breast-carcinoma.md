@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer de mama (female breast carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 18 notícias, 10 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de mama (female breast carcinoma). 24 notícias, 10 medicamentos relacionados."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de mama (female breast carcinoma)?">
-<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>18 notícias</strong> e 10 medicamentos relacionados.
+<strong>câncer de mama (female breast carcinoma)</strong> tem atualmente <strong>24 notícias</strong> e 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,55 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de mama
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (24)
+
+### [Câncer de mama: Estudo revela estratégia para superar resistência a tratamento - Correio Braziliense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDdpNkQ1SllSTGVCT2h2WVphMHBwWXQtaTR5VUprUG80ZFp5TnltelU1aGI5SXJqdWh3OUduSHZyY2tiY00zd0VKWkllcVdKZmVIb1ZtMXRkNFU4alZfanF0VFc2S1RvdG56NVhwQlVqR04wX0IyczZoaXVTeFJtdlFCQU04MkxJMXF2RkRUZTNwYm5oOHUwWUJiSG9sQlFmdG4yTjl5OWxNRERyWTN6YmpvTGVxWDNCMzNrVE1PUTZ6Sm1rRFhBUDZDTzl6OVg0YkZ5dzMwWmVVRUNkRS1Lb2hZRV8tOUXSAewBQVVfeXFMUDFWWDdVdC1TQlo5dmZJZXZxWnBrN0FsT1dqMURiQzBGOS1nWXp6aUdVaWFPU3RBOHVISjc5Y3prV3JvV0hSSVZ1WWdLNWZBSlBnMHFQWHZ4RTRnRnJjbk5kNEVIc0hEM29HcWdOV19mSEg3aHliT0Q3cURLNHV3Nk1CYThSSk9lV2NRVFRXQTNFRHRGLVhxcEZYMHNLc2VaRG41dHkxQTlhZW1MNUo3LVJnUU1VTGtiWHUyU2x5REF4WmFOY1c5OFRtTUt5dmVzNENNYS1KbWxJWGY1dnNVSk56VVNLanRDejM3Vm4?oc=5)
+
+2026-12-28
+
+Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDdpNkQ1SllSTGVCT2h2WVphMHBwWXQtaTR5VUprUG80ZFp5TnltelU1aGI5SXJqdWh3OUduSHZyY2tiY00zd0VKWkllcVdKZmVIb1ZtMXRkNFU4alZfanF0VFc2S1RvdG56NVhwQlVqR04wX0IyczZoaXVTeFJtdlFCQU04MkxJMXF2RkRUZTNwYm5oOHUwWUJiSG9sQlFmdG4yTjl5OWxNRERyWTN6YmpvTGVxWDNCMzNrVE1PUTZ6Sm1rRFhBUDZDTzl6OVg0YkZ5dzMwWmVVRUNkRS1Lb2hZRV8tOUXSAewBQVVfeXFMUDFWWDdVdC1TQlo5dmZJZXZxWnBrN0FsT1dqMURiQzBGOS1nWXp6aUdVaWFPU3RBOHVISjc5Y3prV3JvV0hSSVZ1WWdLNWZBSlBnMHFQWHZ4RTRnRnJjbk5kNEVIc0hEM29HcWdOV19mSEg3aHliT0Q3cURLNHV3Nk1CYThSSk9lV2NRVFRXQTNFRHRGLVhxcEZYMHNLc2VaRG41dHkxQTlhZW1MNUo3LVJnUU1VTGtiWHUyU2x5REF4WmFOY1c5OFRtTUt5dmVzNENNYS1KbWxJWGY1dnNVSk56VVNLanRDejM3Vm4?oc=5)
+
+---
+
+### [Primeira ex-primeira-dama de Araguaiana morre após luta contra câncer de mama em MT](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSTIwVWdWcHF6My02c2xyeUNLdk9MVVMyQVlUTW1pd05xSlVrZmRvV1dzRjYzZk1LamxHbEJjcVNrR19CRXJORTlfekJrbnZxTlpfbXloVVE0X3VvYzByNzZPZ050RUVUaEN0d18zSE1FU3QxVnFrRmtxVU9JNVV4YXJxenJlUUpvTEtRQnVCOVpETGFQVW1IT0ljMmV3SlBYcVhmTmp3YTIwSUJsNDNUX3BoZVlaRnZS?oc=5)
+
+2026-12-28
+
+Fonte: [Surgiu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSTIwVWdWcHF6My02c2xyeUNLdk9MVVMyQVlUTW1pd05xSlVrZmRvV1dzRjYzZk1LamxHbEJjcVNrR19CRXJORTlfekJrbnZxTlpfbXloVVE0X3VvYzByNzZPZ050RUVUaEN0d18zSE1FU3QxVnFrRmtxVU9JNVV4YXJxenJlUUpvTEtRQnVCOVpETGFQVW1IT0ljMmV3SlBYcVhmTmp3YTIwSUJsNDNUX3BoZVlaRnZS?oc=5)
+
+---
+
+### [MT tem 12,7 mil mulheres na fila por exames de câncer de mama; censo do SUS busca mapear atendimento](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYjRxYjAxSVQzSHpqcUk2SU9sM3B3dkdHaUMyTGpxdDZDOUg3eE56NGxRZXhpVF84a1dHV0wxejA5LVAtZWIzX3FDbUstN0lHSVg0MnY4ck1PR2VvWDZ5ZDF2RTJmRGpTNHVxQkpaZDh0MlY3Y1NyZjVjRXdrb3haOG1kdjZEV3piUVVkbV9pOWRRZTh2MmNXd3dDdG5sQ0cxQUIwcF9pcndzeE1fVDh5RUo1YzhKWDIyWHFPSEtRS0l6aF9OaDJ4bkNCTUdndHNiNWc?oc=5)
+
+2026-12-28
+
+Fonte: [CenárioMT](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYjRxYjAxSVQzSHpqcUk2SU9sM3B3dkdHaUMyTGpxdDZDOUg3eE56NGxRZXhpVF84a1dHV0wxejA5LVAtZWIzX3FDbUstN0lHSVg0MnY4ck1PR2VvWDZ5ZDF2RTJmRGpTNHVxQkpaZDh0MlY3Y1NyZjVjRXdrb3haOG1kdjZEV3piUVVkbV9pOWRRZTh2MmNXd3dDdG5sQ0cxQUIwcF9pcndzeE1fVDh5RUo1YzhKWDIyWHFPSEtRS0l6aF9OaDJ4bkNCTUdndHNiNWc?oc=5)
+
+---
+
+### [Homem de 55 anos descobre câncer de mama em estágio 4 depois de notar caroço na axila](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG5NS1hsQnpNWHo3enZjS3hWVVJDYUljT2tzWjhMY1Q3X0d4U2xrOFNRQ25kcFFkZ1JKRVN0RWwtcURjMENEeTFnanNBdjNsaDc4MC1VaDlHeEJ4dVRvYV9pTVdhemwwUUU2Nzk4c2ZDaWlmUWxGb3FDVmhOZUlQeVNZcURKcVNSTEwxTzRNZDdjOTJ4aEhtb1ZYa0thYTdxRExCMkh3Q0V6QzM0TmVUb0NfekNoSUg3WXY5UVltajJGY1k?oc=5)
+
+2026-12-28
+
+Fonte: [www.bra1.com.br](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG5NS1hsQnpNWHo3enZjS3hWVVJDYUljT2tzWjhMY1Q3X0d4U2xrOFNRQ25kcFFkZ1JKRVN0RWwtcURjMENEeTFnanNBdjNsaDc4MC1VaDlHeEJ4dVRvYV9pTVdhemwwUUU2Nzk4c2ZDaWlmUWxGb3FDVmhOZUlQeVNZcURKcVNSTEwxTzRNZDdjOTJ4aEhtb1ZYa0thYTdxRExCMkh3Q0V6QzM0TmVUb0NfekNoSUg3WXY5UVltajJGY1k?oc=5)
+
+---
+
+### [Lançado censo para mapear mamografia e linha de cuidado do câncer de mama no SUS - Agência Gov](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2xaWTJLYmN2MEtWN3IzZERsQWlnc3JWRGlxcFdibHZOWHVLRUt3M0ZndG9pVUR4MkRzZ1Zfc0hkNmxmOG0zckl6NHRLNXdVek9sMWpuclFqeVJKWk1HVlQxQlZjMFN4Q3RUaUVfV0kzaVJ6bnltQmZxcnEtRVZ2WlNtSDZsZkJOZWdiUko1d2wxNkdTT21uVDZ4b2lZb2VKdEkwT3ByR1B2ZnVpWjNELWd2cHJqZkJwaVRYOEdCTDBOZkEyamFCbGdkMlVXOVI0M2hHcG9IQWswSi1NcTNVVllsQQ?oc=5)
+
+2026-12-28
+
+Fonte: [Agência Gov](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2xaWTJLYmN2MEtWN3IzZERsQWlnc3JWRGlxcFdibHZOWHVLRUt3M0ZndG9pVUR4MkRzZ1Zfc0hkNmxmOG0zckl6NHRLNXdVek9sMWpuclFqeVJKWk1HVlQxQlZjMFN4Q3RUaUVfV0kzaVJ6bnltQmZxcnEtRVZ2WlNtSDZsZkJOZWdiUko1d2wxNkdTT21uVDZ4b2lZb2VKdEkwT3ByR1B2ZnVpWjNELWd2cHJqZkJwaVRYOEdCTDBOZkEyamFCbGdkMlVXOVI0M2hHcG9IQWswSi1NcTNVVllsQQ?oc=5)
+
+---
+
+### [Células de crescimento lento podem explicar recidivas tardias do câncer de mama](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOGhjV2pkWnZiQjYzUGhnVzJkOERiUy1HWDJLQldOM1dyODNRMkhkRkszd2NzM3JKcWJQU1RfYmp3MnJaSXhGRllFY0l6V0NEN25nR2c4X2NaaG9tQ28xaS13Mlh6Y3VNeTVSTFJ5R0RiWW1taDRCNW5xTGdHc0pIeVVUMGNRT1JIOVlleW5WUGluMkI0NWZ3LUJURUZWcHlrYl80SzhGMHJsX1RvUDg1b3NxbVJmYmlBNG5Jdk5rSTB6OGNLWHFZNmtNY0dzd1RLRDJzUTFnRTZQRzZJR210VkpMbzA4TUlYUnVXUEpCMncyT1ZZenJKSXd3c1BJUjA?oc=5)
+
+2026-12-28
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOGhjV2pkWnZiQjYzUGhnVzJkOERiUy1HWDJLQldOM1dyODNRMkhkRkszd2NzM3JKcWJQU1RfYmp3MnJaSXhGRllFY0l6V0NEN25nR2c4X2NaaG9tQ28xaS13Mlh6Y3VNeTVSTFJ5R0RiWW1taDRCNW5xTGdHc0pIeVVUMGNRT1JIOVlleW5WUGluMkI0NWZ3LUJURUZWcHlrYl80SzhGMHJsX1RvUDg1b3NxbVJmYmlBNG5Jdk5rSTB6OGNLWHFZNmtNY0dzd1RLRDJzUTFnRTZQRzZJR210VkpMbzA4TUlYUnVXUEpCMncyT1ZZenJKSXd3c1BJUjA?oc=5)
+
+---
 
 ### [Novos medicamentos contra câncer de mama, estômago e sangue chegam ao mercado russo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkpUeThmREE4eGpjU01RQW80X2pGWjhLVVFwSkRleTdlTmRoTVpmMFZMQ3pBaVcwZTBudms4NjVMaDZfTjdnQW1wZ09scE41VEJvZzQteDZGbTdqcVowOU5GU0pmVlFUWnJUazcwUFl3Ymlxa2xsWFI3TW5TNTBtVHRDV3g0WTk3b2YxN2NB?oc=5)
 

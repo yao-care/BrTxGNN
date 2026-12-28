@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Gemcitabine. 8 indicações previstas."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Gemcitabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Gemcitabine?">
-<strong>Gemcitabine</strong> tem atualmente <strong>15 notícias</strong> e 8 indicações previstas.
+<strong>Gemcitabine</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina as indicações previstas por IA para Gemcitabine com as no
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (15)
+## Notícias relacionadas (18)
+
+### [Genes aumentam risco de câncer de intestino, mas estilo de vida contrabalança - Diário da Saúde](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUk9jQVBDbXNEMWQ5eFR5aUp5V2psS1ZEMmNreXhhNV9rS3p1QUp1WnVqYmY1bm4tNnd6THZaLS1pNG1URU00djVnSFEzWENJQ1FfSTFxUEI4TDVlZXlTNEJGalVLX2NLYTFOWkI0ZDRUWVlUVl9KR2xjYVBNbTJPSmNqUmR6SUN6Y2JjNVFIT2lzXzNoMjlBbg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de intestino</span>
+
+<span class="news-basis">Relação: “câncer de intestino” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Diário da Saúde](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUk9jQVBDbXNEMWQ5eFR5aUp5V2psS1ZEMmNreXhhNV9rS3p1QUp1WnVqYmY1bm4tNnd6THZaLS1pNG1URU00djVnSFEzWENJQ1FfSTFxUEI4TDVlZXlTNEJGalVLX2NLYTFOWkI0ZDRUWVlUVl9KR2xjYVBNbTJPSmNqUmR6SUN6Y2JjNVFIT2lzXzNoMjlBbg?oc=5)
+
+---
+
+### [Maria, de 80 anos, depende de cirurgia urgente para tratar câncer de cólon](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTdxQzhMNkd2OEdnRUIteUI0c0FZRkJRQ005MFM0RFdEZWdPUW5xUWFjVTBncmRTU2FBSFlKZ1lIc0h2bVRtVWlWWkpReUdFZlhBdWd6REpzajI5TlNoU1R4WTRZLVFBVlBzVWNxdWRLbnVxT1I4Nk1uUFVJMElITENGWVFlVzFaVm42SmQ1SW1OalRTazBVaV9HRk8tOVJpWHBpcnZhQl91OUNMZzdNWXlBd0p0YmtXV21iRGVPdzBsT1pRenJGbDluTEVNNFRsSHNyLXRfQVZrVWxkU2x5Y21tb3RMTkk?oc=5)
+
+2026-12-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de cólon</span>
+
+<span class="news-basis">Relação: “câncer de cólon” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTdxQzhMNkd2OEdnRUIteUI0c0FZRkJRQ005MFM0RFdEZWdPUW5xUWFjVTBncmRTU2FBSFlKZ1lIc0h2bVRtVWlWWkpReUdFZlhBdWd6REpzajI5TlNoU1R4WTRZLVFBVlBzVWNxdWRLbnVxT1I4Nk1uUFVJMElITENGWVFlVzFaVm42SmQ1SW1OalRTazBVaV9HRk8tOVJpWHBpcnZhQl91OUNMZzdNWXlBd0p0YmtXV21iRGVPdzBsT1pRenJGbDluTEVNNFRsSHNyLXRfQVZrVWxkU2x5Y21tb3RMTkk?oc=5)
+
+---
+
+### [Unipar integra projeto de pesquisa sobre efeitos da quimio em pacientes com câncer colorretal - Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRabXJ5UXdPeE9OeFdkMHJJSUNmUDVra2ZGU09WUHluRmp3Q2Qta0pEMG9kM2RyQ2lNODlCMTlqcXozdk5rLVhxVEhGU21BWFNhX3FZZUM0aE1YLXphUk1CU01oV2V1a3hYMEl6a1NXUU9yZE9MRU9lcWcza0tjYzZPWV82QVdPaHJaNEVVNzBkTjZBUEd3MklhMDdacVJ5ZXpERi05WjRQNjBPRW9qS1JycDc5TF85X01nN2hDel8zMVhOb2NSLVpzRnpnRkx6Uy1NajU5cw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRabXJ5UXdPeE9OeFdkMHJJSUNmUDVra2ZGU09WUHluRmp3Q2Qta0pEMG9kM2RyQ2lNODlCMTlqcXozdk5rLVhxVEhGU21BWFNhX3FZZUM0aE1YLXphUk1CU01oV2V1a3hYMEl6a1NXUU9yZE9MRU9lcWcza0tjYzZPWV82QVdPaHJaNEVVNzBkTjZBUEd3MklhMDdacVJ5ZXpERi05WjRQNjBPRW9qS1JycDc5TF85X01nN2hDel8zMVhOb2NSLVpzRnpnRkx6Uy1NajU5cw?oc=5)
+
+---
 
 ### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
 

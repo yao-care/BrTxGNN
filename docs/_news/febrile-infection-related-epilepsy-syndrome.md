@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre FIRES (febrile infection-related epilepsy syndrome). 11 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre FIRES (febrile infection-related epilepsy syndrome). 10 notícias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tem atualmente <strong>10 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «FIRES» e lista
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5)
 
@@ -109,14 +109,6 @@ Fonte: [OneFootball](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcnhicn
 2026-12-07
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTAydjA0ZlZYbWN6aUFkVzZ2eHZQTXZQQm55YVFYTVFURVlrWW4wMHMzRkJOLWE0NVI5cnN6Rjd0cHhNRmh1UjBZa2EzUWd4U29SbVdac0RLM28yOGlqVVRxOHZXcXpMZ2lxMmRQaVU1NmZpdWVKMWhERkxBcTlzbExMaFNsOWxjTkhFQ29jODJiTGxKTDAtd3pCSHppMUFZQ1lPUVBxYThibFo4S2h5WkJYdV9kbEh5bEhFM25GWTVrWHV3dnNCc19neTVfRzJERkJsamhzRQ?oc=5)
-
----
-
-### [Palmeiras vs Estudiantes Highlights: Ramón Sosa Fires Palmeiras to the 2026 Copa Libertadores Title - beIN SPORTS](https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1FEUUFOVGNlYjBJaGVnVG5yTnM4NHl6cnVUbWcybkRILVlJVkliVXd2OE9LNG5oVFI4NGd1RVB1TXQxM1lZczEyRHF2c2hFSlJwQllLSm1mTXZQb1BkMG0yX3RnUzc4RmdTNzJoWlkwUkhwM05vOGpKeUF0eDBXMUo5cWNkT1lVbEQzZlBNbW95ZURoUkpkX09VWkJQXzhKd2E0akRyRXZzTlM5ZHB2SGkxSjRhU0o0dzRnbmZHMFhyOUVBQXJvdWtZaWNJWjBkQ3gzSFJSYXh2MUVLaWlfVlBmem1yMWc2MU1nakFtdTRsbEVVZGhWajhtUnljMk1aNEZn?oc=5)
-
-2026-11-28
-
-Fonte: [beIN SPORTS](https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1FEUUFOVGNlYjBJaGVnVG5yTnM4NHl6cnVUbWcybkRILVlJVkliVXd2OE9LNG5oVFI4NGd1RVB1TXQxM1lZczEyRHF2c2hFSlJwQllLSm1mTXZQb1BkMG0yX3RnUzc4RmdTNzJoWlkwUkhwM05vOGpKeUF0eDBXMUo5cWNkT1lVbEQzZlBNbW95ZURoUkpkX09VWkJQXzhKd2E0akRyRXZzTlM5ZHB2SGkxSjRhU0o0dzRnbmZHMFhyOUVBQXJvdWtZaWNJWjBkQ3gzSFJSYXh2MUVLaWlfVlBmem1yMWc2MU1nakFtdTRsbEVVZGhWajhtUnljMk1aNEZn?oc=5)
 
 ---
 

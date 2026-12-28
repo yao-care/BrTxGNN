@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre metástase (metastatic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre metástase (metastatic neoplasm). 12 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre metástase (metastatic neoplasm). 11 notícias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre metástase (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre metástase (metastatic neoplasm)?">
-<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>12 notícias</strong> e 2 medicamentos relacionados.
+<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «metástase» e 
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (11)
 
 ### [Descoberta de uma "estrela" que ajuda o cérebro a combater a metástase do câncer.](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
 
@@ -118,14 +118,6 @@ Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZz
 2026-12-02
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
-
----
-
-### [Advogada e professora de Rondônia luta contra câncer metastático e faz campanha para custear tratamento… - Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
-
-2026-11-28
-
-Fonte: [Gazeta Rondônia](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhCeGYzczl6M2ZONDZJSk5La0ItWkFsTkNxU1JPMzNpSkVCZjkyVlR4QXQza2U5al9tcnE3Q2lndmFuWUZKU2J1VC1HSGZlQVB3anh0VThaa0VtSjVGX1phYjI5bEMyQTdWXzN2UmE4bkxfTGJaWFRSSXlXZ3Nuakd0Q1NNY19hd1EzR083bHAzc2RVWUlJWkFzOWFrNlhnckRURXktd0Y1UnZoTDJJNHRpZFJmWGxBM1dvY3RRdTlhZG5ULU1DZERuRlBIVkU?oc=5)
 
 ---
 

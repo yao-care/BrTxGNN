@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clobazam. 10 indicações previstas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clobazam?">
-<strong>Clobazam</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
+<strong>Clobazam</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Clobazam com as notí
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFNzMVJjLVo5Qzk5MFliQ3Z5dGI5LWdzV19NU1hrWmhmRThUQ1ptLTJtcnhlS3pqanpaekxMM0xzUDJYcWJxY2RwTEFHa0dySkNJbjVMeDZ5eFJralN2aFdpTnd0bzI3VFhtRHNISlN4amFCUVZLajJnandJTzBmcXZYblRuTUwxS3NzeEdaRTRpRTc2cFBrdk8zblFRcDZOaXZhWVhn?oc=5)
 
@@ -141,16 +141,6 @@ Fonte: [OneFootball](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcnhicn
 <span class="news-basis">Relação: “FIRES” → indicação prevista «síndrome epiléptica relacionada à infecção febril (febrile infection-related epilepsy syndrome)» (L5)</span>
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTAydjA0ZlZYbWN6aUFkVzZ2eHZQTXZQQm55YVFYTVFURVlrWW4wMHMzRkJOLWE0NVI5cnN6Rjd0cHhNRmh1UjBZa2EzUWd4U29SbVdac0RLM28yOGlqVVRxOHZXcXpMZ2lxMmRQaVU1NmZpdWVKMWhERkxBcTlzbExMaFNsOWxjTkhFQ29jODJiTGxKTDAtd3pCSHppMUFZQ1lPUVBxYThibFo4S2h5WkJYdV9kbEh5bEhFM25GWTVrWHV3dnNCc19neTVfRzJERkJsamhzRQ?oc=5)
-
----
-
-### [Palmeiras vs Estudiantes Highlights: Ramón Sosa Fires Palmeiras to the 2026 Copa Libertadores Title - beIN SPORTS](https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1FEUUFOVGNlYjBJaGVnVG5yTnM4NHl6cnVUbWcybkRILVlJVkliVXd2OE9LNG5oVFI4NGd1RVB1TXQxM1lZczEyRHF2c2hFSlJwQllLSm1mTXZQb1BkMG0yX3RnUzc4RmdTNzJoWlkwUkhwM05vOGpKeUF0eDBXMUo5cWNkT1lVbEQzZlBNbW95ZURoUkpkX09VWkJQXzhKd2E0akRyRXZzTlM5ZHB2SGkxSjRhU0o0dzRnbmZHMFhyOUVBQXJvdWtZaWNJWjBkQ3gzSFJSYXh2MUVLaWlfVlBmem1yMWc2MU1nakFtdTRsbEVVZGhWajhtUnljMk1aNEZn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Relação: “FIRES” → indicação prevista «síndrome epiléptica relacionada à infecção febril (febrile infection-related epilepsy syndrome)» (L5)</span>
-
-Fonte: [beIN SPORTS](https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1FEUUFOVGNlYjBJaGVnVG5yTnM4NHl6cnVUbWcybkRILVlJVkliVXd2OE9LNG5oVFI4NGd1RVB1TXQxM1lZczEyRHF2c2hFSlJwQllLSm1mTXZQb1BkMG0yX3RnUzc4RmdTNzJoWlkwUkhwM05vOGpKeUF0eDBXMUo5cWNkT1lVbEQzZlBNbW95ZURoUkpkX09VWkJQXzhKd2E0akRyRXZzTlM5ZHB2SGkxSjRhU0o0dzRnbmZHMFhyOUVBQXJvdWtZaWNJWjBkQ3gzSFJSYXh2MUVLaWlfVlBmem1yMWc2MU1nakFtdTRsbEVVZGhWajhtUnljMk1aNEZn?oc=5)
 
 ---
 
