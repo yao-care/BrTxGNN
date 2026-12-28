@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Erythromycin. 4 indicações previstas."
 permalink: /news/erythromycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Erythromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Erythromycin?">
-<strong>Erythromycin</strong> tem atualmente <strong>7 notícias</strong> e 4 indicações previstas.
+<strong>Erythromycin</strong> tem atualmente <strong>9 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina as indicações previstas por IA para Erythromycin com as n
 <p><a href="{{ '/drugs/erythromycin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (9)
+
+### [Polícia Rodoviária flagra “mula” do tráfico com 196 quilos de maconha - Jornal da Manhã de Marília](https://news.google.com/rss/articles/CBMi0wFBVV95cUxObzQtTWk4dVY3Ty1YVjBkQmZFaHBFMnhrdlVUdS1OczJnOE9JR0dvemdUcnZPTEtSb1pSNjUtd3NMSGRBTWdsdDhYMEJLeUVKbjNDX3RFMnBONmhhWExveGJsc0hIY2NYdWx5NHdfbzVXeHRMZmNOb3hyWlMtaWJnQmlqRG9SNzAtSW1NV1BxSTd4SHNwckg2WERtYjIwV2xnU184MWdmREVGOXdRXzB1dUpRNnFiUEcwcWRzNWpOT1NkcGlJQnVodDZxU1RmRWF4dFRZ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Jornal da Manhã de Marília](https://news.google.com/rss/articles/CBMi0wFBVV95cUxObzQtTWk4dVY3Ty1YVjBkQmZFaHBFMnhrdlVUdS1OczJnOE9JR0dvemdUcnZPTEtSb1pSNjUtd3NMSGRBTWdsdDhYMEJLeUVKbjNDX3RFMnBONmhhWExveGJsc0hIY2NYdWx5NHdfbzVXeHRMZmNOb3hyWlMtaWJnQmlqRG9SNzAtSW1NV1BxSTd4SHNwckg2WERtYjIwV2xnU184MWdmREVGOXdRXzB1dUpRNnFiUEcwcWRzNWpOT1NkcGlJQnVodDZxU1RmRWF4dFRZ?oc=5)
+
+---
+
+### [Filha de Clint Eastwood faz primeira aparição após a morte do pai; eles atuaram juntos em 'A Mula'](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcThCN0NaUGdLbVpXZ0hqZ2g3X3dwY2dyMlhhR19iTC0xMTFjeWhBdzVZaDYtVVBzOGdtekFFOXg5eFg3ZW55OGNNVTNwT3dITEp1YXViVzgtYzhhTHFQd2tqUTlBMEJQalpNZFVmMC03aFc0bk5uTUZUcnJfNk5HSVoxazVFb3hubXZJS2ZXTFNHYU1aSU1JRWVBSVFmaW5OcDV4RHQzVDVrR2tYeTRRNC1Qa0ZFclpmREFzQ2JYcWJWckhGQ2oxeEdqbmNTbVloN2lYQ1hpbER3Y3VxSnF6R1J0SnRrdXlwbVFF0gH6AUFVX3lxTFBBc0U3c1RINC0zUzE3ZDhZaEIzYnRNbGxqS05wbFAtUXA4U2pTZm1UaXQ5UGppZTBtN2hLbXV6REhjTS1FNC0ySkstRHlYWkpobTNWYl9vY3RGUTduNkNlYkwybHMxVkVPeXJIa1FiNXZ5UmxHM0x4YnpOUEJQbXhQek1aUjFXVGtKMXR0UTZIT2QxdGx0TGE0U21wMjdKVFU3cTFpalR5eVpOTVJWbWNWM2EtNm1xVW1ZRUlRNjlFR0dPSF8wamdVRk1KRFdFNEZRN0Q1bWw2YU93cHQxNF95VU0xQlYwZ2NzXzVtY19SaThyMlVyMXlTVnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mula</span>
+
+<span class="news-basis">Relação: “mula” → indicação prevista «lymphogranuloma venereum» (L5)</span>
+
+Fonte: [Gshow](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcThCN0NaUGdLbVpXZ0hqZ2g3X3dwY2dyMlhhR19iTC0xMTFjeWhBdzVZaDYtVVBzOGdtekFFOXg5eFg3ZW55OGNNVTNwT3dITEp1YXViVzgtYzhhTHFQd2tqUTlBMEJQalpNZFVmMC03aFc0bk5uTUZUcnJfNk5HSVoxazVFb3hubXZJS2ZXTFNHYU1aSU1JRWVBSVFmaW5OcDV4RHQzVDVrR2tYeTRRNC1Qa0ZFclpmREFzQ2JYcWJWckhGQ2oxeEdqbmNTbVloN2lYQ1hpbER3Y3VxSnF6R1J0SnRrdXlwbVFF0gH6AUFVX3lxTFBBc0U3c1RINC0zUzE3ZDhZaEIzYnRNbGxqS05wbFAtUXA4U2pTZm1UaXQ5UGppZTBtN2hLbXV6REhjTS1FNC0ySkstRHlYWkpobTNWYl9vY3RGUTduNkNlYkwybHMxVkVPeXJIa1FiNXZ5UmxHM0x4YnpOUEJQbXhQek1aUjFXVGtKMXR0UTZIT2QxdGx0TGE0U21wMjdKVFU3cTFpalR5eVpOTVJWbWNWM2EtNm1xVW1ZRUlRNjlFR0dPSF8wamdVRk1KRFdFNEZRN0Q1bWw2YU93cHQxNF95VU0xQlYwZ2NzXzVtY19SaThyMlVyMXlTVnc?oc=5)
+
+---
 
 ### [‘Mula’ espanhola detida no aeroporto de Lisboa com 12 quilos de cocaína na bagagem - O Vilaverdense](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlpud0dWaG8wVWdHaG1Za3VBUDBXbFpHaHdkczdId1RCRGlvbmhXOU02RGRHV05JWUlxbHhFTl96aUl3TkpWZDFwZWdRS3p0VENUVWdVZksxazd4SVphVzRQa1RmV0pHVXBodmhBZF9SX1pBOFBqSzBJWHJ6UFZOMVQ0Nm5VV2tNWndWSWFhNUxXc0pQV3VidU1DbDVzdGdjR3hMNExncFphUQ?oc=5)
 

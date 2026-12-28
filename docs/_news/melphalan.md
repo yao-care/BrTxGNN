@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Melphalan. 6 indicações previstas."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Melphalan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Melphalan?">
-<strong>Melphalan</strong> tem atualmente <strong>34 notícias</strong> e 6 indicações previstas.
+<strong>Melphalan</strong> tem atualmente <strong>33 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Melphalan com as not�
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (34)
+## Notícias relacionadas (33)
 
 ### [Diagnosticado com câncer colorretal aos 17 anos.](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObXVYV1ZhZUJjSHE1RXQxRHcxWUJKTXNEamE2YmJtVGJGN1pNY1VKcTJMMFpMQU5QeVZKTE5jalVvR21DdnZVSll3TVVWSnFnTHM0b3FLMkd3OFowLWlDMVluZjNvZ1hDSnc?oc=5)
 
@@ -367,16 +367,6 @@ Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN
 <span class="news-basis">Relação: “câncer de cólon” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
----
-
-### [Câncer de mama tem risco reduzido com a amamentação - Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
-
-2026-11-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
-
-Fonte: [Portal ABC do ABC](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pd21TZEVveENoblVObVNuVDJnWWlISHlBNFNNaXFiQ1d5c0JIMGY0T1FPalhWOXRKY0cyWlBFTXFxY0c4cGFJR1RLcldDTU1RTVhaVGR4S1lGbmtJcDhQVzUybXc1YXEybGFVazU1Y1ZHV0JOZ3NwRHBZTDhlWGM?oc=5)
 
 ---
 

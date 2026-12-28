@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Anastrozole. 5 indicações previstas."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Anastrozole?">
-<strong>Anastrozole</strong> tem atualmente <strong>49 notícias</strong> e 5 indicações previstas.
+<strong>Anastrozole</strong> tem atualmente <strong>48 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Anastrozole com as no
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (49)
+## Notícias relacionadas (48)
 
 ### [Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
 
@@ -516,16 +516,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXg0bkd
 <span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZiNmVYR0VBbl9QTk90d1RGUm0wVTZhUzlVNzdWaWNRdUNFNlozeENKMzJOSTgzVDdha3hhY3Zad0pHZnhDLV81YkZiN1hqUWZMU1oxejJpNDFRSi14QlRwR1ZyX3phS0RlQWJuUkFHSkFzRzBkZXZuSkZJU19zbG9tS0txZTZoU0hxVDVheEZwOVE?oc=5)
-
----
-
-### [Jovem leva pancada na cabeça durante jogo de futebol, vai ao hospital e descobre um câncer no sangue - O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNWFHZnVkZE9fTFJBX2lxazFFQk5QcjNVel92VThlTDZvVXRLcFNRVjZXRlFpSHl2MW5YcVhVTUdPa0hEcm9TaFYzUUEycXBjMy1UaHc1aEtGRkRHMzZLNmZReDkyZlFSbnNVYnJSQ3Y4eUNrdWphbjU5SzVYT1FTMDJSYjRQbjFkMFctLXBSbS1mTE9TTlZnbVVlYTc5MDg0TzlDeEtwREhsLWNMYWxyUmpnaG9GS1BCeUkzWDNBdEUyeEQ3bTZBZ0ZNZW5sdmZIWXdtWVJudkkwZWpjV1NDZzVtTmxkWnZaQkQ40gH6AUFVX3lxTE41T0M4V0FXYWNvWWZGT0xIbDA5aE5NcXh1N05ZMFpoV0tTN2t3YTZFczA5bW12VWlYbE1Nb25fLXAzZDJlN3RSbXoxb01KY2s3ekRtRk5IWUItbm4tUndTanBLRGVPV2YtamxHWWROdEZHM1lmWWktbWZoVnFJX3prZzJQak9ja0JTVlF1cy1NNUtXLXprX3VicS00YW5GT0lJa2xNM05FY0o4VGE4NEJVUTRCRGt3aFhRSXoxNmU4UTlJVUh1eXJ5dnNmSWJpVXBsbE1WejJvMmdhSGg0NTZKcG5zRzM2eUxIVHJmMF85Y3NhWEF1OU0zbVE?oc=5)
-
-2026-11-28 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer no sangue</span>
-
-<span class="news-basis">Relação: “câncer no sangue” → indicação prevista «monocytic leukemia» (L5)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNWFHZnVkZE9fTFJBX2lxazFFQk5QcjNVel92VThlTDZvVXRLcFNRVjZXRlFpSHl2MW5YcVhVTUdPa0hEcm9TaFYzUUEycXBjMy1UaHc1aEtGRkRHMzZLNmZReDkyZlFSbnNVYnJSQ3Y4eUNrdWphbjU5SzVYT1FTMDJSYjRQbjFkMFctLXBSbS1mTE9TTlZnbVVlYTc5MDg0TzlDeEtwREhsLWNMYWxyUmpnaG9GS1BCeUkzWDNBdEUyeEQ3bTZBZ0ZNZW5sdmZIWXdtWVJudkkwZWpjV1NDZzVtTmxkWnZaQkQ40gH6AUFVX3lxTE41T0M4V0FXYWNvWWZGT0xIbDA5aE5NcXh1N05ZMFpoV0tTN2t3YTZFczA5bW12VWlYbE1Nb25fLXAzZDJlN3RSbXoxb01KY2s3ekRtRk5IWUItbm4tUndTanBLRGVPV2YtamxHWWROdEZHM1lmWWktbWZoVnFJX3prZzJQak9ja0JTVlF1cy1NNUtXLXprX3VicS00YW5GT0lJa2xNM05FY0o4VGE4NEJVUTRCRGt3aFhRSXoxNmU4UTlJVUh1eXJ5dnNmSWJpVXBsbE1WejJvMmdhSGg0NTZKcG5zRzM2eUxIVHJmMF85Y3NhWEF1OU0zbVE?oc=5)
 
 ---
 

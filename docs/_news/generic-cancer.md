@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre câncer. 50 notícias, 20 medicamentos relacionados."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre câncer
@@ -46,6 +46,14 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer» e lis
 </div>
 
 ## Notícias relacionadas (50)
+
+### [O Ministério da Saúde propôs uma lista de 310 medicamentos para o tratamento de doenças raras, incluindo muitos tratamentos contra o câncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWctTS0tclQyY2tCVURjSDdFRUM5RGdqbDU3VE1qV2tTWXhDR2pJZURGX3dvbkpLOWtxUlhhZUVLbjhIUlRiVWgwMXI4MnExLWVmRW8zUzd4NlpKNzB5Zy1CdXBTbWVSWUxhSU5OZUpvY25TWUpfS1lRLWotQ0JJUGxKYy1vZHg4dkpiRHhaN2o0TWU4V1JnOWppZ0xIaGZUbHN4ZUdHZlBjUWhYSlNpVGdxaTh1Zw?oc=5)
+
+2026-12-27
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWctTS0tclQyY2tCVURjSDdFRUM5RGdqbDU3VE1qV2tTWXhDR2pJZURGX3dvbkpLOWtxUlhhZUVLbjhIUlRiVWgwMXI4MnExLWVmRW8zUzd4NlpKNzB5Zy1CdXBTbWVSWUxhSU5OZUpvY25TWUpfS1lRLWotQ0JJUGxKYy1vZHg4dkpiRHhaN2o0TWU4V1JnOWppZ0xIaGZUbHN4ZUdHZlBjUWhYSlNpVGdxaTh1Zw?oc=5)
+
+---
 
 ### [Após câncer de próstata, homem transforma experiência em alerta](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0ZUTXk0X25tb2VuUFFRVmdBeDNLbl8xSldIV3F0aXQ3NEYtLVNTYUJPNFlNcV9QS1NSRWEzbmY3V0oxSHh0eVpabi1waGhDZFZSX0MyT2sydTBobnJIS1hacVgwOHQ5OFV0eHdzdDE3dmxyYWN6emlIb0pmbHlOaGdXZG1tMzVhajYwWGUyS2o1MEY0djB3MDBQYw?oc=5)
 
@@ -343,6 +351,14 @@ Fonte: [pravdapt.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DN0c4S
 
 ---
 
+### [Vacina experimental evita câncer de estômago em camundongos - Diário da Amazônia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHlKa3pqcERBaGk2VHlzOUpZV0prOW0wUkVQZ3dkeHMwcDI0QzlVTXg1OVRkYTBRZ0xuamxyNFNUTVlJSnVCd0VYYzdMd3pPMDFvOU1BM2I4SDNFQkJzQUlhVUY1ZnFkbXFPZ3JwNHF5QUZEOXlJcUwxRHlHQl9KYnZ0b1lZTVNuSDJFMUdMa0o2MHhxMklnS1VyWmpnUjhncXZuRHJ6V0g1eEdH?oc=5)
+
+2026-12-25
+
+Fonte: [Diário da Amazônia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHlKa3pqcERBaGk2VHlzOUpZV0prOW0wUkVQZ3dkeHMwcDI0QzlVTXg1OVRkYTBRZ0xuamxyNFNUTVlJSnVCd0VYYzdMd3pPMDFvOU1BM2I4SDNFQkJzQUlhVUY1ZnFkbXFPZ3JwNHF5QUZEOXlJcUwxRHlHQl9KYnZ0b1lZTVNuSDJFMUdMa0o2MHhxMklnS1VyWmpnUjhncXZuRHJ6V0g1eEdH?oc=5)
+
+---
+
 ### [Papa Leão XIV celebra 2º Natal no Vaticano após cirurgia contra câncer no pulmão](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa252c19LNkVVZ1lrdVdISDdUekxGWmFVZ0pUTDJUYUpHeGE2aWNnRVVMbEUyWUFoMUw3aUFJdVdJZUFubWxqZTdfRmJ0ZWJiSFk4OHVSTVRrRW1NWUh2bHV3RUR4NWpUVmc2S0paUHo0Uk1kczFWbmJmdFVFTE9OdV93WlBOeWJlNk9yS2dkcWx6YnJLWTdrbm1kS3pjQVZXSTYxQTZOM3dFOXRlMm9Pa0p5NEljOVA2czJN?oc=5)
 
 2026-12-25
@@ -428,22 +444,6 @@ Fonte: [O Antagonista](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQVVW
 2026-12-24
 
 Fonte: [Portal Making Of](https://news.google.com/rss/articles/CBMimwFBVV95cUxNemtGN1NRbHZiWnZRVXkwVlp3QWREeE5FZ0FhR2pSMEMxOGlMUFdiUnhhV1d4RjItWUMzZDNRZTF4S1dkVDJGMXVHOXNxMDhoQkh3Wk12WlJCNExBV0dIVFBlUXBvV2kwNV9YbnF1SjBuUDhsc3FLOU5mcGt3UUVYa0t4V2lRcGhkeUtRWldqUVJlYWZUX1BvWHdvbw?oc=5)
-
----
-
-### [Pembrolizumabe: acordo pode levar imunoterapia contra quatro tipos de câncer ao SUS](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NDX3RvLXIyYTB6ZW1qT3p3alNuMVItakJMekxQd3o1VF9tMkI4MFNZTkp0WmUyRlRqTEFXN1NDdE9VYUMydzgtR3hodUtHbHpValdPcFFfTW5PY2tobW4xbjBZT3BnWWlBVEh2bXdaY1Vfd0FFTnE4a2JBZ1k5OGtDSW1MaTJpZlhaWUZVX3hqWkdVNW1RMXVFNHctRlFiWjFKRXRwdGh5RDVpWlZhd3c4V2tCUQ?oc=5)
-
-2026-12-24
-
-Fonte: [VEJA](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NDX3RvLXIyYTB6ZW1qT3p3alNuMVItakJMekxQd3o1VF9tMkI4MFNZTkp0WmUyRlRqTEFXN1NDdE9VYUMydzgtR3hodUtHbHpValdPcFFfTW5PY2tobW4xbjBZT3BnWWlBVEh2bXdaY1Vfd0FFTnE4a2JBZ1k5OGtDSW1MaTJpZlhaWUZVX3hqWkdVNW1RMXVFNHctRlFiWjFKRXRwdGh5RDVpWlZhd3c4V2tCUQ?oc=5)
-
----
-
-### [Oncologista detalha diagnóstico de tumor ósseo em Sandra Annenberg - Jornal Metropolitan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTNjRGV1M002UnRtVGNvUEtvYktfMGV5NzJmMzhNNWRkV0QxV1FJMTZWd1BQQVh6RzVqWGRPRUtNNnNzXzBFT2Z5MXpaLVBRMmVDdkhRQW1acVFoWmlqLWdod0xXLXNZeGRQeXduU3JTaTRvaGU4c1llREdobE8xNlUxQWtCZVZhcmRmVHprWG0tbWIwdFFsdG9EN054SGpJb2dTQlVPSmI?oc=5)
-
-2026-12-24
-
-Fonte: [Jornal Metropolitan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTNjRGV1M002UnRtVGNvUEtvYktfMGV5NzJmMzhNNWRkV0QxV1FJMTZWd1BQQVh6RzVqWGRPRUtNNnNzXzBFT2Z5MXpaLVBRMmVDdkhRQW1acVFoWmlqLWdod0xXLXNZeGRQeXduU3JTaTRvaGU4c1llREdobE8xNlUxQWtCZVZhcmRmVHprWG0tbWIwdFFsdG9EN054SGpJb2dTQlVPSmI?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Desogestrel. 10 indicações previstas."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Desogestrel
@@ -44,6 +44,16 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 
 ## Notícias relacionadas (20)
 
+### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
+
+---
+
 ### [Sem espinhas: Brighton esmaga Ipswich e consolida lugar no pódio (resumo) - A Bola](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb21FUUEtY0g4WnY4dHc3eVlXNURqUzAwdEVXaW9rZ3FnRWFsZnRBQmRRQnVLRGJSU3BnOS1NcFAxeXlzdWtLZDcta3lHaVFyOTExdWhXZmJQRVoxU05VR3dYZDVnZDVpdmVOQkhHYVVHOXM1cFpXX0NZMEFQTGRwY1l4X0lrNVRBWjhoeVEyUW9teXN0R0l0NEVXd3NQbnVTT1lCOEVBbUEtcFloZjdULTVwQ0dyMlM3?oc=5)
 
 2026-12-20 <span class="news-indication-tag">espinhas</span>
@@ -51,16 +61,6 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [A Bola](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb21FUUEtY0g4WnY4dHc3eVlXNURqUzAwdEVXaW9rZ3FnRWFsZnRBQmRRQnVLRGJSU3BnOS1NcFAxeXlzdWtLZDcta3lHaVFyOTExdWhXZmJQRVoxU05VR3dYZDVnZDVpdmVOQkhHYVVHOXM1cFpXX0NZMEFQTGRwY1l4X0lrNVRBWjhoeVEyUW9teXN0R0l0NEVXd3NQbnVTT1lCOEVBbUEtcFloZjdULTVwQ0dyMlM3?oc=5)
-
----
-
-### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">menopausa precoce</span>
-
-<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
-
-Fonte: [iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
 
 ---
 

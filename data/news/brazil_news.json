@@ -1,10 +1,58 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-27T22:33:57.181379+00:00",
-  "total_fetched": 91,
-  "unique_count": 91,
-  "health_related_count": 29,
+  "fetched_at": "2026-12-28T07:11:38.733668+00:00",
+  "total_fetched": 83,
+  "unique_count": 83,
+  "health_related_count": 26,
   "news": [
+    {
+      "id": "4cf5293bf626",
+      "title": "Conheça a fruta recomendada para proteger o fígado dos danos causados pelo consumo de álcool - Rádio Itatiaia",
+      "published": "2026-12-27T21:30:17+00:00",
+      "summary": "Conheça a fruta recomendada para proteger o fígado dos danos causados pelo consumo de álcool&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlc3YjBFQWdXN1dCYTZIZGxwN0Mwd0cwMEhRenJySlVsNEllaHpNd3JaZEduTEFkb0NDNmdkWGwwd3M5R0dRd24tcVhveGRpSzRTRFlnZUJCNk9YZF9kSXJ1SmxKOWlUMkxYSi0wZFRkN3hBbmd2NWVkdjJkQmY2bHhfX1h2NVdMdFphYmhDUHkxWmNfejY1S0V6OUJIcVZUR01yTEpFNE9aZnRsUTBveW80TUZCa2FwR3YwREJ4aWpjdWRPSmZr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "00679f6501ed",
+      "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena - Agência Brasil",
+      "published": "2026-12-27T20:49:00+00:00",
+      "summary": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena&nbsp;&nbsp;Agência Brasil",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0xzdUhtVmxfNDRsbWNBaTl1UDdfUHZzRDZueldyQVBNdERZYVB0V1BNOU9WeFlxYnhoRlpZY3FpNmFOM3cxNWRhdDhvVHBsdlNaUGE3YkRLblRxWHdOWTVNb2VoeEZRbUVNbTlXX2h1eVVzT0dvR2xYdzRkYzRkTGVJODhaOUFxT3JzZDFuenpNX1piblhUZHR4SjFLVmMyRHlXVGhIc2s5V3pPRzY2UUdYU3ROQVBqWGJ5bURwaEEtaWx4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a735beb630ed",
+      "title": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença - G1",
+      "published": "2026-12-27T15:10:24+00:00",
+      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Ministério articula ações para reforçar prevenção à mpox&nbsp;&nbsp;Agência GovCarnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsAtualizações sobre a Mpox no Brasil: entenda a situação da doença no país&nbsp;&nbsp;Diário do Nordeste",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1c5fa0f775f7",
+      "title": "Alzheimer: estudo aponta sinais precoces no cérebro - Tribuna Online",
+      "published": "2026-12-27T13:30:21+00:00",
+      "summary": "Alzheimer: estudo aponta sinais precoces no cérebro&nbsp;&nbsp;Tribuna OnlineEstudo identifica sinais cerebrais que podem anteceder o Alzheimer&nbsp;&nbsp;Poder360Cérebro das mulheres envelhece melhor, mas pode esconder diagnóstico de Alzheimer&nbsp;&nbsp;R7Estudo revela que sintomas iniciais do Alzheimer variam entre sexos&nbsp;&nbsp;Guarulhos OnlineAlzheimer: sinais de risco podem variar entre homens e mulheres&nbsp;&nbsp;TNH1",
+      "sources": [
+        {
+          "name": "Tribuna Online",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenhySFdlNXdFMmh0dWpiaDBDOGhTbURlYmJGdVJ3dWpqTnRQWFNJZkNFVDQzc3p3WURQSkZzOHgxZ2tadmc3ZzF1SHRQTXgxdnNNUzVCZjJQMDdWLUhrNGV0V3FXY0RqaXFXaTZyLUxkc0RsOVVtX1Z0ZzVCRUctbnJHRHlUNUxIWUE?oc=5"
+        }
+      ]
+    },
     {
       "id": "a6a81e66392f",
       "title": "A psicologia sugere que pessoas que têm dificuldade em se desfazer de objetos podem estar enfrentando um problema maior do que a desorganização - Minha Vida Saúde",
@@ -45,7 +93,7 @@
       "id": "c54836458bd5",
       "title": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração - O GLOBO",
       "published": "2026-12-27T06:00:01+00:00",
-      "summary": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração&nbsp;&nbsp;O GLOBO5 dicas da neurociência para lidar melhor com o estresse em 2027&nbsp;&nbsp;Fast Company BrasilDicas para reduzir estresse e melhorar a saúde&nbsp;&nbsp;F5 OnlineEstresse crônico pode afetar o coração e elevar risco de infarto, alerta cardiologista&nbsp;&nbsp;Diário do Centro do MundoCortisol vai além do estresse: entenda por que esse hormônio merece atenção na saúde da mulher e qu",
+      "summary": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração&nbsp;&nbsp;O GLOBO5 dicas da neurociência para lidar melhor com o estresse em 2027&nbsp;&nbsp;Fast Company BrasilAnsiedade e estresse também podem se manifestar no corpo&nbsp;&nbsp;ES HojeDicas para reduzir estresse e melhorar a saúde&nbsp;&nbsp;F5 OnlineEstresse crônico pode afetar o coração e elevar risco de infarto, alerta cardiologista&nbsp;&nbsp;Diário do Centro do Mundo",
       "sources": [
         {
           "name": "O GLOBO",
@@ -57,11 +105,23 @@
       "id": "10afc9553919",
       "title": "Após câncer de próstata, homem transforma experiência em alerta - Metrópoles",
       "published": "2026-12-27T05:00:00+00:00",
-      "summary": "Após câncer de próstata, homem transforma experiência em alerta&nbsp;&nbsp;MetrópolesCâncer de próstata: diagnóstico precoce salva vidas&nbsp;&nbsp;BNT - Boca no TromboneHomem descobre câncer de próstata em exame de rotina e incentiva amigos&nbsp;&nbsp;Diário do Centro do MundoCâncer de próstata metastático: a sobrevivência depende do tratamento precoce.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Após câncer de próstata, homem transforma experiência em alerta&nbsp;&nbsp;MetrópolesVeja mais manchetes e perspectivas no Google Notícias",
       "sources": [
         {
           "name": "Metrópoles",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0ZUTXk0X25tb2VuUFFRVmdBeDNLbl8xSldIV3F0aXQ3NEYtLVNTYUJPNFlNcV9QS1NSRWEzbmY3V0oxSHh0eVpabi1waGhDZFZSX0MyT2sydTBobnJIS1hacVgwOHQ5OFV0eHdzdDE3dmxyYWN6emlIb0pmbHlOaGdXZG1tMzVhajYwWGUyS2o1MEY0djB3MDBQYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6e7c53ab4de9",
+      "title": "Oscilação hormonal pode impactar a autoestima e a libido, afirma médica - Metrópoles",
+      "published": "2026-12-27T05:00:00+00:00",
+      "summary": "Oscilação hormonal pode impactar a autoestima e a libido, afirma médica&nbsp;&nbsp;MetrópolesTestosterona sem necessidade em jovens: o que o hormônio a mais pode fazer com o coração, o fígado e a fertilidade&nbsp;&nbsp;Tua SaúdeEstudo aponta queda de 54% nos níveis de testosterona masculina em quase cinco décadas&nbsp;&nbsp;Estado do Pará OnlineOscilações hormonais podem afetar autoestima e libido, afirma médica&nbsp;&nbsp;BossaNews Brasil",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdG1QMHZMd3FTMjVhbWM2U2YtVFdGQkRvNlozOXZldllQdVp5ZVpybVBnYkpGUFFldGRKQXgxc1ZMWXFKNzVrVWQxWjBTTlFreUxTQXFpNWk3ZGRWMl9iVHIxdm1WVGp6ei1jMDlSRlItTm9xa3cteUZFTVRueGN6clg3R2FSS0pqTTRmZjJmOHY3QjVsNkVLT1VMRnlwM3QyVTBpUUU2eVZPaXY5SEpaZS04dG15dEVYLVJ5SQ?oc=5"
         }
       ]
     },
@@ -90,18 +150,6 @@
       ]
     },
     {
-      "id": "93c25db39d16",
-      "title": "Colônia do Piauí confirma caso de Mpox e orienta população sobre prevenção - CidadeVerde.com",
-      "published": "2026-12-26T17:49:00+00:00",
-      "summary": "Colônia do Piauí confirma caso de Mpox e orienta população sobre prevenção&nbsp;&nbsp;CidadeVerde.comMpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico&nbsp;&nbsp;G1São Paulo reúne movimentos sociais e setor de entretenimento para fortalecer ações de prevenção à mpox e orientar sobre vacinação&nbsp;&nbsp;Agência AidsSesapi reúne instituições de saúde para fortalecer estratégias de prevenção e controle da Mpox no Piauí&nbsp;&nbsp;Gov.piSesapi orient",
-      "sources": [
-        {
-          "name": "CidadeVerde.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUprdndQVVYtWEtDQWt5ekx1eWJ5WHIxcFA1SlJ5cUZ1U1JwcnhXYjFMd0lHbHIwdnUtY3dWYzJzOElWOW5MaU1wRXlkNHlpbjFKSVVkbGdnX2J6Y0MzTTFfdjlsb0NONG1IUW1aV3ptWmNQUzZTWkxWanJVeDE4dllVZ3BWOUNUMktmS3B1SXo3YW5BSTFQbnEtRHJkVTE1XzRyMzlkbkM1TVR6ODVZbQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a77465d4c93e",
       "title": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027 - Forbes Brasil",
       "published": "2026-12-26T17:04:22+00:00",
@@ -126,14 +174,14 @@
       ]
     },
     {
-      "id": "2f963a35aac5",
-      "title": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor - O GLOBO",
-      "published": "2026-12-26T14:35:55+00:00",
-      "summary": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor&nbsp;&nbsp;O GLOBOCirurgias para tratar câncer de pele sobem 61,8% em três anos&nbsp;&nbsp;agenciasp.sp.gov.brO perigo do “glow do verão”: como a desinformação alimenta o câncer de pele&nbsp;&nbsp;VEJA SÃO PAULOQuando a exposição ao sol não é uma escolha&nbsp;&nbsp;Correio BrazilienseDezembro Laranja: especialista alerta para prevenção e diagnóstico precoce do câncer de pele&nbsp;&nbsp;D24AM",
+      "id": "6bc98a0247ff",
+      "title": "Rockwell estudou o avião espacial de estágio único Star-Raker - Space Today",
+      "published": "2026-12-26T11:32:11+00:00",
+      "summary": "Rockwell estudou o avião espacial de estágio único Star-Raker&nbsp;&nbsp;Space Today",
       "sources": [
         {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSm1hNldxMUR5dURMczFLMmNBNmdhNUlQZ0lWcjFUMzVGbDRJNzVfZ0c3SWVlb2xKSmlObk1FdEJUZTdEbkRlbHVWaWxuNzZtTE56ZFE3azZ3dzd1MG5rS1RLVDZhc0Rmc0hXaW9aQkFXZzdWZG93bWRfTFJLN1NmeGRuX1BoVFBIZUNyaXRLbHVOeVE3dXpOaEVPR0xtZW5hT0FwbkdkRVgwUlk3eURxODdWOVBPVHhpcVVUYWZIaS1jWG9RWW5mYjAzS0ljSDky0gHfAUFVX3lxTE5keFZIZlRUUTczNmloMEhjZVZNdVV4S3ZzTkdWdFRnVHJhbUUxcWUtMGVuaE4tLWFsa2hNVUR3M2M0bVRJU2JkdFpaOWp0UG9uSFh0bWNiX2ptbWkxN1plT044S2dXU0dVTGpvMGxSSzZNa2xGbkZCYVh4NnZmcUk1NkloZjR0M3A2OWptd3E1U1NjdlVFNDNiNXVHN0NKZmZwQ3VGR2xSSHkteXpheHN6M2ZTMEx1aXJUR3Q0aGFkbl9UV2s2YzhhZm9ZQjBIdDZCR04tb3JvRTY3MDlFT1E?oc=5"
+          "name": "Space Today",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRlM0NGxXTERUNzc2SHZrN290T3h5ZGRHeVk4bEQ1Y214b3h6eUFvR2pTaHdVY1pNVmxtRzQ0V2hhUFVGTjdrT25rQnIyNkdmWjNkTnp6eW14UkZBS0JSc2ZBRExFNTk4azAwOGxqa3lRZk9QSHJQcU1GRUI4dTlEa1hRMkdLdGM?oc=5"
         }
       ]
     },
@@ -198,18 +246,6 @@
       ]
     },
     {
-      "id": "6bc98a0247ff",
-      "title": "Rockwell estudou o avião espacial de estágio único Star-Raker - Space Today",
-      "published": "2026-12-26T08:32:11+00:00",
-      "summary": "Rockwell estudou o avião espacial de estágio único Star-Raker&nbsp;&nbsp;Space Today",
-      "sources": [
-        {
-          "name": "Space Today",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRlM0NGxXTERUNzc2SHZrN290T3h5ZGRHeVk4bEQ1Y214b3h6eUFvR2pTaHdVY1pNVmxtRzQ0V2hhUFVGTjdrT25rQnIyNkdmWjNkTnp6eW14UkZBS0JSc2ZBRExFNTk4azAwOGxqa3lRZk9QSHJQcU1GRUI4dTlEa1hRMkdLdGM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d79df6ba7966",
       "title": "Como as mudanças climáticas afetam a saúde mental? Psiquiatra explica - Correio Braziliense",
       "published": "2026-12-26T08:00:00+00:00",
@@ -234,30 +270,6 @@
       ]
     },
     {
-      "id": "f43e173b939d",
-      "title": "Fenômeno raro altera nuvens altas nos trópicos, que surgem mais à noite do que de dia, e cientistas alertam para risco maior de calor na superfície - Diário do Litoral",
-      "published": "2026-12-26T02:23:00+00:00",
-      "summary": "Fenômeno raro altera nuvens altas nos trópicos, que surgem mais à noite do que de dia, e cientistas alertam para risco maior de calor na superfície&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeVR4OHQ0b2VmUWhOcVUtVUxhOWQzX0F5RDVTXzVIM090WEhpd2FqWDcxMkxwTFdjMFdROHpHWVRGMXEtWmtYZ1hOVEtyVGlNZXRKT3oyR0ZhN2R3cWJ5Q2Jid3pfLUhmWmZKX2dKWmVZajRCMHZ0VGZkczNiSVpiT1N1aG1GeEhwVjlmWFZNLVhPazY5SDBJLXBjcERMRi1xWUJiamZ6R3RxTWp4Y192YVFFUFYxTjJNaG44VlhLaUxZR2VqU1gyNzlESlV4MnhXclY5eWRDbC1CY1FjclI3TFNKMjB1WXAtTTBNczJFdmYyRGIyWC1Da0Z1MjJaeVpCZ25LLWpJQTFqc05GNmtFV243NFVqdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7ca9523b7c37",
-      "title": "Estudo com ossos de 57 mil anos desmonta teoria antiga sobre canibalismo, revela que neandertais estocavam carne de rena e expõe tratamento aos mortos - Diário do Litoral",
-      "published": "2026-12-26T00:39:00+00:00",
-      "summary": "Estudo com ossos de 57 mil anos desmonta teoria antiga sobre canibalismo, revela que neandertais estocavam carne de rena e expõe tratamento aos mortos&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPN095OTNtU21ZVDJPRDhyX2g0OUZHeDFMZlpnRkxNb09adGxERFBFN1V4LU8td0FDZDNXTnp3YWNVbUlJbXBhVlNqVU1EelVJWjd0TGZzSjJQR2lHbk1yWGhDVTU2TUp6ZDBNcHAyWHN5LUp6NlJhWm5CbzhQaEFmS2IydkR5empfTFBHQUNGb2NESW5jRml5OEdXMG8tUDNPa3lIbVVtUTljVUlyZTVncnZiajRKMDlsbmowaFdwS29XTTNKWlNiYXN1TURkTEM0MDhtYzc1V1BjQ2tJOWZ3LWh4MVVUNy1iOUVUbFVhd1MwT0s5Z3JGbmlCOXZiTXpYdmY4eEl1VkNLa1ZJTUFzVmFWa05aV1N1akVJ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "48a46e230130",
       "title": "Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |",
       "published": "2026-12-25T22:00:00+00:00",
@@ -270,30 +282,6 @@
       ]
     },
     {
-      "id": "0a289e3ecdbd",
-      "title": "Presente violento! Jovem é espancado ao lado do Parque Barigui e fica com fratura exposta e ferimento na cabeça - Banda B",
-      "published": "2026-12-25T12:35:00+00:00",
-      "summary": "Presente violento! Jovem é espancado ao lado do Parque Barigui e fica com fratura exposta e ferimento na cabeça&nbsp;&nbsp;Banda B",
-      "sources": [
-        {
-          "name": "Banda B",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDF0VDBYMmlZaEhxZ3ZJTHJjY0JrOUFlVXhiQWdaN0Vsa09YbHpGX1ZPbTluZjZnSWt2aTRseWdUazV5VlZEZTE1amdYU3RMRUVqdlJzVDNUdEpMYTNSYmctcXRTOUVmbnFxYjMxc3R3VjNINUkwYlZJcTl6a3ZEWlV1RWV2djBhS0U2Q0E1VElRcWlkeHZzQkdFN3hxTmI0YTQySDhzUEZwMEtiN3Rubm9hNThscG90SFMydUJ2LV95NkVGckHSAcsBQVVfeXFMTm9ibHp3YUZhTDNBRUppaDM5WVNPVHIyTXgzRUNXRnpPVWNHcXBLUzlVSzY0dXhCUTRESTdZWVZiOUlHSDIxU1BrSG9SMTZKTjBhaW9qWkdtRGZzUUdKa2kzb3pWMFd3bFp1emhxVUUwRVI0bmxoQlJ0TzZFSm5wUWsxaVBsYTNsbTd0cDYyUmREUDBTYXZURS02eXNfU3VCOXJ4b3llUHg5TkV1LUV6THBibnlKR2F0aXZyTjU3SGphSVFyM2lvbDNkdlE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "647e4b1bca2c",
-      "title": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos - UOL",
-      "published": "2026-12-25T08:40:00+00:00",
-      "summary": "Beber cerveja atrai mosquitos? Estudo testa preferência dos insetos&nbsp;&nbsp;UOLVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa01YODJQU0k5N1VmT2F6VXl4YW84SDVsZFBkMlZVS0xSeFhsa3c5VEFkQ0YtMnl2OTczQWxMUVV4UU5QQlNOQXA4X1VnaW5NZmhoNlMzcTR3LUVqR3VUd3ZPTGNmS2JydnQ2N2lQWFY2UVRWbDlqOF9UaGRnRWhxSmpCZnFvOUtKbC11ZThQQmp3V2o1TEgwQWhPaFhlOHloRm5qY1NleVdDRzAtS0RLNDQ5eExnSUp4cDFjLWhSSEJYakZJLU81Wg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "702140aeb1ad",
       "title": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma - G1",
       "published": "2026-12-24T17:43:20+00:00",
@@ -302,18 +290,6 @@
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWRyemJGdmxyNFkyWmVfVTlPS284Ym5ubzgxbHNOTkg5SUFSamMycjUteWQ1ZGtkbXZQeFhsRXg3Wi1HeFJaWk9VNkYyaTBNZzN6ajc5Vnk0R0dZbnQ1U1U4SDMwd09ZN1BiRjJHNXBCRXRyQklLR2c3bDR0S1hzUnVvYzYwQTVKVGpSZlMwRGtRUU44Y0pQWDVJU2g2Y0cxcjVfV1NKV09tNDV4eEdkcDFrT0hocnp6WmtoUnpGN0laU3FKelR2RmNQcTZVd2lMbHVELUdJNHREakRoR1UwRjNCQmJxd9IB9AFBVV95cUxORHI4Sk5HM29TSVBPV2lMQXZNTlZvV0VmTFFOd2lrZ2xUQWNuWkFBamEyREMwUUc4czBXZTZnUk4zTkNxRWNzd2MtcG5qVy1NeTV3WVVlSEJZLV9IbXBFTmQxUUJRNVVNQnlzeExjWW16YUFPTlUwbWg5ZDdRdnctZjB4c2JMQUNaaU1BUGFWenlVSWJnYjFoWUR5dC13VDdPZjNKSGVnOXo0cW9fR1dXYXloTUctV1EtVUFKaThqQWxXelVReHVQeEdUYm5FQTFLSUgtQktUU1BkYVZQZHNVOEJwVHRvZEJiQ1o4UW15MUJjZjBw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "317d787cb41a",
-      "title": "Desafio Diagnóstico: Dor torácica súbita após comer pizza - Medscape",
-      "published": "2026-12-24T14:33:56+00:00",
-      "summary": "Desafio Diagnóstico: Dor torácica súbita após comer pizza&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHlDNGdsVjVVY2hKU3NDdFpTVEtOdmU5T2hlR1FvZzZMRGVMX3hvcG9tUmdRbldCZTdlZGhNVHpobzMxc2xyUWJJVUJWNGF6aEVqMWlmNWZKTVpib1FHZHQ5TlB3Mi1aRFc2aHpBemNiTmY5TTBVTWota1Nqd21HQ0xNME1BMU45NkFMZzczdmdFaTRXUDd4V0RTUE9IbDFlM25rQ2xEd0ZlaGo2XzVV?oc=5"
         }
       ]
     },
@@ -338,18 +314,6 @@
         {
           "name": "Minha Vida Saúde",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbld4NlRyRDZWT1QtMzZ3dmtSMHVfdFhxQWZLTEZKdU9EcjZOUF93RWV4dXZsallSbkRNSlJ5YXU1aTdUTFcwN2EtbmpfRDdQNEZZMVZFRHR3a1BmTXdfNtIBZkFVX3lxTE9KdUV2T0Y1YU53NS1wcW5jcUJOQzc1dTN2VE5tamF1MUl0S2hCTGQyTFZZby1MaGhhMVYxekFHX1Q4U0ZXSkJxbklmMXdnQXFyLU9vWkN2UUFYek0xeFJmRDVUNWdBQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "772d9685ba81",
-      "title": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger - G1",
-      "published": "2026-12-20T23:50:02+00:00",
-      "summary": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger&nbsp;&nbsp;G1Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT NewsAnvisa recomenda isolamento de casos suspeitos de mpox já na triagem&nbsp;&nbsp;Gazeta Digital",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeDBBWTJicnJkSXFIekJKVnRBaW5zUmhSaTBWYjQ4TE85b0ZPUS1HSi1INUM3YWJUYVNvNlkyYzFtbUtNQTM3OUM4eFJ5RlVtdUZMckNCdGx1Qk5NV1RZSzJtS1lRYnlEajhMV2dFbUc4RWxOeXFzRGdRTDJWV2VVRmxaaU02LUlfd0taT2xMeV9jTTZ1VDBEWEd2LWxKOENfX3V3UW1TTlZ5VlJHdGdiak90dTJBZWVkTWxuUUl2WEhmczZrOXRHTWlpdWV3Z3k3MVRNNjFkWDVMcFpZTFAwS2pkUXg3QlhKalV2aDc4SEZzdjBzblFLR2MyUTJTV2QzS1hfbHlmZmTSAZcCQVVfeXFMTUFkXzZIb1hVZVBGeVdPVERtSlUzUmtGOElWWmJTVjItQ0NHLXptdm1kdl9xUEFrUXFiR2NkeFFES0NjMDhTYXFvUHFBVDhwWDNZcmpBTlpaajFlV3hMMlRZcU8wMnpsNUR5UnFsS0laVXY2MzJ1STdNaVd4Yk01bkhpTExDakk3MTJZcWlubHRDY2pQR2JSQlZqdThuQWtPNldNdExjckxmaFREckFZQm5aSWhtNmZZcWp6MW5ObHdrS0pZZWZ1aXJ4eElnVlpwczBMRGl0NWRkRGRaVXR5OGNESGJzZ1BvVU82MXBaRTBxWTJwc014MDB2VG52cm5hbXY2d3p6X3hvWm5kVzRVQXU4VnJVbWUw?oc=5"
         }
       ]
     }

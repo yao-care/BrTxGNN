@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Vinblastine. 10 indicações previstas."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Vinblastine
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Vinblastine com as no
 </div>
 
 ## Notícias relacionadas (50)
+
+### [O Ministério da Saúde propôs uma lista de 310 medicamentos para o tratamento de doenças raras, incluindo muitos tratamentos contra o câncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWctTS0tclQyY2tCVURjSDdFRUM5RGdqbDU3VE1qV2tTWXhDR2pJZURGX3dvbkpLOWtxUlhhZUVLbjhIUlRiVWgwMXI4MnExLWVmRW8zUzd4NlpKNzB5Zy1CdXBTbWVSWUxhSU5OZUpvY25TWUpfS1lRLWotQ0JJUGxKYy1vZHg4dkpiRHhaN2o0TWU4V1JnOWppZ0xIaGZUbHN4ZUdHZlBjUWhYSlNpVGdxaTh1Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWctTS0tclQyY2tCVURjSDdFRUM5RGdqbDU3VE1qV2tTWXhDR2pJZURGX3dvbkpLOWtxUlhhZUVLbjhIUlRiVWgwMXI4MnExLWVmRW8zUzd4NlpKNzB5Zy1CdXBTbWVSWUxhSU5OZUpvY25TWUpfS1lRLWotQ0JJUGxKYy1vZHg4dkpiRHhaN2o0TWU4V1JnOWppZ0xIaGZUbHN4ZUdHZlBjUWhYSlNpVGdxaTh1Zw?oc=5)
+
+---
 
 ### [Após câncer de próstata, homem transforma experiência em alerta](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0ZUTXk0X25tb2VuUFFRVmdBeDNLbl8xSldIV3F0aXQ3NEYtLVNTYUJPNFlNcV9QS1NSRWEzbmY3V0oxSHh0eVpabi1waGhDZFZSX0MyT2sydTBobnJIS1hacVgwOHQ5OFV0eHdzdDE3dmxyYWN6emlIb0pmbHlOaGdXZG1tMzVhajYwWGUyS2o1MEY0djB3MDBQYw?oc=5)
 
@@ -414,6 +424,16 @@ Fonte: [pravdapt.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DN0c4S
 
 ---
 
+### [Vacina experimental evita câncer de estômago em camundongos - Diário da Amazônia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHlKa3pqcERBaGk2VHlzOUpZV0prOW0wUkVQZ3dkeHMwcDI0QzlVTXg1OVRkYTBRZ0xuamxyNFNUTVlJSnVCd0VYYzdMd3pPMDFvOU1BM2I4SDNFQkJzQUlhVUY1ZnFkbXFPZ3JwNHF5QUZEOXlJcUwxRHlHQl9KYnZ0b1lZTVNuSDJFMUdMa0o2MHhxMklnS1VyWmpnUjhncXZuRHJ6V0g1eEdH?oc=5)
+
+2026-12-25 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fonte: [Diário da Amazônia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHlKa3pqcERBaGk2VHlzOUpZV0prOW0wUkVQZ3dkeHMwcDI0QzlVTXg1OVRkYTBRZ0xuamxyNFNUTVlJSnVCd0VYYzdMd3pPMDFvOU1BM2I4SDNFQkJzQUlhVUY1ZnFkbXFPZ3JwNHF5QUZEOXlJcUwxRHlHQl9KYnZ0b1lZTVNuSDJFMUdMa0o2MHhxMklnS1VyWmpnUjhncXZuRHJ6V0g1eEdH?oc=5)
+
+---
+
 ### [Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'](https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">leucemia</span>
@@ -521,26 +541,6 @@ Fonte: [Portal Making Of](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT
 <span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fonte: [O Antagonista](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQVVWSm9GVDE0S05rWjRoTEtpT2xoUWZFdGVaMW5lRjEwMUdFLXpwMkw5UU50czVHaWRKYTRaazNEeG1jV3pTTFNueFlCS2dpaWdnal83Tzc2TFAyRWRZcHpzaDlDLXhiRG5VcmJvYThoS3kyUWFuVHdMLUs1REY1N3FLcTJndXFQamNELUR4QlNtcjdsLWJMazhlYlFqQWl5cFNkTUhVUXlUU09GNnBlR1c1bklzSi1hSFYyLXlJRkVXRHFCVE9vWS1vdThBdTJSbGJrdl94dTFrQ0NvV2w3TEstVm9NQ19xV29ZRDhiWFlOYzdyakhZaGNnQUJQTDdfalhuaW5nZmNCTXMzbDR1M3NTVVZKNFN6WFp6N2Z2V3JHV0FCSmd5cUl0VE1mdVhDTV9uOWdLdlRKNUZQOHU0UQ?oc=5)
-
----
-
-### [Sandra Annenberg conta que enfrentou tumor raro no fêmur em 2026 - Portal Making Of](https://news.google.com/rss/articles/CBMimwFBVV95cUxNemtGN1NRbHZiWnZRVXkwVlp3QWREeE5FZ0FhR2pSMEMxOGlMUFdiUnhhV1d4RjItWUMzZDNRZTF4S1dkVDJGMXVHOXNxMDhoQkh3Wk12WlJCNExBV0dIVFBlUXBvV2kwNV9YbnF1SjBuUDhsc3FLOU5mcGt3UUVYa0t4V2lRcGhkeUtRWldqUVJlYWZUX1BvWHdvbw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relação: “tumor” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [Portal Making Of](https://news.google.com/rss/articles/CBMimwFBVV95cUxNemtGN1NRbHZiWnZRVXkwVlp3QWREeE5FZ0FhR2pSMEMxOGlMUFdiUnhhV1d4RjItWUMzZDNRZTF4S1dkVDJGMXVHOXNxMDhoQkh3Wk12WlJCNExBV0dIVFBlUXBvV2kwNV9YbnF1SjBuUDhsc3FLOU5mcGt3UUVYa0t4V2lRcGhkeUtRWldqUVJlYWZUX1BvWHdvbw?oc=5)
-
----
-
-### [Pembrolizumabe: acordo pode levar imunoterapia contra quatro tipos de câncer ao SUS](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NDX3RvLXIyYTB6ZW1qT3p3alNuMVItakJMekxQd3o1VF9tMkI4MFNZTkp0WmUyRlRqTEFXN1NDdE9VYUMydzgtR3hodUtHbHpValdPcFFfTW5PY2tobW4xbjBZT3BnWWlBVEh2bXdaY1Vfd0FFTnE4a2JBZ1k5OGtDSW1MaTJpZlhaWUZVX3hqWkdVNW1RMXVFNHctRlFiWjFKRXRwdGh5RDVpWlZhd3c4V2tCUQ?oc=5)
-
-2026-12-24 <span class="news-drug-tag">Pembrolizumabe</span> <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «rabdomiossarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fonte: [VEJA](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NDX3RvLXIyYTB6ZW1qT3p3alNuMVItakJMekxQd3o1VF9tMkI4MFNZTkp0WmUyRlRqTEFXN1NDdE9VYUMydzgtR3hodUtHbHpValdPcFFfTW5PY2tobW4xbjBZT3BnWWlBVEh2bXdaY1Vfd0FFTnE4a2JBZ1k5OGtDSW1MaTJpZlhaWUZVX3hqWkdVNW1RMXVFNHctRlFiWjFKRXRwdGh5RDVpWlZhd3c4V2tCUQ?oc=5)
 
 ---
 
