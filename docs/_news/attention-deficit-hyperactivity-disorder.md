@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 21 notícias, 13 medicamentos relacionados."
+description: "Notícias de saúde sobre TDAH (attention deficit-hyperactivity disorder). 23 notícias, 13 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>21 notícias</strong> e 13 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tem atualmente <strong>23 notícias</strong> e 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «TDAH» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (23)
+
+### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+2026-12-25
+
+Fonte: [www.portalviu.com.br](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+---
+
+### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+2026-12-24
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+---
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 

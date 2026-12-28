@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hidroxiureia?">
-<strong>Hidroxiureia</strong> tem atualmente <strong>42 notícias</strong> e 6 indicações previstas.
+<strong>Hidroxiureia</strong> tem atualmente <strong>41 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina as indicações previstas por IA para Hidroxiureia com as n
 <p><a href="{{ '/drugs/hidroxiureia/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (42)
+## Notícias relacionadas (41)
 
 ### [Câncer de mama: Estudo revela estratégia para superar resistência a tratamento - Correio Braziliense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDdpNkQ1SllSTGVCT2h2WVphMHBwWXQtaTR5VUprUG80ZFp5TnltelU1aGI5SXJqdWh3OUduSHZyY2tiY00zd0VKWkllcVdKZmVIb1ZtMXRkNFU4alZfanF0VFc2S1RvdG56NVhwQlVqR04wX0IyczZoaXVTeFJtdlFCQU04MkxJMXF2RkRUZTNwYm5oOHUwWUJiSG9sQlFmdG4yTjl5OWxNRERyWTN6YmpvTGVxWDNCMzNrVE1PUTZ6Sm1rRFhBUDZDTzl6OVg0YkZ5dzMwWmVVRUNkRS1Lb2hZRV8tOUXSAewBQVVfeXFMUDFWWDdVdC1TQlo5dmZJZXZxWnBrN0FsT1dqMURiQzBGOS1nWXp6aUdVaWFPU3RBOHVISjc5Y3prV3JvV0hSSVZ1WWdLNWZBSlBnMHFQWHZ4RTRnRnJjbk5kNEVIc0hEM29HcWdOV19mSEg3aHliT0Q3cURLNHV3Nk1CYThSSk9lV2NRVFRXQTNFRHRGLVhxcEZYMHNLc2VaRG41dHkxQTlhZW1MNUo3LVJnUU1VTGtiWHUyU2x5REF4WmFOY1c5OFRtTUt5dmVzNENNYS1KbWxJWGY1dnNVSk56VVNLanRDejM3Vm4?oc=5)
 
@@ -447,16 +447,6 @@ Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 <span class="news-basis">Relação: “câncer de mama” → indicação prevista «carcinoma de mama feminino (female breast carcinoma)» (L5)</span>
 
 Fonte: [Sala da Notícia](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNk5JZ0h4c2NncUtLOG1wS1NzekFfWXliRFRTZDQ4aktXMGQ0VzRUSk5ISEI5NGFSWmlnOFRlSUtIQ3ppUkRhd2Zpa1BaenJFR0tGek9CbzAyZlJFUnNET1JrdDlIc2pzZDNaWVlVQmlQUElrSzU0cndmQmV0Wm1rSURLZ2Q4THdBcENUMjBveHg3X19WVVVwZmc4OTBtWUFmWm1aV3QtRHNTYU80SGU4V2FkX1pxZU9kdWJ6N05wY0ozS1BwdlZrSjN6TzlTUlVoUkc4bk16SjFnc19qVkRTVU9nZFliQlU?oc=5)
-
----
-
-### [Em camundongos, dieta gordurosa ativa via que espalha câncer de cólon - O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
-2026-11-28 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de cólon</span>
-
-<span class="news-basis">Relação: “câncer de cólon” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
-
-Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
 
 ---
 

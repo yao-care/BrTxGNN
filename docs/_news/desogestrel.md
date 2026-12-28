@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Desogestrel?">
-<strong>Desogestrel</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Desogestrel</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (23)
+
+### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [RTP](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5) · [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWm9fVVkzUjl4cy1wQ2tBay1tLUJMZTFzOGlEU3JZc2QzNWd5RUhDVkZ4MHZSRFRnNWRWamlwOWRLQi1qaEtqV1VmdnNfTHNtSmFsNkFpeE1HV0Rqd0JJcE8wWjZ3SFJEMllNSWJIMGEtNlVrcGJRRXNR?oc=5)
+
+---
+
+### [Sou nutricionista e garanto: "Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+---
+
+### [Pesquisa da Embrapa altera genética do tambaqui para eliminar espinhas, em Tocantins](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWNyMEhkWEM1S0JfRlJYZF9zWGdfZmE0bGxGZjZIVjA4VXFsbGNGQWZQWnMzdERLRHdqcG1BU0pvbUltek84ZVJZVEx3ZmtDcXJSX0VXWlJKNmQ2MGNha1lvb2g3aGl6TmUtRHBrSzlzbUI5UUpZcnU2RGhSci1XYU9GVXJoU3ZkSW56V0xkcVMtb3lRYUh2Y1VwUG14RExZNGJrellLVUdERHhkRERVTktwcnozWDNJbVpzVnZuSnlkdTNycEx3MXNhUWdqSW4xdUdVSXRZU25wWEhEZkFxYnpMWUpEZ3QtbkZsc2JR0gGGAkFVX3lxTE1iX3JpcDRIaDByelVYX1d6aXE4M2RkV2l0eTFaNHg3bGZhR1U2dTdIaHZvOGh5VWJlZUpoVmtyQTNJVXlpeXlxcWxueFBNLTRPblQxUzBBRHNQQklMUHZiQUMzY2tBSUJCb2lCcUpvU3lHQl9YZ0VPQWZNdFhBSkFRRzBhZ3RiU1JIQnRQbGZrMldxZW52YXhFcGRjakdhZkZiR0xYSWZ5M2FPcWk2VG40RmEtWmcxU1lLVmtwS1BHMnRSS1FYN1JiSUkyamxKbnpoZG9BTFBnMUpFM2pna3N4WlAxN2tVLVdIYmd3OTRveWh1dnhYb2o5alk4UjIzTFdfeU5QT1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWNyMEhkWEM1S0JfRlJYZF9zWGdfZmE0bGxGZjZIVjA4VXFsbGNGQWZQWnMzdERLRHdqcG1BU0pvbUltek84ZVJZVEx3ZmtDcXJSX0VXWlJKNmQ2MGNha1lvb2g3aGl6TmUtRHBrSzlzbUI5UUpZcnU2RGhSci1XYU9GVXJoU3ZkSW56V0xkcVMtb3lRYUh2Y1VwUG14RExZNGJrellLVUdERHhkRERVTktwcnozWDNJbVpzVnZuSnlkdTNycEx3MXNhUWdqSW4xdUdVSXRZU25wWEhEZkFxYnpMWUpEZ3QtbkZsc2JR0gGGAkFVX3lxTE1iX3JpcDRIaDByelVYX1d6aXE4M2RkV2l0eTFaNHg3bGZhR1U2dTdIaHZvOGh5VWJlZUpoVmtyQTNJVXlpeXlxcWxueFBNLTRPblQxUzBBRHNQQklMUHZiQUMzY2tBSUJCb2lCcUpvU3lHQl9YZ0VPQWZNdFhBSkFRRzBhZ3RiU1JIQnRQbGZrMldxZW52YXhFcGRjakdhZkZiR0xYSWZ5M2FPcWk2VG40RmEtWmcxU1lLVmtwS1BHMnRSS1FYN1JiSUkyamxKbnpoZG9BTFBnMUpFM2pna3N4WlAxN2tVLVdIYmd3OTRveWh1dnhYb2o5alk4UjIzTFdfeU5QT1E?oc=5)
+
+---
 
 ### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
 

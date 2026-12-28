@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rotigotina. 10 indicações previstas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Rotigotina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>24 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (27)
+
+### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [www.portalviu.com.br](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+---
+
+### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+---
 
 ### [Transtorno de déficit de atenção: conheça os sinais do TDAH em cada idade - Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
 
@@ -51,6 +71,16 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Paranaíba Mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkhfTlBlMXlUbWtqQVgtN1A3bjNrYm1MOFdXQ3pnQVE0Rks2MmlmOXg0X0V5VGhqX0U1V0NyaThDMElMaWhvaW03YUlTTUxvQko1UllmVHhJU2IxVkxBdlprN2I2Y2V2WElvMHlEQllzUlRadHNlTUJkOFAxbWZVdzktdHA3NUJPMVotbDgzWmxaYXhlS21OeW9VTm8ybkxoTF9HY0NCcVJBWnNuT2c?oc=5)
+
+---
+
+### [Canetas emagrecedoras: novo estudo revela que esses medicamentos reduzem as internações de pacientes com esquizofrenia – Radio Liberdade](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1oyOWVIWmZGdlQ4WW91VXJsZEtQTWpfeUduazhSWUNTVHFIQVhGTFRFTHRZaWhRN2VUenRudWxrc0YwUUhVa1hMTEpQSTdvcmRtV0VBeHJZR0ZfdzcyWm1DNGtsc1hPN1VNTDhBajd3WnNwU0FtZ1lHVXV5anlmWDJaTEhJTTk5YjVmcTk4ZkVjSEkxYUlPOU9JWTE1eGZUT0NPQjhxZ1lNN1I2aC1ZQU9FTzdXVk5NaVVFTFlRYlpFZ21hcjN3VzdYQkVsbmNmLTE1Y1hHSFJwelU3Y3NvN0Jibw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relação: “esquizofrenia” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [www.rdliberdade.com.br](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1oyOWVIWmZGdlQ4WW91VXJsZEtQTWpfeUduazhSWUNTVHFIQVhGTFRFTHRZaWhRN2VUenRudWxrc0YwUUhVa1hMTEpQSTdvcmRtV0VBeHJZR0ZfdzcyWm1DNGtsc1hPN1VNTDhBajd3WnNwU0FtZ1lHVXV5anlmWDJaTEhJTTk5YjVmcTk4ZkVjSEkxYUlPOU9JWTE1eGZUT0NPQjhxZ1lNN1I2aC1ZQU9FTzdXVk5NaVVFTFlRYlpFZ21hcjN3VzdYQkVsbmNmLTE1Y1hHSFJwelU3Y3NvN0Jibw?oc=5)
 
 ---
 

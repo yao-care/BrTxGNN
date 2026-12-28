@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre câncer de intestino (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 17 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 16 notícias, 4 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
-<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>17 notícias</strong> e 4 medicamentos relacionados.
+<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>16 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de inte
 </ul>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (16)
 
 ### [Genes aumentam risco de câncer de intestino, mas estilo de vida contrabalança - Diário da Saúde](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUk9jQVBDbXNEMWQ5eFR5aUp5V2psS1ZEMmNreXhhNV9rS3p1QUp1WnVqYmY1bm4tNnd6THZaLS1pNG1URU00djVnSFEzWENJQ1FfSTFxUEI4TDVlZXlTNEJGalVLX2NLYTFOWkI0ZDRUWVlUVl9KR2xjYVBNbTJPSmNqUmR6SUN6Y2JjNVFIT2lzXzNoMjlBbg?oc=5)
 
@@ -160,14 +160,6 @@ Fonte: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBV
 2026-12-01
 
 Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
-
----
-
-### [Em camundongos, dieta gordurosa ativa via que espalha câncer de cólon - O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
-
-2026-11-28
-
-Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklfejdCak45ZkQ1ZE1XVDFoQUV6WWlXTzAyb3hJeG5sTUQ4NS1pYlZURFg3VF9hcUtiQmhXVEdBWVZIYV80QmJQMGkzak9iZlFjNHFob2Y4Rk5FX1JLWFRhNmh0RFVCYTVsMHJBd0ptNUw3aWg5R2JuTjhRNjVKOEd6VkdWVWJ0NkVDdjVrc0ZJT1duRnVqZVdTZjZZdm1Dem5MVzl3VGZOdXfSAbABQVVfeXFMUFlpYnpsbUpLc1FCc05kWWhMSEZIUDl3Q0tmckQ0V0VnRDZONzBoRUI0TGpJVXNFSkxDTk9lMnl3dndINXExOXRyUnJvRXNBVlp2THBDYU1wZkE1WE94LThiV2FUdlFNdEY5Q0xqWFNoRHVOaVBZUDFkZ0cyd0huMGhWZktHbkZuSV92bUpqVVRwTXk4UTFDWjZOU25zbjBVLXI4ZnJBZkVhZ2N3c3hKcm4?oc=5)
 
 ---
 

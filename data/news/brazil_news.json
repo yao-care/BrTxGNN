@@ -1,22 +1,10 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-28T19:24:50.374863+00:00",
-  "total_fetched": 87,
-  "unique_count": 87,
-  "health_related_count": 26,
+  "fetched_at": "2026-12-28T22:51:20.006967+00:00",
+  "total_fetched": 15,
+  "unique_count": 15,
+  "health_related_count": 13,
   "news": [
-    {
-      "id": "ff6911f4c29c",
-      "title": "Neurologista e economista reforçam administração do Hospital de Braga - O MINHO",
-      "published": "2026-12-28T11:44:00+00:00",
-      "summary": "Neurologista e economista reforçam administração do Hospital de Braga&nbsp;&nbsp;O MINHO",
-      "sources": [
-        {
-          "name": "O MINHO",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVkxeFVvME45OFRrZEg0OWxfWkljc3lra0h0UHl5NE5SQXgzTG5PR01ueWJQREdNR2xQalBiaXhyeDA4ZVJVWWUxVkV5UEVieDA2MFBvWWxtTEJIazBqNk9WQVhTUm5ib0FTelR2LWVrdURGd0VsNVNOMW9zMkp2Vnh5RFgtcXh2TW5NZXljeFN2dw?oc=5"
-        }
-      ]
-    },
     {
       "id": "63ec487c46be",
       "title": "Período de viagens e El Niño exigem cuidado extra no combate à dengue - Agência Brasil",
@@ -30,46 +18,10 @@
       ]
     },
     {
-      "id": "66e98f732a8a",
-      "title": "Doar o corpo à ciência \"é um ato de bondade que ajuda os estudantes de Medicina\" - Jornal de Notícias",
-      "published": "2026-12-28T09:30:00+00:00",
-      "summary": "Doar o corpo à ciência \"é um ato de bondade que ajuda os estudantes de Medicina\"&nbsp;&nbsp;Jornal de Notícias",
-      "sources": [
-        {
-          "name": "Jornal de Notícias",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1RramlTbXlaZUVwajVEWWFmVnNXVDhfNjNteFRjNHU4N3FfWDYybHlYYUs4a3I3U3pXNl9TQlViZDlQN2pPUjFzSlBoOVpqamJyZ1ZzbWZCb21DNXE3R2NNYnNHcHdncEZLbGNCTkg3MWVtSjN6Y3FXR2hTczZoaGYtR2M2VExNblk0U1phSWplR1BKd1NNSmI3OWlac3Q5STJ1dXMxRE1COWlyakM4R25jWEVlZjRJaE8zeFZFONIBrgFBVV95cUxPY0dsanlralVGSVVUcjlYeGdnQTF6UU1MQzZ4djNPendHeXg4TDFVdDlQb09VRzRpdERhdzY4dlFrLUZZbHUzNGQ0NE9INGhFbWNadE4yVWI5SGhvU1pUZzk3aUdrcE9fOFBVVnVEbExZOGdyUEFLY185WmZRSmJsRFBsNkpzdldkSGNsZ3J3VHNwRzlCeU90Mnp0YS1RMFNfSHgzU3pWSHRVcWFYdHc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "189a71aea59e",
-      "title": "Mundo observa instalação de laboratório de biossegurança máxima no Brasil, diz cientista - Folha de S.Paulo",
-      "published": "2026-12-28T09:00:00+00:00",
-      "summary": "Mundo observa instalação de laboratório de biossegurança máxima no Brasil, diz cientista&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVRhSEdvNm9UcHZuaF9iVHdJM250SVFGSWJtME1KeXpYcVJkb0ZOSGdSVGhrbWZiZE94bXRSdENvXzdaaFV0VW5KMnR6dklsaFc1QW1vdnZWbkJiNk50eDVwc3pvNTRmY0ZEaWNPanlwQ2FRRXNsNXlSRUhzczg0bm1pZ3Bqa25OY0ptS3IwcUtmZkRiT0F4VUtyQ3gzbTY2SWk3SGlQMnBkbVJ2WDZndE8ydGR3R2NRM0ZQQ0hUc3JYYlg2V0RoTkFrX0hKUUxXU0JkSWhB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "890720d0b40b",
-      "title": "Estudos associam pobreza na infância a maior risco de depressão - Correio Braziliense",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "Estudos associam pobreza na infância a maior risco de depressão&nbsp;&nbsp;Correio Braziliense",
-      "sources": [
-        {
-          "name": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGVDWDM0U2ljRTVZLUFGTkJJV1pxTWxSM29hZjdNOE5SR1lTMXI5MDVnWUNoMGxPVWhRNTFIbDI2NHN5UVM1WTVhdW50S3Nrby1NRDRDdVhhQ2tJa2lnYURtU3VrZG9FSEw2YVpLbFI2V1lzU2gzQU55ZEQ0amF5MEhhLTJhbXVnNU1DS2RqMXZwOU8teUczOGltSmFkOEI0Zk52NjlMNE50bUtxZ3lMQWo4VmNHRWwtcEs4TGVjUjhBVUdWTGpFZGN2UGxuUUlSVmMtetIB2gFBVV95cUxOUjNCUF95Rk5iNFdDbE9FR1Q5U0luWlRITUJqMXF0Y3EzeHI1UkFKYko4cVBDdk9BTm05OXp0TkptaG1tYjg4N3llSFFOV3MwU1dMVW92akJMYkJtVll2WWF6cVBmQXY1ZmNvZXlRb1dfOWZTMkxyTTU3eGk1cVZFSDlUbUhueXJvMEdfN0ZfNXZnaWw0dWIxY0QwWDVodXRKaE1POXFiUDVmVk9LU25VVl8yaUZQU1RqMVZ5bm94WEdnLUFySDAxOGNkLVFUTEVWSHZqUEZ2d1l4dw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7b66d71339f0",
       "title": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira - G1",
       "published": "2026-12-28T07:00:01+00:00",
-      "summary": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira&nbsp;&nbsp;G1Belo Horizonte retoma vacinação contra a Mpox&nbsp;&nbsp;G1BH retoma vacinação contra mpox nesta segunda-feira (28); veja quem pode receber a dose&nbsp;&nbsp;SouBHMG registra 127 casos de mpox em 2026; BH aguarda vacina&nbsp;&nbsp;Estado de MinasUberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha Uberaba",
+      "summary": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira&nbsp;&nbsp;G1Uberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha UberabaBH retoma vacinação contra mpox nesta segunda-feira (28); veja quem pode receber a dose&nbsp;&nbsp;SouBHArapiraca inicia vacinação contra mpox para grupo prioritário&nbsp;&nbsp;Tribuna do SertãoBH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode&nbsp;&nbsp;Metrópoles",
       "sources": [
         {
           "name": "G1",
@@ -78,34 +30,10 @@
       ]
     },
     {
-      "id": "6c41f9e8d753",
-      "title": "Pensar pela própria cabeça: o desenvolvimento humano na era da desumanização inteligente - LUSA",
-      "published": "2026-12-28T06:00:00+00:00",
-      "summary": "Pensar pela própria cabeça: o desenvolvimento humano na era da desumanização inteligente&nbsp;&nbsp;LUSA",
-      "sources": [
-        {
-          "name": "LUSA",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUdveTFXaHFEMnpfX3V3Z1VhVmpXd0t1b2k5OGlvZVBNZl8za2FISzJuWTJPZXliUmNRVjdqNEtOQ194RmJ5VW1JbE5WekVzZU45ZkE3VHYxS255aHVoaEdsLWttVVRCMEpjR2tERHN6UlM0QTM3cTJaLURGTm9yY09sc01STTdIcWVvWHhfaU40cnFEemlfVDVqNHRrdlJTQVJ1cExBVnBYUE5aVVNUS196RC1qMG4tRkJDaE12WWY1VmFOb0lhZzVwYkNLRUhQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fd02d7ee6007",
-      "title": "Como nasce um ímã de terras raras? Pesquisador explica processo em MG - Metrópoles",
-      "published": "2026-12-28T05:00:00+00:00",
-      "summary": "Como nasce um ímã de terras raras? Pesquisador explica processo em MG&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3BUeV8tSm9YbjliVzRZSGFXMDZyblRpRUNaWmQ5ODNiVmpSaXQweFptdkg1eThxajJpdEVQRVNfMHZSQjhPVjFiNTFMMFp1anN6SjVpVzVucVU1YldmTEo1Mk9iSmQ5TzR1MmlKQlk1MEw0X09OSkcyODRpZXQzZVIzU0NkZ29TNUY0RDJ6LUtRWWNBbTJNbjV4UnFUVTBNaWtWSno5b0hTejYz?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ea7113c43755",
       "title": "Envelhecer com saúde não depende só de escolhas individuais, diz especialista da OMS - Folha de S.Paulo",
       "published": "2026-12-28T02:00:00+00:00",
-      "summary": "Envelhecer com saúde não depende só de escolhas individuais, diz especialista da OMS&nbsp;&nbsp;Folha de S.PauloProfessor destaca a importância do envelhecimento saudável e de políticas públicas&nbsp;&nbsp;ParaibaOnlineBrasil longevo: estamos preparados para viver mais?&nbsp;&nbsp;Correio BrazilienseHealthspan: o que pode fazer você chegar aos 80 com independência?&nbsp;&nbsp;TerraMundo já tem mais idosos do que crianças e geriatra alerta para os desafios da autonomia&nbsp;&nbsp;Bem Paraná",
+      "summary": "Envelhecer com saúde não depende só de escolhas individuais, diz especialista da OMS&nbsp;&nbsp;Folha de S.PauloProfessor destaca a importância do envelhecimento saudável e de políticas públicas&nbsp;&nbsp;ParaibaOnlineBrasil longevo: estamos preparados para viver mais?&nbsp;&nbsp;Correio BrazilienseHealthspan: o que pode fazer você chegar aos 80 com independência?&nbsp;&nbsp;TerraPesquisas sobre longevidade põem foco nos senolíticos&nbsp;&nbsp;Valor Econômico",
       "sources": [
         {
           "name": "Folha de S.Paulo",
@@ -138,18 +66,6 @@
       ]
     },
     {
-      "id": "00679f6501ed",
-      "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena - Agência Brasil",
-      "published": "2026-12-27T20:49:00+00:00",
-      "summary": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena&nbsp;&nbsp;Agência Brasil",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0xzdUhtVmxfNDRsbWNBaTl1UDdfUHZzRDZueldyQVBNdERZYVB0V1BNOU9WeFlxYnhoRlpZY3FpNmFOM3cxNWRhdDhvVHBsdlNaUGE3YkRLblRxWHdOWTVNb2VoeEZRbUVNbTlXX2h1eVVzT0dvR2xYdzRkYzRkTGVJODhaOUFxT3JzZDFuenpNX1piblhUZHR4SjFLVmMyRHlXVGhIc2s5V3pPRzY2UUdYU3ROQVBqWGJ5bURwaEEtaWx4?oc=5"
-        }
-      ]
-    },
-    {
       "id": "cab74ecd451b",
       "title": "Angra dos Reis registra primeiro caso de mpox - G1",
       "published": "2026-12-27T15:10:35+00:00",
@@ -165,7 +81,7 @@
       "id": "a735beb630ed",
       "title": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença - G1",
       "published": "2026-12-27T15:10:24+00:00",
-      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Belém registra 15 casos de MPox em 2026; veja onde buscar atendimento&nbsp;&nbsp;G1Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyVacina contra mpox no Paraná: quem pode tomar e como funciona&nbsp;&nbsp;Tribuna do ParanáAeroportos terão alertas sobre mpox durante festas e Carnaval&nbsp;&nbsp;SBT News",
+      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyVacina contra mpox no Paraná: quem pode tomar e como funciona&nbsp;&nbsp;Tribuna do ParanáTransmissão da mpox: dúvidas, riscos e vacinação&nbsp;&nbsp;Tribuna OnlineMinistério da Saúde reforça medidas de prevenção à mpox | Radioagência Nacional&nbsp;&nbsp;Agência Brasil",
       "sources": [
         {
           "name": "G1",
@@ -186,34 +102,10 @@
       ]
     },
     {
-      "id": "a6a81e66392f",
-      "title": "A psicologia sugere que pessoas que têm dificuldade em se desfazer de objetos podem estar enfrentando um problema maior do que a desorganização - Minha Vida Saúde",
-      "published": "2026-12-27T10:12:44+00:00",
-      "summary": "A psicologia sugere que pessoas que têm dificuldade em se desfazer de objetos podem estar enfrentando um problema maior do que a desorganização&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UelZRRGFRbUQyVWdMTkxNdkM0WktDcDNELWd0Y3RSNGhBQmp5WUNYaGo1RV9CYkphY1h1N0pua0JOWV9NQ0szOURVcHVQdkVVUFQ0dmpaNFFBOUVSbTFBNdIBZkFVX3lxTFBXbmVhdzltdHR5ZElDWlRublEyZ2JNSnNoTFJWcEVxN0tHQWdVZlNBUXFfd1hNS29OSzdYdDZET1BtQVRpZ3pPQVV2OWxlXzdfUVl6cDN6Ulh2bXY2b2x2bnNrUHF0Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ee0cce864b16",
-      "title": "Como entrar na pesquisa: premiadas da UnB contam o caminho da carreira - Correio Braziliense",
-      "published": "2026-12-27T09:00:00+00:00",
-      "summary": "Como entrar na pesquisa: premiadas da UnB contam o caminho da carreira&nbsp;&nbsp;Correio Braziliense",
-      "sources": [
-        {
-          "name": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2dPNGlwalg2aW5jMm9BLVptYU83cXp5QkZkM1RTUW1GcTNWM25OZGNlZWFtRU80R0tMcEVwYk9yMngwN0Z3NjE2ejZKUVVERnlhaWFSMFFzclF2dXRNU1J3VXFqOXFSMUVLdHhPdllZdDZ1dUJpM1d3ZFlsTWx1MHl0WlItLXlneG5RQ3g1Z0l0TG9mbXkzWXdzaG5zelZERTVqSndtY2ZzTGo3ZGQ1MW5vYzNYY2dtMHhzMmVfNjR1TTVCRFdGdGFrS3YwWUhCR3dNWFd2YUluakpYWTZUb0ZVLXdseFFaLVcza1RnSndjZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c54836458bd5",
       "title": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração - O GLOBO",
       "published": "2026-12-27T06:00:01+00:00",
-      "summary": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração&nbsp;&nbsp;O GLOBOAnsiedade e estresse também podem se manifestar no corpo&nbsp;&nbsp;ES HojeDicas para reduzir estresse e melhorar a saúde&nbsp;&nbsp;F5 OnlineBrasileiros- 58% tem a saúde mental comprometida, relação com o organismo&nbsp;&nbsp;Novo MomentoEstresse crônico pode afetar o coração e elevar risco de infarto, alerta cardiologista&nbsp;&nbsp;Diário do Centro do Mundo",
+      "summary": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração&nbsp;&nbsp;O GLOBO",
       "sources": [
         {
           "name": "O GLOBO",
@@ -234,50 +126,14 @@
       ]
     },
     {
-      "id": "ff7d24dfaf2b",
-      "title": "IA impõe risco crescente à segurança digital - O GLOBO",
-      "published": "2026-12-27T03:10:01+00:00",
-      "summary": "IA impõe risco crescente à segurança digital&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3RpVkhQWlZXVEtTUnhQcERGM1k5dFNzTUYwVm9DRGVWYldBR2JxMno1NXg1RjJxOHhURjhFUFozdjctVG1XOEh0VXVmQTVuQ2daU2FUUVcxclMtMlBIYjVxX3dQMmwzNlBqdEgyS2JrbkIzNDBiZHlleGZnUnZaZExuUFE0OUctRGF2WHhoODFtLVhZVFhPMmVmM0lMWDdKN3Q3TGNwaEV4QWRH0gG7AUFVX3lxTE9DMVB2cEdBLUVZejRHVkIwY0E4TTI5Smt0a2x1MnF4TFZHbUhPc0hjOFFXWk1YQjZXMVg2VHpCczhxaWdDaFh3eHZNOGRvb0VuTGJEbkF4OWxDU1N5M2dyQzZxblJseHVpU2hhM1BsdDVKajZHOWpoMm9PTjVMQzJJRGY1WUc1WGoyaWNOdThQRnNqR0g1MmpYWW1yeWtuczVlWEZHbUpvNjVQTUMySnc4bnU4aXRvTHV1bVk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "efead48ceb5d",
-      "title": "Novo atlas do Universo revela 7 descobertas surpreendentes, incluindo anéis cósmicos e um vulcão galáctico - tempo.com",
-      "published": "2026-12-26T21:38:00+00:00",
-      "summary": "Novo atlas do Universo revela 7 descobertas surpreendentes, incluindo anéis cósmicos e um vulcão galáctico&nbsp;&nbsp;tempo.com",
-      "sources": [
-        {
-          "name": "tempo.com",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdklXUndvWnh6bnh5eUxOYTM3Q2hDaktOZzhWWGREVVpiWV9MaGhKeFVyN2lWejlmeGpCOWVldXNBdGgwdXpMaThDRGNCd0x0TDlJX3hUbU1GY1FRRy1ZN0cyVmN0aGhGUEdUbUxBZlg4OUxid0lja3poZEFVelBBNGo3LWgteXlOYS0tQjRrTlg5RDdFQjM3X0U3UVpyVFdfYmFzN004Qk1vM2EtZXZwZUJ5aE1GdmpNcVBlV2tfTU1fVTF5NFJLZW1JX3VwN21RdXQ4X29LNmNXaEFkTDlSdzFtMXBlcmljOGtLX3pTTQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a77465d4c93e",
       "title": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027 - Forbes Brasil",
       "published": "2026-12-26T17:04:22+00:00",
-      "summary": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilA prioridade dos brasileiros para 2027, segundo pesquisa&nbsp;&nbsp;VEJABalanço da saúde: cuidados para rever neste ano e o que planejar para 2027&nbsp;&nbsp;O TempoPlaneja começar a treinar em 2027? 5 dicas para manter o treino na rotina&nbsp;&nbsp;Estado de MinasEspecialistas apontam hábitos para viver bem e com saúde em 2027&nbsp;&nbsp;A Crítica",
+      "summary": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilA prioridade dos brasileiros para 2027, segundo pesquisa&nbsp;&nbsp;VEJABalanço da saúde: cuidados para rever neste ano e o que planejar para 2027&nbsp;&nbsp;O TempoPlaneja começar a treinar em 2027? 5 dicas para manter o treino na rotina&nbsp;&nbsp;Estado de MinasPromessas de ano novo: por que cuidar da saúde deve ser um compromisso para a vida toda?&nbsp;&nbsp;Folha do ABC",
       "sources": [
         {
           "name": "Forbes Brasil",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXljQVh0aXBkN0RpNjVHTWNVYkQzVmw0YmkwRlF2SFg4YnRVQXRJbFhBaHd5Ulo3N3RMSWxSWktDYUVxNXBvU09kSVptaml2a0hvdDh3anBDQW4zcHdIM2NKZXRBeW0tb1JPUTZIb1hGSXRSbmJHNktfY1AtWUtIZjJDa0xVVnJFNGtFb2F5OEVSSFcwUFRwTmdVN3FPTWpES0U5N2Y2aUI?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6bc98a0247ff",
-      "title": "Rockwell estudou o avião espacial de estágio único Star-Raker - Space Today",
-      "published": "2026-12-26T11:32:11+00:00",
-      "summary": "Rockwell estudou o avião espacial de estágio único Star-Raker&nbsp;&nbsp;Space Today",
-      "sources": [
-        {
-          "name": "Space Today",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRlM0NGxXTERUNzc2SHZrN290T3h5ZGRHeVk4bEQ1Y214b3h6eUFvR2pTaHdVY1pNVmxtRzQ0V2hhUFVGTjdrT25rQnIyNkdmWjNkTnp6eW14UkZBS0JSc2ZBRExFNTk4azAwOGxqa3lRZk9QSHJQcU1GRUI4dTlEa1hRMkdLdGM?oc=5"
         }
       ]
     },
@@ -290,18 +146,6 @@
         {
           "name": "Minha Vida Saúde",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tM2JVbjJCeUU1R2F3Z3Q2NTN6a3VISXZZTTNoekwwSUNSbzA3b1lOQy1iT2kxSy1QRkp5RUZRQ1BOc2ZkZmhTMWYwM2IwYWNBcTdWLVlSdDRXakplY0xJVtIBZkFVX3lxTE1SeER4OEhESERTdTFxdVB5WU0tbkhxdG9udUdpWk1jTTBFQXE1RXdRb1JTU0k2VGEyTEI1NW0tVXdiYmJtSjFkb0p3ZDNocGFoeHM5dTZybExsbnIzTl94a0I1QXFNdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "48a46e230130",
-      "title": "Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |",
-      "published": "2026-12-25T22:00:00+00:00",
-      "summary": "Tratamento do diabetes avança com novas tecnologias e apoio do SUS&nbsp;&nbsp;TV Brasil |Células-tronco avançam no diabetes, cura ainda distante&nbsp;&nbsp;Gazeta do ParanáA pesquisa universitária abre novas abordagens para o tratamento da diabetes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "TV Brasil |",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salicylamide. 9 indicações previstas."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Salicylamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salicylamide?">
-<strong>Salicylamide</strong> tem atualmente <strong>37 notícias</strong> e 9 indicações previstas.
+<strong>Salicylamide</strong> tem atualmente <strong>38 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Salicylamide com as n
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (38)
+
+### [O MERS-CoV é facilmente confundido com a gripe; a que sinais você deve estar especialmente atento?](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjlzMEducjJXMFBMc2YyeDRwZEFfSlhHZVV6TmF6THQwa3d4d2JjQmtLTjRDanhTRWVrdE5BeFNtWmVsVzFoX181eWxzcVo2UW5UNWVLdkRlNUVQaXFFNS14TnkxRHZxaXNNZktsMi1nb09KNDVLOTYzdFVUNlJQczZiOGtoLWcySEM0R0Qybw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">gripe</span>
+
+<span class="news-basis">Relação: “gripe” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjlzMEducjJXMFBMc2YyeDRwZEFfSlhHZVV6TmF6THQwa3d4d2JjQmtLTjRDanhTRWVrdE5BeFNtWmVsVzFoX181eWxzcVo2UW5UNWVLdkRlNUVQaXFFNS14TnkxRHZxaXNNZktsMi1nb09KNDVLOTYzdFVUNlJQczZiOGtoLWcySEM0R0Qybw?oc=5)
+
+---
 
 ### [Hospitais gregos sob pressão com gripe e covid, 33 mortos numa semana](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkJNcnBaSjQzRGZOOFdyWmlzX2M5THVIVTctcU1wZ3YxTlhESEdkN1JhTWIwSXJYV1lSbjJkM09nOU92N2JtcDdqUFNDR01hVWFzT1FCeE9OajFBV25NbTBCQmhTMlhLWXF2RTkteERPakM1QkpRQmJwVjZMOS1kWm1FRXg0LUxrVlNtejA0Q3pZXzRKYmMwaDdXdUlMSk1VQ1Nxc0xB?oc=5)
 

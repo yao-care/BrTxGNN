@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>45 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>47 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (45)
+## Notícias relacionadas (47)
 
 ### [Jatos do microquasar 1E 1740.7−2942 impulsionam um fluxo molecular bipolar - Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
 
@@ -50,6 +50,26 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <span class="news-basis">Relação: “bipolar” → indicação prevista «bipolar disorder» (L5)</span>
 
 Fonte: [Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
+
+---
+
+### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [www.portalviu.com.br](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+---
+
+### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
 
 ---
 

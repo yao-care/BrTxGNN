@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>32 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>34 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (34)
 
 ### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
 
@@ -43,6 +43,26 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
 
 Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
+
+---
+
+### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [www.portalviu.com.br](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+---
+
+### [Síndrome de Alice no País das Maravilhas e TDAH: menino ouviu vozes e viu objetos mudarem de tamanho](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS1pZVFp0NUpLcUFTTnJ6YmZQWjNhT05YcUNaWVVIdEtiTnZiU1RzZUZXd0oxY1RHZkF3M212cy1MVWd2cUNGX01IVXR3Z1ZhWVE5bENMNFYwc3BDUkVNcWxmWjdFRGsyYk83bWR2WDVPQjY5UUV2eThkOVpVQ3pFb3BlZXN2YVlRQ1hSNS1tVHNpNm5YLXJ3N0t4REtBSFVxYUNKUTZqSkZTRXM5R2twR2xqcDhRU0VSSjFLZDJKdi0zVWwtR2Y3aUxfT1lSX3RJYkNGUkNmVFIyczFIeFo1UVdXS0h0azl4Q25jMUc3U1Blblh2a3oxSnNkTFNOR29teVAxVlJlUXVDUTZiWFNiU2RzYUxaVVVFYnU0S1FfcE5KNy1TcEVjdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>40 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (40)
+
+### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [RTP](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5) · [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWm9fVVkzUjl4cy1wQ2tBay1tLUJMZTFzOGlEU3JZc2QzNWd5RUhDVkZ4MHZSRFRnNWRWamlwOWRLQi1qaEtqV1VmdnNfTHNtSmFsNkFpeE1HV0Rqd0JJcE8wWjZ3SFJEMllNSWJIMGEtNlVrcGJRRXNR?oc=5)
+
+---
+
+### [Sou nutricionista e garanto: "Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+---
 
 ### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
 
@@ -51,6 +71,16 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Pesquisa da Embrapa altera genética do tambaqui para eliminar espinhas, em Tocantins](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWNyMEhkWEM1S0JfRlJYZF9zWGdfZmE0bGxGZjZIVjA4VXFsbGNGQWZQWnMzdERLRHdqcG1BU0pvbUltek84ZVJZVEx3ZmtDcXJSX0VXWlJKNmQ2MGNha1lvb2g3aGl6TmUtRHBrSzlzbUI5UUpZcnU2RGhSci1XYU9GVXJoU3ZkSW56V0xkcVMtb3lRYUh2Y1VwUG14RExZNGJrellLVUdERHhkRERVTktwcnozWDNJbVpzVnZuSnlkdTNycEx3MXNhUWdqSW4xdUdVSXRZU25wWEhEZkFxYnpMWUpEZ3QtbkZsc2JR0gGGAkFVX3lxTE1iX3JpcDRIaDByelVYX1d6aXE4M2RkV2l0eTFaNHg3bGZhR1U2dTdIaHZvOGh5VWJlZUpoVmtyQTNJVXlpeXlxcWxueFBNLTRPblQxUzBBRHNQQklMUHZiQUMzY2tBSUJCb2lCcUpvU3lHQl9YZ0VPQWZNdFhBSkFRRzBhZ3RiU1JIQnRQbGZrMldxZW52YXhFcGRjakdhZkZiR0xYSWZ5M2FPcWk2VG40RmEtWmcxU1lLVmtwS1BHMnRSS1FYN1JiSUkyamxKbnpoZG9BTFBnMUpFM2pna3N4WlAxN2tVLVdIYmd3OTRveWh1dnhYb2o5alk4UjIzTFdfeU5QT1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [G1](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWNyMEhkWEM1S0JfRlJYZF9zWGdfZmE0bGxGZjZIVjA4VXFsbGNGQWZQWnMzdERLRHdqcG1BU0pvbUltek84ZVJZVEx3ZmtDcXJSX0VXWlJKNmQ2MGNha1lvb2g3aGl6TmUtRHBrSzlzbUI5UUpZcnU2RGhSci1XYU9GVXJoU3ZkSW56V0xkcVMtb3lRYUh2Y1VwUG14RExZNGJrellLVUdERHhkRERVTktwcnozWDNJbVpzVnZuSnlkdTNycEx3MXNhUWdqSW4xdUdVSXRZU25wWEhEZkFxYnpMWUpEZ3QtbkZsc2JR0gGGAkFVX3lxTE1iX3JpcDRIaDByelVYX1d6aXE4M2RkV2l0eTFaNHg3bGZhR1U2dTdIaHZvOGh5VWJlZUpoVmtyQTNJVXlpeXlxcWxueFBNLTRPblQxUzBBRHNQQklMUHZiQUMzY2tBSUJCb2lCcUpvU3lHQl9YZ0VPQWZNdFhBSkFRRzBhZ3RiU1JIQnRQbGZrMldxZW52YXhFcGRjakdhZkZiR0xYSWZ5M2FPcWk2VG40RmEtWmcxU1lLVmtwS1BHMnRSS1FYN1JiSUkyamxKbnpoZG9BTFBnMUpFM2pna3N4WlAxN2tVLVdIYmd3OTRveWh1dnhYb2o5alk4UjIzTFdfeU5QT1E?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre psoríase (psoriasis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre psoríase (psoriasis). 6 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre psoríase (psoriasis). 7 notícias, 1 medicamentos relacionados."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notícias sobre psoríase (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre psoríase (psoriasis)?">
-<strong>psoríase (psoriasis)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
+<strong>psoríase (psoriasis)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «psoríase» e l
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
+
+### [Dermatologistas e protocolos do SUS alertam que a psoríase é uma doença inflamatória crônica e não contagiosa e ensinam cuidados diários que ajudam a acalmar a pele - Olhar Digital](https://news.google.com/rss/articles/CBMivgJBVV95cUxQZndaWHlaUXFUUU4xUXVFVXRneUM2YzhJVTRNaWFxcGV4c3J3S1pialBILWJDRkNKeURDTmU0SEMwaUV4SFJrRjJMSnF4cjRsc0FPdkYxN2dsMEN3SGlMeTd2U3I3Rk9YU0ExRUhXelZSdWNWcmxLT25SdERxaU9LckZvMkI4bWpuU2lsanNXdXdGNFVJMEtPTW9hNUMwMG0yLTA2eTR6UFRKeTNiNlhKaHNiSzgyTEtMZDdqVHBlNkJtVGF6NGJPckxoMFRJT29VRWc2aUxuRS04S1prT0J5cFdiMjIzRnBaaDdDdFdkMmpVVzNNMlkxVmZXNkVIUUh4ZnlTbG1IV0RQMUNQLWtQY0Q1N1dXZUNmc3BzeWVoYU9RTlV5Q3pZWFVRSnVxdEVvWGtBRzVsMkF2aDhIWEE?oc=5)
+
+2026-12-28
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMivgJBVV95cUxQZndaWHlaUXFUUU4xUXVFVXRneUM2YzhJVTRNaWFxcGV4c3J3S1pialBILWJDRkNKeURDTmU0SEMwaUV4SFJrRjJMSnF4cjRsc0FPdkYxN2dsMEN3SGlMeTd2U3I3Rk9YU0ExRUhXelZSdWNWcmxLT25SdERxaU9LckZvMkI4bWpuU2lsanNXdXdGNFVJMEtPTW9hNUMwMG0yLTA2eTR6UFRKeTNiNlhKaHNiSzgyTEtMZDdqVHBlNkJtVGF6NGJPckxoMFRJT29VRWc2aUxuRS04S1prT0J5cFdiMjIzRnBaaDdDdFdkMmpVVzNNMlkxVmZXNkVIUUh4ZnlTbG1IV0RQMUNQLWtQY0Q1N1dXZUNmc3BzeWVoYU9RTlV5Q3pZWFVRSnVxdEVvWGtBRzVsMkF2aDhIWEE?oc=5)
+
+---
 
 ### [Tratamento de psoríase passa a ter opção oral - Jornal O Sul](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fa2wza2stMWhiNzNqYW5qNzUxbU9xWlBHTmN6NEI1U2NaaVhwclZZTDBScE1aOHFvUHZZQUJQVXNyS1hwc0xDLXE4Z3VLNmRnaHFPWW9teW9wUV9hdjVGdWtPUGJOUmxCelVjcThobW9qUVdKUm1QZ0VB0gF_QVVfeXFMUGc2amlwX2dBdTJTN1o1VVNQTm95S1VneHZ2NGJzUGN4N1Zmc3dLVzVfTXMtTFh2S0J6MEQ5cWdSWXVDbmVMbmRwa0Q4bGs2WjNmSS1va3NWTlBiVzQxX3U5NkVLdGp5dko1ZUg1Q1FGZTA4RVR2bENtQlFtd3phaw?oc=5)
 
