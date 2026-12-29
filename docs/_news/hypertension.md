@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre pressão alta (hypertension)"
+title: "Notícias sobre hipertensão (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pressão alta (hypertension). 10 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre hipertensão (hypertension). 11 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
-# Notícias sobre pressão alta (hypertension)
+# Notícias sobre hipertensão (hypertension)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
-<strong>pressão alta (hypertension)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
+<strong>hipertensão (hypertension)</strong> tem atualmente <strong>11 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «pressão alta» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «pressão alta»
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
+
+2026-12-23
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
+
+---
 
 ### [Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
 

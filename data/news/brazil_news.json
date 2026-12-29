@@ -1,15 +1,99 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-28T22:51:20.006967+00:00",
-  "total_fetched": 15,
-  "unique_count": 15,
-  "health_related_count": 13,
+  "fetched_at": "2026-12-29T07:32:16.891756+00:00",
+  "total_fetched": 85,
+  "unique_count": 85,
+  "health_related_count": 26,
   "news": [
+    {
+      "id": "6dd625702803",
+      "title": "Alagoas registra mais 11 casos de mpox, e número quase dobra em três dias - TNH1",
+      "published": "2026-12-28T21:37:20+00:00",
+      "summary": "Alagoas registra mais 11 casos de mpox, e número quase dobra em três dias&nbsp;&nbsp;TNH1Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação&nbsp;&nbsp;G1Alagoas soma 23 casos confirmados de mpox em 2026&nbsp;&nbsp;Alagoas 24 HorasSesau capacita profissionais de saúde dos 102 municípios para identificação e atendimento de casos suspeitos de mpox&nbsp;&nbsp;Secretaria de Estado da Saúde de AlagoasMpox: veja sintomas, como se prevenir e quem pode se vacinar em Alagoas&nbs",
+      "sources": [
+        {
+          "name": "TNH1",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3RZZzNWS2QxSHNNaXFwUFQ1MkJpVjg3bmh2aWI0N1F4Umpwb2dSUE5vaEk2YjVYbVRNZnV6bkJLZi1Kb1VNU2l6NV9HbDkwQ296NklwLTdOVE9pUlUwb1hkMWI0REg1Sy0zY2JWOVE3OHg4WVdyQmtBbXNtTWk0UDVydXI5YTc3TDRYMDhWRXR2VkdWVWhMU1pXaXp2YTRtUVdEdUIzZWtKVXFMSmfSAagBQVVfeXFMTmVHZmdUZFJkQkFfNkJrSUlseWFFOWwwV1ZZbkpmWk9JVGtlV3N6QXlCRzIxTzQ0Mnh3YkFWYjdobnJNNTN3Y2tpSWk5cEYwX0w3dGkyTTRqSDN5UE43bjRNZ2NuVkpibEktTmdWQ1doZDF5a2xUME1aUnhMVlFDVzRBQVEyN2RVLWt4RW5pUzU5bmswNTRlbUlQN2tNMmd5bU1QNDVYUU5O?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "80f7b6ca6da3",
+      "title": "Mpox na Paraíba: Casos confirmados chegam a 140; João Pessoa concentra mais de 80% das infecções - G1",
+      "published": "2026-12-28T20:48:40+00:00",
+      "summary": "Mpox na Paraíba: Casos confirmados chegam a 140; João Pessoa concentra mais de 80% das infecções&nbsp;&nbsp;G1Casos confirmados de Mpox sobem para 140 na Paraíba, aponta SES-PB&nbsp;&nbsp;Jornal da ParaíbaQual a relação entre o uso da PrEP e a vacina contra a Mpox?&nbsp;&nbsp;CNN BrasilSobe para 140 o número de casos de Mpox na Paraíba; João Pessoa registra maior número de pacientes&nbsp;&nbsp;R7Campos recebe vacina contra Mpox e inicia aplicação para público-alvo nesta quarta-feira&nbsp;&nbsp;T",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR2ZCSS11OHJjNnAxLS1TTGM2QWFCdFIyeGE1dnpQaFFLNkVQbG5GRzE1YUlfQXBQdTdySi0wZElCblAtOXlXaVRkeGVJbzFSb21STGtoaVFDeFJDVVdZc000ZktCZy05NzhtaDZJSXB4UWhlaXJ4NnhEaWVYOVVWNm4ydl9HNGVYTzI0OFN6MzdmZGFndmllMFNFaXNBM3BRaE9JZXFVd2hGOEdDM1BKQ0w1OWJfaW0yYUJRWkNFM3F4dDRwcFpoY2N0OUZUcmlub1ZNSlVLSFVNclB3YmJ2anl5SlhzMWFGdHJGN0J30gH8AUFVX3lxTE5hNkF2b2pBODd2SjJJUk1vbEFVS1VkU1N3VTUxZWo0cFBJUGtwRG5RWk96Q19VX1V1WFVyTEhqMU56ZFRxOUt0VmxxSF85SlZwN3I4d250cVl1TG14Ym1JS2gtY0lxb212eDBYVTBtczhoREctNHpONk1aeXM5bmw5UUZDSHV0aG5MaXdrTUZQdTlhaXlHTDVBUmJXQ3IxbXFBYW1wVHNTWWpmRG5WVDBIMlpTb3NxbENyckN5Y21oNjZYSkhSWGRCREEyUjM4eC04dVE3NFJudTdoX1luN1pvX1dhTE5JUzE0VUZVdFdLTzM0ODhLY2NxbmZEeg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "925a6a71b574",
+      "title": "El Niño pode beneficiar o Acre e reduzir risco de enchentes, defende Friale - ContilNet Notícias",
+      "published": "2026-12-28T20:11:00+00:00",
+      "summary": "El Niño pode beneficiar o Acre e reduzir risco de enchentes, defende Friale&nbsp;&nbsp;ContilNet Notícias",
+      "sources": [
+        {
+          "name": "ContilNet Notícias",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWtwdVREdUF2YjQyYjdfMlN0eFQwend2bUkwX0ptNElMQUU1LXNpaWVfUlJVbUpwWXc3T0UybE9xcGVxYXZCNTNoa0dUMVRFNVZxbmVKa2cxbHI4TDNkTXEtd2d1d0ZVSVhiYjZrckl0Qml3N2wyVmE4S29DZFFzOUlXak1FMFN0ZDJMdFd0TmVCMVh5X1EySVZSVnM1NXREbXJ5LVNVOWVORlJTNVprckNR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5af8c590aaf9",
+      "title": "Anvisa aprova registro de insulina de aplicação semanal - O Dia",
+      "published": "2026-12-28T19:35:25+00:00",
+      "summary": "Anvisa aprova registro de insulina de aplicação semanal&nbsp;&nbsp;O DiaVeja mais manchetes e perspectivas no Google Notícias",
+      "sources": [
+        {
+          "name": "O Dia",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXlZWVBRTXM1Vmw0R3pMSmtxQkduUWoxUlZUc3VnTE9nbU5tdFBYS2hxOGFtbU9BOEFsc19CUS1oTjVtazJsSUVWWDZQaFc2UHpXNHpWZmlmd2Z0MXo1dGtZZk5TWmNvMVFEalNxTHpmOXNyNzZ0aUFUT29xOTlBNVowODlWNGRrU0RKbjZHWE9ZRzd4NWhZeFV1eGJMV0p6dzFfVi1GUTZzd9IBrwFBVV95cUxNOFdTaWppNmxRUVVuTElqRi1uZVBNZmplVXY3NVFrbloxcjNrN3k1M3RsVnhzVk9iVmZlZWNXWWNwM1AtbWJNV2ROUEsxM3FHaS1mRE5rQ1VEbjllRVhvcGx6MEtnNHRtSjZsaVRKSjlSbUdFWFFxb0g4cnBnZTVMNzI4T25rbVMwbVVHTXI5d3dDOFRabjlyNFFnOHRnM2ZwNHo3QTJ1dVpfc0xPQmY4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "427357d37a7b",
+      "title": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento - G1",
+      "published": "2026-12-28T18:46:47+00:00",
+      "summary": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento&nbsp;&nbsp;G1Festas de fim de ano aumentam a preocupação com a MPOX&nbsp;&nbsp;G1Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyVacina contra mpox no Paraná: quem pode tomar e como funciona&nbsp;&nbsp;Tribuna do ParanáTransmissão da mpox: dúvidas, riscos e vacinação&nbsp;&nbsp;Tribuna Online",
+      "sources": [
+        {
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzB2cDdERTBaWnpHX2ctX2J2c05IZTZJQ1RGS2NqOHlVemo0aFhNR2g2dk1tNi0zVkY5OXltZW1JNjRtLXFpaDlIdWRWZjdpSF9xY1pGQ2hvVmJQS3N3M2dXX1p2Tno4bjhBUkVUQkNSQzRXU2tId3BRXzNNbTh1a2lacGgtV1ctOGJMYTlKNGVIejdMU2RDMzg0bndwNlJpU2dfN0hNRFBmekw5a0JFVnFwZy1LWmI2MkFZTkswRdIBzgFBVV95cUxPdlUzeGFDQnNGZnAzR1dDZTRfMEUxQjFxZHpqb3c4YVlselZ3ZWVFZ1luWWtRczNZLU5mZFBKcHJ3MnJyeWJRR21ETlQ2OEpCZkJNdkhzQW5zdkU2YU1UdzV5SmhfeG1tR0wxZnBnZURLa1ZVYVV0OFphQXE3Z1JOeDhCaG1KMmlyWmUyWXJ5UTM3Mm05WktYS19YWGo5Qkg1aFRPOXpHYmVTbVFoLXdaXzdwUFZXUTRjbVFINzdPNzlIRGZHazFPWTdSa0hudw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4104b0bfa1ff",
+      "title": "Usar canetas para emagrecer pode levar à falta de nutrientes? - Folha de S.Paulo",
+      "published": "2026-12-28T18:00:00+00:00",
+      "summary": "Usar canetas para emagrecer pode levar à falta de nutrientes?&nbsp;&nbsp;Folha de S.Paulo'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes&nbsp;&nbsp;O GLOBOO problema de usar canetas emagrecedoras para ter um “corpo perfeito” no verão&nbsp;&nbsp;Assine AbrilQuem usa caneta emagrecedora pode correr ou pedalar logo no início? Médica explica&nbsp;&nbsp;TerraSeis coisas que os médicos querem que saiba sobre ",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ff6911f4c29c",
+      "title": "Neurologista e economista reforçam administração do Hospital de Braga - O MINHO",
+      "published": "2026-12-28T11:44:00+00:00",
+      "summary": "Neurologista e economista reforçam administração do Hospital de Braga&nbsp;&nbsp;O MINHO",
+      "sources": [
+        {
+          "name": "O MINHO",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVkxeFVvME45OFRrZEg0OWxfWkljc3lra0h0UHl5NE5SQXgzTG5PR01ueWJQREdNR2xQalBiaXhyeDA4ZVJVWWUxVkV5UEVieDA2MFBvWWxtTEJIazBqNk9WQVhTUm5ib0FTelR2LWVrdURGd0VsNVNOMW9zMkp2Vnh5RFgtcXh2TW5NZXljeFN2dw?oc=5"
+        }
+      ]
+    },
     {
       "id": "63ec487c46be",
       "title": "Período de viagens e El Niño exigem cuidado extra no combate à dengue - Agência Brasil",
       "published": "2026-12-28T10:30:00+00:00",
-      "summary": "Período de viagens e El Niño exigem cuidado extra no combate à dengue&nbsp;&nbsp;Agência BrasilBrasil pode ter 866 mil casos de dengue em 2027, estima Fiocruz&nbsp;&nbsp;Poder360El Niño poderá agravar a ocorrência de arboviroses, alerta Ministério da Saúde&nbsp;&nbsp;Folha de PernambucoUnga Kids&nbsp;&nbsp;Gazeta DigitalOMS alerta para dengue, Zika e chikungunya e reforça cuidados no verão&nbsp;&nbsp;ISTOÉ Independente",
+      "summary": "Período de viagens e El Niño exigem cuidado extra no combate à dengue&nbsp;&nbsp;Agência BrasilBrasil pode ter 866 mil casos de dengue em 2027, estima Fiocruz&nbsp;&nbsp;Poder360El Niño poderá agravar a ocorrência de arboviroses, alerta Ministério da Saúde&nbsp;&nbsp;Folha de PernambucoOMS alerta para dengue, Zika e chikungunya e reforça cuidados no verão&nbsp;&nbsp;ISTOÉ IndependenteMinistério da Saúde alerta para risco de aumento dos casos de dengue em 2027&nbsp;&nbsp;Imirante.com",
       "sources": [
         {
           "name": "Agência Brasil",
@@ -18,14 +102,98 @@
       ]
     },
     {
+      "id": "66e98f732a8a",
+      "title": "Doar o corpo à ciência \"é um ato de bondade que ajuda os estudantes de Medicina\" - Jornal de Notícias",
+      "published": "2026-12-28T09:30:00+00:00",
+      "summary": "Doar o corpo à ciência \"é um ato de bondade que ajuda os estudantes de Medicina\"&nbsp;&nbsp;Jornal de Notícias",
+      "sources": [
+        {
+          "name": "Jornal de Notícias",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1RramlTbXlaZUVwajVEWWFmVnNXVDhfNjNteFRjNHU4N3FfWDYybHlYYUs4a3I3U3pXNl9TQlViZDlQN2pPUjFzSlBoOVpqamJyZ1ZzbWZCb21DNXE3R2NNYnNHcHdncEZLbGNCTkg3MWVtSjN6Y3FXR2hTczZoaGYtR2M2VExNblk0U1phSWplR1BKd1NNSmI3OWlac3Q5STJ1dXMxRE1COWlyakM4R25jWEVlZjRJaE8zeFZFONIBrgFBVV95cUxPY0dsanlralVGSVVUcjlYeGdnQTF6UU1MQzZ4djNPendHeXg4TDFVdDlQb09VRzRpdERhdzY4dlFrLUZZbHUzNGQ0NE9INGhFbWNadE4yVWI5SGhvU1pUZzk3aUdrcE9fOFBVVnVEbExZOGdyUEFLY185WmZRSmJsRFBsNkpzdldkSGNsZ3J3VHNwRzlCeU90Mnp0YS1RMFNfSHgzU3pWSHRVcWFYdHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "189a71aea59e",
+      "title": "Mundo observa instalação de laboratório de biossegurança máxima no Brasil, diz cientista - Folha de S.Paulo",
+      "published": "2026-12-28T09:00:00+00:00",
+      "summary": "Mundo observa instalação de laboratório de biossegurança máxima no Brasil, diz cientista&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVRhSEdvNm9UcHZuaF9iVHdJM250SVFGSWJtME1KeXpYcVJkb0ZOSGdSVGhrbWZiZE94bXRSdENvXzdaaFV0VW5KMnR6dklsaFc1QW1vdnZWbkJiNk50eDVwc3pvNTRmY0ZEaWNPanlwQ2FRRXNsNXlSRUhzczg0bm1pZ3Bqa25OY0ptS3IwcUtmZkRiT0F4VUtyQ3gzbTY2SWk3SGlQMnBkbVJ2WDZndE8ydGR3R2NRM0ZQQ0hUc3JYYlg2V0RoTkFrX0hKUUxXU0JkSWhB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c91d0e8f3e07",
+      "title": "O que comer no Réveillon: Giovanna Lima dá dicas para o pós-ceia e um bom bronzeado - Gshow",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "O que comer no Réveillon: Giovanna Lima dá dicas para o pós-ceia e um bom bronzeado&nbsp;&nbsp;GshowDiabetes: como aproveitar as festas de fim de ano com segurança&nbsp;&nbsp;Correio do PovoEntre ceias e confraternizações, como manter o equilíbrio à mesa?&nbsp;&nbsp;Portal A12Sem exageros na ceia: como cuidar da saúde digestiva nas festas&nbsp;&nbsp;Folha de LondrinaNem exagero, nem restrição: como aproveitar o Ano-Novo com equilíbrio&nbsp;&nbsp;Assine Abril",
+      "sources": [
+        {
+          "name": "Gshow",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMERua1BoQm5UbEpYSlp3OUZWRDhNVXl4Tm5UeGVKb1hyOF9XT3lTSGgzODlmejVGVGFOVFQ0WXlPekVBaDJvSEVsaW13T2tSVTFkM1dSZ2NuQ1NPTHo3MktWZUhxLVRxSXZYVWlDZzFwQzM1SXBIanV0MUR1MWxGNVk5UVZNZUpDVzNzNXRCOFphdnpmZGwtNl9zLUw4NDQzQ2JFTGgwZTZuQlBRRUloSGFmWW9HbmYzTUNzX09yWTZvOEtZSVlYbEhJbG5ZRDh6S3hldVlvMVVGc0hqVkRCQTNn0gHwAUFVX3lxTFBLSkU5UGZCV0FaWnVVS3d6cG1NWWNicWN4bEhhQ0pJWWF4TVYtaXZyaXg5ajVMTzRDekY0ZEJJcDhOSGp6Wnc0ME5tX2IxMWdsZ1JaMzJiYkYxa25CWUplaXdDQ05QamhiVl8tZmlIdU5tVlZ0bXEyS0lQOVdwdENqZTY3N1FvbHVNd05hNUhlNUswMVNDNFNoeWktejRpRUtBX3BjcVFPMXltV0NxOEkwenNEUlVoc0tiNlQyaFlIUEdaQmF4UzZMNFVaejIzTnFVN3lSb252T01abzRRa000VExsUnVMb3h3SUVDZEZOOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "890720d0b40b",
+      "title": "Estudos associam pobreza na infância a maior risco de depressão - Correio Braziliense",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Estudos associam pobreza na infância a maior risco de depressão&nbsp;&nbsp;Correio Braziliense",
+      "sources": [
+        {
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGVDWDM0U2ljRTVZLUFGTkJJV1pxTWxSM29hZjdNOE5SR1lTMXI5MDVnWUNoMGxPVWhRNTFIbDI2NHN5UVM1WTVhdW50S3Nrby1NRDRDdVhhQ2tJa2lnYURtU3VrZG9FSEw2YVpLbFI2V1lzU2gzQU55ZEQ0amF5MEhhLTJhbXVnNU1DS2RqMXZwOU8teUczOGltSmFkOEI0Zk52NjlMNE50bUtxZ3lMQWo4VmNHRWwtcEs4TGVjUjhBVUdWTGpFZGN2UGxuUUlSVmMtetIB2gFBVV95cUxOUjNCUF95Rk5iNFdDbE9FR1Q5U0luWlRITUJqMXF0Y3EzeHI1UkFKYko4cVBDdk9BTm05OXp0TkptaG1tYjg4N3llSFFOV3MwU1dMVW92akJMYkJtVll2WWF6cVBmQXY1ZmNvZXlRb1dfOWZTMkxyTTU3eGk1cVZFSDlUbUhueXJvMEdfN0ZfNXZnaWw0dWIxY0QwWDVodXRKaE1POXFiUDVmVk9LU25VVl8yaUZQU1RqMVZ5bm94WEdnLUFySDAxOGNkLVFUTEVWSHZqUEZ2d1l4dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb49b1f26259",
+      "title": "Um vírus desconhecido estava escondido num osso humano com 4.000 anos - ZAP Notícias",
+      "published": "2026-12-28T07:37:29+00:00",
+      "summary": "Um vírus desconhecido estava escondido num osso humano com 4.000 anos&nbsp;&nbsp;ZAP Notícias",
+      "sources": [
+        {
+          "name": "ZAP Notícias",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2Y4M29rc0Z2OGZtY3RnRE1Hc2xpRV9ObjNUQzlOYkdVRjBCN0R6RVNuTU1NQnlmSnBoRVJxZ19PZFhackNMa3Y1ODhmVVVEeG1lX2ZacUNGa3FKVS1KUjl1R1BfYlZVRUFzeW5MS3J6bFNQYnM0N2RQcUhiRFg3eHpFaE4weFZvR1RoTU5RbGtlMXhjMS1VSFRiMHl2dw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "7b66d71339f0",
       "title": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira - G1",
       "published": "2026-12-28T07:00:01+00:00",
-      "summary": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira&nbsp;&nbsp;G1Uberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha UberabaBH retoma vacinação contra mpox nesta segunda-feira (28); veja quem pode receber a dose&nbsp;&nbsp;SouBHArapiraca inicia vacinação contra mpox para grupo prioritário&nbsp;&nbsp;Tribuna do SertãoBH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode&nbsp;&nbsp;Metrópoles",
+      "summary": "BH retoma vacinação contra mpox de grupos prioritários nesta segunda-feira&nbsp;&nbsp;G1BH retoma vacinação contra Mpox&nbsp;&nbsp;G1Uberaba disponibiliza vacina contra a Mpox; veja quem pode receber&nbsp;&nbsp;Folha UberabaBH retoma vacinação contra mpox nesta segunda-feira (28); veja quem pode receber a dose&nbsp;&nbsp;SouBHArapiraca inicia vacinação contra mpox para grupo prioritário&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6c41f9e8d753",
+      "title": "Pensar pela própria cabeça: o desenvolvimento humano na era da desumanização inteligente - LUSA",
+      "published": "2026-12-28T06:00:00+00:00",
+      "summary": "Pensar pela própria cabeça: o desenvolvimento humano na era da desumanização inteligente&nbsp;&nbsp;LUSA",
+      "sources": [
+        {
+          "name": "LUSA",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUdveTFXaHFEMnpfX3V3Z1VhVmpXd0t1b2k5OGlvZVBNZl8za2FISzJuWTJPZXliUmNRVjdqNEtOQ194RmJ5VW1JbE5WekVzZU45ZkE3VHYxS255aHVoaEdsLWttVVRCMEpjR2tERHN6UlM0QTM3cTJaLURGTm9yY09sc01STTdIcWVvWHhfaU40cnFEemlfVDVqNHRrdlJTQVJ1cExBVnBYUE5aVVNUS196RC1qMG4tRkJDaE12WWY1VmFOb0lhZzVwYkNLRUhQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fd02d7ee6007",
+      "title": "Como nasce um ímã de terras raras? Pesquisador explica processo em MG - Metrópoles",
+      "published": "2026-12-28T05:00:00+00:00",
+      "summary": "Como nasce um ímã de terras raras? Pesquisador explica processo em MG&nbsp;&nbsp;Metrópoles",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3BUeV8tSm9YbjliVzRZSGFXMDZyblRpRUNaWmQ5ODNiVmpSaXQweFptdkg1eThxajJpdEVQRVNfMHZSQjhPVjFiNTFMMFp1anN6SjVpVzVucVU1YldmTEo1Mk9iSmQ5TzR1MmlKQlk1MEw0X09OSkcyODRpZXQzZVIzU0NkZ29TNUY0RDJ6LUtRWWNBbTJNbjV4UnFUVTBNaWtWSno5b0hTejYz?oc=5"
         }
       ]
     },
@@ -42,18 +210,6 @@
       ]
     },
     {
-      "id": "a9c15c8573e5",
-      "title": "Rio oferece vacina antirrábica gratuita em dez postos veterinários - O Dia",
-      "published": "2026-12-28T00:42:00+00:00",
-      "summary": "Rio oferece vacina antirrábica gratuita em dez postos veterinários&nbsp;&nbsp;O DiaVeja mais manchetes e perspectivas no Google Notícias",
-      "sources": [
-        {
-          "name": "O Dia",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3FwWnVaN0xnZTNQbFVZcVVkNEZEbDdyUTRUaEhpcTZrcl83MThWNjliNjQ1Mkh2emNoOHU4T1drel9UUWYzSS1LOHhzeHpSaFZsX0VETlFFdkhVVTRlc3RiSEcybnh4eEZfMHk1Nk1heDRvaDUzV1dNT09IdGFrT1RfNkZ4UVNjcmNta3BqcWx6N1ZJXzRpNVhtbnNnd21uNFB6bXlIWFllVXVhYTBRb2wwWWRXdnZZV2gwa3M4Z3dXU3fSAcgBQVVfeXFMUEc0ZXJac19BUFgtc0g2SkdEMHlLaW9lSnRfbFEyaEhMT3diLV9qVE8tMDFvYUhqV0txeUhmZjVQelJjVGNWNHFQTmZ5T2wwcl9wNUdndGk2UDJpa3BVcXRMTkwwR3ZmaUxrSTQ2SWhDTTBlVldXZ0o4bndrNFZBVHJSVzRiZHpfWWFBeExoWXVUajlKSU5WZnVHcHNFNDhzM211M1JleDRLSmlfVERXWk85SHQ0VVBTT2M2OVpycnFSODVkWlBSZlM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4cf5293bf626",
       "title": "Conheça a fruta recomendada para proteger o fígado dos danos causados pelo consumo de álcool - Rádio Itatiaia",
       "published": "2026-12-27T21:30:17+00:00",
@@ -62,6 +218,30 @@
         {
           "name": "Rádio Itatiaia",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlc3YjBFQWdXN1dCYTZIZGxwN0Mwd0cwMEhRenJySlVsNEllaHpNd3JaZEduTEFkb0NDNmdkWGwwd3M5R0dRd24tcVhveGRpSzRTRFlnZUJCNk9YZF9kSXJ1SmxKOWlUMkxYSi0wZFRkN3hBbmd2NWVkdjJkQmY2bHhfX1h2NVdMdFphYmhDUHkxWmNfejY1S0V6OUJIcVZUR01yTEpFNE9aZnRsUTBveW80TUZCa2FwR3YwREJ4aWpjdWRPSmZr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "00679f6501ed",
+      "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena - Agência Brasil",
+      "published": "2026-12-27T20:49:00+00:00",
+      "summary": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena&nbsp;&nbsp;Agência Brasil",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0xzdUhtVmxfNDRsbWNBaTl1UDdfUHZzRDZueldyQVBNdERZYVB0V1BNOU9WeFlxYnhoRlpZY3FpNmFOM3cxNWRhdDhvVHBsdlNaUGE3YkRLblRxWHdOWTVNb2VoeEZRbUVNbTlXX2h1eVVzT0dvR2xYdzRkYzRkTGVJODhaOUFxT3JzZDFuenpNX1piblhUZHR4SjFLVmMyRHlXVGhIc2s5V3pPRzY2UUdYU3ROQVBqWGJ5bURwaEEtaWx4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cdce39dac0ba",
+      "title": "Estudo revela a diferença de vulnerabilidade climática entre agregados rurais chefiados por mulheres e por homens - Meteored Portugal",
+      "published": "2026-12-27T17:01:00+00:00",
+      "summary": "Estudo revela a diferença de vulnerabilidade climática entre agregados rurais chefiados por mulheres e por homens&nbsp;&nbsp;Meteored Portugal",
+      "sources": [
+        {
+          "name": "Meteored Portugal",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVDNzbmoxWGVvMmVVa1NqNllYaEM1WHNRNGRYZGRvdTdmbEFxYXM3YVdfay1WOU1ZQVV6Ul9FR01PcTZYNUdjTDljZXYwb2t3QUotSm1ldzNOWmU2bnNSSkRKUGJUd3dZa0xranRBMV9fTGxNQVg5TFRPM2tkU3lQN3Y2UGQ2cmFDQ0JkZzBCREJXb0NSUVJkZWNEelVMZ0c0a3ZfeWZZNWFJc2NOYU9aYTBkclhLZV9fbDFUZVQ4Yzkyc0VtajFRaHhVMkxDMWQ0Z05aR2lMUGdsclFNTHlSVzNGWklfRkZHbnBvSA?oc=5"
         }
       ]
     },
@@ -78,38 +258,26 @@
       ]
     },
     {
-      "id": "a735beb630ed",
-      "title": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença - G1",
-      "published": "2026-12-27T15:10:24+00:00",
-      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas&nbsp;&nbsp;InfoMoneyVacina contra mpox no Paraná: quem pode tomar e como funciona&nbsp;&nbsp;Tribuna do ParanáTransmissão da mpox: dúvidas, riscos e vacinação&nbsp;&nbsp;Tribuna OnlineMinistério da Saúde reforça medidas de prevenção à mpox | Radioagência Nacional&nbsp;&nbsp;Agência Brasil",
+      "id": "a6a81e66392f",
+      "title": "A psicologia sugere que pessoas que têm dificuldade em se desfazer de objetos podem estar enfrentando um problema maior do que a desorganização - Minha Vida Saúde",
+      "published": "2026-12-27T10:12:44+00:00",
+      "summary": "A psicologia sugere que pessoas que têm dificuldade em se desfazer de objetos podem estar enfrentando um problema maior do que a desorganização&nbsp;&nbsp;Minha Vida Saúde",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5"
+          "name": "Minha Vida Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UelZRRGFRbUQyVWdMTkxNdkM0WktDcDNELWd0Y3RSNGhBQmp5WUNYaGo1RV9CYkphY1h1N0pua0JOWV9NQ0szOURVcHVQdkVVUFQ0dmpaNFFBOUVSbTFBNdIBZkFVX3lxTFBXbmVhdzltdHR5ZElDWlRublEyZ2JNSnNoTFJWcEVxN0tHQWdVZlNBUXFfd1hNS29OSzdYdDZET1BtQVRpZ3pPQVV2OWxlXzdfUVl6cDN6Ulh2bXY2b2x2bnNrUHF0Zw?oc=5"
         }
       ]
     },
     {
-      "id": "1c5fa0f775f7",
-      "title": "Alzheimer: estudo aponta sinais precoces no cérebro - Tribuna Online",
-      "published": "2026-12-27T13:30:21+00:00",
-      "summary": "Alzheimer: estudo aponta sinais precoces no cérebro&nbsp;&nbsp;Tribuna OnlineEstudo identifica sinais cerebrais que podem anteceder o Alzheimer&nbsp;&nbsp;Poder360Alzheimer: sinais de risco podem variar entre homens e mulheres&nbsp;&nbsp;TerraCérebro das mulheres envelhece melhor, mas pode esconder diagnóstico de Alzheimer&nbsp;&nbsp;R7Estudo revela que sintomas iniciais do Alzheimer variam entre sexos&nbsp;&nbsp;Guarulhos Online",
+      "id": "ee0cce864b16",
+      "title": "Como entrar na pesquisa: premiadas da UnB contam o caminho da carreira - Correio Braziliense",
+      "published": "2026-12-27T09:00:00+00:00",
+      "summary": "Como entrar na pesquisa: premiadas da UnB contam o caminho da carreira&nbsp;&nbsp;Correio Braziliense",
       "sources": [
         {
-          "name": "Tribuna Online",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenhySFdlNXdFMmh0dWpiaDBDOGhTbURlYmJGdVJ3dWpqTnRQWFNJZkNFVDQzc3p3WURQSkZzOHgxZ2tadmc3ZzF1SHRQTXgxdnNNUzVCZjJQMDdWLUhrNGV0V3FXY0RqaXFXaTZyLUxkc0RsOVVtX1Z0ZzVCRUctbnJHRHlUNUxIWUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c54836458bd5",
-      "title": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração - O GLOBO",
-      "published": "2026-12-27T06:00:01+00:00",
-      "summary": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3NaZWgtNDlKblpfWVdHWDNXcVNhVUxNWkc3QXBJU0JHSnJJMm1QUGwtWUJneGNSa2Q4OVEwYS02SFBwU0dwd2N2MUlWYVcyU2tiRDAyTWNiY1RyNktlZWtoajZHYm11Z1h0RUdGQ213amRDVzNZVXktVnRNcm5Rek9nd2ZDSTZhNk9UeG9pVEJ2T0h0Z19qWlR6aVFPM0hXY0NIaUlzRkxseUFVSHJEemFNOWFKdzMyRjZYcTJxUkN6QkZzSndQdHRPbjA5WkR5Skg2QkZ6MEc1d0xzdkxSdHk3OFRsUdIB9AFBVV95cUxOZjR1TG1FNjU5RDMyQlZrSlpaREh1c2xRbXlxeU5Va0FOT0pLWklnRURUYU9ldWdkclE3b1h5bWc2WU9MYlR1ejRZenJadnU2dEh2LVJYYzZmZ29WcTZlZXBsX1R2UTNTWU0xLV9xWFVtNW55c3JKX3N3dzVVbzM3M0xhUGFrWGdnd0p4bDdRNE55TDhkVVl2UzVJUUVYWV9sa1ByQjBuRHNtLWg0V3BEOEk5eTVleExRdEF1eW9GTFVEWkNjUzFReUFfdTdpWmp3VU5nMEE3V1J0c0xQTVh1bklHaHpFN3h2UGtGcmJGWVBKMU03?oc=5"
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2dPNGlwalg2aW5jMm9BLVptYU83cXp5QkZkM1RTUW1GcTNWM25OZGNlZWFtRU80R0tMcEVwYk9yMngwN0Z3NjE2ejZKUVVERnlhaWFSMFFzclF2dXRNU1J3VXFqOXFSMUVLdHhPdllZdDZ1dUJpM1d3ZFlsTWx1MHl0WlItLXlneG5RQ3g1Z0l0TG9mbXkzWXdzaG5zelZERTVqSndtY2ZzTGo3ZGQ1MW5vYzNYY2dtMHhzMmVfNjR1TTVCRFdGdGFrS3YwWUhCR3dNWFd2YUluakpYWTZUb0ZVLXdseFFaLVcza1RnSndjZw?oc=5"
         }
       ]
     },
@@ -129,23 +297,11 @@
       "id": "a77465d4c93e",
       "title": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027 - Forbes Brasil",
       "published": "2026-12-26T17:04:22+00:00",
-      "summary": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilA prioridade dos brasileiros para 2027, segundo pesquisa&nbsp;&nbsp;VEJABalanço da saúde: cuidados para rever neste ano e o que planejar para 2027&nbsp;&nbsp;O TempoPlaneja começar a treinar em 2027? 5 dicas para manter o treino na rotina&nbsp;&nbsp;Estado de MinasPromessas de ano novo: por que cuidar da saúde deve ser um compromisso para a vida toda?&nbsp;&nbsp;Folha do ABC",
+      "summary": "5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilA prioridade dos brasileiros para 2027, segundo pesquisa&nbsp;&nbsp;VEJABalanço da saúde: cuidados para rever neste ano e o que planejar para 2027&nbsp;&nbsp;O TempoUnimed Rio Preto investe em rede própria e qualidade para preparar a saúde de 2027&nbsp;&nbsp;Diário da RegiãoDormir pouco e complicar a skincare. Cuidar melhor de si em 2027 começa por deixar estes 8 hábitos para trás&nbsp;&nbsp;MAGG",
       "sources": [
         {
           "name": "Forbes Brasil",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXljQVh0aXBkN0RpNjVHTWNVYkQzVmw0YmkwRlF2SFg4YnRVQXRJbFhBaHd5Ulo3N3RMSWxSWktDYUVxNXBvU09kSVptaml2a0hvdDh3anBDQW4zcHdIM2NKZXRBeW0tb1JPUTZIb1hGSXRSbmJHNktfY1AtWUtIZjJDa0xVVnJFNGtFb2F5OEVSSFcwUFRwTmdVN3FPTWpES0U5N2Y2aUI?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cb9f156083f6",
-      "title": "Felipe Isidro, professor de Educação Física: \"Uma mulher de 45 anos deve levar cerca de 7 segundos para se levantar cinco vezes de uma cadeira.\" - Minha Vida Saúde",
-      "published": "2026-12-26T10:12:43+00:00",
-      "summary": "Felipe Isidro, professor de Educação Física: \"Uma mulher de 45 anos deve levar cerca de 7 segundos para se levantar cinco vezes de uma cadeira.\"&nbsp;&nbsp;Minha Vida Saúde",
-      "sources": [
-        {
-          "name": "Minha Vida Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tM2JVbjJCeUU1R2F3Z3Q2NTN6a3VISXZZTTNoekwwSUNSbzA3b1lOQy1iT2kxSy1QRkp5RUZRQ1BOc2ZkZmhTMWYwM2IwYWNBcTdWLVlSdDRXakplY0xJVtIBZkFVX3lxTE1SeER4OEhESERTdTFxdVB5WU0tbkhxdG9udUdpWk1jTTBFQXE1RXdRb1JTU0k2VGEyTEI1NW0tVXdiYmJtSjFkb0p3ZDNocGFoeHM5dTZybExsbnIzTl94a0I1QXFNdw?oc=5"
         }
       ]
     },

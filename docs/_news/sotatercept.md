@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Sotatercept. 10 indicações previstas."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Sotatercept?">
-<strong>Sotatercept</strong> tem atualmente <strong>10 notícias</strong> e 10 indicações previstas.
+<strong>Sotatercept</strong> tem atualmente <strong>11 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Sotatercept com as no
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensão</span>
+
+<span class="news-basis">Relação: “hipertensão” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
+
+---
 
 ### [Pressão alta e colesterol: veja 8 frutas que ajudam a proteger o coração - ICL Notícias](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUFJjRkpKUC1SR1J2dHNVbWdQRXpCS01iWHZvZ0w0MlZYQXFsaTNjemVjOVVqOG5RRXEza19qQm52MTdXN3paUkc0R0ozeWcwOUhnN3ROUTgzVUdBR3pQM1FlZFRPOEE1TnhobjIzcjJ2SGZWbEE?oc=5)
 

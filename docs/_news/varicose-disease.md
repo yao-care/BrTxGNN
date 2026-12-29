@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre varizes (varicose disease)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre varizes (varicose disease). 14 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre varizes (varicose disease). 15 notícias, 2 medicamentos relacionados."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre varizes (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre varizes (varicose disease)?">
-<strong>varizes (varicose disease)</strong> tem atualmente <strong>14 notícias</strong> e 2 medicamentos relacionados.
+<strong>varizes (varicose disease)</strong> tem atualmente <strong>15 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «varizes» e lis
 </ul>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [Dor e inchaço nas pernas em idosos: Cuidado com as varizes.](https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1OUHVZQ0VHNUJidTJPazFBYkEwbEdrb0tCeFhwXzE3V0UwbGdkeS1ZNlVQalhQY2lld0xkWFBBZ1RMSUFGZVd0YW5rOGRQaTk5b25qdnJpcHFFb2RDSXpYQkhBOGp5NXdFUWd5NDVrcUp5XzhWZzdxNzJ6dlVTMXVRVElxMjh2UlRHQg?oc=5)
+
+2026-12-28
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1OUHVZQ0VHNUJidTJPazFBYkEwbEdrb0tCeFhwXzE3V0UwbGdkeS1ZNlVQalhQY2lld0xkWFBBZ1RMSUFGZVd0YW5rOGRQaTk5b25qdnJpcHFFb2RDSXpYQkhBOGp5NXdFUWd5NDVrcUp5XzhWZzdxNzJ6dlVTMXVRVElxMjh2UlRHQg?oc=5)
+
+---
 
 ### [Mutirão de varizes apoiado por Mailza Assis ultrapassa 250 cirurgias em Brasiléia e reduz fila de espera em 30% - o rio branco](https://news.google.com/rss/articles/CBMizwFBVV95cUxPejR4aERTcFRYcHo5Y1BtQ0RvOV9IeUt4dUgzRVg1a2UxMVVKNDVnRThRUDhkRnNQd1pTRU5VdjNXdTM5dzc5S0NnM1Rkam56elU4dUVvY2tWUTZmX1pjMGdwRS1tZzZWUHlVbkVnem0za1hzSVlRQzNSOGlJNE1mbGpHUy04a09MUE1WUVBnUTFLeEFUYzNnVkdITE1ldHBrSWdSREdOU2VPQnlucl9FcFB6Mm45S1lDY2JSbFYwNTdkcUlhQmdsSUsxS0hYZUE?oc=5)
 

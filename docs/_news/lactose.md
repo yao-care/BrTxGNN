@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Lactose. 10 indicações previstas."
 permalink: /news/lactose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Lactose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Lactose?">
-<strong>Lactose</strong> tem atualmente <strong>14 notícias</strong> e 10 indicações previstas.
+<strong>Lactose</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Lactose com as notíc
 <p><a href="{{ '/drugs/lactose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (14)
+## Notícias relacionadas (15)
+
+### [Dor e inchaço nas pernas em idosos: Cuidado com as varizes.](https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1OUHVZQ0VHNUJidTJPazFBYkEwbEdrb0tCeFhwXzE3V0UwbGdkeS1ZNlVQalhQY2lld0xkWFBBZ1RMSUFGZVd0YW5rOGRQaTk5b25qdnJpcHFFb2RDSXpYQkhBOGp5NXdFUWd5NDVrcUp5XzhWZzdxNzJ6dlVTMXVRVElxMjh2UlRHQg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">varizes</span>
+
+<span class="news-basis">Relação: “varizes” → indicação prevista «varicose disease» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1OUHVZQ0VHNUJidTJPazFBYkEwbEdrb0tCeFhwXzE3V0UwbGdkeS1ZNlVQalhQY2lld0xkWFBBZ1RMSUFGZVd0YW5rOGRQaTk5b25qdnJpcHFFb2RDSXpYQkhBOGp5NXdFUWd5NDVrcUp5XzhWZzdxNzJ6dlVTMXVRVElxMjh2UlRHQg?oc=5)
+
+---
 
 ### [Mutirão de varizes apoiado por Mailza Assis ultrapassa 250 cirurgias em Brasiléia e reduz fila de espera em 30% - o rio branco](https://news.google.com/rss/articles/CBMizwFBVV95cUxPejR4aERTcFRYcHo5Y1BtQ0RvOV9IeUt4dUgzRVg1a2UxMVVKNDVnRThRUDhkRnNQd1pTRU5VdjNXdTM5dzc5S0NnM1Rkam56elU4dUVvY2tWUTZmX1pjMGdwRS1tZzZWUHlVbkVnem0za1hzSVlRQzNSOGlJNE1mbGpHUy04a09MUE1WUVBnUTFLeEFUYzNnVkdITE1ldHBrSWdSREdOU2VPQnlucl9FcFB6Mm45S1lDY2JSbFYwNTdkcUlhQmdsSUsxS0hYZUE?oc=5)
 
