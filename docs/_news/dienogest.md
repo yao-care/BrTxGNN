@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Dienogest. 10 indicações previstas."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Dienogest
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dienogest?">
-<strong>Dienogest</strong> tem atualmente <strong>3 notícias</strong> e 10 indicações previstas.
+<strong>Dienogest</strong> tem atualmente <strong>4 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Dienogest com as not�
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Menopausa precoce não tratada aumenta risco de infarto e doença cardiovascular](https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXFXQkhhd3hUeE5NTkVvMUNGdm5OVXF1NW94QmZfQmVYNTRZY1E2RE4tQUx1UUxVYTZxSnFHczhWbTZJWFdxcE4xeXVqSEZ0ODBnWmJSNExHSlJZc2ZzQXFMbS0xU3RGcFQwR3VoS0hnLVNvaktFWEJldHZFM2lldGxQQWlqUW0tWG13UEwzYVJOYjBJSzN4YksxTzZoX1hJOThsamlLelVRMVc2Nl9tbXhOamVOVVFLYzlKMGN0eFlpcTQzUXVPZHhiZGg2eHdlWS1palhvSEt0dkpiVi10MVRvcnY3N0ZnR1pHaEVEd2Y3WkZlLUFjNkpLLUVDX1FhczVPU1FxbXpYMXBZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXFXQkhhd3hUeE5NTkVvMUNGdm5OVXF1NW94QmZfQmVYNTRZY1E2RE4tQUx1UUxVYTZxSnFHczhWbTZJWFdxcE4xeXVqSEZ0ODBnWmJSNExHSlJZc2ZzQXFMbS0xU3RGcFQwR3VoS0hnLVNvaktFWEJldHZFM2lldGxQQWlqUW0tWG13UEwzYVJOYjBJSzN4YksxTzZoX1hJOThsamlLelVRMVc2Nl9tbXhOamVOVVFLYzlKMGN0eFlpcTQzUXVPZHhiZGg2eHdlWS1palhvSEt0dkpiVi10MVRvcnY3N0ZnR1pHaEVEd2Y3WkZlLUFjNkpLLUVDX1FhczVPU1FxbXpYMXBZ?oc=5)
+
+---
 
 ### [Menopausa precoce: mulheres relatam diagnóstico aos 30 anos - iG Saúde](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHNYUkpWS0k4OUh1NS1xWlF0Vk5remlVY09aMWZITnNPdDh2UGFwUkd5SUNnbTRCX0dvT2JabV9UNlZCa19ySS0xSnJ5N19lLXhQTnM2SkpuSEpTUTk3TUZ3ekxOLURHZGpBcE0wbFFtbDhQYTBPVFNYa3VnZFFNbXhOa0VLRXpTQmRHQncwdGJWazlQZllGX2lHbkszWUN10gGmAUFVX3lxTFA2S3BYRnVGTUJOdVpLai1wTVREWG8xTGpLSjBBcW5Hb2ZBdWNnd2N1SHBUZmZRSFFNc1V5VkVpQ3VkTHVyQkdPTDl0aHJVVlVLLWRHcS1XSDVQcDk3b2V6bzZzdTdlUlo2cm9CU3ducHkyZjVvSW5ySGlPNEhaSlhSUktfM3N6c1dBUGpIWUE0dmtCeDZlalpFRFd6VVoxaDNVY3pNMnc?oc=5)
 

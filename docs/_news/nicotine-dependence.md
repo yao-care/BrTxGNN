@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 12 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 13 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>12 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
 
 ### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
 
 2026-12-26
 
 Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
+
+---
+
+### [Tabagismo é doença e precisa de tratamento, diz especialista](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeTBGbW1GSkJzXzVKOXFtOU44Q25IaFZJekZ3eHZ6cWtxanp1MW9qQnpfZUhCZzJjeXUwYWxVSDdfczFWaUZRVUpLVF9xa2syMkFrWV9hRGd6Zzk4OWwtazh0eUJUNWpjMVZYS3BiOC1fN1JBYkVwTkFfaHBPYlVQOXUyaEE5dkYyT2FnWnhET1Awb1R5RWFjUGhiNDgwUWg1VkFtRFFKRkRzZXZVSXhMNHRrSHVQMTc0V3lCOUI4djRXZ2hVQnZFTEhiSHFBOEtLbjZWZWVtald3bWhVZXRPeEpkTGdyUW1ZT0xBMGhCYmNwZXc?oc=5)
+
+2026-12-24
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeTBGbW1GSkJzXzVKOXFtOU44Q25IaFZJekZ3eHZ6cWtxanp1MW9qQnpfZUhCZzJjeXUwYWxVSDdfczFWaUZRVUpLVF9xa2syMkFrWV9hRGd6Zzk4OWwtazh0eUJUNWpjMVZYS3BiOC1fN1JBYkVwTkFfaHBPYlVQOXUyaEE5dkYyT2FnWnhET1Awb1R5RWFjUGhiNDgwUWg1VkFtRFFKRkRzZXZVSXhMNHRrSHVQMTc0V3lCOUI4djRXZ2hVQnZFTEhiSHFBOEtLbjZWZWVtald3bWhVZXRPeEpkTGdyUW1ZT0xBMGhCYmNwZXc?oc=5)
 
 ---
 

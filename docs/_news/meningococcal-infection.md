@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre meningite meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 22 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 23 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre meningite meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
-<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>22 notícias</strong> e 1 medicamentos relacionados.
+<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>23 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «meningite menin
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
+
+### [Quatro casos de meningite meningocócica confirmados no Estado do Rio - Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
+
+2026-12-28
+
+Fonte: [Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
+
+---
 
 ### [Impeça que a meningite meningocócica se torne uma ameaça à saúde pública.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2NVbjFYUHJvTHFuanVKcWtId1g1WWpwMS13aGJVWktNMmlVS3lSXzl4RHlScHlOSXk2aTNBQXcxSXVqZVEwUUJ1aWJiM0NOb0dCWUtWNHJxemtWQmd2emowOTlTV1pMNzdqVFFTZ2Y2YnFKSUpzOTNkRktmTnpmdnpkZmN0Tnh3NFVjamtR?oc=5)
 

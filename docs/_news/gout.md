@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre gota (gout)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre gota (gout). 34 notícias, 11 medicamentos relacionados."
+description: "Notícias de saúde sobre gota (gout). 35 notícias, 11 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre gota (gout)?">
-<strong>gota (gout)</strong> tem atualmente <strong>34 notícias</strong> e 11 medicamentos relacionados.
+<strong>gota (gout)</strong> tem atualmente <strong>35 notícias</strong> e 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «gota» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (34)
+## Notícias relacionadas (35)
 
 ### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
 
 2026-12-27
 
 Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
+
+---
+
+### [Acreditando que sua gota havia retornado, o homem ficou chocado ao descobrir que tinha leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
+
+2026-12-27
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Lanadelumab. 9 indicações previstas."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Lanadelumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Lanadelumab?">
-<strong>Lanadelumab</strong> tem atualmente <strong>1 notícias</strong> e 9 indicações previstas.
+<strong>Lanadelumab</strong> tem atualmente <strong>2 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Lanadelumab com as no
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Usar canetas para emagrecer pode levar à falta de nutrientes? - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pancreatite</span>
+
+<span class="news-basis">Relação: “pancreatite” → indicação prevista «pancreatitis» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
+
+---
 
 ### [Thorzao luta contra doenças do carrapato e pancreatite](https://news.google.com/rss/articles/CBMilAFBVV95cUxQazhUY3NlSGlEZFVIQ0xTdzQxZTVSTTlwS0xvcGdVZXBfOUtMaEhGU0swNEtpT2EwbDJnWU14YWUxa1R6dXlQMld0bHQwaGJJYl9zRTJrbUlEdjctaUdCOWxBU1BxMVM4MHB0eEtyVUxUQkRGc1oyYjJwNU94NXlXZk1fdkdaQnRiaS01Zm8xNzJpZEhi?oc=5)
 

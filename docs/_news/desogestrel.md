@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Desogestrel. 10 indicações previstas."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Desogestrel?">
-<strong>Desogestrel</strong> tem atualmente <strong>23 notícias</strong> e 10 indicações previstas.
+<strong>Desogestrel</strong> tem atualmente <strong>24 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (24)
 
 ### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [RTP](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+---
+
+### [Menopausa precoce não tratada aumenta risco de infarto e doença cardiovascular](https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXFXQkhhd3hUeE5NTkVvMUNGdm5OVXF1NW94QmZfQmVYNTRZY1E2RE4tQUx1UUxVYTZxSnFHczhWbTZJWFdxcE4xeXVqSEZ0ODBnWmJSNExHSlJZc2ZzQXFMbS0xU3RGcFQwR3VoS0hnLVNvaktFWEJldHZFM2lldGxQQWlqUW0tWG13UEwzYVJOYjBJSzN4YksxTzZoX1hJOThsamlLelVRMVc2Nl9tbXhOamVOVVFLYzlKMGN0eFlpcTQzUXVPZHhiZGg2eHdlWS1palhvSEt0dkpiVi10MVRvcnY3N0ZnR1pHaEVEd2Y3WkZlLUFjNkpLLUVDX1FhczVPU1FxbXpYMXBZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXFXQkhhd3hUeE5NTkVvMUNGdm5OVXF1NW94QmZfQmVYNTRZY1E2RE4tQUx1UUxVYTZxSnFHczhWbTZJWFdxcE4xeXVqSEZ0ODBnWmJSNExHSlJZc2ZzQXFMbS0xU3RGcFQwR3VoS0hnLVNvaktFWEJldHZFM2lldGxQQWlqUW0tWG13UEwzYVJOYjBJSzN4YksxTzZoX1hJOThsamlLelVRMVc2Nl9tbXhOamVOVVFLYzlKMGN0eFlpcTQzUXVPZHhiZGg2eHdlWS1palhvSEt0dkpiVi10MVRvcnY3N0ZnR1pHaEVEd2Y3WkZlLUFjNkpLLUVDX1FhczVPU1FxbXpYMXBZ?oc=5)
 
 ---
 

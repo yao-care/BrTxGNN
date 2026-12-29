@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Methotrexate. 7 indicações previstas."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Methotrexate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Methotrexate?">
-<strong>Methotrexate</strong> tem atualmente <strong>1 notícias</strong> e 7 indicações previstas.
+<strong>Methotrexate</strong> tem atualmente <strong>2 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para Methotrexate com as n
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem - Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">linfoma</span> <span class="news-indication-tag">linfoma de Hodgkin</span>
+
+<span class="news-basis">Relação: “linfoma de Hodgkin” → indicação prevista «Hodgkins lymphoma» (L5)</span>
+
+Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
+
+---
 
 ### [Maratonista confunde coceira com alergia e descobre linfoma de Hodgkin - Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
 

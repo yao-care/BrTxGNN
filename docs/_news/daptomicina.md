@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Daptomicina. 9 indicações previstas."
 permalink: /news/daptomicina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Daptomicina
@@ -60,6 +60,16 @@ Fonte: [Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiY
 <span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
+
+---
+
+### [Acreditando que sua gota havia retornado, o homem ficou chocado ao descobrir que tinha leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU
 <span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
 
 Fonte: [Trivela](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWFIYWRzWWNhVU9FREwtNTg2MUlrYTdNWDVXbXk3QW5fYXNBQWJpUEFKWkI1UXpGLVl0SjZQYUUzU01KOXU3SGZseGluYVJ6RV9FZDRCc2dFQ1lRZEF3M04zQU5FYzJFQkJvYTJFamV3Ty1nQld4YzM4ejRwempWZllJLXlYREdKVjMxY2c5bw?oc=5)
-
----
-
-### [Gota d'água? Fábio Jr. dá unfollow em Fiuk após conteúdo adulto - Grande Ponto](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHYwNmRlbG5WYXMtdXlCc1V1MXBwSzctTEQwYW8xa0hQWVFNUU1QQkdycHZjZkJ3UXZ5RnNYQmZTNC1JcTRyQXBqMmZyR01TRW9sZ3ZQXzhwME9ndDZSR25xMHNoTkY0V2FLVEs1Z3FCNjRMMmhPZTFvYk5RQWw1bnZHYmVZejBiOVZKSGtHc1h0eVJ2T293dFJUMWd4WG43?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “gota” → indicação prevista «gout» (L5)</span>
-
-Fonte: [Grande Ponto](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHYwNmRlbG5WYXMtdXlCc1V1MXBwSzctTEQwYW8xa0hQWVFNUU1QQkdycHZjZkJ3UXZ5RnNYQmZTNC1JcTRyQXBqMmZyR01TRW9sZ3ZQXzhwME9ndDZSR25xMHNoTkY0V2FLVEs1Z3FCNjRMMmhPZTFvYk5RQWw1bnZHYmVZejBiOVZKSGtHc1h0eVJ2T293dFJUMWd4WG43?oc=5) · [ContilNet](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWRCaE1DdnZQZXBEQlE4TGhJWGtWeGJUR1RoSWlzd3BOMERBUTh5SmpwNk9BZHdIak41aU1YblVvRWI1MTl2c29uOEU0eU9ibmdjd3VyaXFuLVpudE5QazBxYUlQS0lRc3YzQTBpY2swX2NBVVB6blQ1UzFOOWpoblY1Uy10cFI1cXZqcWNsSGoxLTM0dXVPSUJaYmVqRzJXQnZkUzcyWGN2R2c?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXB4eDZFeU51WFQxZUVrQU5OWE1UczRLNkRsWks0aGNOUHpNZ0FFMm15UDhhZXZ0R041NkVKRXBVT2dtVHpsNkhQT0FidWkxR2hoRFM3ZV9YMzZFZ2wzUVVaM2ZQZ1l4M0Z2ZjRGaGE1bm5Fb0JOclZUc3VXMTB3eVhMTkFVYTI4V3ZwYnpfY0RQTFdUaHNsYWlMejJZbm1qanVfXzRNQy1nZlk?oc=5)
 
 ---
 

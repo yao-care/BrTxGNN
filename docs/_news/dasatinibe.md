@@ -373,6 +373,16 @@ Fonte: [Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 
 ---
 
+### [Jovem que enfrenta câncer raspa cabelo e é surpreendida por cabeleireiro: 'Foi acolhedor'](https://news.google.com/rss/articles/CBMilwJBVV95cUxObkZNei14OGxIUWlZTi1TenJZTHl3V3prQ1BVMUVaTlNBMWRWUXVIOUxxX3FOMlhUNkRtUk1XMUlKamVvMkF5dFBTTjNEZU91ZlRfR3d2N3pwMnIxN0tSVUVKSEhXNWNhVlYzS0VwZXY4ZUl3clpadURJeXZ6X0VJYW9rWmxYY3QwY25RNW9nVjM2MGQ3YW5zamN3U2F3UFRQODk2X3NaLU44Nkk3bVNaMUFpYWoybVo1dENGWjdiX29ybDZWTk9NMXdwUlFDb0pDSDFUZTFOWmh5Z1ZJLWRTcjNwVTZVNF85SHFDR090SzdLOFdoLXRzeFZXd09RMW1aek9iLWlwblNZcGZoVDlZWkhjMlNHMUU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxObkZNei14OGxIUWlZTi1TenJZTHl3V3prQ1BVMUVaTlNBMWRWUXVIOUxxX3FOMlhUNkRtUk1XMUlKamVvMkF5dFBTTjNEZU91ZlRfR3d2N3pwMnIxN0tSVUVKSEhXNWNhVlYzS0VwZXY4ZUl3clpadURJeXZ6X0VJYW9rWmxYY3QwY25RNW9nVjM2MGQ3YW5zamN3U2F3UFRQODk2X3NaLU44Nkk3bVNaMUFpYWoybVo1dENGWjdiX29ybDZWTk9NMXdwUlFDb0pDSDFUZTFOWmh5Z1ZJLWRTcjNwVTZVNF85SHFDR090SzdLOFdoLXRzeFZXd09RMW1aek9iLWlwblNZcGZoVDlZWkhjMlNHMUU?oc=5)
+
+---
+
 ### [Cannabis e câncer: médico explica os riscos da fumaça](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFdERm9yOWQ5NThhRXZEa2NPTUVWTmI3UWRKNzdMUzZHeDFTRzlWTUlXdUJCRVJEbzRxUDdoRV9yVEp1anRGY3ZadVlVaHpjQzhRN09yNUpOc2xSZUpkX1RfNjQ2VE9RdTVFMzB0eXhYcFlNTjdNMGxDVVRYZFhDTkpQajJ0WkRSb2c?oc=5)
 
 2026-12-27 <span class="news-indication-tag">câncer</span>
@@ -530,16 +540,6 @@ Fonte: [boca.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SM2pvMH
 <span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEhXNUVHMUJyYW9LV29oaV9jMXlJUlIwZHpXeWtsREViUUVRNVlBaXdWRXJDaG5sM3JEbjNIYnZpbW5YMENpU0gxOWdBdmZMQUE4elcybE4wVUE4UWxtS0JMMGpubW1QLVQzbVQwam9ELUpncms5aDlfQnMzLXFRNFBlc0gtTjNUZUhFamM0eHg1MS0tQ28xODFKOVYwMjU0aVljRkpnWk9RTjhMNGFLZnNhY2l6UDRYWFNqX0t1YnVXYmdsSUE?oc=5)
-
----
-
-### [‘Cada dia é uma vitória’, diz Tony Bellotto sobre câncer em balanço de 2026](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQllqZzBpN1dzUGlOOHFXd2xxVlNEV1BZWmVtbENKWXl2SFZOMzdkUUFOTXA2Mi1meEV3TXp0TGU5OVhIaVBaWElGc2FCU1RNMTlFeUpHVEY5ck9WUEZ4REVETjZVbm1wbldxRVEzQklma0Z2VU8ybG1HTzlpQVpSU0gzWVFzTXFBUk1GTW51SGlzdzJTdGRhLTQzYmZKNDNEbk1DeXVMRDR3WUdlNmNDQVNjcVhGUdIBuwFBVV95cUxOYWlwZ05fVEVnbFJ2YjJiRk1Fam1BTVNGZkRrbVhxQzItVzZZYlBLU0VGakd2TXY3cTl2X0phdDE5RWpBM0tpdXR4T29LZUFYampDczRYb0ZhZUlGckRSVDZvVkhRSVFMc3k0S1pxd0p2SV96S0xrUWhWTVoxZm9jS0NOYk1rbWN5aldtNjVqUHdzWjFLcmhoYXR5aGhGUExLdFNHeHhoMXRjT2xGWlA0YlJTTEh6R09KOXdz?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Estadão](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQllqZzBpN1dzUGlOOHFXd2xxVlNEV1BZWmVtbENKWXl2SFZOMzdkUUFOTXA2Mi1meEV3TXp0TGU5OVhIaVBaWElGc2FCU1RNMTlFeUpHVEY5ck9WUEZ4REVETjZVbm1wbldxRVEzQklma0Z2VU8ybG1HTzlpQVpSU0gzWVFzTXFBUk1GTW51SGlzdzJTdGRhLTQzYmZKNDNEbk1DeXVMRDR3WUdlNmNDQVNjcVhGUdIBuwFBVV95cUxOYWlwZ05fVEVnbFJ2YjJiRk1Fam1BTVNGZkRrbVhxQzItVzZZYlBLU0VGakd2TXY3cTl2X0phdDE5RWpBM0tpdXR4T29LZUFYampDczRYb0ZhZUlGckRSVDZvVkhRSVFMc3k0S1pxd0p2SV96S0xrUWhWTVoxZm9jS0NOYk1rbWN5aldtNjVqUHdzWjFLcmhoYXR5aGhGUExLdFNHeHhoMXRjT2xGWlA0YlJTTEh6R09KOXdz?oc=5)
 
 ---
 

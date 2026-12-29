@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>31 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (31)
+## Notícias relacionadas (32)
+
+### [Quatro casos de meningite meningocócica confirmados no Estado do Rio - Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">meningite meningocócica</span>
+
+<span class="news-basis">Relação: “meningite meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
+
+---
 
 ### [Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre linfoma de Hodgkin (hodgkins lymphoma). 1 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre linfoma de Hodgkin (hodgkins lymphoma). 2 notícias, 7 medicamentos relacionados."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Notícias sobre linfoma de Hodgkin (hodgkins lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre linfoma de Hodgkin (hodgkins lymphoma)?">
-<strong>linfoma de Hodgkin (hodgkins lymphoma)</strong> tem atualmente <strong>1 notícias</strong> e 7 medicamentos relacionados.
+<strong>linfoma de Hodgkin (hodgkins lymphoma)</strong> tem atualmente <strong>2 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «linfoma de Hodg
 </ul>
 </div>
 
-## Notícias relacionadas (1)
+## Notícias relacionadas (2)
+
+### [Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem - Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
+
+2026-12-27
+
+Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
+
+---
 
 ### [Maratonista confunde coceira com alergia e descobre linfoma de Hodgkin - Goiás 246](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0Z6QS1ISENsTWNzWndBWDQ0Y1d2VmEzNGJHZjI0MFF1bzEzV05VcnlrY2tIQ090RmpTYWR1ZkF6c1BRMEE0cXF6c0ZyREVqdTV4X3ZuYVZ2VjhvNU43b0tWV0VuN19wbl9Qc0FJYlZfOG94Szg0cmd1MlpmcmhoU3ZKMExZbUhibUFxZm5MNnp1cnV6VWVmY1U3SDl3RV9SOUdFWVJXWDRta29JQnduSHg0M2N4OFFMQ1dIQi1XeWk?oc=5)
 

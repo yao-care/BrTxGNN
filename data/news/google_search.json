@@ -1,928 +1,876 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T07:32:26.341218+00:00",
-  "count": 66,
+  "fetched_at": "2026-12-29T20:17:12.302259+00:00",
+  "count": 62,
   "queries": [
-    "trombofilia",
-    "trombofilia hereditária",
-    "trombose da veia porta",
-    "tuberculose do ureter",
-    "tuberculose geniturinária",
-    "tuberculose urogenital",
-    "tumor",
-    "tumor astrocítico adulto",
-    "tumor borderline de ovário",
-    "tumor carcinoide brônquico",
-    "tumor de Brenner",
-    "tumor de Ehrlich",
-    "tumor de Pancoast",
-    "tumor de vulva",
-    "tumor do sulco superior",
-    "tumor não seminomatoso",
-    "tumor rabdoide",
-    "tumor retroperitoneal",
-    "tumores de cabeça e pescoço",
-    "tumores do trato aerodigestivo superior",
-    "tumores retroperitoneais",
-    "uretrite gonocócica",
-    "uretrite por Ureaplasma",
-    "urticária ao frio",
-    "urticária papular",
-    "vaginite atrófica",
-    "varizes",
-    "varizes esofágicas sangrantes",
-    "vasculite pós-infecciosa",
-    "veias varicosas",
-    "verruga comum",
-    "verruga vulgar",
-    "verrugas genitais",
-    "vulvovaginite herpética",
-    "vício em nicotina",
-    "vírus da hepatite C",
-    "vírus da imunodeficiência símia",
-    "xeroderma pigmentoso",
-    "zinco plasmático elevado",
-    "ácido úrico alto",
-    "ânus imperfurado",
-    "épulis",
-    "úlcera duodenal",
-    "úlcera esofágica",
-    "úlcera gástrica",
-    "úlcera no esôfago",
-    "úlcera perfurada",
-    "úlcera péptica",
-    "úlcera péptica perfurada",
-    "úlcera vulvar",
-    "AVC de tronco encefálico",
-    "AVC do tronco cerebral",
-    "AVC hemorrágico",
-    "AVC isquêmico",
-    "Acidose tubular renal",
-    "Acrodermatite crônica atrófica",
-    "Adenocarcinoma do ligamento uterino",
-    "Adenocarcinoma escamoso da vesícula biliar",
-    "Adenocarcinoma mucinoso de reto",
-    "Agorafobia"
+    "laringofaringite aguda",
+    "laringotraqueíte",
+    "leishmaniose cutânea difusa",
+    "leishmaniose mucocutânea",
+    "leishmaniose mucosa",
+    "lepra",
+    "lesão de Dieulafoy",
+    "lesão hepática induzida por drogas",
+    "lesão hepática induzida por medicamentos",
+    "lesão pré-cancerosa",
+    "lesão pré-maligna",
+    "leucemia",
+    "leucemia de células pilosas",
+    "leucemia linfoblástica aguda",
+    "leucemia linfocítica aguda",
+    "leucemia mieloide",
+    "leucemia mieloide crônica",
+    "leucemia monocítica",
+    "leucodistrofia de células globoides",
+    "leucodistrofia metacromática",
+    "linfangiectasia",
+    "linfangiectasia pulmonar congênita",
+    "linfangioleiomiomatose",
+    "linfangiomioma",
+    "linfedema primário",
+    "linfedema sindrômico",
+    "linfogranuloma venéreo",
+    "linfoma",
+    "linfoma MALT",
+    "linfoma cutâneo de células T",
+    "linfoma cutâneo primário de células T",
+    "linfoma de Hodgkin",
+    "linfoma de MALT",
+    "linfoma de células B",
+    "linfoma de células T",
+    "linfoma do manto",
+    "linfoma pulmonar primário",
+    "linite plástica",
+    "litíase renal",
+    "livedo reticular",
+    "luteoma da gravidez",
+    "lúpus eritematoso sistêmico juvenil",
+    "lúpus infantil",
+    "lúpus juvenil",
+    "malformação esofágica não sindrômica",
+    "malária falciparum",
+    "malária grave",
+    "maníaco-depressivo",
+    "mastocitose sistêmica agressiva",
+    "mastocitose sistêmica indolente latente",
+    "mastocitose sistêmica smoldering",
+    "mastopatia fibrocística",
+    "meningite criptocócica",
+    "meningite meningocócica",
+    "menopausa precoce",
+    "mesotelioma",
+    "mesotelioma epitelioide",
+    "mesotelioma peritoneal",
+    "mesotelioma sarcomatoide",
+    "metemoglobinemia"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "85a7a7fdd286",
-      "title": "Grávida após aborto, Maíra Cardi diz que está com trombofilia - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Grávida após aborto, Maíra Cardi diz que está com trombofilia&nbsp;&nbsp;Terra",
+      "id": "f84f688779ef",
+      "title": "Memória: saúde na década de 40 - GAZ",
+      "published": "2026-12-28T11:06:00+00:00",
+      "summary": "Memória: saúde na década de 40&nbsp;&nbsp;GAZ",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNjV3NkY1U0dwMk9zMms3YVhGSjdmamhtSlprT0NtWGFSNGxpd0l1ZzVvWjFDUERkVDYzQTJvd19zOGxsQ3M1S1VfaDVIQkRaTVI5dXRGdnBXWnBuQW5kS3g0U0Y1bWNwVElqeWdrOC1OMmsyVDFhS0pWS1ZUOEJmT09zN0x3TVBPU25Db283WjZDODlSeUp0NVJHM1VXTXJuSFlGMkxadE5tZW1rWUhmVU50Q3FBUXBfVW9NX1ltMC1fMExzNnZMYl9mc0RLVnpEV1VIUVRVS3lIS0lKbDFtOHpxY2NLT0ttRU94bl9vbE4tLTBT?oc=5"
+          "name": "GAZ",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tU2I1OEVNRjNjdTZRTFc1Zm43a0pCbFNaa2NKRGlkUDhTaFd2RTV0R29PQTlhUnFuWURNcV9LaVVVbGVYSjVzNkE4RklMb0M3YmR4NVdGd1dmRVlOTGd2ZkdsSQ?oc=5"
         }
       ],
-      "query": "trombofilia"
+      "query": "lepra"
     },
     {
-      "id": "6792a14975ea",
-      "title": "Sandra Annenberg mostra cicatriz de cirurgia para retirada de câncer: 'Marca da vida' - G1",
-      "published": "2026-12-29T06:00:15+00:00",
-      "summary": "Sandra Annenberg mostra cicatriz de cirurgia para retirada de câncer: 'Marca da vida'&nbsp;&nbsp;G1",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUNHUUtoN0JZaUltZ3lxZTV2T3JXb202MW92Y3hQNWVwOTBVZElIak4yeXhwb0l1WDM2X1lfQ0MtaFFSNmJYU2VnVmg5YXpTdm9ORWRpNEZqX0pJT0xOdjJTbzFleXZSYjVfMXJ6QmdhQU4yZ1h4emgtNkpSWU1rSlM1ZGU0RDY4NVdQNmxVcFdjVlVUaVVPejVFekgzS3hxdVNvTW5FNjhqV292bHBjR3ZXZXBHazh0RDFBcExpYXB1LVlHQk9UQkVEYWhvMFhzSmdMUlBB0gHkAUFVX3lxTE9SVnZLVnJfZHFBbkNzSWlBVmthS1lsWE9kaHFuRUhZSUpQLWFkWncxY2NmMjRzeG9JeUJZVGZQZHNPU1J3cldFbjFlRGdVSjh6QldVLWw0ZjBZSFR1dGFjcUJCZzl4LWFZZDVrT0kzaXpwYnVqejFTRVZVTGFEVEVDbm9SRTc2dE1hUVBfclBtdHpDVC16OVBqUGk5VGo1SmZRYmtSekFNRlM0TTZpQ1dlRlJ4aW1ycHRIVVVpaFl0UEhPdDhsSHNWOW8xbkRNU3Z2dTBnYmFBTkN0R3ozYXU4VXdDdg?oc=5"
-        }
-      ],
-      "query": "tumor"
-    },
-    {
-      "id": "4ea0bf21a809",
-      "title": "Sol, a cadela resgatada com um tumor de aproximadamente 20 centímetros na cabeça, voltou a caminhar após passar por uma cirurgia delicada no litoral de São Paulo. A recuperação, porém, teve momentos de preocupação. No pós-operatório, ela apresent - Instagram",
-      "published": "2026-12-29T03:32:28+00:00",
-      "summary": "Sol, a cadela resgatada com um tumor de aproximadamente 20 centímetros na cabeça, voltou a caminhar após passar por uma cirurgia delicada no litoral de São Paulo. A recuperação, porém, teve momentos de preocupação. No pós-operatório, ela apresent&nbsp;&nbsp;Instagram",
+      "id": "1781a22eb7ce",
+      "title": "Marcos Rogério tira o chapéu para Marcos Rocha? - Instagram",
+      "published": "2026-12-24T22:37:50+00:00",
+      "summary": "Marcos Rogério tira o chapéu para Marcos Rocha?&nbsp;&nbsp;Instagram",
       "sources": [
         {
           "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2d0RveTZrMU1wTlZ1S1pqVnhHZW1Bbjh6Y0FTUFhHajl6OFhoSWUySFFTUFNzdlE4Z3lZZHE4Z1JGMG1fR1otWnRMeTVxRUdwcVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNmVHTldhVnR3aS1FaHJXVHczaWdJanR0bDFBUzk0SVI2UjZfdXVSSjRrRG4tQjB4QzZTN3c3ckFNd0p3LW9aRW81dmEybTNzd3M4QVhB?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "lepra"
     },
     {
-      "id": "5eed39364eb0",
-      "title": "Sandra Annenberg: o que é o condrossarcoma, tumor ósseo raro retirado em cirurgia - Tribuna do Sertão",
-      "published": "2026-12-28T17:17:00+00:00",
-      "summary": "Sandra Annenberg: o que é o condrossarcoma, tumor ósseo raro retirado em cirurgia&nbsp;&nbsp;Tribuna do Sertão",
+      "id": "e17dde999ca5",
+      "title": "Teresa de Calcutá deixou uma reflexão: \"Quanto mais repugnante for o trabalho, maior deve ser a nossa fé e mais alegre a nossa entrega\" - Diario de Pernambuco",
+      "published": "2026-12-23T15:48:00+00:00",
+      "summary": "Teresa de Calcutá deixou uma reflexão: \"Quanto mais repugnante for o trabalho, maior deve ser a nossa fé e mais alegre a nossa entrega\"&nbsp;&nbsp;Diario de Pernambuco",
       "sources": [
         {
-          "name": "Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2hRdUduOWVhX3h0eTNOSkZnWGRBdG80OEgzVUNOQkl2bzM1bTVlMjR2T3RyVm9VSi11NVVKVXN4QU0wVGZicHhUUHhaQjdreEc0S09PT3R1NkZoalZlSi00RGY5bVZRbUhuOUFfLThIdWhSR1ltUl9kb1JnVm9vTGJSNWNUbmpiOEU3VUUzSU9tTDduS2tZblVEX2hESWh5bHUxYkxYbDkySWNQeFBWNXNzVmZ0bjVYRUVZdHdMQ3pSVEtwMnZ1UnNjWFR4WEhMMWVuUktnVFZqWXJ6OFIw?oc=5"
+          "name": "Diario de Pernambuco",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPd3RzQ0tsdXJWX2FPRWhCQU5sWGl5ek9PQjBUNzhkaDlLZGpBbTQ2OWdiM0p5X2JpWUpHUmlKMVg4V0F5OVRCeGhBWjdVLXBmOUZaM2VEZWlLSHZ5Sm4yZmVMbGh4Wkh5clJrRXVHNlo0QjcxZHdNMzFuNFVINURlcUp4cjlVeE13QmpPbjctUW1HTUVPTzctakxMZ0JVTjBvZjJBd25YanNpekpxdTVRRXFDdnlvVjhuNVpibHA4WF9yZ0J4MTNqS0lxQkxhT1FoWjhEek82aHJ1bXV2TjZOYXZVQm41ZXhVM0VWeXFDMjl0ZVVfOFlCXzZPdjVSYTFlcFN2Z3hjWlBlb2w4cUZUT19heVFyVWxRbFNqUXV0TjdZd2MwTHc?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "lepra"
     },
     {
-      "id": "07097adcb204",
-      "title": "‘Foi um impacto forte’, diz Sandra Annenberg ao descobrir que tumor retirado era câncer - Portal do Triângulo",
-      "published": "2026-12-28T15:24:23+00:00",
-      "summary": "‘Foi um impacto forte’, diz Sandra Annenberg ao descobrir que tumor retirado era câncer&nbsp;&nbsp;Portal do Triângulo",
-      "sources": [
-        {
-          "name": "Portal do Triângulo",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnNacUZiYTBJZUJHc3M5aXRPNjZIMzl6ZWctaF9vSXFRbEY2c2dqVHVaNHV1a3NubEhMYXJqN3hpdDRseUNZSy1aenBoa2cyMlpmYjhBbGswZ1lFX3RhXzIyQnRKYVBnY3N2WjFEX1lmTFVMOE9vQXNnUVNES0ltbDU3ZWNZVUEyanhDVm1JcFM2aXVka21KZVBfOTloR3ltUlAta0JuOHN4aDQ1OXJMN2RhNHdoc210?oc=5"
-        }
-      ],
-      "query": "tumor"
-    },
-    {
-      "id": "5ebb8ddf88ca",
-      "title": "Sandra Annenberg: o que é condrossarcoma? Entenda o tumor ósseo raro que a jornalista retirou em cirurgia - O GLOBO",
-      "published": "2026-12-28T14:17:27+00:00",
-      "summary": "Sandra Annenberg: o que é condrossarcoma? Entenda o tumor ósseo raro que a jornalista retirou em cirurgia&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd2dLblVhQjh2Z2lWcXlOMUZzbTlncDg1TWVwcVBxc3UtS3dIUVY0VGNibGdTZWFLTDlFbjNiVDRkczlCTXJURWh5cEhITS1KZUdCdDQ3VGM4RU8tTnA4dTliTHJneXhrQlJnYjhKNG1yQy0wN0hFYVZ1X09pTWJ2WVBXZ09YV2dib2YyZDEzTW5CY3Zpc0VHanBHdW1laTZiTzZEVHV5cnNaWVlsREhWWXROa0dpTTUzN184ZnNCWmxHdm4zSU5iMFk0SzY2R0RlZVhlQ01yNnFJeUY3aDc1Y1BfRDNSd9IB9AFBVV95cUxOMUk4RWNkSEJGbTVTSUVBWWFtbkc4VElxdjdkTm5Rejhmd294dHlpRF9NZVF6cXh1WTN4ejlHd3JzeVlHS0xkZHh3aTNOU19oLWczaExlUk5RQ1AxMi16ODVSVkNWSUV1U0JKQjk0bHVLbURrVUp1Q09nNERHNllHcEQ5cmdnQmVobmxmMmpSVjFEVDZTbW5IWEU4U1FuaVk1V1F0VlJvWVdoRjBfZEdhdGlwdFNOcTVxSUdMSjRMcXB4VkxyNjM5ZENkR25yQVhJOHY0VkphU3gxRlRfOEJVYTRETlpvRUxuZDJvTjA3X0d1THox?oc=5"
-        }
-      ],
-      "query": "tumor"
-    },
-    {
-      "id": "aaf65264978a",
-      "title": "Cadela resgatada com tumor de 20 cm na cabeça volta a andar após cirurgia em SP - Impactto News",
-      "published": "2026-12-28T13:44:50+00:00",
-      "summary": "Cadela resgatada com tumor de 20 cm na cabeça volta a andar após cirurgia em SP&nbsp;&nbsp;Impactto News",
-      "sources": [
-        {
-          "name": "Impactto News",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnRsU2w5R3c3N1pVcEZlRTZiT0phelJiRzU1cl9YVmIzc25leG9wR3ZObW5LYVp0aXl6cGRMcjlTaEFfa3F6WHlYQjdXaks3ZkxoNGNRbWIwMFBSaWF6b0hsbk1mOVFwM2FYa21lZmJYeHZIOVRxLVVReWVkQXNRQ0JxQWwwWFZLbnBnbDB2ZXh5SVNVVFFtY2JLOTJVRkhrZ3ZHUzZuNlFZRWpsaF80cWlZV1lfcnNLVlNBTTdkQTY?oc=5"
-        }
-      ],
-      "query": "tumor"
-    },
-    {
-      "id": "58e4d73918a1",
-      "title": "Sandra Annenberg chora ao falar de tumor no 'Fantástico': 'Eu não sabia...' - Terra",
-      "published": "2026-12-28T11:25:00+00:00",
-      "summary": "Sandra Annenberg chora ao falar de tumor no 'Fantástico': 'Eu não sabia...'&nbsp;&nbsp;Terra",
+      "id": "18360f1d5a95",
+      "title": "Val Marchiori descobre lesão pré-maligna no intestino: 'Chorei muito, fiquei muito tensa' - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Val Marchiori descobre lesão pré-maligna no intestino: 'Chorei muito, fiquei muito tensa'&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZVBibzVXSUxnNFF1OEU0YWVxVWo2emQxbl9FQThfWjU1QXdNdWxMWkZObGg1aDMweWM2LVo4UC1hbXJpZ1dlb2lsV2QycVd6QXA1Q3kwOHVVU2FXZ2JBS2Izd2d2MW1MYmIwV3NDQzNMUnI3eDN3bnRsTWpjZHJsRkd1ZUFuSU90RTlON0g5WjdZdUJqa2RneVFfU2Z2TzJCbkJWT0Y1M1p0Uko5a0x0eUdpZmJUYlR3X1NQWTM1MHJUM3VELUVhRmh6VU5lanhxM2NXUUh6OEpuazhpTmV0eFVjbGRjSGNj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSDhKb1drSVlZNC03U1NxYnMxZlFsdkdicGN1X08wZ1F1bXlwSHAzczBUM3Q2UFMwck9mal9xV3BGR0VVcG5KRWgtUk9ITU1STnoxemZfMGdxd2xyVHBKZndoVlNhcjdacGlGb3JzbktkNEEwYTg3eGloUEstbWFXS3Q1WUVFNlhxUG9ZX24xZk50elVfeGhqLTh0VlB5Ykw4QXZqY1RPaWZnSjFiTkZHOEFoU2Z5TmQ0ZTQ5VkJSdE11STYtVldnTWxWOFc2TlZVdXdoLXY0U1hqck9HdzNLRnBkWGp6TnUtWjFtOW94ZVRTaDdPVHFITWpQc3dOemFkY0hZQV9qOW1qQjMyOUZmRTNrMHAwQQ?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "lesão pré-maligna"
     },
     {
-      "id": "111dfd4b3450",
-      "title": "Sandra Annenberg relata como foi a descoberta de tumor cancerígeno: “Impacto forte” - Portal Leo Dias",
-      "published": "2026-12-28T05:02:34+00:00",
-      "summary": "Sandra Annenberg relata como foi a descoberta de tumor cancerígeno: “Impacto forte”&nbsp;&nbsp;Portal Leo Dias",
+      "id": "df3158283029",
+      "title": "HPV: entenda como a doença se manifesta nos homens - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "HPV: entenda como a doença se manifesta nos homens&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "Portal Leo Dias",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2dIRl9GaFJyWjRpWUQyQ0tWY214MWdMcnZfOHg3ZGxkN3pWSk5McXhKS2JRcWJmZTU2WExnVWEzZldHZGh1cFFTR1NfT0tLQTdSV1JlV2xuVUpkdl9nWXMwZUt0OWxiLUxmbUFyeVZydWs0ekRlN1FMTlBiajAwZUloZWhaeTNfRG1NbW15eWVFdm1JZ0djbmF3Yl8yUU9GdWdMYnhsUl9RYzJGNXZUZ1JDX07SAboBQVVfeXFMUGhwNTRhVFEyb1JpWjdhemlIOFNHZjlSQUhKaTNGMWhwc20wNV9CNi0tY1MwMk9IaENmSWc2SGZZLWxIYlByV2pNUk5vckZWVXpjaENGS29vZlJoQjNnb0dKUzFQUEtzVW1iYXRaOWZzWjlsbTBKSDhCbmFYOTlkdUc2Tnk4NzJZZXVyVklIWVhFU3lvRjB5NlQ2UGszU3V4LV9qMGltdTQ2NUhwSWVDbk5MU09rRnZqeGlR?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbjRMZ3Z5Z3dNWV9zZ2hYQ003THh5cUpoY0ZWNE9waUhKYlA3WGh4OXRvOGZubDhZUnJuS0hiT25MWndQdUlIbFdLQ0VWNDhIcG1sSWctQk1Gd1RhMFJmSTJxaXJLYl8xQzNiY1VJdTUxVm5NZkEyckJmYkU5bndnR0paSlNwVENVT04wN0NPVDM5NEI1dksyenIzRVFFX3RaanJOd3lzbkJrbkJ5akpVN1FhYTVDWGlsT0xjVWpJS2RDVTljSDZYWWoxVDgyekpLYlJSSHNjLUVQcTB5V1hndmFZYVZxUQ?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "lesão pré-maligna"
     },
     {
-      "id": "03d876ea9b5d",
-      "title": "Sandra Annenberg detalha cirurgia para retirada de tumor: “Impacto forte” - Metrópoles",
-      "published": "2026-12-28T01:22:00+00:00",
-      "summary": "Sandra Annenberg detalha cirurgia para retirada de tumor: “Impacto forte”&nbsp;&nbsp;Metrópoles",
+      "id": "a28985c6d976",
+      "title": "Guarda chora a morte de Maria Clara: Menina de oito anos lutava contra a leucemia - Notícias de Coimbra",
+      "published": "2026-12-29T17:43:24+00:00",
+      "summary": "Guarda chora a morte de Maria Clara: Menina de oito anos lutava contra a leucemia&nbsp;&nbsp;Notícias de Coimbra",
       "sources": [
         {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYV85dm9mMkhmRmR2Y2NGWS1xUFhmNFpPLVM3OTZkY2hsUkdMNUl2LW5Vby10aDNpUkFsMFpHRE5TckM5RXZPVGZuU1JIckVyMVlQRHVQSW55R1l0dHpxQmNxLWFPd1VZQ184bDZqTEpsc3RvV2ZWaTJXZm1iYk13MHdHVFI0UTFXVXU3VUo4cG1OenR0OVk1VnB4bUFKTVRsYVE2SlFBejJFaFY1bE9zQzJOT1JXOHVD?oc=5"
+          "name": "Notícias de Coimbra",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbEZKUG9sUkxWN2JZOFNRU0ExbXltTTdtSXluelZIWnpQZTNyVTV6ZUI5Yk90RTFDemJXNHVhNmo4emFTMmZ3WHgwZ0piVllRR3BJMUR1bkVXdzdHMkVnQXNMSFdmbG5kYXV4aThBX19RWjNIYWpqTmxUTTN6cFRuRUFtbXJqb1BXU1QzWnR1NHhEdkVXTU40cWJEcTFveGJOYWZVdVBtNlNWQVdtSUMwVTN6d1A?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "leucemia"
     },
     {
-      "id": "88958a489a38",
-      "title": "'Foi um impacto forte', diz Sandra Annenberg ao descobrir que tumor retirado era câncer - G1",
-      "published": "2026-12-28T01:11:48+00:00",
-      "summary": "'Foi um impacto forte', diz Sandra Annenberg ao descobrir que tumor retirado era câncer&nbsp;&nbsp;G1",
+      "id": "bcb383722827",
+      "title": "Jovem que mobilizou Lafaiete na luta contra a leucemia vence a doença e se prepara para a maioridade - Correio da Cidade",
+      "published": "2026-12-29T15:49:00+00:00",
+      "summary": "Jovem que mobilizou Lafaiete na luta contra a leucemia vence a doença e se prepara para a maioridade&nbsp;&nbsp;Correio da Cidade",
+      "sources": [
+        {
+          "name": "Correio da Cidade",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWs4NEotaTFxeElxcEVfNXROcDgtLUJHSXR3U19haUJJS29makxmbW5yVFZSV2RFcFpzM2EtNC1Lb3NNaXN0aEYydlBXTkNDcVY1ZUZic0lhdXdYa1doMWZTTVZSQnhVSGlRREFoUHQ0NTNVVmZsQTNKYzlIbmF2dUFDTGJsUFVwLXpiTjFINTd4cFJjWEZzeHZOc0tTSEFiUTdHOFFTaXJWQWlEUS15QnNqRkU3b294eEVnOUxjb3I1c0JBMXJJWEZXSkRsQ0dGcXJKWGY1Zy1zdDB4RFBNYVZHNGNaajBONEZMMQ?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "11ec761bba07",
+      "title": "Menino com leucemia pede boneco do Homem-Aranha para enfrentar sessões de quimioterapia e ganha surpresa de Natal da Havan em São Paulo - Gazeta de São Paulo",
+      "published": "2026-12-29T12:45:00+00:00",
+      "summary": "Menino com leucemia pede boneco do Homem-Aranha para enfrentar sessões de quimioterapia e ganha surpresa de Natal da Havan em São Paulo&nbsp;&nbsp;Gazeta de São Paulo",
+      "sources": [
+        {
+          "name": "Gazeta de São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeWp3a2JUUExjazNFd3ROSFhTM002UDhJY1J3RjhPOU5yZjN6d3B6TlFFUlg5Q04yWDd6NUNXZHlaU2tqYWpfa054NzljMktvdWlOU2lKaTRzRnFBYmQ2UVJIRFhydGY3QkNBXzJVZnd5VjJGb2Z2NzF6M1dQR24wb1BJZ0V5OU10bV9NSHE4WmJSVlA3djJTdWE4WHc1VFctWmZ6STdfYm5sY295TUZIeHJib2RTa0NicGVqcTQ5Y0pXM0w0NXZYLTEtNmx3Yl80UElSZlBqSXlMcUZsQjh1ZWZ6NlBmSkF4Z0hOVU5MR2tNNkFDdVMwVFFkWm0yQjFn?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "6f190028fcbc",
+      "title": "Chef Lorena Dayse faz novo apelo por doadores de plaquetas para a filha com leucemia - Portal Piauí Hoje",
+      "published": "2026-12-29T12:05:00+00:00",
+      "summary": "Chef Lorena Dayse faz novo apelo por doadores de plaquetas para a filha com leucemia&nbsp;&nbsp;Portal Piauí Hoje",
+      "sources": [
+        {
+          "name": "Portal Piauí Hoje",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT3Z4RVBDS0tSeXczelQyQi00ZHg2dUJ6cDJkbHRlejdvYUxOcE8zMDFhQWREM1prTU5MVDRVVjkzZ3BnaU04YzZMTjVrLTZUZFFjN1NlWHBxMmU5Tmpmc2xMS3ptYm83M183X1NfX3BkS1dQYjhqajFYeVdFVkNwNXlpMTFsRjhIYWJiQ0otQWdYaHhmYmdYV0hQTVhwOFNzLTdKSGNxa3ZrSnI4TTJzVlBFZlJDQ3ZuSFVQUS13N2ZfSE5fa2lqcGE5eWstUdIB0wFBVV95cUxQWmVPWHktcXhrRzhxeHhjUEFXMjNFajdNemZjWk9HNzk1MzFEN2lkczRSOHF6RV9IZkVMemExTTk5S1gzYi1WNVItekpES3JjdWtEX2VVOXNyMXdaVnlyQXpHVm01czFjS0JhT2ZsY2RFTmR5LU82bnpiSV9YRHdpRjFVa3J2S09icjBWbXhUeTdQLTU3b0o5eXpUaTMtd0JMb1ZoS2xwU1NmbF9QX1VyVUUxRWszVlRfclZGb0VzNWwyWHdyVndlUUczWmM5MzNjOGZz?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "03341f696a45",
+      "title": "Ahn Bo Hyun doa 100 milhões de won à leucemia infantil - culpadolag.com.br",
+      "published": "2026-12-29T07:28:46+00:00",
+      "summary": "Ahn Bo Hyun doa 100 milhões de won à leucemia infantil&nbsp;&nbsp;culpadolag.com.br",
+      "sources": [
+        {
+          "name": "culpadolag.com.br",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTFXVzIxYzlTYUNoX2gzS245SFJnRWRJZF9Xb0RCTTdWemhwZ19jNTRlQnBKZlZPSDF5a1E2bEl1eG1Za211Y0hSaUFIVUNuQ1RFcm0tZlpxY196R19GLUQ5VGZmYTU4R0lKUUgzNXdFdTYtLTZveFYtUDk5Vk5KZzRJaHpDa2s?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "c5bed18df970",
+      "title": "Em meio à luta contra a leucemia, paciente se casa em capela de hospital em São Paulo - Terra",
+      "published": "2026-12-28T18:44:38+00:00",
+      "summary": "Em meio à luta contra a leucemia, paciente se casa em capela de hospital em São Paulo&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTWl6NDdtQTRSdS1lcnhrcC1WcTZGZUk3QkxBdl9xTzFwVWFuMWZtOTRsVUhRN21fOFZweXVvWXhmZHZadmk1Nkdhc3NVLXdYR3gyemdJcXQ0MkJKNGtnZGNLXzZtSk1XQnhLNE8ycnlTOUY0T0FuUjlFNG1OMkRYNEFuSzdfdW5MQWFzb1hsTng4cHZaY0pRZVlsTlJlT1RUWHExdDZYbmJWaDZGNzdBWHhyS1ZBMDNfSEp6YmlTZzNIeDZmNS1qVjd3SDlOdU9fdzFxN1piUHdvRDRMUHowUkVDSEppMFFIOHpYUjIyQ2QxdVdQeW9iZnJySWFpZTFSZ256N21nV241MWJFUFBzRF9uUzUyTW9wa3VQU1dR?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "4ef79846df3f",
+      "title": "Chef Lorena Dayse busca doadores de plaquetas por aférese para filha com leucemia; veja como ajudar - Portal O Dia",
+      "published": "2026-12-28T16:28:19+00:00",
+      "summary": "Chef Lorena Dayse busca doadores de plaquetas por aférese para filha com leucemia; veja como ajudar&nbsp;&nbsp;Portal O Dia",
+      "sources": [
+        {
+          "name": "Portal O Dia",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOczUwUS1Jc3RIblpBSEgwS3FjU1ptLVBVbmgwR0ZxbFdWWW5LSG0zMHVpZnVoNG5sMlFTSWlNTHM5dWtXM3FINUxSNmNUYWQ4MjBYVGNnaXFNQ19nb3BfNEdsS0VKUG9iNGxjYVNMSTRtcHJIVGJPLUsyYXY4cVRUUUlkWHIxdU53NzEtRUhkNVhYNW14a1RHMzYxWFc1bXJMUzQ2R2VrZkhQTUl2bmlaT2lzOU9RTnh1a0FOTHlyYWx6aE9TZG9lX08zSVVsUmN4ck9XSVVYd0hTLVl4U1kyUkpIa1U1WWJvelE?oc=5"
+        }
+      ],
+      "query": "leucemia"
+    },
+    {
+      "id": "ab2a48370faf",
+      "title": "Filha da chef Lorena Dayse continua com plaquetas abaixo de 20 mil; família faz apelo após queda de doações no fim do ano - G1",
+      "published": "2026-12-28T14:06:14+00:00",
+      "summary": "Filha da chef Lorena Dayse continua com plaquetas abaixo de 20 mil; família faz apelo após queda de doações no fim do ano&nbsp;&nbsp;G1",
       "sources": [
         {
           "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1dFdHBtenZ5a1JnajNSdExYd2M0OHM3MTU3NEVtaWVrZlBQNmgyQWVsWlpJUnlWRXFqU09za25jMk9DSEdVMkptb1IxX2w3T1NZS0xINWlGM25XZ1dPRjNDYlJxcFRIWnM1aDcyX09WZTZESFpqT3g5azFMNVlPUzhiaFlEOHFiYlVYVlBUdjloLXFGbHhtOXROTEJORXBKTXJTeTlaZmtzLUthVDBxcE9mZDN0ZUdXQzJsYnlNWktxTjh20gHTAUFVX3lxTE5vOThtQlhLVU51d3BEZjItRXJYQ0pWWTJNSFRWMUxieWV2TElsT0JhYlJJd2kwRnRFU0pGR0UwZWN5RmdLbVg5S29LUUlWbXI5eEJkaEFQZDJEcW1jdU5UdC1Pc1lLTjRlN0xlRUxrV0h6dnZWNGxoNjdIaGczR2tYTnRMQTFxTzMyQ2VGR0VCbUota3A3V3NuTFI0TTJrTU83NW9NSjVWRjhMMW8yQ3pqMmxWdzhOMS1NNzNKYUdiQ19hRS1aMVFpeXpsbGRRZDYwVU0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PN2ptRl9iMDlRMkdCMUhidmVJcVpBSjFDc0kyUGJyLXdhRGRvbmlXaUxDRlBEVEdDamsxcWZPT3NGSUx0RUF0bVhTaDhmcWc5Nk5wOFpYRkUwc1VZWWxIV3pPdkpNUVhySm1jeGgyNUNWUXpVMHl3OGhjb0HSAYsBQVVfeXFMTllYb3ZIOV80bnRrbk83bkxUbXJfN2R5Y0FlR1AwM24xX2s2ZHJ2a2pzZ041VTlPam9JbEJZei1FcmdHTEpobVQwVTBFR2ZISGlqVC11cnF1YnlZSnVjNlF4UFZqb0Y0clppLUpxaUFyNGc5TFE2aG5WWUxMbDFVYVd4WUV2cm53TERMYw?oc=5"
         }
       ],
-      "query": "tumor"
+      "query": "leucemia"
     },
     {
-      "id": "fd82a8c875be",
-      "title": "Cannabis e câncer: médico explica os riscos da fumaça - Sechat",
-      "published": "2026-12-27T10:00:02+00:00",
-      "summary": "Cannabis e câncer: médico explica os riscos da fumaça&nbsp;&nbsp;Sechat",
+      "id": "0f6e73284241",
+      "title": "Médicos pensavam que menina de 11 anos estava constipada. Afinal, tem leucemia - NiT New in Town",
+      "published": "2026-12-28T11:16:00+00:00",
+      "summary": "Médicos pensavam que menina de 11 anos estava constipada. Afinal, tem leucemia&nbsp;&nbsp;NiT New in Town",
       "sources": [
         {
-          "name": "Sechat",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFdERm9yOWQ5NThhRXZEa2NPTUVWTmI3UWRKNzdMUzZHeDFTRzlWTUlXdUJCRVJEbzRxUDdoRV9yVEp1anRGY3ZadVlVaHpjQzhRN09yNUpOc2xSZUpkX1RfNjQ2VE9RdTVFMzB0eXhYcFlNTjdNMGxDVVRYZFhDTkpQajJ0WkRSb2c?oc=5"
+          "name": "NiT New in Town",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2R4NkFvQWZ3eWg2LWtrZmlrVTJwbU5CM1R4cEZmMzNKSmRsemREaXdKczJPYjEyczJBakswOHpPd245dW85RWV6eEpCekVKVzhfalphc1BNREhIOG5TbGFaTFRXMzNiNFcwOGFtLXhaSDhwY1dEdWs2RzRGdmtyZDRuSHRiZ2J2OWRfRWs3VS0wakpJREVGdTVBbmZ6Z1ZSZ0VaWmdZTVE?oc=5"
         }
       ],
-      "query": "tumor não seminomatoso"
+      "query": "leucemia"
     },
     {
-      "id": "ec259fc69121",
-      "title": "Há pessoas que ficam com urticária quando apanham frio na pele - LUSA",
-      "published": "2026-12-25T16:29:14+00:00",
-      "summary": "Há pessoas que ficam com urticária quando apanham frio na pele&nbsp;&nbsp;LUSA",
-      "sources": [
-        {
-          "name": "LUSA",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEZFTTc3NVlVa3owYVJHZ0YtekpYbFRSQjFNVGZQZzQzaE9IaGkzQTJxM2x4Q3hTMnFwTlZXRWZrRGVmaXpmVEVGcFV6UE9tRGx3Ym5vY3phd3NLd1BvRkJ0NEZkZnk4RWhhSlN4UEE2YXVoQnpOMGR6MTZ5ZjdTV3ZSNW9pa2V3RDZFOXRibDdIMHgzZmdn?oc=5"
-        }
-      ],
-      "query": "urticária ao frio"
-    },
-    {
-      "id": "e94f6e444200",
-      "title": "O norte do Vietnã enfrenta um frio intenso: médicos do Hospital Bach Mai alertam que um AVC pode ser facilmente confundido com um resfriado comum. - Vietnam.vn",
-      "published": "2026-12-25T03:18:15+00:00",
-      "summary": "O norte do Vietnã enfrenta um frio intenso: médicos do Hospital Bach Mai alertam que um AVC pode ser facilmente confundido com um resfriado comum.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7a2db92e8056",
+      "title": "Acreditando que sua gota havia retornado, o homem ficou chocado ao descobrir que tinha leucemia. - Vietnam.vn",
+      "published": "2026-12-27T15:25:48+00:00",
+      "summary": "Acreditando que sua gota havia retornado, o homem ficou chocado ao descobrir que tinha leucemia.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pNSUgzTFA1NHVfUGdTcVYtbmZzOFhtbmYxRlBVak1KellyaFVpUjUzVlpqNGpIQjF2ZVdac2RkLThJTzNMdk9acGdpSmMyeFdVQzVaaTBLY04tUFdiY09LcVdrQTJCUGdvWGd4QkJYOEc2WVRYUWlnQkp0VmltSVk4cFZDTFlsQU12S3Mtanh0cFF5MFdzNXQ5MnhBdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5"
         }
       ],
-      "query": "urticária ao frio"
+      "query": "leucemia"
     },
     {
-      "id": "25d99157009a",
-      "title": "A cidade de Ho Chi Minh reforça a capacidade dos serviços de saúde nas áreas costeiras e insulares. - Vietnam.vn",
-      "published": "2026-12-25T02:58:33+00:00",
-      "summary": "A cidade de Ho Chi Minh reforça a capacidade dos serviços de saúde nas áreas costeiras e insulares.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1b00e5a5db11",
+      "title": "Especulações infundadas sobre a doença de Hau Hoang, Dan Thy - Vietnam.vn",
+      "published": "2026-12-26T11:51:32+00:00",
+      "summary": "Especulações infundadas sobre a doença de Hau Hoang, Dan Thy&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aYXh4R3pzRTJjbXphRGk0d2NHaGVYeUZMMzE4MkNXa0R4dVRfa1d4RzdiZGFvTnVhcFZPeGJ2WW5MUEZfenlQLVlYS0lkSmhpUlhvbkZ0WU0yeXlqaG04OU84NXc0ZDk5VXFlMEQ5MVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmc3Q1hHMmRaWl96WE0yVXMzZWNtbFNOREZocGdQTkdlX3h4RnFMYUlnSEZxek9YQXN4RElZZ2pNczdOUGV0S3dpblBvaWpZckxiZHBVUzMxQ0VDczdkSUhkdzNYTzU4NWc5QnpVMENDcGFsY05wUF9WZnV3dWVaMmpQTXA?oc=5"
         }
       ],
-      "query": "urticária ao frio"
+      "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "cde68eadc57a",
-      "title": "Tenha cuidado com doenças autoimunes, incluindo a síndrome de Raynaud, que pode causar gangrena em climas extremamente frios. - Vietnam.vn",
-      "published": "2026-12-25T02:23:01+00:00",
-      "summary": "Tenha cuidado com doenças autoimunes, incluindo a síndrome de Raynaud, que pode causar gangrena em climas extremamente frios.&nbsp;&nbsp;Vietnam.vn",
+      "id": "789a47d62c0a",
+      "title": "Potenciação das células leucémicas pode apoiar o tratamento contra o cancro sem quimioterapia - TV Europa",
+      "published": "2026-12-24T21:03:10+00:00",
+      "summary": "Potenciação das células leucémicas pode apoiar o tratamento contra o cancro sem quimioterapia&nbsp;&nbsp;TV Europa",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1QVjJ6RnlidTIzQWhKOWtvX01LX0Jrc0hyTEJZbEU4dlhaV1FYN05UUEVfbzZYLWw4VkpMV0M4LWktTzBSS2U3WnRMSlU0UFU3Sld6M0NLbFVkZ3dXUkRvZTcyRDcyZExtSzc1cExDd09KY0NnSE00OVNYRk1pUjRiUTZpRWQ3WmRQU2hvMWVmbXBxWGloNmozQQ?oc=5"
+          "name": "TV Europa",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUF9ielFDSS05T0JIQklnNUVIekZzMVplTXNibUlYd3N0RlMydFhQbzBMREY5MU1wbWRNNE5NMDM3SkFhVjJzYy1HSmVKNkVsdXU0RUFscDJiQVp5ZjBWNWZSamQ3SS1YVmVhUXh4bElOSVFMSlVFbWxGbWdFdFk2TlNkTE1va0ozZl9hWVZ3Zk1PWThSTkpKN3NHU0FxU3hXY1VyZlpvMEpBRmxONlFIZzBUc3hncUJra0dBYlc2ak55SGN2c1E?oc=5"
         }
       ],
-      "query": "urticária ao frio"
+      "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "5756bcea774c",
-      "title": "Consulta online: Previna doenças respiratórias perigosas e aproveite ao máximo as férias. - Vietnam.vn",
-      "published": "2026-12-25T02:12:29+00:00",
-      "summary": "Consulta online: Previna doenças respiratórias perigosas e aproveite ao máximo as férias.&nbsp;&nbsp;Vietnam.vn",
+      "id": "727c1e65c46d",
+      "title": "Anvisa aprova primeira terapia gênica contra câncer no Brasil - Folha de Goiás",
+      "published": "2026-12-24T18:37:34+00:00",
+      "summary": "Anvisa aprova primeira terapia gênica contra câncer no Brasil&nbsp;&nbsp;Folha de Goiás",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXdkWWt6NkpMdXNpdXFGWVJ4MVBXdHRLQUxJN2dNS1RRMkw1TE95N09JaHljbzhsZURxY1IzRHY5Sm9PLWpVTjY2QkE1MkQ5dXdmejd5bzlPLXdveFpnSGNpN2F0c3JsN1hIRGlPRXZ3ajM4TFItYWV0NnpteFdZVWVTYzUxUEEtd1dpZGZLUTZrQnJFeDM4?oc=5"
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU9yUjBadThBbEdmUEJmTG5qR09WVWR5QkpKNVEzMXVZbjhnS0VTUzBmM3k1UjdnYWNkT3l1OXVxWElYWWFJaGlQNGtvOER3TEV5VVllajk5N1lrcWVfWHl0UE5lZXdOTFZLRmlpbW1DSVZpRWJQRlN4UG1nRXZ3dUF2Q1EyNnM0Z3A3aXdBay1mOUk5Z2gxR0VoRnlyRkVvbERSc2J3LUJ1cy1jck14NVJHb08xRUUwTUtyaA?oc=5"
         }
       ],
-      "query": "urticária ao frio"
+      "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "a60b8d129eea",
-      "title": "Políticas populacionais que beneficiarão os cidadãos a partir de 2027. - Vietnam.vn",
-      "published": "2026-12-25T02:12:29+00:00",
-      "summary": "Políticas populacionais que beneficiarão os cidadãos a partir de 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b8c7c6b6abac",
+      "title": "Papai Noel leva alegria a crianças em tratamento no Hospital da Criança - Correio Braziliense",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Papai Noel leva alegria a crianças em tratamento no Hospital da Criança&nbsp;&nbsp;Correio Braziliense",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSUgyaUlrR2hsenNXeVhRcDBxX3NMNmktY1c4Q3dwWGhWR1Nuams1cF9GVGdpcGZEM0NoVUVJeFJxSlF2V3JYYUtBS1lFeWFPX01wTXlud1JocGlpOE9sTTctSW9YRmY5c292eVR6QlUwOXppNnlQcGIwNGE2VEpiMi03QmZ6UDNSaVE?oc=5"
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUdmR1gtZ1REODJ3eklDVFBjLXNMQVZuT1I5Y3NScHhOYXEtVVZrUm45MzFuVi1PS3YtY3p1TG1GVTFQazFmMXBtSHNIZTFUX21jbFhLVFRxUmpvR1hFdzRRb0hZRFMyQS1KSmlDRHVIN0NYTjBSZmVmVS11eFpsaVJWdUF3UndzWXQ0T1NwTmVQSXh0ZmlXS2FTc0FicEJYbzM0OTgxMUVlZS1ib085aHdfczlreU0tTEZOVEVjYkJldHhWYS1FUXktT1JBMGR6RWxXZnFNZmnSAd4BQVVfeXFMUERuaDlCRjJvMHN1WjU1eU9tYkZ3TV9HUFBNdFZDcnJNUHBzZ09aYm95X2lTZTdpUzM1NkM2eFF4NTZwUHFXUU1oQmM2cGxYSE44VW5janRDOHF0Y2l0VEttdXFGWDVMaUgyemVLeE85TkdCMXRlVEZrNG9CWWRuZXJvSm9DQVdxVFAtNk1KWk5DVUNWcHRaWjJ3aklwWC1pSFMzNElSdEZEaDlXWnlGMXhfRDlGMEhLZnRoWEc3WEdjZjZlaUlIU2ZfcVdpWldHbEotUTJZRnR0cUwzcnRn?oc=5"
         }
       ],
-      "query": "urticária ao frio"
+      "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "879ada6f8029",
-      "title": "O tempo que os resíduos permanecem nos intestinos afeta significativamente a saúde. - Vietnam.vn",
-      "published": "2026-12-25T01:33:31+00:00",
-      "summary": "O tempo que os resíduos permanecem nos intestinos afeta significativamente a saúde.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlBvb29CSjhoMXJqaDJHZ0JKNGlqbWtpSGx0X3F1WkJzSm5SUDdrUDhkLVROUzQ4a2M2bXBkbDZoSE4wbEpLQmRXSTEteXZUOFdiUXY5WUhrUUVsUGJiSXhSMGhnMUxzNEdMSFhUd1JvRjBkWEJuWDdoUDd1d1ZXdlVKdS1ZYVRLOTY5ZnlQREN5aS1ZTGc?oc=5"
-        }
-      ],
-      "query": "urticária ao frio"
-    },
-    {
-      "id": "4d33e525bff7",
-      "title": "Fique atento a doenças autoimunes e alergias crônicas durante períodos de frio intenso. - Vietnam.vn",
-      "published": "2026-12-24T00:24:13+00:00",
-      "summary": "Fique atento a doenças autoimunes e alergias crônicas durante períodos de frio intenso.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVdnMms1MER2SXc4TVdLeHlQdUpWdTAtaE9BTVowMm8ySmU3V3doX3lFelE0SnRtUkwyWnFMZUlXY1RGUEswQU9vaWRzbTdNZElrU0N1QjNBdGVObjB3R3VqbmpEb2VuVXF5TlJPYV9Ja2xGY29ZUEQ3SkJlVlBKSFNCbDJzNC1t?oc=5"
-        }
-      ],
-      "query": "urticária ao frio"
-    },
-    {
-      "id": "6b47b8a3a948",
-      "title": "Prevenir a violência para construir um ambiente de saúde seguro. - Vietnam.vn",
-      "published": "2026-12-23T08:29:53+00:00",
-      "summary": "Prevenir a violência para construir um ambiente de saúde seguro.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONW91WHVUQ09WcDZtQUhFQmc2RkRNZW5VWUJ2ekxET1hpWV9KTjZTdTZjYjNzb2xWc3htZC16Q3dJalFGUHdVelAtVm83SE5reXdMcnBWZktmTGFQQ0hkM0JwSy13UldHaW00ejFfV1ZuQ21YTkZfY0JJMnpUNzZjeF9fZHNzNnM?oc=5"
-        }
-      ],
-      "query": "urticária ao frio"
-    },
-    {
-      "id": "4d26a7f358d5",
-      "title": "Novas recomendações no tratamento da hipertensão. - Vietnam.vn",
-      "published": "2026-12-23T04:21:18+00:00",
-      "summary": "Novas recomendações no tratamento da hipertensão.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5"
-        }
-      ],
-      "query": "urticária ao frio"
-    },
-    {
-      "id": "c0ef0f7cf130",
-      "title": "Família de João Pedro organiza vakinha solidária para ajudar em seu tratamento - O Popular do Paraná",
-      "published": "2026-12-28T23:47:00+00:00",
-      "summary": "Família de João Pedro organiza vakinha solidária para ajudar em seu tratamento&nbsp;&nbsp;O Popular do Paraná",
-      "sources": [
-        {
-          "name": "O Popular do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2VUTmd3TnppaE0zZEhfalhBZk9iaGJhM0tWTGFBQ2FVZFhZdHBSaTdvRGtsN3VsNWU2b0gzcldOU1Z4TVFNXzRTS3BqeVFjS1pQSVYzNHdpNmVxMVhYLVl6Zjh3RFctYlVnM2hIM3pKSWRSdUdoNzctRVBVZUtDSlJhS0ppcVVpaXBLUl9ZWUZ4c1dYazlMQk9GNnBTVzJOYWpQMDZ5SFo?oc=5"
-        }
-      ],
-      "query": "varizes"
-    },
-    {
-      "id": "521be3032a4a",
-      "title": "Imprimir - Brumado: Escleroterapia supera 2,6 mil procedimentos em três meses e segue em 2027 - Achei Sudoeste",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": "Imprimir - Brumado: Escleroterapia supera 2,6 mil procedimentos em três meses e segue em 2027&nbsp;&nbsp;Achei Sudoeste",
-      "sources": [
-        {
-          "name": "Achei Sudoeste",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaURZU1RGVGVVTVFOcmtnVmpUaC1QOUwwUlhkcHpycDFWTVp3Ym9Sam9BOVVONVd0ZnRZbUVpOWlwbnhwX1VjX3FDSVV1Y0ttWGZ0WUhFak5DUDd2RFJrMnoxb20yWW1YdXViNm1rRzh3ZW5UaWk0X3JWVkhLc1MzZ3Y3d1AzcGpVMlh3TEp4ZEc5NXE1VlMzbUpLejNubGV0bzc3Q195bllPV2ZaREpRclhST1FIY1JPQ2lqcTc4d0JNTGVkWTkyNzFXTlg2cE81bW5jaUJUQQ?oc=5"
-        }
-      ],
-      "query": "varizes"
-    },
-    {
-      "id": "ecd9f2e3d63d",
-      "title": "Dor e inchaço nas pernas em idosos: Cuidado com as varizes. - Vietnam.vn",
-      "published": "2026-12-28T08:00:41+00:00",
-      "summary": "Dor e inchaço nas pernas em idosos: Cuidado com as varizes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1OUHVZQ0VHNUJidTJPazFBYkEwbEdrb0tCeFhwXzE3V0UwbGdkeS1ZNlVQalhQY2lld0xkWFBBZ1RMSUFGZVd0YW5rOGRQaTk5b25qdnJpcHFFb2RDSXpYQkhBOGp5NXdFUWd5NDVrcUp5XzhWZzdxNzJ6dlVTMXVRVElxMjh2UlRHQg?oc=5"
-        }
-      ],
-      "query": "varizes"
-    },
-    {
-      "id": "2dce4ab0d2c2",
-      "title": "Mutirão de varizes apoiado por Mailza Assis ultrapassa 250 cirurgias em Brasiléia e reduz fila de espera em 30% - o rio branco",
-      "published": "2026-12-26T16:08:51+00:00",
-      "summary": "Mutirão de varizes apoiado por Mailza Assis ultrapassa 250 cirurgias em Brasiléia e reduz fila de espera em 30%&nbsp;&nbsp;o rio branco",
-      "sources": [
-        {
-          "name": "o rio branco",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejR4aERTcFRYcHo5Y1BtQ0RvOV9IeUt4dUgzRVg1a2UxMVVKNDVnRThRUDhkRnNQd1pTRU5VdjNXdTM5dzc5S0NnM1Rkam56elU4dUVvY2tWUTZmX1pjMGdwRS1tZzZWUHlVbkVnem0za1hzSVlRQzNSOGlJNE1mbGpHUy04a09MUE1WUVBnUTFLeEFUYzNnVkdITE1ldHBrSWdSREdOU2VPQnlucl9FcFB6Mm45S1lDY2JSbFYwNTdkcUlhQmdsSUsxS0hYZUE?oc=5"
-        }
-      ],
-      "query": "varizes"
-    },
-    {
-      "id": "af027f771be1",
-      "title": "Varizes: causada por uma doença crônica elas surgem mesmo em pessoas saudáveis - A Hora do Sul",
-      "published": "2026-12-26T13:00:00+00:00",
-      "summary": "Varizes: causada por uma doença crônica elas surgem mesmo em pessoas saudáveis&nbsp;&nbsp;A Hora do Sul",
-      "sources": [
-        {
-          "name": "A Hora do Sul",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdsUmxHc256czF2dFcxZHJmeHA0X2Zhb1QwY3M2T3NMaWlDZm5idVl5c20yWmVrVHBYc0J2dFBRR0hvNEw0Rm5WOWNoYnVyeUxkaTB2eXZYdlhsakFIV2FWRnY0Z18tSXg0QzFxTlkyTmFGWGF2S29WZEMwMEZhU1VTUUJQQTBHSFB6bDI4a3FFOHFWRi1Yb29tbG45NUxuazFic2dkSno5NnotbWdDLTNIYngzSW9QcURmbXlzVXBkamc?oc=5"
-        }
-      ],
-      "query": "varizes"
-    },
-    {
-      "id": "1144547c8ad5",
-      "title": "Calor forte aumenta risco de problemas vasculares: veja o que fazer - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Calor forte aumenta risco de problemas vasculares: veja o que fazer&nbsp;&nbsp;Terra",
+      "id": "8292b9d50344",
+      "title": "Fabiana Justus conhece doador de medula após queda de sigilo: 'Estou emocionada' - Terra",
+      "published": "2026-12-27T14:08:24+00:00",
+      "summary": "Fabiana Justus conhece doador de medula após queda de sigilo: 'Estou emocionada'&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWnMzczdBMVFGRlNFQXItYVMxTmtpYkJ1eVY1WUtjWnltX0VSR2djaVRXSWFaaGVfMGFBU0xUNHJfLUZZMnkzS2NxOVBXZUl6X3h2Wm5DbXJnLUVLUDY2WDBNXzdKNDBweDRNUk9sVElJZmxzRHFQUjNJUURLTzhVTm1DdWhGNWRGWEtvYUdVdXJnQWl0elk3UkVNRDFTaHNpWXY5MzF3d1NmaVhfOFI4bFJpVFpyLWFaZDFYb0drdDdXallOV0lFSFQzT1B3QUtOc0hzSlVLLUFKMC1UUlBDVUJJRjhXSVIwaThQRGw1ZDA5ejlXdFN2dWdVYUs?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVDRJQkZUQlJDT09hNnFSS29qbGwwS3Uxb3NBVGdwWUhocFJuNEcxbEJCaV9SWHNGY1ZTRlVXSzJXSzNDdWQ2bVFzbEdHRzU3TEZYRnZnRU4ybFFqT1doMmtDRDFSUTVNZW1OaFRHcmd0ajltblRwZ0pOZ3N1elcyekpIcFhXaWdVaDlSRWVtZFJLUVQyM2RjT2oxTE9DN0xGTENEa2QtM0VTYVB1RzBzdFJzUFBzSDZqd0YyTFFoQnctMjZxX3RVUjFUSUdmREZQLTd3ZzBiNlBkTHNlOFdmU2F6MkQ3OTVIMmhfN2ZqelpIZ0NBVjQ1UzVJMkdCSkpEQktxM0s2WkhweVk?oc=5"
         }
       ],
-      "query": "varizes"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "de627cddef04",
-      "title": "Especialista alerta 5 pontos sobre doenças vasculares no calor - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Especialista alerta 5 pontos sobre doenças vasculares no calor&nbsp;&nbsp;Terra",
+      "id": "30a6dc5cd00a",
+      "title": "Pai com leucemia agressiva sobrevive após doação de células-tronco do filho de 9 anos - Terra",
+      "published": "2026-12-27T14:08:24+00:00",
+      "summary": "Pai com leucemia agressiva sobrevive após doação de células-tronco do filho de 9 anos&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNenRfYXlodUFiWmZKSzltdVNOcU5fOVEwOXVTenozcEdSdHpBWUczbjNVRldlU3pLT0hRdHc5R2pUZXFvT1lYdk11c3k1S3FKcUd2ODVmY1FYVVA4Y0tkVWtlRUFIRW9tU21mNnRtb3FJTEw3VS1aMzY0WHBZVFYwY3M1WC1pd2I0dzFxZVM4UUFQR3VXY1U2UUhQWC1LQW9UUVJ3MkdLTkhmMmNDNjRObHl1S1lRN2JjOU1WVk12cXRZanF3TGs2UTluY19UWmNETVFBb1pRQXYzSmdTNDd5UElyUGhraThzT0c4bnR5TUdFS3MwQ2FV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcC05SnlIV251WWEzbzJUT2lWbG54WUwzM3dvcmNmcWE2c3o5bHA0aG9fSGYxUDJYUWJja3VLSExVM3FfcXhQd1VCTExQd2xnbHFLRWlyajhIU1gweElXeHVBOXBkVXJ0VFJXV0pGV0I3VW51VktobDZwSmdNc2YzYU4ya2xJamdPeG5tZ0tUWE9GVVUzMEptcndUbVpMUTN1V1Iya0FhdWo3MDZDMjJFWHhTcFVZV0h2b0ZYWWZibVZIZzM4RkZOVGRJQWYyTFk3aFJROVRMMEFEZUh2LTJtTE9wcG9XNUtPRlc2VXB6RkRQU3haMXpuTkxwVjB6dEJzbXlkNnN1S2R0emhVYVkwcXlyaHdiZw?oc=5"
         }
       ],
-      "query": "varizes"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "c711b93a3987",
-      "title": "Manchas nas pernas e sol de verão: cuidados para quem tem varizes ou fez um procedimento recente - Portal Revista Kdea 360",
-      "published": "2026-12-23T01:45:54+00:00",
-      "summary": "Manchas nas pernas e sol de verão: cuidados para quem tem varizes ou fez um procedimento recente&nbsp;&nbsp;Portal Revista Kdea 360",
+      "id": "222f1745921c",
+      "title": "Menina de 13 anos passa Natal no hospital após médicos suspeitarem de virose; diagnóstico era leucemia - bra1.com.br",
+      "published": "2026-12-26T20:51:19+00:00",
+      "summary": "Menina de 13 anos passa Natal no hospital após médicos suspeitarem de virose; diagnóstico era leucemia&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
-          "name": "Portal Revista Kdea 360",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHN0ZnNJa3FXSVM1RC10MXVrN3N1ZHM0QWJQUFBzd0NJN3Jwb0dmYUpkNFl3Y3dRRjNHX2lneERGdFRpQTItNE1nTWo0ZElZSFh0V2tSZVFNdHZwRzh4M1pSWU9abG1Yc3FERTh1OHJ4U1hBQVNuMnMtNGpFOWh5d0xxdzh3UTl2clR0dTM3bWhTWDJaalRLOFo2TmljeXZPdjg4V2NfN05IRVlydlhXNFJGRkpCQWdXSmx6cFVFR3hESHhYQUs5dkxGcW5vV2E4S3ctSkg4WQ?oc=5"
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlFCd1NFWi12UmQtMi00QVU0bXJ3UjIweEVSWTVLUHdPTk1MVGQ4OU1TaTM5eF9ZSi0zMmw5TnN3YzVXeG9ocVFlYkxJa2gyY3pzaVp5Yzh5WmRFZ0R4dDBQU3VzejRITmtTMjl0ZjZfQzNQS3lkbGxZRkFta2JOUTRCVWo4a2V3Wng3QnU0aEtnVWpZNmVaSkZSWGcteHFIRTBiSFhYUGk1bm81aG5KcVFtNG56MjQ1dERnSFRZdnh5Y2R0TDRWWmg5b1ZLZ0ZwMU9OcHJadGU?oc=5"
         }
       ],
-      "query": "varizes"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "e2aa3c40d9a3",
-      "title": "Viagens longas de fim de ano: que cuidados quem tem varizes deve planejar? - Portal Revista Kdea 360",
-      "published": "2026-12-22T17:55:32+00:00",
-      "summary": "Viagens longas de fim de ano: que cuidados quem tem varizes deve planejar?&nbsp;&nbsp;Portal Revista Kdea 360",
+      "id": "336cca2cb3c8",
+      "title": "Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando' - G1",
+      "published": "2026-12-25T10:59:19+00:00",
+      "summary": "Chef Lorena Dayse pede orações para filha internada com leucemia: 'neste Natal, nosso maior presente seria ver ela melhorando'&nbsp;&nbsp;G1",
       "sources": [
         {
-          "name": "Portal Revista Kdea 360",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaWhJeEFxaW1Zc1JXM2g5VlBZbG1TZEhvd2tqcVB6elFKX2V3TFNfV0JKWVNnbFlYcEgtVzl6ZFRKdmlNRFBFWU5qQXdicDY0OHZ1QXhNalcwWVVkSXZUZ1BxLXp4NUZfalVYVmhyTVdGbUxsV2xyUjl6aTE2c1hhSmtXNXdGQ3lUR3d3TXVXLUhHZkpRbjRvNlNnOENSQkkyeDhDMXgwZ0VqN0dleGllUEJwVEJtQ0Et?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MM01pbVR2aDY2SDZ6NktheDZXOUNVN0JTdmdhX0Z1VEFZbm1JaTBBdXNoWWk4RkxLWG1tajVsVzdRODIydjFlczV0M2ZiMGp5RkRNcXRhbFpzRzNMREJtRTIwUy1qNkJLWjdiS3VyRmVNN2t3QWkzaTN3cEbSAYsBQVVfeXFMTjhoVklVRUxRTHgtUm1LcVlueVc0ck1PT29FemdvM296dnRoakloVFZ4TVM2Vk5XMzNFUFJIcjJwOEsxaVJyRmd3a3JLQ0NKVFNDSVBLajNzcC1MeEUwYXdyNmYxeUF1cGZ0ZTlWb0x4SWp1Tjg5RjdIWngxd1NTMGZPMXQ1bEg0R0pSUQ?oc=5"
         }
       ],
-      "query": "varizes"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "cf6688795ffb",
-      "title": "Varizes podem se agravar durante a maturidade e exigem cuidados ao longo da vida - CBN Ribeirão",
-      "published": "2026-12-22T15:03:42+00:00",
-      "summary": "Varizes podem se agravar durante a maturidade e exigem cuidados ao longo da vida&nbsp;&nbsp;CBN Ribeirão",
+      "id": "2eb5479a0792",
+      "title": "O que é mielograma, procedimento que Fabiana Justus fez após 'pega' da medula - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "O que é mielograma, procedimento que Fabiana Justus fez após 'pega' da medula&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "CBN Ribeirão",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTVnTk5ueEtMSjlOOW90Vk14UGhfMmlEelNrNFEybzA5UHhxLTlmQ1YwUWpnMmNYaG9qQkFMRWdzaVE1aVdnRzhsS0hTMzF4cHNubXo3M05MUEhvRlFqeGp0Wi02cWxyLVNYQ1RfUHlGLVpoTHlEZ3RRdFhYOXZfaC1McTdWSGcydlFRRm1UVkdILWxRYzVJX0FJUFRlSkZiRFJXeE1IQnhIYjlz?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQXzRhZHphOHRXN3ZfRy14dFAtVHlDbXZWNVpDVHU4R3JzaDZRR0ZTdXpSUFBMb0RCaDU0M0Vmd1BTOHZDWGJMSk9MQXd3S2lMeElXSHR0dWl4Z0dmeG1jYU9vbFREQlhLcDhmVzUzU2dJcGJhWm5FZFNlcUN2SnZaUlVoTEd1ZzJ0VFZvZUNOV3NkcE1pZ0RoOHRSM2Q0TkI3ZHFsWTRaSzYwV01aQVFlMGdva3FfRzJwMnl1TmxZMms0T2E0UlZJWWhQZkdXSWZxczZ1b2VwV3pXTVBYOHpRbUg0bjlfY0g4b1cyZmtUcWUyT0paY0RyaUlGSTBUZ0FfUDdYNERKVQ?oc=5"
         }
       ],
-      "query": "varizes"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "48712c083e5b",
-      "title": "Verrugas na pele são causadas por vírus e nunca devem ser cortadas ou queimadas em casa, explica a SBD - Brasil 247",
-      "published": "2026-12-28T14:00:00+00:00",
-      "summary": "Verrugas na pele são causadas por vírus e nunca devem ser cortadas ou queimadas em casa, explica a SBD&nbsp;&nbsp;Brasil 247",
+      "id": "0d3d795e2ff5",
+      "title": "Transplante de células-tronco modificadas geneticamente mostra resultados promissores contra cânceres do sangue - Terra",
+      "published": "2026-12-23T12:15:00+00:00",
+      "summary": "Transplante de células-tronco modificadas geneticamente mostra resultados promissores contra cânceres do sangue&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "Brasil 247",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY2M5QTJZbkY5U0tUcWU1aEVQTDhaby1uaWo1NV9NZlpxdERBUVpPczlvWE94SmRIcXB3SEtiWVJDUl82OHFaS3NZckY5bWVmUDJGN3RxMHdDNDJ2YzQwOUNFaTFWOEVkc05PZnB0VVRVLXRpZldlNDJJQk1iTlU5TjhfdXJWRGJveUhTVFp4eU1tN1dzUXVUNzJONDlOTU1kaldsZlhzSDZOSHpvMFNvc1YwWGc2UDhsZXFXUkliRkowajA0eGhKQlFfb3BkN1FwRnkzLWhGWHNpWW1OaUFPRWFzWTI?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVnB6Rk5mSC1GRTc4R05KVk5WRzE5NlJ1bVJHUndyRTN5d3VVeDRXRzdwbEF1YTFaNEZ6WGNXaW9PZ29ZbmZud3RCazl2ZGIxeFc4VUhSeHhDT2JMN0dWb2xKUE91XzBPTjNDeTZpd1l5NjBqRjc5dms2N2xlRlp4QnVHN19JTi1ReHVYM2pFNTFzcnlmWkZZUlZ4ZHNSWmNOd1ZxSnRaRV9qSTd5bHJxeUw4QU5MWF83d2NCU0xYLVJfaU1pYWNZaVB1dDlEZnNmYUJiQmR2Z0lYODJfb183d09Ndk42Y1pYSzVxNTg3NXUwOE9TQkRIWGxyOXJsYkN1aVQ1ZGROODRaYlFHVzlUSUxUSW13cVR2NkFTZFJ5amMwZG94Wlp4ejAyMUZnZEtmdTVHbDR4OHk?oc=5"
         }
       ],
-      "query": "verruga comum"
+      "query": "leucemia mieloide"
     },
     {
-      "id": "36aebe176202",
-      "title": "Vacinação contra HPV para jovens de 15 a 19 anos é prorrogada no DF - Agita Brasília",
-      "published": "2026-12-28T22:35:14+00:00",
-      "summary": "Vacinação contra HPV para jovens de 15 a 19 anos é prorrogada no DF&nbsp;&nbsp;Agita Brasília",
+      "id": "64ec021b842b",
+      "title": "AG Santé Pharma anuncia para janeiro início das obras de polo farmacêutico voltado à oncologia em Tijucas - Top Society - Karla Cruz",
+      "published": "2026-12-23T12:11:06+00:00",
+      "summary": "AG Santé Pharma anuncia para janeiro início das obras de polo farmacêutico voltado à oncologia em Tijucas&nbsp;&nbsp;Top Society - Karla Cruz",
       "sources": [
         {
-          "name": "Agita Brasília",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSDNLN1UxYWswT2NmTmNRVkdHR1VvWEQ2SXdUOHZwRzViNUJKd09QMTBhOHZFMnhKSHNCdzJRSVhreGgzckxDc1VUOXk0WXEtaWdqWnZnMEpoQWQ3MmtmMWp1b0pBb2tmWTZ3U3hucDYwX2xhRndjV080VWRZMjBSTkpSakZZTElVbGllMVNYSVhQNkpJd0plZURUcEdtMG8yU3g3UFZPaWNtZw?oc=5"
+          "name": "Top Society - Karla Cruz",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE5wVUpFbTk1eU1Vc3ZZYWQ1SngwTUNBY0ZtdHFTaVRQRk9SYllITmhhMURjcXVBOFkyTnNNTnpzZkREaVpWUmFRdjdGdUJFQVRZY1duNnZVUzJuZWtrancxTjNyeFU3bFFVOUs1OHp1SnlxVl9vYnFUTEI1WWV3YTZXNGZlaFI4bG9NY0p3U1pVOVBzMEJWM2NKT2lEM2lDRmpLZEl1d1dfc0ZzMWJOa1JfMElTdVJrT241TmtVMU5FbzBFdW9FT3hpTG0?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "leucemia mieloide crônica"
     },
     {
-      "id": "4c0c6a301591",
-      "title": "Vacinação contra HPV no DF é prorrogada até julho de 2027 - Jornal de Brasília",
-      "published": "2026-12-28T22:09:35+00:00",
-      "summary": "Vacinação contra HPV no DF é prorrogada até julho de 2027&nbsp;&nbsp;Jornal de Brasília",
+      "id": "d2be8e95f99f",
+      "title": "Como Alan Rick, Hamilton Mourão e Damares Alves atuaram no Senado em 2026 - Republicanos 10",
+      "published": "2026-12-29T12:10:29+00:00",
+      "summary": "Como Alan Rick, Hamilton Mourão e Damares Alves atuaram no Senado em 2026&nbsp;&nbsp;Republicanos 10",
       "sources": [
         {
-          "name": "Jornal de Brasília",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2Z1ZncwcVJ4OG9LTFRwN1hIT1MtSTcwYVNtazBjTURVd0lvVWJFb0ltcW42VER3U1lUeFVfRWFxckR6RnNrOFNDRjk5c3RTMzR2OVhnOVVpNG1KbzMtUmNYQnFHNWhxM0ZIWmtWLTJ6S0FfX0Y1dHVCb0sxdzBNa2xLZnhOWUcxTG5jcnFLTEJBNk9wcG9SbjduUnNMUWVo?oc=5"
+          "name": "Republicanos 10",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wU2gwcklFSUliRm9IMmhLM2hFSE1IVVVkbVdCUzhmSnlteHVjS0RaMFZxR1NnUm9sMFpqd3d1YUlUb0Rtb1JJQzhDb19lZ0dEdmFjT3hRWUh0YzVhS3RnN3lWOWtyY2JYai02aENJRDFpREJ3MXA2MGNlQkxsUQ?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "linfangioleiomiomatose"
     },
     {
-      "id": "3b8ef221b581",
-      "title": "Saúde do DF prorroga vacinação contra HPV para jovens até julho de 2027 - Ao Vivo de Brasília",
-      "published": "2026-12-28T21:46:25+00:00",
-      "summary": "Saúde do DF prorroga vacinação contra HPV para jovens até julho de 2027&nbsp;&nbsp;Ao Vivo de Brasília",
+      "id": "85a9029bf544",
+      "title": "SUS vai oferecer remédios contra rejeição de transplante e nova opção para linfoma - Fatos de Mato Grosso",
+      "published": "2026-12-28T13:05:00+00:00",
+      "summary": "SUS vai oferecer remédios contra rejeição de transplante e nova opção para linfoma&nbsp;&nbsp;Fatos de Mato Grosso",
       "sources": [
         {
-          "name": "Ao Vivo de Brasília",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQW43ci1OLUdfLVM3LTJWb1E3VkkxS0E1SXgxUFIweGY5aVQ4ZmxCbkd6TUo4ZG80YnZmMk9TcUtORElId1dxU3JUSnZEUzlabFA0YVFrbHYzQ0VUZlQzZXV4bnRpY3dLX0ZWelVEWVF1c21RY2Y5SW1kdS00ZktXR1ZOa3lad3Nsc1NjUzBuVy1DcnpmNXRn?oc=5"
+          "name": "Fatos de Mato Grosso",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORFYyVkg0TjY4NmlQUHpYYVdrcm10MWxnRkRya2RzNTg1ckVLT08yM09qaXpXSHlDenlnUEhxSTVWR0xHZTZfVlllTEtuZUd5Yzd4blVla2tJc0g1RzRhQlJJcWhWNkZKZlFmbmx5VXZZWXhDR2R0OGpJRVNXNTZCal9TSC1FOTEyWTlwaExSVmdiblNTdXA0bl9oM1FIeWxSdG1SRWpmZkFRUjlXUjdCLVdqS2RMLWx4UjhQeDhaaFhVY3RHSUx6WmhzMA?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "linfoma"
     },
     {
-      "id": "8cd9b7643558",
-      "title": "Jovens de 15 a 19 anos têm até 31 de dezembro para se vacinar contra o HPV - Imprensa 24h",
-      "published": "2026-12-28T11:24:56+00:00",
-      "summary": "Jovens de 15 a 19 anos têm até 31 de dezembro para se vacinar contra o HPV&nbsp;&nbsp;Imprensa 24h",
+      "id": "e257fed3dc41",
+      "title": "Ministério da Saúde incorpora rituximabe ao SUS para terapia de resgate no linfoma difuso de grandes células B - atlaspublico.com.br",
+      "published": "2026-12-28T05:05:08+00:00",
+      "summary": "Ministério da Saúde incorpora rituximabe ao SUS para terapia de resgate no linfoma difuso de grandes células B&nbsp;&nbsp;atlaspublico.com.br",
       "sources": [
         {
-          "name": "Imprensa 24h",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dllZMzlVOWpCYnAyNXViUlIyZnQyak5iLWFzWWZUY01Gc1BSNWE4dGV5TW5qTXFuNms4TXJJYi1OMG5OQ29tVUNYZi1IallfcEUwZm1DQTR6LVVhNEFTOUNmMWxJVFEtVTZoOTFQRjF6Q1ozVDdwbkZoMEo?oc=5"
+          "name": "atlaspublico.com.br",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmlPNVRiRE1nZmQxeHg0OFF3enFpWE1RVkpvc0xRRm9ENVRfWndhcVhDem85LUU0eVItN0R4VHk4NXNMR29CNm1sN2lkaHEtOVNCNjZnUThsQ2VWZVFnbWNhQm13eGhQX094ek9McEczNlR6d0Q2VzdsaUNoVEtHRkVfSnJ5NHBPaVhfMFZ3b3o2Y3VvVHNBNTFHRFo?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "linfoma"
     },
     {
-      "id": "7de6f9fc06d7",
-      "title": "Jovens de 15 a 19 anos têm até 31 de dezembro para vacina contra HPV no DF - Portal do Holanda",
-      "published": "2026-12-28T00:18:00+00:00",
-      "summary": "Jovens de 15 a 19 anos têm até 31 de dezembro para vacina contra HPV no DF&nbsp;&nbsp;Portal do Holanda",
+      "id": "c8424bd2ab59",
+      "title": "“Estes meses foram os piores”: Gonçalo estava a terminar curso de Enfermagem quando recebeu diagnóstico de linfoma - Correio da Manhã",
+      "published": "2026-12-28T00:30:00+00:00",
+      "summary": "“Estes meses foram os piores”: Gonçalo estava a terminar curso de Enfermagem quando recebeu diagnóstico de linfoma&nbsp;&nbsp;Correio da Manhã",
       "sources": [
         {
-          "name": "Portal do Holanda",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjJwQkplWHdsVVFNaUQ4ZjlIM28wTG9MYWVkVHJ1Nk54NjdGLVZwRmxDbGs3a3FoV3VkWUFPM19la21YSldabWtqV3lDblcyRTB3QkZjc1RIZ0xhX0x4TVprWFAyV2pzTkZiVURJZ1N5b1EybGRFNF9VTUc2X2tvY05yQjVNZEtaOXNvREVfZ3N0RG9sZjFEMWZUVVN2QWdnSnh2cXJabWxtM3ZlX1V2Wi15aWQ1b0htMWV3bHAza2M?oc=5"
+          "name": "Correio da Manhã",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZkN3LUtNcnpfbXlFenF1ZmFSc2tLNklPT1pOWDIyR2xmZ0podTluUmx3NnpfT1hzZmFCdXhEVmR1M3pzZ1EyTl83dlEzTmhoSDVNV0FNUEtQWmh0ektlMGJ4X2N1UGhEMjFtY0NzVTY5cS1VeGhMTTk2c2cwSnlxOVFQcEs0WE5LTXNvbW51R2ZGTE00eDBGZS03SUxOSUUtbnlwZG5Yc0p2SHZ0Znl4YWhyRkdYMnp6VHJDQmpHNWZrbWwwbmI4VGNPWWpjZXFYeU9IbllDTkJyQnNPTHdkM29YdzJiZzda0gHjAUFVX3lxTFA0ZENpVmVZb05sejJVYjZZdFE4TXBIbWtzdklfekY5THJwcVBRd2hHamdUbzNBbTR4N0FZUkExYWJrbU9xejVfTC1iVS1VUlBlSGN5ZjNma0RVLUw4QURZeU9PcEhQbkNrQXJFR0lheFMxcmVWam5vaEhCLU5GT1ZxT1U3VnI2endEN21TdEt6MXMzUHlrVUxvYklHelVXT2ZmRkxxWEhrUGZ1UmU3UUY2b2dEbEhJVloxQkR2VXlzcXJiZ29ydHJjZjloUlJxbFEwaGpSOEo2S0FfXzFzOWxxWFJN?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "linfoma"
     },
     {
-      "id": "c7143817ac2f",
-      "title": "Ainda não é tarde para a mãe criar um plano de contingência de saúde para toda a família. - Vietnam.vn",
-      "published": "2026-12-23T14:00:49+00:00",
-      "summary": "Ainda não é tarde para a mãe criar um plano de contingência de saúde para toda a família.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f5665536408b",
+      "title": "Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem - Correio da Manhã",
+      "published": "2026-12-27T15:46:00+00:00",
+      "summary": "Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem&nbsp;&nbsp;Correio da Manhã",
+      "sources": [
+        {
+          "name": "Correio da Manhã",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "53472f269ecf",
+      "title": "Jovem que enfrenta câncer raspa cabelo e é surpreendida por cabeleireiro: 'Foi acolhedor' - Terra",
+      "published": "2026-12-27T14:08:24+00:00",
+      "summary": "Jovem que enfrenta câncer raspa cabelo e é surpreendida por cabeleireiro: 'Foi acolhedor'&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObkZNei14OGxIUWlZTi1TenJZTHl3V3prQ1BVMUVaTlNBMWRWUXVIOUxxX3FOMlhUNkRtUk1XMUlKamVvMkF5dFBTTjNEZU91ZlRfR3d2N3pwMnIxN0tSVUVKSEhXNWNhVlYzS0VwZXY4ZUl3clpadURJeXZ6X0VJYW9rWmxYY3QwY25RNW9nVjM2MGQ3YW5zamN3U2F3UFRQODk2X3NaLU44Nkk3bVNaMUFpYWoybVo1dENGWjdiX29ybDZWTk9NMXdwUlFDb0pDSDFUZTFOWmh5Z1ZJLWRTcjNwVTZVNF85SHFDR090SzdLOFdoLXRzeFZXd09RMW1aek9iLWlwblNZcGZoVDlZWkhjMlNHMUU?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "a71302e56e3b",
+      "title": "SUS passa a oferecer novos tratamentos para seis tipos de câncer; veja quais medicamentos entram na lista - Varginha Online",
+      "published": "2026-12-26T13:46:45+00:00",
+      "summary": "SUS passa a oferecer novos tratamentos para seis tipos de câncer; veja quais medicamentos entram na lista&nbsp;&nbsp;Varginha Online",
+      "sources": [
+        {
+          "name": "Varginha Online",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3V5TExiN3VyOHZkTjRMdmN3Tk16YVl3X2RLV25QNmRRQnFHQkgxMmtFVzcxaG96c3NjZ3pWOEkzS0RwNnhoM0tGTUpTSTR1SzJrRzl4X0xnTXF6bzFndFJIem1UeDV3c083ZWVXVDNRb0RWRFdWSV9TeEVkRzM4d1RoVXpuTXk2OVJwcXlqUHBkUjV5U1E?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "8cb522458c86",
+      "title": "Estudo identifica como o linfoma \"desliga\" células de defesa do organismo - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Estudo identifica como o linfoma \"desliga\" células de defesa do organismo&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUER3RjBDTUNHUkJ4RkpYZEJDem5zY1A3UTNPZjlMT1M0c1RCaWszZ0cyelVfLTJNclFZZ25USkUxN3FQQWtLd25OTUo4ZmNqN3JiTTJFdnVLU2dhbUFobnRqM0xzRUVkSXFaN3gySWV2YjZ4VkRyNlNPUnAzVW1CWmczLS01TnlLRE1hOXFBb3cwN3ZDZGl2ZnlRR3pLdDRQSU5SNVJVLVJKVFVrNndnNlZheWoxLWUtMmNLc3EtbUlYczhKSHdvUldVWnFHWWJHWi00TE4tQ3BZZ3ZmRmZTRDVuT19rT21IeUU1WDVPUzg1Yk9HemUzSVRfaE44cUluTUt3?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "2e5e3fa0bb1c",
+      "title": "Linfoma não Hodgkin: entenda o câncer que matou Netinho - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Linfoma não Hodgkin: entenda o câncer que matou Netinho&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzM4ZFJwMGlzUHVPX0ZacXY5RzN1anNnOGNsREhybGRjMjRQZXZ6djVkUE9WdzRwOU5pREhoZHZXU0loR2N1SmN2WTVRdlpzOVotbXM4OEhEZEhQT0dFUk1ZUmhuYkJRSUJlR0VDX1luQjZFby1jazRxYTFMaG50aUVoaDdhdTBUWjg2Zk9DTDdETGVNSlZyekdqbWwtOXVzZlZVSWpFTEVyU2hEUzRXRWFwOGZvYzExU3RMbU8zU1R4ZXpIb1pZbWQxZXdGODB2bTRhSFR1Z1ZOX1JVVy1KZncwbDZVREJTQl9yVQ?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "e1457d7d4ce6",
+      "title": "Linfoma: terapia que custa até R$ 4 milhões pode combater alguns tipos da doença que matou Netinho - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Linfoma: terapia que custa até R$ 4 milhões pode combater alguns tipos da doença que matou Netinho&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPODFBM2FMR3ZQbVdqQ1dYbjE3OFRpN2lScEs5R2Q3bmxIYU5CYm5lVV9YQlE2aHVBRmpwRFhsbFVPMFgxZEdqUTlEVHZsak5OYkNGSWI0T09Bd1NiMUFuTFU1eFNvYWhJQU9rNDU1enJyVWtOZ25tLVlmSUtwZk1BekN5czdvOGRkeEhUZmcyZjgxQXVpb3FVOUpSQlctblMwaFA1ZmhtdjBTbm1KMjhDTUxfR1BwRVZnVDJyNGwtMXptLUR2TmJPbzdDWnQzYzg4cHYwa0NkZ0pyNW9EYTI4Qm9HSTlnZ3BRc29hMnpHR1E5Ql94NUhZWllOOU90alo2dF9pYzZjNTZrVjhTQmM1cmdCTTV5dXBlRVcteTU0WXpyaUU5?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "850403476158",
+      "title": "Netinho conclui 4ª fase de tratamento contra câncer: 'Tomei 128 injeções' - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Netinho conclui 4ª fase de tratamento contra câncer: 'Tomei 128 injeções'&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3VTcERqb1d2elNfZFFURV9EejhYc2hOUWZlQndSc09tSkpkY2doRmdRT1dnOE9CZTJlNzNFa28waDVlSVRiVDZyc2xnVVlpdWYtUGFpRjNjNDhMUHFSdEV4MUNCaVVRd2xSLTQwdFo1RWJGSEJhcDhuVUI3UXlkWkJKaUZuX2R6UjZSVUVKRDFfUFJIWU5JejZLa1E2Z1FRYnV0ZUNMREs1WWNHVmZoM09YOVd2emE1dGRaZkV3eUtvRnZGRXUwRnhNLUdTSFVyb1FFTS04cmlhbGhMTUF4SV8tWHh6YXZ4TUpTVTk3MXdwU2hXSmlISk1RNUdvYVpj?oc=5"
+        }
+      ],
+      "query": "linfoma"
+    },
+    {
+      "id": "0fc28047e066",
+      "title": "Retrospectiva 2026: Quais famosos morreram neste ano? Veja a lista - NaTelinha",
+      "published": "2026-12-29T08:51:00+00:00",
+      "summary": "Retrospectiva 2026: Quais famosos morreram neste ano? Veja a lista&nbsp;&nbsp;NaTelinha",
+      "sources": [
+        {
+          "name": "NaTelinha",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTRqdy1fLUVYRENIUENWZENJVkpOaGZTanJPVkM0UkloY1BuRmxqQm43aWtWV3o3ZUF1b2NzSWpiZ0xwUVJhb05LMm9sWlRJZVJEeVF3WjF4bWZFQ3pNRDRzVGpXN2lVTzFqYVFNUVBXaU90NU5BOFJRalc1X3Rad2tCRXpZbFI1TWkzZkEtbVp5ZjFoWU9wRW1iRm56SzlOWVZiZnZ4S0VsTkFJRkladGdVQ2pjU3JYZnU0VktGS2bSAcYBQVVfeXFMUHN1VFB4MVFjOXhsRTBDRE93MHVJdVVKM2M2VXVkMFBKc0lXdUtCMGpqaGdCR1hseHJrT1NJTU5ENzZCbHg4cXdrSDhzV0Qwcy1SeEdkRjRqZ2M0WTltTDRRSXYzQ2hJZ3VkU3dLUy0wb3BTVlh1Y0NIV0F1Si0tTU15dnpMNkpuUk4xRkU1UktzZm9lUnRQQ3BmcXp0YnoyeXlUQXNSQ1ZMTVNZXzhDaHpSdFkyN1lxcXVZWFFXN0VucGpyNTJ3?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "4e0ab6971213",
+      "title": "Despedidas de 2026: veja os famosos que morreram ao longo do ano - Campos 24 Horas | Seu Jornal Online - Campos 24Horas | Seu jornal na internet!",
+      "published": "2026-12-27T12:24:51+00:00",
+      "summary": "Despedidas de 2026: veja os famosos que morreram ao longo do ano - Campos 24 Horas | Seu Jornal Online&nbsp;&nbsp;Campos 24Horas | Seu jornal na internet!",
+      "sources": [
+        {
+          "name": "Campos 24Horas | Seu jornal na internet!",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2xRd0VHaVdqS1E4ZkVUVHZjbWdNSTNSanMxTDR5TzNwX2xRSHVEZmpMMjMtc0JVbHlOQVpydHpESlhKYi1YZHRtUUwzUUI5T2RGVDl5dDM2cVhzaktYbnpQZi1YcTA5UnB0WXJ5QXpjU1hQVU1jcmR1amlNNko0RUdOSTdYM21wSWRIZDZsb2V6aS1tcGxUU2VxeTQtOHlqSWc?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "60bf721a70cd",
+      "title": "Ajude Valter a vencer o Câncer - Vakinha",
+      "published": "2026-12-26T13:37:52+00:00",
+      "summary": "Ajude Valter a vencer o Câncer&nbsp;&nbsp;Vakinha",
+      "sources": [
+        {
+          "name": "Vakinha",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02Ri1RbzZjbzlKdHFVRjJJb3VFQTVyMzBhbmJvNnM2WmhBT0RrU1QyNTZKcVdrM0w3SUV6YmxIbTJnTExsMFF2VDlOZlFaQ0dmd2ZoRzVlN2lWSWd6bG5RNUhwUXl2X2lPVEtzNjhSVXlGOHFq?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "df276c7f4d4c",
+      "title": "Casos de câncer devem aumentar nos próximos três anos; veja os mais frequentes - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Casos de câncer devem aumentar nos próximos três anos; veja os mais frequentes&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNVdIZXh5T0hTR25JRTFUZ1daSHlaMTZYMjRBbkZmanZLOTkyTmhCSElwUlVwX0F0RnpNVC1ZU2hLOU5VVklMdENpYkxxdWdGdVF2YkNhRmpoV212VjBPSFpvRk9GUjZ0enNhRDlDU3RLcDNPTmlrNEhTNFBnMTNBMk9NWGdzeWphZzhEY29oUnlJWjkzcGhGQUVQN1JLZFpaYlpWTXlIWDZxbzhiQXJidFVTTEZnVVBDczZrTlVmYldxN2RySm12MmxXYjJwRVIyOVZKd3RmYnZiaEdyelMyekNadU5uV0ZpeFc2YjJsSGVHbXRyZ2tqbUlPX1lWQ21rWTBCb21DRm9FZ00?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "b40f6dfadc49",
+      "title": "Brasileira descobre câncer associado ao silicone: 'Se tivesse informações talvez não teria colocado’ - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Brasileira descobre câncer associado ao silicone: 'Se tivesse informações talvez não teria colocado’&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONkNJN1pLT0NYMjQyUTZZV191YzhPdlNydjM1dkRWSmY3MlVFRlJ2VFRHVG4xTVNxbW1uY3REVGd6Rjg5ejhfMVhBZm5La01FZXRObVNWbWZfdDZmM1doeENIVGxCN0c0Qi1PcFhzNnhvbFNxTFRBbnY2elF0LWFqbnhrSTNvTS04bEZDanRBaFhQekxXZk1weURHU0V5QmZzY3BRbDByN2JvV3h1UWdqelAyVC1ya2d6c0JFLUo4RWtNMEFoTFZvMV85YmRVYVpjZWRleFZXX2RGaTRaVEJNUlhiTWFfeFl1S1pMOEl1Nkd6ZUlfV21odVpNVWpCc29XVDdWN3pKZVhyTExfUkFIUm83aTRqZzZ3aFhCYWFnczJJY3dPalE?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "4049cef6b62b",
+      "title": "Pai Natal envolvido em acidente e detido por condução sob efeito de álcool - Correio da Manhã",
+      "published": "2026-12-24T16:41:00+00:00",
+      "summary": "Pai Natal envolvido em acidente e detido por condução sob efeito de álcool&nbsp;&nbsp;Correio da Manhã",
+      "sources": [
+        {
+          "name": "Correio da Manhã",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmNnM0toZjZrTjBjYWpNUGJ3Zm5adVBaWVA5X1lMVUV5ZENhR1gwYTExWGI0NUJ0SHE5dUZMbUE1Y0o0TGdmVFNRR3R5MlZETjlfVG1mRVZZUjc4ZWlHTDRBVW1fSUdnZjBhSkZOVTNodGd5U1JRMjZNaGZ2eEVjMlNEWXRYZWtfRWZiVnY1eW5VVDdWckRTMDVJYm5sNEFyLWpJRXRKcFRXNkxOOFhNcQ?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "b56ee105d02e",
+      "title": "Suor noturno forte sem explicação pode ser sinal de câncer, diz médico - bra1.com.br",
+      "published": "2026-12-23T13:20:24+00:00",
+      "summary": "Suor noturno forte sem explicação pode ser sinal de câncer, diz médico&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWUxYzllVy03NUFwTVpYaVZCZkNXTXAzSzIwbXdkYV9Jc2RDckEzSlJTYm1RVTFVMnkwUVNTMmpoRlUyM0F6eWg4cGxncmIzWl9ENkVGNlY5SGlXa282d1VGV0NPSExpRXJ6SC1yVUw4RDdVMzZBUFFqZWRLcjNmc1NxVWdhUmxIdGhVTmdZU0NCWV9Vem1oc2dTa3ZlQkgtTXNkcm9VM2tsOHF1clE?oc=5"
+        }
+      ],
+      "query": "linfoma de Hodgkin"
+    },
+    {
+      "id": "4f44737db07c",
+      "title": "Um jovem que retorna de Angola encontra-se em estado crítico, com quase 100.000 parasitas da malária por milímetro quadrado. - Vietnam.vn",
+      "published": "2026-12-29T15:28:56+00:00",
+      "summary": "Um jovem que retorna de Angola encontra-se em estado crítico, com quase 100.000 parasitas da malária por milímetro quadrado.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzg5RHlZa2VvcnRDenFjNGtuU25XTlh1c3ZSRDJVRVluVHRUMk9RX2JKVmxLS1dzcEpmQ24zcWNQRkNPUWMwYUU2c0dJTkVKZWRlUDJhNGhsazFZa2IzODM2UjlHQVd3ZFZKMVE2eHpObTJDSlBnMVNuaTBHcTN4TVJ6MHB6TDUwbF8weFNyYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVFzLVZGUkxBejBsRlNRb2NQalpsM3hpN3NJdVFIbmxmcVhuU1JlbTl0YW9NYXNKaDc3VUZPbXJubFBLQ3RWT3M1T0oxYXBINEVBR1J4UktTQVE2SjNQNjlOZFBoSzlLT2pDTDdWYVVKT1NWR09Wd2MxU0VxRFU1Z3pOVmNsdno2OF9lNHR5OXRLeFRFT1RiVUVOS2FKMElDdFk1U29BbkI?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "malária grave"
     },
     {
-      "id": "74e3de9161fe",
-      "title": "Prefeitura de Maricá amplia vacinação contra HPV para jovens de 15 a 19 anos até o fim de dezembro - LSM Notícias",
-      "published": "2026-12-22T17:19:02+00:00",
-      "summary": "Prefeitura de Maricá amplia vacinação contra HPV para jovens de 15 a 19 anos até o fim de dezembro&nbsp;&nbsp;LSM Notícias",
+      "id": "a0f43a23cc00",
+      "title": "Mais de 1 em cada 4 crianças com malária nos EUA teve atraso no diagnóstico - Terra",
+      "published": "2026-12-29T13:45:00+00:00",
+      "summary": "Mais de 1 em cada 4 crianças com malária nos EUA teve atraso no diagnóstico&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "LSM Notícias",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclBZR1M1VjlxN0ZRWHNJUHRxeElNZkw4eVUtZVU5bmpPOURTSkh6dkNtRUFNSEVDWG0tdVBiNTdBdFY3bk1ZbXNJTTJOSzREQV9oUV9YbEM2SHJOSnNmWmprWUlUQXhtYVlkVUZVeTFRVVRiS1c0dWs2enlVTXgtWkZxczlSZ00?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTWdxMUZTWF9Ga0dEaDhsYlp4Z0g2YWFYRExkVVZNVmN2VGQyOXFBdHljRTFuYnhfcGJSdjhaX3c4NTNDZ3RXbzhaR01EbWtuSGU1cGNiek01bDczVDlaLTRlcTNIT3lFMll3X01vNVZNTGxxYnVXVXh2UVlfakE5RXowQ183WlNnbVlnQXdSVUtJcVRodVJLbGlKWXBJWURUel9wU29OaEFqdVduYmNXZk5GUXBwaFJSclNRRWFwYVRPWm9mdDRHUlZ4amhKRmZUSE9qc1B6U2EtaFdjWDhydkxEdG1UMW9FS2pzcTJHMm1nNjBOWF9mUUpuU1luZm5M?oc=5"
         }
       ],
-      "query": "verrugas genitais"
+      "query": "malária grave"
     },
     {
-      "id": "d61be5e6944e",
-      "title": "Ele implementou uma proibição à venda de produtos de tabaco para pessoas nascidas após 2009. - Vietnam.vn",
-      "published": "2026-12-26T11:17:36+00:00",
-      "summary": "Ele implementou uma proibição à venda de produtos de tabaco para pessoas nascidas após 2009.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cd505c8727bb",
+      "title": "Amanda Bynes nega inalar óxido nitroso e diz que garrafa tinha Coca-Cola Diet e gelo - bra1.com.br",
+      "published": "2026-12-23T18:50:43+00:00",
+      "summary": "Amanda Bynes nega inalar óxido nitroso e diz que garrafa tinha Coca-Cola Diet e gelo&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk9nM1hia0JhbmlPcWxYNjVYSlpZeWEtWklyS3ZlR2pEUTIzWGVPa0tNamRUaG1pQkYzaXNuNEZYTWdjY285eHlDUDNGYjVGSkQwZ2tkb3MtM1J1VjN3bExNMjFjS2F0UUZMdnA4QzNTMHliaGZVUElhTkJjT0tSWWNoelBJUjdkWGhtdHlSREFXa1k1ektuUEpZS3ZBdzVqcDNEenhVY3lzVldqX2J3R3FYbU1uQmJSY0RidXZreDc5MlhlY1lxeQ?oc=5"
+        }
+      ],
+      "query": "maníaco-depressivo"
+    },
+    {
+      "id": "3b114a6d1d4c",
+      "title": "Retrospectiva: no ano das epidemias, crise e superlotação levaram a saúde de MS ao limite - Midiamax",
+      "published": "2026-12-29T10:49:00+00:00",
+      "summary": "Retrospectiva: no ano das epidemias, crise e superlotação levaram a saúde de MS ao limite&nbsp;&nbsp;Midiamax",
+      "sources": [
+        {
+          "name": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRnlUaWVPZEwzdTlMLThuRDBLcHU2cno5YVJpNUVvZ2J5OTdzWDRjaF95ZUo5cE9haEJUc3NFcUg1YVVTNTNRSlpCSUhEWnNXRW9pdkQtN0w4OHJFU0tiQkxCM3ZUbnRZRVJVcWxxbVVFLU9tczUxUTNscmNHWWVkV1pEQkdJbVFyRTNwTjNCSk1PcGJvNTREQnJrdFBualBMTXNMNXdnU0JiVW43ZVdF?oc=5"
+        }
+      ],
+      "query": "meningite meningocócica"
+    },
+    {
+      "id": "209e7533e64a",
+      "title": "Cidade do Rio amplia vacinação bivalente para população a partir dos 12 anos - Diário da Guanabara",
+      "published": "2026-12-28T10:53:28+00:00",
+      "summary": "Cidade do Rio amplia vacinação bivalente para população a partir dos 12 anos&nbsp;&nbsp;Diário da Guanabara",
+      "sources": [
+        {
+          "name": "Diário da Guanabara",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGlZT1ZMTDdGa2lvRndPV2VRVnpCQkstTGVySkZld2hVWkN5dWpDcWhFU0h5UGs5WkJ2SWlwOVV2bW05MU1DMDlIaVV6T1A2UUd6RTdrVlhrd0RHWlp2QzN3R0ljLVpVcTFKOHJycFY0UFRFcDhrMkNCUm1ZNFVteFl6cjRjUTVfRHhxOHBnVDRaLWhpRWxlS0FJcEVTcjNoMGlfMjNCaw?oc=5"
+        }
+      ],
+      "query": "meningite meningocócica"
+    },
+    {
+      "id": "5094db79ad76",
+      "title": "Quatro casos de meningite meningocócica confirmados no Estado do Rio - Diário da Guanabara",
+      "published": "2026-12-28T10:51:40+00:00",
+      "summary": "Quatro casos de meningite meningocócica confirmados no Estado do Rio&nbsp;&nbsp;Diário da Guanabara",
+      "sources": [
+        {
+          "name": "Diário da Guanabara",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5"
+        }
+      ],
+      "query": "meningite meningocócica"
+    },
+    {
+      "id": "27b6ce70d870",
+      "title": "Cidade de Ho Chi Minh: Marcos importantes em 2026 na jornada para fornecer assistência médica aos seus cidadãos. - Vietnam.vn",
+      "published": "2026-12-25T07:56:04+00:00",
+      "summary": "Cidade de Ho Chi Minh: Marcos importantes em 2026 na jornada para fornecer assistência médica aos seus cidadãos.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXBrUTR2VXpPaFhPaFNuV1Jkb1N0NXlOVG5rWUt5cnA0TmtiWnhBMjUzUzlNZzM0Zy1ieEc4SjQ4ekxZb2h6TkRKNmJKa3BPdFlqM0I0NXB5NHlLUThwMDB0cjZlVURsWEd4ZTl6bWVSZWJFbktueDZIN0hNdV9RQkNaWFV5VWNlWGNxNGdzNA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnZGaXpjUUU4bWJ5c2Rnb3B6N3JPdEJjSExxajA5dzVLWHNzdF9lSThVb1V3WnQ5YlF2Yno2d2F5Z21pNHNTdjhpaWY4enlUWTFrNXNnd29jc2Y2X0hPLTlYUkFfS1hpdHp6MjZjUVAwRWdmbUxIblJqXzBOWm5jSVdtaFRCZkxFem9CNnZJcmc4bVZwdTBGNnc3V0lKZw?oc=5"
         }
       ],
-      "query": "vício em nicotina"
+      "query": "meningite meningocócica"
     },
     {
-      "id": "028e53c59c7c",
-      "title": "Jovem de 20 anos descobre que não vai passar dos 40 devido ao uso de vape - Terra",
+      "id": "df9f0471c0ea",
+      "title": "Paciente do Rio vindo de Uganda testa negativo para ebola e deixa isolamento - Terra",
       "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Jovem de 20 anos descobre que não vai passar dos 40 devido ao uso de vape&nbsp;&nbsp;Terra",
+      "summary": "Paciente do Rio vindo de Uganda testa negativo para ebola e deixa isolamento&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNT3hyYkZRcWZXYjg0YmlRRFdqa2g2R3V1Q016ZDByQldYSTFWZ0RzX0s3OTB3RkpONGxrZVUwM1U1d2Q2bXNoTjNyMWVLdkt3ZTE5WWhqd0ItcXhTeDRyd21Dd01jSUQxSXpTclFmM0pZMC1DQV9nZU9uOURIZWhtWWRqWFdmMV9KNVNlNWgwWEt6aDlVYVJSM0ZEQm0xSFhELVo5alBIb25CZDhhUzdIUVBIUmZGamxzWUkxQjFvdDVfaVBCV1J4SmdQNlBpWXppVWI1SUtBUFlVUU0waVJQcWltZERMMVRXcFp0X0x6aEc4eHpTdmdMSUdFU3VTamlMS1ZTd2xB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQVpMbFNvcDVVT2RhSk1CRC1LZVh6WEYyQ0pLcXQ3RG1uRTBma252VHBCd0dCaGV1amdLQkxTSC0zYXBxMlhmUkNWVHhxZFQ0ZFRNLTctNG5QdTkyYjQ5M0tKcTl4YTVuNUd4bmFYTHNQNVZ2OG1FWXY3LXlENVpXSE9xSDFfTk50eUdLaEtRZmJqZW9PbzNBbEpmek9RSEZvQi0ybGh3QWFDTGxDVXllV2lEa3BYelhUc0NmVldGcDRndEhwRVRrc3hURDRjcU90RHZQOGctNkh3R3JkOW9QYUlEZ3JNdjlGN3I1MlgzVndidGJxOWFJaFdvWHg3ZjlEZkdOSDVrSEVUdw?oc=5"
         }
       ],
-      "query": "vício em nicotina"
+      "query": "meningite meningocócica"
     },
     {
-      "id": "ee78eae478c2",
-      "title": "Harmonização de RT-qPCR amplia a comparabilidade de resultados - newslab.com.br",
-      "published": "2026-12-28T17:00:47+00:00",
-      "summary": "Harmonização de RT-qPCR amplia a comparabilidade de resultados&nbsp;&nbsp;newslab.com.br",
-      "sources": [
-        {
-          "name": "newslab.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ESzBEOEN1bkphaE1wWnpyNnRvZ1c2ZnA3YXNVcWRLZUxZT2ExNW1XS3lxRjk5bE90eHdKZnJtYzVmZ3FDTTRqVFhHU3EwempINkpVYk9WOTI0UUtCcnNiVG1CSk13UQ?oc=5"
-        }
-      ],
-      "query": "vírus da hepatite C"
-    },
-    {
-      "id": "2e673387fe1f",
-      "title": "Carga viral da hepatite C após o tratamento: resultados de RVS12 - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-23T18:08:20+00:00",
-      "summary": "Carga viral da hepatite C após o tratamento: resultados de RVS12&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXQ5NmV1cFpiM3FTbi14MHhRdDhMMFVWNFNpbnNDMmNudWEyV3E0ZlpNdGZKV0tFTThWd2Yzbng5ajdSVEpTYlJWZlBKWDRMaXNLN1NVdEhXd2drRzBPelBYWHlkMnRVQmlIR3d5S1RzTEJja0N3Q1JHaDFZNzJ2ME1tOXNpZW5VVFFmNG9URldocVFBTXc?oc=5"
-        }
-      ],
-      "query": "vírus da hepatite C"
-    },
-    {
-      "id": "89469b1883ae",
-      "title": "O CSIC desenvolve um biossensor de grafeno para detectar uma proteína ligada à sepse - Demócrata",
-      "published": "2026-12-22T10:34:29+00:00",
-      "summary": "O CSIC desenvolve um biossensor de grafeno para detectar uma proteína ligada à sepse&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0JUbURfWW1la2xDMDZ2OW5mdEZESXFyWFdPUXZHcUdlQmpSNmZvMlp3RjZSUzlYeHhYTDMxeHd4eFFXUDBaSENrQy1sMXU1UG82cnlaQ3NHdnFfSEVKZmRtWmVadmZoVTBSM21VM1dyTVZtWjdVWVRjMm8xZDF3NjVLcXZ2Z0c3VmNuYkNfMURqeGI5WXlSckJ2UmlwNFFvVjJMekxYWFcxUWxRdGs0dVBsYjV4VDVSQkQ40gHAAUFVX3lxTE5Pc2JKeklqTXFpQmVpSjc3dHNiYThZZUhDMHY0QUdkRWF0cEFZcDFTVmFMUnFpaldYd3hvQWU4eFpfc1prOE9kWlpYNlI0QTJUemNuTUV0bjBuQlBDTnNLaDRqejJiekRFamtkWDZtOGltc0NfbVFhWFNEVEE1Q0dHdlJLd0dHZDVRRU5lOWJkM1VXZTJ0LUdnQnA2ZVg4NUVKbGdJcjdlYk1NMXpBNmh2c2doa2VRdlp3QlNieWtoQw?oc=5"
-        }
-      ],
-      "query": "vírus da hepatite C"
-    },
-    {
-      "id": "a9d012947e8a",
-      "title": "Influenciadora Kah Felipe morre aos 36 anos após luta contra câncer e doença rara - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Influenciadora Kah Felipe morre aos 36 anos após luta contra câncer e doença rara&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbzdYYnhZZVJHaVZlOEZocWR4cGhlMnJ3MFplUWxDZ3llc1RZV29LM3FPZ0FNSkVfNnRPcmd6YlRiLV9Gc3I3N2xUdVBQR05nZEZ6UHNlRlVkN1RyZy10cFZqWGpyRlVGRnBOTVBEdDc0ZjRDdEZ3eGM4STBpTlBmMVdZdC1qMVA1N2laek5hcUplQXlxUU5kVThlTXJCaU9JV0lUMUc3bEhxOTVyNy1BQnNtU0F6OHJnY2tTbk1KTllQejR2b2dGT0FGSDJXOEEwM2NKTXZDbVFyaHRiLVBvUEdDaU5OVFYzS0R4dExoVHQ5ZmpuZTR5SXpiTHJkdXIyUjFfRmNhaFBlX29ZdEZMQg?oc=5"
-        }
-      ],
-      "query": "xeroderma pigmentoso"
-    },
-    {
-      "id": "3e4e296a61d3",
-      "title": "10 doenças raras no mundo: o caso Lito Sousa e o desafio de diagnosticar o que quase ninguém vê - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "10 doenças raras no mundo: o caso Lito Sousa e o desafio de diagnosticar o que quase ninguém vê&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaVBLNENEZWlwdjlBX1NCZmJqSFJnWW1NMXp5NlNDNjR0Mm9xOTlxNkdaWmNaclNVQ1F5dl9fcFZyRHJocldwcDNnMFVNb0ptdkJXay00VGVwRC1hTWR0bGdUbEVKTXJXV2JJS2JUM2tPaWpGWDhfSi03RmVtcElDWFpNSENCY1ZkZU1PbHhFUk1BRjVsQlY0RlAwU1BvWElMaDBHMW1OejJSU0ZIRWE5YlNjM3ZYaXVkcU9NWWFZdmJJc05UdmdUNUdnX0ZkekNqSDNDaXBQM0ZQSjY5R3cxZ3hFR1dZQW4yOVk4MXBQaWRoY3dOMThiUmQ4dFdwTWpiY3RlQWRNOF85WTJReXhDSWEyOEIwNzJGVE54NUJMN1UyUQ?oc=5"
-        }
-      ],
-      "query": "xeroderma pigmentoso"
-    },
-    {
-      "id": "6dd8acd931e5",
-      "title": "Secretaria da Saúde alerta que o uso frequente de anti-inflamatórios sem orientação médica pode irritar o estômago e provocar gastrite ou úlceras no trato digestivo - Olhar Digital",
-      "published": "2026-12-28T15:17:00+00:00",
-      "summary": "Secretaria da Saúde alerta que o uso frequente de anti-inflamatórios sem orientação médica pode irritar o estômago e provocar gastrite ou úlceras no trato digestivo&nbsp;&nbsp;Olhar Digital",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVFVOWlZua0RlNlJpaUNIZDhyV1ZmN3VhN2czSnVFMXRjanEtZWJHNV9zQ2RLdDBnZEx5SDFtN1VqelA4Q1RBODhXUnQ2bkRiTFJPaVJqUFoweTNyejJyMEFKOWZKSFZIMGJ2VGZSZzE3RUk2QXUxWWJtQlBqNkxnV1BzNHg0MXlqQmNtZC1WRlNLUlZXaU83ZXVHVHlFV2FOcG1UeGVtcUNXVXZhSnJJMkNVS2E3ZmUyajlQRlJLYVAzdzdVcF9ITGxXaTk5XzY2WU1NaW9OVzk0MXZoeGtCaHhqSUMwNTRRa0xGV294eHVDZDhWdHdhSXlJcldubzVfQVBiUDN4ZExpMVdWWkVfck1KS1F3UmZMRWJPWkZ2R0RBaVNqSXBrOHhwZkFBYW5IVWc4TzQzUHM1RWFzMXc?oc=5"
-        }
-      ],
-      "query": "úlcera gástrica"
-    },
-    {
-      "id": "d88fc8b5995b",
-      "title": "Analgésicos, antiácidos e remédios para ressaca: veja os riscos da automedicação no fim de ano - O POVO",
-      "published": "2026-12-23T21:05:52+00:00",
-      "summary": "Analgésicos, antiácidos e remédios para ressaca: veja os riscos da automedicação no fim de ano&nbsp;&nbsp;O POVO",
-      "sources": [
-        {
-          "name": "O POVO",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMjAzOWlCRWhsY0RmUU1SelNHYmlicEw0V00xUDZ4ZUFiVEVvdnk2SDFwQ0l4N1dfYjQ2RjVtaUd4UWlObVp2Rmc5Sk1pREVxb3JGMWkxWnBzcE5XUDB5LVFVbXFMR0s4T2VNQW5iTVU0MXVzVVF1YXlJb0JoV2E2Q3lnc21ULVVZWjNXLXFGMEE4MFlaRHVfNGR3dEo2cFVyMkl1VW5UZHRfNS1SZ2d1U21MUWx2emxBNmRCaEpNWlo4LV8tYk1oRGFnTUhFcUZ4dUMyQ0QyWjN0MG9RbnVGRlE3aw?oc=5"
-        }
-      ],
-      "query": "úlcera gástrica"
-    },
-    {
-      "id": "0cd34ed94270",
-      "title": "Nacional: Homem de ações e poucas palavras convence País - JM Madeira",
-      "published": "2026-12-27T16:00:00+00:00",
-      "summary": "Nacional: Homem de ações e poucas palavras convence País&nbsp;&nbsp;JM Madeira",
-      "sources": [
-        {
-          "name": "JM Madeira",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhGOHhBcTVid0xwbzl4dUpzNmV0MzNUY3h5bGpWb1Bybk9FZXEyMV9PTEd1S05la1Fud0FDM0pTX01jSllNbGRfVUEyYlpwNlZLby1RcjFXRlJWRmdaTVZMTVh0d0V4YmIxcjlQeXZsblRMS0lNeEtBNUFTeTh2Mm54Zmo5NVJoT1h4cnJRd09CU0NtMGlzVVNrd2c0QUdiRXA1czZadktSZTJ6anVaSEdZdVZyaWlxbEE?oc=5"
-        }
-      ],
-      "query": "AVC hemorrágico"
-    },
-    {
-      "id": "cf2651ca0ca3",
-      "title": "Note que certos grupos de doenças apresentam maior risco durante períodos de frio intenso. - Vietnam.vn",
-      "published": "2026-12-26T07:51:40+00:00",
-      "summary": "Note que certos grupos de doenças apresentam maior risco durante períodos de frio intenso.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2166f4cce22e",
+      "title": "O setor de saúde em Ha Tinh tem como objetivo fornecer assistência médica a todos os cidadãos. - Vietnam.vn",
+      "published": "2026-12-24T13:20:02+00:00",
+      "summary": "O setor de saúde em Ha Tinh tem como objetivo fornecer assistência médica a todos os cidadãos.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVhpOUxLZDFDd2xYR1UzYnRrbHpkNEZqcThWckZjdm9HWGk2bHM2N0ViQmJTWTVuQVd2UWpoRXM4blZBdFBfWTB1TklQeGZCcDV6VGY3WUhvblloaHpoRGhtd2pYSERubUhzcUd2VGM2V3BVb1RtQzdmNEJnSlRuQXNyMWM1cWFDZzdzaXBLYTNVOVVmazN1S2ppU0ZGV0x0dTJFZmdR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFhBYlFXeGIxN0V6TlFLOERidXFITkJ2TlZaQmE2SUhHYUFzaExwMndyQ0V5VGdvcXd2QVVPeWdYNXhRMlN6QXp1d0t4ejBGalA3d1J2MHhHaHJWaXMySmhYMG5RN1RoTWxkanJWZWJQSFlmQllDbGNyX1A1TXpKdXFVay0xU2dFQ2o2STR1Y2ZZcmNx?oc=5"
         }
       ],
-      "query": "AVC hemorrágico"
+      "query": "meningite meningocócica"
     },
     {
-      "id": "7e9d3fd445f6",
-      "title": "Corrida contra o tempo em emergências neurológicas - Vietnam.vn",
-      "published": "2026-12-26T03:42:03+00:00",
-      "summary": "Corrida contra o tempo em emergências neurológicas&nbsp;&nbsp;Vietnam.vn",
+      "id": "0b70d570f704",
+      "title": "Menopausa pode acelerar o envelhecimento cerebral, mas a terapia hormonal pode oferecer proteção - News.med.br",
+      "published": "2026-12-29T19:09:01+00:00",
+      "summary": "Menopausa pode acelerar o envelhecimento cerebral, mas a terapia hormonal pode oferecer proteção&nbsp;&nbsp;News.med.br",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53c3l3WUFEdWdpZnRSV0lzLW90X1EwdUNhaUdhQVpwaWg2NUZVa2FibXRzSFcyT29wX3JwVWxWdGkzYnNXcVIyT3RKS2JFaGloY0hLQ05RWlI3cnpmWkdkZklrT3NXb0FndGxIU3U2QzlpY3hwQXpiaGM1cl8?oc=5"
+          "name": "News.med.br",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmNINi1TR0ZQdGY4RFhOR0Zsd0haMFpSZDdLWVdiZUlyMHNrRWNPN203OV9MdlItV2pERXJqLXEyM2czT2c5eW10dGNES21ncUZEMlk3LWJGbHVkZmNCejh3U1BOYi1TUjk1d2NHOExuNGZnci1OVzZBVk5peUtqTG5wel9jMjQ0UjdES2JJYk1qQU9DNW5pU2h0ZEYyX3hBbnVqdzYzYVA2WjQ2a3NfLUQ4OXAtR0FzOFN4MDJFZjlTcUU?oc=5"
         }
       ],
-      "query": "AVC hemorrágico"
+      "query": "menopausa precoce"
     },
     {
-      "id": "fa6128f2f639",
-      "title": "O clima frio traz consigo 5 condições neurológicas perigosas que exigem tratamento de emergência imediato. - Vietnam.vn",
-      "published": "2026-12-26T03:40:14+00:00",
-      "summary": "O clima frio traz consigo 5 condições neurológicas perigosas que exigem tratamento de emergência imediato.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0dhNWVPdm5Db3M3dThYTXNfUllJWHlHOWNrc1dKeG9EdEp4ekltU3VkTzBMbng5MjZGQkdGTk9MRVJRZExBWG0yc2ZDTTJBUU4tR1czV3RkSklMaWpDOUN6TndOSU1JODlvYTgxY1YweW04MXhjLW5kSTBhT1BuaWo2TQ?oc=5"
-        }
-      ],
-      "query": "AVC hemorrágico"
-    },
-    {
-      "id": "579acef048cd",
-      "title": "Cantor potiguar Getúlio Marques é sepultado nesta sexta-feira (25), em Natal - Ponta Negra News",
-      "published": "2026-12-25T17:51:45+00:00",
-      "summary": "Cantor potiguar Getúlio Marques é sepultado nesta sexta-feira (25), em Natal&nbsp;&nbsp;Ponta Negra News",
-      "sources": [
-        {
-          "name": "Ponta Negra News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjJsbDhUandyQUpfRllNX1hvZm5vemtMWEFVTmdpY3kwaWkwcXA0UVNHc1BFRGFnYUR6N1Itb2Y0LVc0Y0UzWHlkNFlja3U0VlJVdXV5Zk53WGlabVRXMWR6bU0yZmJDcDlhVmloaWZJSXBYdW1JbkI3Wkh4akFzUFJ3QzVEQWhVTVJJdVI1cUYxMFlBYmfSAZsBQVVfeXFMT0lTN1JyekNLV01EaVY2MzJ6ejA2bEdxRldyWmpZZW5xdzRzZVpydXZZWnF1Wnp2WkpzbW1saXY5aHU4bmlfQnBtNVg5VGlEWjdUVzZNQlV3RzdiNkdOQmx2bUZ2WkhneTZYWVRoMnRhblRvbmUzVGV2WE9TUzRrek45cVBPQU1fQnVJbWk2NU9sMkE0REkzV0hYSEE?oc=5"
-        }
-      ],
-      "query": "AVC hemorrágico"
-    },
-    {
-      "id": "4b9f06d2f37c",
-      "title": "Morre aos 76 anos o cantor e compositor potiguar Getúlio Marques - BNews RN",
-      "published": "2026-12-25T17:00:32+00:00",
-      "summary": "Morre aos 76 anos o cantor e compositor potiguar Getúlio Marques&nbsp;&nbsp;BNews RN",
-      "sources": [
-        {
-          "name": "BNews RN",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUpjOWg3OUlZX3FRSlNJbUhFMlowQUpobDVVTE95X3p4NWNlbDFXcGRnbFF3OFZaSEtyMXh6WlM2VG9xVmlZa2s4amRlUkJOLXVzYURNUE9qSHdveXAyaHloSWtVTXdENllyR1NqNjZpcEt1X0dsT25DVmNDb0FsVDM2b2s0NGd0UXZKUzZyTzNUSUFTWndld3drQkwtdnJHTlRrQzRuWGRJWENNSDQzdUZvVdIBuAFBVV95cUxOSkFTN1VuOGRNR0lOeXprUl82MWdkS3lFUkZhc1BadzJDNDJ5TXF6N2gwcmZ1S29hLU1ILU9xODdHd0NZX2NHeU5DOV9uN0huekpWYmRQT1RqWWU0OXF5MlRnZjFhb2pHZmVUX1d0WUlranhrY01oc3JHUTFCckU5Y0lGME9PMFMtY0xhU0F4ajE0d05ETkx3bHZxRnJoYzVFQWdvOEJZTmxTSjFod0s0ZmRHeWFEVHFP?oc=5"
-        }
-      ],
-      "query": "AVC hemorrágico"
-    },
-    {
-      "id": "4ed1d493bdf0",
-      "title": "Morre aos 76 anos Getúlio Marques, cantor potiguar do sucesso “Sabor de Tutti Frutti” - Portal 98 FM Natal",
-      "published": "2026-12-25T14:06:00+00:00",
-      "summary": "Morre aos 76 anos Getúlio Marques, cantor potiguar do sucesso “Sabor de Tutti Frutti”&nbsp;&nbsp;Portal 98 FM Natal",
-      "sources": [
-        {
-          "name": "Portal 98 FM Natal",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNnhmdXIzVVJEWnBLUlVDQWlmUDA4cVFUcjJObmVsZ0dqQlVsWk5Bcmw1b1pKcFAxdmlYWUNCTzhIYWFPM1VOaGZHcXZnLWxYNE82VDRIYnM2QnpvdVhVYmtkWURscTdlWnFUQmllNl9FbldRRGVjOXZaVkNqZWRwblVRTFVCeHdMMWhoMlJZeFJQRXNZVEdfaA?oc=5"
-        }
-      ],
-      "query": "AVC hemorrágico"
-    },
-    {
-      "id": "cd96a322f244",
-      "title": "AVC em jovens: sinais de alerta e como prevenir - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "AVC em jovens: sinais de alerta e como prevenir&nbsp;&nbsp;Terra",
+      "id": "794adeff5ef1",
+      "title": "Menopausa precoce não tratada aumenta risco de infarto e doença cardiovascular - Terra",
+      "published": "2026-12-27T14:08:24+00:00",
+      "summary": "Menopausa precoce não tratada aumenta risco de infarto e doença cardiovascular&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd001WHFqUTdpQlM3OHc4REZXNmlBZm5rOVZuUzdjNVp5ZjJTZ25rLVJWaHFQUXdjaUFVek80RXZrNGk0VDczWldxV0NrNTBZamVGdU9IVjlXX1E2VWFTbndENFUyVzh5M1RSeTRKVUJXVU5VMUlxdm43QjVUYUtWVktoLW42bS1SaDZ6OXB6ZVhiMzRGVFlnYVY0U29yTGp1VFk0NUlBSW5RVmVucG05Yzk4TlBLU1ZlZ2NHNHV6b3V2YUQ3TEpDemdZQUN4SVA2QmtsUFJFR2ZpSHBrVWVLSVRB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXFXQkhhd3hUeE5NTkVvMUNGdm5OVXF1NW94QmZfQmVYNTRZY1E2RE4tQUx1UUxVYTZxSnFHczhWbTZJWFdxcE4xeXVqSEZ0ODBnWmJSNExHSlJZc2ZzQXFMbS0xU3RGcFQwR3VoS0hnLVNvaktFWEJldHZFM2lldGxQQWlqUW0tWG13UEwzYVJOYjBJSzN4YksxTzZoX1hJOThsamlLelVRMVc2Nl9tbXhOamVOVVFLYzlKMGN0eFlpcTQzUXVPZHhiZGg2eHdlWS1palhvSEt0dkpiVi10MVRvcnY3N0ZnR1pHaEVEd2Y3WkZlLUFjNkpLLUVDX1FhczVPU1FxbXpYMXBZ?oc=5"
         }
       ],
-      "query": "AVC hemorrágico"
+      "query": "menopausa precoce"
     },
     {
-      "id": "85f9b7e8dac5",
-      "title": "Novo tratamento para o AVC diminui chances de sequelas - Terra",
+      "id": "288fd75d4c82",
+      "title": "Corrida aos medicamentos para a menopausa provoca rutura: conseguir receitas médicas é o novo desafio - SÁBADO",
+      "published": "2026-12-27T08:00:00+00:00",
+      "summary": "Corrida aos medicamentos para a menopausa provoca rutura: conseguir receitas médicas é o novo desafio&nbsp;&nbsp;SÁBADO",
+      "sources": [
+        {
+          "name": "SÁBADO",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWJoQUl6SUk4UDFadzR4RFpFVDhJOHpkVGY5SGh1ajdpYUxSb1czbHFRRlFMRXBSTHV1bGlYUFp6bWpfenRrYnltU2RuQTRnMWY4akNpNExTc1VXUVp1TWxPd2RCVHVXMmRaUVpUTzBYdFRtMTE5eDJCb25jQ0Z2N0VJLWlDdUxIQUNDdUo1OWlkSWp4ekg3ekxneXM3Zkh3YnhHekdlMXQ0NEV5T1FnNUlyQU4zTG1OVmZybWZRSjBFbTZkcHUxQmN3QjNlX0xCMDFTOWpvanN2bHhHOE9Z?oc=5"
+        }
+      ],
+      "query": "menopausa precoce"
+    },
+    {
+      "id": "7b185a0bf421",
+      "title": "Juliana Paes explica adesivo no bumbum e expõe desafio aos 47 anos - OFuxico",
+      "published": "2026-12-26T12:02:00+00:00",
+      "summary": "Juliana Paes explica adesivo no bumbum e expõe desafio aos 47 anos&nbsp;&nbsp;OFuxico",
+      "sources": [
+        {
+          "name": "OFuxico",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWxBUGRLWC1QQ1Zkcjhzd08tTzlNcGZMY2ZyZWRDSmdtQnRySm1LRENrMTlWbUU0Tk5UalNZZE95TlZQWnROTkhlTHhhVVNTSElSX2VwR1pHQTdIaHF3ei14SllkV2VQWkEyTW4zVVhBSmw5ZHcwTlF3ZDlsUF9iNWM5UWJBQlJTNll3SUxOWEx4T29KdXpuZzA3TmtlRWxv?oc=5"
+        }
+      ],
+      "query": "menopausa precoce"
+    },
+    {
+      "id": "f45bbdf6b061",
+      "title": "Retrospectiva 2026: as notícias que marcaram a saúde feminina no ano - Globo",
+      "published": "2026-12-26T09:00:01+00:00",
+      "summary": "Retrospectiva 2026: as notícias que marcaram a saúde feminina no ano&nbsp;&nbsp;Globo",
+      "sources": [
+        {
+          "name": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN25udzBFdEQ4ZTMxb0RRY0VZdGlLQ2JPeC04eUlJT2c2RmJNVG8zb1NheW4yZ2dFYmVoY01tZGFyNDBCT25XeTF1Y04zMEMwV2hjbUZadFNBTUQ3Mjg1ZkhYX1A5Rkg0LXFkNUZ6WHNLOG5EQ3Qzd08wOTA5clFGeGJZTFNOMG1QU1draXRpUjVKdDRkSE1lZi14eVJJU0swZkotRFpwcW1jZXVkX3NRNGt2QlhpdlY0RWdGVThoa0RNYzV5NW1MNklLeG3SAdsBQVVfeXFMTVFIRWl5dldEU0lBenNTZ2E1UUFJVS1QT3JzcEdMWDdUbXY1bXVIZ1ZESHE5ZjZYRFFSanBDYUlLczFKQW5oNE9MWVJnVDRmbEcxd01yQy1nZ3ZUdkxIcW84OFhYVDlEMG92aUNQN3R1clhieWRGZjFtZEtQZndvWi1rVWo0TlNIY1ZKdnhMWmJ6ZGlRbnZtNDZBN1lpXzNUZXlWNzktRk5hYUtTTDJOX2pMaFp4RmVMRmtWcHpVUUYyTTlGajh2dzRVSXlqQUctVlpqemozdUtpVFlz?oc=5"
+        }
+      ],
+      "query": "menopausa precoce"
+    },
+    {
+      "id": "64ded6e3479e",
+      "title": "Menopausa: ginecologista revela como encarar o climatério - Terra",
       "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Novo tratamento para o AVC diminui chances de sequelas&nbsp;&nbsp;Terra",
+      "summary": "Menopausa: ginecologista revela como encarar o climatério&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQW1sX2RVV181QmQtUFA2R0E4Y1c4X0owOUNSTVRoUmRHZ1VYV1U2MWcxcVU2cFJVTWN6YUowZEJMRnp1dXhXbHUwVTlhOVBXa200aTRwSURnS1lZajJ2LXNxWE5EOUdYNkdqZU5IVzE2S3I0MDhYTVZXYzRwcUl6TWRuVUNoa3BpWXRjTHdhSDRUa0diaHd4RDhoc0VzTVVqWENzQ1l5Vy1iNUxDWXQ2Z1JVOGJuUC1tZ0VINWdJNHJFRDcxUWRuelNDblpaMFdOQy1OM2dPdDN0clJKNE4tWExmLWgtVmpTODRkQmRqdGhJTW9LaHlwRmZtaVN0TUN2c1B6ZWUwYXU2QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVGJfYk5vcFdPZTVlemc0S3liMEQzT0hSRG40czZfTk9aVUs4LTZJRDRTU2NKektPU3h6Y0ltSXRMdDFUQnVxM0c0c3g2enVMaDlnQU9jMmhjQlUwdXFzX1FpdWFudmprUFFZVlBScVF6dHBvdVZQVHphbEhxM1VDd2Zxb3ZFbVJoTXVSWkVaRUhvNndnX19HRkVUa1J3by1GbnBHUGdJWENEeWowOWlXdUZoZEgwOWc5QXgzZXBOb2FpUFRHdjllckpWVmJ2Sk5WdEZLdGxSSGNLcnBtMkx2TGhaSHlOVWJ4Z2dmWWdfMA?oc=5"
         }
       ],
-      "query": "AVC hemorrágico"
+      "query": "menopausa precoce"
     },
     {
-      "id": "5cfb4c7cfc8f",
-      "title": "Brasil: aeronave da Polícia Civil leva em 14 minutos paciente com suspeita de AVC a Chapecó - Prensa Mercosur",
-      "published": "2026-12-29T04:03:07+00:00",
-      "summary": "Brasil: aeronave da Polícia Civil leva em 14 minutos paciente com suspeita de AVC a Chapecó&nbsp;&nbsp;Prensa Mercosur",
-      "sources": [
-        {
-          "name": "Prensa Mercosur",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzBSY0llZXh4X3RFbXo0bU9hVUFjdlVWMlFRQ055S2tOcHVTbU1TRVQtME5RcktuaHMwekp4V2xtajZqWjVmOWl0YmpSVEtvalJidzZMeGJJM1hzODBLR1Ewbm4tbmVWeVJURHYyUnowd0xRaDNCTUh4SGRSMWxPLV9sWHVfaTJKU3JtaUZ4Y2RxWVFzdm1DTnpyMk5pOE1UWEJ0cXJ2VkhlbVdhTlRPRHlQUVUwYXFNRVZYMFRQRXZkYzdvQTBNUA?oc=5"
-        }
-      ],
-      "query": "AVC isquêmico"
-    },
-    {
-      "id": "98fff927254a",
-      "title": "Homem com suspeita de AVC é levado de Modelo a Chapecó em 14 minutos - Rádio Centro Oeste",
-      "published": "2026-12-28T23:29:21+00:00",
-      "summary": "Homem com suspeita de AVC é levado de Modelo a Chapecó em 14 minutos&nbsp;&nbsp;Rádio Centro Oeste",
-      "sources": [
-        {
-          "name": "Rádio Centro Oeste",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDduSkZyRV9yZjVyVzBXdEk5U01wdzBCWlZUaUdneTFOSkxEbGIydWRZdlJmenc5Y0R2VkowdWFySGVsOTVKMWJvamIycDhhT09RMV9qTV90WHJHTkN6NHhJc0k4THhXcGtZVGF3SURkejJjcXk1dWxTdDZCQVdQSWZFam8tNnBmUFM4dW5OOVp5RnFVbm9ydkRJcFhmWndrT2o1a3N4eG9vZw?oc=5"
-        }
-      ],
-      "query": "AVC isquêmico"
-    },
-    {
-      "id": "a6b40b8ba996",
-      "title": "Paciente com suspeita de AVC é transferido para Chapecó em apenas 14 minutos - ClicRDC",
-      "published": "2026-12-28T20:29:05+00:00",
-      "summary": "Paciente com suspeita de AVC é transferido para Chapecó em apenas 14 minutos&nbsp;&nbsp;ClicRDC",
-      "sources": [
-        {
-          "name": "ClicRDC",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWR5WWpGWTRzV0w3bTAwMkdGSDNqalVQaHctTlF1SWRlZWZSWEUzVkhJWU15dUFsOUJ5ODBVTGR2MndTSnpEMF8zWFJMSDNxZ19NLTd0VXJQVXJQdGJlbWpRMDZmRnBWcS1lVGpDWVpOY0hvSlk4eUp4ZFo2dWtzNV9EUzZLMVFEbzJyUHNPeXZLTXZYdkRkMFJCMHlpNWgxZFJ1WjQxUVFoeGlKNHN1RDJiLUNoT1JCUWc?oc=5"
-        }
-      ],
-      "query": "AVC isquêmico"
-    },
-    {
-      "id": "761ad37182c6",
-      "title": "Homem com sintomas de AVC recebe alta de UPA e é internado após diagnóstico em Camaçari - Bahia Notícias",
-      "published": "2026-12-25T01:00:00+00:00",
-      "summary": "Homem com sintomas de AVC recebe alta de UPA e é internado após diagnóstico em Camaçari&nbsp;&nbsp;Bahia Notícias",
-      "sources": [
-        {
-          "name": "Bahia Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa25TWGxqZUZrSnE3V2RKYWtUTzJNSFVPLVFMLUNRMl94ckNuRVZQajFzQkZ0OUpMLWlZdjhCQmd0eDk2dVBBSmVfRXZaa2dvNWVQSEdqNDJhWXN0ZTRibTFPRW5GV2dOU2lWX29iNzAyU19tbkpkN2F4WVVZcVZGdzF2M0hWNVhRUm9ycmk2eWVHb3hFR1czT2JvQlc1NUpYVlFvbXdSREF1MUVDem1POFN2eDZMZm5KS1pzRjM0RUtSYUNBNHpyUE9SVFU1VG4wSi1hdTBFR0xQc051clE?oc=5"
-        }
-      ],
-      "query": "AVC isquêmico"
-    },
-    {
-      "id": "5336b4011d23",
-      "title": "AIT: Sintomas Temporários Podem Indicar Risco de AVC - Terra",
+      "id": "db7f098c057f",
+      "title": "Menopausa ou climatério? Saiba a diferença e quando repor hormônios - Terra",
       "published": "2026-12-24T21:48:33+00:00",
-      "summary": "AIT: Sintomas Temporários Podem Indicar Risco de AVC&nbsp;&nbsp;Terra",
+      "summary": "Menopausa ou climatério? Saiba a diferença e quando repor hormônios&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSDl3TkVqVjh5dUlDOG1aQlkxajlYTmR0MmZ1MTJBcjdHQkhaWVVuR09ZWGVfeWU4UzVJWVpKRklLN3d2Mk5yZVhUQ2RtUEIwM1dqQmRnNGIyb1ZZQXJ2ekVPaVU1c1NfbjBobmFJR1l4X01DUXJiNzh6QlFmQl9fREd2VkxtMHh6eDk0WGFCVjdZb2xTX0FnNlhESmVzeERwNEo5OGNZOXlHMllwZkhhdDRBSXZtWjBubDBFSnR0anJXS1pIdGJiWnU3bUk5UmU3bjNQcFVkc2pTUGRFZ0hGWVRrdnR5c3Bq?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMzFKVHNUZm1VWEUwLTBYS2RQcHVQajZEVEhiYkVkOWN0S1FDUkF2VFlTR3lNOUV5YVJRZEtfS2VqSkdzc0pYUFhTbUtyRkRlOVQ0QkpkNW9FQW1ldThPclg4R1BrQ3RNTTZUajBoV082RmlYYXdpbHp2SmlFQUFhWnlJamNMU0NrUXdBR2o1TDI5MkszSlhwX2pmOWRMc2pvQnA4MkxtMkZPVEFOVkNfN1ViVzdGcU4xMnJQUkxnTXpKanh4MmNrcEVTbFRNeFlEQVZ0RUZ3YVRYTm40VWlaWmlPanlGRlk2Um5fOTRVSFQ3bmFVd3lCdnEzWlc?oc=5"
         }
       ],
-      "query": "AVC isquêmico"
+      "query": "menopausa precoce"
     },
     {
-      "id": "e144b7bd4ecc",
-      "title": "Ophir Loyola reúne 76 participantes em pesquisa nacional sobre genética do AVC - Belém.com.br",
-      "published": "2026-12-24T12:41:39+00:00",
-      "summary": "Ophir Loyola reúne 76 participantes em pesquisa nacional sobre genética do AVC&nbsp;&nbsp;Belém.com.br",
+      "id": "2484a585adea",
+      "title": "Tabagismo é doença e precisa de tratamento, diz especialista - Terra",
+      "published": "2026-12-24T21:48:33+00:00",
+      "summary": "Tabagismo é doença e precisa de tratamento, diz especialista&nbsp;&nbsp;Terra",
       "sources": [
         {
-          "name": "Belém.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFJVRmYzS3plLWViRzM5TTViRUZKVWVPXzR4QVFFWWxmT3FwQmpCand4WGpMZDNzQ1Y3VkdTNmQwVzBzak44YWNJQWpjZ1MyZHlPZk9iZm1haENMQTlBYUlkcnBUS2dLdDNJZHZuWDRtUFR0blhGLVNtM1FCLWJrZE9yT25pclR2S2ZTZHBST21OUEdDVWdVc2dVR3k3MDhud056anlzaXRoNjlpbm5xSzRWSQ?oc=5"
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeTBGbW1GSkJzXzVKOXFtOU44Q25IaFZJekZ3eHZ6cWtxanp1MW9qQnpfZUhCZzJjeXUwYWxVSDdfczFWaUZRVUpLVF9xa2syMkFrWV9hRGd6Zzk4OWwtazh0eUJUNWpjMVZYS3BiOC1fN1JBYkVwTkFfaHBPYlVQOXUyaEE5dkYyT2FnWnhET1Awb1R5RWFjUGhiNDgwUWg1VkFtRFFKRkRzZXZVSXhMNHRrSHVQMTc0V3lCOUI4djRXZ2hVQnZFTEhiSHFBOEtLbjZWZWVtald3bWhVZXRPeEpkTGdyUW1ZT0xBMGhCYmNwZXc?oc=5"
         }
       ],
-      "query": "AVC isquêmico"
+      "query": "menopausa precoce"
     },
     {
-      "id": "efdffd24e2a9",
-      "title": "Elvis da Amazônia está vivo e permanece estável após AVC - DOL",
-      "published": "2026-12-22T20:15:18+00:00",
-      "summary": "Elvis da Amazônia está vivo e permanece estável após AVC&nbsp;&nbsp;DOL",
+      "id": "2d6d194670ce",
+      "title": "Nova diretriz alerta para riscos do álcool e da maconha ao coração - Jornal O Sul",
+      "published": "2026-12-23T21:45:49+00:00",
+      "summary": "Nova diretriz alerta para riscos do álcool e da maconha ao coração&nbsp;&nbsp;Jornal O Sul",
       "sources": [
         {
-          "name": "DOL",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGJ1VEctcFB3V2lNWmdyOXhad1M5dUhON2dqM3N4ZVQ4a1Y5NlNnZWV5TkJSZzJZdWVwSVRmSktyUDZRS3AxTG90TVBVdkQ2WVNLanhpQWRuLXdsLWxOdjRoWEE1Wlhjcm9nRXFlTHRkbDNHLUdlck1zc04tTFJEeVppeUs4S2E2RXpISEhwcThIZnRqRXhySm5rUVPSAaQBQVVfeXFMTm9sQUUyTkdFNEhEbEotZVVFMTgwbzY0c01LWnN1N3NqQ2V4bDNod0lUVTJkclpxZmNqZjFIZkJUeVhFRjFndlpQVjg3SWhnUzhUMXF1VThkSTF3bWhsRzJidkE4R3JfUW1SUEp2cWxqb3JzOXIzM0k4emdZT0lxdEF1bGMyU1Fvbk9JWV9YZHBBc2hyeFNTWE0wMHpoOC1uYVlBN1Y?oc=5"
+          "name": "Jornal O Sul",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHZ3dmc1N1pJb05wVUtHWGg5N3BEUFdfa29QLVlYVExNaGRlN1ppRXlsN2ItSTRzNDZPRWhfVnBWZnNXYmRhaDBwaGNtLXNzbVBMRHY5QUdnSlhDZHAxRUR2WVRNRkxDSU5LQ2dOamd0VHNxdU1HWlFHMzhaMVJiZ3hjY1dSSS1QNHl4RURJbGFZMzNXU3fSAZsBQVVfeXFMUGNuYkVMOFVEVUx5aFJJRmtpNEdyV1FqdXhwMG1rMmx1c1BYYjFqeUhJUlYzZkFyOWpmaUxvZGNpQ212dlN1X3RrYjgybWl0TkYyZ2w1THhYLU9JalBraURIUGV1ZGs2blV1MnVlQmlZVEsyOU9EbFhDTHJldFAxbWdIY19VemI5Sy1JX21vdzl2aHJxNG5QdU4wc00?oc=5"
         }
       ],
-      "query": "AVC isquêmico"
-    },
-    {
-      "id": "b7424e7c2ef1",
-      "title": "Elvis da Amazônia, Hely Pereira, continua na UTI após sofrer AVC isquêmico - Diário do Pará",
-      "published": "2026-12-22T20:07:16+00:00",
-      "summary": "Elvis da Amazônia, Hely Pereira, continua na UTI após sofrer AVC isquêmico&nbsp;&nbsp;Diário do Pará",
-      "sources": [
-        {
-          "name": "Diário do Pará",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFdKNVFoakZ4VWFSaDZ5bGR3SzMxaWNHVHNvRmE1NkJnVXBZd1RCZHp1RGwzbkdaRjNPbnQ5clQyT1FpdE5OMWcxSk91QXJ2dHA1Ym9wM2g3VnFXdmxULW1jalBycUVsTzRXX3hadS1kd3V5aVJabXJhMV95MUlHaHBKR1RaY25pZ0ZWMHp4Z3R4MnVoM0R3bVZGaUJMUU5FLUFpd3NoQ0ZDU1lMLS1VSC1DbHVLdw?oc=5"
-        }
-      ],
-      "query": "AVC isquêmico"
+      "query": "menopausa precoce"
     }
   ]
 }
