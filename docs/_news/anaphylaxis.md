@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre reação anafilática (anaphylaxis)"
+title: "Notícias sobre anafilaxia (anaphylaxis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre reação anafilática (anaphylaxis). 5 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre anafilaxia (anaphylaxis). 6 notícias, 7 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
-# Notícias sobre reação anafilática (anaphylaxis)
+# Notícias sobre anafilaxia (anaphylaxis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre reação anafilática (anaphylaxis)?">
-<strong>reação anafilática (anaphylaxis)</strong> tem atualmente <strong>5 notícias</strong> e 7 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre anafilaxia (anaphylaxis)?">
+<strong>anafilaxia (anaphylaxis)</strong> tem atualmente <strong>6 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «reação anafilática» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «anafilaxia» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «reação anafil
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Atenção para o risco de anafilaxia devido a um prato especial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
+
+2026-12-29
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
+
+---
 
 ### [Tomar um banho frio pode desencadear uma reação anafilática em pessoas com urticária ao frio.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
 

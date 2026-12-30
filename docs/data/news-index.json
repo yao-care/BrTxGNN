@@ -1,7 +1,1107 @@
 {
-  "generated": "2026-12-29T20:20:54.331474+00:00",
-  "count": 1068,
+  "generated": "2026-12-30T07:03:04.339510+00:00",
+  "count": 1080,
   "news": [
+    {
+      "id": "dc8452298e43",
+      "title": "Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home",
+      "published": "2026-12-29T20:07:18+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "câncer colorretal",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hidroxiureia",
+              "name": "Hidroxiureia",
+              "url": "/drugs/hidroxiureia/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3bf6ec11bab",
+      "title": "Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN",
+      "published": "2026-12-29T19:39:00+00:00",
+      "sources": [
+        {
+          "name": "Agora RN",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b77012046d96",
+      "title": "Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa",
+      "published": "2026-12-29T18:40:00+00:00",
+      "sources": [
+        {
+          "name": "Ponta Porã Informa",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatite",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumabe",
+              "name": "Omalizumabe",
+              "url": "/drugs/omalizumabe/"
+            },
+            {
+              "slug": "risanquizumabe",
+              "name": "Risanquizumabe",
+              "url": "/drugs/risanquizumabe/"
+            },
+            {
+              "slug": "ustequinumabe",
+              "name": "Ustequinumabe",
+              "url": "/drugs/ustequinumabe/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f978edf5ebb",
+      "title": "Estudo questiona quimioterapia no câncer de orofaringe - Afya | Home",
+      "published": "2026-12-29T14:16:32+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "554031dbc175",
+      "title": "Atenção para o risco de anafilaxia devido a um prato especial.",
+      "published": "2026-12-29T06:26:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "nonivamida",
+              "name": "Nonivamida",
+              "url": "/drugs/nonivamida/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3b733e8c464",
+      "title": "Um menino de 14 anos desenvolveu abscesso orbitário e proptose como complicação de uma sinusite aguda.",
+      "published": "2026-12-29T04:59:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPejJBeXhEMmxoSWthaDdHb0FGVmdqQTBRTkRZOTBHbDI2Vk9SeTR1NGpGRnQtTzBDaC1BUThONDNZb09haFJDWU9Fa0ZQR3cxeXg4VVJqWmJnTE1OYVRjNllkYmxCQzZaNXFEMEtzcmlTTThEaVhGUTVMejRwN1BpRWs1UldWQnQwM2o4SHVrZ09US0Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusite",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca2cbcb4896c",
+      "title": "Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil",
+      "published": "2026-12-28T20:10:04+00:00",
+      "sources": [
+        {
+          "name": "Aliados Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c6dc026fd34",
+      "title": "Consenso orienta PET–CT com PSMA no câncer de próstata - Afya | Home",
+      "published": "2026-12-28T16:41:56+00:00",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXIxa1ZNcy1JSmd3Q3hjN0NsZmZ1ZzNVZnotRUJOY1pkOFpTRUYxQW5PSmJSLUxBakhSUFNwS3dUazRieER2TTc2TVZIdTJNZFljY3Y3ZEJkbjhlRDBCVFJUNmxBaDB3Nm1MM0NBR25RVWpxUXV6Mk0xbUZYZnp4VGpER1d1clZKbVRSbXJsSlJHcFVfMHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "câncer",
+          "related_drugs": [
+            {
+              "slug": "axitinibe",
+              "name": "AXITINIBE",
+              "url": "/drugs/axitinibe/"
+            },
+            {
+              "slug": "belinostat",
+              "name": "Belinostat",
+              "url": "/drugs/belinostat/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "CARBAMAZEPINE",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "dasatinibe",
+              "name": "Dasatinibe",
+              "url": "/drugs/dasatinibe/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lenalidomida",
+              "name": "LENALIDOMIDA",
+              "url": "/drugs/lenalidomida/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "ofatumumabe",
+              "name": "Ofatumumabe",
+              "url": "/drugs/ofatumumabe/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenibe",
+              "name": "Regorafenibe",
+              "url": "/drugs/regorafenibe/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9893d9c89a04",
+      "title": "O problema de usar canetas emagrecedoras para ter um “corpo perfeito” no verão - Assine Abril",
+      "published": "2026-12-28T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Assine Abril",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aLUROQXduNXJ3OWp3U2dMMTNhNGpOcjNXRjRDWExtUnF6STJmOEdoamE5aWdpM2VLY3N6bk44RkE3cFBCTlQteERNdjVlR1daV1NtMVkxdXJsa0p2WVRUNzdJSVdKQ2M1Z1VUTHk4cHY3WkdpaW1uRHdQc2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f34ba069612",
+      "title": "Fim da calvície? Cientistas criam pente que estimula crescimento capilar - O Juruá Em Tempo",
+      "published": "2026-12-28T10:58:53+00:00",
+      "sources": [
+        {
+          "name": "O Juruá Em Tempo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXZ2ZXlEQS1tWElMaWo4RXgwLUtVODJjb1ZwY0hLZ0RkdXl0ZTVjTE1yVG9ab3JqVURRc3dUWkEzcG1fNTJMLW5YVXpMMks5VnFXeGlxMkI2VGEwSjJYTk9zSjl2M0ZvMDU0a0l5elpKQ0RpUHN6ekhyQXEwbS1VTS1HWnpTbXRXdmFJMG9RVG1UdF9lWW04cHc1UkRhR1BGWkRfd1FNLTZVNjlvUkNNZ3ZQcng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0887db8ad481",
+      "title": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias",
+      "published": "2026-12-27T18:21:28+00:00",
+      "sources": [
+        {
+          "name": "Terra Brasil Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeca5d63179f",
+      "title": "Alopecia: o que é a condição capilar que motivou agressão de Will Smith a Chris Rock no Oscar",
+      "published": "2026-12-27T14:08:24+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPc2xTSTVQMWg4VnlrOWZGRTFsWlFwdXowWHZYUVV5Tm1oeEpBLUptTDNrbnFVazlXaHVrTEp4dHZNT0RITTYzMWFKbDB5dGkyVzJLeTFNMHE1SjA5T0RYbDF3azQxVnhBWk5HanZEam9ILWJTVm5xTEwwVUhHUUNxMzM3SHpmMW9MeGdldDFLUE1XWmNqbm45Q29YSjFianpIU3d1OXlLVlJLcXNUSmFPUDFfZ1JDUkhxU1FudHVuT21rRkRSR25NcTljdkxtS0xydUdvcmloNEs4Q2hpSDVMYkdtY2NQUnBWQWYtRVFFTFktYTBSeGtqa2hXUjV4OC1LYVlnYzhCbUt6N3daQXk1bjNRYlVfVkItOG9nRHJEbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "269377c6dba8",
+      "title": "É verdade que caneta emagrecedora causa queda de cabelo?",
+      "published": "2026-12-27T14:08:24+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHpQVGZ4Y1ZxR1FnWXVvMzR6SDNWdG40X1ZfVWVFdVBUUDZua3NjU3BuNHAtbGs4aVhrWWpxQXQ4UWFhTnFLOV9oSVE5Z0RfdjltQm1aam5JbkwteV91aWI0eTJzVEFlc0JQSzJkcm5hXzNuOElTNndUek9SempyRnF6UFFKTi1SWVVnWnpfTGE3Z3p5VWR0bnMtTTVpY0xIX01KaGQ4RlhGSEFWdnN0bzBlWUhQTHloTUhCNDFnWk1IQktBSlhCdzZVWTBnSkhBMHpYUlcxdDA3QV9iYm1jVlRmX0dnYmZQc1ptLTZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a66d906b953a",
+      "title": "Terapia genética rende 3,9 anos sem crises na anemia falciforme - O Cafezinho",
+      "published": "2026-12-27T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "O Cafezinho",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTllwMWpPaFlmYzNOZGFpODhIN0t5cHdiV2VLbTdmU2c1S1F5d3J3bmQ1b1BjUF9PbjBHYXdRVE1ULUdOem1CRDlrZXJpcnRJYmdNWVdaaWNUdXhPLUF4RklPTExxZXhya2RjYm1Hb0tsenlDQ0ZlaUhPRzR4bEVjdElQT0JScEFMWFRLa2ZwcmV0aDRJZjE1aTh3NWJOalN4UmhZ0gGoAUFVX3lxTE1RWERaaXNsdmJROXdnWUk1QlhlNnBrNl9sYllCV0dfbUNmZFZVU1J2Q2NUVk52ZGV2MWdSX3A3NV9TeFlvbFBJVWxLc0syclJiNzdMazIxanAtRGFOZ1VCaE5KbGg4NENnRDJNZWhrS0xMeG5rcVRCUFVPYU1DWGt5VTdmdWxkX0x6NzlDM1plSlV1eUwtZ0tyNDBQVVZpSVVTT1JHR2V1NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58922ab7868b",
+      "title": "Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas",
+      "published": "2026-12-26T17:00:03+00:00",
+      "sources": [
+        {
+          "name": "THMais",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVJHcU0zZXRabUZVRndxakRJaGk4d3kwSFZfTEJycjRwdk94WXYxaHd6ZThFN3NUZ0hTR19WTlVpR2p2UUp6ZlZUeDBpMnpheHhVUHk3T0ptdkNfcGRvaVY1X1ZNZGpfdVhldnNVUHh6SVhfNWVDMFRWMzNRT2RjZ3pydklyMVJ6b0dEMHNQc29wb2NTUzZuS1BHeGZWSFZtRWhHWFhsT3VjYWV1aXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "queda de cabelo",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd2a1924f6bb",
+      "title": "Terapia genética mantém pacientes sem crises de anemia falciforme por anos - ContilNet Notícias",
+      "published": "2026-12-26T12:57:00+00:00",
+      "sources": [
+        {
+          "name": "ContilNet Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5"
+        },
+        {
+          "name": "BossaNews Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamQ2TWU3SXQzYUxoeERvazNEQlRrTWc4VGw2cGdPZmM3eUp0R3ZpakRzZjk2d1lMcXgxdTVRVEJ3REhHX3FtUmxGYU42ZTN3czU4ZUhXd09VNjJXV2xRYXJCUGRGLVllYkFZR25GQjBjRGRyamhiX0NFVmtJMTRRbTduVUpVaENleFZPNjVuWk9CY0pSZlY2TTVJc1pBaE1KMGc?oc=5"
+        },
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "077e75a80d3a",
+      "title": "Terapia genética deixa pacientes com anemia falciforme anos sem crises de dor, aponta estudo - Portal do Zacarias",
+      "published": "2026-12-26T13:36:00+00:00",
+      "sources": [
+        {
+          "name": "Portal do Zacarias",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHVkRVdnamU0MFBtVEFiMGctZnIzMnYzV21hakE1MlRJOVRfMHJyVVRHeTQtWmZxY1NQRkp6eG4xZ2NiaUdBOXNmelFWRHM1MGRnU0pBMk1xQ1NXNlVkMW9TR0drd3c1Sm9udFcwS0kwRDRRWkdQeWxoY1ExbkRtcERsQ3E1ZGttTFJiaFcwbXFzZ1NRdEpkWjExWk5yZUNaTkZuWkhtckx3M1AwNkxkb082SUR2dmlaS1NPQWRrLUFGQ0NvRHRCRlpCNmd6b1lTUWFHZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fb78ef689da",
+      "title": "Itália fica em 2º lugar em ranking mundial de calvície masculina; Brasil é o 22º",
+      "published": "2026-12-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Italianismo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYTBLd3pKUkkta0txWlN4M3FabTEyaUZGdE5IRjNVM1hPR05SejEyTlU4eEZSYVpUblBQemp5R0sxU0xWNEtBaVRLaVE5R2NmM0RnTVhPRTZFclYxeUVjd1BOcHJzOHlrdXZSZFY2eFJ1VTFmNXJ5blhkemVVUGZpUHREem9YOFVleTc2UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1f3a575814d",
+      "title": "Calvície: estudo busca novos tratamentos para a condição",
+      "published": "2026-12-24T21:48:33+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvície",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromida",
+              "name": "Iopromida",
+              "url": "/drugs/iopromida/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fa4bef6998a",
+      "title": "Minoxidil causa impotência? Entenda como funciona o medicamento",
+      "published": "2026-12-24T21:48:33+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUVdMbEZWLWJsaVc3TU9QQUFVR0F6NDVLVDFWZWxZVUh4ZU9hZUR4S3diR3JiWWNfeTJtbGppWGZpT2w2MjVzWXNkdFMyanZpTXg3M2VrZDdyazdOQ2ZnMmJRNnduSWZ2Qng2eUtkZ3EzRzM1MEl5RmhxX2VyTFpIOHY2WUhEZmVvZnp0SURidVBROHRrREo3Nzl3VnB2OUd1bHBkSjFOOWRaVzBJS2ZjbUJjVmtiOUpEa2xzS21Md1ZzamwzSDhSbkpIbVFlLTgtYjJZblZ2dWUzakczbWZQNjBvSFJJNjJnSVp6Z0tCcUthTDJSdlVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "f7da1bc329ff",
+      "title": "Anemia falciforme: o que é, sintomas e tratamento",
+      "published": "2026-12-24T21:48:33+00:00",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXZPRm9LMldnYVJqNVZVeWo1ZjhCTTNPSmZmNU1YQldheDFYeXFwRHQ4YWZfMXdJLTNnVUlrTGZ0Rzl3SE1kNFRKS1BxeGhnT0dVOUNuem5rQjF5UUhoMDB4REFYZ3d0cGJHZm5XTjNRb3VVVUJVVTRGVG5uTWl5U2dKZ1EwMjdvZHNOaldoR2YwOC1ueDJrYWVQRGFHU3ZzNUY2YlNBUTdZTlNOb2R6MUpXVk9fdHlWdmItVUc2ek90S01ybHpsVVdKamdjTmJ1SG1LZU51LVgwNm15SUFsU3BIcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sickle cell disease and related diseases",
+          "keyword": "anemia falciforme",
+          "related_drugs": [
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a28985c6d976",
       "title": "Guarda chora a morte de Maria Clara: Menina de oito anos lutava contra a leucemia - Notícias de Coimbra",
@@ -5422,106 +6522,6 @@
               "slug": "trabectedin",
               "name": "Trabectedin",
               "url": "/drugs/trabectedin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0c6dc026fd34",
-      "title": "Consenso orienta PET–CT com PSMA no câncer de próstata - Afya | Home",
-      "published": "2026-12-28T16:41:56+00:00",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXIxa1ZNcy1JSmd3Q3hjN0NsZmZ1ZzNVZnotRUJOY1pkOFpTRUYxQW5PSmJSLUxBakhSUFNwS3dUazRieER2TTc2TVZIdTJNZFljY3Y3ZEJkbjhlRDBCVFJUNmxBaDB3Nm1MM0NBR25RVWpxUXV6Mk0xbUZYZnp4VGpER1d1clZKbVRSbXJsSlJHcFVfMHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "dasatinibe",
-              "name": "Dasatinibe",
-              "url": "/drugs/dasatinibe/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "ofatumumabe",
-              "name": "Ofatumumabe",
-              "url": "/drugs/ofatumumabe/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenibe",
-              "name": "Regorafenibe",
-              "url": "/drugs/regorafenibe/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -11640,31 +12640,6 @@
       ]
     },
     {
-      "id": "0887db8ad481",
-      "title": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias",
-      "published": "2026-12-27T18:21:28+00:00",
-      "sources": [
-        {
-          "name": "Terra Brasil Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "anemia falciforme",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "015cd5aadccc",
       "title": "Ansiedade pode nascer no coração? Estudo liga batimentos e cérebro",
       "published": "2026-12-27T17:36:59+00:00",
@@ -12267,64 +13242,6 @@
       ]
     },
     {
-      "id": "a66d906b953a",
-      "title": "Terapia genética rende 3,9 anos sem crises na anemia falciforme - O Cafezinho",
-      "published": "2026-12-27T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "O Cafezinho",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTllwMWpPaFlmYzNOZGFpODhIN0t5cHdiV2VLbTdmU2c1S1F5d3J3bmQ1b1BjUF9PbjBHYXdRVE1ULUdOem1CRDlrZXJpcnRJYmdNWVdaaWNUdXhPLUF4RklPTExxZXhya2RjYm1Hb0tsenlDQ0ZlaUhPRzR4bEVjdElQT0JScEFMWFRLa2ZwcmV0aDRJZjE1aTh3NWJOalN4UmhZ0gGoAUFVX3lxTE1RWERaaXNsdmJROXdnWUk1QlhlNnBrNl9sYllCV0dfbUNmZFZVU1J2Q2NUVk52ZGV2MWdSX3A3NV9TeFlvbFBJVWxLc0syclJiNzdMazIxanAtRGFOZ1VCaE5KbGg4NENnRDJNZWhrS0xMeG5rcVRCUFVPYU1DWGt5VTdmdWxkX0x6NzlDM1plSlV1eUwtZ0tyNDBQVVZpSVVTT1JHR2V1NQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "anemia falciforme",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd2a1924f6bb",
-      "title": "Terapia genética mantém pacientes sem crises de anemia falciforme por anos - ContilNet Notícias",
-      "published": "2026-12-26T12:57:00+00:00",
-      "sources": [
-        {
-          "name": "ContilNet Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5"
-        },
-        {
-          "name": "BossaNews Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamQ2TWU3SXQzYUxoeERvazNEQlRrTWc4VGw2cGdPZmM3eUp0R3ZpakRzZjk2d1lMcXgxdTVRVEJ3REhHX3FtUmxGYU42ZTN3czU4ZUhXd09VNjJXV2xRYXJCUGRGLVllYkFZR25GQjBjRGRyamhiX0NFVmtJMTRRbTduVUpVaENleFZPNjVuWk9CY0pSZlY2TTVJc1pBaE1KMGc?oc=5"
-        },
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "anemia falciforme",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2f963a35aac5",
       "title": "Alerta vermelho: saiba como proteger a pele durante a intensa onda de calor - O GLOBO",
       "published": "2026-12-26T14:35:55+00:00",
@@ -12419,31 +13336,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "077e75a80d3a",
-      "title": "Terapia genética deixa pacientes com anemia falciforme anos sem crises de dor, aponta estudo - Portal do Zacarias",
-      "published": "2026-12-26T13:36:00+00:00",
-      "sources": [
-        {
-          "name": "Portal do Zacarias",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHVkRVdnamU0MFBtVEFiMGctZnIzMnYzV21hakE1MlRJOVRfMHJyVVRHeTQtWmZxY1NQRkp6eG4xZ2NiaUdBOXNmelFWRHM1MGRnU0pBMk1xQ1NXNlVkMW9TR0drd3c1Sm9udFcwS0kwRDRRWkdQeWxoY1ExbkRtcERsQ3E1ZGttTFJiaFcwbXFzZ1NRdEpkWjExWk5yZUNaTkZuWkhtckx3M1AwNkxkb082SUR2dmlaS1NPQWRrLUFGQ0NvRHRCRlpCNmd6b1lTUWFHZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sickle cell disease and related diseases",
-          "keyword": "anemia falciforme",
-          "related_drugs": [
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
             }
           ]
         }
@@ -62349,81 +63241,6 @@
       ]
     },
     {
-      "id": "19c2add891f4",
-      "title": "Couro cabeludo descamando nem sempre é caspa: entenda o que pode estar acontecendo - Tua Saúde",
-      "published": "2026-11-30T03:43:15+00:00",
-      "sources": [
-        {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXE0RkhWQzVwcjRHc05OZDhTM3BNWkFHdVVVY2xUQ0RYNE50NlItd28zQTdBZGVZYjNjN0lJbWtDbDQ5TEVuMkJrdWNFN0hQUi0tWHh0NVVvb29GZUJid0Ffc3dYQ3VGaFF2QS1MMFFFVlhCc0RNSzNJaWd3UmRONnRYcTJBbnkzT0U3ejl5b2l2bmFsRzRuVnp2TE1PaFc5Mjc1U3BQUXZOblRSbmg4NTB5NUdwbE4wMmg5UW9FVGQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "caspa",
-          "related_drugs": [
-            {
-              "slug": "pimecrolimo",
-              "name": "Pimecrolimo",
-              "url": "/drugs/pimecrolimo/"
-            },
-            {
-              "slug": "tacrolimus",
-              "name": "TACROLIMUS",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "21cd43e47d32",
-      "title": "Conjuntivite: secretário de Belitardo falta a acareação na CPI, mas apresenta justificativa e atestado médico",
-      "published": "2026-11-30T03:32:24+00:00",
-      "sources": [
-        {
-          "name": "rastro101",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5fff2a4df210",
       "title": "Mutirão gratuito vai identificar sinais de câncer de pele neste sábado - Agência Brasil",
       "published": "2026-12-03T14:58:00+00:00",
@@ -66781,232 +67598,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "71b855f74ba2",
-      "title": "Eunício Oliveira morreu no DF após enfrentar dois tipos de câncer - aRede",
-      "published": "2026-11-30T01:16:00+00:00",
-      "sources": [
-        {
-          "name": "aRede",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk1PS1U2NVMxVE0wVVp0RzFXTjlvRXY2dlRsa3BfbG0zRHNOa0pOUG9aeW03ZU9HMDJwSnZWbFNQZTlrRzdCVHF2dU9sOFowcTZFa3RRWl91ZlljVk9DNHBHX1czWHI2UU1WOE1jbC1ZcDhzeDJxS0xSOGhmMHhiWnMyWUZIRzYwOTlkMzEwMnZWWURCNDd4NTJmNVhqbWhCdGxF0gGrAUFVX3lxTE9ZSS1sWGJuNHJUSUpGXzlTLWtjaFgwdE03RUZLdTBsaUhsbzFJWlR6NHRlZElvcG9PcEtVNTdYcDZvSGViVmlRUHVabjRIbFpWb1lNYWVvc1lJbTZRYnBhUEpjVzZPV2lSSXJPS2lWeHRIczc1WVhrUWV6bzQ5d1ZzRWwzak0tamh2U0JNWnd5YUpBb0YzYVBmLUpwMmlPamYxMXBUV1M1bTRPQQ?oc=5"
-        },
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUdyVU5JaHV0YnNOZHFmWFZhelFRVGdJbWpaa0VCY09WeFZObjBZVXZrMk52SGlCQWF0RzJvSEFraGFJZGdVdXFPcG51Vjl5cWRwYzE4T1UzeG9qajQtclBhNG13MlNRQTZLOTZJRFVRVEZSOGRfVlJ6MWNXY2x0a3BjX0FRWmRoQldyWWFpQzdBUG9GMTZNWDRBLVl2Njdx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "dasatinibe",
-              "name": "Dasatinibe",
-              "url": "/drugs/dasatinibe/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "ofatumumabe",
-              "name": "Ofatumumabe",
-              "url": "/drugs/ofatumumabe/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenibe",
-              "name": "Regorafenibe",
-              "url": "/drugs/regorafenibe/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "47cec23961c1",
-      "title": "Novo tratamento aumenta sobrevida em câncer de pulmão grave - Jornal O Sul",
-      "published": "2026-11-29T23:22:52+00:00",
-      "sources": [
-        {
-          "name": "Jornal O Sul",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZ9IBkgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "câncer",
-          "related_drugs": [
-            {
-              "slug": "axitinibe",
-              "name": "AXITINIBE",
-              "url": "/drugs/axitinibe/"
-            },
-            {
-              "slug": "belinostat",
-              "name": "Belinostat",
-              "url": "/drugs/belinostat/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "CARBAMAZEPINE",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "dasatinibe",
-              "name": "Dasatinibe",
-              "url": "/drugs/dasatinibe/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lenalidomida",
-              "name": "LENALIDOMIDA",
-              "url": "/drugs/lenalidomida/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "ofatumumabe",
-              "name": "Ofatumumabe",
-              "url": "/drugs/ofatumumabe/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenibe",
-              "name": "Regorafenibe",
-              "url": "/drugs/regorafenibe/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "câncer de pulmão",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "citarabina",
-              "name": "Citarabina",
-              "url": "/drugs/citarabina/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
             }
           ]
         }

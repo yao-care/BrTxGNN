@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Hyaluronidase. 10 indicações previstas."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Hyaluronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hyaluronidase?">
-<strong>Hyaluronidase</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
+<strong>Hyaluronidase</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Hyaluronidase com as 
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (22)
+
+### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
+
+Fonte: [Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
+
+---
 
 ### [Caspa e descamação no couro cabeludo pioram com estresse e água quente, explica a SBD sobre dermatite seborreica - Brasil 247](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUld5Q2tfRTJ6RVhCcWhtUVdNNm9paUItMlVtWHhVenZod05RcVhNZmVKT0FWLWpMM1pXUEd6ZHVGR0JvRUpMWXJDMjZneWZhOTVGQ0c2cDZ5c05ROHBsQjBhQXltdTdKWE1neGozVFNucG8zcVhVcFVyMVhRSHRCVk9xbVUtSVlUR1VNS0lMSnBMU0ZYd3NaNVNwN3FJc3duSGJrRUE4OGhTWThTem5wa2hSM2hhWmdmWTIxaDhmcFJJWG5MU0NQeHI2NkhPQjJaME56aFhSMHRiQW9nT2Y2YlpESFZnXzYyTS1EMk05RGJLUQ?oc=5)
 

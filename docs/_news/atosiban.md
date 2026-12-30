@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Atosiban. 10 indicações previstas."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Atosiban?">
-<strong>Atosiban</strong> tem atualmente <strong>36 notícias</strong> e 10 indicações previstas.
+<strong>Atosiban</strong> tem atualmente <strong>43 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Atosiban com as notí
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (43)
+
+### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
+
+---
+
+### [Fim da calvície? Cientistas criam pente que estimula crescimento capilar - O Juruá Em Tempo](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXZ2ZXlEQS1tWElMaWo4RXgwLUtVODJjb1ZwY0hLZ0RkdXl0ZTVjTE1yVG9ab3JqVURRc3dUWkEzcG1fNTJMLW5YVXpMMks5VnFXeGlxMkI2VGEwSjJYTk9zSjl2M0ZvMDU0a0l5elpKQ0RpUHN6ekhyQXEwbS1VTS1HWnpTbXRXdmFJMG9RVG1UdF9lWW04cHc1UkRhR1BGWkRfd1FNLTZVNjlvUkNNZ3ZQcng?oc=5)
+
+2026-12-28 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [O Juruá Em Tempo](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXZ2ZXlEQS1tWElMaWo4RXgwLUtVODJjb1ZwY0hLZ0RkdXl0ZTVjTE1yVG9ab3JqVURRc3dUWkEzcG1fNTJMLW5YVXpMMks5VnFXeGlxMkI2VGEwSjJYTk9zSjl2M0ZvMDU0a0l5elpKQ0RpUHN6ekhyQXEwbS1VTS1HWnpTbXRXdmFJMG9RVG1UdF9lWW04cHc1UkRhR1BGWkRfd1FNLTZVNjlvUkNNZ3ZQcng?oc=5)
+
+---
+
+### [Alopecia: o que é a condição capilar que motivou agressão de Will Smith a Chris Rock no Oscar](https://news.google.com/rss/articles/CBMinwJBVV95cUxPc2xTSTVQMWg4VnlrOWZGRTFsWlFwdXowWHZYUVV5Tm1oeEpBLUptTDNrbnFVazlXaHVrTEp4dHZNT0RITTYzMWFKbDB5dGkyVzJLeTFNMHE1SjA5T0RYbDF3azQxVnhBWk5HanZEam9ILWJTVm5xTEwwVUhHUUNxMzM3SHpmMW9MeGdldDFLUE1XWmNqbm45Q29YSjFianpIU3d1OXlLVlJLcXNUSmFPUDFfZ1JDUkhxU1FudHVuT21rRkRSR25NcTljdkxtS0xydUdvcmloNEs4Q2hpSDVMYkdtY2NQUnBWQWYtRVFFTFktYTBSeGtqa2hXUjV4OC1LYVlnYzhCbUt6N3daQXk1bjNRYlVfVkItOG9nRHJEbw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMinwJBVV95cUxPc2xTSTVQMWg4VnlrOWZGRTFsWlFwdXowWHZYUVV5Tm1oeEpBLUptTDNrbnFVazlXaHVrTEp4dHZNT0RITTYzMWFKbDB5dGkyVzJLeTFNMHE1SjA5T0RYbDF3azQxVnhBWk5HanZEam9ILWJTVm5xTEwwVUhHUUNxMzM3SHpmMW9MeGdldDFLUE1XWmNqbm45Q29YSjFianpIU3d1OXlLVlJLcXNUSmFPUDFfZ1JDUkhxU1FudHVuT21rRkRSR25NcTljdkxtS0xydUdvcmloNEs4Q2hpSDVMYkdtY2NQUnBWQWYtRVFFTFktYTBSeGtqa2hXUjV4OC1LYVlnYzhCbUt6N3daQXk1bjNRYlVfVkItOG9nRHJEbw?oc=5)
+
+---
+
+### [É verdade que caneta emagrecedora causa queda de cabelo?](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHpQVGZ4Y1ZxR1FnWXVvMzR6SDNWdG40X1ZfVWVFdVBUUDZua3NjU3BuNHAtbGs4aVhrWWpxQXQ4UWFhTnFLOV9oSVE5Z0RfdjltQm1aam5JbkwteV91aWI0eTJzVEFlc0JQSzJkcm5hXzNuOElTNndUek9SempyRnF6UFFKTi1SWVVnWnpfTGE3Z3p5VWR0bnMtTTVpY0xIX01KaGQ4RlhGSEFWdnN0bzBlWUhQTHloTUhCNDFnWk1IQktBSlhCdzZVWTBnSkhBMHpYUlcxdDA3QV9iYm1jVlRmX0dnYmZQc1ptLTZB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHpQVGZ4Y1ZxR1FnWXVvMzR6SDNWdG40X1ZfVWVFdVBUUDZua3NjU3BuNHAtbGs4aVhrWWpxQXQ4UWFhTnFLOV9oSVE5Z0RfdjltQm1aam5JbkwteV91aWI0eTJzVEFlc0JQSzJkcm5hXzNuOElTNndUek9SempyRnF6UFFKTi1SWVVnWnpfTGE3Z3p5VWR0bnMtTTVpY0xIX01KaGQ4RlhGSEFWdnN0bzBlWUhQTHloTUhCNDFnWk1IQktBSlhCdzZVWTBnSkhBMHpYUlcxdDA3QV9iYm1jVlRmX0dnYmZQc1ptLTZB?oc=5)
+
+---
+
+### [Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVJHcU0zZXRabUZVRndxakRJaGk4d3kwSFZfTEJycjRwdk94WXYxaHd6ZThFN3NUZ0hTR19WTlVpR2p2UUp6ZlZUeDBpMnpheHhVUHk3T0ptdkNfcGRvaVY1X1ZNZGpfdVhldnNVUHh6SVhfNWVDMFRWMzNRT2RjZ3pydklyMVJ6b0dEMHNQc29wb2NTUzZuS1BHeGZWSFZtRWhHWFhsT3VjYWV1aXc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [THMais](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVJHcU0zZXRabUZVRndxakRJaGk4d3kwSFZfTEJycjRwdk94WXYxaHd6ZThFN3NUZ0hTR19WTlVpR2p2UUp6ZlZUeDBpMnpheHhVUHk3T0ptdkNfcGRvaVY1X1ZNZGpfdVhldnNVUHh6SVhfNWVDMFRWMzNRT2RjZ3pydklyMVJ6b0dEMHNQc29wb2NTUzZuS1BHeGZWSFZtRWhHWFhsT3VjYWV1aXc?oc=5)
+
+---
 
 ### [Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5)
 
@@ -51,6 +101,26 @@ Esta página combina as indicações previstas por IA para Atosiban com as notí
 <span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Novabrasil](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5)
+
+---
+
+### [Itália fica em 2º lugar em ranking mundial de calvície masculina; Brasil é o 22º](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYTBLd3pKUkkta0txWlN4M3FabTEyaUZGdE5IRjNVM1hPR05SejEyTlU4eEZSYVpUblBQemp5R0sxU0xWNEtBaVRLaVE5R2NmM0RnTVhPRTZFclYxeUVjd1BOcHJzOHlrdXZSZFY2eFJ1VTFmNXJ5blhkemVVUGZpUHREem9YOFVleTc2UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Italianismo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYTBLd3pKUkkta0txWlN4M3FabTEyaUZGdE5IRjNVM1hPR05SejEyTlU4eEZSYVpUblBQemp5R0sxU0xWNEtBaVRLaVE5R2NmM0RnTVhPRTZFclYxeUVjd1BOcHJzOHlrdXZSZFY2eFJ1VTFmNXJ5blhkemVVUGZpUHREem9YOFVleTc2UQ?oc=5)
+
+---
+
+### [Calvície: estudo busca novos tratamentos para a condição](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5)
 
 ---
 

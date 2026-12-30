@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com LENALIDOMIDA. 4 indicações previstas."
 permalink: /news/lenalidomida/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre LENALIDOMIDA
@@ -38,6 +38,16 @@ Esta página combina as indicações previstas por IA para LENALIDOMIDA com as n
 
 ## Notícias relacionadas (50)
 
+### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+---
+
 ### [Guarda chora a morte de Maria Clara: Menina de oito anos lutava contra a leucemia - Notícias de Coimbra](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbEZKUG9sUkxWN2JZOFNRU0ExbXltTTdtSXluelZIWnpQZTNyVTV6ZUI5Yk90RTFDemJXNHVhNmo4emFTMmZ3WHgwZ0piVllRR3BJMUR1bkVXdzdHMkVnQXNMSFdmbG5kYXV4aThBX19RWjNIYWpqTmxUTTN6cFRuRUFtbXJqb1BXU1QzWnR1NHhEdkVXTU40cWJEcTFveGJOYWZVdVBtNlNWQVdtSUMwVTN6d1A?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leucemia</span>
@@ -55,6 +65,16 @@ Fonte: [Notícias de Coimbra](https://news.google.com/rss/articles/CBMitAFBVV95c
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Correio da Cidade](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWs4NEotaTFxeElxcEVfNXROcDgtLUJHSXR3U19haUJJS29makxmbW5yVFZSV2RFcFpzM2EtNC1Lb3NNaXN0aEYydlBXTkNDcVY1ZUZic0lhdXdYa1doMWZTTVZSQnhVSGlRREFoUHQ0NTNVVmZsQTNKYzlIbmF2dUFDTGJsUFVwLXpiTjFINTd4cFJjWEZzeHZOc0tTSEFiUTdHOFFTaXJWQWlEUS15QnNqRkU3b294eEVnOUxjb3I1c0JBMXJJWEZXSkRsQ0dGcXJKWGY1Zy1zdDB4RFBNYVZHNGNaajBONEZMMQ?oc=5)
+
+---
+
+### [Estudo questiona quimioterapia no câncer de orofaringe - Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0ZUTX
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
-
----
-
-### [Criança herdou de doador de sêmen variante ligada a câncer; pesquisadores pedem triagem que considere variantes regionais - Batatais 24h](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMzQyYzBCQVZSRnltTnFsZWhfaUhVdEpXYTVpNC1RZE5MYzZ0cXIxQUFVS2Zwam5sMWZQMmltV0JCakZNVjlxYUl5dFFtTzhBdndEUkFUVjdvVHdtU2hjV0J5OHEzbC1ROGl2ZjlVbEc1RlY1cVF5OTI0cTFlNnktMEZaQVN4UXB6YkZrdlBmb2dKQkt1Mm9WenNuT192V05HbVVQMUk1dDMxSy1TWkoxM19BQTVIMHViQnBQd2FadXlNbVMyNFk4NlF4STRnaG12RzlkUXRDSHcwUHZCbUhUSXVDWEp3SFQ3LTBpYk4wMkI4dw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Batatais 24h](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMzQyYzBCQVZSRnltTnFsZWhfaUhVdEpXYTVpNC1RZE5MYzZ0cXIxQUFVS2Zwam5sMWZQMmltV0JCakZNVjlxYUl5dFFtTzhBdndEUkFUVjdvVHdtU2hjV0J5OHEzbC1ROGl2ZjlVbEc1RlY1cVF5OTI0cTFlNnktMEZaQVN4UXB6YkZrdlBmb2dKQkt1Mm9WenNuT192V05HbVVQMUk1dDMxSy1TWkoxM19BQTVIMHViQnBQd2FadXlNbVMyNFk4NlF4STRnaG12RzlkUXRDSHcwUHZCbUhUSXVDWEp3SFQ3LTBpYk4wMkI4dw?oc=5)
-
----
-
-### [Atualização de notícias médicas, 27 de dezembro: Complicações cardiovasculares perigosas em pacientes com câncer de pulmão.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZLZ1hDdTRXX0g5MmJKdVIwbFFWWmNySUxJcUxqUEhTOGZmR2FXUlRPNllpbVBqZmVTbDk5Wkw3Rkl4LVFmUWR6dTA4TmI3azdtSTEyeFE5S2dKR044R3ROTHZ1cl9iSnNiZXFhcFBzUEtMaTV6blBSdjNrVGxKOTFGZUNjSUtHSTdkU216UldVUzEwMjladnp0bkl4MFNsWHpsakhYVkI?oc=5)
-
-2026-12-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZLZ1hDdTRXX0g5MmJKdVIwbFFWWmNySUxJcUxqUEhTOGZmR2FXUlRPNllpbVBqZmVTbDk5Wkw3Rkl4LVFmUWR6dTA4TmI3azdtSTEyeFE5S2dKR044R3ROTHZ1cl9iSnNiZXFhcFBzUEtMaTV6blBSdjNrVGxKOTFGZUNjSUtHSTdkU216UldVUzEwMjladnp0bkl4MFNsWHpsakhYVkI?oc=5)
 
 ---
 

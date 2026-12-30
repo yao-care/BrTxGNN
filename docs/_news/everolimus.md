@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Everolimus. 8 indicações previstas."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Everolimus
@@ -41,6 +41,26 @@ Esta página combina as indicações previstas por IA para Everolimus com as not
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+---
+
+### [Estudo questiona quimioterapia no câncer de orofaringe - Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5)
+
+---
 
 ### [Sandra Annenberg mostra cicatriz de cirurgia para retirada de câncer: 'Marca da vida'](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUNHUUtoN0JZaUltZ3lxZTV2T3JXb202MW92Y3hQNWVwOTBVZElIak4yeXhwb0l1WDM2X1lfQ0MtaFFSNmJYU2VnVmg5YXpTdm9ORWRpNEZqX0pJT0xOdjJTbzFleXZSYjVfMXJ6QmdhQU4yZ1h4emgtNkpSWU1rSlM1ZGU0RDY4NVdQNmxVcFdjVlVUaVVPejVFekgzS3hxdVNvTW5FNjhqV292bHBjR3ZXZXBHazh0RDFBcExpYXB1LVlHQk9UQkVEYWhvMFhzSmdMUlBB0gHkAUFVX3lxTE9SVnZLVnJfZHFBbkNzSWlBVmthS1lsWE9kaHFuRUhZSUpQLWFkWncxY2NmMjRzeG9JeUJZVGZQZHNPU1J3cldFbjFlRGdVSjh6QldVLWw0ZjBZSFR1dGFjcUJCZzl4LWFZZDVrT0kzaXpwYnVqejFTRVZVTGFEVEVDbm9SRTc2dE1hUVBfclBtdHpDVC16OVBqUGk5VGo1SmZRYmtSekFNRlM0TTZpQ1dlRlJ4aW1ycHRIVVVpaFl0UEhPdDhsSHNWOW8xbkRNU3Z2dTBnYmFBTkN0R3ozYXU4VXdDdg?oc=5)
 
@@ -519,26 +539,6 @@ Fonte: [Crusoé](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KejRKdlpwYm
 <span class="news-basis">Relação: “tumor” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEp6aWdEeDN0eExSZi11WU03OWZwZTkzNk9xNkRpM2x6SjZaYWpzaktGNnBDdEt6am90X0RwUmwxX19hWUIwR0VWX1BnNzBFQ0c3XzIxT1dwdU1aUkJlakVUMEdQVUNjWmxHYzB2N2hjRDZfbUcxQWduWFRXOWViTnpxLTg1VWNOMk9hOHBwdjlLZ3gwUm8tM0hHSWNmdGY5dDBmMWc4TzhlT284YmdsV0F3eC1VZU5KbWJLUm5TMHpWTEpXUTVJQ2laQTRlTEp1ZE5QUUdIYWEwZFNfLVVHOEN2ellKclVO?oc=5)
-
----
-
-### [Fibras de pitanga e cambuci mostram potencial contra câncer em estudos da USP](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SM2pvMHNleUg5bHpOa1ZXSXJKWV9leExqbU42Uy1OY002MVZScTlpSC1YckRUT3ZSWmU4bGltT3Fwa3ZNS1BhUEJ0bzR2aUF5MVVnZVBhM0FYQmFyZW53by1KY2RfUnc1QXJUU21ONm9ScVBmZFo2Vzdn?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [boca.com.br](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SM2pvMHNleUg5bHpOa1ZXSXJKWV9leExqbU42Uy1OY002MVZScTlpSC1YckRUT3ZSWmU4bGltT3Fwa3ZNS1BhUEJ0bzR2aUF5MVVnZVBhM0FYQmFyZW53by1KY2RfUnc1QXJUU21ONm9ScVBmZFo2Vzdn?oc=5)
-
----
-
-### [No mesmo dia, Jeff Ross descobre que venceu o câncer e recebe 1ª indicação ao Grammy](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEhXNUVHMUJyYW9LV29oaV9jMXlJUlIwZHpXeWtsREViUUVRNVlBaXdWRXJDaG5sM3JEbjNIYnZpbW5YMENpU0gxOWdBdmZMQUE4elcybE4wVUE4UWxtS0JMMGpubW1QLVQzbVQwam9ELUpncms5aDlfQnMzLXFRNFBlc0gtTjNUZUhFamM0eHg1MS0tQ28xODFKOVYwMjU0aVljRkpnWk9RTjhMNGFLZnNhY2l6UDRYWFNqX0t1YnVXYmdsSUE?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L2)</span>
-
-Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEhXNUVHMUJyYW9LV29oaV9jMXlJUlIwZHpXeWtsREViUUVRNVlBaXdWRXJDaG5sM3JEbjNIYnZpbW5YMENpU0gxOWdBdmZMQUE4elcybE4wVUE4UWxtS0JMMGpubW1QLVQzbVQwam9ELUpncms5aDlfQnMzLXFRNFBlc0gtTjNUZUhFamM0eHg1MS0tQ28xODFKOVYwMjU0aVljRkpnWk9RTjhMNGFLZnNhY2l6UDRYWFNqX0t1YnVXYmdsSUE?oc=5)
 
 ---
 

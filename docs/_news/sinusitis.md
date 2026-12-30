@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre rinossinusite (sinusitis)"
+title: "Notícias sobre sinusite (sinusitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre rinossinusite (sinusitis). 7 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre sinusite (sinusitis). 8 notícias, 2 medicamentos relacionados."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
-# Notícias sobre rinossinusite (sinusitis)
+# Notícias sobre sinusite (sinusitis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre rinossinusite (sinusitis)?">
-<strong>rinossinusite (sinusitis)</strong> tem atualmente <strong>7 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre sinusite (sinusitis)?">
+<strong>sinusite (sinusitis)</strong> tem atualmente <strong>8 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «rinossinusite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «sinusite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «rinossinusite»
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Um menino de 14 anos desenvolveu abscesso orbitário e proptose como complicação de uma sinusite aguda.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPejJBeXhEMmxoSWthaDdHb0FGVmdqQTBRTkRZOTBHbDI2Vk9SeTR1NGpGRnQtTzBDaC1BUThONDNZb09haFJDWU9Fa0ZQR3cxeXg4VVJqWmJnTE1OYVRjNllkYmxCQzZaNXFEMEtzcmlTTThEaVhGUTVMejRwN1BpRWs1UldWQnQwM2o4SHVrZ09US0Nn?oc=5)
+
+2026-12-29
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPejJBeXhEMmxoSWthaDdHb0FGVmdqQTBRTkRZOTBHbDI2Vk9SeTR1NGpGRnQtTzBDaC1BUThONDNZb09haFJDWU9Fa0ZQR3cxeXg4VVJqWmJnTE1OYVRjNllkYmxCQzZaNXFEMEtzcmlTTThEaVhGUTVMejRwN1BpRWs1UldWQnQwM2o4SHVrZ09US0Nn?oc=5)
+
+---
 
 ### [O reconhecimento precoce da rinossinusite aguda é crucial para evitar confundi-la com um resfriado comum.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
 

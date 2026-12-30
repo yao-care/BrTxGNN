@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Omalizumabe. 9 indicações previstas."
 permalink: /news/omalizumabe/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Omalizumabe
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Omalizumabe?">
-<strong>Omalizumabe</strong> tem atualmente <strong>24 notícias</strong> e 9 indicações previstas.
+<strong>Omalizumabe</strong> tem atualmente <strong>25 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Omalizumabe com as no
 <p><a href="{{ '/drugs/omalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (24)
+## Notícias relacionadas (25)
+
+### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatitis» (L5)</span>
+
+Fonte: [Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
+
+---
 
 ### [Bronquite aguda depois do resfriado: por que antibiótico quase nunca ajuda e quanto tempo a tosse pode durar - Tua Saúde](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXJXV0NsVWhzQ3VzdHViSk9SM29BQXpMWnIxUWlqWVE5anZfc0YyQmZMMXUxam52QzVtSEJfVnI1VExKNzRnVnlnVlBpY1VmTkVsSTdQaXpJQlNzaldSZ0RPejhTLWRmWlJYaFp6QWZiY1A4ZUxqU2NxeHpsY2dEUkxSeGhzRWxsSlhpZjk3SVRWSXhRREFjb0xmU0NZOEdMOWhKSDFUZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Procaine. 10 indicações previstas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Procaine
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Procaine com as notí
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Atenção para o risco de anafilaxia devido a um prato especial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
+
+---
 
 ### [Tomar um banho frio pode desencadear uma reação anafilática em pessoas com urticária ao frio.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUZWRmx6VlIydktqQm9Eby1aMnhMMGdCZDVoWUEtb0R1STZnYUtsWVRtSVk4RTYxNVpCbWt1QUJDa0RZaTc2TDhqODdONEh3clNLc3drTEhzWjVvSkx0cXJlcjdCblM1UHc5SGllaXJRaHJPaWVjVlM3T0o0Rk4xWDEtUXJTV3VnWVRQdWVtYm1KZURaRGw4?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTmJEazV2T2tQYnp
 <span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
 
 Fonte: [TV Gazeta](https://news.google.com/rss/articles/CBMiakFVX3lxTE10dTkzdXdDVW4yZnFnS2YyeVhGOTlibUFIWURDMTZlckE0MjlWNEhLUnRhNVRvTVpSWlE1QnBEOE5mY1F6b3lPNVZ1Umw1d0hBOVBraV9uZlFZT3ZMQzJub2hSZVRYRFBKTWc?oc=5)
-
----
-
-### [Direitos de pessoas com fibromialgia e orçamento de 2027 são aprovados em Umuarama - Portal da Cidade - Umuarama / PR](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJsTkh0NWpBVWtObkVqSVY3TXlmTW1Ed3A0WFBvUXdULTc4a21Ka1gzdE1vYlpGbDEtYmR5MjlJVzBNZEpuV2RTVWJMNW9WSmpfQzByaF9HTzVRLUh1RzJVcllpOC1BRnptRzVjQWJ5Ujk1WG1VMm5DTFNSc0VfUnpNalJCWjVSd0RHbm9GUFRiMTFuSUFjNElCbnotanBXWld5RFVtYWFvU0Rkd0pyUTZXYmxaZEVhZ2hpQTI2aHJtb0FqZWNlZGRDd3ZjWXlTVW5UcW5B?oc=5)
-
-2026-12-07 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relação: “fibromialgia” → indicação prevista «fibromyalgia» (L5)</span>
-
-Fonte: [Portal da Cidade - Umuarama / PR](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJsTkh0NWpBVWtObkVqSVY3TXlmTW1Ed3A0WFBvUXdULTc4a21Ka1gzdE1vYlpGbDEtYmR5MjlJVzBNZEpuV2RTVWJMNW9WSmpfQzByaF9HTzVRLUh1RzJVcllpOC1BRnptRzVjQWJ5Ujk1WG1VMm5DTFNSc0VfUnpNalJCWjVSd0RHbm9GUFRiMTFuSUFjNElCbnotanBXWld5RFVtYWFvU0Rkd0pyUTZXYmxaZEVhZ2hpQTI2aHJtb0FqZWNlZGRDd3ZjWXlTVW5UcW5B?oc=5)
 
 ---
 

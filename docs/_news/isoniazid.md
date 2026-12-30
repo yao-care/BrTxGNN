@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Isoniazid. 1 indicações previstas."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Isoniazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Isoniazid?">
-<strong>Isoniazid</strong> tem atualmente <strong>11 notícias</strong> e 1 indicações previstas.
+<strong>Isoniazid</strong> tem atualmente <strong>10 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina as indicações previstas por IA para Isoniazid com as not�
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Verão: atenção à otite, conjuntivite e micose; entenda - GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
 
@@ -132,16 +132,6 @@ Fonte: [Sou Enfermagem](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEk
 <span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L5)</span>
 
 Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
-
----
-
-### [Conjuntivite: secretário de Belitardo falta a acareação na CPI, mas apresenta justificativa e atestado médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Conjuntivite</span>
-
-<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L5)</span>
-
-Fonte: [rastro101](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
 
 ---
 

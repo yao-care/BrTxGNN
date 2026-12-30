@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre câncer de intestino (colonic neoplasm)"
+title: "Notícias sobre câncer colorretal (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de intestino (colonic neoplasm). 16 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 17 notícias, 4 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
-# Notícias sobre câncer de intestino (colonic neoplasm)
+# Notícias sobre câncer colorretal (colonic neoplasm)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre câncer de intestino (colonic neoplasm)?">
-<strong>câncer de intestino (colonic neoplasm)</strong> tem atualmente <strong>16 notícias</strong> e 4 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
+<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>17 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «câncer de intestino» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «câncer colorretal» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de inte
 </ul>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (17)
+
+### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+2026-12-29
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+---
 
 ### [Genes aumentam risco de câncer de intestino, mas estilo de vida contrabalança - Diário da Saúde](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUk9jQVBDbXNEMWQ5eFR5aUp5V2psS1ZEMmNreXhhNV9rS3p1QUp1WnVqYmY1bm4tNnd6THZaLS1pNG1URU00djVnSFEzWENJQ1FfSTFxUEI4TDVlZXlTNEJGalVLX2NLYTFOWkI0ZDRUWVlUVl9KR2xjYVBNbTJPSmNqUmR6SUN6Y2JjNVFIT2lzXzNoMjlBbg?oc=5)
 

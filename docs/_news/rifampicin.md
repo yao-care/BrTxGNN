@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>40 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>39 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (40)
+## Notícias relacionadas (39)
 
 ### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
 
@@ -431,16 +431,6 @@ Fonte: [Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cU
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
-
----
-
-### [Conjuntivite: secretário de Belitardo falta a acareação na CPI, mas apresenta justificativa e atestado médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Conjuntivite</span>
-
-<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
-
-Fonte: [rastro101](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFkbEhYcVk3OXlENldqN1l6ZU1ITUlDRWpYb3JEeVdObE5rbHFpVmVDbkJNS0hybU1nN01Yd0hVOTEtVm5UVHlVQTJQTDRlMHdqUnNyVTRzQVR1VHRyZ3VnSzByTlI0aDduQnloMkdjQkFEZGowcmZ6WFRqTDVwYVp4WWpGU2RidzJhNTBxWmNHQmRUZzJMTDBldFl0dlAySjNWamhjczFERFV2R2FUb3VYRFJBU0NtYWNiUnRDX1RGbmxkWXpDLW1MRUViRDZCYWNLYXp3V2pkS3RqbFFJYmV1TjNoajA?oc=5)
 
 ---
 

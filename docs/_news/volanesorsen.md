@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>34 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (34)
+
+### [Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
+
+---
 
 ### [Quatro casos de meningite meningocócica confirmados no Estado do Rio - Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
 
@@ -91,6 +101,16 @@ Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 <span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
 
 Fonte: [ContilNet Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5) · [BossaNews Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQamQ2TWU3SXQzYUxoeERvazNEQlRrTWc4VGw2cGdPZmM3eUp0R3ZpakRzZjk2d1lMcXgxdTVRVEJ3REhHX3FtUmxGYU42ZTN3czU4ZUhXd09VNjJXV2xRYXJCUGRGLVllYkFZR25GQjBjRGRyamhiX0NFVmtJMTRRbTduVUpVaENleFZPNjVuWk9CY0pSZlY2TTVJc1pBaE1KMGc?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5)
+
+---
+
+### [Anemia falciforme: o que é, sintomas e tratamento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXZPRm9LMldnYVJqNVZVeWo1ZjhCTTNPSmZmNU1YQldheDFYeXFwRHQ4YWZfMXdJLTNnVUlrTGZ0Rzl3SE1kNFRKS1BxeGhnT0dVOUNuem5rQjF5UUhoMDB4REFYZ3d0cGJHZm5XTjNRb3VVVUJVVTRGVG5uTWl5U2dKZ1EwMjdvZHNOaldoR2YwOC1ueDJrYWVQRGFHU3ZzNUY2YlNBUTdZTlNOb2R6MUpXVk9fdHlWdmItVUc2ek90S01ybHpsVVdKamdjTmJ1SG1LZU51LVgwNm15SUFsU3BIcw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anemia falciforme</span>
+
+<span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXZPRm9LMldnYVJqNVZVeWo1ZjhCTTNPSmZmNU1YQldheDFYeXFwRHQ4YWZfMXdJLTNnVUlrTGZ0Rzl3SE1kNFRKS1BxeGhnT0dVOUNuem5rQjF5UUhoMDB4REFYZ3d0cGJHZm5XTjNRb3VVVUJVVTRGVG5uTWl5U2dKZ1EwMjdvZHNOaldoR2YwOC1ueDJrYWVQRGFHU3ZzNUY2YlNBUTdZTlNOb2R6MUpXVk9fdHlWdmItVUc2ek90S01ybHpsVVdKamdjTmJ1SG1LZU51LVgwNm15SUFsU3BIcw?oc=5)
 
 ---
 

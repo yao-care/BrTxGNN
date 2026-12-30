@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Imipenem. 9 indicações previstas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Imipenem?">
-<strong>Imipenem</strong> tem atualmente <strong>7 notícias</strong> e 9 indicações previstas.
+<strong>Imipenem</strong> tem atualmente <strong>8 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Imipenem com as notí
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (8)
+
+### [Um menino de 14 anos desenvolveu abscesso orbitário e proptose como complicação de uma sinusite aguda.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPejJBeXhEMmxoSWthaDdHb0FGVmdqQTBRTkRZOTBHbDI2Vk9SeTR1NGpGRnQtTzBDaC1BUThONDNZb09haFJDWU9Fa0ZQR3cxeXg4VVJqWmJnTE1OYVRjNllkYmxCQzZaNXFEMEtzcmlTTThEaVhGUTVMejRwN1BpRWs1UldWQnQwM2o4SHVrZ09US0Nn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusite</span>
+
+<span class="news-basis">Relação: “sinusite” → indicação prevista «sinusitis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPejJBeXhEMmxoSWthaDdHb0FGVmdqQTBRTkRZOTBHbDI2Vk9SeTR1NGpGRnQtTzBDaC1BUThONDNZb09haFJDWU9Fa0ZQR3cxeXg4VVJqWmJnTE1OYVRjNllkYmxCQzZaNXFEMEtzcmlTTThEaVhGUTVMejRwN1BpRWs1UldWQnQwM2o4SHVrZ09US0Nn?oc=5)
+
+---
 
 ### [O reconhecimento precoce da rinossinusite aguda é crucial para evitar confundi-la com um resfriado comum.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZU1pWnNIWG9lbW9EeTAyb3pNZmhMWjlPYm1YVWZMczl4dzdpSnhTNEtwQWx1ZjhUamE2QmxmS3AwdWhKZ0pXWWU2YjNHUzV0YWY4TjhUNnpwU2tCdWJmdHdES0VUNHVQVU91WFVuYjduSkRzNGg2MkZJWjRaTkVfUTJrVnhMVVlwMWhEOFNmMC1TMFQzbjNWZDBncw?oc=5)
 

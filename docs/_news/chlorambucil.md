@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Chlorambucil. 5 indicações previstas."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Chlorambucil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Chlorambucil?">
-<strong>Chlorambucil</strong> tem atualmente <strong>19 notícias</strong> e 5 indicações previstas.
+<strong>Chlorambucil</strong> tem atualmente <strong>18 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Chlorambucil com as n
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (19)
+## Notícias relacionadas (18)
 
 ### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
 
@@ -216,16 +216,6 @@ Fonte: [sampi.net.br](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlae
 <span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
 
 Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5rLW94aF9uck9kYm1yWmdQTnRyVS03NE0wdTlra09sM2Rwa24zNDNkZGVQUUwwZTVfWGhWdkJZUlNBWnBzaTNUVnhhU1EwZ3dUelVMZU9MdmdxM2hLcnMyTXVpS1FFd0lCcG9kQUNfM2VhWGpHTEEySWtIWW1KZDVmZ2ZGMzJWU0g2NXhCVzhXcnFIZFJXZkRlQUNwRHlOVG9VbEMtbEp2Qy1hZVV0cVhLZExvdDJEMlRoUtIBwgFBVV95cUxQcENnM2RiNDR3ak12WVNibFlPcHRWVWg4Wkc1YlR5RmV1akhyVVRJTy1BTUs0UERsVU5Cbk1UNGU2ajEybnRQVmNxckxkS1NCUXJiTnQySWp2UmFoS0dUZFFwZlFXdS1KaElsX0VrRnc1UWIwN0o0MHVqcDliVTVFZ3JrbVB1dk4xbWw1bDMtSmdidW13V3JDQTJ3dTVjTlRsbWFUSFc2Q0d2OVlkQ3NOQ2lrQ2l5dG9rVGlzLWhQWUxBZw?oc=5)
-
----
-
-### [Novo tratamento aumenta sobrevida em câncer de pulmão grave - Jornal O Sul](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZ9IBkgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [Jornal O Sul](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZ9IBkgFBVV95cUxNbUpwSEljd3dlT2w5QzhDWDZCU3BtT25oRzFnM2R0cWY3UklQcVpRSmZ4VkFKLXN1c2xRM09WYzNKQ2NDdmhaUEpOUFBLUFlFOU5uRGN5Ti0xamFTLTdOQ1FsczBOVGVsOEpsOHBRU1ZzSjY2Q29WUlUySkk4a2gwcWRiaXpSR3oySUtLWk1sOFdvZw?oc=5)
 
 ---
 

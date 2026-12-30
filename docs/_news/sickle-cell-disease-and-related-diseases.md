@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre anemia falciforme (sickle cell disease and related diseases). 9 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre anemia falciforme (sickle cell disease and related diseases). 11 notícias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «anemia falcifor
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (11)
+
+### [Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
+
+2026-12-29
+
+Fonte: [Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
+
+---
 
 ### [Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5)
 
@@ -61,6 +69,14 @@ Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 2026-12-26
 
 Fonte: [ContilNet Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5) · [BossaNews Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQamQ2TWU3SXQzYUxoeERvazNEQlRrTWc4VGw2cGdPZmM3eUp0R3ZpakRzZjk2d1lMcXgxdTVRVEJ3REhHX3FtUmxGYU42ZTN3czU4ZUhXd09VNjJXV2xRYXJCUGRGLVllYkFZR25GQjBjRGRyamhiX0NFVmtJMTRRbTduVUpVaENleFZPNjVuWk9CY0pSZlY2TTVJc1pBaE1KMGc?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5)
+
+---
+
+### [Anemia falciforme: o que é, sintomas e tratamento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXZPRm9LMldnYVJqNVZVeWo1ZjhCTTNPSmZmNU1YQldheDFYeXFwRHQ4YWZfMXdJLTNnVUlrTGZ0Rzl3SE1kNFRKS1BxeGhnT0dVOUNuem5rQjF5UUhoMDB4REFYZ3d0cGJHZm5XTjNRb3VVVUJVVTRGVG5uTWl5U2dKZ1EwMjdvZHNOaldoR2YwOC1ueDJrYWVQRGFHU3ZzNUY2YlNBUTdZTlNOb2R6MUpXVk9fdHlWdmItVUc2ek90S01ybHpsVVdKamdjTmJ1SG1LZU51LVgwNm15SUFsU3BIcw?oc=5)
+
+2026-12-24
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXZPRm9LMldnYVJqNVZVeWo1ZjhCTTNPSmZmNU1YQldheDFYeXFwRHQ4YWZfMXdJLTNnVUlrTGZ0Rzl3SE1kNFRKS1BxeGhnT0dVOUNuem5rQjF5UUhoMDB4REFYZ3d0cGJHZm5XTjNRb3VVVUJVVTRGVG5uTWl5U2dKZ1EwMjdvZHNOaldoR2YwOC1ueDJrYWVQRGFHU3ZzNUY2YlNBUTdZTlNOb2R6MUpXVk9fdHlWdmItVUc2ek90S01ybHpsVVdKamdjTmJ1SG1LZU51LVgwNm15SUFsU3BIcw?oc=5)
 
 ---
 

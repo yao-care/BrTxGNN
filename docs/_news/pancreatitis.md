@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre pancreatite (pancreatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre pancreatite (pancreatitis). 2 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre pancreatite (pancreatitis). 3 notícias, 1 medicamentos relacionados."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre pancreatite (pancreatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre pancreatite (pancreatitis)?">
-<strong>pancreatite (pancreatitis)</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
+<strong>pancreatite (pancreatitis)</strong> tem atualmente <strong>3 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «pancreatite» e
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (3)
 
 ### [Usar canetas para emagrecer pode levar à falta de nutrientes? - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
 
 2026-12-28
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
+
+---
+
+### [O problema de usar canetas emagrecedoras para ter um “corpo perfeito” no verão - Assine Abril](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aLUROQXduNXJ3OWp3U2dMMTNhNGpOcjNXRjRDWExtUnF6STJmOEdoamE5aWdpM2VLY3N6bk44RkE3cFBCTlQteERNdjVlR1daV1NtMVkxdXJsa0p2WVRUNzdJSVdKQ2M1Z1VUTHk4cHY3WkdpaW1uRHdQc2M?oc=5)
+
+2026-12-28
+
+Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aLUROQXduNXJ3OWp3U2dMMTNhNGpOcjNXRjRDWExtUnF6STJmOEdoamE5aWdpM2VLY3N6bk44RkE3cFBCTlQteERNdjVlR1daV1NtMVkxdXJsa0p2WVRUNzdJSVdKQ2M1Z1VUTHk4cHY3WkdpaW1uRHdQc2M?oc=5)
 
 ---
 
