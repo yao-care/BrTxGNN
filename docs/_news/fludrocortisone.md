@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fludrocortisone. 8 indicações previstas."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre Fludrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fludrocortisone?">
-<strong>Fludrocortisone</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
+<strong>Fludrocortisone</strong> tem atualmente <strong>19 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina as indicações previstas por IA para Fludrocortisone com a
 <li>linfoma cutâneo primário de células T (primary cutaneous T-cell lymphoma)</li>
 <li>cystic teratoma</li>
 <li>spinal cord dermoid cyst</li>
-<li>dermoid cyst of ovary</li>
+<li class="indication-matched">dermoid cyst of ovary<span class="indication-tag">📰 teratoma ovariano</span></li>
 <li>disease of orbital part of eye adnexa</li>
 <li>Doença ocular (eye disease)</li>
 <li>disease of orbital region</li>
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Fludrocortisone com a
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
+
+### [Remoção cirúrgica de um teratoma ovariano de 2,5 kg em uma gestante de 14 semanas.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNenZQTzBKcmhLSEV4N2stNlBfcjBLUXM2NFhlcmhHZVBxSTh4RGFqemp1THVwSFlXSUJ6U2cwV3B6dEFWUmZRVGJxSHpBeC1HVHJTOVZSRTNHdmlyMHlfbUVndTY1ZXlscGZzLS1GREVkMEZqc1JtZnBOY0IxMDRpUDVRYkFSa0IwNUVr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">teratoma ovariano</span>
+
+<span class="news-basis">Relação: “teratoma ovariano” → indicação prevista «dermoid cyst of ovary» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNenZQTzBKcmhLSEV4N2stNlBfcjBLUXM2NFhlcmhHZVBxSTh4RGFqemp1THVwSFlXSUJ6U2cwV3B6dEFWUmZRVGJxSHpBeC1HVHJTOVZSRTNHdmlyMHlfbUVndTY1ZXlscGZzLS1GREVkMEZqc1JtZnBOY0IxMDRpUDVRYkFSa0IwNUVr?oc=5)
+
+---
 
 ### [SUS vai oferecer remédios contra rejeição de transplante e nova opção para linfoma - Fatos de Mato Grosso](https://news.google.com/rss/articles/CBMiywFBVV95cUxORFYyVkg0TjY4NmlQUHpYYVdrcm10MWxnRkRya2RzNTg1ckVLT08yM09qaXpXSHlDenlnUEhxSTVWR0xHZTZfVlllTEtuZUd5Yzd4blVla2tJc0g1RzRhQlJJcWhWNkZKZlFmbmx5VXZZWXhDR2R0OGpJRVNXNTZCal9TSC1FOTEyWTlwaExSVmdiblNTdXA0bl9oM1FIeWxSdG1SRWpmZkFRUjlXUjdCLVdqS2RMLWx4UjhQeDhaaFhVY3RHSUx6WmhzMA?oc=5)
 

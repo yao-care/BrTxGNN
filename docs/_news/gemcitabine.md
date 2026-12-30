@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Gemcitabine?">
-<strong>Gemcitabine</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
+<strong>Gemcitabine</strong> tem atualmente <strong>19 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Gemcitabine com as no
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
 
 ### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina as indicações previstas por IA para Gemcitabine com as no
 <span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+---
+
+### [Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGpTeGREUVhkRUxyd3MyU1hUNy00WG1HS203SVRpbkhzWnlBay00Wm9mUFZ5RFYxSkQ2SjNKdnh4emFZSmdGLTJwcjFMNGxNVjlIVWdSam1GVUJ0MUlhNUhCa3EzZ1JPQXFOWV9CWkw1R2Y0ZVJ5YW5YSkstajFuaDFFdi1NV09IYU04ck9sMk9QWk45YTBnSHdUUEllb2VBVkd4b1ZadTB6VUZlQ001QU4xMUdOOHBsblUyUzJSVk9aclRnWUxQLXdaRXhtMnlQeThwLVlmb0Y?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer colorretal” → indicação prevista «colon mucinous adenocarcinoma» (L5)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGpTeGREUVhkRUxyd3MyU1hUNy00WG1HS203SVRpbkhzWnlBay00Wm9mUFZ5RFYxSkQ2SjNKdnh4emFZSmdGLTJwcjFMNGxNVjlIVWdSam1GVUJ0MUlhNUhCa3EzZ1JPQXFOWV9CWkw1R2Y0ZVJ5YW5YSkstajFuaDFFdi1NV09IYU04ck9sMk9QWk45YTBnSHdUUEllb2VBVkd4b1ZadTB6VUZlQ001QU4xMUdOOHBsblUyUzJSVk9aclRnWUxQLXdaRXhtMnlQeThwLVlmb0Y?oc=5)
 
 ---
 

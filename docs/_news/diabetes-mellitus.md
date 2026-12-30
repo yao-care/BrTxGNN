@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde sobre diabetes (diabetes mellitus). 18 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -31,6 +31,14 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </div>
 
 ## Notícias relacionadas (18)
+
+### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
+
+2026-12-30
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
+
+---
 
 ### [Tratamento do diabetes avança com novas tecnologias e apoio do SUS - TV Brasil |](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWhrc183czM4YTd4U3gtZDcxdm83ODJwdnFTeWtKOFMxQ2UzRmo3ZnZwM1c2U2FXbkhJT3VaWWRtQzZoXzBEdTExNUl3eU4xckZrbk16aUdzbFpwbEhlYzFKSEtSZFAtdHF0Z2dETkFManVYSkRKZnNDMTdvWTUwOGZhcDdqQ29RLXp6RHJNQmlPUEdwMElNT2wzMEJPdDY3TFk4a3J1X1JBcVR3U3dUUU5PRGNadnQ1SVE?oc=5)
 
@@ -165,14 +173,6 @@ Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxP
 2026-12-02
 
 Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
-
----
-
-### [Menopausa antes dos 40: o que isso tem a ver com o risco de diabetes - Folha de Curitiba](https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5)
-
-2026-11-30
-
-Fonte: [Folha de Curitiba](https://news.google.com/rss/articles/CBMioAFBVV95cUxObjZTMzFoaEo1bmxBVUxnSWFldUE1S1F0UXcxU2tVemtpdHdKenFoMmFMa1ZETEhvdXBPNEdPbEZ6SWxFM1l5MVlBWElWNkhjWjZwa21tN3hHLVhrbG1JODhhSE9xR0VsRER4MVI4NlVUcjRkVjkzNGlTTlVvYXQ0SzN3Sm5HVFJud2QxRUdoYkhGUVlrZGVQakdnNXhhX21y?oc=5)
 
 ---
 

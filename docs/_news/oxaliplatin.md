@@ -38,6 +38,26 @@ Esta página combina as indicações previstas por IA para Oxaliplatin com as no
 
 ## Notícias relacionadas (50)
 
+### [Exposição ao sol exige cuidados para evitar complicações; veja dicas - Agência Brasil](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHhTendlTTBQTE44V05CZGRJRHNJdlplVklSdkV5M2p2ZnZ1dUR6RzRjZi1ENVBET193czVkZ1ZTeHE4QWlHdEY5dy1vdHNpd3ptbk8wckhJQUhfaWVrS2NKdXhBQ0s2SmZEX1VmdENEbmFaaW04WkZmaU92RjJRbWVaUmxxY2JOWWZfbG1GNGt6STVVSFBNV2NEaFlHNW5tS0V0U3lrOGlWTDFMa0dLZko0WTlJYjdKT0ljaWplWnJDQUZOX2hqRGNB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHhTendlTTBQTE44V05CZGRJRHNJdlplVklSdkV5M2p2ZnZ1dUR6RzRjZi1ENVBET193czVkZ1ZTeHE4QWlHdEY5dy1vdHNpd3ptbk8wckhJQUhfaWVrS2NKdXhBQ0s2SmZEX1VmdENEbmFaaW04WkZmaU92RjJRbWVaUmxxY2JOWWZfbG1GNGt6STVVSFBNV2NEaFlHNW5tS0V0U3lrOGlWTDFMa0dLZko0WTlJYjdKT0ljaWplWnJDQUZOX2hqRGNB?oc=5)
+
+---
+
+### [Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZSlc1YzcxN0dpckxuLVJzVzFQeTdmbzZSYTU2b1ZpUjFwS2FQSUtMMDgwX3BpV2pxVXpKYkFFVlBMZTI0eXFkT3B1OUF2Q2tJTXpYMmh4WG9ZYmUxOVZ6azlScWdlaEM0dTJfcHdpM1lZZWRUVWZHUjVUeFEzQVZObFF1UGNrQWprcmFFa1FaQ2NKa3JsOWJyVVRmWndZUjVvZU9nd1V2TjRBcjRiYjZEZVBRemE1UGtYdnB0dWE2N1J3OFVNOVk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Estadão](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZSlc1YzcxN0dpckxuLVJzVzFQeTdmbzZSYTU2b1ZpUjFwS2FQSUtMMDgwX3BpV2pxVXpKYkFFVlBMZTI0eXFkT3B1OUF2Q2tJTXpYMmh4WG9ZYmUxOVZ6azlScWdlaEM0dTJfcHdpM1lZZWRUVWZHUjVUeFEzQVZObFF1UGNrQWprcmFFa1FaQ2NKa3JsOWJyVVRmWndZUjVvZU9nd1V2TjRBcjRiYjZEZVBRemE1UGtYdnB0dWE2N1J3OFVNOVk?oc=5)
+
+---
+
 ### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
 
 2026-12-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
@@ -55,6 +75,16 @@ Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dF
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5)
+
+---
+
+### [Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGpTeGREUVhkRUxyd3MyU1hUNy00WG1HS203SVRpbkhzWnlBay00Wm9mUFZ5RFYxSkQ2SjNKdnh4emFZSmdGLTJwcjFMNGxNVjlIVWdSam1GVUJ0MUlhNUhCa3EzZ1JPQXFOWV9CWkw1R2Y0ZVJ5YW5YSkstajFuaDFFdi1NV09IYU04ck9sMk9QWk45YTBnSHdUUEllb2VBVkd4b1ZadTB6VUZlQ001QU4xMUdOOHBsblUyUzJSVk9aclRnWUxQLXdaRXhtMnlQeThwLVlmb0Y?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGpTeGREUVhkRUxyd3MyU1hUNy00WG1HS203SVRpbkhzWnlBay00Wm9mUFZ5RFYxSkQ2SjNKdnh4emFZSmdGLTJwcjFMNGxNVjlIVWdSam1GVUJ0MUlhNUhCa3EzZ1JPQXFOWV9CWkw1R2Y0ZVJ5YW5YSkstajFuaDFFdi1NV09IYU04ck9sMk9QWk45YTBnSHdUUEllb2VBVkd4b1ZadTB6VUZlQ001QU4xMUdOOHBsblUyUzJSVk9aclRnWUxQLXdaRXhtMnlQeThwLVlmb0Y?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Fonte: [AcreNews](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblEzekFPZ
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkVfTGlzbmVoSUVGMmxFYlA0UUhCWDBYZWp1RHBBSkxHdThqR3dEeHYyQnNjcGp4ckRhaGhXRExnUVlncTJVTXdCWmNtc1NSLWVOcjZfVndrOFViS1ZfSHlpVDZhVUx2ZkFRQkVXOVpPNEdWbkhoeWNJOG16TW1DbVJpNDhfcUdIU0xQYTFkb05GNk5QYlhsWlFqSV93aGRQaFJRejdna0w1aEUxVTZj?oc=5)
-
----
-
-### [Vacina experimental impede câncer de estômago em camundongos, aponta estudo - Jornal Opção](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2tyZ2FINnE3OHB0bDlET3dHZFhJcVA2ekVGajhkMHY2bjEyNEVwTnF0TmcteExaQTVNbVpiejFZWHk4MW0wM1ZtbDNRMkc5Sl9TOGhmZFhURTB1RkVSbWNvVThFMmVWMHZTTUN5am1fUC00bVFKLXNpZkIxX1VQOVZoMk44WmdraVJDUEVqdWtvMm02M0t5RE4talZWQ19TSzczTlNGN0lxSE9YMW8wYXJmdUZsb0x6aV8zTlZheGpTUk94cEg0V3h3?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Jornal Opção](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2tyZ2FINnE3OHB0bDlET3dHZFhJcVA2ekVGajhkMHY2bjEyNEVwTnF0TmcteExaQTVNbVpiejFZWHk4MW0wM1ZtbDNRMkc5Sl9TOGhmZFhURTB1RkVSbWNvVThFMmVWMHZTTUN5am1fUC00bVFKLXNpZkIxX1VQOVZoMk44WmdraVJDUEVqdWtvMm02M0t5RE4talZWQ19TSzczTlNGN0lxSE9YMW8wYXJmdUZsb0x6aV8zTlZheGpTUk94cEg0V3h3?oc=5)
-
----
-
-### [Aposentado com câncer discute o resgate da previdência privada na Justiça e tem o direito à isenção do Imposto de Renda confirmado](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KejRKdlpwYmNibkVTSndrUnBWRmRjNjZ6ZU96LUkyZkY2bUdWQTJLOV9ZUUhhZTlOXzZ5X3BQLS1mdm0yN3pyTS1YdVREb3h6ZS0tRDNkVm03MU5DMTZrT0l0OGNWaHRaZkppZDR3a1NwS3RUaTNhVDdzVWF1Vlk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Crusoé](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KejRKdlpwYmNibkVTSndrUnBWRmRjNjZ6ZU96LUkyZkY2bUdWQTJLOV9ZUUhhZTlOXzZ5X3BQLS1mdm0yN3pyTS1YdVREb3h6ZS0tRDNkVm03MU5DMTZrT0l0OGNWaHRaZkppZDR3a1NwS3RUaTNhVDdzVWF1Vlk?oc=5)
-
----
-
-### [Tumor de Vinícius diminui com quimioterapia e cirurgia robótica é marcada](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEp6aWdEeDN0eExSZi11WU03OWZwZTkzNk9xNkRpM2x6SjZaYWpzaktGNnBDdEt6am90X0RwUmwxX19hWUIwR0VWX1BnNzBFQ0c3XzIxT1dwdU1aUkJlakVUMEdQVUNjWmxHYzB2N2hjRDZfbUcxQWduWFRXOWViTnpxLTg1VWNOMk9hOHBwdjlLZ3gwUm8tM0hHSWNmdGY5dDBmMWc4TzhlT284YmdsV0F3eC1VZU5KbWJLUm5TMHpWTEpXUTVJQ2laQTRlTEp1ZE5QUUdIYWEwZFNfLVVHOEN2ellKclVO?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relação: “tumor” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEp6aWdEeDN0eExSZi11WU03OWZwZTkzNk9xNkRpM2x6SjZaYWpzaktGNnBDdEt6am90X0RwUmwxX19hWUIwR0VWX1BnNzBFQ0c3XzIxT1dwdU1aUkJlakVUMEdQVUNjWmxHYzB2N2hjRDZfbUcxQWduWFRXOWViTnpxLTg1VWNOMk9hOHBwdjlLZ3gwUm8tM0hHSWNmdGY5dDBmMWc4TzhlT284YmdsV0F3eC1VZU5KbWJLUm5TMHpWTEpXUTVJQ2laQTRlTEp1ZE5QUUdIYWEwZFNfLVVHOEN2ellKclVO?oc=5)
 
 ---
 

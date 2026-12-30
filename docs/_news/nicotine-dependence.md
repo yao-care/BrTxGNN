@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre tabagismo (nicotine dependence)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre tabagismo (nicotine dependence). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre tabagismo (nicotine dependence). 16 notícias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>tabagismo (nicotine dependence)</strong> tem atualmente <strong>16 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «tabagismo» e l
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (16)
+
+### [Nova Zelândia registra queda no uso de vape entre adolescentes e menor taxa histórica de tabagismo - Portal Correio](https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGVGZzJBSzRtYi13OUw2MHc0Z0xXbmxCYUNkUHZMY3FRMDZNRDZMUVk0M1NGZmxpaS1LYkstV2tkekw2QlBSOW9JaURRS18zSHlPc1Ezd2FKeFg2OHdWN05uclhYTXZMMXVYSlFoRXhlaGl3b1JzLXp3WG44WkE5cUozU2Z0V09nMVdVRVBINXJiOUhVUUFzbW9RY3JrNGpoUHE5YWt5Sm5ZcGVJS2l1RTJHRjZrcmtNeWJPbUJORXAtcTJCVFJB?oc=5)
+
+2026-12-30
+
+Fonte: [Portal Correio](https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGVGZzJBSzRtYi13OUw2MHc0Z0xXbmxCYUNkUHZMY3FRMDZNRDZMUVk0M1NGZmxpaS1LYkstV2tkekw2QlBSOW9JaURRS18zSHlPc1Ezd2FKeFg2OHdWN05uclhYTXZMMXVYSlFoRXhlaGl3b1JzLXp3WG44WkE5cUozU2Z0V09nMVdVRVBINXJiOUhVUUFzbW9RY3JrNGpoUHE5YWt5Sm5ZcGVJS2l1RTJHRjZrcmtNeWJPbUJORXAtcTJCVFJB?oc=5)
+
+---
+
+### [Lançamento oficial do site de apoio à cessação do tabagismo e do vício em cigarros eletrônicos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0JoNS1MUExvTVJoLTQ5Q2JRVWxtbHpVOFlQck9uODlwY0NvZWF2dFVXUm0yR08yTkgyenFRb1N1TS12QkhhQUE3OGJIZ2hla1BpQVlleGh4N3VNY0lTZ21FWjVUOWxSY2pFWjZwZDJSN1VvcXhiWHJIUHdIbjl0LTNnZmlXUVVoMGRBaF9FWkxGT2Jvd3NDMkZMaHpQR2s?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0JoNS1MUExvTVJoLTQ5Q2JRVWxtbHpVOFlQck9uODlwY0NvZWF2dFVXUm0yR08yTkgyenFRb1N1TS12QkhhQUE3OGJIZ2hla1BpQVlleGh4N3VNY0lTZ21FWjVUOWxSY2pFWjZwZDJSN1VvcXhiWHJIUHdIbjl0LTNnZmlXUVVoMGRBaF9FWkxGT2Jvd3NDMkZMaHpQR2s?oc=5)
+
+---
+
+### [anti tabagismo - Portal P1](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVExtSjdlczdlR3ZRc3NFWUpBelZoSmkzbVJQVDlKNW1qVkhmeGdMS3FqT3F1amFjU0htSUZ0UDNRZk1OMm1Nb08zbW5ySUlFZ1lGUm5ORTQ1QVV3bnFNZkRpWHF3UlR2bW9qcmFZZlNhVi1lU0FIZWdfLWZONDlTM0cza0UyZjFQN0VyXzM0c1JWbE9WV2dTS3FQaU92TFliR0dEaXM4UExfeFgwNDM1NG1mVGVXU2U4MjBENWNoaGRsM3NLZjFaaEEwX3M?oc=5)
+
+2026-12-29
+
+Fonte: [Portal P1](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVExtSjdlczdlR3ZRc3NFWUpBelZoSmkzbVJQVDlKNW1qVkhmeGdMS3FqT3F1amFjU0htSUZ0UDNRZk1OMm1Nb08zbW5ySUlFZ1lGUm5ORTQ1QVV3bnFNZkRpWHF3UlR2bW9qcmFZZlNhVi1lU0FIZWdfLWZONDlTM0cza0UyZjFQN0VyXzM0c1JWbE9WV2dTS3FQaU92TFliR0dEaXM4UExfeFgwNDM1NG1mVGVXU2U4MjBENWNoaGRsM3NLZjFaaEEwX3M?oc=5)
+
+---
 
 ### [Dados do Ministério da Saúde alertam que o tabagismo causa cerca de 80% das mortes por câncer de pulmão e ensinam onde buscar tratamento gratuito no SUS - Olhar Digital](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSGZsRllJcW9MSmdVaS04c1RFREt5eGFFcWQ0VG1oV3JMdjVCZzNQal8wcGFxN28zZEF6bW9mZVVSTHAyYmhDSWZHeUdoWElPRUwwZlhKZGt3dG5sc1RQWnhlMmxxZGNrajVoNl9xSjVRRk9QOW9ScXpSbl9TVTFqM21Zd2M5R2NqRnYwX09ocDlWbzRFQVoyVFA2WEF3MXBGTUFwazAtYzNLVnBwb2trR3JIdFhDZl9EUkNJdUhuNzVGWnhQMnB2OXBjdFd1cTVwMzhocWZ1enlZTFpRT2hZWHBwUHBhNFJITEtacmJfN19qc3czbjJDUDdZaWVUMDl3RHVRallaV0JTTE9ZS21OWjNjbUJMcVhKQy1RYnhOM1I0SndibmRJSDFoSDc?oc=5)
 

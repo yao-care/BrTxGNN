@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Lanadelumab?">
-<strong>Lanadelumab</strong> tem atualmente <strong>3 notícias</strong> e 9 indicações previstas.
+<strong>Lanadelumab</strong> tem atualmente <strong>4 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Lanadelumab com as no
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
 
 ### [Usar canetas para emagrecer pode levar à falta de nutrientes? - Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina as indicações previstas por IA para Lanadelumab com as no
 <span class="news-basis">Relação: “pancreatite” → indicação prevista «pancreatitis» (L5)</span>
 
 Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjAtck1tTVlDRThCVUFQQlI0VzdySk96R0tCc0RkZHg3NjNBbWlPbmM0ZUEydnFMX2p1SU5lbnRXWllwN0JIalFfblA4a3p2RE9CNE5BNDlGREQ0M0hvaVRnLUFXSkxNYzI5dVZYZVJPVTZNM0Jaa3h4OUdwMkFab21INVBCaGtJWWg3N3BRRVpKM3hxNUNqUXZhT2dRNDEybWRGRkxCdWhxaW1iN1pYTkNoSWFGU0QwZ1JGVzlR?oc=5)
+
+---
+
+### [Caneta emagrecedora pode causar cegueira súbita](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU5vSmFwbG1mamNkQUQ3X3dYV0ZBSlJkM04xQXVVeERtWGV3UWtTSHE3QmgwOEYzQWgyeVhuX0NnTU5IT2ZnSkpKbjZUTU1Na3BsWXhhM3Z1Ti1Cd0VaU2phSE8wWWdfS3d4VHVaTVcyZGFwcFV4ZkswcU51UlpVRWVHTVB5MXBN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pancreatite</span>
+
+<span class="news-basis">Relação: “pancreatite” → indicação prevista «pancreatitis» (L5)</span>
+
+Fonte: [Superinteressante](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU5vSmFwbG1mamNkQUQ3X3dYV0ZBSlJkM04xQXVVeERtWGV3UWtTSHE3QmgwOEYzQWgyeVhuX0NnTU5IT2ZnSkpKbjZUTU1Na3BsWXhhM3Z1Ti1Cd0VaU2phSE8wWWdfS3d4VHVaTVcyZGFwcFV4ZkswcU51UlpVRWVHTVB5MXBN?oc=5)
 
 ---
 

@@ -1,16 +1,4 @@
 {
-  "/drugs/abatacepte/": [
-    {
-      "url": "/news/abatacepte/",
-      "title": "Notícias sobre ABATACEPTE",
-      "count": 2
-    },
-    {
-      "url": "/news/ankylosing-spondylitis/",
-      "title": "Notícias sobre Espondilite anquilosante (ankylosing spondylitis)",
-      "count": 2
-    }
-  ],
   "/drugs/acarbose/": [
     {
       "url": "/news/acarbose/",
@@ -285,7 +273,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Notícias sobre Baclofen",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -295,7 +283,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Notícias sobre tabagismo (nicotine dependence)",
-      "count": 13
+      "count": 16
     }
   ],
   "/drugs/belinostat/": [
@@ -336,12 +324,12 @@
     {
       "url": "/news/bicalutamida/",
       "title": "Notícias sobre BICALUTAMIDA",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/leprosy/",
@@ -452,12 +440,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Notícias sobre Cabazitaxel",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -609,12 +597,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Notícias sobre Carboplatin",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -674,17 +662,12 @@
     {
       "url": "/news/celecoxib/",
       "title": "Notícias sobre CELECOXIB",
-      "count": 20
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Notícias sobre artrite reumatoide (rheumatoid arthritis)",
       "count": 9
-    },
-    {
-      "url": "/news/ankylosing-spondylitis/",
-      "title": "Notícias sobre Espondilite anquilosante (ankylosing spondylitis)",
-      "count": 2
     }
   ],
   "/drugs/cetuximabe/": [
@@ -1331,7 +1314,7 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Notícias sobre Fludrocortisone",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -1342,6 +1325,11 @@
       "url": "/news/eye-disease/",
       "title": "Notícias sobre Doença ocular (eye disease)",
       "count": 2
+    },
+    {
+      "url": "/news/dermoid-cyst-of-ovary/",
+      "title": "Notícias sobre teratoma ovariano (dermoid cyst of ovary)",
+      "count": 1
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -1447,12 +1435,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Notícias sobre Gemcitabine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1563,12 +1551,12 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1602,7 +1590,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     }
   ],
   "/drugs/imipenem/": [
@@ -1921,12 +1909,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Notícias sobre Lanadelumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pancreatitis/",
       "title": "Notícias sobre pancreatite (pancreatitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ledipasvir/": [
@@ -2112,12 +2100,12 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Notícias sobre câncer colorretal (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -3174,12 +3162,12 @@
     {
       "url": "/news/sorafenib/",
       "title": "Notícias sobre Sorafenib",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     }
   ],
   "/drugs/sotatercept/": [
@@ -3428,28 +3416,16 @@
       "count": 1
     }
   ],
-  "/drugs/tocilizumabe/": [
-    {
-      "url": "/news/tocilizumabe/",
-      "title": "Notícias sobre Tocilizumabe",
-      "count": 2
-    },
-    {
-      "url": "/news/ankylosing-spondylitis/",
-      "title": "Notícias sobre Espondilite anquilosante (ankylosing spondylitis)",
-      "count": 2
-    }
-  ],
   "/drugs/trabectedin/": [
     {
       "url": "/news/trabectedin/",
       "title": "Notícias sobre Trabectedin",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Notícias sobre câncer de mama (female breast carcinoma)",
-      "count": 24
+      "count": 23
     }
   ],
   "/drugs/tranylcypromine/": [

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>20 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>18 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (18)
 
 ### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
 
@@ -218,26 +218,6 @@ Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI
 <span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjVyTUx0TEp1VG4wLTJrZTRDRFFqOW9rMjFuNjdlXzU3N042Qi1LX2lDcVhUSUdNZ2IxMGxUTjNVbk5ZMXZtWl9RQU8tYlZZOWd1V1Zwc2hGWVR1SEJJMUNhNC0tYzQ1WWdyVC1RODFJQldQX1NiVXo4aGxaTFExNVBsRlJZMHVjSElkQVotTzY3eV91ajNrMG9hOWZrZjMyam94R2xtXzc4RVdkY1dsc0hrTUpGQXE1Ny1jNFN5M283NmpNaXpxYmZCMzJGN0IxZE01T2JMam5MLVY2YTBFSGdLVHp1dENSQmvSAYICQVVfeXFMUG05dWdaX1RKSVJMZ1NwWlVCMV9oUThWamFhd0xxc2kwZGEta29WVVMyZGxFOWhyRGRZMmZ4dkpYd0duZ2FyVXFyVkdnMDZhZ2h5Rm5HZ1RSMEY5bm5ETWpiVXRKcHRsNmo4SjM5S3NoMG9SeTZ4bmg4UGhfcFhxQlJ4a25Fc243cVpFVXg5Z1lfWUNmOGRTSXRzVHN6cFd5Y1d4dm4wdEMxYkpzdXRpbklkejRBRVJkaFBTZEhQT2NzQlBJeUtmdDZjQVBYNUktY3p4UHR3bWI0MjE0QkhUeFhzejVicHZ0MlVDS0Uzay1QVWJqUzZlV3pJRjN6VjBnVFJR?oc=5)
-
----
-
-### [AGORA É LEI: PESSOAS COM ESPONDILITE ANQUILOSANTE TERÃO PRIORIDADE EM FILAS DE ATENDIMENTO - O Gonçalense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHBKVjZLUGQ3OG55bkktZzc1Y2djdkxyMnBBNFVXcE5wejlObkQ3Y0h4ajJDV0o3RjJNNFFyVmU0UndMcHR1Vlp1cUpCRXh6ZGpYd2hsaEk4QnVEaC1qalViRHNTVTIyNzFsZlhMZXpPUEczX29vaDdlTUdYUmN3bE1zZERBLW5EeWJQeVVHeEtYVkF2aENRTjVhUFdaazc1OGpiVDAtVTJRN1FxbjZtSG1uS1BBaXdudTZOUERDWlA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Espondilite anquilosante</span>
-
-<span class="news-basis">Relação: “Espondilite anquilosante” → indicação original</span>
-
-Fonte: [O Gonçalense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHBKVjZLUGQ3OG55bkktZzc1Y2djdkxyMnBBNFVXcE5wejlObkQ3Y0h4ajJDV0o3RjJNNFFyVmU0UndMcHR1Vlp1cUpCRXh6ZGpYd2hsaEk4QnVEaC1qalViRHNTVTIyNzFsZlhMZXpPUEczX29vaDdlTUdYUmN3bE1zZERBLW5EeWJQeVVHeEtYVkF2aENRTjVhUFdaazc1OGpiVDAtVTJRN1FxbjZtSG1uS1BBaXdudTZOUERDWlA?oc=5)
-
----
-
-### [Pessoas com espondilite anquilosante terão prioridade em filas no estado do Rio - Maricá Info](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnpFMnZZUzBVYm5OTXBYQldERkVuOGFkOFhKY19HZGlBcndLS0FWeTAweXBLaFNLYVpRYnZzZUhfNlA3SDhJVkt1RTRjdDNtZVFvX09BMlctX0NscVV1YkFfSHdlbEJweGhtbDh1NXhIOVF0a0NmeS14NEFubFdYM0NKa0o?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Espondilite anquilosante</span>
-
-<span class="news-basis">Relação: “Espondilite anquilosante” → indicação original</span>
-
-Fonte: [Maricá Info](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnpFMnZZUzBVYm5OTXBYQldERkVuOGFkOFhKY19HZGlBcndLS0FWeTAweXBLaFNLYVpRYnZzZUhfNlA3SDhJVkt1RTRjdDNtZVFvX09BMlctX0NscVV1YkFfSHdlbEJweGhtbDh1NXhIOVF0a0NmeS14NEFubFdYM0NKa0o?oc=5)
 
 ---
 
