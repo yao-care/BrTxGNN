@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Omalizumabe. 9 indicações previstas."
 permalink: /news/omalizumabe/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Omalizumabe
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Omalizumabe?">
-<strong>Omalizumabe</strong> tem atualmente <strong>25 notícias</strong> e 9 indicações previstas.
+<strong>Omalizumabe</strong> tem atualmente <strong>24 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Omalizumabe com as no
 <p><a href="{{ '/drugs/omalizumabe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (25)
+## Notícias relacionadas (24)
 
 ### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
 
@@ -280,16 +280,6 @@ Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUR
 <span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatitis» (L5)</span>
 
 Fonte: [Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
-
----
-
-### [Dermatite é contagiosa? Estresse piora a coceira? Entenda os mitos e verdades](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Dermatite</span>
-
-<span class="news-basis">Relação: “Dermatite” → indicação prevista «dermatitis» (L5)</span>
-
-Fonte: [oprogressonet](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
 
 ---
 

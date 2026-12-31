@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de fígado (liver sarcoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 9 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de fígado (liver sarcoma). 8 notícias, 3 medicamentos relacionados."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre câncer de fígado (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de fígado (liver sarcoma)?">
-<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>9 notícias</strong> e 3 medicamentos relacionados.
+<strong>câncer de fígado (liver sarcoma)</strong> tem atualmente <strong>8 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de fíg
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [Microplásticos podem estar ligados ao câncer de fígado, diz estudo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTl0Ymhjc0dWdjVCd3djVE9TYjJNSFpBVWdEcndUMFJkN00zb1p4RmFXUWhnaHZpSWtaVkNNOVc3d3RjVC0yeDAtWHNacTBycDc2R0ZBRXF1OU5vRkFTczdDOFNuLTJfOUVoTmZtT0lIVFlGS3JSbVVJdnBUYlFOZHNTMjEteXhDbjRPNXVuZWQ4anUyU3VIVmFrUmtUYjR6QVFVZFdaSTJ0S3ozM2RVb05OQdIBuAFBVV95cUxPcGhOZE54TjY2N2dkVFBFT1NsS2c0Zk9jbE9iMHFYY3FUaDZQbUNDdW1ZbXZfZno2cHRqUDVGZEVHUkhvSXZuWk42OTd0V21xTnd2UnF6VS04S1Y0YkdKZC1rb21IeklUelFRcGlCUDJQWkxUNnNKSmxDOWZMWTYtUm1qaEhNTzZmMmVtbmtZQThpWTFLLTFVRGZIcnBzZWY4NUp0eDZqajdwa1hRR0pqb2tTRXcxMnd1?oc=5)
 
@@ -95,14 +95,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUo5ZjV
 2026-12-09
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
-
----
-
-### [Negligenciar a hepatite B pode levar ao desenvolvimento silencioso de câncer de fígado.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDN6bl9BRm82Y2VhVUlteWJGMTlNdlRxOFUxNkw2dFluMVc2cjRQQk1OVURNaFdEa1BidzFKd0cyU2dMblRHV1NKZXhqUkVIbkJBcDFmZVNOOE9uMS0wV1NYSnNPSVZOMndwM0N4ZExUeDhJY2JNNzRCclFFOVVGN0ZNcVh4UVU?oc=5)
-
-2026-12-01
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDN6bl9BRm82Y2VhVUlteWJGMTlNdlRxOFUxNkw2dFluMVc2cjRQQk1OVURNaFdEa1BidzFKd0cyU2dMblRHV1NKZXhqUkVIbkJBcDFmZVNOOE9uMS0wV1NYSnNPSVZOMndwM0N4ZExUeDhJY2JNNzRCclFFOVVGN0ZNcVh4UVU?oc=5)
 
 ---
 

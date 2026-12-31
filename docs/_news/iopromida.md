@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Iopromida. 9 indicações previstas."
 permalink: /news/iopromida/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Iopromida
@@ -32,7 +32,7 @@ Esta página combina as indicações previstas por IA para Iopromida com as not�
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 queda de cabelo</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvície</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -43,6 +43,56 @@ Esta página combina as indicações previstas por IA para Iopromida com as not�
 
 ## Notícias relacionadas (50)
 
+### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+---
+
+### [Investigadores identificam possível sinal precoce de artrose após lesões no joelho - Diário do Sul](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2Ywd2lDQy1OX2FmWUtzZExHajIyS21nMzNvc1laaGhMU0I3Tjh0THphdjU5bWRnUkppREVpRlpBMmNSZk9fazBwU2NZcG1jLUV2NmdJTk1BTHhQNElEbllDMUVGRTZiNlNoMXN4cy1ZUldjd0dCQVFGME40UXJ1TWJxM3pvRXVOeXNaQXJFSmU3Z3dwSXAwMmszbzhFdGRXSVA5SmNjMmhVdmNxZGVSMWNNT3lLZXB6?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Diário do Sul](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2Ywd2lDQy1OX2FmWUtzZExHajIyS21nMzNvc1laaGhMU0I3Tjh0THphdjU5bWRnUkppREVpRlpBMmNSZk9fazBwU2NZcG1jLUV2NmdJTk1BTHhQNElEbllDMUVGRTZiNlNoMXN4cy1ZUldjd0dCQVFGME40UXJ1TWJxM3pvRXVOeXNaQXJFSmU3Z3dwSXAwMmszbzhFdGRXSVA5SmNjMmhVdmNxZGVSMWNNT3lLZXB6?oc=5)
+
+---
+
+### [Proteína que fortalece ossos pode agravar artrose em estágio avançado - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm1paF9ENVNtTmdKZjU4RFk4YW83WEJkX24xSm14RV9UazN6bklGcnJsREhFZWJvVE1meTlVeHpMeW1JcGlMaGl1Y1BzMENadHVOWHRZajFQOWtRSV9pb2FzSDBnRHdUQW42ZU1CUzZwNmtsTFJNYy12emNQSnRoWl9KazNiUk1lLVd4cnlpN0NUbXN0WG16N3JkRnhXazQ5Y3UxZ3EyX3NUbUh1REJSTFhEUklQSXRX0gG-AUFVX3lxTE9HRExaRjFqZmVjZlRtQnFWNnp3aDEtZWRJUXpyMWVJZk5aN3l1ZnN4NHBMNnhoMDdaUUJlZHlpQk9rZ3dmZ2I5N1Q2dlZkTE9fY000ZWNSSUtxV0xic0ZKVFRjTkFsa3JpbnFycngyOU9oY3dscG1nZFRYZDZVSUVRTVBRY25ZSDVwU0VRTjZiakpzVmJXLThIWnpneVJja3Y5ajdHY3dXVndVYkFGNDVBZk13bXZZTFhXTTJlNVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm1paF9ENVNtTmdKZjU4RFk4YW83WEJkX24xSm14RV9UazN6bklGcnJsREhFZWJvVE1meTlVeHpMeW1JcGlMaGl1Y1BzMENadHVOWHRZajFQOWtRSV9pb2FzSDBnRHdUQW42ZU1CUzZwNmtsTFJNYy12emNQSnRoWl9KazNiUk1lLVd4cnlpN0NUbXN0WG16N3JkRnhXazQ5Y3UxZ3EyX3NUbUh1REJSTFhEUklQSXRX0gG-AUFVX3lxTE9HRExaRjFqZmVjZlRtQnFWNnp3aDEtZWRJUXpyMWVJZk5aN3l1ZnN4NHBMNnhoMDdaUUJlZHlpQk9rZ3dmZ2I5N1Q2dlZkTE9fY000ZWNSSUtxV0xic0ZKVFRjTkFsa3JpbnFycngyOU9oY3dscG1nZFRYZDZVSUVRTVBRY25ZSDVwU0VRTjZiakpzVmJXLThIWnpneVJja3Y5ajdHY3dXVndVYkFGNDVBZk13bXZZTFhXTTJlNVE?oc=5)
+
+---
+
+### [Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária?](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+---
+
+### [Equilíbrio molecular nas células pode abrir caminho para tratar artrose - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
+
+---
+
 ### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">calvície</span>
@@ -50,6 +100,16 @@ Esta página combina as indicações previstas por IA para Iopromida com as not�
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
+
+---
+
+### [Rodrigo Ely volta a treinar com o Almería após a artrite - Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
 
 ---
 
@@ -80,6 +140,26 @@ Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
+
+---
+
+### [Vídeo: 5 hábitos que você deve adotar para previnir a artrose](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTA0ZHBsT1hpN2lzckNQaGh5U3dNM0tyOEdUbHZJdG5weVlWX2ExcDQzSUktYm9BdHNSRmZQa3NiTXd1OGhFRDF5U0FQS040LTVDbGp5dm0waUFySnhjY2t6ZC1IQmlIdUhJTnkzVUtWR0hVd0s1WHZhYUd3c2FPQjZyOGJKYkZHOXJUdUNLQXJjcHdLbllYSDJoR3JlQUNwZFNWdkdiLVNrbzdlMzUtNDRzN00yUG03UFhtWXpnYlRTZmtLbFVHaDVwdUlGYVFhWS1iVmtGMDZIVEtPRE9OaTJ2dS1rbmJ0dVVsQnFVWnJRTTNV?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTA0ZHBsT1hpN2lzckNQaGh5U3dNM0tyOEdUbHZJdG5weVlWX2ExcDQzSUktYm9BdHNSRmZQa3NiTXd1OGhFRDF5U0FQS040LTVDbGp5dm0waUFySnhjY2t6ZC1IQmlIdUhJTnkzVUtWR0hVd0s1WHZhYUd3c2FPQjZyOGJKYkZHOXJUdUNLQXJjcHdLbllYSDJoR3JlQUNwZFNWdkdiLVNrbzdlMzUtNDRzN00yUG03UFhtWXpnYlRTZmtLbFVHaDVwdUlGYVFhWS1iVmtGMDZIVEtPRE9OaTJ2dS1rbmJ0dVVsQnFVWnJRTTNV?oc=5)
+
+---
+
+### [Artrose de coluna impacta a qualidade da vida e provoca dor crônica](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWxDV2YwZDdyQkxEaTNuUkVNVzBpSGpCQjRXdW1wRkJNblFpYk1wUHNuZWxNaGpQdEx3dGtJc3FvUEZ4RDhmbUZ5a3BaanV5WFNic09tOFhhcTlkUmtwSjBlQ0lqT3VlazBrNW12LXRoZUtwTmlNenJTZEVYLXBkU2FUcXFWaENaTHh5ZUZ2MXh1YnBQZWZzUVdKTnVqRUpUSEdfWmxFa2s3b3h6UExBLTNtYVRIbm9tdDdNaExGX2ZiclFxSlVNOXBoVTcyRVZGX29xNUhiQlZscnhoTzc0Tl91RnAxZkZhMVhUU1FnMEZLUzNfTnZkY0tBSlJrZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWxDV2YwZDdyQkxEaTNuUkVNVzBpSGpCQjRXdW1wRkJNblFpYk1wUHNuZWxNaGpQdEx3dGtJc3FvUEZ4RDhmbUZ5a3BaanV5WFNic09tOFhhcTlkUmtwSjBlQ0lqT3VlazBrNW12LXRoZUtwTmlNenJTZEVYLXBkU2FUcXFWaENaTHh5ZUZ2MXh1YnBQZWZzUVdKTnVqRUpUSEdfWmxFa2s3b3h6UExBLTNtYVRIbm9tdDdNaExGX2ZiclFxSlVNOXBoVTcyRVZGX29xNUhiQlZscnhoTzc0Tl91RnAxZkZhMVhUU1FnMEZLUzNfTnZkY0tBSlJrZw?oc=5)
 
 ---
 
@@ -160,6 +240,56 @@ Fonte: [Italianismo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYT
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5)
+
+---
+
+### [Ácido hialurônico injetado no couro cabeludo trata a calvície](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUd5bjBTdVRXNDcwanU5NVZEMWZxRTFKT2oySW5ZUlJSVHdIYkJLb0ZlS1pQX1dhMG5jRXFPM2o0ajdrRHZ5aGxHOVlKU2xxZ2NnN0ozYkljbjBBVm1WLWx5X0txTE9NdVR0bi1JczRtNWRZX0FzYWFfUXFfY09zX1JrcFpVY25DbkE3TEotbEhDc0RwQzlfV3BJRTB4enF6REhEMHdzMDQxblg5WExZbFZCdDZlc0N4TFJCbnhhUm96eXR2ekllSFFWaUR6aTBkbFNxTmx3cUZmLVJSZl9XZWZLb0UtRUk0dGNxQWs3aFlzTkJDSmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUd5bjBTdVRXNDcwanU5NVZEMWZxRTFKT2oySW5ZUlJSVHdIYkJLb0ZlS1pQX1dhMG5jRXFPM2o0ajdrRHZ5aGxHOVlKU2xxZ2NnN0ozYkljbjBBVm1WLWx5X0txTE9NdVR0bi1JczRtNWRZX0FzYWFfUXFfY09zX1JrcFpVY25DbkE3TEotbEhDc0RwQzlfV3BJRTB4enF6REhEMHdzMDQxblg5WExZbFZCdDZlc0N4TFJCbnhhUm96eXR2ekllSFFWaUR6aTBkbFNxTmx3cUZmLVJSZl9XZWZLb0UtRUk0dGNxQWs3aFlzTkJDSmc?oc=5)
+
+---
+
+### [Pessoas com artrose podem praticar atividade física? Entenda](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQnlkQXBnRzNITWYwS3Z4Z20talVkQUJtSmVxc3R1aEFJTUpVMVU4TVA0Q0JzcFBkcFZRS2JoZzgwSWdQeFU1VFU1bUxwbFpFZ005dEt3NGhFOURITGsxWDBMRFpTdnFxZXpwaklfbGJLNDFzYnNsdWJJbFlwdWdIVV92OVdweDhvcDZoMFViQS0tVDZ5c2FMU01Ub0psRVZEMjZQQmx3RnBoc09EYmdscGFnZDd4ZHk2dTFtaTlOMVRNMkVBcnlQcmtPNWV5S2NmbFljRDgwV1g0Tl9jYlotNFlUd0F6ZTNheW1mWTR4Ukkwdnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQnlkQXBnRzNITWYwS3Z4Z20talVkQUJtSmVxc3R1aEFJTUpVMVU4TVA0Q0JzcFBkcFZRS2JoZzgwSWdQeFU1VFU1bUxwbFpFZ005dEt3NGhFOURITGsxWDBMRFpTdnFxZXpwaklfbGJLNDFzYnNsdWJJbFlwdWdIVV92OVdweDhvcDZoMFViQS0tVDZ5c2FMU01Ub0psRVZEMjZQQmx3RnBoc09EYmdscGFnZDd4ZHk2dTFtaTlOMVRNMkVBcnlQcmtPNWV5S2NmbFljRDgwV1g0Tl9jYlotNFlUd0F6ZTNheW1mWTR4Ukkwdnc?oc=5)
+
+---
+
+### [Artrose: fisioterapeuta revela principais tratamentos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3RvRHRVV1dXQnljMFl4UmExMGNaSjRCSmxJa29CQkJ1Z0c0aXduYm5MMFR1OWxrZmlCYVBUVzhNVlFZcV9GbmEwWUJzc1AxY3hYVklnY2hKRl9oU0F3VHFoLU11WEctTHlHaVp2RXhZanNTeW9jc3BIS2VUM2piaVVjLXVSNThXd25LN1lLMzRucVNJcldvYXQwRm1TQnJxVF92RURmVFBLbldwVjRKV2Y1TGp4YWswWGpkQTctWnFXaGNPVnpibG1MSDB3WEFEZjJCWGFsWm5rYmUwLXUxV2E5MUYxLVhKNFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3RvRHRVV1dXQnljMFl4UmExMGNaSjRCSmxJa29CQkJ1Z0c0aXduYm5MMFR1OWxrZmlCYVBUVzhNVlFZcV9GbmEwWUJzc1AxY3hYVklnY2hKRl9oU0F3VHFoLU11WEctTHlHaVp2RXhZanNTeW9jc3BIS2VUM2piaVVjLXVSNThXd25LN1lLMzRucVNJcldvYXQwRm1TQnJxVF92RURmVFBLbldwVjRKV2Y1TGp4YWswWGpkQTctWnFXaGNPVnpibG1MSDB3WEFEZjJCWGFsWm5rYmUwLXUxV2E5MUYxLVhKNFE?oc=5)
+
+---
+
+### [Estudo: 10 mi pessoas sofrem de artrose no Brasil](https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDR1N3lPNloyYmhtZERsY2N0d01JRGpjekFJWlpzdF9zeHIta0daNWlFWkkyWGFSbXktaHFHVkxlT2c3MUx6b005dWRvR2pIbTdvM2NlMm9FbUZoR2RTdWcxRVl6QVBfYmpMS21QOGw3Q2F4enp4em9TTHNweUlkdGIwQnVhZEk4NVBFLUw5OHRPMm1qU2xsOTRTSnRJRDdEYUxiQk1XLUphWUkxRnd3Q1NiZmhlUTF1bGpQdEJtb3k4Z3VMemNacXFxc0ExSml0Tm1BVUhTZ0ZWcnAxRXBCYS1aLXVjMGpISlVzY0dZMEFDY1ZWeTNiSEduSHptc3MzcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDR1N3lPNloyYmhtZERsY2N0d01JRGpjekFJWlpzdF9zeHIta0daNWlFWkkyWGFSbXktaHFHVkxlT2c3MUx6b005dWRvR2pIbTdvM2NlMm9FbUZoR2RTdWcxRVl6QVBfYmpMS21QOGw3Q2F4enp4em9TTHNweUlkdGIwQnVhZEk4NVBFLUw5OHRPMm1qU2xsOTRTSnRJRDdEYUxiQk1XLUphWUkxRnd3Q1NiZmhlUTF1bGpQdEJtb3k4Z3VMemNacXFxc0ExSml0Tm1BVUhTZ0ZWcnAxRXBCYS1aLXVjMGpISlVzY0dZMEFDY1ZWeTNiSEduSHptc3MzcEE?oc=5)
+
+---
+
+### [Especialista explica se remédio contra calvície causa impotência](https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWJzOTJKdDZRX25ydl9LeUJ0aVViVWRMSVZnODVIUzRqS1dFXzRMQlpBSFZsZmVWZkw2NHoxRExKdS0zY2NHRFY3VV9GSUtaNlkxZ1JlelB0NUhKbkRURmtaNHFFOFpmTzVlclMzNGp0alktZVhvYzRjcnZXcmtSS1VaVDRKMmx6Sk91RGk5ZnJRTDlTU2xBQzI5QzlUS1BxdU55MkYtd0hSd0tralJpdVRsOGF0cFBFaUhMLVVzclVrV1dqaFEzcURMeldIQzM5WWZkRVZiZXowVkc4TEdiOHplejRmYi1mYW85dWdFV2F3MjRCb2MwSC02S25IY3JGN2s2RWVJcUVwaGZVQ0lNNnhqX0NJUWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWJzOTJKdDZRX25ydl9LeUJ0aVViVWRMSVZnODVIUzRqS1dFXzRMQlpBSFZsZmVWZkw2NHoxRExKdS0zY2NHRFY3VV9GSUtaNlkxZ1JlelB0NUhKbkRURmtaNHFFOFpmTzVlclMzNGp0alktZVhvYzRjcnZXcmtSS1VaVDRKMmx6Sk91RGk5ZnJRTDlTU2xBQzI5QzlUS1BxdU55MkYtd0hSd0tralJpdVRsOGF0cFBFaUhMLVVzclVrV1dqaFEzcURMeldIQzM5WWZkRVZiZXowVkc4TEdiOHplejRmYi1mYW85dWdFV2F3MjRCb2MwSC02S25IY3JGN2s2RWVJcUVwaGZVQ0lNNnhqX0NJUWc?oc=5)
 
 ---
 
@@ -410,136 +540,6 @@ Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTF
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
-
----
-
-### [Fim da calvície? Pente elétrico faz cabelo crescer em 28 dias - Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Folha Vitória](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzRjeU5DOG0tckFQVXIwTTI4WGpoS0VJMWtiQUFxOHA0V0dlZ1BBRGR2UWZnNTdlZi1xZVFZVWgtdVR0aHJRckRXR3BjNTNfdWdGTWtHR2VOa1ZTeHIyTWRfTVVjcVNPbndGX0JYdXE5TUFGVDVXUzIxMHA5Y2tZV1Zsb043Ym9FWWd3M01PQlZqNVRKdHFuQUcyNkFCTldkV0E?oc=5)
-
----
-
-### [Excesso de peso está presente em quase 60% dos casos de artrose no joelho](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
-
-2026-12-17 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [TNH1](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUxnd1pGTWJxZVZ3dmpkODNJZVR1eGkyd3pwMUNtb3BSb0JPN1hOUFBMRG13UGpzMUd4V3pLSzdnMDdqaWoyUW9PRXpDRmpjWm14T2x4UkdxRE83elpZbEczWjktRTAxbG1WeGFUVmxOeVBPZDQwc3BXMWNWT1pXbTM1WG9DOHcybUdfaXpMMUpqaEg3YV9SRE1lYVgwQU43YW1JMUdpYkZQbzcya1HSAagBQVVfeXFMUF9nU1FfakFubjBSWklaUkQ3NDFNWDlEYnJkVzBXVEwwbXRKbE0yby1oUzlBbVdOb1I1cTV1eWtNUEdNTHYwMEEtaUNqNWhsQVphcVBjVUpGWEVSaG9PSV9pNVJfTEVLbXYyZjlWOExqS1Y1V1pwSXRmOTNfZDlMbGZQckdYcWJuMWhrYVR3S3dZM2J2ZlhSQV9kUWxLTVRjNDhTUDZrQUR6?oc=5)
-
----
-
-### [Queda de cabelo masculina: três tratamentos sem cirurgia, segundo médica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Paranashop](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2w5N0piemJka1BjR1p0N3ZQaWxyZmdVTnB1cmNWQ3N2OGNfVjBKUEd1WlZpSll2Y1BPQjZoY0ZMbHNaYnRqQXNyUzhuMTVSQ2lvU28yeFJrQURyM21uTDBmaDVRdVBGRWlBdWR0R1ktTG9LajJmUWxpdmVEYWlON1ZpU0FxNmJkTFlITUdROTVFRkxkM2Zvel9KaEc2WHBHZzNSbV95eV8?oc=5)
-
----
-
-### [Ceia de Natal e articulações: o que no cardápio pede atenção de quem tem dor, artrite ou gota - Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
-
-Fonte: [Revista Ana Maria](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0RPQXhvbmtKYkJGOVVwb2RRMm9ULS1aSFhPd0RoMW40c1NoRHFMTGdkcHJ4anIwcGgzcndCZC1LeDRGZnBZT1BEaUE5MW9yM003M0c0V3hKaGRBMUl2bmg4LV84MV9yOTZFWGhxWTNFbTBJSUN4UnN4alBDTjVLZFdZeGtZUmMzd043MDJFckhOZXM1VHV5M04xanBJSEljQm1raHJuTXVXVWdHRmxmR0tRNDl6eVpVSDlqTWtxZGUyMFZOZVI1MmpqRmwyaEpTaGo4TVphOFM?oc=5)
-
----
-
-### [Uma única injeção pode proteger a cartilagem do joelho e combater a osteoartrite - Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
-
-2026-12-15 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [Gente Seguradora](https://news.google.com/rss/articles/CBMisgFBVV95cUxNalhCaTFWVXRQNEtLVF8zbUloOW40QjkxZWxpWkxvT0RPbld5MzQ4T2t5ZDhPTGtXMTA0eWVaRWF2S1Z3NU1PWFUyYmZYQXcxRkY3OFpJTDdsT0Y3Xzc1dTFnTmt1MWdBenZ4a2ZDSG9sVXhvdEhSbTBpQTBrVFFNWF9SaXNzaFRJVzExeWJSOVlQZ3NUeXBiVk5IaWpFdlN1TEZ3cjl2MmZSR1Y0QjAtNW5R?oc=5)
-
----
-
-### [Veradermics aposta em pílula contra calvície como próximo blockbuster - Panorama Farmacêutico](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2YycXNHMEpibHlJUEJCd0RzdFJOVGRZV2hGYktKNjBNRUp2eEJYN1dteFF6bDAwa1c3TEFiWmEyQTVMb0o3S0E4eVZ4LUJCRncxU3dCOThuREFvZ0NZNExTbHAxaUJZS1AxcnM0b3pGQm1NblBpS3JQQjlGamdlTl9NRWRhYlRBdFNzdlFQYWZ4ME9KVFU2MWZ5UDRIRm5LYmc0SWNJUTBzQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Panorama Farmacêutico](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2YycXNHMEpibHlJUEJCd0RzdFJOVGRZV2hGYktKNjBNRUp2eEJYN1dteFF6bDAwa1c3TEFiWmEyQTVMb0o3S0E4eVZ4LUJCRncxU3dCOThuREFvZ0NZNExTbHAxaUJZS1AxcnM0b3pGQm1NblBpS3JQQjlGamdlTl9NRWRhYlRBdFNzdlFQYWZ4ME9KVFU2MWZ5UDRIRm5LYmc0SWNJUTBzQQ?oc=5)
-
----
-
-### [Queda de cabelo depois do verão: quantos fios por dia é normal perder](https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVBYeU44cjNKWUZaVkNmWmJjNFItVkxiRGVFcy1DTGpCbHJFYXplSkZJMldtN2pPaW85Q0NnSzd4YWhKNUprc1RWZ2s2ZXpHQzBxTy1xald0ZEs0a0E1YkFiY1J3RVBiY1N6UWxPalp6Wmx6Y0p2aGdaVVNrejNlYmhKYVpWU0tCTzl6VS1Wazk3ZXdWbEY1WXlLNDk4NFFBVjgybWZQbnZPbkFyTnRvRzlFUjdzdHJHU0V2LW9R0gHDAUFVX3lxTE80WUIyZ05JRTd4eWJad0gxdWxxYzBXckJjYnZyckpURlp1ZUZVeTVCYzUtV0pXMmRlc2NxODV1NExuaGVwWF9rbnh5N19BQ1dHZ1d2RUxEamswV1pRZVZMbzhONWJ2eTJkX3lPZ3pLSmc0N3o0OWRMMlgyaHJDWC1QSUt5TUV6OEp3T1RSUVlUSy1ZeDdURDIwWFgwTFRma0tMbXI5aWs4VEo4UjY1UldUdlF5SFZxa0V5V1kyTlpyUkpDUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [igmais](https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVBYeU44cjNKWUZaVkNmWmJjNFItVkxiRGVFcy1DTGpCbHJFYXplSkZJMldtN2pPaW85Q0NnSzd4YWhKNUprc1RWZ2s2ZXpHQzBxTy1xald0ZEs0a0E1YkFiY1J3RVBiY1N6UWxPalp6Wmx6Y0p2aGdaVVNrejNlYmhKYVpWU0tCTzl6VS1Wazk3ZXdWbEY1WXlLNDk4NFFBVjgybWZQbnZPbkFyTnRvRzlFUjdzdHJHU0V2LW9R0gHDAUFVX3lxTE80WUIyZ05JRTd4eWJad0gxdWxxYzBXckJjYnZyckpURlp1ZUZVeTVCYzUtV0pXMmRlc2NxODV1NExuaGVwWF9rbnh5N19BQ1dHZ1d2RUxEamswV1pRZVZMbzhONWJ2eTJkX3lPZ3pLSmc0N3o0OWRMMlgyaHJDWC1QSUt5TUV6OEp3T1RSUVlUSy1ZeDdURDIwWFgwTFRma0tMbXI5aWs4VEo4UjY1UldUdlF5SFZxa0V5V1kyTlpyUkpDUQ?oc=5)
-
----
-
-### [Estudos apontam desafios da queda de cabelo em mulheres negras](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHhacVRwNEJOT1VOR1RnOWpvbC02cklrWlJLZFplM1ZVQkFMU3BEVFJ2TFU1TUd5N1JxREtLc2w3djBjODVvbHFWNlIwR2NqQzZkVWQyUGdMXy1DdGZ3Y1F2QjZFa3dibFl3RzFQYkRuZV85VFJ2SmxNMlVTRmQxb0c4VGN1OU1lV2JPYllGcmlFTjIwaUhpS2FYcTVOTzlFY1pJNA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [CidadeVerde.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHhacVRwNEJOT1VOR1RnOWpvbC02cklrWlJLZFplM1ZVQkFMU3BEVFJ2TFU1TUd5N1JxREtLc2w3djBjODVvbHFWNlIwR2NqQzZkVWQyUGdMXy1DdGZ3Y1F2QjZFa3dibFl3RzFQYkRuZV85VFJ2SmxNMlVTRmQxb0c4VGN1OU1lV2JPYllGcmlFTjIwaUhpS2FYcTVOTzlFY1pJNA?oc=5)
-
----
-
-### [Sem transplante capilar: conheça três alternativas para tratar a queda de cabelo masculina - Correio dos Municípios](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnRodW1CRUp6MnI0ekdiRF9ZM3VMak5vbW40ejVfeFZDcEVNMzhCd3BxeFR6WHlEeWJCQU83VWRvNXpvVW1fc2NsSU1Sc1ppU21pbTRNcEdIaS1nYm8xMUYtc0dPUHNMMWlSMjF3V2lnN3dwbWhsUGJkdmV6aHhZUUY4bDRFMG1tRmhob1JZMVhqLWYyLTFTbGhralhtYjNSZEt2NkpBTGlRYlFKX0VTSGE0bS1mQ0pmVFJHVzFuQkVNdXJ0bXYxWGlwaWYwNGNHbkZSa0cxbUhfMzR0dktKejRKSV9PUWc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnRodW1CRUp6MnI0ekdiRF9ZM3VMak5vbW40ejVfeFZDcEVNMzhCd3BxeFR6WHlEeWJCQU83VWRvNXpvVW1fc2NsSU1Sc1ppU21pbTRNcEdIaS1nYm8xMUYtc0dPUHNMMWlSMjF3V2lnN3dwbWhsUGJkdmV6aHhZUUY4bDRFMG1tRmhob1JZMVhqLWYyLTFTbGhralhtYjNSZEt2NkpBTGlRYlFKX0VTSGE0bS1mQ0pmVFJHVzFuQkVNdXJ0bXYxWGlwaWYwNGNHbkZSa0cxbUhfMzR0dktKejRKSV9PUWc?oc=5)
-
----
-
-### [Medicamento para queda de cabelo da Absci mostra resultados promissores em testes iniciais - Valor Econômico](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3RORk1mMkZvaDBHSHBGRUpndzAxRGJEVER2UjExdmRDcHM0UzNxMnkydlU5bFNkQ3NVMlZiTDIzVUE1ZjdmS3NDVHVFc3llNTZMVWZrY2xZNkZhMFlOTGxOZTZNdkNNRkw4OW5NMUpTVUhMUnU0aXdBLXRlLTJMb0xEWGlHUG1tT0dvcnpqTGNRSTdoelBNczhRcFZ4TjA0eldaVS1IZDBsd01JbFkwa1FWWDJiTmxubmZiUnlNa2M3bHlubG5Da3EzSUF5V3IyNV9ic1EyVnZtOGxCZWdyNW930gHwAUFVX3lxTE9pbE1TSnV2a1pxaE1KaTZKaFdPNTNPbHE1Yk8yRVpxUk9JRXhLcjJ1YWZEVG5YS1B0MXAzVHNaWFBTdy11dll4M0lZaFZRZGJINHcwdTZGaS1rWTNZdjMyRjRfSEVmR1NuUTBwVll3RVJHM2djdkh2UTZkcVVlTFFPTjJtdUZzQkFydUZzcU55SzB0eEgzeUhXVk4zQUZVRWc0dW8zbmJ2UXp2akVaanRNc0FUenJXRERGVmlCbnhwYU54M1IwVnhIbDhyYmNNSm10azA4YTlkZ3NORk14OW1TV2dfanp5VHhvd1NBekgzZA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Valor Econômico](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3RORk1mMkZvaDBHSHBGRUpndzAxRGJEVER2UjExdmRDcHM0UzNxMnkydlU5bFNkQ3NVMlZiTDIzVUE1ZjdmS3NDVHVFc3llNTZMVWZrY2xZNkZhMFlOTGxOZTZNdkNNRkw4OW5NMUpTVUhMUnU0aXdBLXRlLTJMb0xEWGlHUG1tT0dvcnpqTGNRSTdoelBNczhRcFZ4TjA0eldaVS1IZDBsd01JbFkwa1FWWDJiTmxubmZiUnlNa2M3bHlubG5Da3EzSUF5V3IyNV9ic1EyVnZtOGxCZWdyNW930gHwAUFVX3lxTE9pbE1TSnV2a1pxaE1KaTZKaFdPNTNPbHE1Yk8yRVpxUk9JRXhLcjJ1YWZEVG5YS1B0MXAzVHNaWFBTdy11dll4M0lZaFZRZGJINHcwdTZGaS1rWTNZdjMyRjRfSEVmR1NuUTBwVll3RVJHM2djdkh2UTZkcVVlTFFPTjJtdUZzQkFydUZzcU55SzB0eEgzeUhXVk4zQUZVRWc0dW8zbmJ2UXp2akVaanRNc0FUenJXRERGVmlCbnhwYU54M1IwVnhIbDhyYmNNSm10azA4YTlkZ3NORk14OW1TV2dfanp5VHhvd1NBekgzZA?oc=5)
-
----
-
-### [Ações da Absci despencam 40% após resultados de ensaio contra queda de cabelo - Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEs2QllHSHpfWkV2aTJLT0h3YVppWm9HZHFTOUdlMVNBQW9uTzAwSy1sYzhKUXJfLWsyb1RWTk5vamJlZ0NKZUtENDBFTUh0endXUjdBWjc4ZC1KSzlDWVB3dVQ0bGZwVTB4c01faTYteFNNNHpfMXJSOVNwVGEydmlQVFpWSmVXOFVjZHVTSW0tSWt6eW05LVVTR0k5VjN2QlR5VGlfdEZON3U2aWZOTHZpTGZqaDQ4cERKMXhiX1A5d1FnU1JUY2M2V3lKT2dfUWR3SkFTU2UwVGs?oc=5)
-
-2026-12-15 <span class="news-indication-tag">queda de cabelo</span>
-
-<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEs2QllHSHpfWkV2aTJLT0h3YVppWm9HZHFTOUdlMVNBQW9uTzAwSy1sYzhKUXJfLWsyb1RWTk5vamJlZ0NKZUtENDBFTUh0endXUjdBWjc4ZC1KSzlDWVB3dVQ0bGZwVTB4c01faTYteFNNNHpfMXJSOVNwVGEydmlQVFpWSmVXOFVjZHVTSW0tSWt6eW05LVVTR0k5VjN2QlR5VGlfdEZON3U2aWZOTHZpTGZqaDQ4cERKMXhiX1A5d1FnU1JUY2M2V3lKT2dfUWR3SkFTU2UwVGs?oc=5)
-
----
-
-### [Por que a proteína TRPM3 pode ser a chave para tratar a dor intensa na artrose](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [www.jornalcruzeiro.com.br](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa0w1Q010TUZDY0JXcjJxTzNMSkFfd1VESy15MEg0N1pNNnI0S1F5TjRtcE5Ldkw4V0VVTEtsMmJpLXJubHlCLWhHMW14MXNRRS12OW1RWm1YNjVsVnY4LTEzT01TSWxBX0dhVmFMLVJzZVBqc3pFS2p6bnJod1RPR09iSFJlLWJFXzNBTENMa01DQVRkS0tUX3l2am5rMnVaTDRFNWJ4bHdPMHZkWmxoaFBGc185MUFGdG96RzAxdnVCTVFyMzJuYnhjVmhULU1zOF9OMXNB?oc=5)
-
----
-
-### [Injeção única reverte a dor da artrite em camundongos por dois dias - O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">artrite</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
-
-Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTZKUWtJcVAySnBhWVU5NWdEMlZ5aWhOV0JrbjR4VFdxYWZYQkdEXy1ZQVdXOWxiclFSeHN4VW1IdDZudi0wYk5Db3lLeFRlTElQWC1aTk5BREEyQW1ONnJpTXljTmtzXzJoOGhnV3RYcHlUQkhZT3BydmhHUDRGWUxmR1VPOWN3dThuNDNmT29DYTQ1N2ZrVWZIMXNVVVJoTk1nMnhzUFpIUdIBrwFBVV95cUxQVlIwdnBoWktfN1NoWXE3UFZWM1doSTMzYXFCdUxUMkJ6VWFEc0RiakowLTk1dm9TWkVaSFF6SnlzMG5PNWZHM3pUMFgyYVJMSEh5bWdxWGtrZXo1RVhDMEM2UnY1Q1RWSDVIdEVKWWFmOHI3THM2bUtnb3E3RWhWcWdiN3VESXQ1Y2syZFNNTmRLQUtzY0s4NUhuZGVwZm1pam42SEpFWmRXdjc0c3I4?oc=5)
 
 ---
 

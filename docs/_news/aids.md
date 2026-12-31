@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre aids"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre aids. 26 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre aids. 25 notícias, 4 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre aids?">
-<strong>aids</strong> tem atualmente <strong>26 notícias</strong> e 4 medicamentos relacionados.
+<strong>aids</strong> tem atualmente <strong>25 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «aids» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (25)
+
+### [Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá - Diário Corumbaense](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dDdsM1Zrd09YbHM5bklFZW5VU04tRUFBSHlRcEExSmttSjhFM0NLYUFSMHctcGdrR2RvckZyY2tGOGNDd1J2ZHdMdDQwZzU5Q2ZkVU9Ia1Z0VzA5eWh4Rg?oc=5)
+
+2026-12-30
+
+Fonte: [Diário Corumbaense](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dDdsM1Zrd09YbHM5bklFZW5VU04tRUFBSHlRcEExSmttSjhFM0NLYUFSMHctcGdrR2RvckZyY2tGOGNDd1J2ZHdMdDQwZzU5Q2ZkVU9Ia1Z0VzA5eWh4Rg?oc=5)
+
+---
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -231,22 +239,6 @@ Fonte: [Globo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21E
 2026-12-02
 
 Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5)
-
----
-
-### [Taxa de aids cai na maioria dos estados brasileiros - Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
-
-2026-12-01
-
-Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1l1N1JhOFZLRWRqbExVZTE3NkNmb0VfemFSTDJGenJhTHBjWUwwNHpZVXlITkZ6bm90SGFxbHRMY21XRzdNODlpa29RUk16eGFCY0pSczJQbmdiNEt3SUlNOUlBMzhNT2lyVUFoZmZ1U0FGbzZrLVlmT2VZOWdsTHpHZ2taMFMtRWJwTzEwcF84YmFMWFVMUy1YWGRRY3Nrb2tDZTZndW5DUQ?oc=5)
-
----
-
-### [Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
-
-2026-12-01
-
-Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
 
 ---
 

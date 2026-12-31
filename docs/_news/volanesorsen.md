@@ -94,13 +94,13 @@ Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMi1AFBVV95cUx
 
 ---
 
-### [Terapia genética mantém pacientes sem crises de anemia falciforme por anos - ContilNet Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5)
+### [Terapia genética mantém pacientes sem crises de anemia falciforme por anos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">anemia falciforme</span>
 
 <span class="news-basis">Relação: “anemia falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
 
-Fonte: [ContilNet Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVM1c1FmcnFhcFctY3F2M0pzWmdXQ3JjV3JsM0s3cHotbDN5c1hqWndWdXcyZkgybEMwVWZFN0hjUzY5d2RFeG1nWm1VdXVfTGtwdWMxMklYR0lVenlTVTU4OWMycDR5QmdYZFBWX2lXUE9FN05kOFhiUWl5WnFQdWhodmRKa0txRHFYUEVoWVhVZGNlRktBTi1JamVXYnc0OE9pM1R3dXlTd29UTDNPQks1Q095b0VTVEo5Z3d4elVLZw?oc=5) · [BossaNews Brasil](https://news.google.com/rss/articles/CBMiogFBVV95cUxQamQ2TWU3SXQzYUxoeERvazNEQlRrTWc4VGw2cGdPZmM3eUp0R3ZpakRzZjk2d1lMcXgxdTVRVEJ3REhHX3FtUmxGYU42ZTN3czU4ZUhXd09VNjJXV2xRYXJCUGRGLVllYkFZR25GQjBjRGRyamhiX0NFVmtJMTRRbTduVUpVaENleFZPNjVuWk9CY0pSZlY2TTVJc1pBaE1KMGc?oc=5) · [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5)
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5)
 
 ---
 

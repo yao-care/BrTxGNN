@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer colorretal (colonic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 18 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer colorretal (colonic neoplasm). 16 notícias, 4 medicamentos relacionados."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre câncer colorretal (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer colorretal (colonic neoplasm)?">
-<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>18 notícias</strong> e 4 medicamentos relacionados.
+<strong>câncer colorretal (colonic neoplasm)</strong> tem atualmente <strong>16 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer colorre
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (16)
 
 ### [Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
 
@@ -160,22 +160,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFpwLWd5aW
 2026-12-07
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNllBSGFWZzQxYUZpTUM2S1llbXNVVVFMTE9xaHVuQUlxTWJyRzhmNUJCcEdKUFBQZzQ3MmV5S0dfai1Pc213YzdKSHR2OWdyTVJ4ZzAxMjJUc1Z3UTRNSVN1OEtGekU0YTd5dU0wQlRCc1FJU2hFRkVTTnpyMVNNd0JpaTR1UERHQUxxUHZGendnWEszV2NwMmZQSmQxVFM5V0QxdGVGTEozUmpEZ3AtUGpaaDBBUUpteUJtVzdhYkctT2PSAdIBQVVfeXFMTkxQbmpHYlBRQWJhQ21hWnR6Y3czaHBzMHpVTWJsUG9WU1VDa0VXRU1lZlhTY2NWbEQtT1g1aVVRb1hTczNXRnlEV3IybFlDV1Z5bjNpRDhzZFBQVVo4NFRubktid0d5M1I0NGx6OTNrUHcxVERjQXJGRWJFRlVwbWdVVy1XLXJvbkxGOHE3VUFKamwwWGxwWW9oZlRxSm1TcnhHV3JGUFU1cW5tZXFsY3hjY2wtZ3ZvalRMZTRxRjdFVXVlaUpnMnJqU25seWthQzdR?oc=5)
-
----
-
-### [Câncer colorretal em adultos mais jovens: Especialista da Mayo Clinic compartilha fatores de risco e dicas de prevenção - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNelA1UVk4U19JZmp0dFFzeUJSanMtNjdiNWFjVmwtNnFqOUpVUFFGeXFrMk12UHJjandiTVd6RGg1TnB6M2YwRGFZVU5URjVId2gxWWpSMmNwNEJpcVN2eG9yVHZUQjJzdFpHOUxyaHdQMS1FRDNXR19NczJid0I5QTlWdG9iUktTYmNVbzVmR1pHVkVkSV8zMHBuS2trRzNUNlN6d2IxUnVNbWg2MHlmNGlkWG5hRzl4bW5kbHFTVmRhN1QtT2ZYYUF4LVgzOWQwMHJDT1NMWWZ3TVprVFR5dktvMWRUNl92VlpPa1pZSFRzUmx5bjI1aG1DYjE?oc=5)
-
-2026-12-01
-
-Fonte: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNelA1UVk4U19JZmp0dFFzeUJSanMtNjdiNWFjVmwtNnFqOUpVUFFGeXFrMk12UHJjandiTVd6RGg1TnB6M2YwRGFZVU5URjVId2gxWWpSMmNwNEJpcVN2eG9yVHZUQjJzdFpHOUxyaHdQMS1FRDNXR19NczJid0I5QTlWdG9iUktTYmNVbzVmR1pHVkVkSV8zMHBuS2trRzNUNlN6d2IxUnVNbWg2MHlmNGlkWG5hRzl4bW5kbHFTVmRhN1QtT2ZYYUF4LVgzOWQwMHJDT1NMWWZ3TVprVFR5dktvMWRUNl92VlpPa1pZSFRzUmx5bjI1aG1DYjE?oc=5)
-
----
-
-### [Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona - Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
-
-2026-12-01
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5)
 
 ---
 

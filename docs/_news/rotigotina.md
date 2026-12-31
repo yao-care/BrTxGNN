@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>28 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (28)
+## Notícias relacionadas (27)
 
 ### [Estudo vê elo entre poluição e depressão e esquizofrenia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
 
@@ -311,16 +311,6 @@ Fonte: [Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cU
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
-
----
-
-### [TDAH em 2026: o que a ciência nos convida a repensar? - Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
 
 ---
 

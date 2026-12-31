@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Nitrofurantoína. 10 indicações previstas."
 permalink: /news/nitrofurantoína/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Nitrofurantoína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Nitrofurantoína?">
-<strong>Nitrofurantoína</strong> tem atualmente <strong>43 notícias</strong> e 10 indicações previstas.
+<strong>Nitrofurantoína</strong> tem atualmente <strong>46 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina as indicações previstas por IA para Nitrofurantoína com 
 <p><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (43)
+## Notícias relacionadas (46)
+
+### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+---
+
+### [Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária?](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+---
+
+### [Rodrigo Ely volta a treinar com o Almería após a artrite - Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+---
 
 ### [Heitor Cae põe a ansiedade para fora em “Gota d’água” - Pop Fantasma](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNEJiYjI1N0h0MFhmazgwb1BuWEJ2cUVOQ2tETjlHR2pLLUY1Q1N4ZGludmJWU0R4WXNxT2c4ME5JQ1owQUF1UUF6SDFuNmJxdHd5NnltdFhGUjlIYWc?oc=5)
 

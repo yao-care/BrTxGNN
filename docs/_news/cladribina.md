@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Cladribina. 7 indicações previstas."
 permalink: /news/cladribina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Cladribina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Cladribina?">
-<strong>Cladribina</strong> tem atualmente <strong>9 notícias</strong> e 7 indicações previstas.
+<strong>Cladribina</strong> tem atualmente <strong>8 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para Cladribina com as not
 <p><a href="{{ '/drugs/cladribina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [Microplásticos podem estar ligados ao câncer de fígado, diz estudo - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTl0Ymhjc0dWdjVCd3djVE9TYjJNSFpBVWdEcndUMFJkN00zb1p4RmFXUWhnaHZpSWtaVkNNOVc3d3RjVC0yeDAtWHNacTBycDc2R0ZBRXF1OU5vRkFTczdDOFNuLTJfOUVoTmZtT0lIVFlGS3JSbVVJdnBUYlFOZHNTMjEteXhDbjRPNXVuZWQ4anUyU3VIVmFrUmtUYjR6QVFVZFdaSTJ0S3ozM2RVb05OQdIBuAFBVV95cUxPcGhOZE54TjY2N2dkVFBFT1NsS2c0Zk9jbE9iMHFYY3FUaDZQbUNDdW1ZbXZfZno2cHRqUDVGZEVHUkhvSXZuWk42OTd0V21xTnd2UnF6VS04S1Y0YkdKZC1rb21IeklUelFRcGlCUDJQWkxUNnNKSmxDOWZMWTYtUm1qaEhNTzZmMmVtbmtZQThpWTFLLTFVRGZIcnBzZWY4NUp0eDZqajdwa1hRR0pqb2tTRXcxMnd1?oc=5)
 
@@ -118,16 +118,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUo5ZjV
 <span class="news-basis">Relação: “câncer de fígado” → indicação prevista «liver sarcoma» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1g3VXcyaXl0ZHQtWFZHX3dUSFNlaDRPMTlkb3NmekhvNFBlNm1ZUlpXbWltOXN0UER2R21mcFcwZXR3aE91QnZSVmNvT0lUNGZvWWtMSk1BMTdRekNaVGtNS1lWUjRScVl5dHNkNGZ0ZGhnT3BtMW1VZlJoRGpzZl83dDdaX1pVbXMyOG5jTHB6c3dQd01WdzAtN2FxSXBLWXR5QXFSZnpsLURRVlE?oc=5)
-
----
-
-### [Negligenciar a hepatite B pode levar ao desenvolvimento silencioso de câncer de fígado.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDN6bl9BRm82Y2VhVUlteWJGMTlNdlRxOFUxNkw2dFluMVc2cjRQQk1OVURNaFdEa1BidzFKd0cyU2dMblRHV1NKZXhqUkVIbkJBcDFmZVNOOE9uMS0wV1NYSnNPSVZOMndwM0N4ZExUeDhJY2JNNzRCclFFOVVGN0ZNcVh4UVU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de fígado</span>
-
-<span class="news-basis">Relação: “câncer de fígado” → indicação prevista «liver sarcoma» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDN6bl9BRm82Y2VhVUlteWJGMTlNdlRxOFUxNkw2dFluMVc2cjRQQk1OVURNaFdEa1BidzFKd0cyU2dMblRHV1NKZXhqUkVIbkJBcDFmZVNOOE9uMS0wV1NYSnNPSVZOMndwM0N4ZExUeDhJY2JNNzRCclFFOVVGN0ZNcVh4UVU?oc=5)
 
 ---
 

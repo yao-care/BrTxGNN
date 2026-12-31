@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>41 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>39 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (41)
+## Notícias relacionadas (39)
+
+### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrite reumatoide</span>
+
+<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
+
+---
 
 ### [Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
 
@@ -54,6 +64,16 @@ Fonte: [Agrimidia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9i
 
 ---
 
+### [Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária?](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+---
+
 ### [Tambaqui sem espinhas: Instituto de Pesca investiga os mecanismos genéticos por trás dessa característica](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1NdDNpTlFNU2xWMHd0VldsdDdURXBpZUd3eHVxM0FPN0JuRzJPcENNY203NHMtN1R4YWFKOUdBOXhYU3RmVUNGTUlVd1BNVDNQcFlRMEV3REpxVzJ2d2tuQkE2Q3lZVmZLM2xCN2diZlpIbTFTOXZuWjVycDdvY3BldW5DTVhzZnZFLUJiM3VGZnJEMWNOWU1GMlRzSDh0UTB1QnJhODcwSVVHbVlOd21tV1lVVUFqNWJaSVBkRHRLZmFURkt1MG1mVTFFRXk0a2F3b3dC?oc=5)
 
 2026-12-29 <span class="news-indication-tag">espinhas</span>
@@ -61,6 +81,16 @@ Fonte: [Agrimidia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9i
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [SBA1](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1NdDNpTlFNU2xWMHd0VldsdDdURXBpZUd3eHVxM0FPN0JuRzJPcENNY203NHMtN1R4YWFKOUdBOXhYU3RmVUNGTUlVd1BNVDNQcFlRMEV3REpxVzJ2d2tuQkE2Q3lZVmZLM2xCN2diZlpIbTFTOXZuWjVycDdvY3BldW5DTVhzZnZFLUJiM3VGZnJEMWNOWU1GMlRzSDh0UTB1QnJhODcwSVVHbVlOd21tV1lVVUFqNWJaSVBkRHRLZmFURkt1MG1mVTFFRXk0a2F3b3dC?oc=5)
+
+---
+
+### [Rodrigo Ely volta a treinar com o Almería após a artrite - Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrite</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
 
 ---
 
@@ -401,56 +431,6 @@ Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFT
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [Midiamax](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
-
----
-
-### [Pesquisa pioneira em cativeiro quer desenvolver pacu sem espinhas em MS - Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
-
----
-
-### [Conjuntivite no verão: como saber se é viral, bacteriana ou alérgica e quando procurar o oftalmologista - Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Conjuntivite</span>
-
-<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
-
-Fonte: [Tua Saúde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFJtYmVyWDV1WHhGWXBUOGYzZ1RkYmMzaWZHRlhsMlZGTy1uanZqdXdUSzZmSF9tSFp5QlFkVTltMWFIV3pmSElIUUlhZ2JZVjEwWHQ4TWNtZ1hVaXdKbkxYeUxNam8tTUFwY1BBcDlRMUoxVWNNdWh4N3pJMkZDMXZWZEp6Q1dGN29rTWZCWm5pR1NfT1NFUzRucnZacWJIMF9rdjkzWGJPb0JXOWVlTlNobTl0QU83UC1EOGRvbE9BRTFEc1RJZklJVndjTTFXUzlKX3lsZFduSUE?oc=5)
-
----
-
-### [Governo estimula pesquisa pioneira para criação de pacu sem espinhas em cativeiro](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Idest](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
-
----
-
-### [Embrapa patenteia técnica para criar tambaqui sem espinhas - Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
-
----
-
-### [Embrapa usa edição genética para criar tambaqui sem espinhas - Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
 
 ---
 

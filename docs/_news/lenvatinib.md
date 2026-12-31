@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Lenvatinib. 5 indicações previstas."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Lenvatinib
@@ -38,6 +38,26 @@ Esta página combina as indicações previstas por IA para Lenvatinib com as not
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Câncer de boca: padrões imunológicos podem indicar lesões de alto risco - Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
+
+---
+
+### [Câncer de tireoide pediátrico de baixo risco: estudo comparou técnicas cirúrgicas - Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+---
 
 ### [Exposição ao sol exige cuidados para evitar complicações; veja dicas - Agência Brasil](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHhTendlTTBQTE44V05CZGRJRHNJdlplVklSdkV5M2p2ZnZ1dUR6RzRjZi1ENVBET193czVkZ1ZTeHE4QWlHdEY5dy1vdHNpd3ptbk8wckhJQUhfaWVrS2NKdXhBQ0s2SmZEX1VmdENEbmFaaW04WkZmaU92RjJRbWVaUmxxY2JOWWZfbG1GNGt6STVVSFBNV2NEaFlHNW5tS0V0U3lrOGlWTDFMa0dLZko0WTlJYjdKT0ljaWplWnJDQUZOX2hqRGNB?oc=5)
 
@@ -516,26 +536,6 @@ Fonte: [Floresta Notícias](https://news.google.com/rss/articles/CBMivgFBVV95cUx
 <span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREZfNDZhclBsU0VzUEJveTZPcm85ZjJBYjZpYldBNzMybmpwNWtuLVF1X0dTMWxyT2tDcU55VXdaSC1EcXh1cEpkSmJweWdGSGpKQWFsaldqcWJ3VnNZanVhRTU4ZVY3T0k0TXRxcS1tZmlYd1VGR0xCNFUyVG5TRzNxX1VJSHc5YjdLWHFGRDJfaXJnUFhBdWJ1TlRYZXZTeHpfQlJ4cjFZeV9qN3d3d3JpVUlZbzhIalMtQndLZjlVY2tjSnBLanlFcHRIeGNDRUR0WFlidG1XWGpDd2EzRXNwNzhsdmlh0gH3AUFVX3lxTE9LRVU5bzhqdF9LckFYUi1Qd1hpbm54Z3JQSWxNdmtScTdrMlJWWkNGVFFlbzhLLUliLUxQdll0ekRseXRIdUU3ZnBLa21YQ0ZmRXI4dGVCXy1lX2VxYzZNajQ4aWlqTEljbHRkLVUtYTZWNlprQWFyUkdYTlVpWEQ4OUZiNWE0N0thWW5MejNITkRLMnNUUi1WWEdtd1hvNlB3OWlqX0tPT24xcEc1MmxGVlJqeGlxNUpVYjlUSnlUNFdpa2lLbmlZNk5nTWR3V01yVUlxMzh5c0RnQzdsenVGQ1VZUDZzYV84dm9PUnMzVzdoWTZnRmM?oc=5)
-
----
-
-### [Com estimativa de 1.170 novos casos de câncer, Acre poderá ser beneficiado por expansão da imunoterapia](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblEzekFPZXk5RlNwM3BpVE9jWlJaQ0lqZU9KUHB2M2hZMWJGWDBOVzgyRVE1WW9qR0o4SndTLTN1b0MwbnlnVHoxRjFZRzRKUGxKYlY5bVhjVWJxYmlja3Z1SXJVdmx2UEt5UUhhYjhXb19MYlNEYXBycDMybjlfTTNsUTcxWmRNU2haSnZ5TW1XYzJXZ3lYYnJPcnZGT0EyaDFvSmhqWlNPNnAyMmZadnZnaTF2eHBPeXJNV3I2bFNYWlVENXc?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
-
-Fonte: [AcreNews](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblEzekFPZXk5RlNwM3BpVE9jWlJaQ0lqZU9KUHB2M2hZMWJGWDBOVzgyRVE1WW9qR0o4SndTLTN1b0MwbnlnVHoxRjFZRzRKUGxKYlY5bVhjVWJxYmlja3Z1SXJVdmx2UEt5UUhhYjhXb19MYlNEYXBycDMybjlfTTNsUTcxWmRNU2haSnZ5TW1XYzJXZ3lYYnJPcnZGT0EyaDFvSmhqWlNPNnAyMmZadnZnaTF2eHBPeXJNV3I2bFNYWlVENXc?oc=5)
-
----
-
-### [Canadense gasta US$ 700 mil do próprio bolso para tratar câncer nos EUA](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkVfTGlzbmVoSUVGMmxFYlA0UUhCWDBYZWp1RHBBSkxHdThqR3dEeHYyQnNjcGp4ckRhaGhXRExnUVlncTJVTXdCWmNtc1NSLWVOcjZfVndrOFViS1ZfSHlpVDZhVUx2ZkFRQkVXOVpPNEdWbkhoeWNJOG16TW1DbVJpNDhfcUdIU0xQYTFkb05GNk5QYlhsWlFqSV93aGRQaFJRejdna0w1aEUxVTZj?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Lipossarcoma (liposarcoma)» (L3)</span>
-
-Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkVfTGlzbmVoSUVGMmxFYlA0UUhCWDBYZWp1RHBBSkxHdThqR3dEeHYyQnNjcGp4ckRhaGhXRExnUVlncTJVTXdCWmNtc1NSLWVOcjZfVndrOFViS1ZfSHlpVDZhVUx2ZkFRQkVXOVpPNEdWbkhoeWNJOG16TW1DbVJpNDhfcUdIU0xQYTFkb05GNk5QYlhsWlFqSV93aGRQaFJRejdna0w1aEUxVTZj?oc=5)
 
 ---
 

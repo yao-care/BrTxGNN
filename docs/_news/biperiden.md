@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Biperiden?">
-<strong>Biperiden</strong> tem atualmente <strong>22 notícias</strong> e 10 indicações previstas.
+<strong>Biperiden</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Biperiden com as not�
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (21)
 
 ### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
 
@@ -251,16 +251,6 @@ Fonte: [Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cU
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
-
----
-
-### [TDAH em 2026: o que a ciência nos convida a repensar? - Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
 
 ---
 

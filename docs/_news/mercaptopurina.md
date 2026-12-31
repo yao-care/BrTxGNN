@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Mercaptopurina. 8 indicações previstas."
 permalink: /news/mercaptopurina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Mercaptopurina
@@ -41,6 +41,26 @@ Esta página combina as indicações previstas por IA para Mercaptopurina com as
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Câncer de boca: padrões imunológicos podem indicar lesões de alto risco - Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
+
+---
+
+### [Câncer de tireoide pediátrico de baixo risco: estudo comparou técnicas cirúrgicas - Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+---
 
 ### [Exposição ao sol exige cuidados para evitar complicações; veja dicas - Agência Brasil](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHhTendlTTBQTE44V05CZGRJRHNJdlplVklSdkV5M2p2ZnZ1dUR6RzRjZi1ENVBET193czVkZ1ZTeHE4QWlHdEY5dy1vdHNpd3ptbk8wckhJQUhfaWVrS2NKdXhBQ0s2SmZEX1VmdENEbmFaaW04WkZmaU92RjJRbWVaUmxxY2JOWWZfbG1GNGt6STVVSFBNV2NEaFlHNW5tS0V0U3lrOGlWTDFMa0dLZko0WTlJYjdKT0ljaWplWnJDQUZOX2hqRGNB?oc=5)
 
@@ -519,26 +539,6 @@ Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxO
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
-
----
-
-### [Pai com leucemia agressiva sobrevive após doação de células-tronco do filho de 9 anos](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcC05SnlIV251WWEzbzJUT2lWbG54WUwzM3dvcmNmcWE2c3o5bHA0aG9fSGYxUDJYUWJja3VLSExVM3FfcXhQd1VCTExQd2xnbHFLRWlyajhIU1gweElXeHVBOXBkVXJ0VFJXV0pGV0I3VW51VktobDZwSmdNc2YzYU4ya2xJamdPeG5tZ0tUWE9GVVUzMEptcndUbVpMUTN1V1Iya0FhdWo3MDZDMjJFWHhTcFVZV0h2b0ZYWWZibVZIZzM4RkZOVGRJQWYyTFk3aFJROVRMMEFEZUh2LTJtTE9wcG9XNUtPRlc2VXB6RkRQU3haMXpuTkxwVjB6dEJzbXlkNnN1S2R0emhVYVkwcXlyaHdiZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcC05SnlIV251WWEzbzJUT2lWbG54WUwzM3dvcmNmcWE2c3o5bHA0aG9fSGYxUDJYUWJja3VLSExVM3FfcXhQd1VCTExQd2xnbHFLRWlyajhIU1gweElXeHVBOXBkVXJ0VFJXV0pGV0I3VW51VktobDZwSmdNc2YzYU4ya2xJamdPeG5tZ0tUWE9GVVUzMEptcndUbVpMUTN1V1Iya0FhdWo3MDZDMjJFWHhTcFVZV0h2b0ZYWWZibVZIZzM4RkZOVGRJQWYyTFk3aFJROVRMMEFEZUh2LTJtTE9wcG9XNUtPRlc2VXB6RkRQU3haMXpuTkxwVjB6dEJzbXlkNnN1S2R0emhVYVkwcXlyaHdiZw?oc=5)
-
----
-
-### [Jovem que enfrenta câncer raspa cabelo e é surpreendida por cabeleireiro: 'Foi acolhedor'](https://news.google.com/rss/articles/CBMilwJBVV95cUxObkZNei14OGxIUWlZTi1TenJZTHl3V3prQ1BVMUVaTlNBMWRWUXVIOUxxX3FOMlhUNkRtUk1XMUlKamVvMkF5dFBTTjNEZU91ZlRfR3d2N3pwMnIxN0tSVUVKSEhXNWNhVlYzS0VwZXY4ZUl3clpadURJeXZ6X0VJYW9rWmxYY3QwY25RNW9nVjM2MGQ3YW5zamN3U2F3UFRQODk2X3NaLU44Nkk3bVNaMUFpYWoybVo1dENGWjdiX29ybDZWTk9NMXdwUlFDb0pDSDFUZTFOWmh5Z1ZJLWRTcjNwVTZVNF85SHFDR090SzdLOFdoLXRzeFZXd09RMW1aek9iLWlwblNZcGZoVDlZWkhjMlNHMUU?oc=5)
-
-2026-12-27 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxObkZNei14OGxIUWlZTi1TenJZTHl3V3prQ1BVMUVaTlNBMWRWUXVIOUxxX3FOMlhUNkRtUk1XMUlKamVvMkF5dFBTTjNEZU91ZlRfR3d2N3pwMnIxN0tSVUVKSEhXNWNhVlYzS0VwZXY4ZUl3clpadURJeXZ6X0VJYW9rWmxYY3QwY25RNW9nVjM2MGQ3YW5zamN3U2F3UFRQODk2X3NaLU44Nkk3bVNaMUFpYWoybVo1dENGWjdiX29ybDZWTk9NMXdwUlFDb0pDSDFUZTFOWmh5Z1ZJLWRTcjNwVTZVNF85SHFDR090SzdLOFdoLXRzeFZXd09RMW1aek9iLWlwblNZcGZoVDlZWkhjMlNHMUU?oc=5)
 
 ---
 

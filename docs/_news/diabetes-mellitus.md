@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 18 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 22 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>18 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>22 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (22)
 
 ### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
 
 2026-12-30
 
 Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
+
+---
+
+### [Anvisa libera novos medicamentos para diabetes e doenças inflamatórias - Agência Brasil](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOER3NE1yb2N3QXVyTGdLa0ZuWmJHS3lwWGtXNjl4cmJuREt3ampKVTZSa0d2aXI3X01lUzlVeVNib2hvODlfVWJ2eUFFMEQ5dHRLTmYwclBLY29UTXlHTDJfOGlwc3dBY0NfZTRMdzIzbDg2bDNSMm81SnBCelVUNVVjQmRqOTcyWHk2QU1uLUxmaHlVLW1zQWlNSFlVWVNBeGoxd0EwYk5mYlFvdUxiZk5PdlJNaHdiN3BLOXF5LTIzRzA0RW9sU0Q3b09zN1NGQkkwOUFFc3BTekRJTXc?oc=5)
+
+2026-12-28
+
+Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOER3NE1yb2N3QXVyTGdLa0ZuWmJHS3lwWGtXNjl4cmJuREt3ampKVTZSa0d2aXI3X01lUzlVeVNib2hvODlfVWJ2eUFFMEQ5dHRLTmYwclBLY29UTXlHTDJfOGlwc3dBY0NfZTRMdzIzbDg2bDNSMm81SnBCelVUNVVjQmRqOTcyWHk2QU1uLUxmaHlVLW1zQWlNSFlVWVNBeGoxd0EwYk5mYlFvdUxiZk5PdlJNaHdiN3BLOXF5LTIzRzA0RW9sU0Q3b09zN1NGQkkwOUFFc3BTekRJTXc?oc=5)
+
+---
+
+### [Anvisa aprova insulina de aplicação semanal para diabetes tipo 2 - TV Guararapes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5)
+
+2026-12-28
+
+Fonte: [TV Guararapes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5)
+
+---
+
+### [Anvisa aprova insulina semanal para diabetes tipo 2 - ONDA SUL](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5)
+
+2026-12-28
+
+Fonte: [ONDA SUL](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5)
+
+---
+
+### [Anvisa aprova insulina semanal para pacientes com diabetes tipo 2 - Campo Grande News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5)
+
+2026-12-28
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5)
 
 ---
 

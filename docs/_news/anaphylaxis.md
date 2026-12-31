@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre anafilaxia (anaphylaxis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre anafilaxia (anaphylaxis). 6 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre anafilaxia (anaphylaxis). 7 notícias, 7 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre anafilaxia (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre anafilaxia (anaphylaxis)?">
-<strong>anafilaxia (anaphylaxis)</strong> tem atualmente <strong>6 notícias</strong> e 7 medicamentos relacionados.
+<strong>anafilaxia (anaphylaxis)</strong> tem atualmente <strong>7 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «anafilaxia» e 
 </ul>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (7)
 
 ### [Atenção para o risco de anafilaxia devido a um prato especial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
 
 2026-12-29
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
+
+---
+
+### [“É importante sensibilizar a comunidade escolar, os profissionais de saúde e a sociedade em geral para a anafilaxia” - News Farma](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR19xdDdOY2QwVUxsdGw5bi1sYXptZV9yRzdnODY3b2JWNjhwVnctRll3a3VrTzkxTGVHb1RTT25CUm9BbWI3X2poSTUxQnIya1pDUVFZcFMtNzFIczc3RmFHZlBsMjNMZC1heFNQc3FlOWFJbl9KWXBQNms2MTFIWmJOSkd5M3VCMVpXTnFua1ZQcGt6OUNIQWowZmx4c2ZfUzljbnlfZzV0M0ttSXNpamg3aS1YcG5TVnNOcE5XNjVoVm5fVVphZHpGeHBFUVhuRE5pWVIzUzRqZUd2ZUxUdk91T1hFMDhUVF9Z?oc=5)
+
+2026-12-28
+
+Fonte: [News Farma](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR19xdDdOY2QwVUxsdGw5bi1sYXptZV9yRzdnODY3b2JWNjhwVnctRll3a3VrTzkxTGVHb1RTT25CUm9BbWI3X2poSTUxQnIya1pDUVFZcFMtNzFIczc3RmFHZlBsMjNMZC1heFNQc3FlOWFJbl9KWXBQNms2MTFIWmJOSkd5M3VCMVpXTnFua1ZQcGt6OUNIQWowZmx4c2ZfUzljbnlfZzV0M0ttSXNpamg3aS1YcG5TVnNOcE5XNjVoVm5fVVphZHpGeHBFUVhuRE5pWVIzUzRqZUd2ZUxUdk91T1hFMDhUVF9Z?oc=5)
 
 ---
 

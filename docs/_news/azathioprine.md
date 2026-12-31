@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com AZATHIOPRINE. 7 indicações previstas."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre AZATHIOPRINE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AZATHIOPRINE?">
-<strong>AZATHIOPRINE</strong> tem atualmente <strong>20 notícias</strong> e 7 indicações previstas.
+<strong>AZATHIOPRINE</strong> tem atualmente <strong>28 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Esta página combina as indicações previstas por IA para AZATHIOPRINE com as n
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (28)
+
+### [Investigadores identificam possível sinal precoce de artrose após lesões no joelho - Diário do Sul](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2Ywd2lDQy1OX2FmWUtzZExHajIyS21nMzNvc1laaGhMU0I3Tjh0THphdjU5bWRnUkppREVpRlpBMmNSZk9fazBwU2NZcG1jLUV2NmdJTk1BTHhQNElEbllDMUVGRTZiNlNoMXN4cy1ZUldjd0dCQVFGME40UXJ1TWJxM3pvRXVOeXNaQXJFSmU3Z3dwSXAwMmszbzhFdGRXSVA5SmNjMmhVdmNxZGVSMWNNT3lLZXB6?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Diário do Sul](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2Ywd2lDQy1OX2FmWUtzZExHajIyS21nMzNvc1laaGhMU0I3Tjh0THphdjU5bWRnUkppREVpRlpBMmNSZk9fazBwU2NZcG1jLUV2NmdJTk1BTHhQNElEbllDMUVGRTZiNlNoMXN4cy1ZUldjd0dCQVFGME40UXJ1TWJxM3pvRXVOeXNaQXJFSmU3Z3dwSXAwMmszbzhFdGRXSVA5SmNjMmhVdmNxZGVSMWNNT3lLZXB6?oc=5)
+
+---
+
+### [Proteína que fortalece ossos pode agravar artrose em estágio avançado - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm1paF9ENVNtTmdKZjU4RFk4YW83WEJkX24xSm14RV9UazN6bklGcnJsREhFZWJvVE1meTlVeHpMeW1JcGlMaGl1Y1BzMENadHVOWHRZajFQOWtRSV9pb2FzSDBnRHdUQW42ZU1CUzZwNmtsTFJNYy12emNQSnRoWl9KazNiUk1lLVd4cnlpN0NUbXN0WG16N3JkRnhXazQ5Y3UxZ3EyX3NUbUh1REJSTFhEUklQSXRX0gG-AUFVX3lxTE9HRExaRjFqZmVjZlRtQnFWNnp3aDEtZWRJUXpyMWVJZk5aN3l1ZnN4NHBMNnhoMDdaUUJlZHlpQk9rZ3dmZ2I5N1Q2dlZkTE9fY000ZWNSSUtxV0xic0ZKVFRjTkFsa3JpbnFycngyOU9oY3dscG1nZFRYZDZVSUVRTVBRY25ZSDVwU0VRTjZiakpzVmJXLThIWnpneVJja3Y5ajdHY3dXVndVYkFGNDVBZk13bXZZTFhXTTJlNVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm1paF9ENVNtTmdKZjU4RFk4YW83WEJkX24xSm14RV9UazN6bklGcnJsREhFZWJvVE1meTlVeHpMeW1JcGlMaGl1Y1BzMENadHVOWHRZajFQOWtRSV9pb2FzSDBnRHdUQW42ZU1CUzZwNmtsTFJNYy12emNQSnRoWl9KazNiUk1lLVd4cnlpN0NUbXN0WG16N3JkRnhXazQ5Y3UxZ3EyX3NUbUh1REJSTFhEUklQSXRX0gG-AUFVX3lxTE9HRExaRjFqZmVjZlRtQnFWNnp3aDEtZWRJUXpyMWVJZk5aN3l1ZnN4NHBMNnhoMDdaUUJlZHlpQk9rZ3dmZ2I5N1Q2dlZkTE9fY000ZWNSSUtxV0xic0ZKVFRjTkFsa3JpbnFycngyOU9oY3dscG1nZFRYZDZVSUVRTVBRY25ZSDVwU0VRTjZiakpzVmJXLThIWnpneVJja3Y5ajdHY3dXVndVYkFGNDVBZk13bXZZTFhXTTJlNVE?oc=5)
+
+---
+
+### [Equilíbrio molecular nas células pode abrir caminho para tratar artrose - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
+
+---
 
 ### [Ortopedistas e protocolos clínicos alertam que a artrose desgasta a cartilagem das articulações ao longo dos anos e ensinam exercícios leves que ajudam a manter mobilidade - Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5)
 
@@ -51,6 +81,26 @@ Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2
 
 ---
 
+### [Vídeo: 5 hábitos que você deve adotar para previnir a artrose](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTA0ZHBsT1hpN2lzckNQaGh5U3dNM0tyOEdUbHZJdG5weVlWX2ExcDQzSUktYm9BdHNSRmZQa3NiTXd1OGhFRDF5U0FQS040LTVDbGp5dm0waUFySnhjY2t6ZC1IQmlIdUhJTnkzVUtWR0hVd0s1WHZhYUd3c2FPQjZyOGJKYkZHOXJUdUNLQXJjcHdLbllYSDJoR3JlQUNwZFNWdkdiLVNrbzdlMzUtNDRzN00yUG03UFhtWXpnYlRTZmtLbFVHaDVwdUlGYVFhWS1iVmtGMDZIVEtPRE9OaTJ2dS1rbmJ0dVVsQnFVWnJRTTNV?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTA0ZHBsT1hpN2lzckNQaGh5U3dNM0tyOEdUbHZJdG5weVlWX2ExcDQzSUktYm9BdHNSRmZQa3NiTXd1OGhFRDF5U0FQS040LTVDbGp5dm0waUFySnhjY2t6ZC1IQmlIdUhJTnkzVUtWR0hVd0s1WHZhYUd3c2FPQjZyOGJKYkZHOXJUdUNLQXJjcHdLbllYSDJoR3JlQUNwZFNWdkdiLVNrbzdlMzUtNDRzN00yUG03UFhtWXpnYlRTZmtLbFVHaDVwdUlGYVFhWS1iVmtGMDZIVEtPRE9OaTJ2dS1rbmJ0dVVsQnFVWnJRTTNV?oc=5)
+
+---
+
+### [Artrose de coluna impacta a qualidade da vida e provoca dor crônica](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWxDV2YwZDdyQkxEaTNuUkVNVzBpSGpCQjRXdW1wRkJNblFpYk1wUHNuZWxNaGpQdEx3dGtJc3FvUEZ4RDhmbUZ5a3BaanV5WFNic09tOFhhcTlkUmtwSjBlQ0lqT3VlazBrNW12LXRoZUtwTmlNenJTZEVYLXBkU2FUcXFWaENaTHh5ZUZ2MXh1YnBQZWZzUVdKTnVqRUpUSEdfWmxFa2s3b3h6UExBLTNtYVRIbm9tdDdNaExGX2ZiclFxSlVNOXBoVTcyRVZGX29xNUhiQlZscnhoTzc0Tl91RnAxZkZhMVhUU1FnMEZLUzNfTnZkY0tBSlJrZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWxDV2YwZDdyQkxEaTNuUkVNVzBpSGpCQjRXdW1wRkJNblFpYk1wUHNuZWxNaGpQdEx3dGtJc3FvUEZ4RDhmbUZ5a3BaanV5WFNic09tOFhhcTlkUmtwSjBlQ0lqT3VlazBrNW12LXRoZUtwTmlNenJTZEVYLXBkU2FUcXFWaENaTHh5ZUZ2MXh1YnBQZWZzUVdKTnVqRUpUSEdfWmxFa2s3b3h6UExBLTNtYVRIbm9tdDdNaExGX2ZiclFxSlVNOXBoVTcyRVZGX29xNUhiQlZscnhoTzc0Tl91RnAxZkZhMVhUU1FnMEZLUzNfTnZkY0tBSlJrZw?oc=5)
+
+---
+
 ### [Entenda como a musculação pode aliviar as dores da artrose](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">artrose</span>
@@ -58,6 +108,36 @@ Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [GP1](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5)
+
+---
+
+### [Pessoas com artrose podem praticar atividade física? Entenda](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQnlkQXBnRzNITWYwS3Z4Z20talVkQUJtSmVxc3R1aEFJTUpVMVU4TVA0Q0JzcFBkcFZRS2JoZzgwSWdQeFU1VFU1bUxwbFpFZ005dEt3NGhFOURITGsxWDBMRFpTdnFxZXpwaklfbGJLNDFzYnNsdWJJbFlwdWdIVV92OVdweDhvcDZoMFViQS0tVDZ5c2FMU01Ub0psRVZEMjZQQmx3RnBoc09EYmdscGFnZDd4ZHk2dTFtaTlOMVRNMkVBcnlQcmtPNWV5S2NmbFljRDgwV1g0Tl9jYlotNFlUd0F6ZTNheW1mWTR4Ukkwdnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQnlkQXBnRzNITWYwS3Z4Z20talVkQUJtSmVxc3R1aEFJTUpVMVU4TVA0Q0JzcFBkcFZRS2JoZzgwSWdQeFU1VFU1bUxwbFpFZ005dEt3NGhFOURITGsxWDBMRFpTdnFxZXpwaklfbGJLNDFzYnNsdWJJbFlwdWdIVV92OVdweDhvcDZoMFViQS0tVDZ5c2FMU01Ub0psRVZEMjZQQmx3RnBoc09EYmdscGFnZDd4ZHk2dTFtaTlOMVRNMkVBcnlQcmtPNWV5S2NmbFljRDgwV1g0Tl9jYlotNFlUd0F6ZTNheW1mWTR4Ukkwdnc?oc=5)
+
+---
+
+### [Artrose: fisioterapeuta revela principais tratamentos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3RvRHRVV1dXQnljMFl4UmExMGNaSjRCSmxJa29CQkJ1Z0c0aXduYm5MMFR1OWxrZmlCYVBUVzhNVlFZcV9GbmEwWUJzc1AxY3hYVklnY2hKRl9oU0F3VHFoLU11WEctTHlHaVp2RXhZanNTeW9jc3BIS2VUM2piaVVjLXVSNThXd25LN1lLMzRucVNJcldvYXQwRm1TQnJxVF92RURmVFBLbldwVjRKV2Y1TGp4YWswWGpkQTctWnFXaGNPVnpibG1MSDB3WEFEZjJCWGFsWm5rYmUwLXUxV2E5MUYxLVhKNFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3RvRHRVV1dXQnljMFl4UmExMGNaSjRCSmxJa29CQkJ1Z0c0aXduYm5MMFR1OWxrZmlCYVBUVzhNVlFZcV9GbmEwWUJzc1AxY3hYVklnY2hKRl9oU0F3VHFoLU11WEctTHlHaVp2RXhZanNTeW9jc3BIS2VUM2piaVVjLXVSNThXd25LN1lLMzRucVNJcldvYXQwRm1TQnJxVF92RURmVFBLbldwVjRKV2Y1TGp4YWswWGpkQTctWnFXaGNPVnpibG1MSDB3WEFEZjJCWGFsWm5rYmUwLXUxV2E5MUYxLVhKNFE?oc=5)
+
+---
+
+### [Estudo: 10 mi pessoas sofrem de artrose no Brasil](https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDR1N3lPNloyYmhtZERsY2N0d01JRGpjekFJWlpzdF9zeHIta0daNWlFWkkyWGFSbXktaHFHVkxlT2c3MUx6b005dWRvR2pIbTdvM2NlMm9FbUZoR2RTdWcxRVl6QVBfYmpMS21QOGw3Q2F4enp4em9TTHNweUlkdGIwQnVhZEk4NVBFLUw5OHRPMm1qU2xsOTRTSnRJRDdEYUxiQk1XLUphWUkxRnd3Q1NiZmhlUTF1bGpQdEJtb3k4Z3VMemNacXFxc0ExSml0Tm1BVUhTZ0ZWcnAxRXBCYS1aLXVjMGpISlVzY0dZMEFDY1ZWeTNiSEduSHptc3MzcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDR1N3lPNloyYmhtZERsY2N0d01JRGpjekFJWlpzdF9zeHIta0daNWlFWkkyWGFSbXktaHFHVkxlT2c3MUx6b005dWRvR2pIbTdvM2NlMm9FbUZoR2RTdWcxRVl6QVBfYmpMS21QOGw3Q2F4enp4em9TTHNweUlkdGIwQnVhZEk4NVBFLUw5OHRPMm1qU2xsOTRTSnRJRDdEYUxiQk1XLUphWUkxRnd3Q1NiZmhlUTF1bGpQdEJtb3k4Z3VMemNacXFxc0ExSml0Tm1BVUhTZ0ZWcnAxRXBCYS1aLXVjMGpISlVzY0dZMEFDY1ZWeTNiSEduSHptc3MzcEE?oc=5)
 
 ---
 

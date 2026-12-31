@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 43 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 50 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>43 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>50 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,79 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (43)
+## Notícias relacionadas (50)
+
+### [Faça estas perguntas a si mesmo e diminua a ansiedade ao longo do dia - Fast Company Brasil](https://news.google.com/rss/articles/CBMitgFBVV95cUxObnllUHk5TEV5QlpqVWRWaWItaXFTNDRBMm04QVlfY0NSQUdRbWFyQmxXbHMzVFRyRXlza0t2Wm0yTFBINVZvcXBIUVZoaXJOTGtxZk1RcGoyNC1lUTU1QldvVjV3M0M4UE10RnVXU3FBU3VqRGVNZzhmV0dMY2NISE54dE5iQnpQckhydEpId092U1R4YkJUTEdkWmpjQ0NiYlBaZmZnNzlQWmxaeEw2V05SSTEzUQ?oc=5)
+
+2026-12-31
+
+Fonte: [Fast Company Brasil](https://news.google.com/rss/articles/CBMitgFBVV95cUxObnllUHk5TEV5QlpqVWRWaWItaXFTNDRBMm04QVlfY0NSQUdRbWFyQmxXbHMzVFRyRXlza0t2Wm0yTFBINVZvcXBIUVZoaXJOTGtxZk1RcGoyNC1lUTU1QldvVjV3M0M4UE10RnVXU3FBU3VqRGVNZzhmV0dMY2NISE54dE5iQnpQckhydEpId092U1R4YkJUTEdkWmpjQ0NiYlBaZmZnNzlQWmxaeEw2V05SSTEzUQ?oc=5)
+
+---
+
+### [Fogos de artifício podem provocar crises de ansiedade e estresse em pessoas e animais](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVW80bGlmempRWkVHLXJham9fU19RdFRGNmI1NlZMLV9KaFZZZzlSRm9NellIcUFvM09nQnJsSzdYMkkxQ2MtVEF1ZGpsenJQcE92STlFOUFrZDBRT2pHdjdRMFktQXQzbTNZdDU1R2p0aUJlM1VrS3AtVm1NRnZNaXBGOUFjUTVBQUdiSkVYQ084VnpPSnZxeFB5REl2c096MHVEYTBfVFhJa3pWSDEwbDFtemFJVXNPRkVGSkh5MjM?oc=5)
+
+2026-12-31
+
+Fonte: [noveen.com.br](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVW80bGlmempRWkVHLXJham9fU19RdFRGNmI1NlZMLV9KaFZZZzlSRm9NellIcUFvM09nQnJsSzdYMkkxQ2MtVEF1ZGpsenJQcE92STlFOUFrZDBRT2pHdjdRMFktQXQzbTNZdDU1R2p0aUJlM1VrS3AtVm1NRnZNaXBGOUFjUTVBQUdiSkVYQ084VnpPSnZxeFB5REl2c096MHVEYTBfVFhJa3pWSDEwbDFtemFJVXNPRkVGSkh5MjM?oc=5)
+
+---
+
+### [Como planejar metas de ano novo sem cair na armadilha da ansiedade - Fato Paulista](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHbmZ2aFFoWW5HSDR0VURCVm43Z1ZSUEV5aGZVWWhUOXprZ1ZHaFAwRG1pZlBFRm9tLTdHakVheHgtN0lyLWEwenhoQ1RGQTJRM2VNVTJhUXpZR0hJRU5yTDBCVWZFUldj?oc=5)
+
+2026-12-31
+
+Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHbmZ2aFFoWW5HSDR0VURCVm43Z1ZSUEV5aGZVWWhUOXprZ1ZHaFAwRG1pZlBFRm9tLTdHakVheHgtN0lyLWEwenhoQ1RGQTJRM2VNVTJhUXpZR0hJRU5yTDBCVWZFUldj?oc=5)
+
+---
+
+### [Sete estratégias para tirar as metas de ano novo do papel sem ansiedade - VEJA SÃO PAULO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0tfT0RmOWg5TkM4S3BoeGR5YU5sUldxMHZwOGQ5V3l4dUdTQ0JnYlpmMkt0QUhxeTA5QXFfblRZbXpHb0NCM1lIdDJ2djB0anZzYU1WTjhWY3d0eUxRVDVjWVNmcjBKcXRmbDd6UWdaMHZXZS1IUTJjQ1gxNW1XSWxwXzJQYS1Rak14MGZrdjFFeUtub3JHeWYwV09IQkFudGpnOU9TbHBESFRG?oc=5)
+
+2026-12-31
+
+Fonte: [VEJA SÃO PAULO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0tfT0RmOWg5TkM4S3BoeGR5YU5sUldxMHZwOGQ5V3l4dUdTQ0JnYlpmMkt0QUhxeTA5QXFfblRZbXpHb0NCM1lIdDJ2djB0anZzYU1WTjhWY3d0eUxRVDVjWVNmcjBKcXRmbDd6UWdaMHZXZS1IUTJjQ1gxNW1XSWxwXzJQYS1Rak14MGZrdjFFeUtub3JHeWYwV09IQkFudGpnOU9TbHBESFRG?oc=5)
+
+---
+
+### [Fim de ano: psicóloga explica por que a virada de ano desperta esperança, ansiedade e cobranças - O Tempo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeng5R1pnZjRFckFYcHNlYW41bWhmblFWUFdvUUVwMWo3bW9wTVlVNUxja045bjlCT0hQUjBseG10Z2c5RGRMNDdYMzF4MHBjajVhRVE0c09UdVRxRzU5ckVuN20zNFJkeVFTbGt4QXRta2VUNzFBT0NwVXNMdzNZZExHRS1Za09yQ1J6RzFHdng4em55VEw3dF9TeUxjcFozQnNsRWR6ZlNBVF9lTFJPa01xU2U2RS0xcXNyakI2cjExZWJjYmoydlI5N0NfNk9mb3YyRmlxRQ?oc=5)
+
+2026-12-31
+
+Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeng5R1pnZjRFckFYcHNlYW41bWhmblFWUFdvUUVwMWo3bW9wTVlVNUxja045bjlCT0hQUjBseG10Z2c5RGRMNDdYMzF4MHBjajVhRVE0c09UdVRxRzU5ckVuN20zNFJkeVFTbGt4QXRta2VUNzFBT0NwVXNMdzNZZExHRS1Za09yQ1J6RzFHdng4em55VEw3dF9TeUxjcFozQnNsRWR6ZlNBVF9lTFJPa01xU2U2RS0xcXNyakI2cjExZWJjYmoydlI5N0NfNk9mb3YyRmlxRQ?oc=5)
+
+---
+
+### [A comodidade vem acompanhada de ansiedade.](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kbnpndmVKOWpKOXE1YWk1RmdJXzlwaEM0QkVDeHZLUFJWM0UyNEF5Yjg3QXlWdEVOZzYteTFKSVFrQzhBRGl2UUljU2FpR09Ua1V6a1hDWHJqT0pFVEZObS1ibjk?oc=5)
+
+2026-12-31
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kbnpndmVKOWpKOXE1YWk1RmdJXzlwaEM0QkVDeHZLUFJWM0UyNEF5Yjg3QXlWdEVOZzYteTFKSVFrQzhBRGl2UUljU2FpR09Ua1V6a1hDWHJqT0pFVEZObS1ibjk?oc=5)
+
+---
+
+### [Oito dicas para controlar a ansiedade durante uma apresentação](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxc9IBvwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxcw?oc=5)
+
+2026-12-31
+
+Fonte: [Super](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxc9IBvwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxcw?oc=5)
+
+---
+
+### [Atividade física pode ajudar a reduzir a ansiedade - Jornal Bom Dia](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNkxaSlVOa1hfTG1ZMDV1b3hXM3FVOEhGby1PS0VtRzRCWVJJT01KRzdKLWh6ZlItYlI1V0JaRnNOUzVNWFlObnN4UEk5U2dTcUExcVQ3YnRLczR6OWRXTnRGSnJHUEktclcybFk2YUQ5akpmZlh5QTd2c1Y4WUVGcHlZNG5URC1NZTJHLWVWdHd6d2c3Vk1qUkhMQmQ?oc=5)
+
+2026-12-31
+
+Fonte: [Jornal Bom Dia](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNkxaSlVOa1hfTG1ZMDV1b3hXM3FVOEhGby1PS0VtRzRCWVJJT01KRzdKLWh6ZlItYlI1V0JaRnNOUzVNWFlObnN4UEk5U2dTcUExcVQ3YnRLczR6OWRXTnRGSnJHUEktclcybFk2YUQ5akpmZlh5QTd2c1Y4WUVGcHlZNG5URC1NZTJHLWVWdHd6d2c3Vk1qUkhMQmQ?oc=5)
+
+---
+
+### [Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelFSRGliWGNPYjZ6T1A0YUt0SEhMN0lKcHhvbm5wNEZrVmZjUkUyQ0pMZlFIUkFVcWRCOHQ4WEZqNHFrMkJoUW44M3pjZHE0ZmJjTmFBRno2RklsTXBNUVF0LUpkdl9wUVVqeXlzWE9hME0wc202bUpFV0FHMG9tdTVVNjBia2FsalIzOEd1ZlZ0M2hKY3FkYU1aYUNsUVFibGJPZHJOR0ZlbkNrSUIxRHp1UXBNdmplY2FmTXVfWHRhVjlLX3N3RE9LT3hGRUFvX2pfbmN4MklwZW8zTnAySFVBZWozNHF3MThxemFsZ3FxZlU?oc=5)
+
+2026-12-30
+
+Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelFSRGliWGNPYjZ6T1A0YUt0SEhMN0lKcHhvbm5wNEZrVmZjUkUyQ0pMZlFIUkFVcWRCOHQ4WEZqNHFrMkJoUW44M3pjZHE0ZmJjTmFBRno2RklsTXBNUVF0LUpkdl9wUVVqeXlzWE9hME0wc202bUpFV0FHMG9tdTVVNjBia2FsalIzOEd1ZlZ0M2hKY3FkYU1aYUNsUVFibGJPZHJOR0ZlbkNrSUIxRHp1UXBNdmplY2FmTXVfWHRhVjlLX3N3RE9LT3hGRUFvX2pfbmN4MklwZW8zTnAySFVBZWozNHF3MThxemFsZ3FxZlU?oc=5)
+
+---
 
 ### [Ansiedade pode nascer no coração? Estudo liga batimentos e cérebro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M3SWh0WnlFVDJOYnFpSzh6aFAwenVyR0syNGc0eEhqRTlaZlFaYk9XWVNtaDE1UFdYYWZGaVcyandfTmV1LWtrcHM3NHlJaFpzZGEwck9KTnpsTmpGLU5JRXlqdlhkUk93bjYtQ2xNcVVweXAza3lGNDFkeEVZR0ZNc2FJVElIelROM052T1pUUXlqXzZwU2h1ZjBzd3RUbGlZZDJ0WDI?oc=5)
 
@@ -365,22 +437,6 @@ Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGx
 2026-12-02
 
 Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
-
----
-
-### [Café: o que acontece no organismo quando você toma uma xícara? - Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
-
-2026-12-02
-
-Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDVvWWpwbXZxRDdZb1RpWTVFd2pCV2Vqd3hNeC1XTlJkX2VaRjVnbXhvN1JCdVVSM0ZJakFhVkFCZ3FtVGlINjMzOEhwOFdzSVJIUUkxSmdDYi15YlNCZE9zZzFGWFV0Z1V2VVVEMEcteTFaUW9hN3RsYUtqVktJaUt4QkxtaUJmU3ZaaHY5NFBvNnNuTVRIOHpDM3QtTWxOZFdsWUlWYTVBbjQ?oc=5)
-
----
-
-### [A ansiedade aumenta o risco de AVC em 71%: Pacientes cardíacos não devem se acomodar.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
-
-2026-12-02
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
 
 ---
 

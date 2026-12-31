@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 22 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 21 notícias, 5 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>22 notícias</strong> e 5 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>21 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (21)
 
 ### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
 
@@ -201,14 +201,6 @@ Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUR
 2026-12-02
 
 Fonte: [Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
-
----
-
-### [Dermatite é contagiosa? Estresse piora a coceira? Entenda os mitos e verdades](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
-
-2026-12-01
-
-Fonte: [oprogressonet](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdldXekZrMlJyQjZ6WldYUk44MzZldTFXZ3RNNGd0VHYxdzdZajRrQ0JDYnFmQW9HS3lZeGZFa0IyeWJSTVJqVEZ2cXhzRERDZVF3NUJFTHNsVmMtdS11RVIwUmItVkYtOTJ2WkQ0LWI2N1BQZ01PMlZobUxGY3RjdVpmcHlJSk0wQTdTT1gxSjVQMDZ3TnI2V3pRZG04Rm5peEUwakc1MG94MWh0cGZqS0NqNA?oc=5)
 
 ---
 

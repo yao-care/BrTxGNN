@@ -84,6 +84,16 @@ Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWJXUW
 
 ---
 
+### [“É importante sensibilizar a comunidade escolar, os profissionais de saúde e a sociedade em geral para a anafilaxia” - News Farma](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR19xdDdOY2QwVUxsdGw5bi1sYXptZV9yRzdnODY3b2JWNjhwVnctRll3a3VrTzkxTGVHb1RTT25CUm9BbWI3X2poSTUxQnIya1pDUVFZcFMtNzFIczc3RmFHZlBsMjNMZC1heFNQc3FlOWFJbl9KWXBQNms2MTFIWmJOSkd5M3VCMVpXTnFua1ZQcGt6OUNIQWowZmx4c2ZfUzljbnlfZzV0M0ttSXNpamg3aS1YcG5TVnNOcE5XNjVoVm5fVVphZHpGeHBFUVhuRE5pWVIzUzRqZUd2ZUxUdk91T1hFMDhUVF9Z?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relação: “anafilaxia” → indicação prevista «anaphylaxis» (L5)</span>
+
+Fonte: [News Farma](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR19xdDdOY2QwVUxsdGw5bi1sYXptZV9yRzdnODY3b2JWNjhwVnctRll3a3VrTzkxTGVHb1RTT25CUm9BbWI3X2poSTUxQnIya1pDUVFZcFMtNzFIczc3RmFHZlBsMjNMZC1heFNQc3FlOWFJbl9KWXBQNms2MTFIWmJOSkd5M3VCMVpXTnFua1ZQcGt6OUNIQWowZmx4c2ZfUzljbnlfZzV0M0ttSXNpamg3aS1YcG5TVnNOcE5XNjVoVm5fVVphZHpGeHBFUVhuRE5pWVIzUzRqZUd2ZUxUdk91T1hFMDhUVF9Z?oc=5)
+
+---
+
 ### [Dados do Ministério da Saúde apontam que cerca de 3% da população brasileira convive com fibromialgia e ensinam hábitos que ajudam no controle da dor - Olhar Digital](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdzV2U3lMTXpheXUzdlVzV1p3dHFaZnozaEdCdjl1cU1aanZlU0M1dGF1NWFTZFB2N1ZyYncxSGhtWC1qazFET0tpaHR4UFZzQTVTU25tTWUyZVhFa1pBWE1PTDFHMW8xSTdPOWFBb2xOVi1JelZoTEtIbl9fV04zRkFoUVJYanRJWUZyYlpseXJ5XzRhV3Qyd2pZM1BOMFN1aUFkclBQeXZScW9VMWFYb2JPMEx4bmpUTVdJWGV1Smh6d19zalM3VFBVRjB6ZTY2V3JURE5Ka2xUQm16dkkzbHBNaWVZaHU1cHNXWlpQa1dkNGhHR3VLZ2JMUTlZYm1XclRFTEtqTEUtTGRyY1BSWEkzb2EzLU9HaGt4ZFRpaTZZdlFYMHh2dg?oc=5)
 
 2026-12-27 <span class="news-indication-tag">fibromialgia</span>
@@ -531,16 +541,6 @@ Fonte: [Diário do Poder](https://news.google.com/rss/articles/CBMiugFBVV95cUxPO
 <span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Ilhéus Eventos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk1oSmE5dDJjRkVHdDk2MTZtdm45ZFI0WFQ5ejFOc0lIZnE4Wk5RQ1VGd0hjZG5wbGFnLWtkRFg3eVdPQkNKTG8xYUZrNHdIRnNBMDF3bWhCSFBUc3I3cEd2ZExUQnpJYnI3TjZCSy02VkJzdlZPNkY1UzYxOTBMSXVwYUhFV2t1UEhPcHhKWkdGcXg0Vk9ERGwyWW9laldvaHBFXzhTWklkTlhiYkt1aWdtakFoTE9LMi1sVjlfNGlXbXdJX2JZaTl4dVpJbVZhYnFWcWFUcFRMdzg?oc=5)
-
----
-
-### [O que provoca a síndrome de Tourette e por que Lula vetou seu reconhecimento como deficiência? - O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Relação: “Tourette” → indicação prevista «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
-
-Fonte: [O Tempo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmxKNDNodzdjUG5IU0IyUW4wX2tTYWZ3bFpaRU4zRnJSeDNKbjd1MHV2akF2a3RkeE0tRVRiYUU3a3U4RlZxaGliOF9rbEhSNTNYR0JKRVh5WWhSazl3Z3RkLWJIVnUwSF94SnU1dE9Pa21SMktFSGFORTlXVUtpMlNiakpieXVhQXNGMno5eWtobW80NUFoWThlRjZ6S1NMT0FVUmJ6ZzRHTXpoRDR1TWVMOU1LNzhqMG5jUk9YNTJsSUk3OVFkaUZVVXBjcUdwLUM3OGdaNWNRWDhBN1hBRDBEa183UQ?oc=5)
 
 ---
 

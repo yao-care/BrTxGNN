@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes tipo 2 (type 2 diabetes mellitus). 2 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes tipo 2 (type 2 diabetes mellitus). 5 notícias, 1 medicamentos relacionados."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes tipo 2 (type 2 diabetes mellitus)?">
-<strong>diabetes tipo 2 (type 2 diabetes mellitus)</strong> tem atualmente <strong>2 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes tipo 2 (type 2 diabetes mellitus)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes tipo 2
 </ul>
 </div>
 
-## Notícias relacionadas (2)
+## Notícias relacionadas (5)
+
+### [Anvisa aprova insulina de aplicação semanal para diabetes tipo 2 - TV Guararapes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5)
+
+2026-12-28
+
+Fonte: [TV Guararapes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5)
+
+---
+
+### [Anvisa aprova insulina semanal para diabetes tipo 2 - ONDA SUL](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5)
+
+2026-12-28
+
+Fonte: [ONDA SUL](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5)
+
+---
+
+### [Anvisa aprova insulina semanal para pacientes com diabetes tipo 2 - Campo Grande News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5)
+
+2026-12-28
+
+Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5)
+
+---
 
 ### [Diabetes tipo 2 pode afetar rins, visão e nervos antes dos primeiros sintomas](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTNCd2RuV0tFRlVGX283MlJPZWxrRU5oSzN1OG1QdXd6UllCNFJIbTlfZ3NYX1BSTGlhNVZwRFliaUk0YTVVRU05VFYzMzdqV0N6cGFBb2p3bjdDY3NjVWZTTHc4cDVXNkRFRmczUHdZYW1xSE1IQUpqSGMtb2ExMXdEZnZkLUtaWEh5SHBmYjhpRlJDT1YzemtQMzUxc2ZudTlKcklCR1Nhbm8tWTNF?oc=5)
 

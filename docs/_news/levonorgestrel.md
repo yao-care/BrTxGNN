@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre LEVONORGESTREL?">
-<strong>LEVONORGESTREL</strong> tem atualmente <strong>22 notícias</strong> e 5 indicações previstas.
+<strong>LEVONORGESTREL</strong> tem atualmente <strong>18 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para LEVONORGESTREL com as
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (18)
 
 ### [Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
 
@@ -216,46 +216,6 @@ Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFT
 <span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L2)</span>
 
 Fonte: [Midiamax](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
-
----
-
-### [Pesquisa pioneira em cativeiro quer desenvolver pacu sem espinhas em MS - Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L2)</span>
-
-Fonte: [Dourados News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFJ4ekd1XzdGLUplR2wzMHRZekdWRm4tLTE1ZlkxVUlVSkkzeTlMNFRYTnZTR2JlTm1MdFdxempGN0ROMUYxZWVqOHlweDM1ZF9nZDI2MmV5Q21VOFZGLVhLMjRYUU5UVW1DRW41S0NCczlhT1gtOUFoYnJaQldxSmQxZkY3ZWhkRHNEazZIX2pzcENuQzB5RkJEMExwbE9YYVVuS1ZvUWZhMEJvQ25uaVR4WFQyVnZ2M01MbWE5WnF2c3VabXFyU0NDdw?oc=5)
-
----
-
-### [Governo estimula pesquisa pioneira para criação de pacu sem espinhas em cativeiro](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L2)</span>
-
-Fonte: [Idest](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEd0VFd0MjBiRTIyTFdFZ1N3LW1HQ2dyWlpSMGFkbWdFSFRTM0Zra0J0VFJDSDZiVTlIWHZiS1lwRS1ETThBRXJZY1ZQc2JmbjBXMlVENlFtQ2UwNnlfdGtLa2pJNmJQTFBOUW80c2NMblhMRExXUmdGd1RsUnF6QjYtNk5wZm9FV2NIUlo4Zm15bW13VF9IS1E2NHBkVWY1MVljTUZZMk5tampzNHV4a0VvYTE?oc=5)
-
----
-
-### [Embrapa patenteia técnica para criar tambaqui sem espinhas - Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L2)</span>
-
-Fonte: [Jornal de Brasília](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1lPVGRYS3JzWU0wejZ3NjFqZE1GYl83RV9yWm1QaVpaQzUxaXZJMjdxYTlFckRERjl2bUx3bGRGMnNlUTRVeWwwSWNHeVFMSHlFakpUanllci1CRDMzQ2phZTFZcUp0bG1XZW9yV3RLY0dscDVLb3hZNmNsMlJvdEtibFhZMDBIR3RzaXdVTlZRM1VpSXN2ZWZTaHNVSDRuZXhNSnlvT0tDMkhHcDFuMnVpcFhpd19qS3RmUlhNVQ?oc=5)
-
----
-
-### [Embrapa usa edição genética para criar tambaqui sem espinhas - Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L2)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW44RDJOc0hQR0dGcmZQMFdXTVJrbDB0dGxxZFhDcG1nV01TV19vc1BYeEY3ZGNjT3dVUXBfY05mUEliMUlvd3kxQVdLeEVsM0xIWG4wUWphR3lsZExCNU9rR1I4OVZES0tvMGZ3NWRmR1ZYLUwyZ0lheExMOW0wMGdQQUh0WWZBRlJtcGNiMkpnRjM0WnBFOHhqVDA5MDVOMzBTUDl0ZUtfdw?oc=5)
 
 ---
 

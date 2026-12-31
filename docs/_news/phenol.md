@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Phenol. 8 indicações previstas."
 permalink: /news/phenol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Phenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Phenol?">
-<strong>Phenol</strong> tem atualmente <strong>8 notícias</strong> e 8 indicações previstas.
+<strong>Phenol</strong> tem atualmente <strong>6 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Phenol com as notíci
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (8)
+## Notícias relacionadas (6)
 
 ### [Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
 
@@ -99,26 +99,6 @@ Fonte: [Midiamax](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0k3N1Z4O
 <span class="news-basis">Relação: “síndrome do olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
 
 Fonte: [Assembleia Legislativa de Mato Grosso do Sul](https://news.google.com/rss/articles/CBMirwFBVV95cUxORjl3ZHU1Nl9GVVk2eXdKS09WSVlMM3pkRnFPMWVfNUdDY1A5NlFRd1B2SXh2Qk5UNXFnSmhZNHdKTVh0SjhGcGpYY255eFNQNFdjOWwxYnhvZ0dpY1A3LUt4ZEJKRlIyYmJadmkyU2xnaVVEQkJ4ZmVmTUYtMk1ZemZVZ194bFpMTkNMQ01kdFlhbkxRZXoxUnJINFNCUW1Xcl94RDl1RmhCZkVHeW1J?oc=5)
-
----
-
-### [Uso prolongado de telas pode causar olho seco e afetar a concentração - Estado de Minas](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWVPN2JCVHRoREdjUFZEYjl6RXAyWnhzbkUxVVV0dXNkNzRQQXFnTlVmdThXMjNVSDRqUDhGWmVoLWxIVEpDOF9NYnpDZFhxODlCUWVYYjFWYWxTNlpaaENBSnYyRm5xUmQtRW9NeDdnOTJuQ3lBMkN2Z2V4WUloS3k4bjFWc0l3Qk40U3FXN1pBV205eHpBajloczl2YnROZENXcGZTY3VVMUxjTmRhaHY5ZkJDV3pLVlZaZ2c5QdIBxAFBVV95cUxPQmxqMWlUaXZlcG82eGRUOVJPUnFQdi1JSEcyVlZFZjRMQ240ZEhwQlRzeE5rQW82VW16dERIU0FDYWJQa2EzLUJreEZyS2lSSUdZc1EwWXRLSFJHLVJxTjdoTlVzb0R6YWRFcXJLZ1AtU1hEcl91M21aZ01odldpZXJlaHhVaFlsV3NSTFFlLW5xbUFaMkpsRnB0bVQ1dE1vN2dyVGZVeXhmVUdIRjF0cjl6S2dad1Nad2hoOVJucVlaeFVW?oc=5)
-
-2026-12-01 <span class="news-indication-tag">olho seco</span>
-
-<span class="news-basis">Relação: “olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
-
-Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWVPN2JCVHRoREdjUFZEYjl6RXAyWnhzbkUxVVV0dXNkNzRQQXFnTlVmdThXMjNVSDRqUDhGWmVoLWxIVEpDOF9NYnpDZFhxODlCUWVYYjFWYWxTNlpaaENBSnYyRm5xUmQtRW9NeDdnOTJuQ3lBMkN2Z2V4WUloS3k4bjFWc0l3Qk40U3FXN1pBV205eHpBajloczl2YnROZENXcGZTY3VVMUxjTmRhaHY5ZkJDV3pLVlZaZ2c5QdIBxAFBVV95cUxPQmxqMWlUaXZlcG82eGRUOVJPUnFQdi1JSEcyVlZFZjRMQ240ZEhwQlRzeE5rQW82VW16dERIU0FDYWJQa2EzLUJreEZyS2lSSUdZc1EwWXRLSFJHLVJxTjdoTlVzb0R6YWRFcXJLZ1AtU1hEcl91M21aZ01odldpZXJlaHhVaFlsV3NSTFFlLW5xbUFaMkpsRnB0bVQ1dE1vN2dyVGZVeXhmVUdIRjF0cjl6S2dad1Nad2hoOVJucVlaeFVW?oc=5)
-
----
-
-### [Inteligência Artificial agiliza diagnóstico do Olho Seco](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2JFd2hGRUIzYThBRXJFQU8zT1VPaExxV3cxUm1RZ1hRaFBTQ3l5RHNheUlScHdzY05XOFFYSkhDZlFsTFpIZVNwdmpyY2R2VklhblRGMGpEUXBRTk4zaGpKamptVzB4eGtKR2tEZnZySUswR0liRTBkWDZaX1RmZVQ1M3BXOFZ5ZmJz?oc=5)
-
-2026-12-01 <span class="news-indication-tag">olho seco</span>
-
-<span class="news-basis">Relação: “olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
-
-Fonte: [Paparazoom](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2JFd2hGRUIzYThBRXJFQU8zT1VPaExxV3cxUm1RZ1hRaFBTQ3l5RHNheUlScHdzY05XOFFYSkhDZlFsTFpIZVNwdmpyY2R2VklhblRGMGpEUXBRTk4zaGpKamptVzB4eGtKR2tEZnZySUswR0liRTBkWDZaX1RmZVQ1M3BXOFZ5ZmJz?oc=5)
 
 ---
 

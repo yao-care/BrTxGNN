@@ -1,15 +1,63 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-31T07:02:55.946821+00:00",
-  "total_fetched": 85,
-  "unique_count": 84,
-  "health_related_count": 26,
+  "fetched_at": "2026-12-31T20:03:54.097362+00:00",
+  "total_fetched": 83,
+  "unique_count": 82,
+  "health_related_count": 24,
   "news": [
+    {
+      "id": "fec7c6389e20",
+      "title": "Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão arterial - CNN Brasil",
+      "published": "2026-12-31T13:53:44+00:00",
+      "summary": "Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão arterial&nbsp;&nbsp;CNN Brasil",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcExnaEZvV2hDc29rbmpXVkdzdjNCMHotbHVsemVoSkNOQ2hwX1pNUkNLMEltZHFEalVEclNFRkpqZlMxV1pJQ0NaZjhuQXc3NjcySFY3MU9wdHFqQ0owTHdXNTBDWS1vWHp0Q3FJSUdZbjdxNTJsUVZBc0F1b2RYVGF1cV9qSUNvNG5Ubk5FaUJ3c1JKZUxTNVFlRXJuOW9EWkFTTi1rRDYzV2dQeGJ2RURMYlJRZnVER3JfWDFNc2tGTWRkY0l4WERnU3lldUNBS1otd2U2TDlKQjNXWkdnOVVsUmN0SjFSS2ZfWG1xN01TWmdZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aff6cb1a016b",
+      "title": "Caneta emagrecedora mensal e pílula que imita exercício: estudos que podem mudar a medicina em 2027 - O Tempo",
+      "published": "2026-12-31T11:00:01+00:00",
+      "summary": "Caneta emagrecedora mensal e pílula que imita exercício: estudos que podem mudar a medicina em 2027&nbsp;&nbsp;O Tempo",
+      "sources": [
+        {
+          "name": "O Tempo",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGVyaWFnaEdMZUtPQ2pfOVhuR29Vd2k4RjNhQjB0b0lReGplMnFXdXQ1Q2NJZEs1NS1qZ0VHNW1VYjRLNHlfc05ka1h6dnN0SGZFTGF3LV9haFl2YXlmSGF6SlZpMFRMOGs2Y3o4S2JyNmFOMXpyejVEYl93YmR0Vk5XRlpta2Z1eno1TXRVZ3dlXzlYWkZoNHlBYTJDVFhmanJGamU5cW10MVFkbHYzVWU2MDQwbkxOUmx0SjVYVHBfRUpmUWo0dldDREprOXg5b0JTXzFkVkJNYmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "61f3753abf50",
+      "title": "Sua idade biológica não é fixa: estudo encontra variação de até 7 anos em um dia - O GLOBO",
+      "published": "2026-12-31T10:16:21+00:00",
+      "summary": "Sua idade biológica não é fixa: estudo encontra variação de até 7 anos em um dia&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNck1aN0YxcHdtakh4WmdYLUxtM2NWY3J6V0k1bWhVbVRwamtkNkZKRGhBN0NJeXE0ZUJRU1V3M1VWOHM3UnpaaWlQUzB5amM1TERzOEFZZjY0R2ZRaWlKVl9ydkE4TXAycHNpaldvZThUX2IxemFrVzFxTGk0aXRra09HbE9sNklEeHB1WGxzME9ndnJoV3dHTzN3ZS1SZEU5RDFwUUNYNUVobVZFenB1QXdtMWZiUzc2MEtiYnZVYXVaQmpjREZVckUyQVR6QUZa0gHfAUFVX3lxTE5sUmpkak81UnlMcGZNUHhHS0U5cVY5RVZGU2Y0Sl85dDI3d1p1SVNuRHZ2R1pzbkFUdDZRVzdmbF9nS0g2UG4wUThlWHlBLVN1UTdnZmI1bXR5bUh4NUQyNkh2eHhVUV85aS1ZLVV3LXJzZDRaZkhOa29FakktREdHUGJwaXNFZjVXSndHWUJpNHY0TElwVm9nM2kyZEYzVUdfbXFKR0k0Q1FwdWNaSEF1c3ZPcG5SWGczVEtMQ1hnX2x6T2tGOTF3Z0thOUREQmNFdG0yNlNBU0Rsclg3ZEk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2db16729b22f",
+      "title": "Onda de calor cria reação química que piora poluição, diz estudo - Folha de S.Paulo",
+      "published": "2026-12-31T09:00:00+00:00",
+      "summary": "Onda de calor cria reação química que piora poluição, diz estudo&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3otSW1GYTF0d29hcWN2T2FQZ1JFV0Qyb1Iwb1NTQnE5TTg3SEhKMl9DOUpZRmV4VzhuSGRHbzNSNkNKazE5bDY3MGR2SndZbEVfV2JPWlNyNjl3VnMyWktZN1hOblhaRDlFXzJsOHZOa0lNMWlONU5nYWJzcEFsWmdXVFNkeGswOHIwRUoxMWNpY3NmLVBzWEJHXzJfTFdrUXlJQXNCVUFWV0I3MDNGUk9rd3JuQQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "887f87b388b8",
       "title": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém - RomaNews.com.br",
-      "published": "2026-12-31T02:39:43+00:00",
-      "summary": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém&nbsp;&nbsp;RomaNews.com.brMpox: Maracanã confirma caso da doença no nordeste do Pará&nbsp;&nbsp;G1Prefeitura de Igarapé-Açu confirma primeiro caso de Mpox no município&nbsp;&nbsp;DOLMarabá tem seis casos confirmados de mpox e segue sem vacina&nbsp;&nbsp;Correio de CarajásUfopa diagnostica primeiro caso de mpox em Santarém e orienta sobre prevenção da doença&nbsp;&nbsp;Ufopa",
+      "published": "2026-12-31T08:39:44+00:00",
+      "summary": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém&nbsp;&nbsp;RomaNews.com.brMpox: Maracanã confirma caso da doença no nordeste do Pará&nbsp;&nbsp;G1Mpox no Pará: Igarapé-Açu e Maracanã confirmam casos da doença&nbsp;&nbsp;O LiberalMarabá tem seis casos confirmados de mpox e segue sem vacina&nbsp;&nbsp;Correio de CarajásMarabá: Secretaria de Saúde confirma seis casos de Mpox&nbsp;&nbsp;ZÉ DUDU",
       "sources": [
         {
           "name": "RomaNews.com.br",
@@ -18,14 +66,26 @@
       ]
     },
     {
-      "id": "2857b0c740b7",
-      "title": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação - G1",
-      "published": "2026-12-30T19:34:34+00:00",
-      "summary": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação&nbsp;&nbsp;G1Número de casos confirmados de Mpox aumenta para 16 em Sergipe&nbsp;&nbsp;InfonetUPA informa que paciente de Cacimbinhas está em isolamento na unidade com suspeitas de Mpox&nbsp;&nbsp;Prefeitura Municipal de Palmeira dos ÍndiosQuirinópolis investiga primeiro caso suspeito de Mpox, conhecida como varíola dos macacos&nbsp;&nbsp;correiosantavitoria.com.brUPA de Palmeira dos Índios investiga suspeita de mpo",
+      "id": "63f715f5176b",
+      "title": "Professor denuncia descaso após diagnóstico de mpox em Campo Grande - Campo Grande News",
+      "published": "2026-12-30T19:38:00+00:00",
+      "summary": "Professor denuncia descaso após diagnóstico de mpox em Campo Grande&nbsp;&nbsp;Campo Grande News",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzVuMGE1Qjc2ZlE0azZxREpqR3F1N1pQZ2hXN25aTy1yRDlaRWgyazdtaXpLZ2dxWnc1WDFCSmFTNHlHbjljbENYVWR6dE1CeFlyWVdoTDBUNVozSU0ySFNQdWdVTXhCZWNYdEpxU3RQb1dQbDcyNlBhQXhFTV8tQkhmSFJCcUdwQll2ekVDRk8ybmNwTFpOc29SdmNSTm1LQWhVeHJqdGxNNTloZk1obUc0MGk2SURxUm5peV9UZnpXZ0VFT1pvOEhDYmtfUHJGU1HSAeABQVVfeXFMTWwzVjQ3YWswREVmUjNUdEZEWTZjVTVENkowRWVIYXlpeUJXaUtoSG1fYmdTT2Q4d2xCMWZlY0QyS0xaVWxyTkpQZWd6WWpEMkRVOHhJSTR2OElEU3NZOHdReXA0TnY2SktaVnZnTmpzVmM4Ty1jZHpPLWxONTNfV1VfX3pna2hQR2JjcnpuM3NvSE01cEJLVC1sVGRjdy00X1pZcjJfWjdva2JkQ3R4aVJMZllZTlhaRGhZem5KcndiODZBYkpiV3dpZU1CZDV5QVBsR0NYQTBSUXZMYWZTRHU?oc=5"
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenlSRWtjOUJxRnFvZXF0aG03ZEJPN0xtNHZfNXZka1E0aU5oaHVYai1seC1oem01QWJTM1ExUVhrekw0YktvWTNhVHcyWWY3OG82M1RISGd4NXR5STNjYm5iRnhqYmdrNlUxUHVhWFUwdWp4SzZOQ0FCSFRBOUw0dGhxVEphcXRWNjFBNlVITGUybXJCYWxFcDhzbC0wSVN2c0FXcUV2c2J3VV9sOTZOSzY0cGptTDk0a0JUMw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d7346e0f7b68",
+      "title": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos - Folha de S.Paulo",
+      "published": "2026-12-30T17:39:00+00:00",
+      "summary": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos&nbsp;&nbsp;Folha de S.PauloPor que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor&nbsp;&nbsp;G1Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação&nbsp;&nbsp;Assine AbrilCalor extremo exige cuidados de quem faz uso contínuo de medicamentos, alerta Ministério da Saúde&nbsp;&nbsp;Ceará AgoraCansaço, irritação e falta de fo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelFSRGliWGNPYjZ6T1A0YUt0SEhMN0lKcHhvbm5wNEZrVmZjUkUyQ0pMZlFIUkFVcWRCOHQ4WEZqNHFrMkJoUW44M3pjZHE0ZmJjTmFBRno2RklsTXBNUVF0LUpkdl9wUVVqeXlzWE9hME0wc202bUpFV0FHMG9tdTVVNjBia2FsalIzOEd1ZlZ0M2hKY3FkYU1aYUNsUVFibGJPZHJOR0ZlbkNrSUIxRHp1UXBNdmplY2FmTXVfWHRhVjlLX3N3RE9LT3hGRUFvX2pfbmN4MklwZW8zTnAySFVBZWozNHF3MThxemFsZ3FxZlU?oc=5"
         }
       ]
     },
@@ -78,58 +138,10 @@
       ]
     },
     {
-      "id": "19992d5fd136",
-      "title": "Há um laboratório onde os cérebros humanos continuam a funcionar depois da morte - ZAP Notícias",
-      "published": "2026-12-30T12:27:29+00:00",
-      "summary": "Há um laboratório onde os cérebros humanos continuam a funcionar depois da morte&nbsp;&nbsp;ZAP Notícias",
-      "sources": [
-        {
-          "name": "ZAP Notícias",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQckdNSHR5eDJaVDJIRGRVdC1QOExuT2NTMFFpVEt2SjBNdXZRTVVucGFxZ3dBTWQ0TlVJMUhCSXBMVjJHZjh4S2pRY19sTURVbWtYTmhTS3cyWEU1ZnRpSjVHWXJvUzZVc1VMLXBlUFNqSVVPTzRvdGd2a05BMC1NRWVnbWc2anFyOHdZdTZVVndRc2V0N1ROby1qRVY2YlMxeWdQRXNnclo4Y0RJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3f99adf7e901",
-      "title": "Do eclipse do século às lágrimas de São Lourenço: o céu vai dar espetáculo em 2027 - Jornal de Notícias",
-      "published": "2026-12-30T10:53:00+00:00",
-      "summary": "Do eclipse do século às lágrimas de São Lourenço: o céu vai dar espetáculo em 2027&nbsp;&nbsp;Jornal de Notícias",
-      "sources": [
-        {
-          "name": "Jornal de Notícias",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTFTYzhfVk9NXzJUN3g2Q2FrUjNtZDFNME9WMnBiVlVjNnFHZlpma0xxU05mQ2VQSEF1Nk1uVV9UdENyTjd0LTVQY0RiSHJYOEplQUQyV3pSMVpXbGRKX0lhSEtvV2owcG83bFZiV1IzQTZfeWQ3Wi1NMVNDd3FaMlhhdGlWYjVmNVBkNEZobUREQldDODBfWGU0UVdBUE82cHRtZVJJZnF5eGxsQXJnZVVCTjlqSXhBTjBoODJn0gGyAUFVX3lxTE41OHJIZkgtZVRaanpPMVM5SDRVSUh2NmRlTXdDRjRYdlplZ2ZsSUhhTjNjSlF1OTVpbENLUkM4ZDVGdGVRNC1KajV5cmZxVVNqTmNwUjBrcm9pczhkS2E1bTBCczU0aGgyUVVyMm1Hd2tXZl8tWnVraUJJQTdUQjBrc3B1Sm1ncmNkbkw4YU9wNHJTYkMtcUoydThuTDgxRUtYTU1fQklZX1hLYXpZWGhhWVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "661fab0e35ad",
-      "title": "Uso indiscriminado de drogas pelo ânus durante o sexo preocupa médicos - UOL Notícias",
-      "published": "2026-12-30T08:30:00+00:00",
-      "summary": "Uso indiscriminado de drogas pelo ânus durante o sexo preocupa médicos&nbsp;&nbsp;UOL NotíciasDrogas pelo ânus durante o sexo: médica alerta para riscos de lesões, infarto, AVC e overdose&nbsp;&nbsp;Jornal OpçãoConsumo de drog*s pelo ân*s durante o s*xo cresce e médicos alertam sobre riscos&nbsp;&nbsp;Blog do BGTem coisa que não deveria entrar nessa onda! Prática de usar drogas pelo ânus durante o sexo preocupa médicos&nbsp;&nbsp;Jornal Destaque BaixadaChemsex. Saiba o que é, conheça os riscos e",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXZVdEFxYXVhX3g1UW14dkNrdmFNNjVmWkZibUl1YU11eUFKZUY3THljbG1sMHpNTThqdzBweFRXbXo3T1V3cVVBWGN5UnlSenk0UFZyM3F4VEN0bFdPQldXZzEtLUZPNnIwZVZDMjZVS215NWRCTkIwMGpLZXJQRkhEOXp2ZmFFV2NvakhsNE9KM1dncXV4ZXhJMEViMzJOd215czI3YzRES0I5bUUtYkFkMnNVNnFHcDJLZWdxTHZHNGFy?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "14269d4f14b3",
-      "title": "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027 - Estadão",
-      "published": "2026-12-30T08:30:00+00:00",
-      "summary": "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027&nbsp;&nbsp;EstadãoO que a ciência mira para doenças crônicas em 2027&nbsp;&nbsp;Jornal O Sul2027: da medicina que trata a doença à medicina que antecipa o risco&nbsp;&nbsp;versa - lifestyleEnsaios clínicos que revolucionarão a medicina em 2027 - parte 1&nbsp;&nbsp;Estado de MinasDe caneta emagrecedora mensal a pílula que imita o exercício: 11 apostas da medicina para 2027&nbsp;&nbsp;Jornal O Sul",
-      "sources": [
-        {
-          "name": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZSlc1YzcxN0dpckxuLVJzVzFQeTdmbzZSYTU2b1ZpUjFwS2FQSUtMMDgwX3BpV2pxVXpKYkFFVlBMZTI0eXFkT3B1OUF2Q2tJTXpYMmh4WG9ZYmUxOVZ6azlScWdlaEM0dTJfcHdpM1lZZWRUVWZHUjVUeFEzQVZObFF1UGNrQWprcmFFa1FaQ2NKa3JsOWJyVVRmWndZUjVvZU9nd1V2TjRBcjRiYjZEZVBRemE1UGtYdnB0dWE2N1J3OFVNOVk?oc=5"
-        }
-      ]
-    },
-    {
       "id": "50bb1366e81b",
       "title": "Coração festeiro: entenda os infartos típicos da última semana de dezembro - UOL",
       "published": "2026-12-30T08:30:00+00:00",
-      "summary": "Coração festeiro: entenda os infartos típicos da última semana de dezembro&nbsp;&nbsp;UOLQuadro 'Fala Saúde' tira dúvidas sobre excesso de bebidas alcoólicas no fim de ano&nbsp;&nbsp;G1As situações que colocam o fígado em risco no período de festas e férias&nbsp;&nbsp;VEJASíndrome do coração de festa: excesso de álcool aumenta risco de arritmia&nbsp;&nbsp;MetrópolesFestas de fim de ano: quais são os impactos do consumo de álcool na saúde mental&nbsp;&nbsp;R7",
+      "summary": "Coração festeiro: entenda os infartos típicos da última semana de dezembro&nbsp;&nbsp;UOLEndocrinologista fala sobre consumo de álcool em excesso nas festas de fim de ano&nbsp;&nbsp;G1Excesso de álcool nas festas pode provocar 'síndrome do coração festivo'&nbsp;&nbsp;Campo Grande NewsAs situações que colocam o fígado em risco no período de festas e férias&nbsp;&nbsp;VEJAFestas de fim de ano: quais são os impactos do consumo de álcool na saúde mental&nbsp;&nbsp;R7",
       "sources": [
         {
           "name": "UOL",
@@ -138,14 +150,26 @@
       ]
     },
     {
-      "id": "320a89c8b3b4",
+      "id": "12bb7967e8cc",
       "title": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros - O GLOBO",
       "published": "2026-12-30T07:30:00+00:00",
-      "summary": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros&nbsp;&nbsp;O GLOBOA prioridade dos brasileiros para 2027, segundo pesquisa&nbsp;&nbsp;VEJA5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilComeço de ano é oportunidade para colocar a saúde em dia; veja quais cuidados merecem atenção&nbsp;&nbsp;Noticia PretaNutricionista orienta sobre como emagrecer em 2027 com hábitos saudáveis&nbsp;&nbsp;Sou Enfermage",
+      "summary": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros&nbsp;&nbsp;O GLOBOAs metas que os colunistas do Pulsa acham que você deveria traçar para 2027&nbsp;&nbsp;Estadão5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilComeço de ano, promessa antiga: Qual a melhor fórmula para cuidar da saúde?&nbsp;&nbsp;ABC em OFFNutricionista orienta sobre como emagrecer em 2027 com hábitos saudáveis&nbsp;&nbsp;Sou Enfermag",
       "sources": [
         {
           "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3NaNkZwa0ZXVndOdktPTUV6NXN6SEdIR1NmeTNyWjFVcHlOZWFrVmJqb0tkbmw5QzRvLXBfNU9LeGhqbmFWSHliWHhfVWRxWWZ6enRIdG93bVc3UWFTNXVqNS13OWpIOURSLTVwdHIxRzdKUTBnb0dlVndPWFNKbUJzczZ3OUtnaWYzSlFrOW1ZMjhZRG5CTUMxUTh4NU5USVpKQVdSZlJYNVV2Ni1XZkhwYU1zSk5pVGVBQmtac2sxQ2UxZlRhR04xaDd3MkxZVVk3YzNjOC1UUVN0dm40d0FFRkNuTG1nTlEtdEl0aDlqanFYYUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3NaNkZwa0ZXVndOdktPTUV6NXN6SEdIR1NmeTNyWjFVcHlOZWFrVmJqb0tkbmw5QzRvLXBfNU9LeGhqbmFWSHliWHhfVWRxWWZ6enRIdG93bVc3UWFTNXVqNS13OWpIOURSLTVwdHIxRzdKUTBnb0dlVndPWFNKbUJzczZ3OUtnaWYzSlFrOW1ZMjhZRG5CTUMxUTh4NU5USVpKQVdSZlJYNVV2Ni1XZkhwYU1zSk5pVGVBQmtac2sxQ2UxZlRhR04xaDd3MkxZVVk3YzNjOC1UUVN0dm40d0FFRkNuTG1nTlEtdEl0aDlqanFYYUHSAYQCQVVfeXFMT2JHaWVCZHZZWXA3UXFJRlAxTWY0NWFNNUFLUDE5WkRaWWpWaWFzLXpLakpyVXRzcUM1VDVydjF1Qk9TWUdFelQwYzBxQ19zYW1kOURhYmgzMjdSNlc0S1dYVnIzQ2R5ZFB6YVBIMktYdXVxQVNuMVJGcFl6UDluRDNwc2lNOWpJektGY0VVeVhyeEtLSThIcXVlXzA1bG8wQm9LTTZSa05RSUN2aDFqblYtV2JBVTR5VFd6UFYxVmtDSkgxemU5LWlGQVNoOHluZXg1TDZoalFkYTdTWDNGd3JldkQ2TEZlclkzblZfOU5wekdMTm5qTFVfVjBrVzVlRjZXclQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "73dace6953b3",
+      "title": "A maldição das múmias? Estudo revela perigos em restos humanos mumificados vendidos pela internet; entenda - O GLOBO",
+      "published": "2026-12-30T06:00:00+00:00",
+      "summary": "A maldição das múmias? Estudo revela perigos em restos humanos mumificados vendidos pela internet; entenda&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWHBDV3RPT0xxUHZlSER2SWt1U2ZNR0ZSMkdSVVhJTXFfalg1RGQ2SVUySURqNGlzcTFSZ3d5TFRSZ1JxR2pGUmlleUNGS1V0WGh0MVRyNWFON1hTdTFsbGxvMm5hQkE2UjdGdk45NFZfZjl2VF9FQ1c3QlBuYWE4YUl4X21VVko5RUJBeG1IUXFrWDl0cHZIazlnd1VpczU5MTlETHVpTnZZQlM3QnNUX3JxMC1zY2d5S1VMc2tKVjRxU0JtNlpLamVEWDdGZkRRZ21HTGtqZUIxN01wcGo0a3ZOOWFFa1F5NWRKUFpDbWJMZ3FWaXhVdnJ1TmJzd05TU3dnVDJPRnJ1VndmZ1E4YkpfY9IBogJBVV95cUxQNDJxdEx3WG1EdXBIdTNicDZ2dU54ajl3WkV2OFN6amEwTUJNN3lMZUVlcTdnMGpnOGxWYzlWSUhwa3EzV1RSQnhEMFl4M2R5U1FOdHBYUkdqLUV3X2lvaW44ZzhOam5xWmhaaDJJZjRkeTcyRXZoczFwc0RoTE16Z2F6cXVRQkRtWGxEdU9WSzN2UFlBLWRsQjJ4b2gtbWl2LV9rdm9xV2lRUXIyNGZpZ2tEY2k0Uk5wQ1hxRFVxTUstVjVmcks5VnlxZ2M4QlBYVnU5U3hVdkJDaUVQcXMwM01kY0ZzQUVZV09sYllHbjNVbExpWWgxWUJSbm92SjVCTFBMRlRpTDhLdWdCaGFMaXcwd1ZDdERlLTVXajVPeVpqZw?oc=5"
         }
       ]
     },
@@ -165,7 +189,7 @@
       "id": "2216a258d70e",
       "title": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá - Diário Corumbaense",
       "published": "2026-12-30T04:04:19+00:00",
-      "summary": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá&nbsp;&nbsp;Diário CorumbaenseMédico explica sintomas e transmissão da Mpox&nbsp;&nbsp;G1Piauí contabiliza 42 casos confirmados de Mpox em 2026, aponta painel da Sesapi&nbsp;&nbsp;CidadeVerde.comO que você precisa saber sobre mpox, fim de ano e Carnaval, sem alarde nem julgamento&nbsp;&nbsp;Marco Zero ConteúdoAumento de casos de Mpox reforça alerta para prevenção&nbsp;&nbsp;www.gov.br",
+      "summary": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá&nbsp;&nbsp;Diário CorumbaenseMédico explica sintomas e transmissão da Mpox&nbsp;&nbsp;G1Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração&nbsp;&nbsp;MetrópolesAumento de casos de Mpox reforça alerta para prevenção&nbsp;&nbsp;www.gov.brO que você precisa saber sobre mpox, fim de ano e Carnaval, sem alarde nem julgamento, escreve Raíssa Ebrahim para Marco Zero&nbsp;&nbsp;Agência Aids",
       "sources": [
         {
           "name": "Diário Corumbaense",
@@ -186,6 +210,18 @@
       ]
     },
     {
+      "id": "e0a389de4526",
+      "title": "Ribeira do Pombal confirma segundo caso de mpox e chega a 15 notificações - Jornal Correio",
+      "published": "2026-12-29T22:16:49+00:00",
+      "summary": "Ribeira do Pombal confirma segundo caso de mpox e chega a 15 notificações&nbsp;&nbsp;Jornal CorreioALERTA SEM PÂNICO: Com 97 casos confirmados e alta de 288%, Bahia reforça vigilância contra Mpox; Sesab esclarece que vacina não é para o público geral&nbsp;&nbsp;Blog BragaSecretário diz que Salvador zerou doses da mpox e amplia testagem&nbsp;&nbsp;bahia.baCamaçari monitora quatro casos de mpox e aguarda resultados de exames&nbsp;&nbsp;Classe PoliticaCRIANÇA DE 7 ANOS É INFECTADA POR MPOX NO MUNIC",
+      "sources": [
+        {
+          "name": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ05wS3l1WkNsdzFGMnZsMHJJaTRyTExIUndVZThaWjVrTVU2RXIzX1czNWFfQ3FIQUZlWUQ2LVdYaW5obm4zY2VjdXAyVjNDZ05ZeVR1VXZvWlVXRE5ZdGR6MTdCaUtET2lYOWhJNEd0dEl5OE0wXzRnUzVrR3h3QVNIVVZkVUVOcm1SZjZiWkREc1gxMXlKb0FORlRQRTlDMXZScElJazh4S2ZfU2NyQ0pjSE9jMXVfZk0wbmtUbTJ6Zw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "24f9b312f827",
       "title": "Cientistas acompanham experimento em universidade na Austrália desde 1927 - Folha de S.Paulo",
       "published": "2026-12-29T22:12:00+00:00",
@@ -198,58 +234,10 @@
       ]
     },
     {
-      "id": "209a48f378a9",
-      "title": "Casos de Mpox em Alagoas quase dobram em quatro dias e chegam a 23 confirmados - G1",
-      "published": "2026-12-29T18:04:12+00:00",
-      "summary": "Casos de Mpox em Alagoas quase dobram em quatro dias e chegam a 23 confirmados&nbsp;&nbsp;G1Higiene, isolamento e atenção às lesões: saiba como prevenir a transmissão da mpox&nbsp;&nbsp;TNH1Alagoas registra 23 casos de mpox e 37 suspeitas estão em investigação&nbsp;&nbsp;O FluminenseFalta de insumos e bloqueio de leitos marcam crise da mpox em Alagoas&nbsp;&nbsp;180grausMPF, MP/AL e DPU cobram informações sobre vacinação e capacidade de testagem de mpox&nbsp;&nbsp;Tribuna Hoje",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0FZZWllSG91RE9DQ1IwNnlEMjRUSERPenEzbjg3MTFMZ3MxcjdDNDl6TWhFZk83MzlJWHVDSGZfZ1FsT0k2ZHNZLTlybnhfZTFFX01rYUNEUTdiSE9ROUdfMHpGblJSQW5lZlN1UGJERXhIZy1qSkNkd3VUaXkxVmgxLW84QW80UEVtUVpyeEJFcDBKNGRLQ3lGcGZEUkNKWDZfeUxGSUlkelBqekduNWxfdkczR0VMMTZzblhNdnJqV2Z3VFFicXh3M0U0emcx0gHfAUFVX3lxTE1VY1NUT1hOV0dLV2ptWHd0TjFic1ZBQ0NreHIzRkhiX2JyWFc4UnhESW5qN2dTN2tocnliZi1XUnZDUDNVbDVYcVlJV3VmdV8yZktMYVI1U0xRWjhyX2VKcjNMbzBLT3QyWFB3a0JvU3I0c0FKZDhLOG9RQWVBLWpSeDQ0YmZ3d2F6Vno2Vkgtc3d2ckZZYW1zSTVNQU5PeVdWR1B5WjBmR2FVSGE2cS05NFhKODh5a3d4MnJwc2xNVlFDdV83TXYzY1hTMUlzaTEtYS1kWlNmRzhfa254blU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7c232a3ea6bb",
-      "title": "Formigas com fungo de The Last of Us sobrevivem à infecção por meses - Metrópoles",
-      "published": "2026-12-29T16:34:00+00:00",
-      "summary": "Formigas com fungo de The Last of Us sobrevivem à infecção por meses&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2xfUW50Q3l5UUVXenNodjlmVm8wNmQtWkp5bENsSXJ6MEMwblZxdFpoMXZLeC1FcVFqWnVQekVWMzRwZXd5X0dMTlVyRkpXN18wdDlSdjRjNFZpTjZzOFFHY2dFdmNiYjB2bXF0T1RyZTZEbDk0X0FTSEREelRGdkZoalg4RWpsWHN5eUNQc1BWdGxsMlZkNEhvMGQwbklKRFJNS0VB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "55e47f0500c0",
-      "title": "Amapá confirma novo caso de mpox e investiga outros 4 registros em 2026 - G1",
-      "published": "2026-12-29T12:10:16+00:00",
-      "summary": "Amapá confirma novo caso de mpox e investiga outros 4 registros em 2026&nbsp;&nbsp;G1Mpox: crianças internadas no Amapá recebem alta, diz Secretaria Municipal de Saúde&nbsp;&nbsp;G1Infectologista diz que homem com Mpox no Amapá tem boa evolução e não precisa de internação&nbsp;&nbsp;radioviramundo.comGoverno do Amapá reforça vigilância após confirmação de Mpox no estado; vacina é destinada a grupos prioritários&nbsp;&nbsp;amazônia brasil rádio webRede de Saúde do Amapá organiza protocolo de aten",
-      "sources": [
-        {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMHNCTW5ITUZ5eEZFNzM3bUdLYTVsQm9pS2VMSlZubXd4QU1vSDFzamJkSFNoR2ViXzE1b2ptM3VmUVR6Y1R4Xy1wMmQ4a2t1RkEzbnJZUmxaZnFDTVBCQXZ5T1UxOEtPU1lMVmFSMXRhblczVEV1Z2s2S0FvbmN0Rm9rQjNwc3dJcF8wdklqbFloWmhYLUNLVzNoR3lqdGdkajF5WkhzLVhHYTBQZVJzQm5mM1F1TDdZRm9OVXJn0gHMAUFVX3lxTE01QjBhcGlmeWwxN1FleHoyTjVCekVjM3NvVTY2alQ4YjlDWUxIcTJiS3VPN0k0MVJWRnM0TU84WHFHYTdGVzQzOXV5S3JXUWRHQzF3OGY2RFI0VllzWmJhc3B4Ulg3eEtNSnEwaTlKQk9GUExOV0gxRldTdjl4dDlhOFU0bkRfa3gxb3BINHlSNDgyMWdmWG0xZWk5aExyeEFTZ2ZiVldUQ1kybU90YTNoTnA2enJEaDZlMjJSYzRPbzlUOXJWYmxVX0V1eQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "377b8fccae4a",
-      "title": "Cientistas fazem descoberta surpreendente sobre o clima na Antártida - MetSul Meteorologia",
-      "published": "2026-12-29T11:33:44+00:00",
-      "summary": "Cientistas fazem descoberta surpreendente sobre o clima na Antártida&nbsp;&nbsp;MetSul Meteorologia",
-      "sources": [
-        {
-          "name": "MetSul Meteorologia",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12cUF3NU5HcWpMQUhINVpJT3c2SDg2RjRtRHFUWnZ1NVJLRmc1VTc0QXVCdHRtQ25PMVlNQzh5VjQzSWhKVjBGeGZxMUttOGRlWUtRWnNrN3ZCS3pyejBfQkMtc3djWUNNMjZUdmoxNWZacHM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5044a3e78ae4",
       "title": "Sou jovem, devo me preocupar com a doença de Alzheimer? - G1",
       "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Sou jovem, devo me preocupar com a doença de Alzheimer?&nbsp;&nbsp;G1Alzheimer: por que investir na pesquisa?&nbsp;&nbsp;UnB NotíciasAlzheimer: estudo aponta sinais precoces no cérebro&nbsp;&nbsp;Tribuna OnlineAlzheimer começa décadas antes dos sintomas; saiba como reduzir riscos&nbsp;&nbsp;Diário do Centro do MundoEstudo identifica três padrões distintos de declínio cognitivo na doença de Alzheimer&nbsp;&nbsp;Terra",
+      "summary": "Sou jovem, devo me preocupar com a doença de Alzheimer?&nbsp;&nbsp;G1Alzheimer: estudo aponta sinais precoces no cérebro&nbsp;&nbsp;Tribuna OnlineAlzheimer começa décadas antes dos sintomas; saiba como reduzir riscos&nbsp;&nbsp;Diário do Centro do MundoEstudo identifica três padrões distintos de declínio cognitivo na doença de Alzheimer&nbsp;&nbsp;TerraAlzheimer: sinais de risco podem variar entre homens e mulheres&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "G1",
@@ -258,22 +246,10 @@
       ]
     },
     {
-      "id": "b6337c75574d",
-      "title": "Pobreza na infância pode afetar o desenvolvimento do cérebro, explica cientista - Correio Braziliense",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Pobreza na infância pode afetar o desenvolvimento do cérebro, explica cientista&nbsp;&nbsp;Correio Braziliense",
-      "sources": [
-        {
-          "name": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0RoRUxFYW1KdmdZcjV2YkpERzZEcm1jd25SYkZieUxpZzd2bm5aeno5bjd4YmplTVlYbG5SMW40TThzZzVuenpld0tWQjY3d2Y1UzM1MDZ4d0tTeURId25UeVRtdHVUa1Jxckt5MEFXUmdRVFVNejZWVGJ0aHVCT0JzRE5iUlR2MUIxeWRTTGQyN0twR2ZoZWFZOXAxRjVfUnZzbDJDSGxYaTUtMjhtUnZaZWR0OEhjVENjeGdKRkZUbjlmUDQ3RmotdWNZZlNCbzFnckxOSGt6cXZWak10bFpGWjBna3FK0gHuAUFVX3lxTE9VdW03UEtFQTFpMk8ySnFZa1pGYzY1Sk9MaTVUWklfdmVmVHRSVWtBYkNwUVRnVEU1LXNzaWlIMDhEbklsSExaY0NFdEdWWnd4djJFYnV5TjRpMlBSN3p6QUZzNzlQT3REQzNLZEUzUV9TSVIwNTJoX29GYVY0UjRta3c0RzFma2l0MHljV05OUWxYYk1rMURnM19Zc1o1TW9mY1JKZ19zVmNQME0xOFIzSDFBajljUzZFbVdLUlI4Ri1QU0Zja0lWSV91c1VlLUJsbEYzRUhVVTdTVUI3SHpqcld3RU9lSjgxdDFrOFE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3404ce998faa",
       "title": "Sinais de demência em idosos podem chamar atenção durante as festas - Metrópoles",
       "published": "2026-12-29T05:00:00+00:00",
-      "summary": "Sinais de demência em idosos podem chamar atenção durante as festas&nbsp;&nbsp;MetrópolesFestas de final de ano podem despertar a solidão em idosos&nbsp;&nbsp;G1Psicóloga orienta famílias sobre cuidados emocionais com idosos durante as festas de fim de ano&nbsp;&nbsp;ParaibaOnlineEspecialistas alertam para cuidados extras com idosos no fim de ano&nbsp;&nbsp;O TromboneConvivência nas festas de fim de ano pode ajudar a identificar sinais iniciais de demência em idosos&nbsp;&nbsp;Ceará Agora",
+      "summary": "Sinais de demência em idosos podem chamar atenção durante as festas&nbsp;&nbsp;MetrópolesFestas de final de ano podem despertar a solidão em idosos&nbsp;&nbsp;G1Psicóloga orienta famílias sobre cuidados emocionais com idosos durante as festas de fim de ano&nbsp;&nbsp;ParaibaOnlineSamu de Ijuí alerta para cuidados redobrados com idosos que vivem sozinhos durante o Ano-Novo&nbsp;&nbsp;mundial.fm.brEspecialistas alertam para cuidados extras com idosos no fim de ano&nbsp;&nbsp;O Trombone",
       "sources": [
         {
           "name": "Metrópoles",
@@ -306,14 +282,14 @@
       ]
     },
     {
-      "id": "702140aeb1ad",
-      "title": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma - G1",
-      "published": "2026-12-24T17:43:20+00:00",
-      "summary": "BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma&nbsp;&nbsp;G1Falta de vacina contra mpox deixa rede municipal de São Paulo sem primeiras doses&nbsp;&nbsp;Folha de S.PauloSecretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista&nbsp;&nbsp;agenciasp.sp.gov.brMinistério descarta casos de mpox em crianças e mulheres de MS&nbsp;&nbsp;Campo Grande NewsMpox: com alta demanda, hospital Emílio Ribas faz pausa em agend",
+      "id": "a735beb630ed",
+      "title": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença - G1",
+      "published": "2026-12-27T15:10:24+00:00",
+      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Lacen realiza 185 mil análises e amplia capacidade de diagnóstico em 2026&nbsp;&nbsp;Estadão MTRondônia registra 21 casos de mpox em 2026; veja como evitar a transmissão&nbsp;&nbsp;Portal da Cidade - Porto Velho / RORondônia tem 19 casos confirmados de mpox; DF chega a 171 e Brasil soma 3.379&nbsp;&nbsp;Painel PolíticoMato Grosso passa a confirmar casos de mpox no próprio Estado; Lacen fez 185 mil análises&",
       "sources": [
         {
           "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWRyemJGdmxyNFkyWmVfVTlPS284Ym5ubzgxbHNOTkg5SUFSamMycjUteWQ1ZGtkbXZQeFhsRXg3Wi1HeFJaWk9VNkYyaTBNZzN6ajc5Vnk0R0dZbnQ1U1U4SDMwd09ZN1BiRjJHNXBCRXRyQklLR2c3bDR0S1hzUnVvYzYwQTVKVGpSZlMwRGtRUU44Y0pQWDVJU2g2Y0cxcjVfV1NKV09tNDV4eEdkcDFrT0hocnp6WmtoUnpGN0laU3FKelR2RmNQcTZVd2lMbHVELUdJNHREakRoR1UwRjNCQmJxd9IB9AFBVV95cUxORHI4Sk5HM29TSVBPV2lMQXZNTlZvV0VmTFFOd2lrZ2xUQWNuWkFBamEyREMwUUc4czBXZTZnUk4zTkNxRWNzd2MtcG5qVy1NeTV3WVVlSEJZLV9IbXBFTmQxUUJRNVVNQnlzeExjWW16YUFPTlUwbWg5ZDdRdnctZjB4c2JMQUNaaU1BUGFWenlVSWJnYjFoWUR5dC13VDdPZjNKSGVnOXo0cW9fR1dXYXloTUctV1EtVUFKaThqQWxXelVReHVQeEdUYm5FQTFLSUgtQktUU1BkYVZQZHNVOEJwVHRvZEJiQ1o4UW15MUJjZjBw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5"
         }
       ]
     }

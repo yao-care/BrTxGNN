@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>45 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>47 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (45)
+## Notícias relacionadas (47)
 
 ### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
 
@@ -119,6 +119,26 @@ Fonte: [Italianismo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYT
 <span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5)
+
+---
+
+### [Ácido hialurônico injetado no couro cabeludo trata a calvície](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUd5bjBTdVRXNDcwanU5NVZEMWZxRTFKT2oySW5ZUlJSVHdIYkJLb0ZlS1pQX1dhMG5jRXFPM2o0ajdrRHZ5aGxHOVlKU2xxZ2NnN0ozYkljbjBBVm1WLWx5X0txTE9NdVR0bi1JczRtNWRZX0FzYWFfUXFfY09zX1JrcFpVY25DbkE3TEotbEhDc0RwQzlfV3BJRTB4enF6REhEMHdzMDQxblg5WExZbFZCdDZlc0N4TFJCbnhhUm96eXR2ekllSFFWaUR6aTBkbFNxTmx3cUZmLVJSZl9XZWZLb0UtRUk0dGNxQWs3aFlzTkJDSmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUd5bjBTdVRXNDcwanU5NVZEMWZxRTFKT2oySW5ZUlJSVHdIYkJLb0ZlS1pQX1dhMG5jRXFPM2o0ajdrRHZ5aGxHOVlKU2xxZ2NnN0ozYkljbjBBVm1WLWx5X0txTE9NdVR0bi1JczRtNWRZX0FzYWFfUXFfY09zX1JrcFpVY25DbkE3TEotbEhDc0RwQzlfV3BJRTB4enF6REhEMHdzMDQxblg5WExZbFZCdDZlc0N4TFJCbnhhUm96eXR2ekllSFFWaUR6aTBkbFNxTmx3cUZmLVJSZl9XZWZLb0UtRUk0dGNxQWs3aFlzTkJDSmc?oc=5)
+
+---
+
+### [Especialista explica se remédio contra calvície causa impotência](https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWJzOTJKdDZRX25ydl9LeUJ0aVViVWRMSVZnODVIUzRqS1dFXzRMQlpBSFZsZmVWZkw2NHoxRExKdS0zY2NHRFY3VV9GSUtaNlkxZ1JlelB0NUhKbkRURmtaNHFFOFpmTzVlclMzNGp0alktZVhvYzRjcnZXcmtSS1VaVDRKMmx6Sk91RGk5ZnJRTDlTU2xBQzI5QzlUS1BxdU55MkYtd0hSd0tralJpdVRsOGF0cFBFaUhMLVVzclVrV1dqaFEzcURMeldIQzM5WWZkRVZiZXowVkc4TEdiOHplejRmYi1mYW85dWdFV2F3MjRCb2MwSC02S25IY3JGN2s2RWVJcUVwaGZVQ0lNNnhqX0NJUWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">calvície</span>
+
+<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWJzOTJKdDZRX25ydl9LeUJ0aVViVWRMSVZnODVIUzRqS1dFXzRMQlpBSFZsZmVWZkw2NHoxRExKdS0zY2NHRFY3VV9GSUtaNlkxZ1JlelB0NUhKbkRURmtaNHFFOFpmTzVlclMzNGp0alktZVhvYzRjcnZXcmtSS1VaVDRKMmx6Sk91RGk5ZnJRTDlTU2xBQzI5QzlUS1BxdU55MkYtd0hSd0tralJpdVRsOGF0cFBFaUhMLVVzclVrV1dqaFEzcURMeldIQzM5WWZkRVZiZXowVkc4TEdiOHplejRmYi1mYW85dWdFV2F3MjRCb2MwSC02S25IY3JGN2s2RWVJcUVwaGZVQ0lNNnhqX0NJUWc?oc=5)
 
 ---
 
