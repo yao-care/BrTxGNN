@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rotigotina. 10 indicações previstas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Rotigotina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>28 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
+
+### [Estudo vê elo entre poluição e depressão e esquizofrenia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relação: “esquizofrenia” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
+
+---
 
 ### [Menino de 7 anos lança livro sobre autismo e TDAH no Rio e emociona com relato real](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [www.portalviu.com.br](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEtrRV9wZ0hJVHRuSnRDa2tjSTNTNEg5OXQ3bUZxa2tzTUxnaGtzWHdDeDZGUGR2Y19rZlZZWUFHcENTM3VlNUZmR1ZMTW5sTDYzNXFUTDJPcmhDWEhwMjI0TGlpWUR2Sm9YSzNwQjFtZHFObklFVDYyOUhhSTlCb011ZGs4ckxDM1ozS2RaRzE1RmZkeXUwWGZGZ2hfLXVHVHBuUF9uNmhNQVJzLU5ZZlljLU1jWUhsek9GeWpsYnJyVjZWTEs3aWt0NWZRdG11?oc=5)
+
+---
+
+### [Uso combinado de cannabis e tabaco pode aumentar o risco de psicose](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlczYUJvczNZUm1lN2hZWEZaNXZCanVRNE41VjJNM3hfaXF6QW1xWTlEa1pQTGROX0R4aUtPUDNtNENxSnRaQ3Jtd3VTY0hvVU5Ca3VkWnVuLVpCNGZILUhLbERadkZiY0EzSlNLWFMwcXlncTk1cHdkbU4zRlNtdkFWODVtZVk3YVRiRTVVUWtSdENHbzUzaU9MZEoxcGw3R2tWc2t1M0h0VUhnN0hReGxZTkIySFU4akg3cV9aUGprY3B4LVAyX2NORGNNb184bkRTSHdhNDRCUmpuNDF5eExVT2lvUm9xcTVfMTJCSTFVNmpCUWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">psicose</span>
+
+<span class="news-basis">Relação: “psicose” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlczYUJvczNZUm1lN2hZWEZaNXZCanVRNE41VjJNM3hfaXF6QW1xWTlEa1pQTGROX0R4aUtPUDNtNENxSnRaQ3Jtd3VTY0hvVU5Ca3VkWnVuLVpCNGZILUhLbERadkZiY0EzSlNLWFMwcXlncTk1cHdkbU4zRlNtdkFWODVtZVk3YVRiRTVVUWtSdENHbzUzaU9MZEoxcGw3R2tWc2t1M0h0VUhnN0hReGxZTkIySFU4akg3cV9aUGprY3B4LVAyX2NORGNNb184bkRTSHdhNDRCUmpuNDF5eExVT2lvUm9xcTVfMTJCSTFVNmpCUWc?oc=5)
 
 ---
 
@@ -301,16 +321,6 @@ Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNk
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
-
----
-
-### [Toda pessoa desatenta tem TDAH? Especialista explica sinais, diagnóstico e os perigos da banalização - Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
 
 ---
 

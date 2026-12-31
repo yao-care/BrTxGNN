@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 44 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 43 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>44 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>43 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (44)
+## Notícias relacionadas (43)
 
 ### [Ansiedade pode nascer no coração? Estudo liga batimentos e cérebro](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M3SWh0WnlFVDJOYnFpSzh6aFAwenVyR0syNGc0eEhqRTlaZlFaYk9XWVNtaDE1UFdYYWZGaVcyandfTmV1LWtrcHM3NHlJaFpzZGEwck9KTnpsTmpGLU5JRXlqdlhkUk93bjYtQ2xNcVVweXAza3lGNDFkeEVZR0ZNc2FJVElIelROM052T1pUUXlqXzZwU2h1ZjBzd3RUbGlZZDJ0WDI?oc=5)
 
@@ -381,14 +381,6 @@ Fonte: [Portal Drauzio Varella](https://news.google.com/rss/articles/CBMiqwFBVV9
 2026-12-02
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkFxSUthdk83M0xFdlVOcV9rejd3NHJlZDVyajFGdkNhbHZGZDVtZmk4SDZMSnZ6ZDhjZkxyU1IwOEgzNUNkcmNKSzlMZm9Qb3ZZQmgtNXhGTVVEVFhTbmhkUjBhcWFhSmhHVmM3VWhsZGxaQ3ByQk9VOTg5UTFWanBXamRZcmZGX3lmVlY2bG8?oc=5)
-
----
-
-### [Estudo aponta chances 59% maiores de sintomas de ansiedade durante a transição para a menopausa - Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
-
-2026-11-30
-
-Fonte: [Gazeta da Semana](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEttOXhFckRWZnlpa0pCQnpSeDZ4dERMRDg0WUdZTTBmVF9pUnZNdWhWd3lMbVpmXzZsTEJfSFNIRDhaRkRLNkxwdlBPNmdvc090LWh5cHFOZFpONXdFQTMtS0tTYlVQX1hkRHVPT1RkMWF3bHotNk1mWEdqN2Q0cnNkdFFXeGVmVUNnVU9SNnpfWEFIRWVzbkV3UC0teHdTWVJYQ0ZHZXBTU0ZmN3Q4blhUUnBnTDRqVGEzUFlVc3RZQWhhM3VQOHZkdmNYYjdiTEtkVXNR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre calvície (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre calvície (alopecia). 43 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre calvície (alopecia). 42 notícias, 16 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre calvície (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre calvície (alopecia)?">
-<strong>calvície (alopecia)</strong> tem atualmente <strong>43 notícias</strong> e 16 medicamentos relacionados.
+<strong>calvície (alopecia)</strong> tem atualmente <strong>42 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «calvície» e l
 </ul>
 </div>
 
-## Notícias relacionadas (43)
+## Notícias relacionadas (42)
 
 ### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
 
@@ -373,14 +373,6 @@ Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpC
 2026-12-03
 
 Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
-
----
-
-### [Cientistas chineses criam pente elétrico que supera minoxidil em testes contra a calvície](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5)
-
-2026-11-30
-
-Fonte: [Exame](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2szS0pEaWRaT1dPb251bTA5dkhTclE0c3pNUnM2Z3hkb1c0MDRJQzBCbHhuakNSTUdkZ1ZkY3hMS2JsNW5Nd19FR1RIZUFpVGNOUzN6aHVDS1RZZTFiS3VPaUFyejZfZGVxU2tpV3gyallRUm52Sng2aDRKa0JLTFVKT0pzak4xMzRHUFBOdkg4VGZubDhaZWE1eEZydWZOSVhtdFVUTXU3RVZrVnNqTEhPd2RDYzg?oc=5)
 
 ---
 

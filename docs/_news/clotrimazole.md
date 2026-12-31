@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clotrimazole. 2 indicações previstas."
 permalink: /news/clotrimazole/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Clotrimazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clotrimazole?">
-<strong>Clotrimazole</strong> tem atualmente <strong>21 notícias</strong> e 2 indicações previstas.
+<strong>Clotrimazole</strong> tem atualmente <strong>23 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina as indicações previstas por IA para Clotrimazole com as n
 <p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (23)
+
+### [Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [Agrimidia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
+
+---
+
+### [Tambaqui sem espinhas: Instituto de Pesca investiga os mecanismos genéticos por trás dessa característica](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1NdDNpTlFNU2xWMHd0VldsdDdURXBpZUd3eHVxM0FPN0JuRzJPcENNY203NHMtN1R4YWFKOUdBOXhYU3RmVUNGTUlVd1BNVDNQcFlRMEV3REpxVzJ2d2tuQkE2Q3lZVmZLM2xCN2diZlpIbTFTOXZuWjVycDdvY3BldW5DTVhzZnZFLUJiM3VGZnJEMWNOWU1GMlRzSDh0UTB1QnJhODcwSVVHbVlOd21tV1lVVUFqNWJaSVBkRHRLZmFURkt1MG1mVTFFRXk0a2F3b3dC?oc=5)
+
+2026-12-29 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
+
+Fonte: [SBA1](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1NdDNpTlFNU2xWMHd0VldsdDdURXBpZUd3eHVxM0FPN0JuRzJPcENNY203NHMtN1R4YWFKOUdBOXhYU3RmVUNGTUlVd1BNVDNQcFlRMEV3REpxVzJ2d2tuQkE2Q3lZVmZLM2xCN2diZlpIbTFTOXZuWjVycDdvY3BldW5DTVhzZnZFLUJiM3VGZnJEMWNOWU1GMlRzSDh0UTB1QnJhODcwSVVHbVlOd21tV1lVVUFqNWJaSVBkRHRLZmFURkt1MG1mVTFFRXk0a2F3b3dC?oc=5)
+
+---
 
 ### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
 

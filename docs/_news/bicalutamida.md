@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com BICALUTAMIDA. 10 indicações previstas."
 permalink: /news/bicalutamida/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre BICALUTAMIDA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre BICALUTAMIDA?">
-<strong>BICALUTAMIDA</strong> tem atualmente <strong>37 notícias</strong> e 10 indicações previstas.
+<strong>BICALUTAMIDA</strong> tem atualmente <strong>35 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para BICALUTAMIDA com as n
 <p><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (37)
+## Notícias relacionadas (35)
 
 ### [Câncer de mama: Estudo revela estratégia para superar resistência a tratamento - Correio Braziliense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZDdpNkQ1SllSTGVCT2h2WVphMHBwWXQtaTR5VUprUG80ZFp5TnltelU1aGI5SXJqdWh3OUduSHZyY2tiY00zd0VKWkllcVdKZmVIb1ZtMXRkNFU4alZfanF0VFc2S1RvdG56NVhwQlVqR04wX0IyczZoaXVTeFJtdlFCQU04MkxJMXF2RkRUZTNwYm5oOHUwWUJiSG9sQlFmdG4yTjl5OWxNRERyWTN6YmpvTGVxWDNCMzNrVE1PUTZ6Sm1rRFhBUDZDTzl6OVg0YkZ5dzMwWmVVRUNkRS1Lb2hZRV8tOUXSAewBQVVfeXFMUDFWWDdVdC1TQlo5dmZJZXZxWnBrN0FsT1dqMURiQzBGOS1nWXp6aUdVaWFPU3RBOHVISjc5Y3prV3JvV0hSSVZ1WWdLNWZBSlBnMHFQWHZ4RTRnRnJjbk5kNEVIc0hEM29HcWdOV19mSEg3aHliT0Q3cURLNHV3Nk1CYThSSk9lV2NRVFRXQTNFRHRGLVhxcEZYMHNLc2VaRG41dHkxQTlhZW1MNUo3LVJnUU1VTGtiWHUyU2x5REF4WmFOY1c5OFRtTUt5dmVzNENNYS1KbWxJWGY1dnNVSk56VVNLanRDejM3Vm4?oc=5)
 
@@ -391,26 +391,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGl
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «leprosy» (L5)</span>
 
 Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
-
----
-
-### [IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama, diz estudo - UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «female breast carcinoma» (L5)</span>
-
-Fonte: [UOL Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g0dUlmNzRTaC04VFZJbUQ2c3hvUUp4bk01VnJQb3dSTU84bDZWdUZDODVLZ1VWRzdZS2trN1d6MUJrVUNYMGo3eFU5M1JrdGpMTGl6TFU2a2ZKbC13YXJkWFNhd0EycVNoVnVuRHBwQ0xwcGMxdkJWVVBBODZMQWZBTVJLSVM4Z1ZCVnBTMDN4S28zMVNoZWs3ak50c0hSRGUxYmhYbWFOQm9lNXU2RFk1RDBpM25Jam1ocU9OLWFjZGFZeHJ4bE9UdGdlOUhhU3k4MA?oc=5)
-
----
-
-### [GLP-1 reduz o risco de recidiva do câncer de mama?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de mama</span>
-
-<span class="news-basis">Relação: “câncer de mama” → indicação prevista «female breast carcinoma» (L5)</span>
-
-Fonte: [cienciadefato.com.br](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HN0h1OWE4SXJWWWFzeVhHS3A3MWZMQmpvd054V1VmOG0wQkd4MnlES25kd01OdnJSN2JfUjBEc2FXZ21uY0VwYWZ3NFpsX3kwcUpxNElaWU9YZnZfalE?oc=5)
 
 ---
 

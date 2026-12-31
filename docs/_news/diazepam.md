@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Diazepam. 10 indicações previstas."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Diazepam?">
-<strong>Diazepam</strong> tem atualmente <strong>32 notícias</strong> e 10 indicações previstas.
+<strong>Diazepam</strong> tem atualmente <strong>31 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Diazepam com as notí
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (32)
+## Notícias relacionadas (31)
 
 ### [Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração - O GLOBO](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3NaZWgtNDlKblpfWVdHWDNXcVNhVUxNWkc3QXBJU0JHSnJJMm1QUGwtWUJneGNSa2Q4OVEwYS02SFBwU0dwd2N2MUlWYVcyU2tiRDAyTWNiY1RyNktlZWtoajZHYm11Z1h0RUdGQ213amRDVzNZVXktVnRNcm5Rek9nd2ZDSTZhNk9UeG9pVEJ2T0h0Z19qWlR6aVFPM0hXY0NIaUlzRkxseUFVSHJEemFNOWFKdzMyRjZYcTJxUkN6QkZzSndQdHRPbjA5WkR5Skg2QkZ6MEc1d0xzdkxSdHk3OFRsUdIB9AFBVV95cUxOZjR1TG1FNjU5RDMyQlZrSlpaREh1c2xRbXlxeU5Va0FOT0pLWklnRURUYU9ldWdkclE3b1h5bWc2WU9MYlR1ejRZenJadnU2dEh2LVJYYzZmZ29WcTZlZXBsX1R2UTNTWU0xLV9xWFVtNW55c3JKX3N3dzVVbzM3M0xhUGFrWGdnd0p4bDdRNE55TDhkVVl2UzVJUUVYWV9sa1ByQjBuRHNtLWg0V3BEOEk5eTVleExRdEF1eW9GTFVEWkNjUzFReUFfdTdpWmp3VU5nMEE3V1J0c0xQTVh1bklHaHpFN3h2UGtGcmJGWVBKMU03?oc=5)
 
@@ -351,16 +351,6 @@ Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNk
 <span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Diário de Balsas](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElJN3A4ajItUUNNX3VkeGVlNkY5d21ZcDRaMlVadWEtWGlobWk3Sjg1c24wMnc5MEtFaFIzcjN3b1M3R2REem4yTVpOY08wTmV0eU0xSGZicG5wU1ZzRnB2ZzRsRjI0dGkycTc2UjQxdHdtVnp2TldnOGUxVHlWaWRLRnM0N0pxSGtfbTdKZVdkRkZzYi1zc2JSWFJMNllxdGRBcnFIOGtRUQ?oc=5)
-
----
-
-### [Toda pessoa desatenta tem TDAH? Especialista explica sinais, diagnóstico e os perigos da banalização - Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Bem Paraná](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6c9IB4wFBVV95cUxNX0pwUmVUaFNkY2VJa2h6eVYyQk5odEVubDhZdnBSWDUtalZCTUJZZHZaYnk2UzI1RjBfeUNwTkJldmlESGRTWjRWc2F3TjJvN2ZhNU5DaW5yRjdsTVF6MUpLOTRCMmdCVjcwT2VDZmQwM2s2dmxaa2dScW1DLXhEc3h1WDhUZXk2eGl5OFdKdm1xdFE5dUY0VEFEUG43SHYxa09JV1pyNjUxeHRnNFZ1YURDQUFIeGlDRG8xX0dIc0FFVXVETVA2bktMYXk5TkV1V1hGZU5zNmRUVm5Mc1JwX1F6cw?oc=5)
 
 ---
 

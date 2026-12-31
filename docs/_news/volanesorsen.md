@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Volanesorsen. 10 indicações previstas."
 permalink: /news/volanesorsen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre Volanesorsen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Volanesorsen?">
-<strong>Volanesorsen</strong> tem atualmente <strong>34 notícias</strong> e 10 indicações previstas.
+<strong>Volanesorsen</strong> tem atualmente <strong>33 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Volanesorsen com as n
 <p><a href="{{ '/drugs/volanesorsen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (34)
+## Notícias relacionadas (33)
 
 ### [Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
 
@@ -371,16 +371,6 @@ Fonte: [Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdj
 <span class="news-basis">Relação: “doença meningocócica” → indicação prevista «meningococcal infection» (L5)</span>
 
 Fonte: [Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5)
-
----
-
-### [ÁUDIO: Secretária Roberta Santana abre diálogo para readequação do Centro de Referência às Pessoas com Doença Falciforme](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5)
-
-2026-11-30 <span class="news-indication-tag">doença falciforme</span>
-
-<span class="news-basis">Relação: “doença falciforme” → indicação prevista «sickle cell disease and related diseases» (L5)</span>
-
-Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5) · [ba.gov.br](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHlvNDAxNzBWZXpnNnNfbVB6TVN5V1RMQkk3MUFhbi1leDVwdzM4T0VRMVRkeGNnLUZWRVkwczRIVk1vVHBCUTZLZDBHN3ZLczRuNDhLZ2FpX2ZJcWxPQ2ZDNWxiWUthQXVGNUdpb3VrQkt2TmFRTHItam9ITm40UEp3QXRWUnJoYXEzVUI1VG1ZTEw1UFM5RmxlZHFFSmZCYkhKb0ZfYlAzQWdlTmdzd1lZWnRnTEVPUG1zWmF3?oc=5)
 
 ---
 

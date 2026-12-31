@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>18 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>17 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (17)
 
 ### [Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5)
 
@@ -208,16 +208,6 @@ Fonte: [Tribuna do Norte](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOe
 <span class="news-basis">Relação: “artrite reumatoide” → indicação original</span>
 
 Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### [Anglo XP celebra 45 anos do colégio com público recorde de 8 mil pessoas](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjVyTUx0TEp1VG4wLTJrZTRDRFFqOW9rMjFuNjdlXzU3N042Qi1LX2lDcVhUSUdNZ2IxMGxUTjNVbk5ZMXZtWl9RQU8tYlZZOWd1V1Zwc2hGWVR1SEJJMUNhNC0tYzQ1WWdyVC1RODFJQldQX1NiVXo4aGxaTFExNVBsRlJZMHVjSElkQVotTzY3eV91ajNrMG9hOWZrZjMyam94R2xtXzc4RVdkY1dsc0hrTUpGQXE1Ny1jNFN5M283NmpNaXpxYmZCMzJGN0IxZE01T2JMam5MLVY2YTBFSGdLVHp1dENSQmvSAYICQVVfeXFMUG05dWdaX1RKSVJMZ1NwWlVCMV9oUThWamFhd0xxc2kwZGEta29WVVMyZGxFOWhyRGRZMmZ4dkpYd0duZ2FyVXFyVkdnMDZhZ2h5Rm5HZ1RSMEY5bm5ETWpiVXRKcHRsNmo4SjM5S3NoMG9SeTZ4bmg4UGhfcFhxQlJ4a25Fc243cVpFVXg5Z1lfWUNmOGRTSXRzVHN6cFd5Y1d4dm4wdEMxYkpzdXRpbklkejRBRVJkaFBTZEhQT2NzQlBJeUtmdDZjQVBYNUktY3p4UHR3bWI0MjE0QkhUeFhzejVicHZ0MlVDS0Uzay1QVWJqUzZlV3pJRjN6VjBnVFJR?oc=5)
-
-2026-11-30 <span class="news-drug-tag">CELECOXIB</span>
-
-<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmZ5YlYxTTlXYjVyTUx0TEp1VG4wLTJrZTRDRFFqOW9rMjFuNjdlXzU3N042Qi1LX2lDcVhUSUdNZ2IxMGxUTjNVbk5ZMXZtWl9RQU8tYlZZOWd1V1Zwc2hGWVR1SEJJMUNhNC0tYzQ1WWdyVC1RODFJQldQX1NiVXo4aGxaTFExNVBsRlJZMHVjSElkQVotTzY3eV91ajNrMG9hOWZrZjMyam94R2xtXzc4RVdkY1dsc0hrTUpGQXE1Ny1jNFN5M283NmpNaXpxYmZCMzJGN0IxZE01T2JMam5MLVY2YTBFSGdLVHp1dENSQmvSAYICQVVfeXFMUG05dWdaX1RKSVJMZ1NwWlVCMV9oUThWamFhd0xxc2kwZGEta29WVVMyZGxFOWhyRGRZMmZ4dkpYd0duZ2FyVXFyVkdnMDZhZ2h5Rm5HZ1RSMEY5bm5ETWpiVXRKcHRsNmo4SjM5S3NoMG9SeTZ4bmg4UGhfcFhxQlJ4a25Fc243cVpFVXg5Z1lfWUNmOGRTSXRzVHN6cFd5Y1d4dm4wdEMxYkpzdXRpbklkejRBRVJkaFBTZEhQT2NzQlBJeUtmdDZjQVBYNUktY3p4UHR3bWI0MjE0QkhUeFhzejVicHZ0MlVDS0Uzay1QVWJqUzZlV3pJRjN6VjBnVFJR?oc=5)
 
 ---
 

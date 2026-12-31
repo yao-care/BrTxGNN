@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre AIDS (HIV infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AIDS (HIV infection). 27 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AIDS (HIV infection). 26 notícias, 3 medicamentos relacionados."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre AIDS (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> tem atualmente <strong>27 notícias</strong> e 3 medicamentos relacionados.
+<strong>AIDS (HIV infection)</strong> tem atualmente <strong>26 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «AIDS» e lista 
 </ul>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (26)
 
 ### [Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos - Senado Federal](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkNPZXRyLUVVNDhGZ3Y4Z2FWODBBMmpFaVZqWkVkZnNURGdhSjh5cmtsREdYSEVzck85UkVRYmMyOTAzaVhkam9PdGVISGthTm94cGFFM3RfMkVfRm03bWFtM2phVWs4enFuRGJRd3FiR1lkYkZFLUVIQl9yYUpqLVM4VUM2R3JzZ1NGUlRTZmYwWTBIc2FTV3k0a3JsbEdtUndOV3RFMldDbmp0MC01SEFuTmJvVjAzV09vRTBWMGs5Ymtuc253?oc=5)
 
@@ -239,14 +239,6 @@ Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1
 2026-12-01
 
 Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5)
-
----
-
-### [Análise: No mundo, desafio da Aids é financiamento; no Brasil, é fazer prevenção chegar a quem precisa - Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
-
-2026-12-01
-
-Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1lHMjhSQmIyNm1tQXJreG1FMnN3WklxdXBYbDBoQWdFRk9xMG1acGItSjJpN054VzF3Q0J0RnRHT3o3dUxtTDdhUWRRUDFsLVBXYkRkMERFQ3BoeWpxSUQxeW9ETjMxZWIwWkwzcGxFcXFvOEFkY3FDYnJNWElCLWhYd0R4ckxzNmk3Zy1pcXp0aVNLcXJjRkRGampaakdva25teWR6MXRGMkJDQ0lJNGZkYktqaEFtcnZjcnZjZldYMUJJemZ3VlY3Tk5Vc3B3cG5XaDRYUTc2ODliQ0FkQUE3dGdMQQ?oc=5)
 
 ---
 

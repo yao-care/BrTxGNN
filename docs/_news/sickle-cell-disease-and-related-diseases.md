@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre anemia falciforme (sickle cell disease and related diseases)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre anemia falciforme (sickle cell disease and related diseases). 11 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre anemia falciforme (sickle cell disease and related diseases). 10 notícias, 1 medicamentos relacionados."
 permalink: /news/sickle-cell-disease-and-related-diseases/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre anemia falciforme (sickle cell disease and related diseases)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre anemia falciforme (sickle cell disease and related diseases)?">
-<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tem atualmente <strong>11 notícias</strong> e 1 medicamentos relacionados.
+<strong>anemia falciforme (sickle cell disease and related diseases)</strong> tem atualmente <strong>10 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «anemia falcifor
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5)
 
@@ -109,14 +109,6 @@ Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMixwJBVV95cUxOdUFOMEVj
 2026-12-03
 
 Fonte: [Prefeitura de Capivari](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelhRQWVBaTdGU015aWF4Z0N3ZGxlNTc5UWpDcllTT3F5QWRMdkNvd2VCamdza2ZIOFdVVUk2NGp3TGlMRUZXZkNjbFhvMUxBcl9qbzFOOE40UjFwclEtVXRuX3V1MUpBQnQyWDNRRjJvOGFVNjVjM1dvcGRTRHlIamN4UTBReDRleEVxamp6MnA1TUlJNkxPM09zNDhNeng3X0lfeTNGNk9ydUZsbFAtWlU4b0ZESEhEMGZJcGtiVnI3dXh6MHhVSTh1ZWp6RDloLVVlRg?oc=5)
-
----
-
-### [ÁUDIO: Secretária Roberta Santana abre diálogo para readequação do Centro de Referência às Pessoas com Doença Falciforme](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5)
-
-2026-11-30
-
-Fonte: [ba.gov.br](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWRYN2M3RTlUS3g5bjRRLUVkbW1PTDd2UDlEXzVnUmE0TUhBS01uWGZHSExuSzhGQ19iN24wV0N0ZjBQcDduQ3piTDhIbHV5bm9PenN1TUFTT3FvWUZWMFhjTHBzbGdVa2xrUTFCaGpTcHVlcHBLcUpPcE90bDIxNHJPNUFqQ1hSQUVwdU0wSWdudW9pbkU4LXJ2M0pFZloyaFlQcWJQXzFnLWRsT1JsNnZIeFhkWVVVa1laT09yVDZmdGhqVGhCRVdTa3A?oc=5) · [ba.gov.br](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHlvNDAxNzBWZXpnNnNfbVB6TVN5V1RMQkk3MUFhbi1leDVwdzM4T0VRMVRkeGNnLUZWRVkwczRIVk1vVHBCUTZLZDBHN3ZLczRuNDhLZ2FpX2ZJcWxPQ2ZDNWxiWUthQXVGNUdpb3VrQkt2TmFRTHItam9ITm40UEp3QXRWUnJoYXEzVUI1VG1ZTEw1UFM5RmxlZHFFSmZCYkhKb0ZfYlAzQWdlTmdzd1lZWnRnTEVPUG1zWmF3?oc=5)
 
 ---
 

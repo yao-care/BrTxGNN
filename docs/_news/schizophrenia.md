@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre esquizofrenia (schizophrenia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre esquizofrenia (schizophrenia). 4 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre esquizofrenia (schizophrenia). 6 notícias, 4 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tem atualmente <strong>4 notícias</strong> e 4 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tem atualmente <strong>6 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne as notícias de saúde mais recentes sobre «esquizofrenia»
 </ul>
 </div>
 
-## Notícias relacionadas (4)
+## Notícias relacionadas (6)
+
+### [Estudo vê elo entre poluição e depressão e esquizofrenia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
+
+2026-12-30
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
+
+---
+
+### [Uso combinado de cannabis e tabaco pode aumentar o risco de psicose](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlczYUJvczNZUm1lN2hZWEZaNXZCanVRNE41VjJNM3hfaXF6QW1xWTlEa1pQTGROX0R4aUtPUDNtNENxSnRaQ3Jtd3VTY0hvVU5Ca3VkWnVuLVpCNGZILUhLbERadkZiY0EzSlNLWFMwcXlncTk1cHdkbU4zRlNtdkFWODVtZVk3YVRiRTVVUWtSdENHbzUzaU9MZEoxcGw3R2tWc2t1M0h0VUhnN0hReGxZTkIySFU4akg3cV9aUGprY3B4LVAyX2NORGNNb184bkRTSHdhNDRCUmpuNDF5eExVT2lvUm9xcTVfMTJCSTFVNmpCUWc?oc=5)
+
+2026-12-24
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlczYUJvczNZUm1lN2hZWEZaNXZCanVRNE41VjJNM3hfaXF6QW1xWTlEa1pQTGROX0R4aUtPUDNtNENxSnRaQ3Jtd3VTY0hvVU5Ca3VkWnVuLVpCNGZILUhLbERadkZiY0EzSlNLWFMwcXlncTk1cHdkbU4zRlNtdkFWODVtZVk3YVRiRTVVUWtSdENHbzUzaU9MZEoxcGw3R2tWc2t1M0h0VUhnN0hReGxZTkIySFU4akg3cV9aUGprY3B4LVAyX2NORGNNb184bkRTSHdhNDRCUmpuNDF5eExVT2lvUm9xcTVfMTJCSTFVNmpCUWc?oc=5)
+
+---
 
 ### [Canetas emagrecedoras: novo estudo revela que esses medicamentos reduzem as internações de pacientes com esquizofrenia – Radio Liberdade](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1oyOWVIWmZGdlQ4WW91VXJsZEtQTWpfeUduazhSWUNTVHFIQVhGTFRFTHRZaWhRN2VUenRudWxrc0YwUUhVa1hMTEpQSTdvcmRtV0VBeHJZR0ZfdzcyWm1DNGtsc1hPN1VNTDhBajd3WnNwU0FtZ1lHVXV5anlmWDJaTEhJTTk5YjVmcTk4ZkVjSEkxYUlPOU9JWTE1eGZUT0NPQjhxZ1lNN1I2aC1ZQU9FTzdXVk5NaVVFTFlRYlpFZ21hcjN3VzdYQkVsbmNmLTE1Y1hHSFJwelU3Y3NvN0Jibw?oc=5)
 

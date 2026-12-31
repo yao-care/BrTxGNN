@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre câncer de pulmão (small cell lung carcinoma)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 18 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre câncer de pulmão (small cell lung carcinoma). 17 notícias, 6 medicamentos relacionados."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notícias sobre câncer de pulmão (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre câncer de pulmão (small cell lung carcinoma)?">
-<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>18 notícias</strong> e 6 medicamentos relacionados.
+<strong>câncer de pulmão (small cell lung carcinoma)</strong> tem atualmente <strong>17 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «câncer de pulm
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (17)
 
 ### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
 
@@ -167,14 +167,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdF
 2026-12-02
 
 Fonte: [sampi.net.br](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
-
----
-
-### [Anvisa aprova novo medicamento para tratar câncer de pulmão avançado - Estado de Minas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5rLW94aF9uck9kYm1yWmdQTnRyVS03NE0wdTlra09sM2Rwa24zNDNkZGVQUUwwZTVfWGhWdkJZUlNBWnBzaTNUVnhhU1EwZ3dUelVMZU9MdmdxM2hLcnMyTXVpS1FFd0lCcG9kQUNfM2VhWGpHTEEySWtIWW1KZDVmZ2ZGMzJWU0g2NXhCVzhXcnFIZFJXZkRlQUNwRHlOVG9VbEMtbEp2Qy1hZVV0cVhLZExvdDJEMlRoUtIBwgFBVV95cUxQcENnM2RiNDR3ak12WVNibFlPcHRWVWg4Wkc1YlR5RmV1akhyVVRJTy1BTUs0UERsVU5Cbk1UNGU2ajEybnRQVmNxckxkS1NCUXJiTnQySWp2UmFoS0dUZFFwZlFXdS1KaElsX0VrRnc1UWIwN0o0MHVqcDliVTVFZ3JrbVB1dk4xbWw1bDMtSmdidW13V3JDQTJ3dTVjTlRsbWFUSFc2Q0d2OVlkQ3NOQ2lrQ2l5dG9rVGlzLWhQWUxBZw?oc=5)
-
-2026-11-30
-
-Fonte: [Estado de Minas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5rLW94aF9uck9kYm1yWmdQTnRyVS03NE0wdTlra09sM2Rwa24zNDNkZGVQUUwwZTVfWGhWdkJZUlNBWnBzaTNUVnhhU1EwZ3dUelVMZU9MdmdxM2hLcnMyTXVpS1FFd0lCcG9kQUNfM2VhWGpHTEEySWtIWW1KZDVmZ2ZGMzJWU0g2NXhCVzhXcnFIZFJXZkRlQUNwRHlOVG9VbEMtbEp2Qy1hZVV0cVhLZExvdDJEMlRoUtIBwgFBVV95cUxQcENnM2RiNDR3ak12WVNibFlPcHRWVWg4Wkc1YlR5RmV1akhyVVRJTy1BTUs0UERsVU5Cbk1UNGU2ajEybnRQVmNxckxkS1NCUXJiTnQySWp2UmFoS0dUZFFwZlFXdS1KaElsX0VrRnc1UWIwN0o0MHVqcDliVTVFZ3JrbVB1dk4xbWw1bDMtSmdidW13V3JDQTJ3dTVjTlRsbWFUSFc2Q0d2OVlkQ3NOQ2lrQ2l5dG9rVGlzLWhQWUxBZw?oc=5)
 
 ---
 
