@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "CHOLECALCIFEROL"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-12-07
+last_modified_at: 2027-01-01
 description: "Cholecalciferol: nova indicação prevista, Displasia acromesomélica tipo Campailla-Martinelli (nível de evidência L5). Indicação original: Vitamina D e análogos"
 ---
 
@@ -50,8 +50,8 @@ Atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta dire�
 | Nova Indicação Prevista | Displasia acromesomélica tipo Campailla-Martinelli |
 | Pontuação de Previsão TxGNN | 0,9978 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 72 de 298) |
-| Número de Registros | 298 (ativos: 72) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 71 de 298) |
+| Número de Registros | 298 (ativos: 71) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -144,30 +144,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 298 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 72 vigente(s) e 226 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 71 vigente(s) e 227 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | VITAMINA D E ANÁLOGOS | 37 |
+| Classe terapêutica | VITAMINA D E ANÁLOGOS | 36 |
 | Classe terapêutica | ANALOGO SINTETICO DA VITAMINA D | 21 |
 | Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |
 | Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 3 |
 | Classe terapêutica | SUPRESSORES DA REABSORCAO OSSEA | 1 |
 | Classe terapêutica | VITAMINA K SIMPLES OU EM ASSOCIACOES MEDICAMENTOSAS | 1 |
 | Classe terapêutica | mais 5 itens | 5 |
-| Categoria regulatória | Específico | 69 |
+| Categoria regulatória | Específico | 68 |
 | Categoria regulatória | Novo | 2 |
 | Categoria regulatória | Similar | 1 |
-| Composição | Monofármaco | 58 |
+| Composição | Monofármaco | 57 |
 | Composição | Associação | 14 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 6 |
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |
-| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 5 |
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |
+| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 4 |
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |
 | Empresa detentora | mais 31 itens | 48 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 72 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 71 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-cholecalciferol-1 -->
 
@@ -203,7 +203,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte (revisado em 2026-11-20; versão anterior guardada no registro) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-11-24 | “Foram identificados pelo menos 20 registros válidos de produtos com colecalciferol isolado, e a lista pode…” → “Os registros estão na tabela abaixo (os ativos primeiro); os números atualizados estão no resumo rápido.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 72 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 71 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 8 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

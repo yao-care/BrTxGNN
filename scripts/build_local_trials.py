@@ -26,8 +26,7 @@ import local_trials_lib as L  # noqa: E402
 COUNTRY = "Brazil"             # CTG AREA[LocationCountry] 與回傳 locations[].country 都是這個字串（2026-12-25 實測）
 HEADING = "## Ensaios clínicos registrados no Brasil"
 BEFORE = [r"^## Informações de Comercialização no Brasil\b", r"^## Considerações de Segurança\b",
-          r"^## Conclusão e Próximos Passos\b", r"^## Registro de verificação\b",
-          r"^## Aviso de isenção de responsabilidade\b"]
+          r"^## Conclusão e Próximos Passos\b", r"^## Aviso de isenção de responsabilidade\b"]
 
 TEXT = {
     "country": "Brasil",

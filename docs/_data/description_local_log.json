@@ -547,9 +547,9 @@
       "date": "2026-12-14"
     },
     "lenalidomida": {
-      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 10)",
+      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 9)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-25"
+      "date": "2027-01-01"
     },
     "lenvatinib": {
       "tail": "No Brasil, registros na ANVISA: 6 (ativos: 5)",
@@ -2583,6 +2583,13 @@
       "date": "2026-12-22",
       "from": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). Indicação original: Não consta nos dados locais\"",
       "to": "\"Tretinoína: nova indicação prevista, Nodulose reumatoide (rheumatoid nodulosis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lenalidomida.md",
+      "date": "2027-01-01",
+      "from": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 10)\"",
+      "to": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 9)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

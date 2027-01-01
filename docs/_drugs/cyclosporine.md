@@ -5,7 +5,7 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 246
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Cyclosporine: nova indicação prevista, Doença granulomatosa crônica autossômica recessiva (Granulomatous dis… (nível de evidência L4). Indicação original: Outros medicamentos com ação no aparelho vis…"
 monitor_inn: "Cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **doença granulomatosa crônica 
 | Nova Indicação Prevista | Doença granulomatosa crônica autossômica recessiva (Granulomatous disease, chronic, autosomal recessive) |
 | Pontuação de Previsão TxGNN | 0,9968 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 19) |
-| Número de Registros | 19 (ativos: 5) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 19) |
+| Número de Registros | 19 (ativos: 4) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -113,13 +113,13 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
 | 100680020 | SANDIMMUN | NOVARTIS BIOCIENCIAS S.A | Ativo |
-| 101470160 | RESTASIS | ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | Ativo |
 | 105830197 | SIGMASPORIN MICRORAL | GERMED FARMACEUTICA LTDA | Ativo |
 | 105830234 | CICLOSPORINA | GERMED FARMACEUTICA LTDA | Ativo |
 | 105830999 | SIGMASPORIN MICRORAL | GERMED FARMACEUTICA LTDA | Ativo |
 | 100470336 | CICLOSPORINA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100470640 | CICLOSPORINA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 100630169 | BIOIMUN | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
+| 101470160 | RESTASIS | ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | Cancelado |
 | 102350693 | CICLOSPORINA | EMS S/A | Cancelado |
 | 102980159 | CYCLOSPORIN | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Cancelado |
 | 103700335 | TRAMUNIN | LABORATÓRIO TEUTO BRASILEIRO S/A | Cancelado |
@@ -140,21 +140,19 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 5 vigente(s) e 14 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 4 vigente(s) e 15 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |
-| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |
-| Categoria regulatória | Novo | 2 |
 | Categoria regulatória | Similar | 2 |
+| Categoria regulatória | Novo | 1 |
 | Categoria regulatória | Genérico | 1 |
-| Composição | Monofármaco | 5 |
+| Composição | Monofármaco | 4 |
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
-| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-cyclosporine-1 -->
 
@@ -174,7 +172,7 @@ Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste r
 **Decisão: Hold**
 
 **Justificativa:**
-- Não há ensaios clínicos nem estudos que mostrem benefício direto da ciclosporina na DGC; a única publicação é indireta (TCTH). A pontuação alta do TxGNN, isolada, não basta, e a imunossupressão pode ser desfavorável em um paciente com risco elevado de infecção. O medicamento é comercializado no Brasil, com 5 registros válidos de 19.
+- Não há ensaios clínicos nem estudos que mostrem benefício direto da ciclosporina na DGC; a única publicação é indireta (TCTH). A pontuação alta do TxGNN, isolada, não basta, e a imunossupressão pode ser desfavorável em um paciente com risco elevado de infecção. O medicamento é comercializado no Brasil, com 4 registros válidos de 19.
 
 **Para prosseguir, é necessário:**
 - Estudos pré-clínicos ou clínicos que avaliem diretamente a ciclosporina na DGC (inclusive na inflamação granulomatosa e na DECH pós-TCTH).
@@ -203,7 +201,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “já que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

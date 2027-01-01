@@ -37,7 +37,7 @@ import local_facts_table_lib as L  # noqa: E402
 
 HEADING = "## Resumo dos fatos dos registros no Brasil"
 BEFORE = [r"^## Considerações de Segurança\b", r"^## Conclusão e Próximos Passos\b",
-          r"^## Registro de verificação\b", r"^## Aviso de isenção de responsabilidade\b"]
+          r"^## Aviso de isenção de responsabilidade\b"]
 FIELDS = [("therapeutic_class", "Classe terapêutica", 6),
           ("regulatory_category", "Categoria regulatória", 5),
           ("kind", "Composição", 2),

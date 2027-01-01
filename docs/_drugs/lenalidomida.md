@@ -8,8 +8,8 @@ indication_count: 4
 drugbank_id: DB00480
 monitor_inn: "Lenalidomide"
 predicted_indications: ["myeloid leukemia", "refractory cytopenia of childhood", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts"]
-last_modified_at: 2026-11-25
-description: "Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 10)"
+last_modified_at: 2027-01-01
+description: "Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 9)"
 ---
 
 <!-- review:begin br-lic-20261125-lenalidomida-1 -->
@@ -55,8 +55,8 @@ Lenalidomida é um imunomodulador oral usado em hematologia oncológica. O model
 | Nova Indicação Prevista | Leucemia mieloide (myeloid leukemia) |
 | Pontuação de Previsão TxGNN | 0.9949 |
 | Nível de Evidência | L1 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 12) |
-| Número de Registros | 12 (ativos: 10) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 9 de 12) |
+| Número de Registros | 12 (ativos: 9) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -136,12 +136,12 @@ Há registros válidos de lenalidomida isolada no Brasil, e o medicamento é com
 | 100431441 | LENALIDOMIDA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431442 | NUVYOR | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 101800410 | REVLIMID | BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | Ativo |
-| 123520299 | LASSYA | RANBAXY FARMACÊUTICA LTDA | Ativo |
 | 146820120 | LENALIDOMIDA | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 151430080 | LENANGIO | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 151430081 | LENALIDOMIDA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 155370139 | LENALIDOMIDA | ACCORD FARMACÊUTICA LTDA | Ativo |
 | 155370142 | LYONE | ACCORD FARMACÊUTICA LTDA | Ativo |
+| 123520299 | LASSYA | RANBAXY FARMACÊUTICA LTDA | Cancelado |
 | 146820123 | LASSYA | SUN FARMACÊUTICA DO BRASIL LTDA | Cancelado |
 | 196140002 | REVLIMID | CELGENE BRASIL PRODUTOS FARMACÊUTICOS LTDA. | Cancelado |
 
@@ -161,24 +161,24 @@ Há registros válidos de lenalidomida isolada no Brasil, e o medicamento é com
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 10 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 9 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 7 |
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 6 |
 | Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 3 |
-| Categoria regulatória | Similar | 5 |
+| Categoria regulatória | Similar | 4 |
 | Categoria regulatória | Genérico | 4 |
 | Categoria regulatória | Novo | 1 |
-| Composição | Monofármaco | 10 |
+| Composição | Monofármaco | 9 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
 | Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
 | Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |
-| Empresa detentora | mais 2 itens | 2 |
+| Empresa detentora | mais 1 itens | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-lenalidomida-1 -->
 
@@ -228,7 +228,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “2. **Recuperar detalhes dos 10 registros ANVISA**: números de registro, nomes comerciais, formas farmacêuticas e indicações aprovadas” | Não aparece mais após a regeneração do relatório (2026-11-16: o relatório foi regenerado em novembro de 2026 e não contém mais esta afirmação; antes: Corrigido) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-11-25 | “(de 11 no total; 10 válidos e 2 cancelados):” → “:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

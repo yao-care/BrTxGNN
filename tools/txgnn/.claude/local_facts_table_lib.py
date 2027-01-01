@@ -304,10 +304,15 @@ def run(cfg, argv=None):
         old = by_file.get(p.name)
         if old is not None:
             # --refresh：快照的 local 變了、或字樣／欄位寫法改過（markdown 不等於依現行設定重算）就重寫這筆
+            # 2027-01-01 修：比對用的那份要沿用這筆原本的取用日期。原本拿「取用日期＝今天」的版本去比，
+            # 事實一字沒變也永遠判成有變，每週排程會把整站的事實表重寫一遍，停損（exit 3）每週都擋。
             if a.refresh:
-                new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
+                old_acc = ((old.get("sources") or [{}])[0].get("accessed")
+                           or old.get("checked") or a.date)
+                same = make_record(cfg, p.stem, p.name, name, local, old["before"], old_acc)
                 if (old["sources"][0].get("local") != local
-                        or old["markdown"].strip() != new["markdown"].strip()):
+                        or old["markdown"].strip() != same["markdown"].strip()):
+                    new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
                     old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
                     updated += 1
             continue

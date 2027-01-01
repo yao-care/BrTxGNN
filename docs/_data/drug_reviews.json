@@ -68884,8 +68884,8 @@
       "file": "cholecalciferol.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 72 vigente(s) e 226 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | VITAMINA D E ANÁLOGOS | 37 |\n| Classe terapêutica | ANALOGO SINTETICO DA VITAMINA D | 21 |\n| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |\n| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 3 |\n| Classe terapêutica | SUPRESSORES DA REABSORCAO OSSEA | 1 |\n| Classe terapêutica | VITAMINA K SIMPLES OU EM ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Classe terapêutica | mais 5 itens | 5 |\n| Categoria regulatória | Específico | 69 |\n| Categoria regulatória | Novo | 2 |\n| Categoria regulatória | Similar | 1 |\n| Composição | Monofármaco | 58 |\n| Composição | Associação | 14 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 6 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 5 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |\n| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |\n| Empresa detentora | mais 31 itens | 48 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 72 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 72 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cholecalciferol têm 298 registros: 71 vigente(s) e 227 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | VITAMINA D E ANÁLOGOS | 36 |\n| Classe terapêutica | ANALOGO SINTETICO DA VITAMINA D | 21 |\n| Classe terapêutica | POLIVITAMINICOS SEM MINERAIS | 4 |\n| Classe terapêutica | OUTROS PRODUTOS COM ACAO NA PELE E MUCOSAS | 3 |\n| Classe terapêutica | SUPRESSORES DA REABSORCAO OSSEA | 1 |\n| Classe terapêutica | VITAMINA K SIMPLES OU EM ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Classe terapêutica | mais 5 itens | 5 |\n| Categoria regulatória | Específico | 68 |\n| Categoria regulatória | Novo | 2 |\n| Categoria regulatória | Similar | 1 |\n| Composição | Monofármaco | 57 |\n| Composição | Associação | 14 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 6 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 4 |\n| Empresa detentora | 17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | 4 |\n| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 3 |\n| Empresa detentora | mais 31 itens | 48 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 71 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 71 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -68893,9 +68893,9 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Cholecalciferol",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 226,
+            "cancelled": 227,
             "dist": {
               "company": {
                 "items": [
@@ -68908,11 +68908,11 @@
                     6
                   ],
                   [
-                    "17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA",
-                    5
+                    "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+                    4
                   ],
                   [
-                    "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+                    "17440261000125 - MYRALIS INDÚSTRIA FARMACÊUTICA LTDA",
                     4
                   ],
                   [
@@ -69007,7 +69007,7 @@
                 "items": [
                   [
                     "single",
-                    58
+                    57
                   ],
                   [
                     "combo",
@@ -69020,7 +69020,7 @@
                 "items": [
                   [
                     "Específico",
-                    69
+                    68
                   ],
                   [
                     "Novo",
@@ -69037,7 +69037,7 @@
                 "items": [
                   [
                     "VITAMINA D E ANÁLOGOS",
-                    37
+                    36
                   ],
                   [
                     "ANALOGO SINTETICO DA VITAMINA D",
@@ -69086,12 +69086,12 @@
             "not_marketed": 0,
             "total": 298,
             "unknown": 0,
-            "valid": 72
+            "valid": 71
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -72628,8 +72628,8 @@
       "file": "cyclosporine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 5 vigente(s) e 14 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |\n| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |\n| Categoria regulatória | Novo | 2 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Genérico | 1 |\n| Composição | Monofármaco | 5 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n| Empresa detentora | 43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 4 vigente(s) e 15 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Novo | 1 |\n| Categoria regulatória | Genérico | 1 |\n| Composição | Monofármaco | 4 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -72637,9 +72637,9 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Cyclosporine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 14,
+            "cancelled": 15,
             "dist": {
               "company": {
                 "items": [
@@ -72650,19 +72650,15 @@
                   [
                     "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
                     1
-                  ],
-                  [
-                    "43426626000177 - ALLERGAN PRODUTOS FARMACÊUTICOS LTDA",
-                    1
                   ]
                 ],
-                "n": 3
+                "n": 2
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    5
+                    4
                   ]
                 ],
                 "n": 1
@@ -72670,12 +72666,12 @@
               "regulatory_category": {
                 "items": [
                   [
-                    "Novo",
+                    "Similar",
                     2
                   ],
                   [
-                    "Similar",
-                    2
+                    "Novo",
+                    1
                   ],
                   [
                     "Genérico",
@@ -72689,24 +72685,20 @@
                   [
                     "AGENTE IMUNOSUPRESSOR",
                     3
-                  ],
-                  [
-                    "OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL",
-                    1
                   ]
                 ],
-                "n": 2
+                "n": 1
               }
             },
             "not_marketed": 0,
             "total": 19,
             "unknown": 0,
-            "valid": 5
+            "valid": 4
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -93229,8 +93221,8 @@
       "file": "lenalidomida.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 10 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 7 |\n| Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 3 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Genérico | 4 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 10 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 2 itens | 2 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 9 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 6 |\n| Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 3 |\n| Categoria regulatória | Similar | 4 |\n| Categoria regulatória | Genérico | 4 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 9 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 1 itens | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -93238,9 +93230,9 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Lenalidomida",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 2,
+            "cancelled": 3,
             "dist": {
               "company": {
                 "items": [
@@ -93265,21 +93257,17 @@
                     1
                   ],
                   [
-                    "73663650000190 - RANBAXY FARMACÊUTICA LTDA",
-                    1
-                  ],
-                  [
                     "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
                     1
                   ]
                 ],
-                "n": 7
+                "n": 6
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    10
+                    9
                   ]
                 ],
                 "n": 1
@@ -93288,7 +93276,7 @@
                 "items": [
                   [
                     "Similar",
-                    5
+                    4
                   ],
                   [
                     "Genérico",
@@ -93305,7 +93293,7 @@
                 "items": [
                   [
                     "AGENTE IMUNOSUPRESSOR",
-                    7
+                    6
                   ],
                   [
                     "OUTROS AGENTES IMUNOSSUPRESSORES",
@@ -93318,12 +93306,12 @@
             "not_marketed": 0,
             "total": 12,
             "unknown": 0,
-            "valid": 10
+            "valid": 9
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {

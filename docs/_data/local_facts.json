@@ -18,7 +18,7 @@
   "drugs_without_data": 53,
   "drugs_partial": 0,
   "items_total": 21101,
-  "items_current": 7713
+  "items_current": 7710
  },
  "reviews": {
   "records": 3215,
@@ -199,7 +199,7 @@
    "u": "/drugs/lenalidomida/",
    "l": "L1",
    "lt": 12,
-   "lv": 10,
+   "lv": 9,
    "r": 10,
    "i": "Leucemia mieloide"
   },
@@ -241,6 +241,24 @@
   "i": "Transtorno de cefaleia"
  },
  "recent_reviews": [
+  {
+   "t": "Lenalidomida",
+   "u": "/drugs/lenalidomida/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Cyclosporine",
+   "u": "/drugs/cyclosporine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Cholecalciferol",
+   "u": "/drugs/cholecalciferol/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 71 registros vigentes)",
+   "d": "2027-01-01"
+  },
   {
    "t": "Zolpidem Hemitartrate",
    "u": "/drugs/zolpidem-hemitartrate/",
@@ -365,24 +383,6 @@
    "t": "Vandetanib",
    "u": "/drugs/vandetanib/",
    "s": "Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vancomycin",
-   "u": "/drugs/vancomycin/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Valproate De Sodium",
-   "u": "/drugs/valproate-de-sodium/",
-   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
   }
  ],
