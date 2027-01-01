@@ -36,16 +36,14 @@ Nível de evidência: **L5** | Indicações previstas: **9**
 
 </div>
 
-我可以改做資料品質檢查。以下幾點建議先在來源資料中修正：
-
-- **複方被標為單方**：多筆品名含 `SULBACTAM` + `AMPICILINA` 的許可證標為 `kind: "single"`，`valid_combo` 也是 0。這會讓單一成分藥物的上市與核准狀態被高估，建議檢查分類程式，並重新計算 `valid_single` 與 `valid_combo`。
-- **適應症欄位內容不符**：`approved_indication_text` 多為藥理分類（如 `PENICILINA DE AMPLO ESPECTRO`），不是實際適應症。另有一筆空白（ULCTAM）。
-- **安全性資料缺漏**：仿單的警語與禁忌尚未取得，資料中列為阻擋性缺口 (DG001)。
-- **作用機轉欄位缺漏**：`original_moa` 仍是 `[Data Gap]` (DG002)。
-
-如果需要，我可以把這些整理成給資料管線維護者的修正清單。
 ## Ampicillin Sodium: Laryngitis
 {: .text-alpha }
+
+<!-- review:begin br-lang-20270101-ampicillin_sodium-1 -->
+
+> **Correção de verificação (2027-01-01)**: Texto original: “我可以改做資料品質檢查。以下幾點建議先在來源資料中修正： / **複方被標為單方**：多筆品名含 `SULBACTAM` + `AMPICILINA` 的許可證標為 `kind: "single"`，`valid_combo` 也是 0。這會讓單一成分藥物的上市與核准狀態被高估，建議檢查分類程式，並重新計算 `valid_single` 與 `valid_combo`。 / **適應症欄位內容不符**：`approved_indication_text` 多為藥理分類（如 `PENICILINA DE AMPLO ESPECTRO`），不是實際適應症。另有一筆空白（ULCTAM）。 / **安全性資料缺漏**：仿單的警語與禁忌尚未取得，資料中列為阻擋性缺口 (DG001)。 / **作用機轉欄位缺漏**：`original_moa` 仍是 `[Data Gap]` (DG002)。 / 如果需要，我可以把這些整理成給資料管線維護者的修正清單。” Correção: o texto continha palavras noutro idioma, introduzidas na geração do relatório. Apenas a redação foi alterada; os factos, a previsão do modelo, o nível de evidência e a decisão não mudam. Esta passagem era uma nota dirigida aos responsáveis do site, não fazia parte do relatório, e foi removida. Fonte: [本站語言設定 BrTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/BrTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end br-lang-20270101-ampicillin_sodium-1 -->
 
 ## Informações de Comercialização no Brasil
 
@@ -77,6 +75,18 @@ Nível de evidência: **L5** | Indicações previstas: **9**
 Os dados contêm apenas parte dos registros; a lista pode estar incompleta.
 
 <!-- licenses:end -->
+
+<!-- review:begin log -->
+
+## Registro de verificação
+
+Abaixo está o registro de verificação desta página: afirmações conferidas com os dados oficiais de registro (dados abertos de medicamentos da ANVISA). As correções se limitam a fatos básicos; as previsões do modelo, os níveis de evidência e as conclusões não foram reescritos.
+
+| Data da verificação | Item | Ação | Fonte |
+|------|------|------|------|
+| 2027-01-01 | 我可以改做資料品質檢查。以下幾點建議先在來源資料中修正： / **複方被標為單方**：多筆品名含 `SULBACTAM` + `AMPICILINA` 的許可證標為 `kind: "single"`，`valid_combo` 也是 0。這會讓單一成分藥物的上市與核准狀態被高估，建議檢查分類程式，並重新計算 `valid_single` 與 `valid_combo`。 / **適應症欄位內容不符**：`approved_indication_text` 多為藥理分類（如 `PENICILINA DE AMPLO ESPECTRO`），不是實際適應症。另有一筆空白（ULCTAM）。 / **安全性資料缺漏**：仿單的警語與禁忌尚未取得，資料中列為阻擋性缺口 (DG001)。 / **作用機轉欄位缺漏**：`original_moa` 仍是 `[Data Gap]` (DG002)。 / 如果需要，我可以把這些整理成給資料管線維護者的修正清單。 | Corrigido | [本站語言設定 BrTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/BrTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+
+<!-- review:end log -->
 
 ## Aviso de isenção de responsabilidade
 
