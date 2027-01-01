@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prasugrel. 9 indicações previstas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Prasugrel?">
-<strong>Prasugrel</strong> tem atualmente <strong>26 notícias</strong> e 9 indicações previstas.
+<strong>Prasugrel</strong> tem atualmente <strong>25 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Prasugrel com as not�
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (25)
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -290,16 +290,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGl
 <span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### [MDHC busca melhorias no processo de reparação a vítimas da hanseníase junto ao governo do Acre](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Hanseníase</span>
-
-<span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
-
-Fonte: [GOV.BR](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPclJkUS1RR0U3cmFPZjZ0TGVwZ1FObFhpTFFBMzljSnlKdUgza2VuVWthSEJjR1YtWWFoUDRkWk1VbE1RWFJSLVFZZVlnZXRRZE51Q0I5dkpRLV9QakpkQlNoLUk4N2pkaFFBRUM0SjJHa0pVek8yODN3NlJOSDh2RUpzYWRXTFgyajRjSDdiUGFVUHduOFJMRjlFdXZEWGNydU5SY2Z0OTQ3M0laNFJWSFFCbGMwakg4Vnc0YkhHWG1tbk9BQTNMOTdCdFUzNXNZSjJQNERDSWxVU2tTU1Bndm9DYm5FdFNCRm93?oc=5)
 
 ---
 

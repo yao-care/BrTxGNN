@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre infecção urinária (urinary tract infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre infecção urinária (urinary tract infection). 12 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre infecção urinária (urinary tract infection). 13 notícias, 6 medicamentos relacionados."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre infecção urinária (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre infecção urinária (urinary tract infection)?">
-<strong>infecção urinária (urinary tract infection)</strong> tem atualmente <strong>12 notícias</strong> e 6 medicamentos relacionados.
+<strong>infecção urinária (urinary tract infection)</strong> tem atualmente <strong>13 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «infecção urin
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [José Sarney recebe alta da UTI e tem estado de saúde atualizado após internação por pneumonia e infecção urinária - NSC Total](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVBvYjc3VlZZVm1fSjNrczQtZ1RIUC0ycXdvUVVxWkNBQWRVSUI5TzZjaTZwUU1VaVZaQkM5NTBQOEtCSzduQW50eUNKeTktOEtZWHR0RHZLME5PSHdYNDFmM2Y3cms5cFV4MDFwb2szcldBUTVlRkVDX0xZMEtOT2ZqV2ZWMEpNM3UzZ3lQMnhwa1ZYMUJfdjJjMW5FYXZJbVdCNWdKOGdvb3p5NGtGTkowVnNnazljTXBBVWFNTzdDUWVaMVhPWkpQT0ROQ3BuUDFkR0ZJdjliYmstNXpVRkl5LVQ?oc=5)
+
+2026-12-31
+
+Fonte: [NSC Total](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVBvYjc3VlZZVm1fSjNrczQtZ1RIUC0ycXdvUVVxWkNBQWRVSUI5TzZjaTZwUU1VaVZaQkM5NTBQOEtCSzduQW50eUNKeTktOEtZWHR0RHZLME5PSHdYNDFmM2Y3cms5cFV4MDFwb2szcldBUTVlRkVDX0xZMEtOT2ZqV2ZWMEpNM3UzZ3lQMnhwa1ZYMUJfdjJjMW5FYXZJbVdCNWdKOGdvb3p5NGtGTkowVnNnazljTXBBVWFNTzdDUWVaMVhPWkpQT0ROQ3BuUDFkR0ZJdjliYmstNXpVRkl5LVQ?oc=5)
+
+---
 
 ### [Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
 

@@ -1,837 +1,603 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T20:04:03.740595+00:00",
-  "count": 79,
+  "fetched_at": "2027-01-01T07:27:06.568498+00:00",
+  "count": 65,
   "queries": [
-    "acidente vascular encefálico",
-    "acloridria",
-    "acne queloidiana",
-    "acrocórdon",
-    "adenocarcinoma de cólon",
-    "adenocarcinoma endocervical",
-    "adenocarcinoma fetal bem diferenciado do pulmão",
-    "adenocarcinoma mucinoso de cólon",
-    "adenocarcinoma mucinoso do reto",
-    "adenoma adrenal",
-    "adenoma da suprarrenal",
-    "adenose mamária",
-    "adenossarcoma",
-    "agenesia pancreática",
-    "agenesia renal bilateral",
-    "aids felina",
-    "alergia ao frio",
-    "alopecia androgenética",
-    "amebíase intestinal",
-    "amiloidose AL",
-    "amiloidose de cadeia leve",
-    "amiloidose primária",
-    "anafilaxia",
-    "analbuminemia",
-    "anemia arregenerativa",
-    "anemia falciforme",
-    "aneurisma cerebral",
-    "aneurisma intracraniano",
-    "angina variante",
-    "angina vasoespástica",
-    "angiodisplasia",
-    "angiodisplasia gástrica",
-    "angioedema induzido por IECA",
-    "angioedema por inibidores da ECA",
-    "anisaquiose",
-    "anisaquíase",
-    "anomalia congênita das artérias coronárias",
-    "anomalia coronariana congênita",
-    "anormalidade da secreção de gastrina",
-    "anovulação",
-    "ansiedade",
-    "aplasia renal",
-    "artrite",
-    "artrite gotosa",
-    "artrite reumatoide",
-    "artrite reumatóide",
-    "artrite séptica",
-    "artrose",
-    "asma alérgica",
-    "asma intrínseca",
-    "astenia neurocirculatória",
-    "ataxia cerebelar",
-    "ataxia cerebelar autossômica dominante",
-    "ataxia espinocerebelar",
-    "ateroembolismo renal",
-    "aterosclerose intracraniana",
-    "atrofia vaginal",
-    "atrofodermia vermiculada",
-    "aumento benigno da próstata",
-    "avitaminose"
+    "personalidade esquizotípica",
+    "peste septicêmica",
+    "pielonefrite xantogranulomatosa",
+    "piloroespasmo",
+    "piropoiquilocitose hereditária",
+    "pitiríase alba",
+    "pitiríase liquenoide",
+    "pitiríase liquenoide aguda",
+    "pitiríase liquenoide e varioliforme aguda",
+    "plaquetas baixas",
+    "plaquetopenia",
+    "pneumonia",
+    "pneumonia pneumocócica",
+    "pneumonia por Pneumocystis",
+    "polimicrogiria parieto-occipital parassagital bilateral",
+    "ponta-onda contínua durante o sono",
+    "porfiria aguda hepática",
+    "porfiria hepática",
+    "pressão ocular alta",
+    "priapismo",
+    "proctite",
+    "proctossigmoidite ulcerativa",
+    "prolapso da glândula lacrimal",
+    "pré-eclampsia",
+    "pré-eclâmpsia",
+    "pré-eclâmpsia grave",
+    "pré-eclâmpsia leve",
+    "pré-eclâmpsia severa",
+    "próstata aumentada",
+    "pseudodoença de von Willebrand",
+    "pseudopelada de Brocq",
+    "psicose",
+    "psoríase",
+    "pênfigoide líquen plano",
+    "pólio bulbar",
+    "pólipo adenomatoso",
+    "pólipo anal",
+    "pólipo de orelha média",
+    "pólipo de prega vocal",
+    "pólipo do ouvido médio",
+    "pólipo endometrial",
+    "pólipo fibroepitelial",
+    "pólipo nas cordas vocais",
+    "pólipo neoplásico",
+    "pólipo uterino",
+    "pólipo vocal",
+    "pôliposis em capuz",
+    "púrpura trombocitopênica imune",
+    "púrpura trombocitopênica imunológica",
+    "púrpura trombocitopênica trombótica",
+    "quadriplegia espástica",
+    "queda de cabelo",
+    "queloide acneiforme",
+    "queratose seborreica",
+    "rabdomiossarcoma",
+    "raquitismo hipofosfatêmico",
+    "reação anafilática",
+    "refluxo biliar",
+    "regurgitação aórtica",
+    "resfriado"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "ad78c4499281",
-      "title": "Entenda como o estresse afeta a saúde física e mental - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Entenda como o estresse afeta a saúde física e mental&nbsp;&nbsp;Terra",
+      "id": "c0ef0f7cf130",
+      "title": "Família de João Pedro organiza vakinha solidária para ajudar em seu tratamento - O Popular do Paraná",
+      "published": "2026-12-28T23:47:00+00:00",
+      "summary": "Família de João Pedro organiza vakinha solidária para ajudar em seu tratamento&nbsp;&nbsp;O Popular do Paraná",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc1pLaS1wb0RfNUxndTk3VG9ZdUtocFdPUEo5MVgtcDR3RGlGbGV4a2NUYWgtMlVQVjdiR1ZwUjRfRGc5T2NDWmx1LTNfZTZ5azg5N3Vaa2RHQ3R2TDJKTWJxMzh2Z2w0eV84NlFPRHEtS0h1cUlXem5wbTZnM0pkZ3J4bWJnTTdoODMxQ3JLUzllTUxZZHU5cTdiMlVwOXJTOTFFRGp1cUtTX3BxZEwwVFBFWjVNWkpBQmRsZFh2R09fVVp4LWtJQUZsbll2eHk2MW0wNkZFdTdtamw0S1Fvd3Z5MkpGZzVocTY3ZkJWUGZxTWhK?oc=5"
+          "name": "O Popular do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2VUTmd3TnppaE0zZEhfalhBZk9iaGJhM0tWTGFBQ2FVZFhZdHBSaTdvRGtsN3VsNWU2b0gzcldOU1Z4TVFNXzRTS3BqeVFjS1pQSVYzNHdpNmVxMVhYLVl6Zjh3RFctYlVnM2hIM3pKSWRSdUdoNzctRVBVZUtDSlJhS0ppcVVpaXBLUl9ZWUZ4c1dYazlMQk9GNnBTVzJOYWpQMDZ5SFo?oc=5"
         }
       ],
-      "query": "acidente vascular encefálico"
+      "query": "plaquetopenia"
     },
     {
-      "id": "759bdb775e60",
-      "title": "Santos presta homenagem de saudade aos quatro anos sem Pelé - Correio do Povo",
-      "published": "2026-12-29T15:59:21+00:00",
-      "summary": "Santos presta homenagem de saudade aos quatro anos sem Pelé&nbsp;&nbsp;Correio do Povo",
-      "sources": [
-        {
-          "name": "Correio do Povo",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjNCbi1OYzlTQWp0cm9HZDJKXzNQMV80S2ZTTWNTbjcwZUY2QUlyc1VxMmtPYXVWX1VNUHBJMUVJNnRnbkRjamlJQWRpU0FiMWZHTGE4aE5YTXJ3N011Nmt3alRJNTlBUXo5bFU3S2NXZk5GVGZBN1ZXWUpqWERLOGxZSFAxZFNIWlNnaHpoV1F0SGVGUjVqUzNWRVpkTDZlVjhoaDJOdnN0ekh0WnI1Ng?oc=5"
-        }
-      ],
-      "query": "adenocarcinoma de cólon"
-    },
-    {
-      "id": "d5f7ac41939e",
-      "title": "Blog do Ari: Pelé, dez anos de sofrimento antes da morte - Futebol Interior",
-      "published": "2026-12-29T00:36:05+00:00",
-      "summary": "Blog do Ari: Pelé, dez anos de sofrimento antes da morte&nbsp;&nbsp;Futebol Interior",
-      "sources": [
-        {
-          "name": "Futebol Interior",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2FXdE90RXc5R2lNd2hNSlZ6MFpjQUdiMW1XRjF3dHZhT2hpOFRKUTRnNE56bW1MRGd0NEs2MXFfRzR1R1lXeS1HdmEzTWpCcmhycENrbWpUbjNKNjJZYXpzcXUxa3Ayc1V1eUM1d2ZOMjM0eV91MVhtZVB4aU1TZA?oc=5"
-        }
-      ],
-      "query": "adenocarcinoma de cólon"
-    },
-    {
-      "id": "bfb8647d5c5c",
-      "title": "Anvisa proíbe bioestimulador de colágeno falsificado - TODODIA",
-      "published": "2026-12-28T22:12:44+00:00",
-      "summary": "Anvisa proíbe bioestimulador de colágeno falsificado&nbsp;&nbsp;TODODIA",
-      "sources": [
-        {
-          "name": "TODODIA",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVlxQ1B0R3BYQXFkMWVRQm15eV9tRjVvdnR1THlqRnpwMjc3OXZkSVkxclg2YWVtTUVoZURqYmJBdk55Nzd4dFRLVGhrYWdDWTJTOWpsb1l1ZXJ1eFhVcXFGZW9lUUtqdVBXak94Zk5PRjNFXzQ3WjNadWd1YkpXR3Q5MkFGbVVnc3RGcmJlM2o3dkk?oc=5"
-        }
-      ],
-      "query": "alopecia androgenética"
-    },
-    {
-      "id": "ca2cbcb4896c",
-      "title": "Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil",
-      "published": "2026-12-28T20:10:04+00:00",
-      "summary": "Pílula contra calvície apresenta resultados positivos em estudos de fase 3&nbsp;&nbsp;Aliados Brasil",
+      "id": "14dc88e15ae1",
+      "title": "Entenda quando uma infecção respiratória pode evoluir para pneumonia - Aliados Brasil",
+      "published": "2027-01-01T03:11:00+00:00",
+      "summary": "Entenda quando uma infecção respiratória pode evoluir para pneumonia&nbsp;&nbsp;Aliados Brasil",
       "sources": [
         {
           "name": "Aliados Brasil",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdElHdHVqV2VLN2hHeVBkdFRSU05CaUNMdWg3UGtVTTF1bnFyRVp0d3podi1IRGlsR1BvZ1JnOGYtUmVaRmRYZHllYmRQQ3RKU2dxOXF3czRfSDhaT29KcHFoUjN6eHJhSlN0RFp5cmtTS19CVU9jdUhSVHplRF9INWhrTWNDZXBQRzNxRXEzREx3TFIwcHNNejk4bmNZdzNfYW5pckpWNnh5SGVmM0dYS0laR0NBenM?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "pneumonia"
     },
     {
-      "id": "8f34ba069612",
-      "title": "Fim da calvície? Cientistas criam pente que estimula crescimento capilar - O Juruá Em Tempo",
-      "published": "2026-12-28T10:58:53+00:00",
-      "summary": "Fim da calvície? Cientistas criam pente que estimula crescimento capilar&nbsp;&nbsp;O Juruá Em Tempo",
+      "id": "717743c6322b",
+      "title": "José Sarney deixa a UTI e é transferido para unidade semi-intensiva em SP - Tribuna do Sertão",
+      "published": "2027-01-01T01:00:50+00:00",
+      "summary": "José Sarney deixa a UTI e é transferido para unidade semi-intensiva em SP&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
-          "name": "O Juruá Em Tempo",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXZ2ZXlEQS1tWElMaWo4RXgwLUtVODJjb1ZwY0hLZ0RkdXl0ZTVjTE1yVG9ab3JqVURRc3dUWkEzcG1fNTJMLW5YVXpMMks5VnFXeGlxMkI2VGEwSjJYTk9zSjl2M0ZvMDU0a0l5elpKQ0RpUHN6ekhyQXEwbS1VTS1HWnpTbXRXdmFJMG9RVG1UdF9lWW04cHc1UkRhR1BGWkRfd1FNLTZVNjlvUkNNZ3ZQcng?oc=5"
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNGdmekFfUFUtWmZaZ09DLWJ3TFRCRS0xcUl4Tkd6U1lzTmVEcVNkNjQ1UGlpNGJ0UmtBRWxFT0hZSTBhaDNad1hGYlVvTXF6RzFZdFBERUdrTEJ5dUh1QjFmRU9HWU5FWDhVeU9HczFTWG5zc0V0SEhhd2VPdDNNVS1temJ6T1RGRWpoNndPY2l3UWZFYUZISDBNdXFGUHhjejZPcExWMHhLUy14SzdKU2tYNFBxbmZfY1dvaW9XNkZVZzRVcFBWX3FHOVl1Sm1aaV9VSmdtNGtSVnc?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "pneumonia"
     },
     {
-      "id": "11fdbb055825",
-      "title": "Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas - Novabrasil",
-      "published": "2026-12-26T17:00:00+00:00",
-      "summary": "Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas&nbsp;&nbsp;Novabrasil",
+      "id": "52c3c5127074",
+      "title": "José Sarney recebe alta da UTI do Sírio-Libanês em São Paulo - Correio Braziliense",
+      "published": "2027-01-01T00:23:00+00:00",
+      "summary": "José Sarney recebe alta da UTI do Sírio-Libanês em São Paulo&nbsp;&nbsp;Correio Braziliense",
       "sources": [
         {
-          "name": "Novabrasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5"
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMktZRlhIdFJxdUxwODVOaDZuXzVaYjZHLTZsQ1NYek1tS1VuTE1BRC1oSGF4ODFqcUtDaFVFcWo0ODlNWkNnd3preU1oSlJubEp4MXRWVmdVODJRTTViUmZPc3Z6Sm52VTN4ZEJZcjhKZ0xvSHNSNVMxdDZlaGFpUjFqbWszbnBVQmtqa0ZweDZsMS1RUVpzdG1nRk5JOEVIaU9IV284b1lZLW5QSjJkeWF6eDZYMmlDS21yd28ya2NKN3Z1UzNR0gHMAUFVX3lxTE9xaDJOcS1yLUFuOUVPNDdPQThGV1E3MzdscWo2UmxEQ3RWdzh1UGd5d2VHVFdPTW9TcE93YmtOV2tfVWIxMW5hRzBKdGlaMGcxZkE0MUVHbEtzNE5iWE9WMnNwTGFnUnloUXdteXUybm44UWNqeG4zRVlDMzlHVXI4dGE1N2lzV1phVDQ1V19fYjFtcmpUaW5wczYtV0ZiMTh0UXo4UHUydkwxcmFJQ2ZWdkloYy10QzlUYlZfRFdyY3JwU21xczd5UE1TUw?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "pneumonia"
     },
     {
-      "id": "8fb78ef689da",
-      "title": "Itália fica em 2º lugar em ranking mundial de calvície masculina; Brasil é o 22º - Italianismo",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Itália fica em 2º lugar em ranking mundial de calvície masculina; Brasil é o 22º&nbsp;&nbsp;Italianismo",
+      "id": "252dfc49943b",
+      "title": "José Sarney recebe alta da UTI aos 96 anos - Francês News",
+      "published": "2027-01-01T00:00:00+00:00",
+      "summary": "José Sarney recebe alta da UTI aos 96 anos&nbsp;&nbsp;Francês News",
       "sources": [
         {
-          "name": "Italianismo",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnNyYTBLd3pKUkkta0txWlN4M3FabTEyaUZGdE5IRjNVM1hPR05SejEyTlU4eEZSYVpUblBQemp5R0sxU0xWNEtBaVRLaVE5R2NmM0RnTVhPRTZFclYxeUVjd1BOcHJzOHlrdXZSZFY2eFJ1VTFmNXJ5blhkemVVUGZpUHREem9YOFVleTc2UQ?oc=5"
+          "name": "Francês News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkkxUk1wRjlyMVNJcER0NGNBOXo3amd4Zm1ySVA5bV93ZnhoYy15SktfYkM4em1rNXJVb25hMTMtMEFRR1gtb1RlWGhKVUF3TE1Sa0c1OU1KNXFTOWhFNXFVQW43VHRHZGZtX2o5WVZ3ZDEyeG10WGxNd3lkX1M4Z3dPaTViSlBDVkJFUWtQUlhVZ0Itbnc?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "pneumonia"
     },
     {
-      "id": "08f6ac079dcc",
-      "title": "Top 6 Mais Acessadas — Edição Manhã · 25 de dezembro de 2026 - Revista Oeste",
-      "published": "2026-12-25T15:00:32+00:00",
-      "summary": "Top 6 Mais Acessadas — Edição Manhã · 25 de dezembro de 2026&nbsp;&nbsp;Revista Oeste",
+      "id": "5415dbfadb7f",
+      "title": "José Sarney recebe alta da UTI e vai para quarto no Sírio-Libanês - SBT News",
+      "published": "2026-12-31T23:21:46+00:00",
+      "summary": "José Sarney recebe alta da UTI e vai para quarto no Sírio-Libanês&nbsp;&nbsp;SBT News",
       "sources": [
         {
-          "name": "Revista Oeste",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YazJ1OTlMUUVwUDM0bjdCTndFd2x2eHJ2ZGY0ajNxVTVSREZnQjh3V3c1NEVTa3hVWlZ5RUhsX3pDWVBwQ2lJTEM5allEQldvVTM1eE9WcXRMOFhFRWViRW5td0tXa2V1S1NwWHJwbXUxTDlzWFI3dQ?oc=5"
+          "name": "SBT News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2hJWmJyU1dLZXpDN2oxSVlfRFlKRFdFTkNVNlU2MEtCREQ5eUtiWjZhdG5UNlJTQ3RIUWxmSEQwODZaa01zYktHQzJzTmtqM3JZX3pTZ1lVZnEtTU9RVDlRMDQtVC04WUlNdkNvaHZIQkE0cWJIMFFJMWU4alRCV3lic1kwWW44OHVjSzVqWDk0a0xhSDJXT1lGN0RRbDdwN0U4S0hneDBCdUloNkE?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "pneumonia"
     },
     {
-      "id": "a1f3a575814d",
-      "title": "Calvície: estudo busca novos tratamentos para a condição - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Calvície: estudo busca novos tratamentos para a condição&nbsp;&nbsp;Terra",
+      "id": "e38486e76b67",
+      "title": "José Sarney recebe alta da UTI após 13 dias internado - Tribuna do Sertão",
+      "published": "2026-12-31T22:51:00+00:00",
+      "summary": "José Sarney recebe alta da UTI após 13 dias internado&nbsp;&nbsp;Tribuna do Sertão",
+      "sources": [
+        {
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEFzejA0OF9ud3lUVTJ6QjQyTDFkd3pyN3J4Ym9ZT294NlBzY2Z1blVtWUlyV0RSaTRCSi1qc0w2d1pPMnJ4UGNPWlJPRkdadENQN0pQclJlTWZqZENDLWZBTm1XbGk5QkY5MnpIVGdoM3VMZkh1OEhVXzZFem9OZE51cWdFSkY4ZU5YQWxCX1llOGlLTEN3UXE1YkxqVk8xZXQ4ZHV6NWNSSlRfaG93M1V6bw?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "361e15e773e5",
+      "title": "José Sarney recebe alta da UTI e tem estado de saúde atualizado após internação por pneumonia e infecção urinária - NSC Total",
+      "published": "2026-12-31T22:43:40+00:00",
+      "summary": "José Sarney recebe alta da UTI e tem estado de saúde atualizado após internação por pneumonia e infecção urinária&nbsp;&nbsp;NSC Total",
+      "sources": [
+        {
+          "name": "NSC Total",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVBvYjc3VlZZVm1fSjNrczQtZ1RIUC0ycXdvUVVxWkNBQWRVSUI5TzZjaTZwUU1VaVZaQkM5NTBQOEtCSzduQW50eUNKeTktOEtZWHR0RHZLME5PSHdYNDFmM2Y3cms5cFV4MDFwb2szcldBUTVlRkVDX0xZMEtOT2ZqV2ZWMEpNM3UzZ3lQMnhwa1ZYMUJfdjJjMW5FYXZJbVdCNWdKOGdvb3p5NGtGTkowVnNnazljTXBBVWFNTzdDUWVaMVhPWkpQT0ROQ3BuUDFkR0ZJdjliYmstNXpVRkl5LVQ?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "cde7606713ef",
+      "title": "Ex-presidente José Sarney recebe alta da UTI, mas permanece internado no Hospital Sírio-Libanês - Nill Junior",
+      "published": "2026-12-31T22:27:18+00:00",
+      "summary": "Ex-presidente José Sarney recebe alta da UTI, mas permanece internado no Hospital Sírio-Libanês&nbsp;&nbsp;Nill Junior",
+      "sources": [
+        {
+          "name": "Nill Junior",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXVqOGRZOV9JV0dBakpGNGRZRXRQbHRmOFkyS29WZXROQXBLNVVaUmNpQ2lxRTVWUlE4WjJMT2NGVF9USC1Kd1dWb3hlOWxDaGhxbE1oWlcyVk45azZWODBjZ0FDM1g1RWFxd1ZRUTI2Njc5X3NqRXA1LXJzVGNDaGx0VzdZa0FkQ3hjSzR5T0FwTU9IdmtZWnF6MnNnZkhnV0NSOXBvVWZxRGQwVWUzczhiY1JBVU01VTRfWXFR?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "af03fbf5d97d",
+      "title": "José Sarney recebe alta de UTI no Hospital Sírio-Libanês - Portal VV8",
+      "published": "2026-12-31T22:25:55+00:00",
+      "summary": "José Sarney recebe alta de UTI no Hospital Sírio-Libanês&nbsp;&nbsp;Portal VV8",
+      "sources": [
+        {
+          "name": "Portal VV8",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOG1wZEpEYmZMTHJBX0hURWpIaGFVWkJabmNjSGN1MW4wMEl2dEdzajhtWjlRQnZDNkoxb0RFLUxWWlp3Vk1rVlBMSmtDRWFfdzl1bW1xTUJsNGJMQ1VEVmIwTXU4bW5VZHFYcHRtR1cwRTFRSDR6TGxaM3RRQ0l2VjVIQWtKRzljUzdtRUctWkZlVTRMb2c5ZzEyTQ?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "cce62a7e86b7",
+      "title": "José Sarney recebe alta da UTI e é transferido para unidade semi-intensiva em SP - O GLOBO",
+      "published": "2026-12-31T22:00:50+00:00",
+      "summary": "José Sarney recebe alta da UTI e é transferido para unidade semi-intensiva em SP&nbsp;&nbsp;O GLOBO",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVlxd09vUkVkeXdEWTl4eFpjX1lsdS0tWGVQTWZXTkhma1RMX2V1NEY3dlNKU21RNWROQnFuR2ZqOXVzMHVxY0ZWbTJvUUZlVm1pU0ltQ0gyUGQteW1KQ2hzRTBkWkpmT2dENzdOWjJlSkF5clUyQlppaWRBeU54YTFwMFNDclh2cmhtS0dveGE5M3lidWkyYnpnYTlreEZsTUxRYnl5M1RfN01RUk9ubmsxeE82c3RlbGI3RDRaZVdCUUJPanlhNTRzellmdEZhS2FTS3RB0gHkAUFVX3lxTE1rV1RXQXJwejJqLVRXc3Z5Vkc0U00zUjBoNmVkTkZaNF9Oa2tQNEtvRFZPVWo5cUY4T0Z0aVl3S0ZfcFpIenNyLXJZOGxXUV9acFdEalZ1WE0wTzZab3ZMQW9FWTlDVXNxWHp0YTVBZW1PZGRHU2k2RUc5VlBKdGkzaEtfZTFIb0NubTE2NDVkd0taSEx1VnplNTlPb2lDQzFRSHpkSE01Mk0tblVlTWdFUkRTNlFKcnFJR09MZmVNWlV0cVZvdUlGQ3R4X2lZTzAxNURlZHQxUkY4SDh4OV9RTFRtUQ?oc=5"
+        }
+      ],
+      "query": "pneumonia"
+    },
+    {
+      "id": "587d2c745263",
+      "title": "Drogas pelo ânus durante o sexo: médica alerta para riscos de lesões, infarto, AVC e overdose - Jornal Opção",
+      "published": "2026-12-30T21:45:00+00:00",
+      "summary": "Drogas pelo ânus durante o sexo: médica alerta para riscos de lesões, infarto, AVC e overdose&nbsp;&nbsp;Jornal Opção",
+      "sources": [
+        {
+          "name": "Jornal Opção",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYk1WdkhIOE5pTTFfT1JUOVBuRnpucDMwRFhraE9Cd2RKRHByeHRMSDFoMnJnOGVCamFlMDd4RjgzczYxdkJtWjJsSXl0WTVjR2dCQUZkR2FTeDUwRjhYS3d1SUh2UFdwUHpVUkMzYklsWC1vQ2g5TUFRYXUyZTZ0UWpvTEY2Z21La081TkdTTFF2X2RzNTg0OExGN3o4ZEFURDE1Y3NUUm1iV3h5cHJxNzFGVDdMbjZTUzhoS0ctM29rRWxYT0VwYm9yc0VKQ3BIb3I5U3ZMTVRJN0VtTjBR?oc=5"
+        }
+      ],
+      "query": "proctite"
+    },
+    {
+      "id": "8a998b7b745a",
+      "title": "Cabeleireira e técnica de enfermagem morre após complicações no parto em Serra Talhada - Jornal Desafio",
+      "published": "2026-12-31T23:25:45+00:00",
+      "summary": "Cabeleireira e técnica de enfermagem morre após complicações no parto em Serra Talhada&nbsp;&nbsp;Jornal Desafio",
+      "sources": [
+        {
+          "name": "Jornal Desafio",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFk0aG52Wng5WEMweUQycW5FMnpvdHZFaUpJR1JxOG9sWE8tWkx5VXkxLTlra2ZndlJCTFFSNkVIVElLLW54WWlUWk56VFhuaUFvWjB0SVJaeGNGZ3o1RXFTNVRwUVpjSHBxS1pNa1FNbUpTUmJaQWxRaVdZOEFzZFY1WDA1enFxOWRXcU5ZOElpTjRsejV3Rk15ZGRaYVlTRV9GVVdYSS1ZRm9rZ2F3cDNiM3p2a1U?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia"
+    },
+    {
+      "id": "d60e710ac3a5",
+      "title": "Nova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos - Expresso",
+      "published": "2026-12-31T17:42:53+00:00",
+      "summary": "Nova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos&nbsp;&nbsp;Expresso",
+      "sources": [
+        {
+          "name": "Expresso",
+          "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQRWx2el9PNzJRcDhFdWQ2b2I3cDdzcnBtXzlITjNXZDZkNzEwbWIwcUNaRzEwcHZaM2QtOGpjNWZuQnd6djJUS2M3RzdlNVQ3eEZFMXVOaWo3Q1B5amFzLU44UmxXTEtPR0huZUtadTc1d0hFVkdTeGVnSnlNcGhRT2UzSk9POVdFU1llMTl4eHRkOENORmhFVHo5d0VndDBLVHRENGsyNlAtdlNjY1l3dGZNUVI3NjA3VDlIZUNYdDhXeXItWXpfUzBMYU1XT2RqR1YzRWkwWnR0dlJPTHQwUXYwU1pQRWYxUUhGMUVpMjFKTFY1SWNXbjc4UEFPMml0TG9wNjVOcllOdGtfMTlwckE4ZVhoNmtNS3ZtTVIwTVpYUEdrRFZwbmF1MW9tSE43bndUUVdHdmF5NW5IdzdScGhRNjZzdVA5RUQ3TWZqZjBPU2xJVTF3Q1psYms5bWgyX01JWUhiZTg5Qkh5WUxMNkQ1QUgtMzFyWi1jZlk5RjNzS3hOSzRXMzYtQTJSVXRTemtPSXJ5STllcWlKTGdsYTlfSHZGNUlNNEprSmM1ZzhUcW9rdUQ5ZE1pZDhkUjNrSWc?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia"
+    },
+    {
+      "id": "6fd52b33c0a7",
+      "title": "Planejamento da gravidez exige cuidados antes mesmo da gestação, orienta ginecologista - Rádio Sintonia FM",
+      "published": "2026-12-30T13:22:52+00:00",
+      "summary": "Planejamento da gravidez exige cuidados antes mesmo da gestação, orienta ginecologista&nbsp;&nbsp;Rádio Sintonia FM",
+      "sources": [
+        {
+          "name": "Rádio Sintonia FM",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWpPa3p3Y2lDX0xkUURyMGtWSmNDbS02WUxFdWJYWm9VV3lVN0VZd29OdHQ2UGdyRF9oMVdpclh0bVBtRGphU1RiSUM1NXVPZTc5MU1lcU81QTZnYTU2bTl3UEZXajBBZ2ZSNWVJUTN2TUFreVJfWmY4MExUaTNQcTFaZC1aVWRSWTdTbjNzaGRCby1HSElJdFFGMEN5U0pSRGw1cl9GZ3RoYjg2ODV5M2Fqd2pjMlJsUi1aMjE0cU00WnowdG1n?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia"
+    },
+    {
+      "id": "0b0f2d155b7c",
+      "title": "Ultrassonografia no pré-natal ajuda a identificar possíveis complicações na gravidez - Portal do Holanda",
+      "published": "2026-12-29T08:23:00+00:00",
+      "summary": "Ultrassonografia no pré-natal ajuda a identificar possíveis complicações na gravidez&nbsp;&nbsp;Portal do Holanda",
+      "sources": [
+        {
+          "name": "Portal do Holanda",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUk9CdXZKRllUZS0waVpuUHBOOW1YT3p0MERGUDNvcGZvQ1ZEazZtTmZnSHNsNVQ5b24tZHVOX2s1WGdtdU12M0VvSHJ0RDFLUTh1NVNRMmJ6UDdad21LT2dUVjFYTUJ1NGNHRTVVejNMV0lmdWVHbVVvNkU2OGhSYmZvLUlLaDFuZVRqYXlWb2tHSTVEOFI3NE8zR1dVckxBTFN3bEdSWWRRQkQ4ZnVnb3I2TEpiaHdENUdiT1lBT05WZFFlWWlXQ1J5djJybUJYNEk4?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia"
+    },
+    {
+      "id": "2a1d7dd710b0",
+      "title": "Candace Cameron Bure celebra 1º Natal como avó ao lado da família - bra1.com.br",
+      "published": "2026-12-27T18:52:54+00:00",
+      "summary": "Candace Cameron Bure celebra 1º Natal como avó ao lado da família&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXV5NHZadUdPTmlJQWN4ZjEtTHE1TmNUVFg1YU1QVE1KT2JlYUNGZUF3Z1QxRDRTT0wtSEpuOXhfTUhvVUdkb0kwT1V4bHVlZWYzRHhSa1NsMUU4Z09BaEl3U1RZbk5nUHRhTGE2YTJyZExOa3NBQ3dfNWJEQllsNWU3cVRCSFd1YlRVR3p3aVBxOEJTTzNmSzQxNno3TFUtTVl5YUdjVEVJdjh4R2c?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia"
+    },
+    {
+      "id": "9bc62645f329",
+      "title": "Bebê que nasceu de 28 semanas completa 75 dias na UTI e mãe passa Natal ao lado do filho com esperança: ‘O próximo com ele derrubando o pinheirinho’ - ND Mais",
+      "published": "2026-12-25T23:41:12+00:00",
+      "summary": "Bebê que nasceu de 28 semanas completa 75 dias na UTI e mãe passa Natal ao lado do filho com esperança: ‘O próximo com ele derrubando o pinheirinho’&nbsp;&nbsp;ND Mais",
+      "sources": [
+        {
+          "name": "ND Mais",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUtsQUZJb3B4SGV4X21JMEIwWG1UODNWcGRpZldzWllGdW5WcTdGclhkUkV5WldGaDQ3TF9tYWhBZHVCUVU3bjBVSnJoVDEyenQ4WHdLWTRDS0J5S3JQOW9UN2NUbU9EalUxaFEwcXRjbnM0SHU3NWdlVUFyekxiUQ?oc=5"
+        }
+      ],
+      "query": "pré-eclâmpsia grave"
+    },
+    {
+      "id": "cc10a029bc7c",
+      "title": "Réveillon em Goiânia: 26°C à meia-noite, céu nublado e sem chuva na hora da virada - Folha de Goiás",
+      "published": "2026-12-31T10:39:21+00:00",
+      "summary": "Réveillon em Goiânia: 26°C à meia-noite, céu nublado e sem chuva na hora da virada&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcnN5a20yRDdNYzVJZUFHQl9qa1Z0RmpKcnFjN0h1bEpQTWZ6X3NGaWNIVnd6ekdsWUFlR3Q2SURFaEFua2RQU2dpam1DYmc0RmJIWnhiR1dWT0tUaXFGVXI5aG44akRWUWdfbDNjRE5NblRPS2xwZ3dQWWR3WHAzdjJfZ212dGJLV0ZZUWFCSHB1eUlWak1NT0VwVFRDbXlDNWpjd0NQRFA3UUVsOHRoS1B4UkE?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "5dd170783a5b",
+      "title": "Dormir bem muda o humor, a memória e até as decisões do dia seguinte - Folha de Goiás",
+      "published": "2026-12-29T20:22:35+00:00",
+      "summary": "Dormir bem muda o humor, a memória e até as decisões do dia seguinte&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hajJodGNNTndydXgzaXQwd3U3WWphOTBtaGFHZ0QteWtnZXVqdUpxbGtkc2lteUd0UzVmLWlwN195MGpSWkVxNkg5ejN2aTV5YVFlRUxkSmdVSTFOcGtYSjVxTndBNVJmRUtSOVpqTzVLN0QtN2Zz?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "7945c06a74fa",
+      "title": "Próstata aumentada ou câncer? Saiba por que os sintomas urinários precisam ser investigados - Folha de Goiás",
+      "published": "2026-12-29T15:05:29+00:00",
+      "summary": "Próstata aumentada ou câncer? Saiba por que os sintomas urinários precisam ser investigados&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "d600eb4feb14",
+      "title": "Último dia do alerta vermelho: as 246 cidades de Goiás fecham hoje a semana mais quente do ano - Folha de Goiás",
+      "published": "2026-12-29T10:45:39+00:00",
+      "summary": "Último dia do alerta vermelho: as 246 cidades de Goiás fecham hoje a semana mais quente do ano&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmx3QnFsUy1VbjZ2OV9HY3EydHdTbmlUSF9obUtsLUc5ekkzdExoRk14a0dlMU1NSFFHQUo3Si1GaEctemh2N1R5VXh4WjhYbzFIM01LTkhLSEkwTTlGdDktYVkyMGhZZ01GQ3V6ZDNTRkdJX1ptLXduamUtaVgxUTd4Vkk4Vl81WUVKY1RRbjJPcEVkQTEwQ1cwckxMWnNOU29wMi1FZG9KXy1ZekJrUV9MZlNKRzFWZUhwNE9TUE5Zdw?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "5ae95605a894",
+      "title": "Ter uma vida bem-sucedida não impede a depressão: conheça outras verdades sobre saúde mental - Folha de Goiás",
+      "published": "2026-12-28T19:47:52+00:00",
+      "summary": "Ter uma vida bem-sucedida não impede a depressão: conheça outras verdades sobre saúde mental&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3FvSllidThwRDk3NWlhZDlHZlZvQ3RhdF9UQjM2UXN1YmdxbGZBcWRYVGRfaHVRb3NlbGo1N2pJR2pQbmRZY3hEX3dHZkQwVzlBSm1GWVdrSExFOEU2ZjFUbDVvaEEwemZaTzh0LW5kX3oxdjNNdENWa0lra0FFU0VDRWRoRmlINlFmTFlYbkJSVGwwZk1QTk83cTFMS0QwczRYbzZidzlibkJ3N0d2bXd4dFFwVzI2Sm93MHpTanVrdi1l?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "c58b9a5fc31e",
+      "title": "Onda de calor aperta em Goiás neste sábado: 241 cidades em alerta e termômetro pode chegar a 39°C - Folha de Goiás",
+      "published": "2026-12-26T16:12:19+00:00",
+      "summary": "Onda de calor aperta em Goiás neste sábado: 241 cidades em alerta e termômetro pode chegar a 39°C&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODdYNU9IZ1c2dGdTSFVBMTRseC1DXzJfNUE0UGVGU2M2UThWcTdscGxfQzRuYWpFZy1XODdVOTB6UFhDWFdEV3lYU1ZpTTN0UjlBOGhWTGExanNNQTRvRXRvTUk4RDdVNWdPX1lqbDI3YllsSlU3WW1oSjJtY0poZmlnVFI5MDU1RjV2eFVYM2Zyd09sbVhvSVdyTDJBWXN0ZW1iaFpSd0tKQWlzMENkQXpaeGpsdFA2c29rV2x1UFRWYlc2RWxiRnlB?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "28a5472d7c46",
+      "title": "Prévia da inflação acelera para 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta - Folha de Goiás",
+      "published": "2026-12-25T17:01:20+00:00",
+      "summary": "Prévia da inflação acelera para 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUZmaUo0SXVsdGoyQUpBOW43WUxPaS1UYXZMVDREQ28tNFhGcG1ienlWZ1Nrdzc0cmNSNWtVT1ZhR1MxUWdfdzV0QTlOc2pSNHNpY3AyWEhRSXJxRkUzckV2SUF2YkJLOE0wSDF6Y08wdkUtQzc0YkVRd3hsNXdwXzZtRVU0VWlZMUJaTGF1WTZaY3NaRExZRnZYXzhLN2xKblJoMUdhNGZmLUx2RnlQVEhVYlZCREszV2xtQ3hQaUU2QQ?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "053050ab8ea9",
+      "title": "Salário mínimo de 2027 é de R$ 1.743: decreto traz valor-hora de R$ 8,30; veja o que muda - Folha de Goiás",
+      "published": "2026-12-25T15:06:55+00:00",
+      "summary": "Salário mínimo de 2027 é de R$ 1.743: decreto traz valor-hora de R$ 8,30; veja o que muda&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmlaUDk2NERyWi1LVmpUWE03NUJLcGdFZV9hZ3FXRVZRTW5nS2VCUXU0bzlmV2F6aTh5dUdVZkRvbGlPUGVreHBvRlk1WWR5bERnOEJXV2FPT1d5VEtNc1NtbVJ4Q1dqTTEwM20xV0Q5NFc4U2puMlppekpCSVNqR1BSM2tDa0s3R0lmSGdpcm5GWlEtT0FJLWE3dWpZbzdRS2xhekxRNjlYcmxrRnlSVlZrYk55eFV4eXdj?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "3fa0a2eae7e9",
+      "title": "Conta de luz de janeiro não terá taxa extra: Aneel mantém bandeira verde pelo 4º mês seguido - Folha de Goiás",
+      "published": "2026-12-25T15:06:55+00:00",
+      "summary": "Conta de luz de janeiro não terá taxa extra: Aneel mantém bandeira verde pelo 4º mês seguido&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcUE0YzN3MmFUWk5Mc1lGM21zcURRcnZvZ3FxNFl0aDNQTDg2T0xYMjVQVXZVc1NEZUxGMDBFS25nV3lzOFFyMkJiSmpBQkZtREZHTkJ0TnNvSXF2VHk1RWJ3aHpUNUkzRXRzaFc5ZE5Cdzc3aDRwM3M5Q2t4ZnpOWlNoNHQtUmQtWEYtUkdTVGR4U2JycTAxeTRIVUkyQUhnaVkwbHhLWUIxaDhtaEFtcFVuUU5UX1VPdW5IUTdRbHZ3eFFo?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "f0ec1ccd6769",
+      "title": "INSS começa a pagar dezembro nesta terça (22); só finais 1 e 2 recebem antes do Natal — veja a tabela - Folha de Goiás",
+      "published": "2026-12-25T15:06:55+00:00",
+      "summary": "INSS começa a pagar dezembro nesta terça (22); só finais 1 e 2 recebem antes do Natal — veja a tabela&nbsp;&nbsp;Folha de Goiás",
+      "sources": [
+        {
+          "name": "Folha de Goiás",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOME1ZVkdveENZcDh6SnR1RlBUUjYyS3BTOEtlQ1pON2xPWkd1R1FVNnNCUEREQ0NYWWJZdTRzVldicVFVWTlRSzR5RnJTNjF3Z2RvWnBtM3pUV2lfRHBORUkxUWE0VVNVaEh1d1dsREtPdkZaYkREd1VlNGhUbGRWR3AybkUwWmNjZUZ2VTV3YmNVeXctaUp0d0tMSzZ5RFFYRnFZUDkzajJ1RXplbE1zN21uNXhvNDFobTlCdDZyb0FUVVludURsbjZWOA?oc=5"
+        }
+      ],
+      "query": "próstata aumentada"
+    },
+    {
+      "id": "16ba8719992d",
+      "title": "Juiz rejeita isolamento do júri e proibição de roupas cor-de-rosa no novo julgamento por homicídio de Lindsay Clancy nos EUA - Terra",
+      "published": "2026-12-30T18:50:00+00:00",
+      "summary": "Juiz rejeita isolamento do júri e proibição de roupas cor-de-rosa no novo julgamento por homicídio de Lindsay Clancy nos EUA&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEVPN3gxTDRjWlB4QUMxb2JCZERuTklNd19kOG5raGVBekpteDNwaUhfV081eVQ3NzBMMXJxTGgxb0xlTXd3ak9lc3l4LVJkTFhYZk5aalpobUVwTDVFR2JWcEZuZ3U5ZlRuUklxUzVlU0d6NUZiYXZSYi12dFdJN1hHenhleExxSUVreDZuYkwzd09aYUZmN1BrSDFwWDRQb2t4YVZ0MUNDNjdqeWhBWUp5LTVuaXlValoxUl9EMjloRnZ5ZVBwT0RQS2VvV1pNUHIxUmJqVWtaU0VRTWJLOE9sMmswUWprMzhCVlpR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQQUlQZC11NEY5MWZUeHRXWlNwNXFMMU1BOHdIOXpEeUR1RWhtcWJ5dTVRRGxXbHdpX2I3a0Nnd2E2RTJEbFhzcEtkSFJ6YXA5SDVGZnhPUEZQVW5lVmF2WkNSTHUxU3BUZFhfeW5pYTB2ZElCRlpVY285UXB2X18xXzFoUkdidXZUcjNvWXhobHgyQUI2cUxINGEzNWVPZXFuTXl2Vy1LVDJ3MDZuTGFmbXFTUnpxbjA4emx0WldyOFVsVnFEQkZLUTY1aTFfdmN4OXdQSGRJVG5senE2d0ZrV2hBSl9aU1NtcG9rMFRtSlhnUnFDYXIzVDlqbVA1anlPUlJlZWtIZ1dLLVVnaTZ0VXNtNFhsRzhnOGNNRFJ4SVExNGEzWkFENWtuZE1zanBYbVIySQ?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "psicose"
     },
     {
-      "id": "eb7a6872149f",
-      "title": "Ácido hialurônico injetado no couro cabeludo trata a calvície - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Ácido hialurônico injetado no couro cabeludo trata a calvície&nbsp;&nbsp;Terra",
+      "id": "dd97e7bf88e8",
+      "title": "Promotores pedem proibir demonstrações de apoio à mãe acusada de matar os três filhos - bra1.com.br",
+      "published": "2026-12-30T17:25:09+00:00",
+      "summary": "Promotores pedem proibir demonstrações de apoio à mãe acusada de matar os três filhos&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTUd5bjBTdVRXNDcwanU5NVZEMWZxRTFKT2oySW5ZUlJSVHdIYkJLb0ZlS1pQX1dhMG5jRXFPM2o0ajdrRHZ5aGxHOVlKU2xxZ2NnN0ozYkljbjBBVm1WLWx5X0txTE9NdVR0bi1JczRtNWRZX0FzYWFfUXFfY09zX1JrcFpVY25DbkE3TEotbEhDc0RwQzlfV3BJRTB4enF6REhEMHdzMDQxblg5WExZbFZCdDZlc0N4TFJCbnhhUm96eXR2ekllSFFWaUR6aTBkbFNxTmx3cUZmLVJSZl9XZWZLb0UtRUk0dGNxQWs3aFlzTkJDSmc?oc=5"
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXdyNzVuVG1iRUEtSG9HR21JS2RDN3huSW9sdFQwTURwN3dhUVdVbUZmZHJXSkstVl9lZ25qcEhNTk9vbVhIRFJ4UjFJYlA3OGNKMUd1Z3dVaTViN0RGbzBIS0liUUlVQmRRaDFiRDcwNlZLaEV1MUZQaFJkSVUxdWhYUkZYampQaDNqMkRiRF9YZHFlNGhkUnJ1eS0tazE1R1NELXJ3VHdnVGJlY3JfZkdyZU1VX1VQOWY2UF8ydWMxcGs?oc=5"
         }
       ],
-      "query": "alopecia androgenética"
+      "query": "psicose"
     },
     {
-      "id": "8e346d8aef39",
-      "title": "Homem morre após engolir abelha dentro de copo de refrigerante; saiba detalhes - O Segredo",
-      "published": "2026-12-29T19:21:12+00:00",
-      "summary": "Homem morre após engolir abelha dentro de copo de refrigerante; saiba detalhes&nbsp;&nbsp;O Segredo",
+      "id": "c14278ec6738",
+      "title": "Psicose política: os seis melhores memes sobre episódios nacionais de 2026 (parte 2) - Tribuna do Sertão",
+      "published": "2026-12-29T22:31:00+00:00",
+      "summary": "Psicose política: os seis melhores memes sobre episódios nacionais de 2026 (parte 2)&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
-          "name": "O Segredo",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1COW5ic09EVVZMLTQ4MGs2ZXM3WEh5LTMyenJyRUFWbFJISEJPbEpMNEdzNDFLUzc1Z2h0cGxUYnVLMDFjZm9uYU5pbTRITDhWeTZEdlBEdjZybU9qN3JMVG0zdTE3QnNIYXI1Tg?oc=5"
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMW1LclNKVEF0bWFqRFFuNmc3ZDF6SldRUmZtS2h0X3BoV3BNSVNDS3JXQi1uWmtLRXV3T0RVN0tGcGVlS2dIdmJPUzZMNFJrOEFETURvX3RRbkhoZ3VzZDh3MG16ajZ4LUpxSHpMb1hsYzBMdXNUWkdQX2ZWX1EtTXJ0NWttc0IyeVNxeWxCV3d5V05TV0NBNmlrUFdSOVBRVXRFRjNra3d6SjVtQlZMSkR5enJxN29Ld0RwaEVNRW5rVzJuY1FnWWNZeElRbUd0UXZEdVY5U2Y?oc=5"
         }
       ],
-      "query": "anafilaxia"
+      "query": "psicose"
     },
     {
-      "id": "47e08c6a9263",
-      "title": "Homem de 31 anos morre após engolir abelha que estava em copo de refrigerante - MZ Notícia",
-      "published": "2026-12-29T17:33:11+00:00",
-      "summary": "Homem de 31 anos morre após engolir abelha que estava em copo de refrigerante&nbsp;&nbsp;MZ Notícia",
+      "id": "ecc6c5b15f8e",
+      "title": "Psicose política: os 6 melhores memes sobre episódios nacionais de 2026 (parte 1) - Tribuna do Sertão",
+      "published": "2026-12-29T22:29:00+00:00",
+      "summary": "Psicose política: os 6 melhores memes sobre episódios nacionais de 2026 (parte 1)&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
-          "name": "MZ Notícia",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXB6TDdac2pzUmxvaUxpajZhakRtWmd6Q1hoc2RXMmd0WlQyQ2pQVXIxdTR2UDBRbTJiUWVFUTMyUzdQMlpEMVFtckNZUzJrQ3lETS1LM0Y0RFhtZkJkUVdlbHU3Vnh2N1k3SDc0eEQtVDlGcWxmc1ZMb05BM3hhNWNlZDlONFJ4bXpndUZCSUlJX1EzQjUtXzhUZmxjYmxHWmRSQmZ3?oc=5"
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeDI1aGpSSnJlZEp0bTgya1RFSm8xRU9sLUhrMk9TNk5wSTNleGVzQnY0VTVOWkpYVUNsUGx4QWlWa0ZoRzhaR2M3WDRzRDgtY2JXQVpxRFRiVkFmRFhwOFdRS2RDakFOYm5xSXJzVGc5SFJZWFE1VFZsUnlEWGpMLWJDYl8xM0IxVWszZFpUWTFyd1hOajIybDJPbU9yVG1qY0tqUjlsWGx6WXhBdHIwMmxJWnVMcjRzSEFYLVRLUjFhaWp6TTdoQ0xLQ1hoM21kMHRyVQ?oc=5"
         }
       ],
-      "query": "anafilaxia"
+      "query": "psicose"
     },
     {
-      "id": "c4b1c8a9935e",
-      "title": "“É importante sensibilizar a comunidade escolar, os profissionais de saúde e a sociedade em geral para a anafilaxia” - News Farma",
-      "published": "2026-12-28T10:58:00+00:00",
-      "summary": "“É importante sensibilizar a comunidade escolar, os profissionais de saúde e a sociedade em geral para a anafilaxia”&nbsp;&nbsp;News Farma",
+      "id": "a677927bd760",
+      "title": "Psicose política: os cinco melhores memes sobre episódios nacionais de 2026 - Tribuna do Sertão",
+      "published": "2026-12-29T17:41:00+00:00",
+      "summary": "Psicose política: os cinco melhores memes sobre episódios nacionais de 2026&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
-          "name": "News Farma",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR19xdDdOY2QwVUxsdGw5bi1sYXptZV9yRzdnODY3b2JWNjhwVnctRll3a3VrTzkxTGVHb1RTT25CUm9BbWI3X2poSTUxQnIya1pDUVFZcFMtNzFIczc3RmFHZlBsMjNMZC1heFNQc3FlOWFJbl9KWXBQNms2MTFIWmJOSkd5M3VCMVpXTnFua1ZQcGt6OUNIQWowZmx4c2ZfUzljbnlfZzV0M0ttSXNpamg3aS1YcG5TVnNOcE5XNjVoVm5fVVphZHpGeHBFUVhuRE5pWVIzUzRqZUd2ZUxUdk91T1hFMDhUVF9Z?oc=5"
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVC1DaWdtR2kwRU54X1ZNY0ctT29zSUZhdWdRZ3RqcG5BbHoydmQtSjd0UUVqdVdOOFF4akcyTDJFa2NJZUhnYVRQejd5U1FWdHpXLWVjWFU4aE1uMUxyNXd3SE8tTGpBVVhUZmhVZHdkSzRtRDBzcnRlbmI3UkJfM1NlVDlfdk5oREt4T0pvUjJJbm96MGZNZ1NtRnBQM3FpT3RkYXA4cUtxS1RTNFdYaDQxVzFjbTZ1UTFvalJwZXEzWmdROTJHekRTWVc2RDQ?oc=5"
         }
       ],
-      "query": "anafilaxia"
+      "query": "psicose"
     },
     {
-      "id": "c87e970b735f",
-      "title": "Teve uma reação alérgica após comer? Saiba reconhecer os sinais de perigo - Belém.com.br",
-      "published": "2026-12-25T23:00:00+00:00",
-      "summary": "Teve uma reação alérgica após comer? Saiba reconhecer os sinais de perigo&nbsp;&nbsp;Belém.com.br",
+      "id": "72ddb4e8fc55",
+      "title": "Advogados de Lindsay Clancy querem câmeras no tribunal em novo julgamento por morte dos 3 filhos - bra1.com.br",
+      "published": "2026-12-29T10:08:28+00:00",
+      "summary": "Advogados de Lindsay Clancy querem câmeras no tribunal em novo julgamento por morte dos 3 filhos&nbsp;&nbsp;bra1.com.br",
       "sources": [
         {
-          "name": "Belém.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3d2QzE3UkYyWnRrQU96OTMxUFVSaWVPbkozZ29vNUg4czJCdjdVaHg2OTdQb2o0aXlaYXh0dlFfSFFWaXVWYU1jZlh1WXdzSF9ZNHROTFlUR0VEcWtiWC13SjFWR1ZSUnQzLVR0NWpvOVh6d1oyZ05VYlBwUzV6NDFEZmFQTldK?oc=5"
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdUZXcTFjbWIzbXNESF9XQXBfYVUtcUNxbVRlVk9VbEh2VDZzS01DYUZyb1R6bVllRmR2UEY5WDltX3d4RHg5blRiLTZvT005bVVZRVpqMnNaSnpYSDVxUkFsSzNGLUctU054ZnZRLVNXTXRSWmpvSUp4Z1BpUlBTTFRDMmRjRHQwUnlQWWdjUXNEbkEzeU9XcE41X1lKRFRWMjdJYlZVTExQUVRuRm1XUzJvRFpxbzVobVBucjBuZ2RFemlwTVVOeGRmTWpSNWVGX0pRWQ?oc=5"
         }
       ],
-      "query": "anafilaxia"
+      "query": "psicose"
     },
     {
-      "id": "d3bf6ec11bab",
-      "title": "Anemia falciforme: terapia genética reduz 93,1% das crises de dor - Agora RN",
-      "published": "2026-12-29T19:39:00+00:00",
-      "summary": "Anemia falciforme: terapia genética reduz 93,1% das crises de dor&nbsp;&nbsp;Agora RN",
-      "sources": [
-        {
-          "name": "Agora RN",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlGSzNPLWd2OWpfSURCOXRMWTRFU0RWWExoR0hFakJRVDduMWEwdXRUNEdfWWFoZE5aeUFkMDMzaE1sOF9CaE9aUVp4ZlJacVRKbHJvaTQ3bnRvQjFMSm15dmVFdHNxdmh4UWktbGNNZDNZZ0lTM2NVUW1GY2s0dQ?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "35bb864db2b5",
-      "title": "FVS-RCP disponibiliza 19 painéis com informações sobre a saúde no Amazonas - Portal do Zacarias",
-      "published": "2026-12-28T19:04:00+00:00",
-      "summary": "FVS-RCP disponibiliza 19 painéis com informações sobre a saúde no Amazonas&nbsp;&nbsp;Portal do Zacarias",
-      "sources": [
-        {
-          "name": "Portal do Zacarias",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEpwcWN1TkJfZ2wxdnpuOE5RLWs0VXp1dlJmcTBIQU1MYkFUbnR0SEtVeGkxU0k2azJaYUMzcFRKYU41U3BCRkhVVjVRLVRCNTJDdVAycXhfeVk3MlE3YzV2UDl1VTRpRExkRHBtQy1GZEo1TDZoT1VVUXRuYk9xWG5VTm42YzA2NlU1bEllRjgyUHJ5MHFlcTBZdHZCTnJhQmhtRGwwUC0zWlF4VnR5aG5ZaTkzeXZsMUNneA?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "0887db8ad481",
-      "title": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias",
-      "published": "2026-12-27T18:21:28+00:00",
-      "summary": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro&nbsp;&nbsp;Terra Brasil Notícias",
-      "sources": [
-        {
-          "name": "Terra Brasil Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "54847fb3a355",
-      "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo - O Cafezinho",
-      "published": "2026-12-27T06:00:00+00:00",
-      "summary": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo&nbsp;&nbsp;O Cafezinho",
-      "sources": [
-        {
-          "name": "O Cafezinho",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2EtVk9ZTTFEOGlvWmM1X0V2M2tCb1BJWXhPQkwtdU9lWjBTOGNMTllBRUpRbUcwT1drbXYyZko2NW5NR0tTVGVQSUtodUUzSWhvakZiSUJhTEw0TENBdzgtOTg1blJ0UzczbFN2ZktkZWpmVUlCN2M2V01pbDR0WGZKOHlvNnR4M2hTZnZPSGF2R2JHU25taTdTWXhpZ1lsNGdRM2dB0gGrAUFVX3lxTE5IVWp3U2xrOHVxNE40VTNROE9HdDl0UE9uS1N1Y1B2NTF3NTdXWjJKdFgxZWF3b1FQQ2NSOEhWcUtVWkF3RlVsUURxYUZrY2w1YnJpaTZ3dWk3QlQ0OGZBUnVXN1RhY2RaMFIwSVJ4Tzd5cGctanRVSW5KbzNTQlE2b1UtQ2FlNlRaWGxWRGpEanpFeVItMWdlVGlQR3Z4ZWFUVlVXUzI5c1ZTYw?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "077e75a80d3a",
-      "title": "Terapia genética deixa pacientes com anemia falciforme anos sem crises de dor, aponta estudo - Portal do Zacarias",
-      "published": "2026-12-26T13:36:00+00:00",
-      "summary": "Terapia genética deixa pacientes com anemia falciforme anos sem crises de dor, aponta estudo&nbsp;&nbsp;Portal do Zacarias",
-      "sources": [
-        {
-          "name": "Portal do Zacarias",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHVkRVdnamU0MFBtVEFiMGctZnIzMnYzV21hakE1MlRJOVRfMHJyVVRHeTQtWmZxY1NQRkp6eG4xZ2NiaUdBOXNmelFWRHM1MGRnU0pBMk1xQ1NXNlVkMW9TR0drd3c1Sm9udFcwS0kwRDRRWkdQeWxoY1ExbkRtcERsQ3E1ZGttTFJiaFcwbXFzZ1NRdEpkWjExWk5yZUNaTkZuWkhtckx3M1AwNkxkb082SUR2dmlaS1NPQWRrLUFGQ0NvRHRCRlpCNmd6b1lTUWFHZw?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "82317c80a1ef",
-      "title": "Terapia genética mantém pacientes sem crises de anemia falciforme por anos - Metrópoles",
-      "published": "2026-12-26T12:57:00+00:00",
-      "summary": "Terapia genética mantém pacientes sem crises de anemia falciforme por anos&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcW9DQWFiRlFraHZULVNXdVRoSlJJSnlvY1dlN1FTb1ZPMWRadTc4ZWtNNmxIczZvdWdoVUZ3dWp3Tm1OdmdVMFBlazJYZVhrY3QyYUZCOFBpVzZ6YnAxSDZFT0ZxcFliUEdOYmd3UGxZbmVxQWVfeV8zTGpsdWh0aEZiYVcyQlRDUDRka2REVTJnX2toRUZORjhpSXBVaVJxNWdhQXc5aldubjg?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "8466175c91a7",
-      "title": "Advogada e jornalista Sílvia Pinto de Lara Resende morre aos 92 anos - BossaNews Brasil",
-      "published": "2026-12-26T03:09:08+00:00",
-      "summary": "Advogada e jornalista Sílvia Pinto de Lara Resende morre aos 92 anos&nbsp;&nbsp;BossaNews Brasil",
-      "sources": [
-        {
-          "name": "BossaNews Brasil",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkYwTVZnRlhXWU5yS3hNYmYyZFpyZEZiQWhVQlNsR090ZUQyTnlpV1FYTW5hbVN6WklaN2xhcWRVSEc4ZzdQYzlyWUZ6ZWxwd3lhM3hFaWxjNWs5N1E3MXlEX0VGSUYyQVAyb3hfd0ltMUdvcVRTNlA5eng3ZmM1ekwxLUxqZk0zeUZnWXJLdnhaYmRYcWtkSXlB?oc=5"
-        }
-      ],
-      "query": "anemia falciforme"
-    },
-    {
-      "id": "bea08559bd14",
-      "title": "Relembre 8 nomes da cultura e da luta por direitos que morreram em 2026 - Alma Preta Jornalismo",
-      "published": "2026-12-31T10:30:13+00:00",
-      "summary": "Relembre 8 nomes da cultura e da luta por direitos que morreram em 2026&nbsp;&nbsp;Alma Preta Jornalismo",
-      "sources": [
-        {
-          "name": "Alma Preta Jornalismo",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG9DUUlMYXJrbmVvT1lPX01vSHFVREFQYTJaZUVEelNOYkRkczZZRkdxRGRObllhbkV1MVRsSGtnSkFFNF9DVVZVOFJZTTJ3MXp4VEhjYjhDdEJ6OTlGbExJQ2QwRVZVcWdYUjA0aDB4X1VjS0daRlE0cjcxakdhN1NGWndTRkxTVGZrY00wUDdHdw?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "a0971d3735fa",
-      "title": "Trajetórias interrompidas: quatro artistas que marcaram a cultura brasileira - Fato Paulista",
-      "published": "2026-12-30T10:32:58+00:00",
-      "summary": "Trajetórias interrompidas: quatro artistas que marcaram a cultura brasileira&nbsp;&nbsp;Fato Paulista",
-      "sources": [
-        {
-          "name": "Fato Paulista",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1VQWnowTWRlQjZZNEdxejFHZ1Etdm8tdU5xeTlsdEtfZXM4RkRMeHF4S1FSOE1PU0xWaW9WVFVGcVkwTkg1dWdzazRxem1zWmJsdnF5RzVhZlN0d1FVZ3JMMkxmS2pBVDNyTlVTT2VKZDYzM1JxOVd2QnZCdkJ5ag?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "595d0cd02e11",
-      "title": "Resumo de Amor Valente de hoje (28/12): confira o que acontece no capítulo desta segunda-feira - Portal 6",
-      "published": "2026-12-28T18:30:17+00:00",
-      "summary": "Resumo de Amor Valente de hoje (28/12): confira o que acontece no capítulo desta segunda-feira&nbsp;&nbsp;Portal 6",
-      "sources": [
-        {
-          "name": "Portal 6",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWpRV0hzazRBdjRvY0ZheDhlX2xPN3JjanBocFJhMkJGRERCSUtRTXg0NVlYZlJ3M1hfSHNIZjdjNmFhRnNTOFF3a0pqMXN3eXZMdXJ4LVBWLXdyNjQtbW5wQVZuQV9iZEtoTmkxY05xVXo0OXk5c2tibFlUNlRVNzNBcTg2bjljTXBCSWNRMXR6azREb1k0MDV1dnB4VjJIeDdZR1BNQThlS281Mmp0TW5XYmp0V2R3T2l3RFJTXzRuRmxD?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "585aa6b5ad19",
-      "title": "Ou morta ou com sequelas - Universal.org",
-      "published": "2026-12-28T01:59:23+00:00",
-      "summary": "Ou morta ou com sequelas&nbsp;&nbsp;Universal.org",
-      "sources": [
-        {
-          "name": "Universal.org",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WU0g1My13QVdwa2E3OWRfeEwtUWM2TnZ4cmF4bVBUZVNIMFJFRDNreVFqZFdfankzbDBnQjFrYUJLeklFT1lJR1hKcDVvcHNObzFnV3BScW9SSUxKa2RpVXRqV2piall3QkM1cnRfWW1ScVE?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "eb0f676539d3",
-      "title": "Resumo de Amor Valente (28/12): capítulo de segunda-feira - Portal Alta Definição",
-      "published": "2026-12-27T22:45:00+00:00",
-      "summary": "Resumo de Amor Valente (28/12): capítulo de segunda-feira&nbsp;&nbsp;Portal Alta Definição",
-      "sources": [
-        {
-          "name": "Portal Alta Definição",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZER4aWtSU18wMU42eURtMzJoanZ3ekwzU1hIS2tlWGcyX2QtX2RndEpHLXRmcG1Pd1FIeGZJN3FpRVhHLXlUY0NJWVFXakNUY0NrejVrVWtuQWMxVm5KcVozNUVjWmE4SlFndXp2MjllOHIzZ0hDWHVuNUpZZWdBS3JOckgxdWxRMUVwMy02SHE?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "2ee97a92a8d5",
-      "title": "Amor Valente | resumo do capítulo de sexta - 25/12/2026 - Jornale",
-      "published": "2026-12-25T03:05:21+00:00",
-      "summary": "Amor Valente | resumo do capítulo de sexta - 25/12/2026&nbsp;&nbsp;Jornale",
-      "sources": [
-        {
-          "name": "Jornale",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONy1BZy1WaVJZS2ZUVjBjU2ZCSGRxaS1ic3kxbzNJRTZJNnFPRkRLd3hsaEtjTkVEczc5VDd6NTdtMk5FX0pNenAxeWM0cFhpUjZ5c1NBcS1YZldXV1ZZZ2lEaGJuN2hLdnpWN0loRE1LYjNlSTlTSG5tRWNPQ192QW1maHFFcXBVRkxfc0w1VDNjQQ?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "91b89e8037ff",
-      "title": "Novas técnicas favorecem cirurgias menos invasivas em idosos - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Novas técnicas favorecem cirurgias menos invasivas em idosos&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS3JVdWhtYWZFbHA2ZlBIX0xWU2FoNWFKbTRqZDdfQktMNnZhWXZ4MkNKWFZRZklLa0QzM3ZyZGppSU53NV96WEVwMjlFaWpYamVsdkJsbk40dnUtRXFTa0FKaG5NdU9wS19DcXNibzlTZ3BkVFlSUUlUWU5oeWd4eHNnM3R3bzE3VjRWT200UzNXaWtDZnZyVWk0MVp0WjliMGpGYWFTX1phWUE2RTFaa01PWDVpaUx2SU9GWDRJQUNMQUwxeDAyaGphN3JoYXZkdUlDX3AyRDkyR0MtUEx5ZDFhcnJSOWhUWU80ZVhCMUtCMlFw?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "533deefab3d9",
-      "title": "Amor Valente: Resumo dos capítulos de 28 de dezembro a 1º de janeiro - TV Pop",
-      "published": "2026-12-24T20:48:00+00:00",
-      "summary": "Amor Valente: Resumo dos capítulos de 28 de dezembro a 1º de janeiro&nbsp;&nbsp;TV Pop",
-      "sources": [
-        {
-          "name": "TV Pop",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHBMeGluYWhQNnMtU1ROY05oUjQ1a2JUMEdHbVY2YUpkMEtKek92UnZCUWRPZEJZOFhhWGdDWUZncGNIa1BaNkZYaFFRQUxaZGlNd0c2U09lTTkxWnFVUXpVVHJ5RjEwLWtQbEZjN2djZmRTQnBsc3ljOHlpaE0wZDU1T01NUk5fdHVRa0FqX1NMSGJaQ3VENWJvcDhVMHQ0cEE?oc=5"
-        }
-      ],
-      "query": "aneurisma cerebral"
-    },
-    {
-      "id": "be615532167f",
-      "title": "Câncer de boca: padrões imunológicos podem indicar lesões de alto risco - Afya | Home",
-      "published": "2026-12-30T18:00:15+00:00",
-      "summary": "Câncer de boca: padrões imunológicos podem indicar lesões de alto risco&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "eccdd6d6c95e",
-      "title": "Câncer de tireoide pediátrico de baixo risco: estudo comparou técnicas cirúrgicas - Afya | Home",
-      "published": "2026-12-30T17:25:15+00:00",
-      "summary": "Câncer de tireoide pediátrico de baixo risco: estudo comparou técnicas cirúrgicas&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "dc8452298e43",
-      "title": "Microbiota intestinal pode auxiliar na identificação do câncer colorretal - Afya | Home",
-      "published": "2026-12-29T20:07:18+00:00",
-      "summary": "Microbiota intestinal pode auxiliar na identificação do câncer colorretal&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "22a334d1044a",
-      "title": "Helicobacter pylori: Como erradicar em pacientes com doença renal crônica? - Afya | Home",
-      "published": "2026-12-29T19:51:40+00:00",
-      "summary": "Helicobacter pylori: Como erradicar em pacientes com doença renal crônica?&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPem1QN2tXc09STUpyd2EyWUdSam43VmUyRkxsdWtpOUVMeUltaE9nckhCZ2tCckRKdGxWLUNMNEtsUzZXUTZDcDhMZ21RRFd6dEtzUUhzU21WaVNHRWtsa3Znc1J5NWMyVXNBN2YzcXJQVlhjZUhVUDdaZ1gtR3Q0LVQ5akVVdkNQMnJnZnN3MFV2VGlydGtmNTU0b09feDN6TldmaWxfT091WEZHcFY1eWtRUE4ybVBX?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "5f978edf5ebb",
-      "title": "Estudo questiona quimioterapia no câncer de orofaringe - Afya | Home",
-      "published": "2026-12-29T14:16:32+00:00",
-      "summary": "Estudo questiona quimioterapia no câncer de orofaringe&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE4xNmdYRFhPT09GMWlOeE5FbG8zTnF5V1NEa2JRMTZ6dVRKNi14YjJsUGRvTFlfUnRwTnJReUY2T2lEOWI2alpmS0hkU3NNWXBkQ2ZzVnlSd2xPbjY2b3NRRE5RLXh2SDNaR3YxMGx4TF95RkRyQWRyTnRFT09TNVVFOUNQbGVYaEY2WlFYbm5EWDVZM2c?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "634687405fa6",
-      "title": "Calor interfere na ação de medicamentos e exige atenção em idosos - Afya | Home",
-      "published": "2026-12-28T19:20:17+00:00",
-      "summary": "Calor interfere na ação de medicamentos e exige atenção em idosos&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWl4WENQTElqLUdTUVd4SURpbExxbHJlVzhSVTZRb2c5alpzZVg3eGVlZGxZaTVhUzYzQllxc3pQZmk0WUh3NXlfN1VQQnJfeF93QkdkQzdNUkpXLUpnWXE3LUhxbUx4MXhOaVdqM09abUNyYXEzUUYwQXZRclZJaEh4ZGg0SGdUeC1yTHVLWTMtYk00NVkzbzJBdjNUQTQ?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "0c6dc026fd34",
-      "title": "Consenso orienta PET–CT com PSMA no câncer de próstata - Afya | Home",
-      "published": "2026-12-28T16:41:56+00:00",
-      "summary": "Consenso orienta PET–CT com PSMA no câncer de próstata&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXIxa1ZNcy1JSmd3Q3hjN0NsZmZ1ZzNVZnotRUJOY1pkOFpTRUYxQW5PSmJSLUxBakhSUFNwS3dUazRieER2TTc2TVZIdTJNZFljY3Y3ZEJkbjhlRDBCVFJUNmxBaDB3Nm1MM0NBR25RVWpxUXV6Mk0xbUZYZnp4VGpER1d1clZKbVRSbXJsSlJHcFVfMHc?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "70dfc07d42af",
-      "title": "Keytruda: Ministério da Saúde negocia desconto para ampliar acesso no SUS - Afya | Home",
-      "published": "2026-12-28T15:55:14+00:00",
-      "summary": "Keytruda: Ministério da Saúde negocia desconto para ampliar acesso no SUS&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2FtQ2NyZENfQnB0SkNhUmF4aGpHMTRPNGFSS0tzUHZuZVFnR3p3VUliTHVwd3FDSWtQOGJZbndvd2FKb0VPTDgtcHZGRG9EUE5WZzBMRmFrXzVlamNrZ1pPUEd0WVVHVkJOMlp1TjRreGFxUWdmem1RUHRBUTJmdFYwMEVrSEVJR1NHVU95alNmbHdzbGdJbWxkYmtwV2ZhZXRaSlJVS1J2ZUFObHc?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "c6df71a0b3a3",
-      "title": "InfoGripe da Semana: Boletim aponta alta de casos graves de Covid-19 em 6 estados - Afya | Home",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "InfoGripe da Semana: Boletim aponta alta de casos graves de Covid-19 em 6 estados&nbsp;&nbsp;Afya | Home",
-      "sources": [
-        {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wd1pFVGt1bXVtcXFIMkpzSTF6S2tlRXgwYmxmQ1ROMHB4T2hwR0ZHeGZJa2V6LV9sd3pCR2ZPQ05xdnZPZHRRd3Jwbk05TU1pZmJ2bDcyUmtOUWtTY1F1NFRB?oc=5"
-        }
-      ],
-      "query": "aneurisma intracraniano"
-    },
-    {
-      "id": "1165fc61badc",
-      "title": "Faça estas perguntas a si mesmo e diminua a ansiedade ao longo do dia - Fast Company Brasil",
-      "published": "2026-12-31T19:05:37+00:00",
-      "summary": "Faça estas perguntas a si mesmo e diminua a ansiedade ao longo do dia&nbsp;&nbsp;Fast Company Brasil",
-      "sources": [
-        {
-          "name": "Fast Company Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnllUHk5TEV5QlpqVWRWaWItaXFTNDRBMm04QVlfY0NSQUdRbWFyQmxXbHMzVFRyRXlza0t2Wm0yTFBINVZvcXBIUVZoaXJOTGtxZk1RcGoyNC1lUTU1QldvVjV3M0M4UE10RnVXU3FBU3VqRGVNZzhmV0dMY2NISE54dE5iQnpQckhydEpId092U1R4YkJUTEdkWmpjQ0NiYlBaZmZnNzlQWmxaeEw2V05SSTEzUQ?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "07ee1231070b",
-      "title": "Fogos de artifício podem provocar crises de ansiedade e estresse em pessoas e animais - noveen.com.br",
-      "published": "2026-12-31T13:49:00+00:00",
-      "summary": "Fogos de artifício podem provocar crises de ansiedade e estresse em pessoas e animais&nbsp;&nbsp;noveen.com.br",
-      "sources": [
-        {
-          "name": "noveen.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVW80bGlmempRWkVHLXJham9fU19RdFRGNmI1NlZMLV9KaFZZZzlSRm9NellIcUFvM09nQnJsSzdYMkkxQ2MtVEF1ZGpsenJQcE92STlFOUFrZDBRT2pHdjdRMFktQXQzbTNZdDU1R2p0aUJlM1VrS3AtVm1NRnZNaXBGOUFjUTVBQUdiSkVYQ084VnpPSnZxeFB5REl2c096MHVEYTBfVFhJa3pWSDEwbDFtemFJVXNPRkVGSkh5MjM?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "4d867bceb8a0",
-      "title": "Como planejar metas de ano novo sem cair na armadilha da ansiedade - Fato Paulista",
-      "published": "2026-12-31T11:43:55+00:00",
-      "summary": "Como planejar metas de ano novo sem cair na armadilha da ansiedade&nbsp;&nbsp;Fato Paulista",
-      "sources": [
-        {
-          "name": "Fato Paulista",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHbmZ2aFFoWW5HSDR0VURCVm43Z1ZSUEV5aGZVWWhUOXprZ1ZHaFAwRG1pZlBFRm9tLTdHakVheHgtN0lyLWEwenhoQ1RGQTJRM2VNVTJhUXpZR0hJRU5yTDBCVWZFUldj?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "c19a3db882e8",
-      "title": "Sete estratégias para tirar as metas de ano novo do papel sem ansiedade - VEJA SÃO PAULO",
-      "published": "2026-12-31T11:22:36+00:00",
-      "summary": "Sete estratégias para tirar as metas de ano novo do papel sem ansiedade&nbsp;&nbsp;VEJA SÃO PAULO",
-      "sources": [
-        {
-          "name": "VEJA SÃO PAULO",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0tfT0RmOWg5TkM4S3BoeGR5YU5sUldxMHZwOGQ5V3l4dUdTQ0JnYlpmMkt0QUhxeTA5QXFfblRZbXpHb0NCM1lIdDJ2djB0anZzYU1WTjhWY3d0eUxRVDVjWVNmcjBKcXRmbDd6UWdaMHZXZS1IUTJjQ1gxNW1XSWxwXzJQYS1Rak14MGZrdjFFeUtub3JHeWYwV09IQkFudGpnOU9TbHBESFRG?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "63b90b202fcd",
-      "title": "Fim de ano: psicóloga explica por que a virada de ano desperta esperança, ansiedade e cobranças - O Tempo",
-      "published": "2026-12-31T10:54:07+00:00",
-      "summary": "Fim de ano: psicóloga explica por que a virada de ano desperta esperança, ansiedade e cobranças&nbsp;&nbsp;O Tempo",
-      "sources": [
-        {
-          "name": "O Tempo",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeng5R1pnZjRFckFYcHNlYW41bWhmblFWUFdvUUVwMWo3bW9wTVlVNUxja045bjlCT0hQUjBseG10Z2c5RGRMNDdYMzF4MHBjajVhRVE0c09UdVRxRzU5ckVuN20zNFJkeVFTbGt4QXRta2VUNzFBT0NwVXNMdzNZZExHRS1Za09yQ1J6RzFHdng4em55VEw3dF9TeUxjcFozQnNsRWR6ZlNBVF9lTFJPa01xU2U2RS0xcXNyakI2cjExZWJjYmoydlI5N0NfNk9mb3YyRmlxRQ?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "fd01b1e9c208",
-      "title": "A comodidade vem acompanhada de ansiedade. - Vietnam.vn",
-      "published": "2026-12-31T09:48:21+00:00",
-      "summary": "A comodidade vem acompanhada de ansiedade.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kbnpndmVKOWpKOXE1YWk1RmdJXzlwaEM0QkVDeHZLUFJWM0UyNEF5Yjg3QXlWdEVOZzYteTFKSVFrQzhBRGl2UUljU2FpR09Ua1V6a1hDWHJqT0pFVEZObS1ibjk?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "474563c5bf0f",
-      "title": "Oito dicas para controlar a ansiedade durante uma apresentação - Super",
-      "published": "2026-12-31T09:04:53+00:00",
-      "summary": "Oito dicas para controlar a ansiedade durante uma apresentação&nbsp;&nbsp;Super",
-      "sources": [
-        {
-          "name": "Super",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxc9IBvwFBVV95cUxPZFNzVWJPMmE3X0pLaktyc1p4Q1hPWnlUMUc1dFBDT1RJMTJMWnhkZzFUbUk0TGZKcGxJYUNlMEozbWIzYlQ5RjZXX3RrM0NBWUNmejdCcEtwQ05sRExiXy1YVzBibmJNUnR6NDY3cnprMHNUNjBvMW55YzFPMENUY2JhSmtZeXhiSFBGUnFhRGl6cXRBSmlNZmtmVDhfc1lHOEk5XzJ0ZjVwcEd6VC1yV2ZXbnY1V3BnX1pSU2Qxcw?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "9a37cad0a57e",
-      "title": "Atividade física pode ajudar a reduzir a ansiedade - Jornal Bom Dia",
-      "published": "2026-12-31T09:03:00+00:00",
-      "summary": "Atividade física pode ajudar a reduzir a ansiedade&nbsp;&nbsp;Jornal Bom Dia",
-      "sources": [
-        {
-          "name": "Jornal Bom Dia",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNkxaSlVOa1hfTG1ZMDV1b3hXM3FVOEhGby1PS0VtRzRCWVJJT01KRzdKLWh6ZlItYlI1V0JaRnNOUzVNWFlObnN4UEk5U2dTcUExcVQ3YnRLczR6OWRXTnRGSnJHUEktclcybFk2YUQ5akpmZlh5QTd2c1Y4WUVGcHlZNG5URC1NZTJHLWVWdHd6d2c3Vk1qUkhMQmQ?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "038562066bea",
-      "title": "Ashwagandha não pode ser usada contra doenças; erva é proibida no Brasil - UOL Notícias",
-      "published": "2026-12-31T08:32:00+00:00",
-      "summary": "Ashwagandha não pode ser usada contra doenças; erva é proibida no Brasil&nbsp;&nbsp;UOL Notícias",
-      "sources": [
-        {
-          "name": "UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM0NJaWg5YUtuN0xTYkhYRDVMOWgzSmlYZlBKMk9JTFVQOXhIV01sWEtSbkNkN3hHNEhOeGk4MmFCR0NyRkhMdm9zaWs1Wm9iVEN5VkNad3Bkakw1RXUzUjNPbkdTZHJoVEtHSF9aYmJ0VDl1b0Fud2x2YjhyYl9JMUZPeE1EbXlZUE1wejB3V29XVVQ4NjA2MzZJdkZ6My01ZmpEbXg4VC00a0ZhU1RsTFdpdk11ZTZtbHc4azFZQk9RWlZERnhJTnNZT3FGYUVabm56TjlsRQ?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "46a077d13250",
-      "title": "Saiba como lidar com a pressão para beber no fim de ano de festas - TNH1",
-      "published": "2026-12-31T01:12:00+00:00",
-      "summary": "Saiba como lidar com a pressão para beber no fim de ano de festas&nbsp;&nbsp;TNH1",
-      "sources": [
-        {
-          "name": "TNH1",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzRTMlVGYWNpLWhUU1M3LVJveE1nc3I3WF9DZ09NSzh2RWVKd1Npbk1sZGJwd3JLdTRfRnZuTHJDOC1EOGVZcU9pZUJ4OVp2M0lla1oxUUk3b3lnSXBkREt1SnVPUnFJN3Jsclo1elR6X2ZwWUFCRGJmcHBvb1E3a2Ntb19yQVdlX0tpUkhKVHQ0VktES25xTk9ocUVwRjUxY1FVbtIBnwFBVV95cUxQaXZqVUNmQmZ5SnBqNW1FbHd5Zmk3eE5xWFlYeTMza3o4VXhkQ2g5M004T2NPZ0QyUDVHLUdFOFp4ZWVGWEZlR09RU2JxRzUzTF85c0JUbWRqWDVVQTg5ZTdMWnhjcE94WXpSVUhfYkZRZjdlOUdzam96eWhPVm1sSGIwa1h5elc4UFF1eXdya3dHbHd0MEp3UmRJeVVkWG8?oc=5"
-        }
-      ],
-      "query": "ansiedade"
-    },
-    {
-      "id": "fd45af227132",
-      "title": "3 mitos sobre o impacto do verão nas doenças reumáticas - Guia da Farmácia",
-      "published": "2026-12-31T17:00:29+00:00",
-      "summary": "3 mitos sobre o impacto do verão nas doenças reumáticas&nbsp;&nbsp;Guia da Farmácia",
+      "id": "78c95627aa91",
+      "title": "Psoríase: novo medicamento pode mudar o jeito de tratar a doença - Guia da Farmácia",
+      "published": "2026-12-30T17:00:27+00:00",
+      "summary": "Psoríase: novo medicamento pode mudar o jeito de tratar a doença&nbsp;&nbsp;Guia da Farmácia",
       "sources": [
         {
           "name": "Guia da Farmácia",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbzJzTzh5RU43dm1MWmRmUWNHczJVWFctam1jS1ZqMHF6VlFBQnZsN1pDZm1PMk1LRXFzNTV2NS1raWhuUGZkeWpsWFVwZzNEbGY4UXhTMGY2em1vcnBvdnFwNDd5aTBISXhFV09KR3JwLURoYlYxZHotQmttbmRDTjVVQTNRN1U4VFVodFJsNA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXVHYW1tbU5xandLWTFhdUN6VlNraHpmdVJZbHNSa3pNeG9DQVpjSC1WeUdqMmRCWUtQNGVVX0FEWkVaMWdNVUZ5Nm13cFdnVEE0aE1KWGEya2lJU3pVYV8zUnR4MXFzVS1vc2kxYXBQNUF2YVVIZnRpMTNnRXNTWlhralJzay1ZOVBiRk5haGI3eFpMeDFZaVd3?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "d2e22e24744d",
-      "title": "Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia",
-      "published": "2026-12-30T13:12:21+00:00",
-      "summary": "Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo&nbsp;&nbsp;Olimpíada Todo Dia",
+      "id": "695bf0f8c844",
+      "title": "A psoríase é frequentemente confundida com uma doença rara, o que leva a alertar sobre as complicações decorrentes da busca por ajuda em diversas frentes. - Vietnam.vn",
+      "published": "2026-12-30T15:44:44+00:00",
+      "summary": "A psoríase é frequentemente confundida com uma doença rara, o que leva a alertar sobre as complicações decorrentes da busca por ajuda em diversas frentes.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Olimpíada Todo Dia",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWExaMHZTdGFLQWFzSl9BTDNCZU1veHZSQ0NLNlYybkJkLUFmRzFjeWo2NE9vUDF4c2k4RU45N2lSaS1sRE9KbHVyVXh5Um4tWGNsREpYcnFlSVBWM2Vpd3duZVBBd3lyd3cwcHFMekpNbFZrYzlyazFaV0QtZE1zczlOZ3FfbzZYcGQ4Vjh1eEtPdUE?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "d84e84f94ec1",
-      "title": "8 ingredientes presentes nos alimentos que podem causar inflamação no seu corpo, segundo especialistas - www.jornalcruzeiro.com.br",
-      "published": "2026-12-29T18:30:00+00:00",
-      "summary": "8 ingredientes presentes nos alimentos que podem causar inflamação no seu corpo, segundo especialistas&nbsp;&nbsp;www.jornalcruzeiro.com.br",
+      "id": "1c960db8ff11",
+      "title": "Ampliar o acesso a medicamentos biológicos para pacientes com psoríase. - Vietnam.vn",
+      "published": "2026-12-30T11:13:41+00:00",
+      "summary": "Ampliar o acesso a medicamentos biológicos para pacientes com psoríase.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "www.jornalcruzeiro.com.br",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY1FoekVod3IxYU15a2RDSE54dG41dkZZMGZOdUl6ekFqaWZlYTh0YzRTLXV6Q1luRk91Q2NGa2wyZzhZekZRdXhjRUJ6bzJ6SGJDQkZJV3B1alZQekZTVVdYcXZVbURaS2RheExFVExLSUJfV0s2bjVSU3BGSDhURE9lWEVfNzZQQmFjVk5UUnhLQzBFM1hFdG5aY3R5eEstRENpTlo4NmxZQUo3VU9Rcmp3SE5RQ0lkMENQREZWZkJVVHZXcGVteGItVUlNcDM1Q1d5Y0w1MHl2RHdUVUR6cWtqUlQ0VHh6QWR6RThwbDZpc21M?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEhpSmZMRC11Ym9tUGRraFFxa3FzTDljRldxN2dwUWRDcXA2anNoUnBRRERDcWUySkktQzI2V0hjZVFHdDNZTVMtdzlCUnRRdUUxWE8zVFpVNS1rVERyaFdNZGRaNEEtcGZselk3N2VVNm96NVYwdVRhbHJSR1plWFBHZTU0U0xOZXUyYUNINV8?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "169fe67f15b7",
-      "title": "Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária? - Terra",
-      "published": "2026-12-29T15:00:00+00:00",
-      "summary": "Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária?&nbsp;&nbsp;Terra",
+      "id": "e3cece2575f8",
+      "title": "Psoríase: desconhecimento sobre a doença ainda alimenta preconceito e isolamento - 33 Giga",
+      "published": "2026-12-29T17:05:26+00:00",
+      "summary": "Psoríase: desconhecimento sobre a doença ainda alimenta preconceito e isolamento&nbsp;&nbsp;33 Giga",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5"
+          "name": "33 Giga",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAydGJHdU44WXVGb1A1bXNpb0dYRldBMXc5Q2t4MC14MmxfTjZSbTJQQm9OdVNZSDZ4dmV6QThTM1l6eDJL?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "dfdcac1386ae",
-      "title": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes - Portal Tempo Novo",
-      "published": "2026-12-28T20:10:00+00:00",
-      "summary": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes&nbsp;&nbsp;Portal Tempo Novo",
+      "id": "d5fc11ab9f94",
+      "title": "Anvisa aprova insulina de aplicação semanal para adultos com diabetes tipo 2 - Diário de São Paulo",
+      "published": "2026-12-29T15:42:49+00:00",
+      "summary": "Anvisa aprova insulina de aplicação semanal para adultos com diabetes tipo 2&nbsp;&nbsp;Diário de São Paulo",
       "sources": [
         {
-          "name": "Portal Tempo Novo",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb29aekQwaUlwdmtPMXVFY21UcERPU0ZsZFdlWm5hbHlwdGlGcGtYNlRfb0pjWVFYMzM5dk5nRW9neVEtYnJVN1NBVmFFMU9KeV9WeVNjRkVlUUlHdG1XdThNWVZ1WmwyUU9sRk1hRTdkZ3k3V2x3eTZ4SWI4LV9IU0w1UUs1MWZUUTNDSXlFSzJwWmszTHpBRUpCbERsbU5sdTZKYTREMmZETEJDV3ZITWFBTVRiRlBuc1VQdkstYw?oc=5"
+          "name": "Diário de São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEluclg3QzhJOFUxMDZNTWhaa1dFWXdxWS1fTVg4WFZ5TVN0UVl3b3RWZWhVTG93Tm91Y3ZkbG1obkVRdFcxQUY2cTh6TXdfLXZ4T2lqQnh6ZFNWYnVtUG5icFU5X1dNbUVqTXJQWHNiNFNDUGxEWWN4djN6TXdNMVRCTGh5eWJyU19fUzFhUm1ZZXB3NEp0UFFuTlRETW9wR2lvVHYxLVNIdnMwSFZneEdKRDRQTjBMY2RYT9IBwgFBVV95cUxOUElmZHVuT1R0VDRtUUJWd2czSTVuZExFRVZmdENRNF9ZWmJRel9DZE5KeVNEelk3MVRuZW05Ulp3Z1pHOWtlT2oxemNEMGU0Q1hHRVhSRFBCejJiR2FoZFcwZ2pNc2NaeGdYV0I4ZXJKX3VwbnVCRTlmaDlKY1NXbzF5emRzOGxIOFQ0bTRJdThDaGVjeEZnbzJXQ1pEWlM0Ym03cjVWREx3Szdwc2UwUGphQ2pJYkhTVlNJY21IY1Y4dw?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "4577e1cd8d90",
-      "title": "Rodrigo Ely volta a treinar com o Almería após a artrite - Tu Futbolero",
-      "published": "2026-12-28T19:57:14+00:00",
-      "summary": "Rodrigo Ely volta a treinar com o Almería após a artrite&nbsp;&nbsp;Tu Futbolero",
+      "id": "5614018bb319",
+      "title": "Atualização das recomendações sobre a terapia biológica em pacientes com psoríase - Medscape",
+      "published": "2026-12-29T14:30:32+00:00",
+      "summary": "Atualização das recomendações sobre a terapia biológica em pacientes com psoríase&nbsp;&nbsp;Medscape",
       "sources": [
         {
-          "name": "Tu Futbolero",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5"
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnQ3QzBuUFlEWFUwbWF2dVV0U05SM002cTQ5ODlWNmtxY0kyMHNfWEdhcHVMVmNIZlhtTnVyS2t5VFBZeUh6QURuSzU5SWlSUXoyZVFBM2hJUGtDZW5JZTdzdW9TcnBjZHI3TWdXS2dTOFNlQ0lDRlBTNmYyTWVmRGF5LW1vak4xSlJuTHlaWVVYTDdidUZRYXpzcnJhRjZERWt3UG1wSy1jRmExWm5RTE5iUQ?oc=5"
         }
       ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
-      "id": "3b5ad9a570d7",
-      "title": "Anvisa aprova insulina de aplicação semanal para diabetes tipo 2 - TV Guararapes",
-      "published": "2026-12-28T18:58:00+00:00",
-      "summary": "Anvisa aprova insulina de aplicação semanal para diabetes tipo 2&nbsp;&nbsp;TV Guararapes",
+      "id": "ed9613efccbf",
+      "title": "Anvisa aprova novo comprimido para tratar psoríase em placas no Brasil - Diário de São Paulo",
+      "published": "2026-12-29T12:06:44+00:00",
+      "summary": "Anvisa aprova novo comprimido para tratar psoríase em placas no Brasil&nbsp;&nbsp;Diário de São Paulo",
       "sources": [
         {
-          "name": "TV Guararapes",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5"
+          "name": "Diário de São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1RxZVk1SmMzTlZnei1hWFl5YWFiUE1OWmE4ckoyTkJlUjY0OU1LSzhTTkdQWDRwMnE2dXBxSFZBRklMY0tISTdUOXFYS211ZDkwcG5UZGhCLVYyM1N4eEp4YVEzTzNOUHZnQXFHTmptOEU1V19xeWZCcHNiUEdkN19fQklaRTFzRnJmb0ItMl9sUnRFTmNYRVVsTDRBa1ZjbENfMzM0TXRnN1JxTDhMMDRndHPSAboBQVVfeXFMTVJVMEx2UVdDc29OR2pScFJTcnI3QWNsRk1ubXo4S0p4ZDFFVWlJUk9xd0czdVpvQzVxYzV2SXZsc1gzdE1PblctTHU3ck1jNXY2SWh3VTkxSkQzN0pNZE1iY3lyNVZFVXJmLVUybllyTVVuLVhhckVwLUNYNXBVdlFEa2VhNDJGTkhTc05xU015YnJudEdSOF8zclhqTkhFY2JuRmVWbGhlVzd2aERoOHhfZy1UUEtOTnZ3?oc=5"
         }
       ],
-      "query": "artrite"
-    },
-    {
-      "id": "ecea9cba194e",
-      "title": "Anvisa aprova insulina semanal para diabetes tipo 2 - ONDA SUL",
-      "published": "2026-12-28T18:54:04+00:00",
-      "summary": "Anvisa aprova insulina semanal para diabetes tipo 2&nbsp;&nbsp;ONDA SUL",
-      "sources": [
-        {
-          "name": "ONDA SUL",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5"
-        }
-      ],
-      "query": "artrite"
-    },
-    {
-      "id": "55f75dac4648",
-      "title": "Anvisa aprova registro de insulina de aplicação semanal - Agência Brasil",
-      "published": "2026-12-28T18:23:00+00:00",
-      "summary": "Anvisa aprova registro de insulina de aplicação semanal&nbsp;&nbsp;Agência Brasil",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUpwa2FEZEYtcC1jLWExdWZhVGJCT2pzSUNNNVlkU1ltXy1STllKS0JGX1ZKX2RBQmZDbkt2ek1BUDdoTHROZ2F6RTJkOVRFbG5SbnYzRmdfdEVKNS1ic1Y2bV8yV0VydmpUUTAxcE9ZWHhLdmE4ay04QTZyekk2UnRLX3dudHl5eUhMV0JaZHdIY1RYbWFUTkN1MGNSYXZBSkJTQnNDSTFJNXRkMmhF?oc=5"
-        }
-      ],
-      "query": "artrite"
-    },
-    {
-      "id": "003922bb36c3",
-      "title": "Anti-CCP: o exame que ajuda a confirmar artrite reumatoide - Tua Saúde",
-      "published": "2026-12-27T15:39:53+00:00",
-      "summary": "Anti-CCP: o exame que ajuda a confirmar artrite reumatoide&nbsp;&nbsp;Tua Saúde",
-      "sources": [
-        {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW1hcmd4dDFvZ0lCc2FXbTY3dU9TU3p2bkNqbDdES1BNQ2xSaWhuQ3Q3WmIxN1BBaEZZZEc1Z21rcVh3Ri1EQno5bncwdW02ZzRPTWJtZE9UQkVfRHR0SXkwOF9KMUp2N0wyZlVPV0ZnMFVqOWVYODNrWE5YNW8zOW9vYmc1N3VoRXNhcG9ZLUJpbHhoZlE?oc=5"
-        }
-      ],
-      "query": "artrite"
+      "query": "psoríase"
     },
     {
       "id": "833cce741ae0",
@@ -844,254 +610,306 @@
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOER3NE1yb2N3QXVyTGdLa0ZuWmJHS3lwWGtXNjl4cmJuREt3ampKVTZSa0d2aXI3X01lUzlVeVNib2hvODlfVWJ2eUFFMEQ5dHRLTmYwclBLY29UTXlHTDJfOGlwc3dBY0NfZTRMdzIzbDg2bDNSMm81SnBCelVUNVVjQmRqOTcyWHk2QU1uLUxmaHlVLW1zQWlNSFlVWVNBeGoxd0EwYk5mYlFvdUxiZk5PdlJNaHdiN3BLOXF5LTIzRzA0RW9sU0Q3b09zN1NGQkkwOUFFc3BTekRJTXc?oc=5"
         }
       ],
-      "query": "artrite reumatoide"
+      "query": "psoríase"
     },
     {
-      "id": "dac19c8694ff",
-      "title": "Anvisa aprova insulina semanal para pacientes com diabetes tipo 2 - Campo Grande News",
-      "published": "2026-12-28T18:19:00+00:00",
-      "summary": "Anvisa aprova insulina semanal para pacientes com diabetes tipo 2&nbsp;&nbsp;Campo Grande News",
+      "id": "dfdcac1386ae",
+      "title": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes - Portal Tempo Novo",
+      "published": "2026-12-28T20:10:00+00:00",
+      "summary": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes&nbsp;&nbsp;Portal Tempo Novo",
       "sources": [
         {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5"
+          "name": "Portal Tempo Novo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb29aekQwaUlwdmtPMXVFY21UcERPU0ZsZFdlWm5hbHlwdGlGcGtYNlRfb0pjWVFYMzM5dk5nRW9neVEtYnJVN1NBVmFFMU9KeV9WeVNjRkVlUUlHdG1XdThNWVZ1WmwyUU9sRk1hRTdkZ3k3V2x3eTZ4SWI4LV9IU0w1UUs1MWZUUTNDSXlFSzJwWmszTHpBRUpCbERsbU5sdTZKYTREMmZETEJDV3ZITWFBTVRiRlBuc1VQdkstYw?oc=5"
         }
       ],
-      "query": "artrite reumatoide"
+      "query": "psoríase"
     },
     {
-      "id": "628028734a1e",
-      "title": "3 mitos sobre a influência do calor em pessoas reumáticas - Terra",
-      "published": "2026-12-27T14:08:24+00:00",
-      "summary": "3 mitos sobre a influência do calor em pessoas reumáticas&nbsp;&nbsp;Terra",
+      "id": "3b5ad9a570d7",
+      "title": "Anvisa aprova insulina de aplicação semanal para diabetes tipo 2 - TV Guararapes",
+      "published": "2026-12-28T18:58:00+00:00",
+      "summary": "Anvisa aprova insulina de aplicação semanal para diabetes tipo 2&nbsp;&nbsp;TV Guararapes",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWRFWGlGRHBoSC05RUZseXlacG9fUmdmRWxCNkRWdVg3dmxVSW5KMHFHZDU0dWhMaVpYamxjYjlUT2FNQnp6aHMzdWtfblJvaVRJdU1zaTBFWXY3aVppcGxKdWxpZExMamJrSERiY1JuRWx6NEtEMkZNeGc5eHZOOFJyOG1NNWlzZXIxNVNLOXNGSnp6NmcxUzN4Q1BJcWxsS1NYM2dWdWJ2bEw2MkVOaF9YdUVXaldCeUVMLWZlQnNiaERvRkRmUEl1bGdkN1ViY3NVdzJ1WGc5RDFySEZCN01xM3o1ZzBoMVdmMF9ZTlY?oc=5"
+          "name": "TV Guararapes",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5"
         }
       ],
-      "query": "artrite reumatoide"
+      "query": "psoríase"
     },
     {
-      "id": "b70fc3415d0d",
-      "title": "Adolescente comprou pintura por apenas R$ 20 em 1967 e quase seis décadas depois a pintora virou um fenômeno e a obra foi a leilão por mais de R$ 100 mil - Diário do Litoral",
-      "published": "2026-12-27T01:00:00+00:00",
-      "summary": "Adolescente comprou pintura por apenas R$ 20 em 1967 e quase seis décadas depois a pintora virou um fenômeno e a obra foi a leilão por mais de R$ 100 mil&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcjFFNk1SMk5aZjRETllGR1d6dUNZMU5tQzNRSDBRUkJFUVhHSkIxTXNoN2RnOUlHUGlQb1o2Zm1seUVLenAwdEpfbzFSTk9qXzFwSUp1TE9NQTJsOEhPOVNJNHNLTmRYd3RjOGc4eUtGWjZGSGRFS012a3BkUDNjNVdia1RkVXdLblFxZjVfWU5zLU5IanBoRlhFV0VoQ2xSX2xsblVPV1JtVHQ5cGZWWDU3SW9UREFKX2hfa2k2RjRONndpNWZ3TGg0R0JCZ3RIanZPYUo4TkVrUkNxbHplODVCcmp5c2dzeVg3bV85TXJNVG14OXhZUERmcGN6SXVwLTlkUHl4ZVozNWYwN2ZBNUJLSVUzZzV2amJOU19GbGlCRTdVaDJvNFRR?oc=5"
-        }
-      ],
-      "query": "artrite reumatoide"
-    },
-    {
-      "id": "025d2222ea40",
-      "title": "\"Era só um machucado jogando bola\": família de menino hamburguense diz esperar há 8 meses por nova consulta - DuduNews",
-      "published": "2026-12-29T14:54:03+00:00",
-      "summary": "\"Era só um machucado jogando bola\": família de menino hamburguense diz esperar há 8 meses por nova consulta&nbsp;&nbsp;DuduNews",
-      "sources": [
-        {
-          "name": "DuduNews",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd19tTElIR3ZWNTJ2THlaRmxkWlJSREdvMXlsaTBHYnhPbWUyaFBEMmY1czNSVGNqOTBHdDIzTjJKbG1iZ3hoSjI5V0w1bHhyTmxpS3VtdlZ3Q1F3WDI4WjFUVGxCU0hGWmkxT0dPNDg0eUo3c2VlRDk4NHRxSjJUbHl6bUwyWC1ndklhYnYxbUFsLTJBdndOZkM4T3BCY1drN1JqbDgtdklrZVU5S2xOQVpaWnVGSl82cDJhM2N2dnNhZDJNbzBidGxKck0wWC1oZGROUWdNSE1LMjJKemNZVGlEY0tCb2hXZEhCci0yeERfbnlRa1Q0Rno3SUV2cWM?oc=5"
-        }
-      ],
-      "query": "artrite séptica"
-    },
-    {
-      "id": "bd6f6c1c8fc9",
-      "title": "Investigadores identificam possível sinal precoce de artrose após lesões no joelho - Diário do Sul",
-      "published": "2026-12-30T08:56:42+00:00",
-      "summary": "Investigadores identificam possível sinal precoce de artrose após lesões no joelho&nbsp;&nbsp;Diário do Sul",
-      "sources": [
-        {
-          "name": "Diário do Sul",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2Ywd2lDQy1OX2FmWUtzZExHajIyS21nMzNvc1laaGhMU0I3Tjh0THphdjU5bWRnUkppREVpRlpBMmNSZk9fazBwU2NZcG1jLUV2NmdJTk1BTHhQNElEbllDMUVGRTZiNlNoMXN4cy1ZUldjd0dCQVFGME40UXJ1TWJxM3pvRXVOeXNaQXJFSmU3Z3dwSXAwMmszbzhFdGRXSVA5SmNjMmhVdmNxZGVSMWNNT3lLZXB6?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "aef7463df200",
-      "title": "Proteína que fortalece ossos pode agravar artrose em estágio avançado - Tribuna do Paraná",
-      "published": "2026-12-30T03:07:00+00:00",
-      "summary": "Proteína que fortalece ossos pode agravar artrose em estágio avançado&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVm1paF9ENVNtTmdKZjU4RFk4YW83WEJkX24xSm14RV9UazN6bklGcnJsREhFZWJvVE1meTlVeHpMeW1JcGlMaGl1Y1BzMENadHVOWHRZajFQOWtRSV9pb2FzSDBnRHdUQW42ZU1CUzZwNmtsTFJNYy12emNQSnRoWl9KazNiUk1lLVd4cnlpN0NUbXN0WG16N3JkRnhXazQ5Y3UxZ3EyX3NUbUh1REJSTFhEUklQSXRX0gG-AUFVX3lxTE9HRExaRjFqZmVjZlRtQnFWNnp3aDEtZWRJUXpyMWVJZk5aN3l1ZnN4NHBMNnhoMDdaUUJlZHlpQk9rZ3dmZ2I5N1Q2dlZkTE9fY000ZWNSSUtxV0xic0ZKVFRjTkFsa3JpbnFycngyOU9oY3dscG1nZFRYZDZVSUVRTVBRY25ZSDVwU0VRTjZiakpzVmJXLThIWnpneVJja3Y5ajdHY3dXVndVYkFGNDVBZk13bXZZTFhXTTJlNVE?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "895538c83b5f",
-      "title": "Equilíbrio molecular nas células pode abrir caminho para tratar artrose - Tribuna do Paraná",
-      "published": "2026-12-29T10:07:00+00:00",
-      "summary": "Equilíbrio molecular nas células pode abrir caminho para tratar artrose&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "44d3e436d892",
-      "title": "Ortopedistas e protocolos clínicos alertam que a artrose desgasta a cartilagem das articulações ao longo dos anos e ensinam exercícios leves que ajudam a manter mobilidade - Olhar Digital",
-      "published": "2026-12-27T15:17:00+00:00",
-      "summary": "Ortopedistas e protocolos clínicos alertam que a artrose desgasta a cartilagem das articulações ao longo dos anos e ensinam exercícios leves que ajudam a manter mobilidade&nbsp;&nbsp;Olhar Digital",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQSzg2ckZkbjJjdFVMd0tVRGxBU0R6TFRxSmFUdC0ycnY1YkxBdk03VWtNdDVrTng4a2FRd0dJdEQzaXpLUmUxeV9MUlNNQnJ6dFR1bG0wd1dndEswMWIwTk16N05WNHJZbEIxWUQzUy1RTHRHN0J3aWU4a28tZkNRU3VRbENuY0IwRHJReTN1U0FjSmVGQW5adWhzY0pmQ3VWY1lfeUpQQlVUMlFHTG1EbWVsaTJjUmNTWlZXUUJISndsY1FQd011UFk2dnNaNDYzd29CRXNWUjF2UXhFbWdhX0JGQ3h0UG1fdmF0WXBiLWI2dXdORU0wVHlZdDF0aGx1WDFEdGZodmJfWUlFZ3N1aWcxZ3VTMTA0amdGMVp4NXczSUdpMXY0cjVNbHpnUG5uSk51cnVCTGVhUG5rTEcyZkdWNmk4em8?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "de8f553ec1f3",
-      "title": "Vídeo: 5 hábitos que você deve adotar para previnir a artrose - Terra",
-      "published": "2026-12-27T14:08:24+00:00",
-      "summary": "Vídeo: 5 hábitos que você deve adotar para previnir a artrose&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTA0ZHBsT1hpN2lzckNQaGh5U3dNM0tyOEdUbHZJdG5weVlWX2ExcDQzSUktYm9BdHNSRmZQa3NiTXd1OGhFRDF5U0FQS040LTVDbGp5dm0waUFySnhjY2t6ZC1IQmlIdUhJTnkzVUtWR0hVd0s1WHZhYUd3c2FPQjZyOGJKYkZHOXJUdUNLQXJjcHdLbllYSDJoR3JlQUNwZFNWdkdiLVNrbzdlMzUtNDRzN00yUG03UFhtWXpnYlRTZmtLbFVHaDVwdUlGYVFhWS1iVmtGMDZIVEtPRE9OaTJ2dS1rbmJ0dVVsQnFVWnJRTTNV?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "a3b000d6d78e",
-      "title": "Artrose de coluna impacta a qualidade da vida e provoca dor crônica - Terra",
-      "published": "2026-12-27T14:08:24+00:00",
-      "summary": "Artrose de coluna impacta a qualidade da vida e provoca dor crônica&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWxDV2YwZDdyQkxEaTNuUkVNVzBpSGpCQjRXdW1wRkJNblFpYk1wUHNuZWxNaGpQdEx3dGtJc3FvUEZ4RDhmbUZ5a3BaanV5WFNic09tOFhhcTlkUmtwSjBlQ0lqT3VlazBrNW12LXRoZUtwTmlNenJTZEVYLXBkU2FUcXFWaENaTHh5ZUZ2MXh1YnBQZWZzUVdKTnVqRUpUSEdfWmxFa2s3b3h6UExBLTNtYVRIbm9tdDdNaExGX2ZiclFxSlVNOXBoVTcyRVZGX29xNUhiQlZscnhoTzc0Tl91RnAxZkZhMVhUU1FnMEZLUzNfTnZkY0tBSlJrZw?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "d99002610adb",
-      "title": "Entenda como a musculação pode aliviar as dores da artrose - GP1",
-      "published": "2026-12-27T07:06:55+00:00",
-      "summary": "Entenda como a musculação pode aliviar as dores da artrose&nbsp;&nbsp;GP1",
-      "sources": [
-        {
-          "name": "GP1",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTdIB7AFBVV95cUxNcy13Mi1ER0RkanRXdVJNWkx2cUxqa2JQZWs1QlRoc2Y5d1A4dGpPWjk5Umswb214TmEyRDMxV2R6VWhUa2gwWU5RZ2RTMG1lWHUtbFVtdGRheDN5bFk3amxBaEVCNFh5OUotNk5kYXNwVzQ2SmtIVlJRaks5dlQ5bi0xeEJxU1Q4bmhoNXBzUEM1RVdVSWVOUGNBS0FlSURnWjFCUzNsQkZkS1dFVkxoVGhZVE9pZnVLTDBkaENQRG1hSXlSNndpQXFLaUtHZWtjMi1xQkY5MGh4UkVPTU9LUEZrNGlVMzM1d0JKTQ?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "90435b1e7e2b",
-      "title": "Pessoas com artrose podem praticar atividade física? Entenda - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Pessoas com artrose podem praticar atividade física? Entenda&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQnlkQXBnRzNITWYwS3Z4Z20talVkQUJtSmVxc3R1aEFJTUpVMVU4TVA0Q0JzcFBkcFZRS2JoZzgwSWdQeFU1VFU1bUxwbFpFZ005dEt3NGhFOURITGsxWDBMRFpTdnFxZXpwaklfbGJLNDFzYnNsdWJJbFlwdWdIVV92OVdweDhvcDZoMFViQS0tVDZ5c2FMU01Ub0psRVZEMjZQQmx3RnBoc09EYmdscGFnZDd4ZHk2dTFtaTlOMVRNMkVBcnlQcmtPNWV5S2NmbFljRDgwV1g0Tl9jYlotNFlUd0F6ZTNheW1mWTR4Ukkwdnc?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "12c153e87524",
-      "title": "Artrose: fisioterapeuta revela principais tratamentos - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Artrose: fisioterapeuta revela principais tratamentos&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3RvRHRVV1dXQnljMFl4UmExMGNaSjRCSmxJa29CQkJ1Z0c0aXduYm5MMFR1OWxrZmlCYVBUVzhNVlFZcV9GbmEwWUJzc1AxY3hYVklnY2hKRl9oU0F3VHFoLU11WEctTHlHaVp2RXhZanNTeW9jc3BIS2VUM2piaVVjLXVSNThXd25LN1lLMzRucVNJcldvYXQwRm1TQnJxVF92RURmVFBLbldwVjRKV2Y1TGp4YWswWGpkQTctWnFXaGNPVnpibG1MSDB3WEFEZjJCWGFsWm5rYmUwLXUxV2E5MUYxLVhKNFE?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "95debf043ca9",
-      "title": "Estudo: 10 mi pessoas sofrem de artrose no Brasil - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Estudo: 10 mi pessoas sofrem de artrose no Brasil&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDR1N3lPNloyYmhtZERsY2N0d01JRGpjekFJWlpzdF9zeHIta0daNWlFWkkyWGFSbXktaHFHVkxlT2c3MUx6b005dWRvR2pIbTdvM2NlMm9FbUZoR2RTdWcxRVl6QVBfYmpMS21QOGw3Q2F4enp4em9TTHNweUlkdGIwQnVhZEk4NVBFLUw5OHRPMm1qU2xsOTRTSnRJRDdEYUxiQk1XLUphWUkxRnd3Q1NiZmhlUTF1bGpQdEJtb3k4Z3VMemNacXFxc0ExSml0Tm1BVUhTZ0ZWcnAxRXBCYS1aLXVjMGpISlVzY0dZMEFDY1ZWeTNiSEduSHptc3MzcEE?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "2fbe70daf8ba",
-      "title": "Além dos espirros: conheça as alergias mais prevalentes no País - Guia da Farmácia",
-      "published": "2026-12-31T14:00:47+00:00",
-      "summary": "Além dos espirros: conheça as alergias mais prevalentes no País&nbsp;&nbsp;Guia da Farmácia",
+      "id": "e59312e7b7e2",
+      "title": "Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia",
+      "published": "2026-12-31T12:00:15+00:00",
+      "summary": "Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo&nbsp;&nbsp;Guia da Farmácia",
       "sources": [
         {
           "name": "Guia da Farmácia",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE51ZHV2LTgtSWNPajBjN2xISEk2X2ZNMXBEZnRka2xGZFdsdWtRY2s0VE1GWXhKaThzWURsTTJ6QmNJNVBiOXdNZ241OElzcG5FVXRzbWl1RVBOejJHN013SG5weW1zZkt6SnQ5c0VBdENhbTFEZDBTdEZudktVXzdHeGxkbEp1dTRXLVg2dmdyeFpvaFNHSg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5"
         }
       ],
-      "query": "asma alérgica"
+      "query": "queda de cabelo"
     },
     {
-      "id": "288fd75d4c82",
-      "title": "Corrida aos medicamentos para a menopausa provoca rutura: conseguir receitas médicas é o novo desafio - SÁBADO",
-      "published": "2026-12-27T08:00:00+00:00",
-      "summary": "Corrida aos medicamentos para a menopausa provoca rutura: conseguir receitas médicas é o novo desafio&nbsp;&nbsp;SÁBADO",
+      "id": "a7b8ff8d2193",
+      "title": "Próteses capilares que ajudam na autoestima - Diário Gaúcho",
+      "published": "2026-12-31T00:19:30+00:00",
+      "summary": "Próteses capilares que ajudam na autoestima&nbsp;&nbsp;Diário Gaúcho",
       "sources": [
         {
-          "name": "SÁBADO",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWJoQUl6SUk4UDFadzR4RFpFVDhJOHpkVGY5SGh1ajdpYUxSb1czbHFRRlFMRXBSTHV1bGlYUFp6bWpfenRrYnltU2RuQTRnMWY4akNpNExTc1VXUVp1TWxPd2RCVHVXMmRaUVpUTzBYdFRtMTE5eDJCb25jQ0Z2N0VJLWlDdUxIQUNDdUo1OWlkSWp4ekg3ekxneXM3Zkh3YnhHekdlMXQ0NEV5T1FnNUlyQU4zTG1OVmZybWZRSjBFbTZkcHUxQmN3QjNlX0xCMDFTOWpvanN2bHhHOE9Z?oc=5"
+          "name": "Diário Gaúcho",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYVNRLXNoVl9aSVlxUWNGa1V0NVZXdWR2MHJPSmtTa3pSR3czUi1uMGVxNFhrTGpURjJtVHhVN1p4V3JDUkIwTUlqUWhXSWdLcWQ0c1dpTnJVeDFpcGlYUXdRa3BTd2Y2enV6S28wMEtVWWNWZUhlUzVHQnlRRkw2cjk2TXdQV2MtR0I5VHNBTGxNZ3hmal9DUkJkRnduTFNBMWliZVVMdU5yc1QyMjc3MktBSlR5dFdfeUIxd0EwRTZhUUNuX2JYN182M1JjTjlEZkE?oc=5"
         }
       ],
-      "query": "atrofia vaginal"
+      "query": "queda de cabelo"
     },
     {
-      "id": "a135cbffe235",
-      "title": "Ejaculação com sangue: o que é a hematospermia e quando preocupa - Tua Saúde",
-      "published": "2026-12-27T19:41:31+00:00",
-      "summary": "Ejaculação com sangue: o que é a hematospermia e quando preocupa&nbsp;&nbsp;Tua Saúde",
+      "id": "df92a64df188",
+      "title": "\"Noto mais volume e mais espessura na raiz\": este suplemento para 120 dias está a 23 euros - TVI",
+      "published": "2026-12-30T16:02:00+00:00",
+      "summary": "\"Noto mais volume e mais espessura na raiz\": este suplemento para 120 dias está a 23 euros&nbsp;&nbsp;TVI",
       "sources": [
         {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmpuYnN4cjVhTDZlVTFWZDhHODFqZlhSN01zd25ZR3h1WkJrbzdDUzZpV0FGZVdGcUd4Mi1QeEZPblVNM3lVdVBpWHhXNHRjcy1MSGo5czZtdEVjZ1FTYTlKUmtFb2N6eFVsQXhJV0pJSHJ1R1J4bmxBTjhXSmxXUWsyWHBCXy1DR01WVWlhRnZMM00?oc=5"
+          "name": "TVI",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSmRVRHlaRHdkeHNkZ1NkVVFBMHo3WEF0Wmd3a1Y1RDNXQXZER0phTnRwME53TGNSdkZGa0N6bnBwUEgwNEt3YkZtMjh1eWl3bWU0SlFXWFh1T0JmYVFlWW9CMS1GTWR3NWpmdThiNUNydmJSdE5ad1F4Y3hWbFVscDFIbm5HUnVMNVZ2aFFZZWVOaS1CNXVwbnNGZjQ5UjJEZ2lGOWxTOWY0cWxTYS1ubFlycHdXQUFOY0xWT2NQdUQ2VGxWOURGVUJ1NThaaHc3VGxNNi1IYVdXU1lvZnJvQm9n?oc=5"
         }
       ],
-      "query": "aumento benigno da próstata"
+      "query": "queda de cabelo"
     },
     {
-      "id": "fee98755000f",
-      "title": "Especialista explica se remédio contra calvície causa impotência - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Especialista explica se remédio contra calvície causa impotência&nbsp;&nbsp;Terra",
+      "id": "1f84b2398796",
+      "title": "Cada vez mais jovens procuram atendimento médico para queda de cabelo e calvície. - Vietnam.vn",
+      "published": "2026-12-29T12:48:45+00:00",
+      "summary": "Cada vez mais jovens procuram atendimento médico para queda de cabelo e calvície.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "ee35fbc8eb81",
+      "title": "\"A primeira coisa que notei foi a travagem enorme na queda de cabelo\": este suplemento para quatro meses custa menos de 24 euros - Notícias de hoje - IOL",
+      "published": "2026-12-29T10:01:00+00:00",
+      "summary": "\"A primeira coisa que notei foi a travagem enorme na queda de cabelo\": este suplemento para quatro meses custa menos de 24 euros&nbsp;&nbsp;Notícias de hoje - IOL",
+      "sources": [
+        {
+          "name": "Notícias de hoje - IOL",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "5994a997c0c5",
+      "title": "SUS não terá nova tecnologia contra queda de cabelo - GP1",
+      "published": "2026-12-29T06:53:28+00:00",
+      "summary": "SUS não terá nova tecnologia contra queda de cabelo&nbsp;&nbsp;GP1",
+      "sources": [
+        {
+          "name": "GP1",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "dc188df6632e",
+      "title": "Ministério da Saúde decide não incorporar ao SUS tecnologia contra queda de cabelo na quimioterapia - GP1",
+      "published": "2026-12-28T22:05:49+00:00",
+      "summary": "Ministério da Saúde decide não incorporar ao SUS tecnologia contra queda de cabelo na quimioterapia&nbsp;&nbsp;GP1",
+      "sources": [
+        {
+          "name": "GP1",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "da3c7812fbe5",
+      "title": "Autocuidado masculino ganha espaço nos consultórios de estética - al1.com.br",
+      "published": "2026-12-28T18:53:49+00:00",
+      "summary": "Autocuidado masculino ganha espaço nos consultórios de estética&nbsp;&nbsp;al1.com.br",
+      "sources": [
+        {
+          "name": "al1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUNYS1FGZGtzZzNaV25ldEt2VWhrQ2tEQWQ3R0Fxb0FTa2QxdnlJNHdrMVpMUzZHcV9HZU9TTmd0SEFxVlJVLXlaRGRZMVhQc056YkthLVRzakNJd2JXRm1ac20xSDVKczNPaFBCX21Qa1A5SFd2bVV6LUdIZU5MbWRvMTJXQWk0STlNMzRIWXM0cWl3ZlFNbXVJSllsWVlvdm54ejJwOFd5b0k?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "8f34ba069612",
+      "title": "Fim da calvície? Cientistas criam pente que estimula crescimento capilar - O Juruá Em Tempo",
+      "published": "2026-12-28T10:58:53+00:00",
+      "summary": "Fim da calvície? Cientistas criam pente que estimula crescimento capilar&nbsp;&nbsp;O Juruá Em Tempo",
+      "sources": [
+        {
+          "name": "O Juruá Em Tempo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXZ2ZXlEQS1tWElMaWo4RXgwLUtVODJjb1ZwY0hLZ0RkdXl0ZTVjTE1yVG9ab3JqVURRc3dUWkEzcG1fNTJMLW5YVXpMMks5VnFXeGlxMkI2VGEwSjJYTk9zSjl2M0ZvMDU0a0l5elpKQ0RpUHN6ekhyQXEwbS1VTS1HWnpTbXRXdmFJMG9RVG1UdF9lWW04cHc1UkRhR1BGWkRfd1FNLTZVNjlvUkNNZ3ZQcng?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "a1509b241023",
+      "title": "Oscilações hormonais podem afetar autoestima e libido, afirma médica - BossaNews Brasil",
+      "published": "2026-12-27T07:09:09+00:00",
+      "summary": "Oscilações hormonais podem afetar autoestima e libido, afirma médica&nbsp;&nbsp;BossaNews Brasil",
+      "sources": [
+        {
+          "name": "BossaNews Brasil",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1RTVW1BT2dYaTcwMGdINzdLYVc4UXVLbElmclZaSUR6RDZtdEprc3RIVUk1TjdodGhRZGU5eGdTM0MxQkdDczFPWFMxSm54aGZET0hpMFhDcFBHM0NYaWtGZERhd08ta1lXd29sZGRjT0hoN2NhNU9hODhUb1lsRHN0cFlqRVhVRHZfNWlZNzJDN0pLcTlqOA?oc=5"
+        }
+      ],
+      "query": "queda de cabelo"
+    },
+    {
+      "id": "1a14c2357023",
+      "title": "Síndrome de Li‑Fraumeni: os mistérios de um câncer hereditário brasileiro - Superinteressante",
+      "published": "2026-12-26T17:00:00+00:00",
+      "summary": "Síndrome de Li‑Fraumeni: os mistérios de um câncer hereditário brasileiro&nbsp;&nbsp;Superinteressante",
+      "sources": [
+        {
+          "name": "Superinteressante",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBFUlFLNmJBbTNJMS1falVQb3lxT0RaNjhCTHU4bnpvcENoYmx1NjZfMmhlUGhDOVZESkQwSnl0VlJEWUFvZC1YaklSeW9RdUh2dHEtTGJVc29wOVlWLU85V1BKZF9LR0NEZzZrOVp4NHdDeVljUmJZZV9xZzJTOWFYazM5UTlwRDlHZXMtdms1SDY1Mk5FOURwanZIS0VTMmFGVGJpeFRwQQ?oc=5"
+        }
+      ],
+      "query": "rabdomiossarcoma"
+    },
+    {
+      "id": "388557aff3d3",
+      "title": "Ainda está tossindo e fungando depois de um resfriado? Veja o que pode estar acontecendo - redeutv.com.br",
+      "published": "2026-12-31T15:30:00+00:00",
+      "summary": "Ainda está tossindo e fungando depois de um resfriado? Veja o que pode estar acontecendo&nbsp;&nbsp;redeutv.com.br",
+      "sources": [
+        {
+          "name": "redeutv.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1lGaWFrUVNDYjBob1BrM0I1MVVESXczcndKQXJNOGhvRVl6U2lYVWNXT1RJQTB0U3ZsOUE1TU9FSWhxQkFNcjY5RlhBeXVfcXdZLTItZ3pPeEh0b1V4VVBCeVZUT2pabWhpX0pWOVQxeDdHcG8zWWJncDZzSVlkT3lkUmY5OEE0TmdEbS1Ma1lpTlpwd3UzUm9RODFTNzNLbjU4a0ZfS09ZOW1qRW04?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "a423f2675f2f",
+      "title": "Ainda está tossindo e fungando depois de um resfriado? Veja o que pode estar acontecendo - Folha de S.Paulo",
+      "published": "2026-12-31T15:00:00+00:00",
+      "summary": "Ainda está tossindo e fungando depois de um resfriado? Veja o que pode estar acontecendo&nbsp;&nbsp;Folha de S.Paulo",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRGxFSGRkd2k1S01yd0RRVXdBVXVmTkwwYzVJUmtycGlNYzd5WW9tOExxU0pNVE45dHZFdXJ6cndOYkFNRVk0YWFNaTVVMW9ZeDJ0cUQzZkk5b0I1ZGlQeW1sWU94RzBlbnZTX1UyV21tR3hndDJmWW9lb2JCZndGMG4xY2VrS25vTTI4aEN2X0lfcDNDYWlfN1F0T2hMcWw5aXRNcml4MkN0ZllEbTBmNjlyZTN5M2JUdlhsTkNSUXk3RERYMzNyTE9XSDRJcTJrdGV3NzlFem95WW05NnV5SlVR?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "b2653eccf443",
+      "title": "É ano novo para o escândalo do Master - Repórter PB",
+      "published": "2026-12-31T03:10:00+00:00",
+      "summary": "É ano novo para o escândalo do Master&nbsp;&nbsp;Repórter PB",
+      "sources": [
+        {
+          "name": "Repórter PB",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnJ3Yzlrc18tektmN0M2RmZNaTVVWW9obWVCRnRCaXgzOFEzaU9OUGd5UHgxMFF6VWx5SVRBalFsSmhWeGlsWjYzRS1qYkwzRTdmWlVjeEFpY1lpMTNZM0hGRElQalpSSEJrZThEQTE3a0xCVDhHem5FX09YYmZzWE9aejlFVHljX3dhT2RFVUxJZWQ1VlA4SVBXNzFGRlZnZVlHblotYw?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "ebc6d0d1c4a5",
+      "title": "Ar-condicionado no verão: cinco dicas para economizar energia e reduzir a conta de luz - ClicRDC",
+      "published": "2026-12-30T20:56:35+00:00",
+      "summary": "Ar-condicionado no verão: cinco dicas para economizar energia e reduzir a conta de luz&nbsp;&nbsp;ClicRDC",
+      "sources": [
+        {
+          "name": "ClicRDC",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlpsa1NuMVBXZk5DVHBkTGdtQ251YWFrT3JrNFhOWE9GRVNka1pQTHY5VEJnWVF6ejJwanBpbXVLYjZQRHEwRkRJeW00aXl1cE5veC0tVHdjLUx0aEp0cHFtZ2lkR25NYmxNQjkxSFUxOTNnRGh4eXNqajE3M19qZW1CVWRmMlZTcGx2d1c0LTVsbnFzOWdVdW9rMUZ2cGM0NkZYbVNxZUQ0MjFwZ2h6azdlTnNodndLcVVnYWxfWDVLUzA?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "d5eb091f1847",
+      "title": "Ar-condicionado: 5 dicas para economizar energia durante o calor - CenárioMT",
+      "published": "2026-12-30T18:37:11+00:00",
+      "summary": "Ar-condicionado: 5 dicas para economizar energia durante o calor&nbsp;&nbsp;CenárioMT",
+      "sources": [
+        {
+          "name": "CenárioMT",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWERaRk50WTAxaFh1UWE2cE1Mc3lyUjU0Q3BsckpHVFlFRVVhdjVQME12QXlQT2MxQ2hfNnNGeGR3NEROZThwUHV5d0VlWjA2SGlwVllqVXRZZmp0UDEta2l4c2I2Nmc5cTZ3MERKd0hfeDJWN2ZYb0lNWkw0YUNLUUV2OVVPQ2RXRWRtYkFMcklSVVowOHFXcGk3U0d2SmhGT1JxVVA4NWM3d3d2S1Izd21mSzd4TkpP?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "bc2c7ccb26c2",
+      "title": "Pandemia causou envelhecimento no cérebro até de quem não teve Covid-19, mostra estudo - Terra",
+      "published": "2026-12-30T13:08:31+00:00",
+      "summary": "Pandemia causou envelhecimento no cérebro até de quem não teve Covid-19, mostra estudo&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWJzOTJKdDZRX25ydl9LeUJ0aVViVWRMSVZnODVIUzRqS1dFXzRMQlpBSFZsZmVWZkw2NHoxRExKdS0zY2NHRFY3VV9GSUtaNlkxZ1JlelB0NUhKbkRURmtaNHFFOFpmTzVlclMzNGp0alktZVhvYzRjcnZXcmtSS1VaVDRKMmx6Sk91RGk5ZnJRTDlTU2xBQzI5QzlUS1BxdU55MkYtd0hSd0tralJpdVRsOGF0cFBFaUhMLVVzclVrV1dqaFEzcURMeldIQzM5WWZkRVZiZXowVkc4TEdiOHplejRmYi1mYW85dWdFV2F3MjRCb2MwSC02S25IY3JGN2s2RWVJcUVwaGZVQ0lNNnhqX0NJUWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYkVWcVFfMmhpYnJ5STZNeXpfZURVUTdoV3d4TmlDMnNXVzg2cDNXVVNWN2ZZU2oxdEhabTNRQ29qY1dsaXpXUTRNUWtYaUhvbVdRUWYwbldJNEZIdl92a0ZMTW5KYmU5THZacVBXMGlFQmNSMVNid1VoV2JkYmFCTkhGZVpMSFh0akhncTJ3dEJRZ1A0LXRSaVM2eFE4V1JPVlpicV9BTHJMb1FHdUhoN3hSbnNpSWFycktWOUtSMWxhcGZGQm1LUFNIMU1iNVQ0NzNPamVCVVNEZVJzSDdTbUhLWXQ2VWxvT1R1RkNpeHV4Mzd4d2w3elB0RERFNGJxcGxmU185eG9CWkttdnhobFRjN2k0dw?oc=5"
         }
       ],
-      "query": "aumento benigno da próstata"
+      "query": "resfriado"
     },
     {
-      "id": "df276c7f4d4c",
-      "title": "Casos de câncer devem aumentar nos próximos três anos; veja os mais frequentes - Terra",
-      "published": "2026-12-24T21:48:33+00:00",
-      "summary": "Casos de câncer devem aumentar nos próximos três anos; veja os mais frequentes&nbsp;&nbsp;Terra",
+      "id": "764d36e66fbe",
+      "title": "Estoque da Fundação Pró-Sangue cai no período de festas - JORNAL DA REGIÃO",
+      "published": "2026-12-30T11:31:54+00:00",
+      "summary": "Estoque da Fundação Pró-Sangue cai no período de festas&nbsp;&nbsp;JORNAL DA REGIÃO",
       "sources": [
         {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNVdIZXh5T0hTR25JRTFUZ1daSHlaMTZYMjRBbkZmanZLOTkyTmhCSElwUlVwX0F0RnpNVC1ZU2hLOU5VVklMdENpYkxxdWdGdVF2YkNhRmpoV212VjBPSFpvRk9GUjZ0enNhRDlDU3RLcDNPTmlrNEhTNFBnMTNBMk9NWGdzeWphZzhEY29oUnlJWjkzcGhGQUVQN1JLZFpaYlpWTXlIWDZxbzhiQXJidFVTTEZnVVBDczZrTlVmYldxN2RySm12MmxXYjJwRVIyOVZKd3RmYnZiaEdyelMyekNadU5uV0ZpeFc2YjJsSGVHbXRyZ2tqbUlPX1lWQ21rWTBCb21DRm9FZ00?oc=5"
+          "name": "JORNAL DA REGIÃO",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUtMY2VLc0MzM2VobThSRnIxc3k2THVTUUdYVEo5ZWpXaVZMUC0tamd2bWFocGZPeXN4NEY2SW5wM3lZZF9jLWk4WlA5Uld5c0ZFbXdFLWxyRkFRYWdaOUI1RGVTM0wwMW5MTEVOdUtPb0JzODZXTHV1emVNaFBLaHpYVDM2VVAtMUFhY1pR?oc=5"
         }
       ],
-      "query": "aumento benigno da próstata"
+      "query": "resfriado"
+    },
+    {
+      "id": "cc9cdf8fe636",
+      "title": "Agro Brasil: boi gordo e frango sobem, enquanto café e soja recuam - Vitória News",
+      "published": "2026-12-30T10:06:03+00:00",
+      "summary": "Agro Brasil: boi gordo e frango sobem, enquanto café e soja recuam&nbsp;&nbsp;Vitória News",
+      "sources": [
+        {
+          "name": "Vitória News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2lTNmZfMEM4dVV0cTc4cEdBTUxpMERKb2ZaMXhBMEN4cDVadE1ZVTBwSEwtQlJzbnZlYnpXSlpndDBxelNtell2QWlBTjZZd2xJUzE5dFloTmE3YmFVUkR2V3lsVF9RYzhkd1F3NFVDcXZ5MmlIc0NVb3VlZWRCQ2FwQy1uMllVRURrdWtHZ3dwNlNPc2c?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "28834eb4ef69",
+      "title": "Proteger as crianças de doenças respiratórias durante a época fria. - Vietnam.vn",
+      "published": "2026-12-30T09:46:13+00:00",
+      "summary": "Proteger as crianças de doenças respiratórias durante a época fria.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRDhBeTFrYUMtMUpISzljTTZzN1J0WG5LVGxMMmdSUjNGVXNhdnB0a3pVMC1fN25QM082aUU5WFBsZndFNFdrRVRsX3RKVWtieTM0RVFjbFd4bldUcWR0Qkd3NHI2cW9OZDRTZmhpQkM?oc=5"
+        }
+      ],
+      "query": "resfriado"
+    },
+    {
+      "id": "d2d228e60f94",
+      "title": "Hemope Petrolina convoca doadores para reforçar estoques de sangue no fim de ano - radioviramundo.com",
+      "published": "2026-12-29T16:05:43+00:00",
+      "summary": "Hemope Petrolina convoca doadores para reforçar estoques de sangue no fim de ano&nbsp;&nbsp;radioviramundo.com",
+      "sources": [
+        {
+          "name": "radioviramundo.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcFhueFptR3Vta01PODRROXRjZFpzZTZ2UWZZakYyMWFvM1Ewd1JJZWdKUkh5WW9oXzNuNnBQYXR3b0hSaUpVZGJvci1MTkEtYTEzZHRLY0RsaXY0UmtONExGSm1TMHdGcG9kaEZMdWo1dEtJbzZfRi1TemJzMWJDaDhJVm5pWXQ2U2k1ZkhIdUFKbXRvN19xeVJZSlNjU1hDWTBuTDNESGFWMDRobGFKa2VJSDVTQXc?oc=5"
+        }
+      ],
+      "query": "resfriado"
     }
   ]
 }

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes tipo 2 (type 2 diabetes mellitus). 5 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes tipo 2 (type 2 diabetes mellitus). 6 notícias, 1 medicamentos relacionados."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre diabetes tipo 2 (type 2 diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes tipo 2 (type 2 diabetes mellitus)?">
-<strong>diabetes tipo 2 (type 2 diabetes mellitus)</strong> tem atualmente <strong>5 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes tipo 2 (type 2 diabetes mellitus)</strong> tem atualmente <strong>6 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes tipo 2
 </ul>
 </div>
 
-## Notícias relacionadas (5)
+## Notícias relacionadas (6)
+
+### [Anvisa aprova insulina de aplicação semanal para adultos com diabetes tipo 2 - Diário de São Paulo](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEluclg3QzhJOFUxMDZNTWhaa1dFWXdxWS1fTVg4WFZ5TVN0UVl3b3RWZWhVTG93Tm91Y3ZkbG1obkVRdFcxQUY2cTh6TXdfLXZ4T2lqQnh6ZFNWYnVtUG5icFU5X1dNbUVqTXJQWHNiNFNDUGxEWWN4djN6TXdNMVRCTGh5eWJyU19fUzFhUm1ZZXB3NEp0UFFuTlRETW9wR2lvVHYxLVNIdnMwSFZneEdKRDRQTjBMY2RYT9IBwgFBVV95cUxOUElmZHVuT1R0VDRtUUJWd2czSTVuZExFRVZmdENRNF9ZWmJRel9DZE5KeVNEelk3MVRuZW05Ulp3Z1pHOWtlT2oxemNEMGU0Q1hHRVhSRFBCejJiR2FoZFcwZ2pNc2NaeGdYV0I4ZXJKX3VwbnVCRTlmaDlKY1NXbzF5emRzOGxIOFQ0bTRJdThDaGVjeEZnbzJXQ1pEWlM0Ym03cjVWREx3Szdwc2UwUGphQ2pJYkhTVlNJY21IY1Y4dw?oc=5)
+
+2026-12-29
+
+Fonte: [Diário de São Paulo](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEluclg3QzhJOFUxMDZNTWhaa1dFWXdxWS1fTVg4WFZ5TVN0UVl3b3RWZWhVTG93Tm91Y3ZkbG1obkVRdFcxQUY2cTh6TXdfLXZ4T2lqQnh6ZFNWYnVtUG5icFU5X1dNbUVqTXJQWHNiNFNDUGxEWWN4djN6TXdNMVRCTGh5eWJyU19fUzFhUm1ZZXB3NEp0UFFuTlRETW9wR2lvVHYxLVNIdnMwSFZneEdKRDRQTjBMY2RYT9IBwgFBVV95cUxOUElmZHVuT1R0VDRtUUJWd2czSTVuZExFRVZmdENRNF9ZWmJRel9DZE5KeVNEelk3MVRuZW05Ulp3Z1pHOWtlT2oxemNEMGU0Q1hHRVhSRFBCejJiR2FoZFcwZ2pNc2NaeGdYV0I4ZXJKX3VwbnVCRTlmaDlKY1NXbzF5emRzOGxIOFQ0bTRJdThDaGVjeEZnbzJXQ1pEWlM0Ym03cjVWREx3Szdwc2UwUGphQ2pJYkhTVlNJY21IY1Y4dw?oc=5)
+
+---
 
 ### [Anvisa aprova insulina de aplicação semanal para diabetes tipo 2 - TV Guararapes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWJpU3lsdWRCWmlCbmswWXRrVDRtbGplbTFvUzl0V01sdnc2Tk9yYlJNX1I0TVU3dzBIQUk4N3lwNTNhOWtfZkw1dDBmb0xXMnprOHNDTjVPckY3N0wtUXd0UW8zQld4dUJYUEtJaEk3YUVMQ2JENENjNVBPbnFhdjE5MXB2R0FnZDFHbzh4QWpldEtiTUVLTE10a1VOTWlYU2tiX3RGUE43XzNCNGtVeGJCeTJXX1p0RVBr?oc=5)
 

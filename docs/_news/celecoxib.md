@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>20 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>22 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (22)
+
+### [Goiano estudante de Biologia entra na lista Forbes Under 30 e celebra vitória da onça-pintada - Diário da Manhã](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2JKQkhUNXVYRHk4bHAxVGlpUThJcEZLR2FZTUN6aUV0Nkg1LWlHaUFmenpJTVFDREhaTkpjUkotRS1tUklzSVR2ODNhaVI0V0ZnM0ZMdEZPQjdnLTNjWkFabXBSLTNKaDRmd1BwOXVRM253N2xoSWg0MlF2QVlkazh4QW9UdHhKRnh0LS1rU0hJbk1tM21QRl9jbk5rTzA4bTN6d0VxbzdHRTFZSU81TEtUYkQ2ZFpNaE94UGdndktCMDg?oc=5)
+
+2026-12-31 <span class="news-drug-tag">CELECOXIB</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Diário da Manhã](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2JKQkhUNXVYRHk4bHAxVGlpUThJcEZLR2FZTUN6aUV0Nkg1LWlHaUFmenpJTVFDREhaTkpjUkotRS1tUklzSVR2ODNhaVI0V0ZnM0ZMdEZPQjdnLTNjWkFabXBSLTNKaDRmd1BwOXVRM253N2xoSWg0MlF2QVlkazh4QW9UdHhKRnh0LS1rU0hJbk1tM21QRl9jbk5rTzA4bTN6d0VxbzdHRTFZSU81TEtUYkQ2ZFpNaE94UGdndktCMDg?oc=5)
+
+---
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -68,6 +78,16 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdP
 <span class="news-basis">Relação: “artrite” → indicação original</span>
 
 Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+---
+
+### [Candace Cameron Bure celebra 1º Natal como avó ao lado da família](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXV5NHZadUdPTmlJQWN4ZjEtTHE1TmNUVFg1YU1QVE1KT2JlYUNGZUF3Z1QxRDRTT0wtSEpuOXhfTUhvVUdkb0kwT1V4bHVlZWYzRHhSa1NsMUU4Z09BaEl3U1RZbk5nUHRhTGE2YTJyZExOa3NBQ3dfNWJEQllsNWU3cVRCSFd1YlRVR3p3aVBxOEJTTzNmSzQxNno3TFUtTVl5YUdjVEVJdjh4R2c?oc=5)
+
+2026-12-27 <span class="news-drug-tag">CELECOXIB</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXV5NHZadUdPTmlJQWN4ZjEtTHE1TmNUVFg1YU1QVE1KT2JlYUNGZUF3Z1QxRDRTT0wtSEpuOXhfTUhvVUdkb0kwT1V4bHVlZWYzRHhSa1NsMUU4Z09BaEl3U1RZbk5nUHRhTGE2YTJyZExOa3NBQ3dfNWJEQllsNWU3cVRCSFd1YlRVR3p3aVBxOEJTTzNmSzQxNno3TFUtTVl5YUdjVEVJdjh4R2c?oc=5)
 
 ---
 

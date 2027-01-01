@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre espinhas (acne)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre espinhas (acne). 18 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre espinhas (acne). 17 notícias, 16 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre espinhas (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre espinhas (acne)?">
-<strong>espinhas (acne)</strong> tem atualmente <strong>18 notícias</strong> e 16 medicamentos relacionados.
+<strong>espinhas (acne)</strong> tem atualmente <strong>17 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «espinhas» e li
 </ul>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (17)
 
 ### [Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
 
@@ -186,14 +186,6 @@ Fonte: [A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1Zn
 2026-12-02
 
 Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
-
----
-
-### [Estudo pioneiro tenta eliminar espinhas do pacu em Mato Grosso do Sul](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
-
-2026-12-01
-
-Fonte: [Midiamax](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>39 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>38 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (39)
+## Notícias relacionadas (38)
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -421,16 +421,6 @@ Fonte: [A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1Zn
 <span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
 
 Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
-
----
-
-### [Estudo pioneiro tenta eliminar espinhas do pacu em Mato Grosso do Sul](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Midiamax](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemluNVRPb3B6aE90Q1BGYW1RSHlRY2Y2cGRQVmRhOW5hSFo3dmpLeWVFeXd3WnAwbjN5ZzcxTlBicTBwanRPckxUNzU2bDFSLXh3WFFOdVlaWGptVDM2VlFxX2hpU1NWcVFfbHNtMXNDRUZzd0NCQ003a0V3NzEtbW1rUEdMSnlaMERGMWY3ZGhhT1hSZVAwc1N4TVVVd3ZfbWc?oc=5)
 
 ---
 

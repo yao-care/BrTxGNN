@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Tenoxicam. 8 indicações previstas."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Tenoxicam?">
-<strong>Tenoxicam</strong> tem atualmente <strong>47 notícias</strong> e 8 indicações previstas.
+<strong>Tenoxicam</strong> tem atualmente <strong>50 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,63 @@ Esta página combina as indicações previstas por IA para Tenoxicam com as not�
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 calvície</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 queda de cabelo</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (47)
+## Notícias relacionadas (50)
+
+### [Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+---
+
+### [Cada vez mais jovens procuram atendimento médico para queda de cabelo e calvície.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+---
+
+### ["A primeira coisa que notei foi a travagem enorme na queda de cabelo": este suplemento para quatro meses custa menos de 24 euros - Notícias de hoje](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Notícias de hoje - IOL](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+---
+
+### [SUS não terá nova tecnologia contra queda de cabelo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+---
+
+### [Ministério da Saúde decide não incorporar ao SUS tecnologia contra queda de cabelo na quimioterapia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
+
+2026-12-28 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
+
+---
 
 ### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
 
@@ -489,26 +539,6 @@ Fonte: [Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwd
 <span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
-
----
-
-### [Insônia crônica pode agravar quadros de cefaleia, epilepsia e demência](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">insônia</span> <span class="news-indication-tag">Cefaleia</span>
-
-<span class="news-basis">Relação: “Cefaleia” → indicação prevista «Cefaleia (headache disorder)» (L5)</span>
-
-Fonte: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUJoZ2Q5dUZxZXpSb2xjRzFOZnJLMnNvM1IybC1xU1pjclRGS0hhbmhvZTRVNmVSdGl1NmdaYzk2Y3pZMk5QS2RhUVlBNXlUNHY2NGJPT0dBNllCbjYtREhMN3M3Q0lUc2JrelhuVkpScnkxamE4YktJU1VEQnF4LVhBQ09VOUFUOXI2czBPeHYxZTE3TkliOGRMMi1sMzFseXdoQWNRVGtKdDJISjllTA?oc=5)
-
----
-
-### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rotigotina. 10 indicações previstas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Rotigotina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rotigotina?">
-<strong>Rotigotina</strong> tem atualmente <strong>27 notícias</strong> e 10 indicações previstas.
+<strong>Rotigotina</strong> tem atualmente <strong>28 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (28)
 
 ### [Estudo vê elo entre poluição e depressão e esquizofrenia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina as indicações previstas por IA para Rotigotina com as not
 <span class="news-basis">Relação: “esquizofrenia” → indicação prevista «schizophrenia» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5)
+
+---
+
+### [Psicose política: os seis melhores memes sobre episódios nacionais de 2026 (parte 2) - Tribuna do Sertão](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMW1LclNKVEF0bWFqRFFuNmc3ZDF6SldRUmZtS2h0X3BoV3BNSVNDS3JXQi1uWmtLRXV3T0RVN0tGcGVlS2dIdmJPUzZMNFJrOEFETURvX3RRbkhoZ3VzZDh3MG16ajZ4LUpxSHpMb1hsYzBMdXNUWkdQX2ZWX1EtTXJ0NWttc0IyeVNxeWxCV3d5V05TV0NBNmlrUFdSOVBRVXRFRjNra3d6SjVtQlZMSkR5enJxN29Ld0RwaEVNRW5rVzJuY1FnWWNZeElRbUd0UXZEdVY5U2Y?oc=5)
+
+2026-12-29 <span class="news-indication-tag">psicose</span>
+
+<span class="news-basis">Relação: “psicose” → indicação prevista «schizophrenia» (L5)</span>
+
+Fonte: [Tribuna do Sertão](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMW1LclNKVEF0bWFqRFFuNmc3ZDF6SldRUmZtS2h0X3BoV3BNSVNDS3JXQi1uWmtLRXV3T0RVN0tGcGVlS2dIdmJPUzZMNFJrOEFETURvX3RRbkhoZ3VzZDh3MG16ajZ4LUpxSHpMb1hsYzBMdXNUWkdQX2ZWX1EtTXJ0NWttc0IyeVNxeWxCV3d5V05TV0NBNmlrUFdSOVBRVXRFRjNra3d6SjVtQlZMSkR5enJxN29Ld0RwaEVNRW5rVzJuY1FnWWNZeElRbUd0UXZEdVY5U2Y?oc=5) · [Tribuna do Sertão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeDI1aGpSSnJlZEp0bTgya1RFSm8xRU9sLUhrMk9TNk5wSTNleGVzQnY0VTVOWkpYVUNsUGx4QWlWa0ZoRzhaR2M3WDRzRDgtY2JXQVpxRFRiVkFmRFhwOFdRS2RDakFOYm5xSXJzVGc5SFJZWFE1VFZsUnlEWGpMLWJDYl8xM0IxVWszZFpUWTFyd1hOajIybDJPbU9yVG1qY0tqUjlsWGx6WXhBdHIwMmxJWnVMcjRzSEFYLVRLUjFhaWp6TTdoQ0xLQ1hoM21kMHRyVQ?oc=5) · [Tribuna do Sertão](https://news.google.com/rss/articles/CBMizwFBVV95cUxNVC1DaWdtR2kwRU54X1ZNY0ctT29zSUZhdWdRZ3RqcG5BbHoydmQtSjd0UUVqdVdOOFF4akcyTDJFa2NJZUhnYVRQejd5U1FWdHpXLWVjWFU4aE1uMUxyNXd3SE8tTGpBVVhUZmhVZHdkSzRtRDBzcnRlbmI3UkJfM1NlVDlfdk5oREt4T0pvUjJJbm96MGZNZ1NtRnBQM3FpT3RkYXA4cUtxS1RTNFdYaDQxVzFjbTZ1UTFvalJwZXEzWmdROTJHekRTWVc2RDQ?oc=5)
 
 ---
 

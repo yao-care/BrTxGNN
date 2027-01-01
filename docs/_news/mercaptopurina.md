@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Mercaptopurina. 8 indicações previstas."
 permalink: /news/mercaptopurina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Mercaptopurina
@@ -109,6 +109,16 @@ Fonte: [Notícias de Coimbra](https://news.google.com/rss/articles/CBMitAFBVV95c
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Correio da Cidade](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWs4NEotaTFxeElxcEVfNXROcDgtLUJHSXR3U19haUJJS29makxmbW5yVFZSV2RFcFpzM2EtNC1Lb3NNaXN0aEYydlBXTkNDcVY1ZUZic0lhdXdYa1doMWZTTVZSQnhVSGlRREFoUHQ0NTNVVmZsQTNKYzlIbmF2dUFDTGJsUFVwLXpiTjFINTd4cFJjWEZzeHZOc0tTSEFiUTdHOFFTaXJWQWlEUS15QnNqRkU3b294eEVnOUxjb3I1c0JBMXJJWEZXSkRsQ0dGcXJKWGY1Zy1zdDB4RFBNYVZHNGNaajBONEZMMQ?oc=5)
+
+---
+
+### [Próstata aumentada ou câncer? Saiba por que os sintomas urinários precisam ser investigados - Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fonte: [Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 <span class="news-basis">Relação: “linfoma de Hodgkin” → indicação prevista «Hodgkins lymphoma» (L5)</span>
 
 Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
-
----
-
-### [Acreditando que sua gota havia retornado, o homem ficou chocado ao descobrir que tinha leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">leucemia</span> <span class="news-indication-tag">gota</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
 
 ---
 

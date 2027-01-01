@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Micafungin. 1 indicações previstas."
 permalink: /news/micafungin/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Micafungin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Micafungin?">
-<strong>Micafungin</strong> tem atualmente <strong>12 notícias</strong> e 1 indicações previstas.
+<strong>Micafungin</strong> tem atualmente <strong>13 notícias</strong> e 1 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina as indicações previstas por IA para Micafungin com as not
 <p><a href="{{ '/drugs/micafungin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [José Sarney recebe alta da UTI e tem estado de saúde atualizado após internação por pneumonia e infecção urinária - NSC Total](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVBvYjc3VlZZVm1fSjNrczQtZ1RIUC0ycXdvUVVxWkNBQWRVSUI5TzZjaTZwUU1VaVZaQkM5NTBQOEtCSzduQW50eUNKeTktOEtZWHR0RHZLME5PSHdYNDFmM2Y3cms5cFV4MDFwb2szcldBUTVlRkVDX0xZMEtOT2ZqV2ZWMEpNM3UzZ3lQMnhwa1ZYMUJfdjJjMW5FYXZJbVdCNWdKOGdvb3p5NGtGTkowVnNnazljTXBBVWFNTzdDUWVaMVhPWkpQT0ROQ3BuUDFkR0ZJdjliYmstNXpVRkl5LVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">infecção urinária</span>
+
+<span class="news-basis">Relação: “infecção urinária” → indicação prevista «infecção do trato urinário (urinary tract infection (disease))» (L3)</span>
+
+Fonte: [NSC Total](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVBvYjc3VlZZVm1fSjNrczQtZ1RIUC0ycXdvUVVxWkNBQWRVSUI5TzZjaTZwUU1VaVZaQkM5NTBQOEtCSzduQW50eUNKeTktOEtZWHR0RHZLME5PSHdYNDFmM2Y3cms5cFV4MDFwb2szcldBUTVlRkVDX0xZMEtOT2ZqV2ZWMEpNM3UzZ3lQMnhwa1ZYMUJfdjJjMW5FYXZJbVdCNWdKOGdvb3p5NGtGTkowVnNnazljTXBBVWFNTzdDUWVaMVhPWkpQT0ROQ3BuUDFkR0ZJdjliYmstNXpVRkl5LVQ?oc=5)
+
+---
 
 ### [Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeE1TRnU5SmpuZ0JxUjZKREZ4WV9QWFdCN2kxRnNwSHpLOWduUUVITDMxWGk3dkRXd2hVSzBnU1Z3ekktdWJtalVnUmU5eEw3X2xCOG5HalEtT1VMUXdzcEc3NmctR051WGZBNzM1aDJKcHlsQ3RvWUJQQVdLcGJFS3U1cGEwN0ZRRWNZUWNyM3BvdlBOdnhqaHZDajlIQk1sbVlpSHY2ZkIzVUhnanlMOVRJNlpBaVRfMWlLX1lRdkQtWGdibmR4ZHdYcmgyb05Vd1lhd3J2ZDBndw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com DARUNAVIR. 4 indicações previstas."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre DARUNAVIR
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre DARUNAVIR?">
-<strong>DARUNAVIR</strong> tem atualmente <strong>27 notícias</strong> e 4 indicações previstas.
+<strong>DARUNAVIR</strong> tem atualmente <strong>26 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para DARUNAVIR com as not�
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (27)
+## Notícias relacionadas (26)
 
 ### [Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá - Diário Corumbaense](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dDdsM1Zrd09YbHM5bklFZW5VU04tRUFBSHlRcEExSmttSjhFM0NLYUFSMHctcGdrR2RvckZyY2tGOGNDd1J2ZHdMdDQwZzU5Q2ZkVU9Ia1Z0VzA5eWh4Rg?oc=5)
 
@@ -295,16 +295,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVV
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
-
----
-
-### [Fiocruz destaca papel da ciência brasileira no enfrentamento à Aids - Agência Brasil](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [Agência Brasil](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjlkNXVDUkJEZE5mdlpaQXhjYnR6NVFreklMNkh4ZnNkTXdPTG5FUVhSMThFUmd6S2ZlM0NneW5HWGR1bkJlNnBQdklEb3BhQUxGbU5OUGhINU0tZ1lHaUNZRHY1Rm1UVHlMTTZ4UGxoSDE5QUZtZ1o4clRuSE1MbGJ6U19qcUpxTU9HM0tHb2J5VldTbnlPOWlRdmFadHdGcl9kaVVqbkJRNnFTcEJZX1R0OHdTMUptcnhHWmxscmpfZmljYVdEWHpoZDY4Y3ptOGhfUTJpQQ?oc=5)
 
 ---
 

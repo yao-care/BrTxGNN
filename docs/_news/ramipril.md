@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com RAMIPRIL. 9 indicações previstas."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre RAMIPRIL
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
-<strong>RAMIPRIL</strong> tem atualmente <strong>18 notícias</strong> e 9 indicações previstas.
+<strong>RAMIPRIL</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (17)
 
 ### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
 
@@ -210,16 +210,6 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUU2NnVrcnNDOUR
 <span class="news-basis">Relação: “hemorragia cerebral” → indicação prevista «intracerebral hemorrhage» (L5)</span>
 
 Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5) · [Alô Alô Bahia](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXVXRkZIYk93MlZIZllib0xDSnJHNl9wWmtZNWhudXc1TE5vYkxYdzlXc2FfZ3lUcHl3NjNURlJ3Q3pqc29YdDVRSFAzclVocEpGN01ZQlB6bWtmWEVHNVprS1dKQlJfSGJrUHBxM1hKV1JxRlppelVHdzdYcGFVMjFXWDg3b1hLR3FzeENsdWFsSXZhTjlISkxINTk1NWNYQ1Z1S1lodlZMTDh2dW9EYXNIUElVbEVJT3BLMXlNRHNmUmlGall3M2xNSEduQWM?oc=5)
-
----
-
-### [SBPT leva debate sobre DPOC, tuberculose e hipertensão pulmonar a congresso em Portugal - Sou Enfermagem](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEk2NjA5aDg4ajg2QTQyNkRYVHExT2ZNYndmUF81MU5vc3oxS2JWNTZRTW95Wkxpd0hYU2tPb2dRQ0cwaHRQRW82V0VfRWtsMVVxOVFLNEJkbVl4WUtUWWNHVHNTZXd5MmVzbHdlTWJ5ZUoxN1dqRC13Z1NWUjMyTGpCOElhSXlwVEU3M2RnYk80T0JOemFxNGphVHM3V3ZQUHg4eEpIOFVUUUg2VWtCRG1mRWYyaVl1SEdJbTQxZjV6X0RPSENENA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hipertensão</span> <span class="news-indication-tag">tuberculose</span>
-
-<span class="news-basis">Relação: “hipertensão” → indicação original</span>
-
-Fonte: [Sou Enfermagem](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEk2NjA5aDg4ajg2QTQyNkRYVHExT2ZNYndmUF81MU5vc3oxS2JWNTZRTW95Wkxpd0hYU2tPb2dRQ0cwaHRQRW82V0VfRWtsMVVxOVFLNEJkbVl4WUtUWWNHVHNTZXd5MmVzbHdlTWJ5ZUoxN1dqRC13Z1NWUjMyTGpCOElhSXlwVEU3M2RnYk80T0JOemFxNGphVHM3V3ZQUHg4eEpIOFVUUUg2VWtCRG1mRWYyaVl1SEdJbTQxZjV6X0RPSENENA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 22 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 23 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>22 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>23 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (23)
 
 ### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
 
 2026-12-30
 
 Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
+
+---
+
+### [Anvisa aprova insulina de aplicação semanal para adultos com diabetes tipo 2 - Diário de São Paulo](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEluclg3QzhJOFUxMDZNTWhaa1dFWXdxWS1fTVg4WFZ5TVN0UVl3b3RWZWhVTG93Tm91Y3ZkbG1obkVRdFcxQUY2cTh6TXdfLXZ4T2lqQnh6ZFNWYnVtUG5icFU5X1dNbUVqTXJQWHNiNFNDUGxEWWN4djN6TXdNMVRCTGh5eWJyU19fUzFhUm1ZZXB3NEp0UFFuTlRETW9wR2lvVHYxLVNIdnMwSFZneEdKRDRQTjBMY2RYT9IBwgFBVV95cUxOUElmZHVuT1R0VDRtUUJWd2czSTVuZExFRVZmdENRNF9ZWmJRel9DZE5KeVNEelk3MVRuZW05Ulp3Z1pHOWtlT2oxemNEMGU0Q1hHRVhSRFBCejJiR2FoZFcwZ2pNc2NaeGdYV0I4ZXJKX3VwbnVCRTlmaDlKY1NXbzF5emRzOGxIOFQ0bTRJdThDaGVjeEZnbzJXQ1pEWlM0Ym03cjVWREx3Szdwc2UwUGphQ2pJYkhTVlNJY21IY1Y4dw?oc=5)
+
+2026-12-29
+
+Fonte: [Diário de São Paulo](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEluclg3QzhJOFUxMDZNTWhaa1dFWXdxWS1fTVg4WFZ5TVN0UVl3b3RWZWhVTG93Tm91Y3ZkbG1obkVRdFcxQUY2cTh6TXdfLXZ4T2lqQnh6ZFNWYnVtUG5icFU5X1dNbUVqTXJQWHNiNFNDUGxEWWN4djN6TXdNMVRCTGh5eWJyU19fUzFhUm1ZZXB3NEp0UFFuTlRETW9wR2lvVHYxLVNIdnMwSFZneEdKRDRQTjBMY2RYT9IBwgFBVV95cUxOUElmZHVuT1R0VDRtUUJWd2czSTVuZExFRVZmdENRNF9ZWmJRel9DZE5KeVNEelk3MVRuZW05Ulp3Z1pHOWtlT2oxemNEMGU0Q1hHRVhSRFBCejJiR2FoZFcwZ2pNc2NaeGdYV0I4ZXJKX3VwbnVCRTlmaDlKY1NXbzF5emRzOGxIOFQ0bTRJdThDaGVjeEZnbzJXQ1pEWlM0Ym03cjVWREx3Szdwc2UwUGphQ2pJYkhTVlNJY21IY1Y4dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Ioversol. 9 indicações previstas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Ioversol
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para Ioversol com as notí
 </div>
 
 ## Notícias relacionadas (50)
+
+### [Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+---
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -83,6 +93,16 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdP
 
 ---
 
+### [Cada vez mais jovens procuram atendimento médico para queda de cabelo e calvície.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+---
+
 ### [Equilíbrio molecular nas células pode abrir caminho para tratar artrose - Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
 
 2026-12-29 <span class="news-indication-tag">artrose</span>
@@ -90,6 +110,36 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdP
 <span class="news-basis">Relação: “artrose” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzBSZ09iN0RDOW9UYnBiRkstM0FscE5WUjFaT2tpOWctSmlWSlMyZUswSG00d2JEUU1ncW5yaXg4eTBaV0phZUV5eUFzc0xnNTBuLTh2N0x4el9jVGYxNnlxdWZIaGRuTDBkOVE4UGlpMC1HdXJnRXhybHFOYWNrNzhsNVpCN1lKRU1qWXlQNGdjV0Z4YlQ5eVY2bFZPNTI0Ymd2MWlKZFhudXYyelpKS0o5czhzNkh6Vjg40gHAAUFVX3lxTE9zTGhCVjVJdThKYlFIS3NEcEZfanBLRDRKTThUcnM2N1RGU255ZmtXN255cmMxbmJ3dVVjRDdPOFBZVTJpQmFkSUMtNVdodGhMY1c2MnNZTHpNUElWeXk1OFk2LTRYSU0wdUI2STBNSEltNWU5N0N0SkY2cHFNVzZqbHA0QnZ1bWFDTC1IMGMtWVc2elpMSFhtYktCM3N1SmNKYjJ6eGEyc1R4RHUxY29qR0xha0h0ckEwYmt1d2x3SA?oc=5)
+
+---
+
+### ["A primeira coisa que notei foi a travagem enorme na queda de cabelo": este suplemento para quatro meses custa menos de 24 euros - Notícias de hoje](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Notícias de hoje - IOL](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+---
+
+### [SUS não terá nova tecnologia contra queda de cabelo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+---
+
+### [Ministério da Saúde decide não incorporar ao SUS tecnologia contra queda de cabelo na quimioterapia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
+
+2026-12-28 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fonte: [Site da Serra](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDBt
 <span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
 
 Fonte: [Veterinaria Atual](https://news.google.com/rss/articles/CBMie0FVX3lxTE9YZkwzdG5RV24yMEtuMkhBeXhUMXhadUh3aDRpVHdMenF0d0JSMkJINTJxYUc4UzBhNWNFNUpERW9FdnM4OXdUZkFnYTY0NDh4ZS1QRHE2N0tIdHZzSGlQRUJfa3JuNEdKMm5zMml3dGo2MElPT2JPY1NLWQ?oc=5)
-
----
-
-### [Dr. Reddy's cai após FDA dos EUA se recusar a aprovar biossimilar para artrite](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">artrite</span>
-
-<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTzFZek42R1lNemFpZ1l5Y0xqYmlEVUhRS3VicDBrUWQ2RFp6SVBVLVc3MUQzdjNremlJS1hWV0FFNU5lU2tQV05yY2hGZGhwYVpLRm8zanF1Z0xfaUpPTTB0cFp1dTUwNHBxeUUxdHQ4MnRCT0REQw?oc=5)
-
----
-
-### [Estalos frequentes nos joelhos: Devo praticar exercícios físicos se tiver osteoartrite?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">osteoartrite</span>
-
-<span class="news-basis">Relação: “osteoartrite” → indicação prevista «Osteoartrite (osteoarthritis)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkyOFdMQjZBaDdKVk9ESDBSMDR5WjY1UFVpWTRiWEc3cmVJazlpSWRrU2llUXhtYmhjelRLdlh0aXpsQzFMVXptVWwtX1cxcjRvVm1MSzB5cTBVTldOU0syYzM4cERLRUZjNFpBUHdncVJRUDlTbDh1bUdQaE1GTFo5N2FZRjVpZ2hkM04wR01aY1RDeGdlVA?oc=5)
-
----
-
-### [Veradermics avança em testes de fase 3 para pílula contra a calvície - Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
-
-2026-12-20 <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Diário Goianiense](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUsyc1V1b3JCNG53bTFWeWhxa3hzeTdRODQ5a0ZualJDNnpZc0UxVExvZEV1aHkxSmpQQ3NMdU9YTGNfLUdYa0FjeWNkYUN3VUdra0o2aGJYSzlWVmFvQmtzRVpZcFkzNHJLUjk4TWVTekJ1Q2l2VlpNalZMemY4VG92T0JyRXZMRWVHOEVqSEdjN0VpOFdacklDdXYzbnd1OTlTQk5PX3EtOGdCNFI0enVB?oc=5)
-
----
-
-### [Afinamento progressivo dos fios pode ser alopecia androgenética e pede avaliação, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia androgenética</span>
-
-<span class="news-basis">Relação: “alopecia” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGdRQTFUVUNMR1VaNjlmVTBBeW5mZk1KTzVKcVBSbzNKeEdZQ1ByVlpDSVdHVDBrRVRLWEU1TFlFNzhYX3pVRnRnamFmWEpHQlNIOUxKR25LQXhxcW9jWUdVZjhRbVhpb3VBbmZ2UGJkLWtQclRKNFhBQThQek9aRkM4bTE3UzBKN2lsdFM5WHFZV0VXaXF1ZTlyc0NJZENhdHJPRjAtc1dLTTZKdjJmbEFUWFBENkNqNWo3S2ZYQ3lLYnB4ZDJycUxld2ZrV0E1dk5QQkgxcTZrOHc?oc=5)
-
----
-
-### [Calvície cedo: por que o transplante capilar em jovens pede planejamento - Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
-
-2026-12-18 <span class="news-indication-tag">calvície</span>
-
-<span class="news-basis">Relação: “calvície” → indicação prevista «alopecia» (L5)</span>
-
-Fonte: [Portal UAI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkwtcGEyUHVaeXNmYUxSYk1DWThXTjFJNkFsUVF3Mkk1TGJhelRlRGVxTUNBWjZMMGw3UC1XN00tSWRiRzdpVmRFWGQxa1ctelUtd2F4VzdnWGZmRUV1OXRJd1RzZmwtdFgzS1ZQYWx5RUxYSElYMkU2X01yM1plOW1ocUo2a0NHZzJpTlhhamxqTGlNM2ZaeUszSmdOb3pRc2RZSFJLWnRVNGk5NHBkNDZ2WDlLTFNTZXfSAb8BQVVfeXFMUFNfdjM3Zml0WnVKazBmMjVxdllhc1dDeTBpc1lxclJBcXdzcHFPWndMSEpRVFZPRGMxTzlLMVBQbFNaNHU5UWFPaXNDYTdUa1JTVjg0SlVHUHcyaDJqa292YWQwMXlLVTA4Ymk0bm4zRzVRRnpabHZ0UUhRb2o5M2VLajRET3ZWUm1nVUR3elduaFVIdll5OFRFWjZoN1cxN2FDQjEzSTRydjkwNTVqLWFUdXBKV0Y2MlhjdUhEa3M?oc=5)
 
 ---
 

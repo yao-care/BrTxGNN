@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre psoríase (psoriasis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre psoríase (psoriasis). 7 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre psoríase (psoriasis). 13 notícias, 1 medicamentos relacionados."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre psoríase (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre psoríase (psoriasis)?">
-<strong>psoríase (psoriasis)</strong> tem atualmente <strong>7 notícias</strong> e 1 medicamentos relacionados.
+<strong>psoríase (psoriasis)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Esta página reúne as notícias de saúde mais recentes sobre «psoríase» e l
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (13)
+
+### [Psoríase: novo medicamento pode mudar o jeito de tratar a doença - Guia da Farmácia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXVHYW1tbU5xandLWTFhdUN6VlNraHpmdVJZbHNSa3pNeG9DQVpjSC1WeUdqMmRCWUtQNGVVX0FEWkVaMWdNVUZ5Nm13cFdnVEE0aE1KWGEya2lJU3pVYV8zUnR4MXFzVS1vc2kxYXBQNUF2YVVIZnRpMTNnRXNTWlhralJzay1ZOVBiRk5haGI3eFpMeDFZaVd3?oc=5)
+
+2026-12-30
+
+Fonte: [Guia da Farmácia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXVHYW1tbU5xandLWTFhdUN6VlNraHpmdVJZbHNSa3pNeG9DQVpjSC1WeUdqMmRCWUtQNGVVX0FEWkVaMWdNVUZ5Nm13cFdnVEE0aE1KWGEya2lJU3pVYV8zUnR4MXFzVS1vc2kxYXBQNUF2YVVIZnRpMTNnRXNTWlhralJzay1ZOVBiRk5haGI3eFpMeDFZaVd3?oc=5)
+
+---
+
+### [A psoríase é frequentemente confundida com uma doença rara, o que leva a alertar sobre as complicações decorrentes da busca por ajuda em diversas frentes.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWExaMHZTdGFLQWFzSl9BTDNCZU1veHZSQ0NLNlYybkJkLUFmRzFjeWo2NE9vUDF4c2k4RU45N2lSaS1sRE9KbHVyVXh5Um4tWGNsREpYcnFlSVBWM2Vpd3duZVBBd3lyd3cwcHFMekpNbFZrYzlyazFaV0QtZE1zczlOZ3FfbzZYcGQ4Vjh1eEtPdUE?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWExaMHZTdGFLQWFzSl9BTDNCZU1veHZSQ0NLNlYybkJkLUFmRzFjeWo2NE9vUDF4c2k4RU45N2lSaS1sRE9KbHVyVXh5Um4tWGNsREpYcnFlSVBWM2Vpd3duZVBBd3lyd3cwcHFMekpNbFZrYzlyazFaV0QtZE1zczlOZ3FfbzZYcGQ4Vjh1eEtPdUE?oc=5)
+
+---
+
+### [Ampliar o acesso a medicamentos biológicos para pacientes com psoríase.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEhpSmZMRC11Ym9tUGRraFFxa3FzTDljRldxN2dwUWRDcXA2anNoUnBRRERDcWUySkktQzI2V0hjZVFHdDNZTVMtdzlCUnRRdUUxWE8zVFpVNS1rVERyaFdNZGRaNEEtcGZselk3N2VVNm96NVYwdVRhbHJSR1plWFBHZTU0U0xOZXUyYUNINV8?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEhpSmZMRC11Ym9tUGRraFFxa3FzTDljRldxN2dwUWRDcXA2anNoUnBRRERDcWUySkktQzI2V0hjZVFHdDNZTVMtdzlCUnRRdUUxWE8zVFpVNS1rVERyaFdNZGRaNEEtcGZselk3N2VVNm96NVYwdVRhbHJSR1plWFBHZTU0U0xOZXUyYUNINV8?oc=5)
+
+---
+
+### [Psoríase: desconhecimento sobre a doença ainda alimenta preconceito e isolamento - 33 Giga](https://news.google.com/rss/articles/CBMiREFVX3lxTFAydGJHdU44WXVGb1A1bXNpb0dYRldBMXc5Q2t4MC14MmxfTjZSbTJQQm9OdVNZSDZ4dmV6QThTM1l6eDJL?oc=5)
+
+2026-12-29
+
+Fonte: [33 Giga](https://news.google.com/rss/articles/CBMiREFVX3lxTFAydGJHdU44WXVGb1A1bXNpb0dYRldBMXc5Q2t4MC14MmxfTjZSbTJQQm9OdVNZSDZ4dmV6QThTM1l6eDJL?oc=5)
+
+---
+
+### [Atualização das recomendações sobre a terapia biológica em pacientes com psoríase](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnQ3QzBuUFlEWFUwbWF2dVV0U05SM002cTQ5ODlWNmtxY0kyMHNfWEdhcHVMVmNIZlhtTnVyS2t5VFBZeUh6QURuSzU5SWlSUXoyZVFBM2hJUGtDZW5JZTdzdW9TcnBjZHI3TWdXS2dTOFNlQ0lDRlBTNmYyTWVmRGF5LW1vak4xSlJuTHlaWVVYTDdidUZRYXpzcnJhRjZERWt3UG1wSy1jRmExWm5RTE5iUQ?oc=5)
+
+2026-12-29
+
+Fonte: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnQ3QzBuUFlEWFUwbWF2dVV0U05SM002cTQ5ODlWNmtxY0kyMHNfWEdhcHVMVmNIZlhtTnVyS2t5VFBZeUh6QURuSzU5SWlSUXoyZVFBM2hJUGtDZW5JZTdzdW9TcnBjZHI3TWdXS2dTOFNlQ0lDRlBTNmYyTWVmRGF5LW1vak4xSlJuTHlaWVVYTDdidUZRYXpzcnJhRjZERWt3UG1wSy1jRmExWm5RTE5iUQ?oc=5)
+
+---
+
+### [Anvisa aprova novo comprimido para tratar psoríase em placas no Brasil - Diário de São Paulo](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1RxZVk1SmMzTlZnei1hWFl5YWFiUE1OWmE4ckoyTkJlUjY0OU1LSzhTTkdQWDRwMnE2dXBxSFZBRklMY0tISTdUOXFYS211ZDkwcG5UZGhCLVYyM1N4eEp4YVEzTzNOUHZnQXFHTmptOEU1V19xeWZCcHNiUEdkN19fQklaRTFzRnJmb0ItMl9sUnRFTmNYRVVsTDRBa1ZjbENfMzM0TXRnN1JxTDhMMDRndHPSAboBQVVfeXFMTVJVMEx2UVdDc29OR2pScFJTcnI3QWNsRk1ubXo4S0p4ZDFFVWlJUk9xd0czdVpvQzVxYzV2SXZsc1gzdE1PblctTHU3ck1jNXY2SWh3VTkxSkQzN0pNZE1iY3lyNVZFVXJmLVUybllyTVVuLVhhckVwLUNYNXBVdlFEa2VhNDJGTkhTc05xU015YnJudEdSOF8zclhqTkhFY2JuRmVWbGhlVzd2aERoOHhfZy1UUEtOTnZ3?oc=5)
+
+2026-12-29
+
+Fonte: [Diário de São Paulo](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1RxZVk1SmMzTlZnei1hWFl5YWFiUE1OWmE4ckoyTkJlUjY0OU1LSzhTTkdQWDRwMnE2dXBxSFZBRklMY0tISTdUOXFYS211ZDkwcG5UZGhCLVYyM1N4eEp4YVEzTzNOUHZnQXFHTmptOEU1V19xeWZCcHNiUEdkN19fQklaRTFzRnJmb0ItMl9sUnRFTmNYRVVsTDRBa1ZjbENfMzM0TXRnN1JxTDhMMDRndHPSAboBQVVfeXFMTVJVMEx2UVdDc29OR2pScFJTcnI3QWNsRk1ubXo4S0p4ZDFFVWlJUk9xd0czdVpvQzVxYzV2SXZsc1gzdE1PblctTHU3ck1jNXY2SWh3VTkxSkQzN0pNZE1iY3lyNVZFVXJmLVUybllyTVVuLVhhckVwLUNYNXBVdlFEa2VhNDJGTkhTc05xU015YnJudEdSOF8zclhqTkhFY2JuRmVWbGhlVzd2aERoOHhfZy1UUEtOTnZ3?oc=5)
+
+---
 
 ### [Dermatologistas e protocolos do SUS alertam que a psoríase é uma doença inflamatória crônica e não contagiosa e ensinam cuidados diários que ajudam a acalmar a pele - Olhar Digital](https://news.google.com/rss/articles/CBMivgJBVV95cUxQZndaWHlaUXFUUU4xUXVFVXRneUM2YzhJVTRNaWFxcGV4c3J3S1pialBILWJDRkNKeURDTmU0SEMwaUV4SFJrRjJMSnF4cjRsc0FPdkYxN2dsMEN3SGlMeTd2U3I3Rk9YU0ExRUhXelZSdWNWcmxLT25SdERxaU9LckZvMkI4bWpuU2lsanNXdXdGNFVJMEtPTW9hNUMwMG0yLTA2eTR6UFRKeTNiNlhKaHNiSzgyTEtMZDdqVHBlNkJtVGF6NGJPckxoMFRJT29VRWc2aUxuRS04S1prT0J5cFdiMjIzRnBaaDdDdFdkMmpVVzNNMlkxVmZXNkVIUUh4ZnlTbG1IV0RQMUNQLWtQY0Q1N1dXZUNmc3BzeWVoYU9RTlV5Q3pZWFVRSnVxdEVvWGtBRzVsMkF2aDhIWEE?oc=5)
 

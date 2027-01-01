@@ -1,10 +1,34 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2026-12-31T20:03:54.097362+00:00",
-  "total_fetched": 83,
-  "unique_count": 82,
-  "health_related_count": 24,
+  "fetched_at": "2027-01-01T07:26:59.330614+00:00",
+  "total_fetched": 74,
+  "unique_count": 74,
+  "health_related_count": 20,
   "news": [
+    {
+      "id": "7dae4a3b9cdf",
+      "title": "Transplantes de órgãos de porco entram em nova fase com testes clínicos - CartaCapital",
+      "published": "2026-12-31T16:12:00+00:00",
+      "summary": "Transplantes de órgãos de porco entram em nova fase com testes clínicos&nbsp;&nbsp;CartaCapitalÁrea de transplante de rins de porco em humanos acelera testes clínicos em 2027&nbsp;&nbsp;Brasil 247Transplante de rins de porcos avança e pode revolucionar a medicina em 2027&nbsp;&nbsp;Ver-o-FatoTransplante de órgãos de porco em humanos avança com ensaios clínicos&nbsp;&nbsp;boca.com.br",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXM0dmFqazBnTXl0a0hDaEFpbVVHcjE4b0ZobGxtNklMNWtTQWE3cHpYbktFX05XSkQwXzE0OThlcDFpajVFQ3lmVGZwOFY2aGZzOXZGaDZnQXE4cW9vSzZ4ZnN6X3N2cGtCY2U1QzBCeElnajZydERHMTVJcFoyRDRTbmcweEQ2QjlMajB4eHlSYXFIcG1pSHBzMjI5emVjWHFzV1JRSDV2SEtXSWo1eHNBcw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9acfed93c7c2",
+      "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações - Agência Brasil",
+      "published": "2026-12-31T14:49:00+00:00",
+      "summary": "Covid-19: crianças e idosos concentram 74% das hospitalizações&nbsp;&nbsp;Agência BrasilCovid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação&nbsp;&nbsp;Governo FederalCovid-19 no Brasil: saiba quais faixas etárias concentram a maioria das hospitalizações hoje&nbsp;&nbsp;VEJAMinistério da Saúde recomenda reforço do esquema vacinal contra COVID-19&nbsp;&nbsp;G1Covid: crianças e idosos concentram 74% das internações, e Saúde alerta pa",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRk1RNnZNOFlEekdzYlk1eXhJUUwyMlkwMzJ3OFp1UHRuNWxDaWZCTTZraTZ6eEhlMDVOOTFDMWNXN3RTd0RaS0Z6eWszNlA0ZG4yRF9GcEptcnFrbVNTdU82bGU0ajZ1REFrSjFhdFd5QXh0YTgxUHNpOUpsSTNDRzVfZ0R6QmxMX3pjTmd3NFZ1eHFCdVBGemE2OExTaHdDdm5lS3MtZG1TWl9EbVZUSXhER2pIUQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "fec7c6389e20",
       "title": "Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão arterial - CNN Brasil",
@@ -26,6 +50,18 @@
         {
           "name": "O Tempo",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGVyaWFnaEdMZUtPQ2pfOVhuR29Vd2k4RjNhQjB0b0lReGplMnFXdXQ1Q2NJZEs1NS1qZ0VHNW1VYjRLNHlfc05ka1h6dnN0SGZFTGF3LV9haFl2YXlmSGF6SlZpMFRMOGs2Y3o4S2JyNmFOMXpyejVEYl93YmR0Vk5XRlpta2Z1eno1TXRVZ3dlXzlYWkZoNHlBYTJDVFhmanJGamU5cW10MVFkbHYzVWU2MDQwbkxOUmx0SjVYVHBfRUpmUWo0dldDREprOXg5b0JTXzFkVkJNYmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "868c18508020",
+      "title": "O perigo do calor extremo: por que os jovens correm mais riscos - Diário do Centro do Mundo",
+      "published": "2026-12-31T10:35:00+00:00",
+      "summary": "O perigo do calor extremo: por que os jovens correm mais riscos&nbsp;&nbsp;Diário do Centro do Mundo",
+      "sources": [
+        {
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlJZZ09DZHhialBQMUZtRmxqdUllWHA2XzcxSFFmbVpqVjR1MWJ1Y3d1Y2FYcEdDWFRPSGtZb0RQZ3dna29SeTNNUzhNWk8tSlRWQmw4WFk1N0VyM3QwUmRaZEE0R0FUX0NIXy1vcFhDT2F2Y3hkNVl4NjhzTVo3Wi1IZ21wbVFFWFY0cjNjdWtNUQ?oc=5"
         }
       ]
     },
@@ -56,8 +92,8 @@
     {
       "id": "887f87b388b8",
       "title": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém - RomaNews.com.br",
-      "published": "2026-12-31T08:39:44+00:00",
-      "summary": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém&nbsp;&nbsp;RomaNews.com.brMpox: Maracanã confirma caso da doença no nordeste do Pará&nbsp;&nbsp;G1Mpox no Pará: Igarapé-Açu e Maracanã confirmam casos da doença&nbsp;&nbsp;O LiberalMarabá tem seis casos confirmados de mpox e segue sem vacina&nbsp;&nbsp;Correio de CarajásMarabá: Secretaria de Saúde confirma seis casos de Mpox&nbsp;&nbsp;ZÉ DUDU",
+      "published": "2026-12-30T20:39:41+00:00",
+      "summary": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém&nbsp;&nbsp;RomaNews.com.brMpox: Maracanã confirma caso da doença no nordeste do Pará&nbsp;&nbsp;G1Mpox no Pará: Igarapé-Açu e Maracanã confirmam casos da doença&nbsp;&nbsp;O LiberalMarabá tem seis casos confirmados de mpox e segue sem vacina&nbsp;&nbsp;Correio de CarajásUfopa diagnostica primeiro caso de mpox em Santarém e orienta sobre prevenção da doença&nbsp;&nbsp;Ufopa",
       "sources": [
         {
           "name": "RomaNews.com.br",
@@ -66,26 +102,14 @@
       ]
     },
     {
-      "id": "63f715f5176b",
-      "title": "Professor denuncia descaso após diagnóstico de mpox em Campo Grande - Campo Grande News",
-      "published": "2026-12-30T19:38:00+00:00",
-      "summary": "Professor denuncia descaso após diagnóstico de mpox em Campo Grande&nbsp;&nbsp;Campo Grande News",
+      "id": "bcbc0799d698",
+      "title": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica - Exame",
+      "published": "2026-12-30T19:12:26+00:00",
+      "summary": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica&nbsp;&nbsp;Exame",
       "sources": [
         {
-          "name": "Campo Grande News",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenlSRWtjOUJxRnFvZXF0aG03ZEJPN0xtNHZfNXZka1E0aU5oaHVYai1seC1oem01QWJTM1ExUVhrekw0YktvWTNhVHcyWWY3OG82M1RISGd4NXR5STNjYm5iRnhqYmdrNlUxUHVhWFUwdWp4SzZOQ0FCSFRBOUw0dGhxVEphcXRWNjFBNlVITGUybXJCYWxFcDhzbC0wSVN2c0FXcUV2c2J3VV9sOTZOSzY0cGptTDk0a0JUMw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d7346e0f7b68",
-      "title": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos - Folha de S.Paulo",
-      "published": "2026-12-30T17:39:00+00:00",
-      "summary": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos&nbsp;&nbsp;Folha de S.PauloPor que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor&nbsp;&nbsp;G1Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação&nbsp;&nbsp;Assine AbrilCalor extremo exige cuidados de quem faz uso contínuo de medicamentos, alerta Ministério da Saúde&nbsp;&nbsp;Ceará AgoraCansaço, irritação e falta de fo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelFSRGliWGNPYjZ6T1A0YUt0SEhMN0lKcHhvbm5wNEZrVmZjUkUyQ0pMZlFIUkFVcWRCOHQ4WEZqNHFrMkJoUW44M3pjZHE0ZmJjTmFBRno2RklsTXBNUVF0LUpkdl9wUVVqeXlzWE9hME0wc202bUpFV0FHMG9tdTVVNjBia2FsalIzOEd1ZlZ0M2hKY3FkYU1aYUNsUVFibGJPZHJOR0ZlbkNrSUIxRHp1UXBNdmplY2FmTXVfWHRhVjlLX3N3RE9LT3hGRUFvX2pfbmN4MklwZW8zTnAySFVBZWozNHF3MThxemFsZ3FxZlU?oc=5"
+          "name": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3huSmplNVk0c2oyRTJUR2NIeXEwVkl2UjFVWl9zUElYZk1uWUphamgxaGdrSUJ1OVgwaGVKbGltbm1qSkVkcEJKLXZKYno4MjlKUDRpaFZ5aTFqVGRlMW93NDJ4bUVjR255aVlzMkM5R21IYUJ1VjBFdXF4UHJFOWFLVEpDYTJqWkdTYjh1bUN2TTNEYVhvbEMweWFtVGxlcEw5dW9HVWdPYjhNT2c?oc=5"
         }
       ]
     },
@@ -126,14 +150,14 @@
       ]
     },
     {
-      "id": "e84a911b3718",
-      "title": "9 hábitos simples que podem ajudar você a viver mais e melhor, segundo a ciência - InfoMoney",
-      "published": "2026-12-30T14:19:29+00:00",
-      "summary": "9 hábitos simples que podem ajudar você a viver mais e melhor, segundo a ciência&nbsp;&nbsp;InfoMoneyXuxa, aos 63 anos, inspira reflexão sobre longevidade: 6 hábitos para viver melhor&nbsp;&nbsp;O GLOBOLongevidade: veja os hábitos para adotar em 2027 para viver mais e com saúde&nbsp;&nbsp;VEJAHealthspan: o que pode fazer você chegar aos 80 com independência?&nbsp;&nbsp;TerraMais longevidade exige atenção ao coração, ao sono e à vida social&nbsp;&nbsp;Jornal de Beltrão",
+      "id": "355b4618960b",
+      "title": "'Feliz por fora, triste por dentro': o que é a depressão sorridente e como identificá-la - BBC",
+      "published": "2026-12-30T13:47:42+00:00",
+      "summary": "'Feliz por fora, triste por dentro': o que é a depressão sorridente e como identificá-la&nbsp;&nbsp;BBC",
       "sources": [
         {
-          "name": "InfoMoney",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWm53MFY4cEJUMERYaEE2d1ZqUHpXb0dsYlBzMVpFQjZuTzFoVElwQ2VUQmE5VmxHYWpKTlhpTzdidzY3b1NYaGxyVkpnVEFseU5sSkE3M2tqVHVfaTExb050WWJaM0w5Q1hoR1pJd1NDZ29JMkVpNFJwa2IyRWNLQkZlOEtwcHF2WXhXZmlBZnVGSFRVa2d1RzVQYnZkNW5ERExXZVRGbVhkSEd4U2JMOWtXOTExbk5BMWw4OXQ4OFBMMGPSAcgBQVVfeXFMTVFLd0Z0N2JyOENtaktSdjNZN0drdjB5TnRIUnhTeXhERk1ZSDVkZFZRSDVidXJhakZJNFdHQ1NtbnJaM0ItbDNFaWlCRzZpa2gyYUVZMXZTa3N2LVc0cUJHRGtlVEYzbmlYZDJqTFhRZzY4N0xLZFlJemhidkFWYW5FVWkyV1RkWnVwSlpVSkp1R1VXSDF1WnNFbzNob3A3SVRJaFJqT205NzhuNGcxSW9nNk45OE1wOFh2QVhhVTlZUkRuTWFRRHI?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzV2pSUmJPTWZjMEhrckFBVWNhaVlwUjVMV3dvUURKRXhFQlR1cmhSdlo3a3FubmdFVUFKbm5PTDl3V2lPdzNYUEpGMWV6M1ZiNGtfSjJrVTFuQng4VlhPb9IBZkFVX3lxTE9ydllSeTNPeENoZHhBM1FUOHBtMTk2MVhfM0FxYWtPb3BSYl8ybVg4dUFMeGFpSFhMUExLS3ZJQ1JZOExRdXYyLXYzM3JwVWVzTllseTEtMmdPZ0JNX0o4N3A3bzY3QQ?oc=5"
         }
       ]
     },
@@ -150,62 +174,14 @@
       ]
     },
     {
-      "id": "12bb7967e8cc",
-      "title": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros - O GLOBO",
-      "published": "2026-12-30T07:30:00+00:00",
-      "summary": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros&nbsp;&nbsp;O GLOBOAs metas que os colunistas do Pulsa acham que você deveria traçar para 2027&nbsp;&nbsp;Estadão5 Perguntas para Fazer Ao Médico e Melhorar Sua Saúde em 2027&nbsp;&nbsp;Forbes BrasilComeço de ano, promessa antiga: Qual a melhor fórmula para cuidar da saúde?&nbsp;&nbsp;ABC em OFFNutricionista orienta sobre como emagrecer em 2027 com hábitos saudáveis&nbsp;&nbsp;Sou Enfermag",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3NaNkZwa0ZXVndOdktPTUV6NXN6SEdIR1NmeTNyWjFVcHlOZWFrVmJqb0tkbmw5QzRvLXBfNU9LeGhqbmFWSHliWHhfVWRxWWZ6enRIdG93bVc3UWFTNXVqNS13OWpIOURSLTVwdHIxRzdKUTBnb0dlVndPWFNKbUJzczZ3OUtnaWYzSlFrOW1ZMjhZRG5CTUMxUTh4NU5USVpKQVdSZlJYNVV2Ni1XZkhwYU1zSk5pVGVBQmtac2sxQ2UxZlRhR04xaDd3MkxZVVk3YzNjOC1UUVN0dm40d0FFRkNuTG1nTlEtdEl0aDlqanFYYUHSAYQCQVVfeXFMT2JHaWVCZHZZWXA3UXFJRlAxTWY0NWFNNUFLUDE5WkRaWWpWaWFzLXpLakpyVXRzcUM1VDVydjF1Qk9TWUdFelQwYzBxQ19zYW1kOURhYmgzMjdSNlc0S1dYVnIzQ2R5ZFB6YVBIMktYdXVxQVNuMVJGcFl6UDluRDNwc2lNOWpJektGY0VVeVhyeEtLSThIcXVlXzA1bG8wQm9LTTZSa05RSUN2aDFqblYtV2JBVTR5VFd6UFYxVmtDSkgxemU5LWlGQVNoOHluZXg1TDZoalFkYTdTWDNGd3JldkQ2TEZlclkzblZfOU5wekdMTm5qTFVfVjBrVzVlRjZXclQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "73dace6953b3",
-      "title": "A maldição das múmias? Estudo revela perigos em restos humanos mumificados vendidos pela internet; entenda - O GLOBO",
-      "published": "2026-12-30T06:00:00+00:00",
-      "summary": "A maldição das múmias? Estudo revela perigos em restos humanos mumificados vendidos pela internet; entenda&nbsp;&nbsp;O GLOBO",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWHBDV3RPT0xxUHZlSER2SWt1U2ZNR0ZSMkdSVVhJTXFfalg1RGQ2SVUySURqNGlzcTFSZ3d5TFRSZ1JxR2pGUmlleUNGS1V0WGh0MVRyNWFON1hTdTFsbGxvMm5hQkE2UjdGdk45NFZfZjl2VF9FQ1c3QlBuYWE4YUl4X21VVko5RUJBeG1IUXFrWDl0cHZIazlnd1VpczU5MTlETHVpTnZZQlM3QnNUX3JxMC1zY2d5S1VMc2tKVjRxU0JtNlpLamVEWDdGZkRRZ21HTGtqZUIxN01wcGo0a3ZOOWFFa1F5NWRKUFpDbWJMZ3FWaXhVdnJ1TmJzd05TU3dnVDJPRnJ1VndmZ1E4YkpfY9IBogJBVV95cUxQNDJxdEx3WG1EdXBIdTNicDZ2dU54ajl3WkV2OFN6amEwTUJNN3lMZUVlcTdnMGpnOGxWYzlWSUhwa3EzV1RSQnhEMFl4M2R5U1FOdHBYUkdqLUV3X2lvaW44ZzhOam5xWmhaaDJJZjRkeTcyRXZoczFwc0RoTE16Z2F6cXVRQkRtWGxEdU9WSzN2UFlBLWRsQjJ4b2gtbWl2LV9rdm9xV2lRUXIyNGZpZ2tEY2k0Uk5wQ1hxRFVxTUstVjVmcks5VnlxZ2M4QlBYVnU5U3hVdkJDaUVQcXMwM01kY0ZzQUVZV09sYllHbjNVbExpWWgxWUJSbm92SjVCTFBMRlRpTDhLdWdCaGFMaXcwd1ZDdERlLTVXajVPeVpqZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b5277c5f613d",
-      "title": "De matemática a animais: as principais descobertas científicas de 2026 - Metrópoles",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "De matemática a animais: as principais descobertas científicas de 2026&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlhzd2xUYm5XT2hCZlZ0SGhUYXBhQUJxTVpaZG5lMTRMckpFQ1VFWUVWREZIVDhJN05kVDY2bXJPQWY4ekRCMXExVkRfVFc4emFhcHEzQzlRcGhQZmFuVlZSU3REVUQwVElBTnRQc0NXVnpmSTQ3UEw3ZUVaNHF5ZHlGeDRkMmF4UnlBZjI5MS14d2lscjI4V3l3U2xDSTlpamNfWUtaMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2216a258d70e",
+      "id": "23266399b04a",
       "title": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá - Diário Corumbaense",
       "published": "2026-12-30T04:04:19+00:00",
-      "summary": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá&nbsp;&nbsp;Diário CorumbaenseMédico explica sintomas e transmissão da Mpox&nbsp;&nbsp;G1Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração&nbsp;&nbsp;MetrópolesAumento de casos de Mpox reforça alerta para prevenção&nbsp;&nbsp;www.gov.brO que você precisa saber sobre mpox, fim de ano e Carnaval, sem alarde nem julgamento, escreve Raíssa Ebrahim para Marco Zero&nbsp;&nbsp;Agência Aids",
+      "summary": "Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá&nbsp;&nbsp;Diário CorumbaenseCom casos em investigação, Saúde orienta sobre prevenção e cuidados contra a Mpox&nbsp;&nbsp;Município de CorumbáCorumbá investiga dois casos suspeitos de mpox; pacientes estão isolados em casa&nbsp;&nbsp;A Crítica de Campo GrandeCorumbá investiga dois casos suspeitos de mpox e mantém pacientes em isolamento&nbsp;&nbsp;Folha MS",
       "sources": [
         {
           "name": "Diário Corumbaense",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dDdsM1Zrd09YbHM5bklFZW5VU04tRUFBSHlRcEExSmttSjhFM0NLYUFSMHctcGdrR2RvckZyY2tGOGNDd1J2ZHdMdDQwZzU5Q2ZkVU9Ia1Z0VzA5eWh4Rg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5cf022d81b3a",
-      "title": "Monstro cósmico com centenas de milhões de sóis é encontrado nos primeiros capítulos da história do Universo - CNN Brasil",
-      "published": "2026-12-30T03:43:19+00:00",
-      "summary": "Monstro cósmico com centenas de milhões de sóis é encontrado nos primeiros capítulos da história do Universo&nbsp;&nbsp;CNN Brasil",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdG5PRTJuRFNlN2dqd09ibm9FdUcwZjE0NmZsVGYtTXFraXN0dGs2anlwUDNFN0NvWFctcGRTbFZZY2d3Um14MHF3bXYwWjJvaEJPS1JJSUwzUlZ5azBlMzdPalRDTHJ0U1dhNzVQd2NfeGk3NkNZa1lLMk81OUxyVHFvVGFiNHNaUjg5SWdIUHdfSXMxQ0FhaEFRa0FiZUNzRVdSMzlKYVJrSkVBMUI3WWtkanlhODNTVEk1ZUpsNVBueEtvWGt2TmVXMVRZbTdCTjUyb0dWN0o1ZEdSWmVF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkZEljRlkwRWprdEtObUVfYjJnSjEzSXpmcEFTQkRGaE5WdUxKblNZZnBHQjlOVXpMX1ljdkotNnkyZ0RMQVJVdGNwQzRvX2UwQTAtcGdabkU5c00?oc=5"
         }
       ]
     },
@@ -218,18 +194,6 @@
         {
           "name": "Jornal Correio",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ05wS3l1WkNsdzFGMnZsMHJJaTRyTExIUndVZThaWjVrTVU2RXIzX1czNWFfQ3FIQUZlWUQ2LVdYaW5obm4zY2VjdXAyVjNDZ05ZeVR1VXZvWlVXRE5ZdGR6MTdCaUtET2lYOWhJNEd0dEl5OE0wXzRnUzVrR3h3QVNIVVZkVUVOcm1SZjZiWkREc1gxMXlKb0FORlRQRTlDMXZScElJazh4S2ZfU2NyQ0pjSE9jMXVfZk0wbmtUbTJ6Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "24f9b312f827",
-      "title": "Cientistas acompanham experimento em universidade na Austrália desde 1927 - Folha de S.Paulo",
-      "published": "2026-12-29T22:12:00+00:00",
-      "summary": "Cientistas acompanham experimento em universidade na Austrália desde 1927&nbsp;&nbsp;Folha de S.Paulo",
-      "sources": [
-        {
-          "name": "Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXlybXpodUhzMnAyd1EwQkF4NS1ZdnBhY1B0LXVwX1p1anRjdjJscUU2Q3RUYU5qTlRnbVBpSjRTcU84QUpHNzVvcTU4WmJPTmktdzdfN19KMWppc3JLT0ZCTWNuem5GVW9KWUIwY1FMREJ1cW9JSm5NUzdZVmFvSm53bkJ5d2NtbWVWQU9aX085cU5BanlHZk1wYTVZRVpDQVNYSVBOTkJnXzBtZkE?oc=5"
         }
       ]
     },
@@ -266,18 +230,6 @@
         {
           "name": "Superinteressante",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU5vSmFwbG1mamNkQUQ3X3dYV0ZBSlJkM04xQXVVeERtWGV3UWtTSHE3QmgwOEYzQWgyeVhuX0NnTU5IT2ZnSkpKbjZUTU1Na3BsWXhhM3Z1Ti1Cd0VaU2phSE8wWWdfS3d4VHVaTVcyZGFwcFV4ZkswcU51UlpVRWVHTVB5MXBN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "00679f6501ed",
-      "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena - Agência Brasil",
-      "published": "2026-12-27T20:49:00+00:00",
-      "summary": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena&nbsp;&nbsp;Agência Brasil",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0xzdUhtVmxfNDRsbWNBaTl1UDdfUHZzRDZueldyQVBNdERZYVB0V1BNOU9WeFlxYnhoRlpZY3FpNmFOM3cxNWRhdDhvVHBsdlNaUGE3YkRLblRxWHdOWTVNb2VoeEZRbUVNbTlXX2h1eVVzT0dvR2xYdzRkYzRkTGVJODhaOUFxT3JzZDFuenpNX1piblhUZHR4SjFLVmMyRHlXVGhIc2s5V3pPRzY2UUdYU3ROQVBqWGJ5bURwaEEtaWx4?oc=5"
         }
       ]
     },

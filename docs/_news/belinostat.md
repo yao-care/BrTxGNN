@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Belinostat. 3 indicações previstas."
 permalink: /news/belinostat/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Belinostat
@@ -104,6 +104,16 @@ Fonte: [Notícias de Coimbra](https://news.google.com/rss/articles/CBMitAFBVV95c
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Correio da Cidade](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWs4NEotaTFxeElxcEVfNXROcDgtLUJHSXR3U19haUJJS29makxmbW5yVFZSV2RFcFpzM2EtNC1Lb3NNaXN0aEYydlBXTkNDcVY1ZUZic0lhdXdYa1doMWZTTVZSQnhVSGlRREFoUHQ0NTNVVmZsQTNKYzlIbmF2dUFDTGJsUFVwLXpiTjFINTd4cFJjWEZzeHZOc0tTSEFiUTdHOFFTaXJWQWlEUS15QnNqRkU3b294eEVnOUxjb3I1c0JBMXJJWEZXSkRsQ0dGcXJKWGY1Zy1zdDB4RFBNYVZHNGNaajBONEZMMQ?oc=5)
+
+---
+
+### [Próstata aumentada ou câncer? Saiba por que os sintomas urinários precisam ser investigados - Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
+
+Fonte: [Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Fonte: [Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 <span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnJRSUJCUEluSW84R1lhc2o5ZjZabmhzNnZ2LUV3cjloMkZQVWtRaUJKSTJZUHhWbVEzOEkwck5CWFZPR3BzRmdKVW1FMDZ2U2xtdzk1Sm9iQlVBM0FSMXh1OWFfS0NhNXhkd05CVWxTWHdQd2xvZTBHZnprcjRhSXZkN2o0bzBMV2dDb1V2Rm1iYjNTY2RwQnRvdVdiTDQ?oc=5)
-
----
-
-### [Pai com leucemia agressiva sobrevive após doação de células-tronco do filho de 9 anos](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcC05SnlIV251WWEzbzJUT2lWbG54WUwzM3dvcmNmcWE2c3o5bHA0aG9fSGYxUDJYUWJja3VLSExVM3FfcXhQd1VCTExQd2xnbHFLRWlyajhIU1gweElXeHVBOXBkVXJ0VFJXV0pGV0I3VW51VktobDZwSmdNc2YzYU4ya2xJamdPeG5tZ0tUWE9GVVUzMEptcndUbVpMUTN1V1Iya0FhdWo3MDZDMjJFWHhTcFVZV0h2b0ZYWWZibVZIZzM4RkZOVGRJQWYyTFk3aFJROVRMMEFEZUh2LTJtTE9wcG9XNUtPRlc2VXB6RkRQU3haMXpuTkxwVjB6dEJzbXlkNnN1S2R0emhVYVkwcXlyaHdiZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">leucemia</span>
-
-<span class="news-basis">Relação: “leucemia” → indicação prevista «Leucemia Mieloide (myeloid leukemia)» (L2)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMilgJBVV95cUxOcC05SnlIV251WWEzbzJUT2lWbG54WUwzM3dvcmNmcWE2c3o5bHA0aG9fSGYxUDJYUWJja3VLSExVM3FfcXhQd1VCTExQd2xnbHFLRWlyajhIU1gweElXeHVBOXBkVXJ0VFJXV0pGV0I3VW51VktobDZwSmdNc2YzYU4ya2xJamdPeG5tZ0tUWE9GVVUzMEptcndUbVpMUTN1V1Iya0FhdWo3MDZDMjJFWHhTcFVZV0h2b0ZYWWZibVZIZzM4RkZOVGRJQWYyTFk3aFJROVRMMEFEZUh2LTJtTE9wcG9XNUtPRlc2VXB6RkRQU3haMXpuTkxwVjB6dEJzbXlkNnN1S2R0emhVYVkwcXlyaHdiZw?oc=5)
 
 ---
 

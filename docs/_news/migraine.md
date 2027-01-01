@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre enxaqueca (migraine)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre enxaqueca (migraine). 9 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre enxaqueca (migraine). 8 notícias, 1 medicamentos relacionados."
 permalink: /news/migraine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre enxaqueca (migraine)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre enxaqueca (migraine)?">
-<strong>enxaqueca (migraine)</strong> tem atualmente <strong>9 notícias</strong> e 1 medicamentos relacionados.
+<strong>enxaqueca (migraine)</strong> tem atualmente <strong>8 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «enxaqueca» e l
 </ul>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [Novo medicamento para prevenir e tratar enxaqueca deve estar disponível no Brasil no início de 2027](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2tkRmtCZjZXMnBMaDRPS3dSX2xuZ1NfczB2WjNKR2RUcF9kQXgtS1NVVnBHRHc0eDJIdl9EWGVvREFxQ3RUZFYzRTR5T3p4RGtlVzliM01Ha2RnellhbnlpZTRRRW5tdUhQVjNRRDlyQld3S3NyU3ZVQ0x3SWEwUGZQSlZVMEVfSHlwdGhWVF83TjRveHJ3bXZlYVo1cF96VFNn0gGyAUFVX3lxTE41X1BPT3cxc3hwSHY3bmhmaWEyM2xlT0tiNUR3YWtTdkNSWnBxZW5YWEhLeW9yOWZPZGRZWmFENFduVEp0UWd3UjZiYzh1ZGRnTm5PRkViaEo5UEtjVC1XRG5CMG9meU4yQlNQWU1zNndVZkJyeDlJZUdRa1dER2NLZ3N3SGRNN1pJUjNRYzEtMFZaQ0xyYTl1a2x6azZUWnJwY1RkbVBQeXV2RV9kQ0FhRFE?oc=5)
 
@@ -93,14 +93,6 @@ Fonte: [PR Newswire](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVkJadG
 2026-12-11
 
 Fonte: [Folha PE](https://news.google.com/rss/articles/CBMizwFBVV95cUxORzd6OVVuMkN3bWtBemFodTBQQzlvRUJDaWZMNFJ0UXpsSllYZ21CYlFMOUNUV0h1VEVjUkhWQnpyeGpqZThaazJieEE3b2NXek0tVUk0b0didWo3LU1xUEFQZEw1aV9JQVlYOWppaE1OekJMaTZ3VTg3NjR5X25aRWltdE9XOFcxeDhTUWhQZmxFMFVDUDZGbkRBb05HUEc5NVRUNkJaT3ZtRVhzMmNzNFdoWG9peFhpcTRYM1FTSWp4VEkzaW5UWWhGNFgtczQ?oc=5)
-
----
-
-### [Novo medicamento aprovado pela Anvisa amplia opções de tratamento da enxaqueca - Batatais 24h](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFk4enA3b1dIRTY3N3RUWEFfWmpEM190VHZKZ0c5WXIyUjBld2RPVW9yM2tHVTVIa0xqVHRuWENNT2JSQ0RKTUt0NkU0Q01nOUNVYUF0bzNBRnlJLU9BMTYyMTBfSUJGQURDLWpGSHZDWUF4Skk1VzNnN1FqU1NSdUk4WWctazl0Wm1TZ01PTEdHZnZITm1ZR05WU2staUZjTVM5dG5NZm9OUWhJYmVwLS13akw2ZjloN0E?oc=5)
-
-2026-12-02
-
-Fonte: [Batatais 24h](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFk4enA3b1dIRTY3N3RUWEFfWmpEM190VHZKZ0c5WXIyUjBld2RPVW9yM2tHVTVIa0xqVHRuWENNT2JSQ0RKTUt0NkU0Q01nOUNVYUF0bzNBRnlJLU9BMTYyMTBfSUJGQURDLWpGSHZDWUF4Skk1VzNnN1FqU1NSdUk4WWctazl0Wm1TZ01PTEdHZnZITm1ZR05WU2staUZjTVM5dG5NZm9OUWhJYmVwLS13akw2ZjloN0E?oc=5)
 
 ---
 

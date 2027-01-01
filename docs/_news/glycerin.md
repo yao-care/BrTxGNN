@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Glycerin. 10 indicações previstas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Glycerin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Glycerin?">
-<strong>Glycerin</strong> tem atualmente <strong>45 notícias</strong> e 10 indicações previstas.
+<strong>Glycerin</strong> tem atualmente <strong>50 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina as indicações previstas por IA para Glycerin com as notí
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (45)
+## Notícias relacionadas (50)
+
+### [Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
+
+---
+
+### [Cada vez mais jovens procuram atendimento médico para queda de cabelo e calvície.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm5ES3lIQjhuSURLb040RldjTjUzcTMxd1pIZzBZdUg3QXBLOXR2X0llM0J0R1VoclBnUGQzVFRIZk5MaTdjbE0xYTF6QnItbkIyRUlyYi1kRDhjUUNzcm9tTmlwUEVQZmdEajM5cWRnU2tQUDcza0NaRTVyZFppc2NkSFBUUQ?oc=5)
+
+---
+
+### ["A primeira coisa que notei foi a travagem enorme na queda de cabelo": este suplemento para quatro meses custa menos de 24 euros - Notícias de hoje](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [Notícias de hoje - IOL](https://news.google.com/rss/articles/CBMikwJBVV95cUxOa3BZRE8zQm84NWRWdmVRNjllYnoyelJsZUdLX3Y4clM5UFJxeDJfMWY5QmI2dko5MFBDTTFwXzFnOEEwdXVwVi0xTXlZRnlrQUtKdVlmNkNHdDlMNnFYd2dWd1owTjRMUVFKQ0E4WkdfWnlDRUtzN3FoWXJtOHFITG05ZDlid3NxS2FERXhtS1J4V0FYcXJhUUJoRnJhQ19VWi04RHhBX3BhT2Z0UXpHbjk3WTlWSnZSaGxvWmloYUxyaEcwU200QkFFelNjTmNkeVhfdEhGNzdqel9kYXNWUzVlSXg0ZzVRVnFieXlyTWZXeWppOVpVdjNVa010YUh1SFdqU1BNRWEydkgzbjV6aUZPOA?oc=5)
+
+---
+
+### [SUS não terá nova tecnologia contra queda de cabelo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Z9IB5gFBVV95cUxObWhpNTFoaWtUUDA2YkZPV3ZoTzg3OUlkN2hQejNKbU1OVHpaaTl6aXVEc0Y2ZkdTTHE5X0VlZ0lmZDd3cUFlV0VHaGUyczB5MmNCUFQyMjJKcXlZbVhfaHJvQkJjSUtldkR5TjBaLXd3RTBZQVc2c09YN25iUjdLWDJBSHV3cjd1YTBfVkRka0tFZHRBaURYWm5LRDh1RDNhSjJJVkJfUmhTZVhxa0tNSDVZTENrUk5ZeGlVQUVoOTRsbXU2NUhiQU1mSDVyaGRHMzl6TEs3MmFKTDBTUUJlQV96WlV3Zw?oc=5)
+
+---
+
+### [Ministério da Saúde decide não incorporar ao SUS tecnologia contra queda de cabelo na quimioterapia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
+
+2026-12-28 <span class="news-indication-tag">queda de cabelo</span>
+
+<span class="news-basis">Relação: “queda de cabelo” → indicação prevista «alopecia» (L5)</span>
+
+Fonte: [GP1](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU1ISnd4NFBROWM1cUJLRHEyMGZsdm9fejh3c3NrTUpad3N1RFBnV2w1MzFJbmkwTEN1eUxzY1oyOVNpbHdHU0VPdFJEMUpXWjc4UHJnTDQwMVAyU3c4V25WT0QzWGpwRjhIUGQ4UEN1VG1HRmozWGUwd2hOVzFvU1JWdjJSMU5VdHN1NzNlN0pZeFlRdUpWM3RtVWswc3VRU1NRdDNkQjhGMHpnQ21jRDd6eTI5R2RIWWh1aUZfTzctbFE0bnhnWVp6bkl2X2xPWnlQaXlVSFZkV2ljT0tydEdUdzM4OUt4djB5OXpiTDjSAfYBQVVfeXFMTTEwaVdJM1NyV3MwbDBZY3oyY2ZTZUt3eGg3ZzhJVDFvSXJ2UHVwQ0dzb1RQSXVvTVZmbEhEelhkV0hRNTZvcnRTZG1TUzZEalNYbTNoTWh1bmxfbTBGaUJHT1lxSnd0WUdhanBtcHF6bFdkZ0lCZXptOXlyeXdSY1RLdVFiaW5oTWpRVlV2NjZpNERlQ0o2R2FOb3Jzc1BJd3RjYnREOGlZamE5MVpCU1YxQTEzMU5uclhUMlNxeHdudkUySWVZZ0pqT1lMSndXUl9DWVJNQkVFZm4zdE8wX1dpY1daYmVPeTZxc2FCLS1xQ2hKUU53?oc=5)
+
+---
 
 ### [Pílula contra calvície apresenta resultados positivos em estudos de fase 3 - Aliados Brasil](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGNTQnF1N0l3ejVNc0lRUTdNSG1jc2ZzYzh0V1h1MUpzcUlTLW5nTEM5S2xQMzQ0eXFOcmdocmtuaXlyel9qVkFleERXSFhCS2lONHV3X25XX2JLbWU4TlRSV2pLWDN3SmNuOEVmYVdfcEdUUERhdGJGZXlhWGJLcUxqQWVSUlJ0ZWdFdjNGakRYOUl1TjRwdmNTRzZQellMNk8tMENkQWt6Nzd1RXl1czdSSHBYS3pKZzlVVDNMcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Vandetanib. 10 indicações previstas."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Vandetanib
@@ -91,6 +91,16 @@ Fonte: [Estadão](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZS
 <span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMirwFBVV95cUxPamw2dFV3cEt3QVRfTDJtLUNuSV94OXhEcHVWUms5SG9scGw0QXVtc2NkZ3BlQ21zTHdHMjhIRm1EeHRWMHVZMGFTOFpqaDVQcTZaNFNVWUhkaXEyWlBfWlM4al80amlfdGtEMVZVWG9DcE5fYzFnZTIwMHFZMjlSUFdETkZFMXdGN21nUDZIYWNudFpvZFNqZzI4eFhjQ3lER3UyRWVyNER2eHVEdk5N?oc=5)
+
+---
+
+### [Próstata aumentada ou câncer? Saiba por que os sintomas urinários precisam ser investigados - Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
+
+Fonte: [Folha de Goiás](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1hwa2RRcUlxM1NhZFhKajNaQkU2SkxwYkhWRkNkNFFtOGZQOTFFUkJKT3VkcTZoMkZQWmxwVWJGX01VdDFLMG9aRV9uYUJ6X0pfUVNDOS1FOGFDdlNPM3Ryai00aTYtenpuQU9IOVVSakxiMVkwRDlFRVlycDdjbFhNZDhqZm1VVTdpRTljVjcxbDBFeWUxanVxQTZzYktSejJDd1NibGluZVp5dG9DNmxua3VuYnh1WVl3TEtBbXhvaW8?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlB
 <span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
 
 Fonte: [Floresta Notícias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUJDcHZDNEFpMXZBWGV0eWZUaUdWOVpHUGdETUtiRDByVU5zUGFKYmJlaGFBU1VxYnR4eWVJS0NTWXJVcU9VTUhZbm54dkNlMTZ3TjBWTUFWUzVhRGczUFg5ZU10NTF0RlJBaXpHaVFUUzFDbFBGX2pYV0hWdldFZFoxSUZHYlBJMENOVHo4U0NfWHhXY2JmWnNhREFNcmw3bHZMVngzRTg3Mzg2S3VhR3ZnaW9wOGU3T0d5bWRn?oc=5)
-
----
-
-### [Espírito Santo tem prevalência de câncer de pelo acima da média nacional](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREZfNDZhclBsU0VzUEJveTZPcm85ZjJBYjZpYldBNzMybmpwNWtuLVF1X0dTMWxyT2tDcU55VXdaSC1EcXh1cEpkSmJweWdGSGpKQWFsaldqcWJ3VnNZanVhRTU4ZVY3T0k0TXRxcS1tZmlYd1VGR0xCNFUyVG5TRzNxX1VJSHc5YjdLWHFGRDJfaXJnUFhBdWJ1TlRYZXZTeHpfQlJ4cjFZeV9qN3d3d3JpVUlZbzhIalMtQndLZjlVY2tjSnBLanlFcHRIeGNDRUR0WFlidG1XWGpDd2EzRXNwNzhsdmlh0gH3AUFVX3lxTE9LRVU5bzhqdF9LckFYUi1Qd1hpbm54Z3JQSWxNdmtScTdrMlJWWkNGVFFlbzhLLUliLUxQdll0ekRseXRIdUU3ZnBLa21YQ0ZmRXI4dGVCXy1lX2VxYzZNajQ4aWlqTEljbHRkLVUtYTZWNlprQWFyUkdYTlVpWEQ4OUZiNWE0N0thWW5MejNITkRLMnNUUi1WWEdtd1hvNlB3OWlqX0tPT24xcEc1MmxGVlJqeGlxNUpVYjlUSnlUNFdpa2lLbmlZNk5nTWR3V01yVUlxMzh5c0RnQzdsenVGQ1VZUDZzYV84dm9PUnMzVzdoWTZnRmM?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Carcinoma de células renais (renal cell carcinoma (disease))» (L3)</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREZfNDZhclBsU0VzUEJveTZPcm85ZjJBYjZpYldBNzMybmpwNWtuLVF1X0dTMWxyT2tDcU55VXdaSC1EcXh1cEpkSmJweWdGSGpKQWFsaldqcWJ3VnNZanVhRTU4ZVY3T0k0TXRxcS1tZmlYd1VGR0xCNFUyVG5TRzNxX1VJSHc5YjdLWHFGRDJfaXJnUFhBdWJ1TlRYZXZTeHpfQlJ4cjFZeV9qN3d3d3JpVUlZbzhIalMtQndLZjlVY2tjSnBLanlFcHRIeGNDRUR0WFlidG1XWGpDd2EzRXNwNzhsdmlh0gH3AUFVX3lxTE9LRVU5bzhqdF9LckFYUi1Qd1hpbm54Z3JQSWxNdmtScTdrMlJWWkNGVFFlbzhLLUliLUxQdll0ekRseXRIdUU3ZnBLa21YQ0ZmRXI4dGVCXy1lX2VxYzZNajQ4aWlqTEljbHRkLVUtYTZWNlprQWFyUkdYTlVpWEQ4OUZiNWE0N0thWW5MejNITkRLMnNUUi1WWEdtd1hvNlB3OWlqX0tPT24xcEc1MmxGVlJqeGlxNUpVYjlUSnlUNFdpa2lLbmlZNk5nTWR3V01yVUlxMzh5c0RnQzdsenVGQ1VZUDZzYV84dm9PUnMzVzdoWTZnRmM?oc=5)
 
 ---
 
