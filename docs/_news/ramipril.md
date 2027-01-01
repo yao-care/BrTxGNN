@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
-<strong>RAMIPRIL</strong> tem atualmente <strong>17 notícias</strong> e 9 indicações previstas.
+<strong>RAMIPRIL</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <li>Braddock syndrome</li>
 <li>brain stem infarction</li>
 <li>Angina de Prinzmetal (Prinzmetal angina)</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 hemorragia cerebral</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 AVC hemorrágico</span></li>
 <li>ABri amyloidosis</li>
 <li>Oclusão de Artéria Cerebral (cerebral artery occlusion)</li>
 </ul></li>
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (16)
 
 ### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
 
@@ -200,16 +200,6 @@ Fonte: [Folha de S.Paulo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxON
 <span class="news-basis">Relação: “pressão alta” → indicação original</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUU2NnVrcnNDOURtNkVvMmNxQXl0c010RGhncHc4MlBxUTZGZ3c2VEw2ZmkyYnZaZnUxMGpSQTg5QmNHdlpMbGthMGlucWs3dnNOdEY1WDNkaUVBZllhYVFidkxRbEtHS2JzMS1TUnFvRDNvb3M4VWNITks0NV9yNnQtQ3FhWmkzRlVBMjlwQkx1dUEtZlZZYTQ3bXllZHlLNDdLZ2VvOHJkbkpnc2dnd3NuZTlwYUZGRkpPd9IBywFBVV95cUxONUhoMHJLd3JKZmtfTDV4MGZNSmhqU0x3WWlMZVM3VVNlSjc3b0VhRVJEcE5fcm9SU3hWeGNGMUw2SThiM0xkUTdRdDN2Skp4cmNDX0hqc1FzazNtS2JCTjRMX214OEsxdk9KX2JjMTFfNHdOb2tsanZVR1E1WGc1S1B2MXBMZnpyU1ZaV1oxSmstaWFVcURHbWprTU1TcU9hWkQ3RGpLSjdPTGRrUU9yUWdDZ1hRZFF1TjR6RDBoTlk2cU5GREdoYWl2VQ?oc=5)
-
----
-
-### [Lutador de MMA morre aos 33 anos após sofrer hemorragia cerebral durante luta no Japão - Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relação: “hemorragia cerebral” → indicação prevista «intracerebral hemorrhage» (L5)</span>
-
-Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5) · [Alô Alô Bahia](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXVXRkZIYk93MlZIZllib0xDSnJHNl9wWmtZNWhudXc1TE5vYkxYdzlXc2FfZ3lUcHl3NjNURlJ3Q3pqc29YdDVRSFAzclVocEpGN01ZQlB6bWtmWEVHNVprS1dKQlJfSGJrUHBxM1hKV1JxRlppelVHdzdYcGFVMjFXWDg3b1hLR3FzeENsdWFsSXZhTjlISkxINTk1NWNYQ1Z1S1lodlZMTDh2dW9EYXNIUElVbEVJT3BLMXlNRHNmUmlGall3M2xNSEduQWM?oc=5)
 
 ---
 

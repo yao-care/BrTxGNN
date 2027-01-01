@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Chlorambucil. 5 indicações previstas."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Chlorambucil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Chlorambucil?">
-<strong>Chlorambucil</strong> tem atualmente <strong>17 notícias</strong> e 5 indicações previstas.
+<strong>Chlorambucil</strong> tem atualmente <strong>9 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para Chlorambucil com as n
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (9)
 
 ### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
 
@@ -126,86 +126,6 @@ Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl
 <span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
-
----
-
-### [Anvisa aprova o Hyrnuo, da Bayer, para câncer de pulmão com mutação no gene HER2 - Agora RN](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [Agora RN](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5)
-
----
-
-### [Anvisa aprova novo medicamento para câncer de pulmão; entenda como funciona o tratamento - Portal do Zacarias](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3VrT254MmdfSWZQenQtRzByS1laVlZleEpVNmdyVlBSWW1Cb01jbnc4SDgwa3dTdlM0czNJVUh1bkREblY4elFOcG9JcG5zdkJkRlRGdGFSSlliN29jOWgyRzN6LVMwMDV4TlZJekNxLWZLZm9fdXQwRXFycmpsQUdPeDBjODJmREt1S3pBVXc2dERhNjdsbDVpQTRqT1AyMjdIbGRSbndCNXFWLXd1VUhDTHVnN2lhSXVhck95X1hScjE0MGFyMHpMZjNXV28?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [Portal do Zacarias](https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3VrT254MmdfSWZQenQtRzByS1laVlZleEpVNmdyVlBSWW1Cb01jbnc4SDgwa3dTdlM0czNJVUh1bkREblY4elFOcG9JcG5zdkJkRlRGdGFSSlliN29jOWgyRzN6LVMwMDV4TlZJekNxLWZLZm9fdXQwRXFycmpsQUdPeDBjODJmREt1S3pBVXc2dERhNjdsbDVpQTRqT1AyMjdIbGRSbndCNXFWLXd1VUhDTHVnN2lhSXVhck95X1hScjE0MGFyMHpMZjNXV28?oc=5)
-
----
-
-### [Novo medicamento da Bayer para tratar câncer de pulmão é aprovado no Brasil; entenda - Mais Goiás](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW9IY19Cbm9CaTJiR2dpYTcwclpXWFpoZFBiSTZyOXJ2bE5vT05VREg0SFFBU2pnU01ndnpyWnNJS1pGM2dTWk5NT19jNjhxNHFkRFduSlIwYVJoRWp6UEdWTGRJdlR1TXZYYnFia2h2NWdHNEpiT3ZlekJ6YjE0MWZHT3RFTHVDc25SSzRtZGFWVmZjRTJEcHdyZW0wa3pZOThwMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [Mais Goiás](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW9IY19Cbm9CaTJiR2dpYTcwclpXWFpoZFBiSTZyOXJ2bE5vT05VREg0SFFBU2pnU01ndnpyWnNJS1pGM2dTWk5NT19jNjhxNHFkRFduSlIwYVJoRWp6UEdWTGRJdlR1TXZYYnFia2h2NWdHNEpiT3ZlekJ6YjE0MWZHT3RFTHVDc25SSzRtZGFWVmZjRTJEcHdyZW0wa3pZOThwMA?oc=5)
-
----
-
-### [Anvisa libera Hyrnuo, novo remédio da Bayer contra câncer de pulmão](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcDRVS0J3T2QwcUp5UUJNNF9hYTNIZDNFZG9RNmVIMG5iS2tJUkFyN3MwMmRSQXhoM2tkS0htb0VVMHVyRTlJemtEa3JRM2QxMFhOZEhfSEtkajg5UTZLNC1UUTBFZ2xkRzFNckVPVkFkVmRmSWNfdDJhYmJ3SHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [BPMoney](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcDRVS0J3T2QwcUp5UUJNNF9hYTNIZDNFZG9RNmVIMG5iS2tJUkFyN3MwMmRSQXhoM2tkS0htb0VVMHVyRTlJemtEa3JRM2QxMFhOZEhfSEtkajg5UTZLNC1UUTBFZ2xkRzFNckVPVkFkVmRmSWNfdDJhYmJ3SHc?oc=5)
-
----
-
-### [Anvisa aprova novo remédio para câncer de pulmão; entenda](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [InfoMoney](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5)
-
----
-
-### [Anvisa aprova novo remédio para câncer de pulmão avançado; entenda - O GLOBO](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF8tc3I1bDFDbnUtXzdhSzFacTRfc0lqUFZVUTVuZjQ2ejJldWpFVHVKVWpFeE9DT3l5aVBEd0tsZlRaemJjVlJsNlJPMGdvVmVid3NmSUpIc2VQcmFBVzJjWU9PSlotcVZLbUwxOHdiYTZsZ2tIZXk2cFh1Wk4ycy03RThNeG4ycW9PTzY3d3R3Q0xCcWlqS1NwalRtakRWVmRCVTVkUTdLRlFzajk1cnVR0gHAAUFVX3lxTE9rTWxSdUt0U1FMUjlMUk4xSXpkVFpZUUNHckhLZjljeFlxVkFWdDVNa1Y4YW1YU1BCMG9vcDBZNm1JUTRSdTg4bnhpTUpaNDc3ZnhwTG5GM2VqTFlsM3c5TG5IRlYwVjcxaWJLNUpQYjlyVEwwQTNDWHAzNFE3aDVfNzBabDhmczJQY3NzQ0RBYUJzb0ctMUpZZmMyZU85ZHMza3hDLXVDUkxaSmI1QUFSSWxkQk1raDN2TWtMR0hLcg?oc=5)
-
----
-
-### [Anvisa aprova novo remédio para câncer de pulmão; entenda - O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa01sUnVLdFNRTFI5TFJOMUl6ZFRaWVFDR3JIS2Y5Y3hZcVZBVnQ1TWtWOGFtWFNQQjBvb3AwWTZtSVE0UnU4OG54aU1KWjQ3N2Z4cExuRjNlakxZbDN3OUxuSEZWMFY3MWliSzVKUGI5clRMMEEzQ1hwMzRRN2g1XzcwWmw4ZnMyUGNzc0NEQWFCc29HLTFKWWZjMmVPOWRzM2t4Qy11Q1JMWkpiNUFBUklsZEJNa2gzdk1rTEdIS3LSAcABQVVfeXFMT2tNbFJ1S3RTUUxSOUxSTjFJemRUWllRQ0dySEtmOWN4WXFWQVZ0NU1rVjhhbVhTUEIwb29wMFk2bUlRNFJ1ODhueGlNSlo0NzdmeHBMbkYzZWpMWWwzdzlMbkhGVjBWNzFpYks1SlBiOXJUTDBBM0NYcDM0UTdoNV83MFpsOGZzMlBjc3NDREFhQnNvRy0xSllmYzJlTzlkczNreEMtdUNSTFpKYjVBQVJJbGRCTWtoM3ZNa0xHSEty?oc=5)
-
----
-
-### [Anvisa aprova novo medicamento contra câncer de pulmão avançado](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «small cell lung carcinoma» (L5)</span>
-
-Fonte: [sampi.net.br](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGlaeDFqR3NPcm8tR1VsUDlReGdpYXphdTRvWURpbWFyLXJPdU54QWI0WkdVLU9fN2Z3eTQyZ3BrNV93U1FTb1VsdElHN2xyanpNdng1bzJhamJwWllaQ3dUcVhpMlEyNkdGZzE3dXFfNU8wZm16cnc2RDBaQ25jLTJZSzRkRlZrOUw5eFJXRHhSd1BINTZfR1d6Y0g3cTNySzVrcVZhT3VnV2d3Z2VSeW51eUJSUUlnNnNJSHdLSEZuR2dVdUJzUElIM3IwR2M?oc=5)
 
 ---
 

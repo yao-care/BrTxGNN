@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>23 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>22 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (22)
 
 ### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
 
@@ -260,16 +260,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVpWVDZEdk
 <span class="news-basis">Relação: “diabetes” → indicação original</span>
 
 Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWlvRV9abzhneHNkeFlJMXhWMGdqbHpjNkhxOHF5Q3NSbmJfRDZ2a3BnOUhCRVFQRkhNT2VrcERQVEctQk9GWXpTaGVWdHVFVnphWkthcWd5OFhxMDVTcFlTNHlKQ3FlNzJLY0otcFM2enU3OVREUnp0NFljdWFBdnpNODhWRHlvS3pwbXdvZ0lzLXlnSXJ4bUxNcTlEUXlMeXdvaThrUDQ5X0lLelpLN09kU1pPUzc2aURPcHk0RGRGaHFZbmczZEJWa3g2TWVJWERGcQ?oc=5)
-
----
-
-### [Glicemia alta desde a juventude pode afetar a memória na meia-idade](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">açúcar no sangue</span>
-
-<span class="news-basis">Relação: “açúcar no sangue” → indicação original</span>
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
 
 ---
 

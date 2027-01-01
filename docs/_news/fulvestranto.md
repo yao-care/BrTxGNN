@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fulvestranto. 10 indicações previstas."
 permalink: /news/fulvestranto/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Fulvestranto
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fulvestranto?">
-<strong>Fulvestranto</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
+<strong>Fulvestranto</strong> tem atualmente <strong>15 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina as indicações previstas por IA para Fulvestranto com as n
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite reumatoide</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite</span></li>
 <li>acne (disease)</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li class="indication-matched">hemoglobinopathy<span class="indication-tag">📰 hemoglobinopatias</span></li>
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Fulvestranto com as n
 <p><a href="{{ '/drugs/fulvestranto/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (15)
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -191,16 +191,6 @@ Fonte: [Vanity Brasil](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzhs
 <span class="news-basis">Relação: “hemoglobinopatias” → indicação prevista «hemoglobinopathy» (L5)</span>
 
 Fonte: [Portal da Câmara dos Deputados](https://news.google.com/rss/articles/CBMizAFBVV95cUxObTJUSXpITHBVXzVKN3pXSXhiLUo0aWtSS1JuUmYyWk0yWHlxXzNIVG94aUVQaTNfamJGeHVMbF80OURJNW5QTGRzTndkZld0UFZRSjVnZWR2VjJib2g5R0hOZmFRaHpjREQ3cURiMVo1YnF0Q3h3eXNXZWFEN2pta2RZNjRmM0JaVnJ4dFkwRWNlTEpoWG0wWFhDRDlubEZicTVUUER3M29qbTdja2tMME9kU3lPRjl4ZFNVOGFzczc5TVhGdjd6TTQ2Rk4?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

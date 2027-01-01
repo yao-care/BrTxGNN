@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre SAQUINAVIR?">
-<strong>SAQUINAVIR</strong> tem atualmente <strong>26 notícias</strong> e 4 indicações previstas.
+<strong>SAQUINAVIR</strong> tem atualmente <strong>25 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina as indicações previstas por IA para SAQUINAVIR com as not
 <p><a href="{{ '/drugs/saquinavir/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (26)
+## Notícias relacionadas (25)
+
+### [Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração](https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0FlMy12bUlzbnptaldteVoyOThkd2d2bEN5S2ZtZ1N3NlJMaFpjS1R2UlFxY2JQbnh5d05uN1R6NEpOVGg1eTFqX3hzVlpWZnBGVk1qS3Y3dkIzakRNVS1ZOVJiUmZCdl9OOTdXbk92WXZNdmtwX1BIa0NKeUxXSHQwajFwRGdmeWhjbkRwQlpTaFQwU3BVT0JrQ09XWjlHX3NMTDZjU2pjazMxTzVSV3hUTnRfeDhzRmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
+
+Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0FlMy12bUlzbnptaldteVoyOThkd2d2bEN5S2ZtZ1N3NlJMaFpjS1R2UlFxY2JQbnh5d05uN1R6NEpOVGg1eTFqX3hzVlpWZnBGVk1qS3Y3dkIzakRNVS1ZOVJiUmZCdl9OOTdXbk92WXZNdmtwX1BIa0NKeUxXSHQwajFwRGdmeWhjbkRwQlpTaFQwU3BVT0JrQ09XWjlHX3NMTDZjU2pjazMxTzVSV3hUTnRfeDhzRmc?oc=5)
+
+---
 
 ### [Secretaria de Saúde monitora casos suspeitos de mpox em Corumbá - Diário Corumbaense](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dDdsM1Zrd09YbHM5bklFZW5VU04tRUFBSHlRcEExSmttSjhFM0NLYUFSMHctcGdrR2RvckZyY2tGOGNDd1J2ZHdMdDQwZzU5Q2ZkVU9Ia1Z0VzA5eWh4Rg?oc=5)
 
@@ -275,26 +285,6 @@ Fonte: [Campo Grande News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQ
 <span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
 
 Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBlZGo1Q2xNWkNvVHI2MGZOTEVlc29jcDNlb0pINEdHQkhMdGpTMTJRTkxFQUt5YlNRZXJzeG40bWRNMFdhSUNWcEZOdk1jOHg5cjdyaTdBdmkwTDBYa0xNQW9hS0hRdU12YUxncHdGa2RxTUtYajdUUmRYT0N1eVBqSTdwQnY0U2pDVmRSejh6VzFabnpBdEFzVXpjLVpMdnlMeDB0LWVBVVFNTjdreUtfU1AzNzVJNVI1OExBc2xnQ2Z2akk0TkR4dUNNdnYzX3BaRVM4U0bSAd4BQVVfeXFMUDNJU1NmV0dueFBELWJUUUk5Rzc1TEpnZWpESGNrZG5jdUN2eHl6SGM3Z1U1N2JBVDE1dkNkeS1jSGlvRmZwSVhJS2lDbWowOW1hb3l4UGUxNFp5VmFnUFkxNUZsQ0hTaVc3eFRkOExuNUxhdlpIUnc1a3dpUEJRbXdyOWRaTmxPYnNYOWZiNkNUTWNLb2c3Z1k0QnZUdGFvOG5GdXBhU25fN0pIbzZQV3kyUk1TY1J5NzlKdnR2bUp4bVJxbmpUTFM4WlNBMW9mRXZqeFdMUFd3Q1VnSHV3?oc=5)
-
----
-
-### [Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [G1](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWROMGs2YnpzUVVVLVlVcV9zSTJJVUxJTTd4Y1JlRnQ3QUhDa0NBUDVrbGN4QldwWkZ5a3g0a1BvWXctT2lJN1RPSlVSMFhjbGZGTXhJUVA3RzFXdXM4bUYxT3VERlJ0XzI3MTNzWFNTcFZOV2VlOU81cmpsLVQ1NElTaTNUUXZKR1M2My1iT1Y4X1NBazd6ZjNmYnFmZG43eEZMbF9kWkc3VnNib3p2M2VhbkJhTTRLdzRwbVFJcUtCMGI5YXFKQWdhS0ZPNU1n0gHfAUFVX3lxTFBhRmdnNVRnTjZEUzVUMTU5LUg1RjY4TEs3TE4yMmZfNU9HT2l6SlVKUE1DM1U1aDZSR2RnaGd6TTBmV0FMbW0zMndyQmRubWhfVEt3T2hhLThtbl92c3VYbDVMTno0V0U5SmMtbUs5a0JHS29OdjB0ZS11eG82WHdwc2xoYlBqTU91cEpaLTJWS2RPVW9vaHB6OW5DSENueWJROGlMYURDejNzVEhwd2E2a3JEQ2NrNlJfc3ZoN3l2YmxtUnJLNXN2czNTX2Q4ekFkMy1EeXJNWmRzYnVfeWs?oc=5)
-
----
-
-### [SUS amplia vacina contra HPV para um novo público acima dos 45 anos; veja quem pode tomar](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Relação: “AIDS” → indicação original; “aids” → indicação original</span>
-
-Fonte: [Globo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTm1ocGpjQ21EVmR5d1NZa2Q3Y3ZROVBPQzVuZm16MEcyczVlM045b3Q0aWxJM19RM1NRVTdCNVVEU3BwbjNUZ0FoV0tBS0MwdXB5b2VhQ1RVOUtOdGtTSkNhUGRZREpVXzhRTDNHdFhIQnBVR1J4ckp4bXg3dlZHRlc3dDF0YW42eGUxOURXeDNvWVpVOXVyY2lHQ2JHSEtOY0x6YS1QZkhqYkxzLUFLeGdibGNucGlQZlBJeVNLYTIwQWZrZURnTy1QelFQQ0xhQlNBemVlRUFRdDBrSnE0X016S0x6eU4y0gH3AUFVX3lxTE44WVVHSWNNSnc2bXNGUDJfSVhNN3dINXZiREd6S2VMdHhzNjFvRXpEWl9CUHNaMFpuQ3Z4TDhOVDBHTDhUTGxyOE0wcDBDbFBTbi1na1BZQzIwUzdpWkJZY3kzWTQ0WmR1VzRIQWl6bTVnOE1xZjlYdzNUM1B3aFF4SDhCbmFuMGk5SVBxVml5MW5MRVZmQjUwMmllRjU1cG1sd28yQ2NoZXUwdXBSZl80OEJ6ZGd2TnJ0VnhXT1ZCUTBHakJfeVVxMmU1eXZvaUlxVFFfTWR6Zm51RDNsOGdLSXZJMDBTV0VDX0pTdG9LdWxCcW1hRnc?oc=5)
 
 ---
 

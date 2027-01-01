@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Dermatite (dermatitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Dermatite (dermatitis). 21 notícias, 5 medicamentos relacionados."
+description: "Notícias de saúde sobre Dermatite (dermatitis). 20 notícias, 5 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Dermatite (dermatitis)?">
-<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>21 notícias</strong> e 5 medicamentos relacionados.
+<strong>Dermatite (dermatitis)</strong> tem atualmente <strong>20 notícias</strong> e 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Dermatite» e l
 </ul>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (20)
 
 ### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
 
@@ -193,14 +193,6 @@ Fonte: [Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hw
 2026-12-02
 
 Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
-
----
-
-### [Campanha nacional pede ao Ministério da Saúde compra de remédios para dermatite atópica - Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
-
-2026-12-02
-
-Fonte: [Agora RN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5FNHlRbkpCVFpEeW82NWk0NzZIX21aYXVmSG5jRnVER2hIU2lLX2RKUHpKYzVvRlBFOC1sT2tld25iNFlOU3pHdDhjdU9HUWhnN0t6eHNpMEVQYU43eFVvTFNKMllqbktheG5ZY3RHYjRkWi1YZ1l0U28xckZudw?oc=5)
 
 ---
 

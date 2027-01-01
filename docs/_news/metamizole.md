@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Metamizole. 9 indicações previstas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Metamizole?">
-<strong>Metamizole</strong> tem atualmente <strong>49 notícias</strong> e 9 indicações previstas.
+<strong>Metamizole</strong> tem atualmente <strong>48 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Metamizole com as not
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (49)
+## Notícias relacionadas (48)
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -520,16 +520,6 @@ Fonte: [Portal Revista Kdea 360](https://news.google.com/rss/articles/CBMiwgFBVV
 <span class="news-basis">Relação: “gota” → indicação prevista «Gota (gout)» (L5)</span>
 
 Fonte: [Investing.com Brasil - Finanças, Câmbio e Investimentos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFFQSGVkS1lGNGNDcF9Da1pCUVpMdnVwTDc3RC1GVDFyZTBBUWZULTFsR05UaXBQTHBPWjZFR1ZIb2pZLWJhWlg1TndFcThTUmQ3dHdkenh6blh5SV8tZEYyMlN6T01TOFVUZUFlQ3VDUGE4ZGwyd2JlVmlPV1BlQ2kybEFlTU0wMGtjTEVXYldQRGl4TmhMblZpZVlqRHZzdHcwX29wMTRDR2x1R0hzVkR3ZVlVcHBPZWJPZjgxdDhpeFQ4?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

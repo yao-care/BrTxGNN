@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CARFILZOMIBE. 5 indicações previstas."
 permalink: /news/carfilzomibe/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre CARFILZOMIBE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CARFILZOMIBE?">
-<strong>CARFILZOMIBE</strong> tem atualmente <strong>6 notícias</strong> e 5 indicações previstas.
+<strong>CARFILZOMIBE</strong> tem atualmente <strong>5 notícias</strong> e 5 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina as indicações previstas por IA para CARFILZOMIBE com as n
 <p><a href="{{ '/drugs/carfilzomibe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (5)
 
 ### [Tratamentos contra o câncer avançam em 2026: vacina de mRNA mira aprovação contra melanoma em 2027 - Mix Vale](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0hMYXh5YUVDanh1MUVGZ19YVXI0dktYdnhQRUdHdG1ocjJiOVl2NWlkZkdrWmlFeHRTa1liUEFiRzJhdDVrbm9uSUNyR3JUdTdfOTJYY0t4TXk4LUtRX0Z0MWoyMElyMks1ajlaQ2dZTkp3VHB4RjQzampDM2R5c1dzWVgxYzVCVk1VWDhTajRSUm1Iclp2Umh1NGIycG9UZ3JpWXpuRUc3NkNYMWdoVlFIdFdHeERRN1lua08xdzBicnYxT3ByckxEU1NCaUllNHc?oc=5)
 
@@ -86,16 +86,6 @@ Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMizAFBVV95cUxQd0p
 <span class="news-basis">Relação: “melanoma” → indicação prevista «melanoma» (L5)</span>
 
 Fonte: [G1](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNGpDdGZyS1pmcGZJUHBJYW16bW94djlfZklRWGo4WGFURl9Nb3NLMzNtZUtFWC1Dd19hSzc4UzlRR2lpQUZ4dkN2cEo5bVF4NVY2ckluWmZpWHJUTmhDYmZqRlNzbS1qV2FqSlVLWi1pVWNJLUxxV0I2N1Y2MWI1VkRaVU9qMlY2SFJvLURaRTFoUC1qV1N5Qk94V0dMdkNQRzNSVzBJOERVdmhydmYyNHRrRnNfekJlWlN0RTZzcTRIbDltbEdxc2JBVzJUNktsLWhPVjlB0gHkAUFVX3lxTE02UXNGS2dhSmhoSkdLYmVUdnlmdFhXbW9Tb2dXbVFHTWREaTJvUDN6RXF2Zy1uMGV1TGNJUVFGQzhIMG9qSEVpRS1qeW4yYmNDOFhKYWR2enR2aVFHTnU0c19IVHgwQTlYOTEtenBWRVRPM0xXNTRJZmdVRWc5WGNEeW9jcWRxNlhVMFZiQ0hxMW4tdDJDYXpSOUZ4dy14WXhZVUgwOVdoajdwUHNVVzlmcXc2X3A4bG9GQm15SmRtQ21mM25mdFF2amRBSWVDWFZhXzhrX2lhM2ZqV3owLVg4MUx2Ng?oc=5)
-
----
-
-### [Regra do ABCDE: como reconhecer uma pinta suspeita de melanoma - Jornal de Barueri](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2NzeVFXR29WVTFnUFpBUjRQQ0lXaktYcjM3SEpwUk1TUUhPNVNkekVLeVpSQ1JwcFR3UGFsclN3Z0NZeXZMSi0ySnFJM0llTHBybHg4UVBpaU1vYlZBZ1lVbUVVQWVYYVFwSGI4cXFBekQ1a0FLeExscjZveEFWM0ViMXYwN2JQQVQ1VnZBYmk3Q1ZzTnFNWUZVLUt5TDA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Relação: “melanoma” → indicação prevista «melanoma» (L5)</span>
-
-Fonte: [Jornal de Barueri](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2NzeVFXR29WVTFnUFpBUjRQQ0lXaktYcjM3SEpwUk1TUUhPNVNkekVLeVpSQ1JwcFR3UGFsclN3Z0NZeXZMSi0ySnFJM0llTHBybHg4UVBpaU1vYlZBZ1lVbUVVQWVYYVFwSGI4cXFBekQ1a0FLeExscjZveEFWM0ViMXYwN2JQQVQ1VnZBYmk3Q1ZzTnFNWUZVLUt5TDA?oc=5)
 
 ---
 

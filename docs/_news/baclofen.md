@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Baclofen. 2 indicações previstas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Baclofen?">
-<strong>Baclofen</strong> tem atualmente <strong>36 notícias</strong> e 2 indicações previstas.
+<strong>Baclofen</strong> tem atualmente <strong>35 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina as indicações previstas por IA para Baclofen com as notí
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (35)
+
+### [TDAH na escola: veja como identificar sintomas, adaptar provas e garantir direitos - Diário do Nordeste](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkNDb0JtVndULTNhdUtUbVkwV2o3bWp6emZDOHd1NHdIVkVwZ2hrdTRYMU00MUF5R3VMcW9vV0pvMVhsQVRpYmhPVUFfUnpvb0NtbE5LX1NwTlpyY1ZCMmg3YzhaOUVRYS1GQWJYRnNkcWE1NmJxbmVVR0VialJyTkxtektqdm1pWjFpOU5xbDFweFNtTm1SNjhyRHRycVhVNklzLU9Gb2hZSk95R0xYWDk1U1NucHdubWhUc2VXWHZfbVlfcTB4UDJRZnRoUHRBV0NQVmQwbTFtVkl4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Diário do Nordeste](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkNDb0JtVndULTNhdUtUbVkwV2o3bWp6emZDOHd1NHdIVkVwZ2hrdTRYMU00MUF5R3VMcW9vV0pvMVhsQVRpYmhPVUFfUnpvb0NtbE5LX1NwTlpyY1ZCMmg3YzhaOUVRYS1GQWJYRnNkcWE1NmJxbmVVR0VialJyTkxtektqdm1pWjFpOU5xbDFweFNtTm1SNjhyRHRycVhVNklzLU9Gb2hZSk95R0xYWDk1U1NucHdubWhUc2VXWHZfbVlfcTB4UDJRZnRoUHRBV0NQVmQwbTFtVkl4?oc=5)
+
+---
 
 ### [Nova Zelândia registra queda no uso de vape entre adolescentes e menor taxa histórica de tabagismo - Portal Correio](https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGVGZzJBSzRtYi13OUw2MHc0Z0xXbmxCYUNkUHZMY3FRMDZNRDZMUVk0M1NGZmxpaS1LYkstV2tkekw2QlBSOW9JaURRS18zSHlPc1Ezd2FKeFg2OHdWN05uclhYTXZMMXVYSlFoRXhlaGl3b1JzLXp3WG44WkE5cUozU2Z0V09nMVdVRVBINXJiOUhVUUFzbW9RY3JrNGpoUHE5YWt5Sm5ZcGVJS2l1RTJHRjZrcmtNeWJPbUJORXAtcTJCVFJB?oc=5)
 
@@ -373,26 +383,6 @@ Fonte: [Imagem da Ilha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFB
 <span class="news-basis">Relação: “tabagismo” → indicação prevista «nicotine dependence» (L5)</span>
 
 Fonte: [Correio dos Municípios](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXBCMUJoR2Q5TkZFdGJmTUhybUxLRGxhUHppZ05zSGxqNFdfcFdWN2ctSS1QVXpjREFyTzFvbk1BTmJYMDMtbHAyd2hhWGFLdG5aeFhtNzlrTnBCTGNkMGtpWWZTeE42UC1pWUFCcWF1N3dBWXRHSVVfTDFwTUJoMy1fbTM0WW85eTdtZ1JLa1dvbDhXYlp4Nnp1Rm5zQl9WVmJJU0NyRG1TVzh5WHJMVHp4Um9GQ1paRFhjWlktSDFvdw?oc=5)
-
----
-
-### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
-
----
-
-### [Tecnologia que acompanha o movimento dos olhos promete revolucionar avaliação de autismo e TDAH no Tocantins](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de déficit de atenção e hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
 
 ---
 

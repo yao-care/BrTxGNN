@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com PALBOCICLIBE. 4 indicações previstas."
 permalink: /news/palbociclibe/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre PALBOCICLIBE
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre PALBOCICLIBE?">
-<strong>PALBOCICLIBE</strong> tem atualmente <strong>13 notícias</strong> e 4 indicações previstas.
+<strong>PALBOCICLIBE</strong> tem atualmente <strong>12 notícias</strong> e 4 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Esta página combina as indicações previstas por IA para PALBOCICLIBE com as n
 <li><strong>Nível de evidência</strong>: L5</li>
 <li><strong>Indicações previstas (4)</strong>:<ul>
 <li>Hipertireoidismo (hyperthyroidism)</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite reumatoide</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 artrite</span></li>
 <li>thrombotic disease</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 </ul></li>
@@ -36,7 +36,7 @@ Esta página combina as indicações previstas por IA para PALBOCICLIBE com as n
 <p><a href="{{ '/drugs/palbociclibe/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (12)
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -155,16 +155,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNaN2I
 <span class="news-basis">Relação: “artrite” → indicação prevista «rheumatoid arthritis» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpvOFB1Q3NCVDJad19WQnJGZTBVeEMyQU1BUGxmMnR4RmI0QU9ZaEhySDN2cWVIejFJcDFNUEY2Rkd2TVRrdHRRcXhyN2dCN3YzWnp3M25JWFVxZWRlblNzOVlqNTNHOGExX2ItREpWTWdrMEotc0F3R3o3MVotRHJxd0lJUTdiOGVpU1lMZnczakJtMWRZeklIN1FKNWZ6Sl9lZmFtRlh0TXYwOFd0Z1hPVUhXdU1QdE9yNHlyYzNTVG1kbWE0TzBJLUVqWmU5OEFLbmswTXJEQ2lhMEZvWGJkQV9iWUpxWXpLWGxrZ0hNcDI0a3ZMbXNuQjcxMGtYdXhHZ1pZVm1wOEJR?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “artrite reumatoide” → indicação prevista «rheumatoid arthritis» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
 
 ---
 

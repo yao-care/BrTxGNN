@@ -3,7 +3,7 @@ layout: default
 title: "Notícias sobre diabetes (diabetes mellitus)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre diabetes (diabetes mellitus). 23 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre diabetes (diabetes mellitus). 22 notícias, 1 medicamentos relacionados."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>23 notícias</strong> e 1 medicamentos relacionados.
+<strong>diabetes (diabetes mellitus)</strong> tem atualmente <strong>22 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «diabetes» e li
 </ul>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (22)
 
 ### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
 
@@ -205,14 +205,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVpWVDZEdk
 2026-12-03
 
 Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWlvRV9abzhneHNkeFlJMXhWMGdqbHpjNkhxOHF5Q3NSbmJfRDZ2a3BnOUhCRVFQRkhNT2VrcERQVEctQk9GWXpTaGVWdHVFVnphWkthcWd5OFhxMDVTcFlTNHlKQ3FlNzJLY0otcFM2enU3OVREUnp0NFljdWFBdnpNODhWRHlvS3pwbXdvZ0lzLXlnSXJ4bUxNcTlEUXlMeXdvaThrUDQ5X0lLelpLN09kU1pPUzc2aURPcHk0RGRGaHFZbmczZEJWa3g2TWVJWERGcQ?oc=5)
-
----
-
-### [Glicemia alta desde a juventude pode afetar a memória na meia-idade](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
-
-2026-12-02
-
-Fonte: [UOL](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2xkTU1oQ2owa29SbGUzcGE3djZmdW1RUlpEbTVIbWZKVnQtVk1uYVJJdktjbFpCLV8wNEtPQkpJNUMtRmctU2pLcDRFalFpczJmWm5FWFdYbkxkeGpIWFM2VFA2aEl0NVdSbzIxY1R6ZjNWbFJjSWptdHBtRzBKOXBsTEhsRk1WVmw5eUFia0szcVJocG9VRTlZU1ZUTUxSS3o2QW9taDlwQ0gtM21rTEpqYzhiTGVCZVJYMjYtZGttdUxGUHg0Z0NR?oc=5)
 
 ---
 

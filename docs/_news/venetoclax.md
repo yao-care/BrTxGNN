@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Venetoclax. 6 indicações previstas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Venetoclax?">
-<strong>Venetoclax</strong> tem atualmente <strong>16 notícias</strong> e 6 indicações previstas.
+<strong>Venetoclax</strong> tem atualmente <strong>15 notícias</strong> e 6 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,14 @@ Esta página combina as indicações previstas por IA para Venetoclax com as not
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Sarcoma de Ewing (Ewing sarcoma)</li>
 <li>Linfoma Folicular (follicular lymphoma)</li>
-<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 câncer metastático</span></li>
+<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metástase</span></li>
 <li>malignant spiradenoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (15)
 
 ### [Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem - Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
 
@@ -187,16 +187,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXhmd2p6bWJr
 <span class="news-basis">Relação: “metástase” → indicação prevista «metastatic neoplasm» (L5)</span>
 
 Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
-
----
-
-### [Mãe com câncer metastático tenta custear remédio de até R$ 10 mil por mês](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer metastático</span>
-
-<span class="news-basis">Relação: “câncer metastático” → indicação prevista «metastatic neoplasm» (L5)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
 
 ---
 

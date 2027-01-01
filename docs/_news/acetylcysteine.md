@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Acetylcysteine. 10 indicações previstas."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Acetylcysteine?">
-<strong>Acetylcysteine</strong> tem atualmente <strong>9 notícias</strong> e 10 indicações previstas.
+<strong>Acetylcysteine</strong> tem atualmente <strong>6 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Acetylcysteine com as
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (6)
 
 ### [Olho seco em voos: oftalmologista dá dicas para viajar nas férias de fim de ano](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGVEME5kUnV3M3ZPcUZxOFRLRXBCbjk4Y0Vfem5tM3gtbkFkRFdBM0FhMWs0YTlKeVRlVFlfekJraGR1US1NS3FSWW56Y0d5ZE9kdkF6TkdyMEliNzlfZW9qS0U2OWxWRFp3aXVmai1MZGNJRm5yX1RHcHowU3dFZnd1TUdDV05ZLXBLX09iZ3JqUGVjRnJtRXlEZw?oc=5)
 
@@ -101,36 +101,6 @@ Fonte: [Assine Abril](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDUxS
 <span class="news-basis">Relação: “síndrome do olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
 
 Fonte: [Enfoque MS](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEd6YV9adDRJNFhURmVIMnYyYnJNMDFON0JRcDNBZERXWG5VRVBxaGNreVE2bHFMam00cURNU0NheGRNUS1EYkxXVlJwT29hN1ZQZnp1Q2gwX1NOMTkwRmtvYmR2TXlaTnotQzhMSkpWQU9jOGhzSV9GQ1YzQTRSVEZMNG4yXzk5WnBFMVp2UDdPY29CVXUxUFlOSk55UkZNakE?oc=5)
-
----
-
-### [MS passa a ter campanha "Julho Turquesa" sobre a Síndrome do Olho Seco - Enfoque MS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEdPOEpXOWRYa1UzRmVjZlBMeFlHS21rRzJxZ1Y4M3YtTXV5RUpoSEF4ZmZDU1BKZERZVXg5QjhUZjkyMGRGWmdVWHhyYmJ2QTJuZzBvc2YzakM5TkxHYXFDQ2ljRWh5TVVxMWI2WmVmczdLU2FYRm5IRXhkN2cwdWYtZUFHaU1CMVpMcFI0cEtjZXVDNURoNERmejRuVFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">síndrome do olho seco</span>
-
-<span class="news-basis">Relação: “síndrome do olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
-
-Fonte: [Enfoque MS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEdPOEpXOWRYa1UzRmVjZlBMeFlHS21rRzJxZ1Y4M3YtTXV5RUpoSEF4ZmZDU1BKZERZVXg5QjhUZjkyMGRGWmdVWHhyYmJ2QTJuZzBvc2YzakM5TkxHYXFDQ2ljRWh5TVVxMWI2WmVmczdLU2FYRm5IRXhkN2cwdWYtZUFHaU1CMVpMcFI0cEtjZXVDNURoNERmejRuVFE?oc=5)
-
----
-
-### [MS institui campanha Julho Turquesa para conscientizar sobre olho seco e doenças oculares](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0k3N1Z4OUlVaVdDdEo1Wmw5ZkJOUkFHdUJ4bDNhZV80MWVuckVDMUM4NS1hRmlUOXEtQXliamlBV2ZGQjFvTnNaZnF5QkZhZGhkV0ZtU3I1eTRLVUk1Y0NKUFVFYVVtRzZqNzVFcmFydG5qM2E4YjhqZVBKMFZ6Qk82VFFhcEhtZWZCTTB2eUN2YjhmSGtQTFJQMU1sZmJPbDFtalpzV1VwUUhjdXhBRVBmM0hITkk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">olho seco</span>
-
-<span class="news-basis">Relação: “olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
-
-Fonte: [Midiamax](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0k3N1Z4OUlVaVdDdEo1Wmw5ZkJOUkFHdUJ4bDNhZV80MWVuckVDMUM4NS1hRmlUOXEtQXliamlBV2ZGQjFvTnNaZnF5QkZhZGhkV0ZtU3I1eTRLVUk1Y0NKUFVFYVVtRzZqNzVFcmFydG5qM2E4YjhqZVBKMFZ6Qk82VFFhcEhtZWZCTTB2eUN2YjhmSGtQTFJQMU1sZmJPbDFtalpzV1VwUUhjdXhBRVBmM0hITkk?oc=5)
-
----
-
-### [Lei: Campanha Julho Turquesa sobre a Síndrome do Olho Seco é sanciona... - Assembleia Legislativa de Mato Grosso do Sul](https://news.google.com/rss/articles/CBMirwFBVV95cUxORjl3ZHU1Nl9GVVk2eXdKS09WSVlMM3pkRnFPMWVfNUdDY1A5NlFRd1B2SXh2Qk5UNXFnSmhZNHdKTVh0SjhGcGpYY255eFNQNFdjOWwxYnhvZ0dpY1A3LUt4ZEJKRlIyYmJadmkyU2xnaVVEQkJ4ZmVmTUYtMk1ZemZVZ194bFpMTkNMQ01kdFlhbkxRZXoxUnJINFNCUW1Xcl94RDl1RmhCZkVHeW1J?oc=5)
-
-2026-12-02 <span class="news-indication-tag">síndrome do olho seco</span>
-
-<span class="news-basis">Relação: “síndrome do olho seco” → indicação prevista «síndrome do olho seco (dry eye syndrome)» (L5)</span>
-
-Fonte: [Assembleia Legislativa de Mato Grosso do Sul](https://news.google.com/rss/articles/CBMirwFBVV95cUxORjl3ZHU1Nl9GVVk2eXdKS09WSVlMM3pkRnFPMWVfNUdDY1A5NlFRd1B2SXh2Qk5UNXFnSmhZNHdKTVh0SjhGcGpYY255eFNQNFdjOWwxYnhvZ0dpY1A3LUt4ZEJKRlIyYmJadmkyU2xnaVVEQkJ4ZmVmTUYtMk1ZemZVZ194bFpMTkNMQ01kdFlhbkxRZXoxUnJINFNCUW1Xcl94RDl1RmhCZkVHeW1J?oc=5)
 
 ---
 

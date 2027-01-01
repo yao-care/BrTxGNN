@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clozapine. 9 indicações previstas."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clozapine?">
-<strong>Clozapine</strong> tem atualmente <strong>45 notícias</strong> e 9 indicações previstas.
+<strong>Clozapine</strong> tem atualmente <strong>43 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <li>Síndrome de Tourette (Tourette syndrome)</li>
 <li>trichotillomania</li>
 <li>schizophreniform disorder</li>
-<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 transtorno bipolar</span></li>
 <li>transtorno afetivo maior (major affective disorder)</li>
 <li>Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -41,7 +41,17 @@ Esta página combina as indicações previstas por IA para Clozapine com as not�
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (45)
+## Notícias relacionadas (43)
+
+### [TDAH na escola: veja como identificar sintomas, adaptar provas e garantir direitos - Diário do Nordeste](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkNDb0JtVndULTNhdUtUbVkwV2o3bWp6emZDOHd1NHdIVkVwZ2hrdTRYMU00MUF5R3VMcW9vV0pvMVhsQVRpYmhPVUFfUnpvb0NtbE5LX1NwTlpyY1ZCMmg3YzhaOUVRYS1GQWJYRnNkcWE1NmJxbmVVR0VialJyTkxtektqdm1pWjFpOU5xbDFweFNtTm1SNjhyRHRycVhVNklzLU9Gb2hZSk95R0xYWDk1U1NucHdubWhUc2VXWHZfbVlfcTB4UDJRZnRoUHRBV0NQVmQwbTFtVkl4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Diário do Nordeste](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkNDb0JtVndULTNhdUtUbVkwV2o3bWp6emZDOHd1NHdIVkVwZ2hrdTRYMU00MUF5R3VMcW9vV0pvMVhsQVRpYmhPVUFfUnpvb0NtbE5LX1NwTlpyY1ZCMmg3YzhaOUVRYS1GQWJYRnNkcWE1NmJxbmVVR0VialJyTkxtektqdm1pWjFpOU5xbDFweFNtTm1SNjhyRHRycVhVNklzLU9Gb2hZSk95R0xYWDk1U1NucHdubWhUc2VXWHZfbVlfcTB4UDJRZnRoUHRBV0NQVmQwbTFtVkl4?oc=5)
+
+---
 
 ### [Jatos do microquasar 1E 1740.7−2942 impulsionam um fluxo molecular bipolar - Space Today](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm45X3gtSXgyUUh2T0o1LV81eTlyQUF0c25GVXZ2dXF2QUp5MVpUQ0xBN0YweVBxM3RrR0dxQTljOG5HM2h6c29XSXNIeXZ5eVp4T1Z3aS1QcENhbUVTT2s5eWFuRzl4bWpheVlRUDhMMy12MEVjOUtjZG5QMF92Y040aFhsOEdHbURKVkQzMk0?oc=5)
 
@@ -460,36 +470,6 @@ Fonte: [Metrópoles](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmQ4LX
 <span class="news-basis">Relação: “transtorno bipolar” → indicação prevista «bipolar disorder» (L5)</span>
 
 Fonte: [BH 24 Horas](https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFIM09VT0lDS1Y1RW13WDVOeWpNZV9SaHVTb0NPaFJwc2VNQVAyZk1mcGY4b3VidlVtdDRQeWgwNHBVcXotNHpRWFlHckRoSFJqX3N1aGFaa0c0d1RhOXFDdTU3N0cxUlkyNVN0NF9rb1p0UUV4aDlaT0NKYzdneUxtQmpjZkkwcDh3T214VXBNZXVkU2o1YV9UVVpXbjBDS1lOZWNCYzNTVWRaRlppWGFVdWFLb3VVMzhSalJWMWlRMzd1SVp1aHNZem9YX3M?oc=5)
-
----
-
-### [Notícia: Acadêmica da Uninassau Parangaba apresenta 2 trabalhos sobre fitoterápicos no tratamento da artrite reumatoide e aspectos clínicos e farmacológicos do transtorno afetivo bipolar durante o IV Congresso Brasileiro de Ciências Farmacêuticas. (@far](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">artrite reumatoide</span>
-
-<span class="news-basis">Relação: “bipolar” → indicação prevista «bipolar disorder» (L5)</span>
-
-Fonte: [CRF-CE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOcl9NS0MxLUI5dlBlSlJCTHFUV05fcjdWTFJ3QTFqcld0TlpYUUxkSkExdHlFXy1MQUx6U0FnZFFETlBVMVUyQk5xQ05ESXZYSzdLZzlyQTZQbnMtNU1EaFVLSC1RVldQcG95bklDSW50ZjY1RS1JamxHYkhSRDQ3MGl6OVVSMTY1aHRxVEpTWTMyLUtTXzR0QnpFaGl3Nk5xVVF6VFpUdExzNVpLOTdVem9DU0laa3lOd3E5MjVfVHluNUFQNTlwSlZFcEt3RktQd1M4ZzBoZnBjV1d4dmtrVEJ3QmtrRDlBaUpCc3hudmd4MWpmWEJWSVNSRmhIbTMtZFhBQmNKN2J0WUlkZTdMSVdON2xodGk3cVJjYTFLYURrOFR4TVR2M0s0R2IwdHQ0RVlIVVozWS1ZMEJEODdqNUZGR0ppOGZKSlZ6TDlINXdpQQ?oc=5)
-
----
-
-### [Tecnologia de rastreamento ocular inova avaliação de autismo e TDAH em Araguaína - Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Na Hora da Notícia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNODl5WXp6WlNCTGpTZWtwNHUxZ2xuUUdnU3FJb0RjcUE4SkFTSi04bFJZckdZLWlWOHFGcFlPZC1PUFIzU3JEUm5vS0k4WGRNRDJuaURvcUZ3clo3ZGNuaEViUTBDM3pLX2I3QjhfNVJlQTBlSHZQZFhmbXotSzdvQ0UzLVlFMkVtTjZFdUd4X2hlTGMwVHVVYUFkVEoyWWM4QXA1Tk1yUWl2TE1QcF9yaVhnNVllalJWLXl0bA?oc=5)
-
----
-
-### [Tecnologia que acompanha o movimento dos olhos promete revolucionar avaliação de autismo e TDAH no Tocantins](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relação: “TDAH” → indicação prevista «Transtorno de Déficit de Atenção e Hiperatividade (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [ac24horas](https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3ladjNkU0M0S2swc1VsRV84YTA2dE1xTzlnNHNsQk5NV3F1ZXNOZlFuQ0N5OGRVbFo4b1RmeklBZjU4akcwOHdiMzB5NXZ6NHVJS0o5MkY0OFRHRVRQNWR6QUZ1YWRjM1ltVlBnU1Q1MnZOVWdOVG1icVZuQVlPd0c3UXRYQURXQkJzWjVBZHFGQXFuSGZIQjdmYjVvLWlrZGs1WHpsNFZwZVJ4TlFKUTk5V20yMmo1X0s3ZklpbzVPWDU2WloyTENuQ2N4UDlaNldKYmtnc1REQdIB3wFBVV95cUxQLW9kcDczcThUdE1OMmZoQzliMXl0RnpjeEVZUXp2Z00tUEFRSHNkRUVnQmxwMmk4OC0zX20tNEU3cUE4aWUtdzA3LUZieVZRenBTRmQ2MVZEeWoySU5FbnlRUU51TmtDSU92NnhsWDY2UHlpRmVaeWpPY1dmYW5pMS1pYjFjRFd3LUQxdnktTkMwamxiOE5aelVQWVVRdTZTSjVpYU9kV0FWb2d2U29vdU9ESnBfYVZ3Wm1GQ0ZadHpFSUJ1eXBubFZxSFBwNHd1UjBZZVgzTXduN0JuTkR3?oc=5)
 
 ---
 

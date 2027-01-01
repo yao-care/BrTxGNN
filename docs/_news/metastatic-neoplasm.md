@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre metástase (metastatic neoplasm)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre metástase (metastatic neoplasm). 11 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre metástase (metastatic neoplasm). 10 notícias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre metástase (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre metástase (metastatic neoplasm)?">
-<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>11 notícias</strong> e 2 medicamentos relacionados.
+<strong>metástase (metastatic neoplasm)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «metástase» e 
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (10)
 
 ### [Descoberta de uma "estrela" que ajuda o cérebro a combater a metástase do câncer.](https://news.google.com/rss/articles/CBMif0FVX3lxTE44TGlmbTdSUThFUjVMLThUUWV5R21iQ1k2MVFvZ2FSWFVsdXhOQzU5ai0zX2NZN01SQlcxM1lFMVQ2d1pFaUZFQklZUEQtYlVlY3BuTmhnamJkd0Z0bVhyOFlSZC0zcjlDaVk1MmxRUlJydjlNYThHUmpiS0p1Z3c?oc=5)
 
@@ -110,14 +110,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXhmd2p6bWJr
 2026-12-03
 
 Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXhxZzFfZDZZRXhRVHh3eWtqSGRrRGR3YXUyNVJhb3FIRWhManEwZW9ySzhJYWl3OUJ2ejdpWGFTaHRBYVFWRXp1djFkaDZQRW40b3RPZEdTVjMzelpJQ0tpX2wwelY2TVpUVzF6TzMydkZ0YTJGS0diVjNOUzByT0xuQVo5VWZYV0psaTg1OGgxM3I1bFJnbjJYck9aT2prMnRKbHI3cULSAa4BQVVfeXFMTmdKUGl4TUxiVlpaYVRyYm1FcE9BYm5tVF8wTU45S0J4bG1IaHdkMnpJUWMxdHQzcTRHdWlMTU1ZdnhuVUp5a2p1YmZWdjd0dHJYNmRyczc4MDJKUnhLUDVtUFJVR3lnSkFSRHptYUh5bEUyZDl0X1ItbDBrZ1EwUjR3RUVjalg0VjhBNk9YOHhfZTVhTkZGbWpjbjBpS0c1WlRoR2MzUWJOa21KRVdR?oc=5)
-
----
-
-### [Mãe com câncer metastático tenta custear remédio de até R$ 10 mil por mês](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
-
-2026-12-02
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFB4d1dLMTNmRDZuZFp5OTB0Q2JEdVd5Qk1qU0NneExMeUJDMS1hV2V1dUtDTEFLWEZZT0Z5Y2REMURkRTRnR0M0dUxGZ2dKb2tMMnMyamZQUlhhVXNvX1BhN3YxRTVEdF9KZjJOQVZoLW9VV2xOeUpmMXJ3MTFFTWJ4SV9qRTh0Rkh0bnZtVDU3RDhzQlhMMGFNdWQ3dEpuMFQyM2FuSGtaejhrR0tYTElybEljRmRxUVVvcDlDU0xDc0Z5MjY4c2pSVTIxR1FwT1pLZDQ4Yk51RFlscHB0SldkU2VOdTlyNldYYTJLeGFMaVJwS3V2MWpaT2x6bms4ZlZrRHlKa2ViZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre L-Metionina?">
-<strong>L-Metionina</strong> tem atualmente <strong>17 notícias</strong> e 10 indicações previstas.
+<strong>L-Metionina</strong> tem atualmente <strong>16 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para L-Metionina com as no
 <p><a href="{{ '/drugs/l-metionina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (16)
+
+### [Musica sem Espinhas Episódio 209 - de 31 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [RTP](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
+
+---
 
 ### [Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina as indicações previstas por IA para L-Metionina com as no
 <span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
 
 Fonte: [Agrimidia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5)
+
+---
+
+### [Sou nutricionista e garanto: "Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">espinhas</span>
+
+<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
 
 ---
 
@@ -64,6 +84,16 @@ Fonte: [SBA1](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1Nd
 
 ---
 
+### [Por que a acne piora durante o verão?](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRzd1gySFhydjdRN2xXb05OZWVxRDJ3cUx6QWl5V0p4VjdyZ1NwbnV3MzVVQmxkX081S2ExUEhzU3lkNk1JSEwzcGZtNHBaQW1naFBtZEk4eWQ5VGJGSE1wVm96RzgyWk5PM05tOVE0NlRDRFItYmhBVkhMTC0wQ1Z1b2NkM2VzR1hRWDJaRzBiR2hBYThyaDlHV0w5VEFxcHJwWnJfRXU0OXRPRlI4NXJQVjBRcEZFNFdqX2hZUmRsSjlWQVBHM2l5YTFhZkNFMVRRTFI5elhxUGFyMk1J?oc=5)
+
+2026-12-29 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Relação: “acne” → indicação prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [Terra](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRzd1gySFhydjdRN2xXb05OZWVxRDJ3cUx6QWl5V0p4VjdyZ1NwbnV3MzVVQmxkX081S2ExUEhzU3lkNk1JSEwzcGZtNHBaQW1naFBtZEk4eWQ5VGJGSE1wVm96RzgyWk5PM05tOVE0NlRDRFItYmhBVkhMTC0wQ1Z1b2NkM2VzR1hRWDJaRzBiR2hBYThyaDlHV0w5VEFxcHJwWnJfRXU0OXRPRlI4NXJQVjBRcEZFNFdqX2hZUmRsSjlWQVBHM2l5YTFhZkNFMVRRTFI5elhxUGFyMk1J?oc=5)
+
+---
+
 ### [Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">espinhas</span>
@@ -71,16 +101,6 @@ Fonte: [SBA1](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFKTGs1bS1Nd
 <span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
 
 Fonte: [RTP](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5) · [RTP](https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWm9fVVkzUjl4cy1wQ2tBay1tLUJMZTFzOGlEU3JZc2QzNWd5RUhDVkZ4MHZSRFRnNWRWamlwOWRLQi1qaEtqV1VmdnNfTHNtSmFsNkFpeE1HV0Rqd0JJcE8wWjZ3SFJEMllNSWJIMGEtNlVrcGJRRXNR?oc=5)
-
----
-
-### [Sou nutricionista e garanto: "Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito"](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
-
-Fonte: [Terra](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5)
 
 ---
 
@@ -181,36 +201,6 @@ Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdi
 <span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
 
 Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
-
----
-
-### [Com investimento de R$ 1 milhão, MS inicia pesquisa para desenvolver pacu sem espinhas - A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlcS1ncHRtbjlMVVkwTDZnS0pLUkFaSHFfTGdWRFBVOUxhLWdNTFM1Q3ZUN0w1bDdXZ3VkT1JaeWhuVXBEWVlZcTJpM041ZGxwWnNfMnFudXVlVEFZazE3VHpTWmdnZjl0QkxRRjBJendlbUk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
-
-Fonte: [A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlcS1ncHRtbjlMVVkwTDZnS0pLUkFaSHFfTGdWRFBVOUxhLWdNTFM1Q3ZUN0w1bDdXZ3VkT1JaeWhuVXBEWVlZcTJpM041ZGxwWnNfMnFudXVlVEFZazE3VHpTWmdnZjl0QkxRRjBJendlbUk?oc=5)
-
----
-
-### [Pacu sem espinhas? Pesquisa inédita em MS quer transformar peixe nativo e ampliar mercado - A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1ZnFRS2RUZHZGV0tIY1oySFpJTVJUX0toWWhhZ2EyT2ZIMmpyV0k5SlR0ajVEWUJjTlRiSUt4dzNoWndYQkNwWTBrZmlOMUF4UHlnUEo5eTdMS2xYUXJNUXJvWVE2Y2c0c2Z3TG5ZdGt0M3hUWnJfUkxUTmJJWjM3NHJudVF2M2xLVTlPeTQ4dnNOY2FpcXpZWW5lM0tsaGVUV2dHYUE0NXhvX2djNU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
-
-Fonte: [A Onça](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVUwOHc1ZnFRS2RUZHZGV0tIY1oySFpJTVJUX0toWWhhZ2EyT2ZIMmpyV0k5SlR0ajVEWUJjTlRiSUt4dzNoWndYQkNwWTBrZmlOMUF4UHlnUEo5eTdMS2xYUXJNUXJvWVE2Y2c0c2Z3TG5ZdGt0M3hUWnJfUkxUTmJJWjM3NHJudVF2M2xLVTlPeTQ4dnNOY2FpcXpZWW5lM0tsaGVUV2dHYUE0NXhvX2djNU0?oc=5)
-
----
-
-### [Pesquisa inédita em MS busca desenvolver pacu sem espinhas em Y para ampliar mercado - Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
-
-2026-12-02 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «Acne (acne (disease))» (L5)</span>
-
-Fonte: [Folha MS](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXNsS2FFTnZxTTJ4VXVub3M4dmE3ZWhEeUxNc3dvNHdyeWJxSF96QzVwTHNTM2htUGdrcmlJZDY4NmhOSXliN3RYMWNnRmlOZHVxdU1CZm9EcUdWSzRjM210NXllTFBxajQwaEs4Q2N4NVd2TFFkZ3UxbkdfdGVxNHlRaUVGcW8?oc=5)
 
 ---
 

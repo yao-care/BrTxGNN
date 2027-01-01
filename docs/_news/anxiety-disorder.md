@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre ansiedade (anxiety disorder)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre ansiedade (anxiety disorder). 50 notícias, 4 medicamentos relacionados."
+description: "Notícias de saúde sobre ansiedade (anxiety disorder). 48 notícias, 4 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre ansiedade (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ansiedade (anxiety disorder)?">
-<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>50 notícias</strong> e 4 medicamentos relacionados.
+<strong>ansiedade (anxiety disorder)</strong> tem atualmente <strong>48 notícias</strong> e 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «ansiedade» e l
 </ul>
 </div>
 
-## Notícias relacionadas (50)
+## Notícias relacionadas (48)
 
 ### [Faça estas perguntas a si mesmo e diminua a ansiedade ao longo do dia - Fast Company Brasil](https://news.google.com/rss/articles/CBMitgFBVV95cUxObnllUHk5TEV5QlpqVWRWaWItaXFTNDRBMm04QVlfY0NSQUdRbWFyQmxXbHMzVFRyRXlza0t2Wm0yTFBINVZvcXBIUVZoaXJOTGtxZk1RcGoyNC1lUTU1QldvVjV3M0M4UE10RnVXU3FBU3VqRGVNZzhmV0dMY2NISE54dE5iQnpQckhydEpId092U1R4YkJUTEdkWmpjQ0NiYlBaZmZnNzlQWmxaeEw2V05SSTEzUQ?oc=5)
 
@@ -421,22 +421,6 @@ Fonte: [boca.com.br](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjctNl
 2026-12-03
 
 Fonte: [CartaCapital](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDh6Y3hQb1VMS1QxZHdsTWxDbzBRR1owdEE2ejZGWXFjM0lTWjRYclpEN09WZS00Y1oyZGYwcHAtYlZyNHNoYkpfRjFSQ1hQZXdkanFFLTd5ZGhLZGswaVZiQk1PVmNWMmJNdGdnZnRzSTN5U2JNYnpPNXdSanYyZnFxNXdIdjdiSThGWkJNdkd3UGdMc3pFLWJERVd4VHlINFdEek9VbnBKRXJGSHlNT3d1bWFkdXhZ?oc=5)
-
----
-
-### [Perimenopausa pode aumentar sintomas de ansiedade em até 59%, aponta estudo - Aqui Notícias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGxoVEJqTlE4blpHbEQ5MlBnRlRqeVdBdVdZN3I4RVk1LW9jNklDNm5yd1c1azQ1eUdEdkt3c0JNc3cxWEFnb3NEM2NJSEZGclk0VWhGUERkc0NwYVIwNnF0eUtBRlRnZU4zY3Ffbml4WlVtWm11TmV1SHpMblZnUlVLZGNMb2kzS01CbS1nbG5La21zWk5qMzZGck1NQ1FURmZTbng3Wm51Q0tmRVpyQTc5ME9Bbmt2akRSalgxclpyS1NjdFE?oc=5)
-
-2026-12-02
-
-Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGxoVEJqTlE4blpHbEQ5MlBnRlRqeVdBdVdZN3I4RVk1LW9jNklDNm5yd1c1azQ1eUdEdkt3c0JNc3cxWEFnb3NEM2NJSEZGclk0VWhGUERkc0NwYVIwNnF0eUtBRlRnZU4zY3Ffbml4WlVtWm11TmV1SHpMblZnUlVLZGNMb2kzS01CbS1nbG5La21zWk5qMzZGck1NQ1FURmZTbng3Wm51Q0tmRVpyQTc5ME9Bbmt2akRSalgxclpyS1NjdFE?oc=5)
-
----
-
-### [Perimenopausa pode aumentar sintomas de ansiedade em até 59%, aponta estudo - Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
-
-2026-12-02
-
-Fonte: [Aqui Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFJCd19ZLXEwdUFfcUNtRGRmMUk3ekRZU1hjN2hwR1M2LUpHTXJlOXRkRjliRmZsdWNfMUpiX3VoZTI1dGdwQmVKMlJDUGZ4WUJoZEhaR2NmTmVsbGtveEtDLVZmYktCUFAzVHlqSmx3LTBhSUlnQ092QXNYakxBd3dBMWd3ZG5tWF9DOEhOcVRJbmlkdHdOcDhwVE8yVEdkNFlUZUlsR09kU2lwOXdINlJvdTczVDl3ZnJEQmV2VlVabkJR?oc=5)
 
 ---
 

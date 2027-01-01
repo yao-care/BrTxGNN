@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre AVC hemorrágico (intracerebral hemorrhage)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 7 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre AVC hemorrágico (intracerebral hemorrhage). 6 notícias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre AVC hemorrágico (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre AVC hemorrágico (intracerebral hemorrhage)?">
-<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>7 notícias</strong> e 3 medicamentos relacionados.
+<strong>AVC hemorrágico (intracerebral hemorrhage)</strong> tem atualmente <strong>6 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «AVC hemorrágic
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (6)
 
 ### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
 
@@ -78,14 +78,6 @@ Fonte: [ESC PORTUGAL](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW1wZ
 2026-12-11
 
 Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUmtuV25hakkxRkxhSlVLaDVKRW5nZHVnQUF5UmlhdXdGRmNoZnJYY1BsTE11M21YckNfeVp5N2Z6QlNzTjRrVFU2QzJlSElCaXhPQy1DTGhPU1dIT0JzRTlmdENEblg1UHViT000SXNrMWhySC1Oa1FORkQzMXJyRmlyTHNoXy1tU3BrSHJDbm5xaFBJbmJnc256SlNhd01sZEVTU3NGdGwzQ0llRkJYY1VuWldjZWwyVlF4VExNUXFjVHFWMUxJajYta3NWamFBZG5PT2VsN1FoOVI5SFhqQzBkRy1MMUplMjJkNWQtb3J6eHFybjJ6b2ItUlp4Zy14SUE3RHF2RzdYM3VsVGlXN1ZZZ002MzBqU3lkUEJoVFVTN19sV3lpN19kRXIzbk5nYXZxdDkyMA?oc=5)
-
----
-
-### [Lutador de MMA morre aos 33 anos após sofrer hemorragia cerebral durante luta no Japão - Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5)
-
-2026-12-02
-
-Fonte: [Diário do Litoral](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTh4ZzAwNGJ0cEY4UXNCanBhamd6SEVmQThFeFlpYVZwa3RlNG81Snk1NEhPeVZFLW5zSExOdndLSzU0bUxnLVQxSmtURy1XdE12azJPMjZkX0F5Rk9JSEZpWWJyS3B1NktKYWstdmlPQ2ozdEFyM1YzbVJzazNVdkNNMW5VM1N5OEhfSkplTzdIcGxhUTNNMm9vYm1nbWJacFpmMmN4bENGcGNPMmlOSmxWVUNDMHBMY0hzN0tjT2Nack1ubFlF?oc=5) · [Alô Alô Bahia](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXVXRkZIYk93MlZIZllib0xDSnJHNl9wWmtZNWhudXc1TE5vYkxYdzlXc2FfZ3lUcHl3NjNURlJ3Q3pqc29YdDVRSFAzclVocEpGN01ZQlB6bWtmWEVHNVprS1dKQlJfSGJrUHBxM1hKV1JxRlppelVHdzdYcGFVMjFXWDg3b1hLR3FzeENsdWFsSXZhTjlISkxINTk1NWNYQ1Z1S1lodlZMTDh2dW9EYXNIUElVbEVJT3BLMXlNRHNmUmlGall3M2xNSEduQWM?oc=5)
 
 ---
 

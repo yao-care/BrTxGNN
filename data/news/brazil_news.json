@@ -1,19 +1,79 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2027-01-01T07:26:59.330614+00:00",
-  "total_fetched": 74,
-  "unique_count": 74,
-  "health_related_count": 20,
+  "fetched_at": "2027-01-01T20:15:00.020489+00:00",
+  "total_fetched": 68,
+  "unique_count": 68,
+  "health_related_count": 17,
   "news": [
     {
-      "id": "7dae4a3b9cdf",
-      "title": "Transplantes de órgãos de porco entram em nova fase com testes clínicos - CartaCapital",
-      "published": "2026-12-31T16:12:00+00:00",
-      "summary": "Transplantes de órgãos de porco entram em nova fase com testes clínicos&nbsp;&nbsp;CartaCapitalÁrea de transplante de rins de porco em humanos acelera testes clínicos em 2027&nbsp;&nbsp;Brasil 247Transplante de rins de porcos avança e pode revolucionar a medicina em 2027&nbsp;&nbsp;Ver-o-FatoTransplante de órgãos de porco em humanos avança com ensaios clínicos&nbsp;&nbsp;boca.com.br",
+      "id": "d6f0616fef5d",
+      "title": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa - G1",
+      "published": "2027-01-01T18:51:16+00:00",
+      "summary": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa&nbsp;&nbsp;G1Saúde investiga possível morte de adolescente por dengue em Londrina&nbsp;&nbsp;Folha de LondrinaMorte de adolescente é investigada pela Saúde de Londrina&nbsp;&nbsp;CatveDengue em Londrina, Paraná é citada em certidão de jovem morta&nbsp;&nbsp;Ubiratã Online Notícias",
       "sources": [
         {
-          "name": "CartaCapital",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXM0dmFqazBnTXl0a0hDaEFpbVVHcjE4b0ZobGxtNklMNWtTQWE3cHpYbktFX05XSkQwXzE0OThlcDFpajVFQ3lmVGZwOFY2aGZzOXZGaDZnQXE4cW9vSzZ4ZnN6X3N2cGtCY2U1QzBCeElnajZydERHMTVJcFoyRDRTbmcweEQ2QjlMajB4eHlSYXFIcG1pSHBzMjI5emVjWHFzV1JRSDV2SEtXSWo1eHNBcw?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNzltR3F4ODEzdTFFa21YYzNwS2owcEZlTUxaY2ZpVGd4Y3Q3bGl4S2czUVVDWDJuSGV1aEZZTEI4dkZmUFkwTll6V0NKLUZreDZPaEVOdk1TZFBraVEtb2t2SmVtOHlyd2o2cjB3M0x0dno3bFNucTZqdUNRc0JwLTdRUUxXNE5FY1pkLTU4OER5RWp5dXhJbzJjUDFMUdIBrAFBVV95cUxOaC1EazVwRUV0RElqdU05Nk5Sbk9sZDUwUFF0bTNRU1NsTXQtMFF2bm9JOGlNaXc0LVM1cktSTWV5ZTUzM1lEQVRVUHh0U1VESFFYbENkZmdNeXNRa1FGRUVlN2QxQThOUkVTTjlCVDJyeXZhdmdwb3gwaEtqZ2taSHh6LVljTHpsbWU2S3E3NkMzQ2MyRnVVSlFzbnFreXF1c0RMaklnbW5MNG9N?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a6a16b726e4a",
+      "title": "Condutores têm excesso de confiança e falta de perceção do risco: 600 mortes por ano \"é uma brutalidade - Expresso",
+      "published": "2027-01-01T16:03:14+00:00",
+      "summary": "Condutores têm excesso de confiança e falta de perceção do risco: 600 mortes por ano \"é uma brutalidade&nbsp;&nbsp;Expresso",
+      "sources": [
+        {
+          "name": "Expresso",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMzdjX05IeGxNaDkwOGlGcGQ2aGloMzAycDFhQkZDa2JiVi0xSEs5cjhGZ2FJMFdSc3UtQm91WHk3SnhpclRsXy1ZM0JyN1NGdnFsSklFcWs3NHFQc1J3dlNrTTVqWlhFNHZFMGZtaGYxVlNiYmRvWk1hZ0VWc0dKNFpBUk1QYUZ6bVkyRHNPTmk1RkFVbzRNQm93ZGVkY1dmaVV1Rmp0U0VUMzJaVzZhT0RXUTE4TUlWUnIyREZPRXpDUERuXzlwYlZhSndRMzMySTdTU0lLRmdobEhWS2syZHNIOE4tZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "634d5fdc47f1",
+      "title": "Relações tóxicas podem acelerar a idade biológica, aponta estudo - Diário do Centro do Mundo",
+      "published": "2027-01-01T12:49:50+00:00",
+      "summary": "Relações tóxicas podem acelerar a idade biológica, aponta estudo&nbsp;&nbsp;Diário do Centro do Mundo",
+      "sources": [
+        {
+          "name": "Diário do Centro do Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkpwUVo0RUhuUUNJYnNySVIyTUFORGdZZ1NCb0pwRU5La25zMlNhWTBWbE9kY1ZEbmpHVVNnTnpReFVuODk4VFY5RkwwM3ltOUg5OWpFa3hiZXVnZEtNRnpueHNFYnkyOThfZzhybnZHQnNFZU9OWDl5TDVjeGRfYnRIRTF2RF84ZjgxdjJPdTEyMFhVOGVFTmNGczl6MjQtckE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1eb07e7188c7",
+      "title": "Nova ferramenta de IA detecta inflamação oculta associada ao risco de ataque cardíaco - Público",
+      "published": "2027-01-01T12:20:00+00:00",
+      "summary": "Nova ferramenta de IA detecta inflamação oculta associada ao risco de ataque cardíaco&nbsp;&nbsp;PúblicoNova IA identifica sinais de risco de infarto anos antes de um ataque cardíaco&nbsp;&nbsp;ExameReino Unido: investigadores de Oxford criam IA que prevê risco de enfarte anos antes&nbsp;&nbsp;Euronews.comNova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos&nbsp;&nbsp;ExpressoExames cardíacos com IA de Oxford revelam inflamação oculta&nbsp;&nbsp;remio",
+      "sources": [
+        {
+          "name": "Público",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQckVpcTFKWUZpV1lFczJ5WDM5RDNIQUh3MkhoVDNKTFBJOXljZkw5bkJGZTFkcHZheHhsak81R1BSYlpRcnpEZmtnSzRmWjRnSXllR1g0WGVJMUZZaExGU01zU3BYU0hLQ056bmpXdEFhWjc2WGZEdFN4SzZJUzNDQy1vdy1BTmluZUZ5WUxkQV9sU1hDNUFoZ1Y1eW1uQ1JKWGVNRGxOSEtZOTFJUDlubl9pY3U5QW9ZN3lFOW1rS1dnVk43aGpKd0FRUEs2eVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4ac1f411fe39",
+      "title": "Longevidade: os melhores conselhos recentes para aplicar em 2027 - O GLOBO",
+      "published": "2027-01-01T07:30:00+00:00",
+      "summary": "Longevidade: os melhores conselhos recentes para aplicar em 2027&nbsp;&nbsp;O GLOBOVeja dicas para melhorar a alimentação e cuidar da saúde em 2027&nbsp;&nbsp;G1As metas que os colunistas do Pulsa acham que você deveria traçar para 2027&nbsp;&nbsp;Estadão9 hábitos simples que podem ajudar você a viver mais e melhor, segundo a ciência&nbsp;&nbsp;InfoMoneySaúde em 2027: o que precisa da sua atenção antes de mudar os hábitos&nbsp;&nbsp;Folha BV",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3RPU1FtXzdvNVBmUW1NYmdjUnc2VEFzRmJJbjhxUmJ2MF9WaHZYSHNVbkRuNHptZnNxZG8yZTFxNllrcWgxd1M3aDVFa0RIUDg1cndOdWE5ZlB3bGVLZktOYW5GMHRVamN6S1ZSVUVqUm9Xd1k0d2xkblJGSDBhaW13MHlvVG9ybU4xZnV4eXBNSW9pd2NFbllXOVd3QldnaTB3ZURDZDJxZ2ZmU192bVVVSks4THZoZ29z0gHKAUFVX3lxTE5YMzF3UVFUUHV4b1ZubU5vUEI4dm1acnNqRU8zR0RmdXJIMUNvc05GS3lVT3BUaWF5eExyVlNUVVVFUnJvY2JObW5fTkxtSE9rMUhGTVRSUDJERlJUckxsS1c2SFR4dHBNUlhzc0hhRW90MEVOSFpGU0x0ZEh5UXVIc3pnME9VaU5aal9KbER1T2RHWW9uWnI5dE0wbmxDRmtmWW95V1R4MWtqVExCRngtdmxKRThkVEcwSjl0TVZfWjQ5Qll5ZkwydXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b1089bcdb955",
+      "title": "Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração - Metrópoles",
+      "published": "2026-12-31T19:44:00+00:00",
+      "summary": "Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração&nbsp;&nbsp;MetrópolesMédico explica sintomas e transmissão da Mpox&nbsp;&nbsp;G1Após exames, Secretaria de Saúde descarta suspeitas de mpox em Corumbá&nbsp;&nbsp;Diário CorumbaenseAumento de casos de Mpox reforça alerta para prevenção&nbsp;&nbsp;www.gov.brO que você precisa saber sobre mpox, fim de ano e Carnaval, sem alarde nem julgamento, escreve Raíssa Ebrahim para Marco Zero&nbsp;&nbsp;Agência Aids",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0FlMy12bUlzbnptaldteVoyOThkd2d2bEN5S2ZtZ1N3NlJMaFpjS1R2UlFxY2JQbnh5d05uN1R6NEpOVGg1eTFqX3hzVlpWZnBGVk1qS3Y3dkIzakRNVS1ZOVJiUmZCdl9OOTdXbk92WXZNdmtwX1BIa0NKeUxXSHQwajFwRGdmeWhjbkRwQlpTaFQwU3BVT0JrQ09XWjlHX3NMTDZjU2pjazMxTzVSV3hUTnRfeDhzRmc?oc=5"
         }
       ]
     },
@@ -21,7 +81,7 @@
       "id": "9acfed93c7c2",
       "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações - Agência Brasil",
       "published": "2026-12-31T14:49:00+00:00",
-      "summary": "Covid-19: crianças e idosos concentram 74% das hospitalizações&nbsp;&nbsp;Agência BrasilCovid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação&nbsp;&nbsp;Governo FederalCovid-19 no Brasil: saiba quais faixas etárias concentram a maioria das hospitalizações hoje&nbsp;&nbsp;VEJAMinistério da Saúde recomenda reforço do esquema vacinal contra COVID-19&nbsp;&nbsp;G1Covid: crianças e idosos concentram 74% das internações, e Saúde alerta pa",
+      "summary": "Covid-19: crianças e idosos concentram 74% das hospitalizações&nbsp;&nbsp;Agência BrasilCovid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação&nbsp;&nbsp;Governo FederalMais de 90% das crianças menores de 2 anos internadas por covid-19 não estavam vacinadas, aponta Ministério da Saúde&nbsp;&nbsp;Bahia NotíciasMinistério da Saúde recomenda reforço do esquema vacinal contra COVID-19&nbsp;&nbsp;G1Covid: crianças e idosos concentram 74% ",
       "sources": [
         {
           "name": "Agência Brasil",
@@ -42,14 +102,14 @@
       ]
     },
     {
-      "id": "aff6cb1a016b",
-      "title": "Caneta emagrecedora mensal e pílula que imita exercício: estudos que podem mudar a medicina em 2027 - O Tempo",
-      "published": "2026-12-31T11:00:01+00:00",
-      "summary": "Caneta emagrecedora mensal e pílula que imita exercício: estudos que podem mudar a medicina em 2027&nbsp;&nbsp;O Tempo",
+      "id": "365ef108710c",
+      "title": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca - G1",
+      "published": "2026-12-31T13:49:04+00:00",
+      "summary": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca&nbsp;&nbsp;G1Ressaca de ano novo merece atenção especial e alimentação mais leve&nbsp;&nbsp;G1Ressaca após festas de fim de ano? Médico explica como se recuperar dos excessos&nbsp;&nbsp;CNN BrasilVai beber na festa de Ano-Novo? O que comer antes (e depois) para evitar a ressaca&nbsp;&nbsp;Folha de S.PauloReceitinhas contra a ressaca viralizam, mas será que funcionam mesmo?&nbsp;&nbsp;Metrópoles",
       "sources": [
         {
-          "name": "O Tempo",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGVyaWFnaEdMZUtPQ2pfOVhuR29Vd2k4RjNhQjB0b0lReGplMnFXdXQ1Q2NJZEs1NS1qZ0VHNW1VYjRLNHlfc05ka1h6dnN0SGZFTGF3LV9haFl2YXlmSGF6SlZpMFRMOGs2Y3o4S2JyNmFOMXpyejVEYl93YmR0Vk5XRlpta2Z1eno1TXRVZ3dlXzlYWkZoNHlBYTJDVFhmanJGamU5cW10MVFkbHYzVWU2MDQwbkxOUmx0SjVYVHBfRUpmUWo0dldDREprOXg5b0JTXzFkVkJNYmc?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSENrdjlNRDdVTzlKR3VjS1ltN1JZSFNWaldrM2JLTTQ2cmNjR2xpR3B1MDQ1ZVp6aGUyVGFaa3ozaTJrUmM2MHU5NTdkdXFMWERRVDloVnRFc09JYlV3bDk2dElBc0F4eHZ5LXVQYUNWS0xYWDZ6MG8wYjN4TUJLSEpuRGpyRzJjTXVRVVJhZ1Zpb2JWdGRjR3F1TDZMUXdXOGVMeXdZRnQyNmNHbU9DYmd3YnFaR3NDUTk0dnNtNndJd0I4b0NUcGYxMNIB2gFBVV95cUxQLXZSWHNVemZSdmZiTU9zUFFZV2RLMVNYa0d6X0R5ZWRRZ0xQU2hGYkN2RGNrVjYzRnBXaEpnZ21IV3hQZDV4anlRdUNQcmtpcnRVTDVmekUtbFRwRHl0eXBLSXg5a2FHSjFhZWJic2VRRmRKVDlmZjZVYmZWTmk5U2Z3RE5LSjVCRUR6MXAyUzJmeUp1V051cnpTZWxWblVGZnRyR0lfNVRMbWFKbDUxYkFKNTZqcnBSNjNtdUN3Q1VpVl9PMl9TOWNBTXpCUTNIeF9qUk9rRkhhUQ?oc=5"
         }
       ]
     },
@@ -90,86 +150,14 @@
       ]
     },
     {
-      "id": "887f87b388b8",
-      "title": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém - RomaNews.com.br",
-      "published": "2026-12-30T20:39:41+00:00",
-      "summary": "Ufopa faz diagnóstico do primeiro caso de mpox em Santarém&nbsp;&nbsp;RomaNews.com.brMpox: Maracanã confirma caso da doença no nordeste do Pará&nbsp;&nbsp;G1Mpox no Pará: Igarapé-Açu e Maracanã confirmam casos da doença&nbsp;&nbsp;O LiberalMarabá tem seis casos confirmados de mpox e segue sem vacina&nbsp;&nbsp;Correio de CarajásUfopa diagnostica primeiro caso de mpox em Santarém e orienta sobre prevenção da doença&nbsp;&nbsp;Ufopa",
+      "id": "06dbe5dad986",
+      "title": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor - G1",
+      "published": "2026-12-30T05:00:01+00:00",
+      "summary": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor&nbsp;&nbsp;G1Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão arterial&nbsp;&nbsp;CNN BrasilCalor afeta a saúde mental? Entenda o elo com ansiedade e irritação&nbsp;&nbsp;Assine AbrilRemédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos&nbsp;&nbsp;Folha de S.PauloCan",
       "sources": [
         {
-          "name": "RomaNews.com.br",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeHNZQWV1VXMxcC1zNE8tSC1nR3FFUllSQ0pFWDlTYlpJMWtFbkFGTGpVQ0xadFlRaVBkVkRnMU9VX2kxSGpiSHcxMmRwNlloUVloTTVETmFRd3BsZmRLUlVpS2F1QUlKZjE2OVJwekdwTzNFVlB6d3RZclpIZzNkLTFJU1lUMkE5ZTZFa0NsNDY5aHVVUDBYcFd6T0VSd3EtVkxBZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bcbc0799d698",
-      "title": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica - Exame",
-      "published": "2026-12-30T19:12:26+00:00",
-      "summary": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica&nbsp;&nbsp;Exame",
-      "sources": [
-        {
-          "name": "Exame",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3huSmplNVk0c2oyRTJUR2NIeXEwVkl2UjFVWl9zUElYZk1uWUphamgxaGdrSUJ1OVgwaGVKbGltbm1qSkVkcEJKLXZKYno4MjlKUDRpaFZ5aTFqVGRlMW93NDJ4bUVjR255aVlzMkM5R21IYUJ1VjBFdXF4UHJFOWFLVEpDYTJqWkdTYjh1bUN2TTNEYVhvbEMweWFtVGxlcEw5dW9HVWdPYjhNT2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "05a7c9693fd6",
-      "title": "MCTI anuncia estudo para CNPEM no Nordeste com projeto de tecnologia complementar ao Sirius - Governo Federal",
-      "published": "2026-12-30T16:36:00+00:00",
-      "summary": "MCTI anuncia estudo para CNPEM no Nordeste com projeto de tecnologia complementar ao Sirius&nbsp;&nbsp;Governo Federal",
-      "sources": [
-        {
-          "name": "Governo Federal",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcEZveTI1MFphZ28wUjh1QkVxWHFwdjB5NHZlNzh2YXFSbWlXX01nbm1BNTFyci1WZ0RSQXpaWTZYc193LUN1RmVBVXV3eTJJN1MxR1pDVENpVHNodmtzREZiRUZ5SkFrZmIzdTh4SG5PT2tobXMtSE5EMEpSQkVXeDF2ZUFMWFNPNVlQOGFmVTFSVTAwMU0wWkRKLWhfWkdrMG5EZ3NicUc1YUpkQVpsalVYZnVoZ1dDcWs3R0FaeXYxN0ZxRkVwYzZkeTZWVEpQNlZvRjJUWl84QWVDRXVEWUdYUmNwOG0yTExr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "de971ff19ad0",
-      "title": "Cientistas testam marca-passo biológico com seda para regular o coração - Metrópoles",
-      "published": "2026-12-30T15:40:00+00:00",
-      "summary": "Cientistas testam marca-passo biológico com seda para regular o coração&nbsp;&nbsp;Metrópoles",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlBkeVlMOXhvMWd0Ykp3SFROM01id045UkM0MFcyZUNJTDJrajJhZEpzLXpjQkp0RzFWaUdlTkNzS2J4M1hQbHUzc2lucGt2WXpCUzZSSjBtVnF0RWxtcThZOXNyYXRweW1MS2p1RHhzM0Fkbm9YTnJYOFd4LVpCZ29aSEJSS3FfRjNPbWgzekVMbWJVbmVpcUJBU3kyekhPQU9oQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2ecb838442b5",
-      "title": "Produtos químicos do plástico aumentam risco de morte em 35% - Tribuna do Paraná",
-      "published": "2026-12-30T15:07:00+00:00",
-      "summary": "Produtos químicos do plástico aumentam risco de morte em 35%&nbsp;&nbsp;Tribuna do Paraná",
-      "sources": [
-        {
-          "name": "Tribuna do Paraná",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenFYSm9aUjdUQVdSaHFkY1ViQ0taUjhIY0tFSmF0UnVFaDdFTEI2N2w5a1dvNGdTVW5OM1lmT1czRHFfbWt5dDFEZU9sOHlkQ3EyNkUwUi1mM0ZKS3p2cV9pb3N4NF9zNHhSU0tkWHFDV1JmUG9ZdkthOFE1WWJhcjhaSHAwcHppVEtzOEVPdHRJYnlfLUJSWnZnOERVU1kzc3hrY1JIblRpMDDSAbABQVVfeXFMTzFVTkJoSlNkdFkxZ1ZPdzdQRjhrRzFGa3A5ZG05WFFJRUJ5TzRvemtCbmRMcHlFNC1EbHVlLVhESHFxckhCMGZLRHd1ZWN4TDZ1ZEh3ZHlob0FuMVlTcFZkeEEzT0JJc3ZGZW9GQzVjWVUxZ3hWT3E4Tmh2M3Jpbjl5VU1rNWdxb3dxenhrd1Y5MG96bWQ5bE5VOEdmRzlYdm9qNFQ1MDdkMDVVNDNVLXI?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "355b4618960b",
-      "title": "'Feliz por fora, triste por dentro': o que é a depressão sorridente e como identificá-la - BBC",
-      "published": "2026-12-30T13:47:42+00:00",
-      "summary": "'Feliz por fora, triste por dentro': o que é a depressão sorridente e como identificá-la&nbsp;&nbsp;BBC",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzV2pSUmJPTWZjMEhrckFBVWNhaVlwUjVMV3dvUURKRXhFQlR1cmhSdlo3a3FubmdFVUFKbm5PTDl3V2lPdzNYUEpGMWV6M1ZiNGtfSjJrVTFuQng4VlhPb9IBZkFVX3lxTE9ydllSeTNPeENoZHhBM1FUOHBtMTk2MVhfM0FxYWtPb3BSYl8ybVg4dUFMeGFpSFhMUExLS3ZJQ1JZOExRdXYyLXYzM3JwVWVzTllseTEtMmdPZ0JNX0o4N3A3bzY3QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "50bb1366e81b",
-      "title": "Coração festeiro: entenda os infartos típicos da última semana de dezembro - UOL",
-      "published": "2026-12-30T08:30:00+00:00",
-      "summary": "Coração festeiro: entenda os infartos típicos da última semana de dezembro&nbsp;&nbsp;UOLEndocrinologista fala sobre consumo de álcool em excesso nas festas de fim de ano&nbsp;&nbsp;G1Excesso de álcool nas festas pode provocar 'síndrome do coração festivo'&nbsp;&nbsp;Campo Grande NewsAs situações que colocam o fígado em risco no período de festas e férias&nbsp;&nbsp;VEJAFestas de fim de ano: quais são os impactos do consumo de álcool na saúde mental&nbsp;&nbsp;R7",
-      "sources": [
-        {
-          "name": "UOL",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWlTQy1BUHRLMVlhaElXb0ZQQzlMSlFIMlc0ci1fcUFoOThVVDZMdXlEZHlKemlyRUxIUjA5MHN2dFIzWFBfZFNuSDl6czZBTlg5ZXBqQ3gwcHZHbG81OWdLM2VCcVBNS1JpUGFXT1ExYThhUTgxZGhvcE5fZ2tNQlgwU2o5a1hWY0lOUDJUM0VTT2lBblFkT05MWUhLWnNMTkZCVWRvM1J4SUhMMTN3OXVhYkJFZGwzc2NKS3ZnMHJnODZYVmI2SUdMN1liQkZjelE?oc=5"
+          "name": "G1",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEpEeHdPOGJPWjdXN0lSc2FwSEx1MnRjXzNyVUJrd0RyclJoNmlfR3ZwM2FJZ0ZpbmpaM3lpZFhLRmg3VG14RUJmWGhSdHJweGhZWXNDY0VDcjdrYWoyaEw4SUdDN3NyOGVCMGhfQTFwZ1ZIZUJfSWxFSE9jbzdQeXc1M05JTDF0VjJoZU5QcmJ6TzdWRlA2UXRaNTFIaHhmNXpBZXhnYWRzOGljOEpDbFh6c0vSAcMBQVVfeXFMT21yR1pQcko3ZzJiallqMlJxSTNQR3NDZENWeW1wZGg0V0xabU9zSmJWUVpYc2EwbkxQWmdYbURMTmcwUWZ4NHBVajlHNF9LWFVObjVmeW1xLV84akJJRlJYZEZKcDU0bEdOZmtvT1JUN1FZWVFJVHY4c2o5aXF5SWducnRBNWJWTUxIRGsxeXdRNG1tb3IyeXBkWTJnUlB2V0VVYjlIRzNZYTFEYUF0RHE5YjNHaTRKbWYwREUtNFBFN05B?oc=5"
         }
       ]
     },
@@ -186,38 +174,14 @@
       ]
     },
     {
-      "id": "e0a389de4526",
-      "title": "Ribeira do Pombal confirma segundo caso de mpox e chega a 15 notificações - Jornal Correio",
-      "published": "2026-12-29T22:16:49+00:00",
-      "summary": "Ribeira do Pombal confirma segundo caso de mpox e chega a 15 notificações&nbsp;&nbsp;Jornal CorreioALERTA SEM PÂNICO: Com 97 casos confirmados e alta de 288%, Bahia reforça vigilância contra Mpox; Sesab esclarece que vacina não é para o público geral&nbsp;&nbsp;Blog BragaSecretário diz que Salvador zerou doses da mpox e amplia testagem&nbsp;&nbsp;bahia.baCamaçari monitora quatro casos de mpox e aguarda resultados de exames&nbsp;&nbsp;Classe PoliticaCRIANÇA DE 7 ANOS É INFECTADA POR MPOX NO MUNIC",
-      "sources": [
-        {
-          "name": "Jornal Correio",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ05wS3l1WkNsdzFGMnZsMHJJaTRyTExIUndVZThaWjVrTVU2RXIzX1czNWFfQ3FIQUZlWUQ2LVdYaW5obm4zY2VjdXAyVjNDZ05ZeVR1VXZvWlVXRE5ZdGR6MTdCaUtET2lYOWhJNEd0dEl5OE0wXzRnUzVrR3h3QVNIVVZkVUVOcm1SZjZiWkREc1gxMXlKb0FORlRQRTlDMXZScElJazh4S2ZfU2NyQ0pjSE9jMXVfZk0wbmtUbTJ6Zw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5044a3e78ae4",
       "title": "Sou jovem, devo me preocupar com a doença de Alzheimer? - G1",
       "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Sou jovem, devo me preocupar com a doença de Alzheimer?&nbsp;&nbsp;G1Alzheimer: estudo aponta sinais precoces no cérebro&nbsp;&nbsp;Tribuna OnlineAlzheimer começa décadas antes dos sintomas; saiba como reduzir riscos&nbsp;&nbsp;Diário do Centro do MundoEstudo identifica três padrões distintos de declínio cognitivo na doença de Alzheimer&nbsp;&nbsp;TerraAlzheimer: sinais de risco podem variar entre homens e mulheres&nbsp;&nbsp;Terra",
+      "summary": "Sou jovem, devo me preocupar com a doença de Alzheimer?&nbsp;&nbsp;G1Alzheimer começa décadas antes dos sintomas; saiba como reduzir riscos&nbsp;&nbsp;Diário do Centro do MundoAlzheimer: sinais de risco podem variar entre homens e mulheres&nbsp;&nbsp;TerraEstudo identifica três padrões distintos de declínio cognitivo na doença de Alzheimer&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "G1",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYU5senZsQUoxZ3EybGdvUDJHRzBfOXI0WmtLbGptZmRKcU5JdWF0OTlCd0lVcWV6aW4tREdOaXZDdk5EcTFYbTlrdnJQLWRvYk1icXdtQXpvZEhoMXBiRUhxdE1PUXJoWUUyR2xxSkZ2cE1fcHNXQ1JFd1BDUzBFRFZwRVlhQ0ZLMFZ4NWhqTkFQdGp3aG1EZ19rbmc4OWZ0cTM1NURQNnk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3404ce998faa",
-      "title": "Sinais de demência em idosos podem chamar atenção durante as festas - Metrópoles",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "Sinais de demência em idosos podem chamar atenção durante as festas&nbsp;&nbsp;MetrópolesFestas de final de ano podem despertar a solidão em idosos&nbsp;&nbsp;G1Psicóloga orienta famílias sobre cuidados emocionais com idosos durante as festas de fim de ano&nbsp;&nbsp;ParaibaOnlineSamu de Ijuí alerta para cuidados redobrados com idosos que vivem sozinhos durante o Ano-Novo&nbsp;&nbsp;mundial.fm.brEspecialistas alertam para cuidados extras com idosos no fim de ano&nbsp;&nbsp;O Trombone",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnhiTWY4RjVNNVE4T2N4RXc0QVFHbk5VNDJ5WEd3LXpLWTlyM0tqQzRVQ3VDZ01nbk1fRTk1cnR1R09QcklGS1JBdG1NRXBmY21KWV9GelhTdUxMRGlic2t1T0R6dFZSRUlEendPOE1lbHVrSTlDMFhyUTNTWDdoV0NwNzRleGk2MV9kN2drT1l6dnQ2ZzUxeDVpQUpSUWZic2c?oc=5"
         }
       ]
     },
@@ -234,14 +198,14 @@
       ]
     },
     {
-      "id": "a735beb630ed",
-      "title": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença - G1",
-      "published": "2026-12-27T15:10:24+00:00",
-      "summary": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença&nbsp;&nbsp;G1Lacen realiza 185 mil análises e amplia capacidade de diagnóstico em 2026&nbsp;&nbsp;Estadão MTRondônia registra 21 casos de mpox em 2026; veja como evitar a transmissão&nbsp;&nbsp;Portal da Cidade - Porto Velho / RORondônia tem 19 casos confirmados de mpox; DF chega a 171 e Brasil soma 3.379&nbsp;&nbsp;Painel PolíticoMato Grosso passa a confirmar casos de mpox no próprio Estado; Lacen fez 185 mil análises&",
+      "id": "83b5bcfac985",
+      "title": "Saúde de Maceió alerta para a prevenção de ISTs durante as comemorações de fim de ano - Prefeitura de Maceió",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "Saúde de Maceió alerta para a prevenção de ISTs durante as comemorações de fim de ano&nbsp;&nbsp;Prefeitura de MaceióComo lidar com o primeiro sexo do ano quando você está fora de casa&nbsp;&nbsp;Tribuna do SertãoSexo na Passagem de Ano em casa alheia: como não dar nas vistas nem estragar a manhã&nbsp;&nbsp;Para ElesSaúde de Maceió reforça prevenção de ISTs nas festas de fim de ano&nbsp;&nbsp;Tribuna do Sertão",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5"
+          "name": "Prefeitura de Maceió",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHJwTDRuQTFQRGxPQUFzSW9ydzZ6THdBSGpGdEhzVjNhbjIxRF83QjdkbDZPTWViWFNNcmhRclBBOWd4dndpd3JVZnlzNlo1Yzh1QU0wWnN0QmNDQ0lMNlMtaEdOLWNOZ3E0OGxYZms4dS0wU3ItVi1JejFQc2EtNXI1SkZVUm5zOEJDc3lfZnllcmVuNFJBM3VfbTVnVl9ub3UwNE1lTXY4eGFPZXR5aUs4c3A4S3FNS2tWdmlJTmc?oc=5"
         }
       ]
     }

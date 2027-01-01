@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
+<strong>Fosaprepitant</strong> tem atualmente <strong>13 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Fosaprepitant com as 
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (13)
+
+### [Ao retornar de Angola após quatro anos, o jovem contraiu malária grave, com níveis de parasitas chegando a quase 100.000/mm³ de sangue.](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWF0U21FWDZtWXdMU0ctNlM4VGxwaTBSWmZCYUtsLV8zTDZFMDdWQ05yNmVfRk5TaVRHb1FXSjZ1OFhhSDhRc2htdGxodEY2dTFsZDNmMm5waWxzTk9nblZIN3FqWTJ6WUhNQjFjaFVwN0djRFBKS2RqUWMxeTg2SkhTWllVZXJRTTB2cmpkNGQxV0FXd2paUE12MW12MW5IU09xYVdGWFZFbVhhZUhJSU1jUHhMQTZIVFJFbWF3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malária grave</span>
+
+<span class="news-basis">Relação: “malária grave” → indicação prevista «Malária por Plasmodium falciparum (Plasmodium falciparum malaria)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWF0U21FWDZtWXdMU0ctNlM4VGxwaTBSWmZCYUtsLV8zTDZFMDdWQ05yNmVfRk5TaVRHb1FXSjZ1OFhhSDhRc2htdGxodEY2dTFsZDNmMm5waWxzTk9nblZIN3FqWTJ6WUhNQjFjaFVwN0djRFBKS2RqUWMxeTg2SkhTWllVZXJRTTB2cmpkNGQxV0FXd2paUE12MW12MW5IU09xYVdGWFZFbVhhZUhJSU1jUHhMQTZIVFJFbWF3?oc=5)
+
+---
 
 ### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
 

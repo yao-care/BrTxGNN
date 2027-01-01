@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre meningite meningocócica (meningococcal infection)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 23 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre meningite meningocócica (meningococcal infection). 17 notícias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Notícias sobre meningite meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre meningite meningocócica (meningococcal infection)?">
-<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>23 notícias</strong> e 1 medicamentos relacionados.
+<strong>meningite meningocócica (meningococcal infection)</strong> tem atualmente <strong>17 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «meningite menin
 </ul>
 </div>
 
-## Notícias relacionadas (23)
+## Notícias relacionadas (17)
 
 ### [Quatro casos de meningite meningocócica confirmados no Estado do Rio - Diário da Guanabara](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTdmTGNYQmc3Uy1HaC05ODFBTFVDTG9DT253UUlvY080SEo2UDZuLTVGY05uNnJTMUpTYXV5TW5GNUlsNVpfamU4WnVLakpDVS1TQWhtTFprMF9tblJBN2I4V25JNFJPR256SHd4My0wbWhRcGJ1d0psem1sLTc2dUVDcXJ1MmJRV2IyQjQwUDA5Wk1aclp3R0tycWw?oc=5)
 
@@ -165,54 +165,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPMC05dXd
 2026-12-03
 
 Fonte: [Sertão na Hora](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVp1anFxaUtpblhjOWN0c2J4N25OUHBDZU5BUVJiMGlMdkZTd3BGLVNocFVlYl9DdUdxeVNvbFl2UnpYdW5iTEFpZE5JUHhpcWx2RXBDNFQ2VnJyT1NQYkM5M0dqTGRCRVI2djkzeTBLQkZUVThfTkQ1ZmpwaUVGejZQRDBkbm9rNDZTc0RhNXY5MENiRGRieHBMOUVRd2dUaW8yQ0c1cTJQTi1oY24zdDZZel9aeXRP0gG-AUFVX3lxTE4xVG44Vld4eUR4RFNLby1qNmRuTDFlYmpnc0Z4VGM4MXVHVmJxNzAtdXNwNWRYU1JzS19VWjJGUi1zaHNLWGpKbk5ETXE1ektsRi1JNll6cWpzSmRDSzA4Y0RBZzRWczRfZ0FvX3gtTm1fbjNabkdabVI1RjJVZEJfZE1jMml2a0luUnBVMTlybWdhNzBTU0o1NjdzRXhPZHNCbzNlVjROdkR3aVItOHhuQ0tyQVF0MzVJVVhPR0E?oc=5)
-
----
-
-### [SC registra 50 casos de doença meningocócica até outubro - ND Mais](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5)
-
-2026-12-02
-
-Fonte: [ND Mais](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1lZ2FsOUYxYzZtQUdSM2RKV1NaT0pYbzQ0cHdzWFBVVnVHb3ZzMllEZVNPb09uczlrRG9fb3lyNFpzTkxjQTVSaEhJM3djV2dkSUVLbjBJUGZHek0wdnVZU3RtbVAxSGZ6bVE3NURkOXRIVkRNSzNsSzM0ejVRVlBGNWVjNWEtTTR2c2NB?oc=5)
-
----
-
-### [Santa Catarina emite alerta após registrar 50 casos de doença meningocócica - MAUÁ AGORA!](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDRWNTJrMjlnZkZaYzVaem16cWQtNVBWaU9WLXoxUTJuaWdjemtwT0xSb0JGUTVqYjNEdVF2UGd4eXdBc1lmb1ZVMUV3akNzUXhnX2FERk44azdlSEtwMmE2TXVNeFpuUU5IX0JpMXNqVW1OX1BwelU5UTBFUTlBdEZmUWsyYVJhUW5wTGpuQVRlLTRIWXM1a1hJV2x6dE1MQU1haHRFenpOOHlSTno4Zy1R0gG6AUFVX3lxTE1kZmxhZjVadk54dzRZM3l2OXpYX28yNmg4UDlfTU84SXdPZ0lQUXQzMU1EOHhnWWlQM3JWUTItNDdZV1l6NFk4NnROZ29LSXo0Ui1kb0QwR0VoNWVMdmw2ek50UGlPMTVnVWVXanNNaWpvaXdWcTZWYTFKM2w5TE4tbFlkSGl2dllXTUZxWHpJaTRKMHdBTnBRTGVJZWM1LVltMUpINU9kcGhiVkVrY1FUNXFSM3BUX21vQQ?oc=5)
-
-2026-12-02
-
-Fonte: [MAUÁ AGORA!](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDRWNTJrMjlnZkZaYzVaem16cWQtNVBWaU9WLXoxUTJuaWdjemtwT0xSb0JGUTVqYjNEdVF2UGd4eXdBc1lmb1ZVMUV3akNzUXhnX2FERk44azdlSEtwMmE2TXVNeFpuUU5IX0JpMXNqVW1OX1BwelU5UTBFUTlBdEZmUWsyYVJhUW5wTGpuQVRlLTRIWXM1a1hJV2x6dE1MQU1haHRFenpOOHlSTno4Zy1R0gG6AUFVX3lxTE1kZmxhZjVadk54dzRZM3l2OXpYX28yNmg4UDlfTU84SXdPZ0lQUXQzMU1EOHhnWWlQM3JWUTItNDdZV1l6NFk4NnROZ29LSXo0Ui1kb0QwR0VoNWVMdmw2ek50UGlPMTVnVWVXanNNaWpvaXdWcTZWYTFKM2w5TE4tbFlkSGl2dllXTUZxWHpJaTRKMHdBTnBRTGVJZWM1LVltMUpINU9kcGhiVkVrY1FUNXFSM3BUX21vQQ?oc=5)
-
----
-
-### [Santa Catarina registrou 50 casos de doença meningocócica entre janeiro e outubro de 2026](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5)
-
-2026-12-02
-
-Fonte: [ecxonline.com.br](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWwzX3hsNktEaWhabzlndEFkR2JQa0p4Y040cm1xSzNtXzgxOGEyQXRZUWxSVUxabjNQTU5fMFJjWXdVWV9zdmU1WjNvOGtJaFd3WTlNX2RsUUZlUVVnMTEzcXZTdFRoWFpJZnRWWlpxRkp2alV4ajZhUXRvUGRaUjMxNjVUd1FPejRYNUZtU3o1aXBIVEt6dm5TbnVDZjVIb1VROUNINWZjYkFCVWJBWUJkRWFndw?oc=5)
-
----
-
-### [Doença meningocócica em SC: Saúde reforça alerta para diagnóstico precoce - Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
-
-2026-12-02
-
-Fonte: [Rádio Clube de Canoinhas](https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1F5ZDB3Y2trSFlMWXlQbTJmMmdTeXo5Rlg4UkVfWFF5VWV2dnh2bWY5azY0eGVDUVZ1X2ZzV2g3MWJldGVzTzR5eU9jT01KUnVhVms3NlNYVTFiM242cWZSSTZ4Rjlad1lVanN4Qkp1anZ1WmVCTmJmZHJXZVowOUpBVmp5eWtuVmF2OWNnSDEyNlhQOV9RUGlUNUN1V3dVaE9HU2RZQWRMVGxlcnc?oc=5)
-
----
-
-### [Santa Catarina soma 50 casos de doença meningocócica e reforça o alerta para diagnóstico rápido - Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
-
-2026-12-02
-
-Fonte: [Jornal Conexão](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjlET0tQUkdjeDhfQVlrVU5YQ3JtNUpjQk4wb3V5cG92UjZ5ckN4ZkV5LVYzdW84VFYwVldFMzZjWERnUEJ5b3VTVk5EOWFCSl8ycUUyaUkweml4UDJIM2p3dXRDdGpieURWcXlqb2h0d0xzdmhRWmxMRXJZZGVqTnk0azFiMHE1X0t0dDZISnFkRmQ2THhIYVZXZXMwREV6SlVDRXdJQ1lUa2RoeGhwQVBfV00wZmlZYmVDVHBXVHBMVHRJNEhwYkJZMGxDTVFsUWNQOQ?oc=5)
-
----
-
-### [ENTREVISTA – Saúde SC registra 50 casos de doença meningocócica e reforça alerta para diagnóstico precoce - Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5)
-
-2026-12-02
-
-Fonte: [Real News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBJRjhUZ19STlJQVS1VSFYyZ0Z5T0gyam1hekpzYmRla010ZlNjYXdaU1pFNU1lcVdoczVCVW5ESVY5NjZMME43bDNPaWQtSnI2bzFscUdlSmxCZGJMLTctN3QtaVVUdkpjckhkWXBtbU9HQjUzSXZmMG5uUjBIU1ZyQ2FHODRsamFRZHdobkVpbkVFdGpyYVFzU3JrSlZMa0o5eXg0Q29rb1NiNkxMeDdzUWtJRGxpYTZlaEQ3WEhVemtLSmhV?oc=5)
 
 ---
 
