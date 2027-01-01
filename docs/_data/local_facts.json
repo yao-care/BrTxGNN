@@ -21,12 +21,12 @@
   "items_current": 7710
  },
  "reviews": {
-  "records": 3215,
+  "records": 3217,
   "pages": 919,
   "public_pages_with_records": 825,
   "by_action": {
    "annotate": 7,
-   "correct": 1041,
+   "correct": 1043,
    "mechanism": 751,
    "section": 1416
   }
@@ -242,6 +242,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Fulvestranto",
+   "u": "/drugs/fulvestranto/",
+   "s": "“…com 21 registros no Brasil.” → 不寫死張數，指向快速總覽",
+   "d": "2027-01-01"
+  },
+  {
    "t": "Lenalidomida",
    "u": "/drugs/lenalidomida/",
    "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes)",
@@ -378,15 +384,15 @@
    "u": "/drugs/vareniclina-tartrate/",
    "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
    "d": "2026-12-25"
-  },
-  {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Fulvestranto",
+   "u": "/drugs/fulvestranto/",
+   "s": "“…com 21 registros no Brasil.” → 不寫死張數，指向快速總覽",
+   "d": "2027-01-01"
+  },
   {
    "t": "Gemifloxacin",
    "u": "/drugs/gemifloxacin/",
