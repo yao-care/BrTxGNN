@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00947
 monitor_inn: "Fulvestrant"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 description: "Fulvestranto: nova indicação prevista, Infecção por HIV (HIV infectious disease) (nível de evidência L4). No Brasil, registros na ANVISA: 21 (ativos: 18)"
 ---
 
@@ -56,8 +56,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Infecção por HIV (HIV infecti
 | Nova Indicação Prevista | Infecção por HIV (HIV infectious disease) |
 | Pontuação de Previsão TxGNN | 0.9991 |
 | Nível de Evidência | L4 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 18 de 21) |
-| Número de Registros | 21 (ativos: 18) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 19 de 22) |
+| Número de Registros | 22 (ativos: 19) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -114,6 +114,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 100431100 | SELETIV | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100470611 | FULVESTRANTO | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 100470613 | VEQUILE | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 102980623 | VESTRI | CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | Ativo |
 | 106460223 | FULVESTRANTO | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Ativo |
 | 106460224 | BRYST | LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | Ativo |
 | 115410016 | REZIMORP | CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICA | Ativo |
@@ -156,24 +157,24 @@ A tabela acima é gerada por programa a partir dos dados abertos de medicamentos
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fulvestranto têm 21 registros: 18 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fulvestranto têm 22 registros: 19 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTINEOPLASICO | 10 |
+| Classe terapêutica | ANTINEOPLASICO | 11 |
 | Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 8 |
-| Categoria regulatória | Similar | 9 |
+| Categoria regulatória | Similar | 10 |
 | Categoria regulatória | Genérico | 8 |
 | Categoria regulatória | Novo | 1 |
-| Composição | Monofármaco | 18 |
+| Composição | Monofármaco | 19 |
 | Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 2 |
 | Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |
 | Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 2 |
-| Empresa detentora | mais 7 itens | 8 |
+| Empresa detentora | mais 8 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-fulvestranto-1 -->
 
@@ -202,7 +203,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 | 2027-01-01 | “Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.” → 不寫死張數，指向快速總覽與程式產生的登記表 | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2027-01-01 | “…com 21 registros no Brasil.” → 不寫死張數，指向快速總覽 | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |

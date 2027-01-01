@@ -162,9 +162,9 @@
       "date": "2026-11-19"
     },
     "bisoprolol": {
-      "tail": "No Brasil, registros na ANVISA: 29 (ativos: 20)",
+      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 21)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2027-01-01"
     },
     "bleomycin": {
       "tail": "No Brasil, registros na ANVISA: 11 (ativos: 5)",
@@ -377,9 +377,9 @@
       "date": "2026-11-19"
     },
     "empagliflozin": {
-      "tail": "No Brasil, registros na ANVISA: 34 (ativos: 34)",
+      "tail": "No Brasil, registros na ANVISA: 35 (ativos: 35)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-21"
+      "date": "2027-01-01"
     },
     "etanercepte": {
       "tail": "No Brasil, registros na ANVISA: 11 (ativos: 6)",
@@ -547,14 +547,14 @@
       "date": "2026-12-14"
     },
     "lenalidomida": {
-      "tail": "No Brasil, registros na ANVISA: 12 (ativos: 9)",
+      "tail": "No Brasil, registros na ANVISA: 13 (ativos: 10)",
       "original": "Indicação original: Não consta nos dados locais",
       "date": "2027-01-01"
     },
     "lenvatinib": {
-      "tail": "No Brasil, registros na ANVISA: 6 (ativos: 5)",
+      "tail": "No Brasil, registros na ANVISA: 7 (ativos: 6)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2027-01-01"
     },
     "letermovir": {
       "tail": "No Brasil, registros na ANVISA: 3 (ativos: 2)",
@@ -562,9 +562,9 @@
       "date": "2026-11-19"
     },
     "levetiracetam": {
-      "tail": "No Brasil, registros na ANVISA: 57 (ativos: 52)",
+      "tail": "No Brasil, registros na ANVISA: 58 (ativos: 53)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-21"
+      "date": "2027-01-01"
     },
     "levodopa": {
       "tail": "No Brasil, registros na ANVISA: 27 (ativos: 13)",
@@ -752,9 +752,9 @@
       "date": "2026-11-25"
     },
     "pregabalin": {
-      "tail": "No Brasil, registros na ANVISA: 87 (ativos: 60)",
+      "tail": "No Brasil, registros na ANVISA: 88 (ativos: 61)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-12-21"
+      "date": "2027-01-01"
     },
     "progesterone": {
       "tail": "No Brasil, registros na ANVISA: 16 (ativos: 7)",
@@ -857,9 +857,9 @@
       "date": "2026-11-19"
     },
     "tenoxicam": {
-      "tail": "No Brasil, registros na ANVISA: 37 (ativos: 14)",
+      "tail": "No Brasil, registros na ANVISA: 38 (ativos: 15)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2027-01-01"
     },
     "teriparatida": {
       "tail": "No Brasil, registros na ANVISA: 5 (ativos: 5)",
@@ -902,9 +902,9 @@
       "date": "2026-11-19"
     },
     "travoprost": {
-      "tail": "No Brasil, registros na ANVISA: 29 (ativos: 10)",
+      "tail": "No Brasil, registros na ANVISA: 30 (ativos: 11)",
       "original": "Indicação original: Não consta nos dados locais",
-      "date": "2026-11-19"
+      "date": "2027-01-01"
     },
     "tretinoína": {
       "tail": "No Brasil, registros na ANVISA: 30 (ativos: 11)",
@@ -2590,6 +2590,62 @@
       "date": "2027-01-01",
       "from": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 10)\"",
       "to": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bisoprolol.md",
+      "date": "2027-01-01",
+      "from": "\"Bisoprolol: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 29 (ativos: 20)\"",
+      "to": "\"Bisoprolol: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 21)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/empagliflozin.md",
+      "date": "2027-01-01",
+      "from": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 34 (ativos: 34)\"",
+      "to": "\"Empagliflozin: nova indicação prevista, Síndrome do membro rígido focal (focal stiff limb syndrome) (nível de evidência L5). No Brasil, registros na ANVISA: 35 (ativos: 35)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lenalidomida.md",
+      "date": "2027-01-01",
+      "from": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 12 (ativos: 9)\"",
+      "to": "\"Lenalidomida: nova indicação prevista, Leucemia mieloide (myeloid leukemia) (nível de evidência L1). No Brasil, registros na ANVISA: 13 (ativos: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lenvatinib.md",
+      "date": "2027-01-01",
+      "from": "\"Lenvatinib: nova indicação prevista, Lipossarcoma (liposarcoma) (nível de evidência L3). No Brasil, registros na ANVISA: 6 (ativos: 5)\"",
+      "to": "\"Lenvatinib: nova indicação prevista, Lipossarcoma (liposarcoma) (nível de evidência L3). No Brasil, registros na ANVISA: 7 (ativos: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levetiracetam.md",
+      "date": "2027-01-01",
+      "from": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 57 (ativos: 52)\"",
+      "to": "\"Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 58 (ativos: 53)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pregabalin.md",
+      "date": "2027-01-01",
+      "from": "\"Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 60)\"",
+      "to": "\"Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 88 (ativos: 61)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tenoxicam.md",
+      "date": "2027-01-01",
+      "from": "\"Tenoxicam: nova indicação prevista, Brachydactyly-syndactyly syndrome (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 14)\"",
+      "to": "\"Tenoxicam: nova indicação prevista, Brachydactyly-syndactyly syndrome (nível de evidência L5). No Brasil, registros na ANVISA: 38 (ativos: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/travoprost.md",
+      "date": "2027-01-01",
+      "from": "\"Travoprost: nova indicação prevista, Calcifilaxia visceral (visceral calciphylaxis) (nível de evidência L5). No Brasil, registros na ANVISA: 29 (ativos: 10)\"",
+      "to": "\"Travoprost: nova indicação prevista, Calcifilaxia visceral (visceral calciphylaxis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

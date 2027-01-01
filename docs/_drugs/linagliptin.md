@@ -7,7 +7,7 @@ title: LINAGLIPTIN
 drugbank_id: DB08882
 permalink: /drugs/linagliptin/
 search_exclude: true
-last_modified_at: 2026-11-30
+last_modified_at: 2027-01-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Item | Conteúdo |
 |------|----------|
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 24 de 25) |
-| Número de Registros | 25 (ativos: 24) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 25 de 26) |
+| Número de Registros | 26 (ativos: 25) |
 | DrugBank ID | [DB08882](https://go.drugbank.com/drugs/DB08882) |
 | Novas indicações previstas | Nenhuma |
 

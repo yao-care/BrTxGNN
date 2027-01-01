@@ -5,10 +5,10 @@ parent: Evidência Moderada (L3-L4)
 nav_order: 399
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2027-01-01
 monitor_inn: "lenvatinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax", "endocrine-cerebro-osteodysplasia syndrome"]
-description: "Lenvatinib: nova indicação prevista, Lipossarcoma (liposarcoma) (nível de evidência L3). No Brasil, registros na ANVISA: 6 (ativos: 5)"
+description: "Lenvatinib: nova indicação prevista, Lipossarcoma (liposarcoma) (nível de evidência L3). No Brasil, registros na ANVISA: 7 (ativos: 6)"
 ---
 
 # Lenvatinib
@@ -50,8 +50,8 @@ atualmente com **1 ensaio clínico** e **4 publicações** relacionadas, sendo a
 | Nova Indicação Prevista | Lipossarcoma (liposarcoma) |
 | Pontuação de Previsão TxGNN | 0.9951 |
 | Nível de Evidência | L3 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 6) |
-| Número de Registros | 6 (ativos: 5) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 6 de 7) |
+| Número de Registros | 7 (ativos: 6) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -121,6 +121,7 @@ Há registros de lenvatinibe na ANVISA (situação e números atualizados no res
 | 125760027 | LENVIMA | UNITED MEDICAL LTDA | Ativo |
 | 146820111 | MESILATO DE LENVATINIBE | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 146820114 | SAUMYA | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
+| 151430114 | MESILATO DE LENVATINIBE | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 173100003 | LENVIMA | EISAI LABORATÓRIOS LTDA | Cancelado |
 
 <!-- licenses:end -->
@@ -139,21 +140,22 @@ Há registros de lenvatinibe na ANVISA (situação e números atualizados no res
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 6 registros: 5 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 7 registros: 6 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | AGENTES ANTINEOPLÁSICOS E IMUNOMODULADORES | 3 |
 | Classe terapêutica | ANTINEOPLASICO | 2 |
-| Categoria regulatória | Genérico | 2 |
+| Categoria regulatória | Genérico | 3 |
 | Categoria regulatória | Similar | 2 |
 | Categoria regulatória | Novo | 1 |
-| Composição | Monofármaco | 5 |
+| Composição | Monofármaco | 6 |
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |
 | Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |
 | Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |
+| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-lenvatinib-1 -->
 
@@ -186,7 +188,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-01 | „Há registros válidos de lenvatinibe no Brasil (5 válidos e 1 cancelado, entre 6 registros “ → „Há registros de lenvatinibe na ANVISA (situação e números atualizados no resumo rápido e n“ | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

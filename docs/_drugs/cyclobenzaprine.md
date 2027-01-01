@@ -6,7 +6,7 @@ nav_order: 244
 drugbank_id: DB00924
 evidence_level: L2
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Cyclobenzaprine: nova indicação prevista, Síndrome de Dor Miofascial (Myofascial Pain Syndrome) (nível de evidência L2). Indicação original: Relaxantes musculares"
 monitor_inn: "Cyclobenzaprine"
 predicted_indications: ["myofascial pain syndrome", "neuralgia", "papillary conjunctivitis"]
@@ -51,8 +51,8 @@ atualmente com **10 ensaios clínicos** listados (a maioria de forma indireta, e
 | Nova Indicação Prevista | Síndrome de Dor Miofascial (Myofascial Pain Syndrome) |
 | Pontuação de Previsão TxGNN | 0,9909 |
 | Nível de Evidência | L2 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 33 de 58) |
-| Número de Registros | 58 (ativos: 33) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 34 de 59) |
+| Número de Registros | 59 (ativos: 34) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -152,7 +152,7 @@ O medicamento está comercializado no Brasil. Principais exemplos:
 | 155840043 | CLORIDRATO DE CICLOBENZAPRINA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 167730107 | MIOFIBRAX | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 58 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 59 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -160,25 +160,25 @@ A tabela mostra até 30 registros (os ativos primeiro), de 58 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclobenzaprine têm 58 registros: 33 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclobenzaprine têm 59 registros: 34 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | RELAXANTES MUSCULARES | 26 |
+| Classe terapêutica | RELAXANTES MUSCULARES | 27 |
 | Classe terapêutica | ANALGESICOS | 7 |
-| Categoria regulatória | Genérico | 16 |
+| Categoria regulatória | Genérico | 17 |
 | Categoria regulatória | Similar | 12 |
 | Categoria regulatória | Novo | 5 |
-| Composição | Monofármaco | 25 |
+| Composição | Monofármaco | 26 |
 | Composição | Associação | 8 |
 | Empresa detentora | 57507378000365 - EMS S/A | 5 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
 | Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |
 | Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
 | Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 2 |
-| Empresa detentora | mais 13 itens | 17 |
+| Empresa detentora | mais 14 itens | 18 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 33 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-cyclobenzaprine-1 -->
 
@@ -233,7 +233,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “s 20 registros localizados estão **válidos**; o” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “e o medicamento está comercializado no Brasil, com 20 registros válidos” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Tonmya (cyclobenzaprine hydrochloride) prescribing information, Tonix Medicines, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa59588-ce9b-48cf-8c5f-725a448f8571) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 33 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

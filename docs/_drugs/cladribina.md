@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB00242
 monitor_inn: "Cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 description: "Cladribina: nova indicação prevista, Rabdomiossarcoma embrionário parameníngeo (parameningeal embryonal rhabdomyosarcoma) (nível de evidência L5). No Brasil, registros na ANVISA: 3 (ativos: 2)"
 ---
 
@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **rabdomiossarcoma embrionário p
 | Nova Indicação Prevista | Rabdomiossarcoma embrionário parameníngeo (parameningeal embryonal rhabdomyosarcoma) |
 | Pontuação de Previsão TxGNN | 0.9977 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 2 de 3) |
-| Número de Registros | 3 (ativos: 2) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 3 de 4) |
+| Número de Registros | 4 (ativos: 3) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -85,6 +85,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | Registro | Produto | Empresa detentora | Situação |
 |------|------|------|------|
 | 100890411 | MAVENCLAD | MERCK S/A | Ativo |
+| 110630170 | CLADRIBINA | FUNDAÇÃO OSWALDO CRUZ | Ativo |
 | 158320004 | LEUSTATIN | MAWDSLEYS PHARMACEUTICALS DO BRASIL LTDA | Ativo |
 | 112363341 | LEUSTATIN | JANSSEN-CILAG FARMACÊUTICA LTDA | Cancelado |
 
@@ -104,18 +105,20 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cladribina têm 3 registros: 2 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cladribina têm 4 registros: 3 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 1 |
+| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 2 |
 | Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |
 | Categoria regulatória | Novo | 2 |
-| Composição | Monofármaco | 2 |
+| Categoria regulatória | Genérico | 1 |
+| Composição | Monofármaco | 3 |
 | Empresa detentora | 33069212000184 - MERCK S/A | 1 |
+| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |
 | Empresa detentora | 19501429000190 - MAWDSLEYS PHARMACEUTICALS DO BRASIL LTDA | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-cladribina-1 -->
 
@@ -145,7 +148,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Mavenclad (cladribine) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c75e30a-a410-40f1-b653-04d532bd9144) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

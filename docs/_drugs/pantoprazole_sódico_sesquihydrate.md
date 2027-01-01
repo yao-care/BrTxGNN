@@ -67,6 +67,7 @@ Nível de evidência: **L5** | Indicações previstas: **1**
 | 105830897 | PANTOPRAZOL SÓDICO SESQUI-HIDRATADO | GERMED FARMACEUTICA LTDA | Ativo |
 | 105830983 | NIDUE | GERMED FARMACEUTICA LTDA | Ativo |
 | 106390182 | PANTOZOL | TAKEDA PHARMA LTDA. | Ativo |
+| 106470003 | PANTOPRAZOL SÓDICO | NOVAMED FABRICAÇÃO DE PRODUTOS FARMACEUTICOS LTDA | Ativo |
 | 109170120 | PANTOPRAZOL SÓDICO SESQUI-HIDRATADO | MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | Ativo |
 | 116370127 | PANTOPRAZOL SÓDICO | BLAU FARMACÊUTICA S.A. | Ativo |
 | 118190193 | PANTOPRAZOL SÓDICO SESQUI-HIDRATADO | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
@@ -76,9 +77,8 @@ Nível de evidência: **L5** | Indicações previstas: **1**
 | 125680359 | ECTEVO | PRATI DONADUZZI & CIA LTDA | Ativo |
 | 143810195 | PANTOPRAZOL SÓDICO | CIMED INDUSTRIA S.A | Ativo |
 | 146820021 | PANTASUN | SUN FARMACÊUTICA DO BRASIL LTDA | Ativo |
-| 154230345 | PANTOPRAZOL | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 67 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 68 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 

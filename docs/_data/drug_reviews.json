@@ -60840,8 +60840,8 @@
       "file": "atomoxetina_hydrochloride.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atomoxetina Hydrochloride têm 5 registros: 5 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 4 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Atomoxetina Hydrochloride têm 6 registros: 6 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO | 5 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -60849,7 +60849,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Atomoxetina Hydrochloride",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
@@ -60869,21 +60869,21 @@
                 "items": [
                   [
                     "OUTROS PRODUTOS QUE ATUAM SOBRE O SISTEMA NERVOSO",
-                    4
+                    5
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 5,
+            "total": 6,
             "unknown": 0,
-            "valid": 5
+            "valid": 6
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -63643,8 +63643,8 @@
       "file": "bisoprolol.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bisoprolol têm 29 registros: 20 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | BETABLOQUEADORES SIMPLES | 16 |\n| Classe terapêutica | DIURETICOS ASSOCIADOS A BETABLOQUEADORES | 2 |\n| Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Categoria regulatória | Genérico | 12 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 17 |\n| Composição | Associação | 3 |\n| Empresa detentora | 33069212000184 - MERCK S/A | 4 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |\n| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 2 |\n| Empresa detentora | mais 8 itens | 8 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bisoprolol têm 30 registros: 21 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | BETABLOQUEADORES SIMPLES | 17 |\n| Classe terapêutica | DIURETICOS ASSOCIADOS A BETABLOQUEADORES | 2 |\n| Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Categoria regulatória | Genérico | 13 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 18 |\n| Composição | Associação | 3 |\n| Empresa detentora | 33069212000184 - MERCK S/A | 4 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |\n| Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 2 |\n| Empresa detentora | mais 9 itens | 9 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -63652,7 +63652,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Bisoprolol",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 9,
             "dist": {
@@ -63699,6 +63699,10 @@
                     1
                   ],
                   [
+                    "02814497000107 - CIMED INDUSTRIA S.A",
+                    1
+                  ],
+                  [
                     "03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A",
                     1
                   ],
@@ -63711,13 +63715,13 @@
                     1
                   ]
                 ],
-                "n": 13
+                "n": 14
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    17
+                    18
                   ],
                   [
                     "combo",
@@ -63730,7 +63734,7 @@
                 "items": [
                   [
                     "Genérico",
-                    12
+                    13
                   ],
                   [
                     "Similar",
@@ -63747,7 +63751,7 @@
                 "items": [
                   [
                     "BETABLOQUEADORES SIMPLES",
-                    16
+                    17
                   ],
                   [
                     "DIURETICOS ASSOCIADOS A BETABLOQUEADORES",
@@ -63762,14 +63766,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 29,
+            "total": 30,
             "unknown": 0,
-            "valid": 20
+            "valid": 21
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -67131,8 +67135,8 @@
       "file": "caspofungin.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 6 registros: 4 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-FUNGICOS | 4 |\n| Categoria regulatória | Genérico | 2 |\n| Categoria regulatória | Similar | 2 |\n| Composição | Monofármaco | 4 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 7 registros: 5 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-FUNGICOS | 5 |\n| Categoria regulatória | Genérico | 3 |\n| Categoria regulatória | Similar | 2 |\n| Composição | Monofármaco | 5 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -67140,7 +67144,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Caspofungin",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 2,
             "dist": {
@@ -67153,15 +67157,19 @@
                   [
                     "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
                     2
+                  ],
+                  [
+                    "58430828000160 - BLAU FARMACÊUTICA S.A.",
+                    1
                   ]
                 ],
-                "n": 2
+                "n": 3
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    4
+                    5
                   ]
                 ],
                 "n": 1
@@ -67170,7 +67178,7 @@
                 "items": [
                   [
                     "Genérico",
-                    2
+                    3
                   ],
                   [
                     "Similar",
@@ -67183,21 +67191,21 @@
                 "items": [
                   [
                     "ANTI-FUNGICOS",
-                    4
+                    5
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 6,
+            "total": 7,
             "unknown": 0,
-            "valid": 4
+            "valid": 5
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -70039,8 +70047,8 @@
       "file": "cladribina.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cladribina têm 3 registros: 2 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 1 |\n| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |\n| Categoria regulatória | Novo | 2 |\n| Composição | Monofármaco | 2 |\n| Empresa detentora | 33069212000184 - MERCK S/A | 1 |\n| Empresa detentora | 19501429000190 - MAWDSLEYS PHARMACEUTICALS DO BRASIL LTDA | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 2 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 2 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cladribina têm 4 registros: 3 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 2 |\n| Classe terapêutica | ANTINEOPLASICOS CITOTOXICOS | 1 |\n| Categoria regulatória | Novo | 2 |\n| Categoria regulatória | Genérico | 1 |\n| Composição | Monofármaco | 3 |\n| Empresa detentora | 33069212000184 - MERCK S/A | 1 |\n| Empresa detentora | 33781055000135 - FUNDAÇÃO OSWALDO CRUZ | 1 |\n| Empresa detentora | 19501429000190 - MAWDSLEYS PHARMACEUTICALS DO BRASIL LTDA | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -70048,7 +70056,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Cladribina",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 1,
             "dist": {
@@ -70059,17 +70067,21 @@
                     1
                   ],
                   [
+                    "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+                    1
+                  ],
+                  [
                     "19501429000190 - MAWDSLEYS PHARMACEUTICALS DO BRASIL LTDA",
                     1
                   ]
                 ],
-                "n": 2
+                "n": 3
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    2
+                    3
                   ]
                 ],
                 "n": 1
@@ -70079,15 +70091,19 @@
                   [
                     "Novo",
                     2
+                  ],
+                  [
+                    "Genérico",
+                    1
                   ]
                 ],
-                "n": 1
+                "n": 2
               },
               "therapeutic_class": {
                 "items": [
                   [
                     "AGENTE IMUNOSUPRESSOR",
-                    1
+                    2
                   ],
                   [
                     "ANTINEOPLASICOS CITOTOXICOS",
@@ -70098,14 +70114,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 3,
+            "total": 4,
             "unknown": 0,
-            "valid": 2
+            "valid": 3
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -72425,8 +72441,8 @@
       "file": "cyclobenzaprine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclobenzaprine têm 58 registros: 33 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | RELAXANTES MUSCULARES | 26 |\n| Classe terapêutica | ANALGESICOS | 7 |\n| Categoria regulatória | Genérico | 16 |\n| Categoria regulatória | Similar | 12 |\n| Categoria regulatória | Novo | 5 |\n| Composição | Monofármaco | 25 |\n| Composição | Associação | 8 |\n| Empresa detentora | 57507378000365 - EMS S/A | 5 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |\n| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |\n| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 2 |\n| Empresa detentora | mais 13 itens | 17 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 33 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 33 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclobenzaprine têm 59 registros: 34 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | RELAXANTES MUSCULARES | 27 |\n| Classe terapêutica | ANALGESICOS | 7 |\n| Categoria regulatória | Genérico | 17 |\n| Categoria regulatória | Similar | 12 |\n| Categoria regulatória | Novo | 5 |\n| Composição | Monofármaco | 26 |\n| Composição | Associação | 8 |\n| Empresa detentora | 57507378000365 - EMS S/A | 5 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |\n| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |\n| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 2 |\n| Empresa detentora | mais 14 itens | 18 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -72434,7 +72450,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Cyclobenzaprine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 25,
             "dist": {
@@ -72511,15 +72527,19 @@
                   [
                     "61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A.",
                     1
+                  ],
+                  [
+                    "14806008000154 - MOMENTA FARMACÊUTICA LTDA.",
+                    1
                   ]
                 ],
-                "n": 18
+                "n": 19
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    25
+                    26
                   ],
                   [
                     "combo",
@@ -72532,7 +72552,7 @@
                 "items": [
                   [
                     "Genérico",
-                    16
+                    17
                   ],
                   [
                     "Similar",
@@ -72549,7 +72569,7 @@
                 "items": [
                   [
                     "RELAXANTES MUSCULARES",
-                    26
+                    27
                   ],
                   [
                     "ANALGESICOS",
@@ -72560,14 +72580,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 58,
+            "total": 59,
             "unknown": 0,
-            "valid": 33
+            "valid": 34
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -72628,8 +72648,8 @@
       "file": "cyclosporine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 19 registros: 4 vigente(s) e 15 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Novo | 1 |\n| Categoria regulatória | Genérico | 1 |\n| Composição | Monofármaco | 4 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Cyclosporine têm 20 registros: 5 vigente(s) e 15 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 3 |\n| Classe terapêutica | OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL | 1 |\n| Categoria regulatória | Novo | 2 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Genérico | 1 |\n| Composição | Monofármaco | 5 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n| Empresa detentora | 15800545000150 - ABBVIE FARMACÊUTICA LTDA. | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -72650,15 +72670,19 @@
                   [
                     "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
                     1
+                  ],
+                  [
+                    "15800545000150 - ABBVIE FARMACÊUTICA LTDA.",
+                    1
                   ]
                 ],
-                "n": 2
+                "n": 3
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    4
+                    5
                   ]
                 ],
                 "n": 1
@@ -72666,12 +72690,12 @@
               "regulatory_category": {
                 "items": [
                   [
-                    "Similar",
+                    "Novo",
                     2
                   ],
                   [
-                    "Novo",
-                    1
+                    "Similar",
+                    2
                   ],
                   [
                     "Genérico",
@@ -72685,15 +72709,19 @@
                   [
                     "AGENTE IMUNOSUPRESSOR",
                     3
+                  ],
+                  [
+                    "OUTROS MEDICAMENTOS COM ACAO NO APARELHO VISUAL",
+                    1
                   ]
                 ],
-                "n": 1
+                "n": 2
               }
             },
             "not_marketed": 0,
-            "total": 19,
+            "total": 20,
             "unknown": 0,
-            "valid": 4
+            "valid": 5
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
@@ -74233,8 +74261,8 @@
       "file": "desloratadine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Desloratadine têm 108 registros: 56 vigente(s) e 52 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 49 |\n| Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 7 |\n| Categoria regulatória | Similar | 28 |\n| Categoria regulatória | Genérico | 24 |\n| Categoria regulatória | Novo | 4 |\n| Composição | Monofármaco | 52 |\n| Composição | Associação | 4 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 11 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 9 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 8 |\n| Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | mais 15 itens | 23 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 56 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 56 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Desloratadine têm 109 registros: 57 vigente(s) e 52 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 50 |\n| Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 7 |\n| Categoria regulatória | Similar | 29 |\n| Categoria regulatória | Genérico | 24 |\n| Categoria regulatória | Novo | 4 |\n| Composição | Monofármaco | 53 |\n| Composição | Associação | 4 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 11 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 9 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 8 |\n| Empresa detentora | 45987013000134 - ORGANON FARMACÊUTICA LTDA. | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | mais 15 itens | 24 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 57 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 57 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -74242,7 +74270,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Desloratadine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 52,
             "dist": {
@@ -74281,6 +74309,10 @@
                     2
                   ],
                   [
+                    "92695691000103 - KLEY HERTZ FARMACEUTICA S.A",
+                    2
+                  ],
+                  [
                     "73856593000166 - PRATI DONADUZZI & CIA LTDA",
                     2
                   ],
@@ -74309,10 +74341,6 @@
                     1
                   ],
                   [
-                    "92695691000103 - KLEY HERTZ FARMACEUTICA S.A",
-                    1
-                  ],
-                  [
                     "92265552000905 - MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
                     1
                   ],
@@ -74335,7 +74363,7 @@
                 "items": [
                   [
                     "single",
-                    52
+                    53
                   ],
                   [
                     "combo",
@@ -74348,7 +74376,7 @@
                 "items": [
                   [
                     "Similar",
-                    28
+                    29
                   ],
                   [
                     "Genérico",
@@ -74365,7 +74393,7 @@
                 "items": [
                   [
                     "ANTI-HISTAMINICOS SISTEMICOS",
-                    49
+                    50
                   ],
                   [
                     "ANTI-HISTAMÍNICOS PARA USO SISTÊMICO",
@@ -74376,14 +74404,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 108,
+            "total": 109,
             "unknown": 0,
-            "valid": 56
+            "valid": 57
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -75005,8 +75033,8 @@
       "file": "dexchlorpheniramine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexchlorpheniramine têm 192 registros: 80 vigente(s) e 112 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 46 |\n| Classe terapêutica | ANTIALERGICOS | 23 |\n| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 4 |\n| Classe terapêutica | ANTIALERGICOS TOPICOS | 4 |\n| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Classe terapêutica | EXPECTORANTES | 1 |\n| Classe terapêutica | mais 1 itens | 1 |\n| Categoria regulatória | Similar | 40 |\n| Categoria regulatória | Genérico | 37 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 44 |\n| Composição | Associação | 36 |\n| Empresa detentora | 57507378000365 - EMS S/A | 10 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 9 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 7 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 5 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |\n| Empresa detentora | mais 20 itens | 44 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 80 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 80 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Dexchlorpheniramine têm 193 registros: 81 vigente(s) e 112 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 46 |\n| Classe terapêutica | ANTIALERGICOS | 24 |\n| Classe terapêutica | EXPECTORANTES BALSAMICOS E MUCOLITICO | 4 |\n| Classe terapêutica | ANTIALERGICOS TOPICOS | 4 |\n| Classe terapêutica | GLICOCORTICOIDES SISTEMICOS-ASSOCIACOES MEDICAMENTOSAS | 1 |\n| Classe terapêutica | EXPECTORANTES | 1 |\n| Classe terapêutica | mais 1 itens | 1 |\n| Categoria regulatória | Similar | 40 |\n| Categoria regulatória | Genérico | 38 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 45 |\n| Composição | Associação | 36 |\n| Empresa detentora | 57507378000365 - EMS S/A | 10 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 9 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 7 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 6 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |\n| Empresa detentora | mais 20 itens | 44 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 81 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 81 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -75014,7 +75042,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Dexchlorpheniramine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 112,
             "dist": {
@@ -75034,7 +75062,7 @@
                   ],
                   [
                     "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
-                    5
+                    6
                   ],
                   [
                     "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
@@ -75127,7 +75155,7 @@
                 "items": [
                   [
                     "single",
-                    44
+                    45
                   ],
                   [
                     "combo",
@@ -75144,7 +75172,7 @@
                   ],
                   [
                     "Genérico",
-                    37
+                    38
                   ],
                   [
                     "Novo",
@@ -75161,7 +75189,7 @@
                   ],
                   [
                     "ANTIALERGICOS",
-                    23
+                    24
                   ],
                   [
                     "EXPECTORANTES BALSAMICOS E MUCOLITICO",
@@ -75188,14 +75216,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 192,
+            "total": 193,
             "unknown": 0,
-            "valid": 80
+            "valid": 81
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -78711,8 +78739,8 @@
       "file": "empagliflozin.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Empagliflozin têm 34 registros: 34 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIDIABETICOS | 34 |\n| Categoria regulatória | Genérico | 17 |\n| Categoria regulatória | Similar | 14 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 31 |\n| Composição | Associação | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 3 |\n| Empresa detentora | 60831658000177 - BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA. | 3 |\n| Empresa detentora | 36130126000128 - SANUSPHAR PESQUISA E DESENVOVIMENTO LTDA | 3 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |\n| Empresa detentora | mais 17 itens | 21 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 34 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Empagliflozin têm 35 registros: 35 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIDIABETICOS | 35 |\n| Categoria regulatória | Genérico | 18 |\n| Categoria regulatória | Similar | 14 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 32 |\n| Composição | Associação | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 3 |\n| Empresa detentora | 60831658000177 - BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA. | 3 |\n| Empresa detentora | 36130126000128 - SANUSPHAR PESQUISA E DESENVOVIMENTO LTDA | 3 |\n| Empresa detentora | 24633934000129 - CAMBER FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | mais 17 itens | 21 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 35 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 35 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -78720,7 +78748,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Empagliflozin",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
@@ -78736,6 +78764,10 @@
                   ],
                   [
                     "36130126000128 - SANUSPHAR PESQUISA E DESENVOVIMENTO LTDA",
+                    3
+                  ],
+                  [
+                    "24633934000129 - CAMBER FARMACEUTICA LTDA",
                     3
                   ],
                   [
@@ -78756,10 +78788,6 @@
                   ],
                   [
                     "17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA.",
-                    2
-                  ],
-                  [
-                    "24633934000129 - CAMBER FARMACEUTICA LTDA",
                     2
                   ],
                   [
@@ -78821,7 +78849,7 @@
                 "items": [
                   [
                     "single",
-                    31
+                    32
                   ],
                   [
                     "combo",
@@ -78834,7 +78862,7 @@
                 "items": [
                   [
                     "Genérico",
-                    17
+                    18
                   ],
                   [
                     "Similar",
@@ -78851,21 +78879,21 @@
                 "items": [
                   [
                     "ANTIDIABETICOS",
-                    34
+                    35
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 34,
+            "total": 35,
             "unknown": 0,
-            "valid": 34
+            "valid": 35
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -82057,8 +82085,8 @@
       "file": "fexofenadine.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fexofenadine têm 64 registros: 37 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 31 |\n| Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 5 |\n| Classe terapêutica | DESCONGESTIONANTES NASAIS SISTEMICOS | 1 |\n| Categoria regulatória | Genérico | 18 |\n| Categoria regulatória | Similar | 17 |\n| Categoria regulatória | Novo | 2 |\n| Composição | Monofármaco | 32 |\n| Composição | Associação | 5 |\n| Empresa detentora | 57507378000365 - EMS S/A | 6 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 4 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 3 |\n| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |\n| Empresa detentora | mais 10 itens | 17 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 37 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 37 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fexofenadine têm 65 registros: 38 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 32 |\n| Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 5 |\n| Classe terapêutica | DESCONGESTIONANTES NASAIS SISTEMICOS | 1 |\n| Categoria regulatória | Similar | 18 |\n| Categoria regulatória | Genérico | 18 |\n| Categoria regulatória | Novo | 2 |\n| Composição | Monofármaco | 33 |\n| Composição | Associação | 5 |\n| Empresa detentora | 57507378000365 - EMS S/A | 6 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 4 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 3 |\n| Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |\n| Empresa detentora | mais 11 itens | 18 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 38 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 38 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -82066,7 +82094,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Fexofenadine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 27,
             "dist": {
@@ -82121,6 +82149,10 @@
                     2
                   ],
                   [
+                    "92695691000103 - KLEY HERTZ FARMACEUTICA S.A",
+                    1
+                  ],
+                  [
                     "73663650000190 - RANBAXY FARMACÊUTICA LTDA",
                     1
                   ],
@@ -82133,13 +82165,13 @@
                     1
                   ]
                 ],
-                "n": 15
+                "n": 16
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    32
+                    33
                   ],
                   [
                     "combo",
@@ -82151,12 +82183,12 @@
               "regulatory_category": {
                 "items": [
                   [
-                    "Genérico",
+                    "Similar",
                     18
                   ],
                   [
-                    "Similar",
-                    17
+                    "Genérico",
+                    18
                   ],
                   [
                     "Novo",
@@ -82169,7 +82201,7 @@
                 "items": [
                   [
                     "ANTI-HISTAMINICOS SISTEMICOS",
-                    31
+                    32
                   ],
                   [
                     "ANTI-HISTAMÍNICOS PARA USO SISTÊMICO",
@@ -82184,14 +82216,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 64,
+            "total": 65,
             "unknown": 0,
-            "valid": 37
+            "valid": 38
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -83913,8 +83945,8 @@
       "file": "fulvestranto.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fulvestranto têm 21 registros: 18 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINEOPLASICO | 10 |\n| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 8 |\n| Categoria regulatória | Similar | 9 |\n| Categoria regulatória | Genérico | 8 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 18 |\n| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 2 |\n| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 2 |\n| Empresa detentora | mais 7 itens | 8 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 18 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fulvestranto têm 22 registros: 19 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINEOPLASICO | 11 |\n| Classe terapêutica | AGENTES ANTINEOPLÁSICOS | 8 |\n| Categoria regulatória | Similar | 10 |\n| Categoria regulatória | Genérico | 8 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 19 |\n| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LTDA | 2 |\n| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 05333542000108 - TEVA FARMACÊUTICA LTDA. | 2 |\n| Empresa detentora | mais 8 itens | 9 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 19 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 19 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -83922,7 +83954,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Fulvestranto",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 3,
             "dist": {
@@ -83961,6 +83993,10 @@
                     1
                   ],
                   [
+                    "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA.",
+                    1
+                  ],
+                  [
                     "18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA",
                     1
                   ],
@@ -83977,13 +84013,13 @@
                     1
                   ]
                 ],
-                "n": 12
+                "n": 13
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    18
+                    19
                   ]
                 ],
                 "n": 1
@@ -83992,7 +84028,7 @@
                 "items": [
                   [
                     "Similar",
-                    9
+                    10
                   ],
                   [
                     "Genérico",
@@ -84009,7 +84045,7 @@
                 "items": [
                   [
                     "ANTINEOPLASICO",
-                    10
+                    11
                   ],
                   [
                     "AGENTES ANTINEOPLÁSICOS",
@@ -84020,14 +84056,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 21,
+            "total": 22,
             "unknown": 0,
-            "valid": 18
+            "valid": 19
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -87179,8 +87215,8 @@
       "file": "ibuprofen.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 219 registros: 102 vigente(s) e 117 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 75 |\n| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 21 |\n| Classe terapêutica | ANTINFLAMATORIOS | 4 |\n| Classe terapêutica | OUTRAS PREPARAÇÕES CARDÍACAS | 1 |\n| Categoria regulatória | Similar | 53 |\n| Categoria regulatória | Genérico | 39 |\n| Categoria regulatória | Novo | 10 |\n| Composição | Monofármaco | 98 |\n| Composição | Associação | 4 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 7 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 7 |\n| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 7 |\n| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 6 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |\n| Empresa detentora | mais 30 itens | 70 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 102 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 102 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 221 registros: 104 vigente(s) e 117 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 77 |\n| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 21 |\n| Classe terapêutica | ANTINFLAMATORIOS | 4 |\n| Classe terapêutica | OUTRAS PREPARAÇÕES CARDÍACAS | 1 |\n| Categoria regulatória | Similar | 53 |\n| Categoria regulatória | Genérico | 41 |\n| Categoria regulatória | Novo | 10 |\n| Composição | Monofármaco | 100 |\n| Composição | Associação | 4 |\n| Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 7 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 7 |\n| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 7 |\n| Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 6 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |\n| Empresa detentora | mais 31 itens | 72 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 104 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 104 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -87188,7 +87224,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Ibuprofen",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 117,
             "dist": {
@@ -87239,6 +87275,10 @@
                     3
                   ],
                   [
+                    "57507378000365 - EMS S/A",
+                    3
+                  ],
+                  [
                     "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
                     3
                   ],
@@ -87257,10 +87297,6 @@
                   [
                     "43056264000170 - KYMBERG FARMACEUTICA DO BRASIL LTDA",
                     3
-                  ],
-                  [
-                    "57507378000365 - EMS S/A",
-                    2
                   ],
                   [
                     "48113906000149 - 1FARMA INDUSTRIA FARMACEUTICA LTDA",
@@ -87295,14 +87331,14 @@
                     2
                   ]
                 ],
-                "n": 35,
-                "other": 12
+                "n": 36,
+                "other": 13
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    98
+                    100
                   ],
                   [
                     "combo",
@@ -87319,7 +87355,7 @@
                   ],
                   [
                     "Genérico",
-                    39
+                    41
                   ],
                   [
                     "Novo",
@@ -87332,7 +87368,7 @@
                 "items": [
                   [
                     "ANALGESICOS NAO NARCOTICOS",
-                    75
+                    77
                   ],
                   [
                     "ANTINFLAMATORIOS ANTIREUMATICOS",
@@ -87351,14 +87387,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 219,
+            "total": 221,
             "unknown": 0,
-            "valid": 102
+            "valid": 104
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -90125,8 +90161,8 @@
       "file": "ivabradina_hydrochloride.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivabradina Hydrochloride têm 4 registros: 4 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIANGINOSOS E VASODILATADORES | 4 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ivabradina Hydrochloride têm 5 registros: 5 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIANGINOSOS E VASODILATADORES | 5 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -90134,7 +90170,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Ivabradina Hydrochloride",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
@@ -90154,21 +90190,21 @@
                 "items": [
                   [
                     "ANTIANGINOSOS E VASODILATADORES",
-                    4
+                    5
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 4,
+            "total": 5,
             "unknown": 0,
-            "valid": 4
+            "valid": 5
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -90661,8 +90697,8 @@
       "file": "ketorolac.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac têm 78 registros: 53 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINFLAMATORIOS | 49 |\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 2 |\n| Classe terapêutica | ANTIINFLAMATÓRIOS E ANTIREUMÁTICOS, NÃO ESTEROIDAIS | 2 |\n| Categoria regulatória | Similar | 28 |\n| Categoria regulatória | Genérico | 22 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 52 |\n| Composição | Associação | 1 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 4 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |\n| Empresa detentora | mais 19 itens | 34 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac têm 79 registros: 54 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINFLAMATORIOS | 49 |\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 2 |\n| Classe terapêutica | ANTIINFLAMATÓRIOS E ANTIREUMÁTICOS, NÃO ESTEROIDAIS | 2 |\n| Categoria regulatória | Similar | 28 |\n| Categoria regulatória | Genérico | 22 |\n| Categoria regulatória | Novo | 4 |\n| Composição | Monofármaco | 53 |\n| Composição | Associação | 1 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |\n| Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 4 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |\n| Empresa detentora | mais 19 itens | 34 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 54 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 54 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -90670,7 +90706,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Ketorolac",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 25,
             "dist": {
@@ -90681,12 +90717,12 @@
                     6
                   ],
                   [
-                    "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA.",
+                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
                     4
                   ],
                   [
-                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
-                    3
+                    "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA.",
+                    4
                   ],
                   [
                     "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
@@ -90779,7 +90815,7 @@
                 "items": [
                   [
                     "single",
-                    52
+                    53
                   ],
                   [
                     "combo",
@@ -90800,7 +90836,7 @@
                   ],
                   [
                     "Novo",
-                    3
+                    4
                   ]
                 ],
                 "n": 3
@@ -90824,14 +90860,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 78,
+            "total": 79,
             "unknown": 0,
-            "valid": 53
+            "valid": 54
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -93221,8 +93257,8 @@
       "file": "lenalidomida.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 12 registros: 9 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 6 |\n| Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 3 |\n| Categoria regulatória | Similar | 4 |\n| Categoria regulatória | Genérico | 4 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 9 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | 56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 1 itens | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 9 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenalidomida têm 13 registros: 10 vigente(s) e 3 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTE IMUNOSUPRESSOR | 7 |\n| Classe terapêutica | OUTROS AGENTES IMUNOSSUPRESSORES | 3 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Genérico | 4 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 10 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |\n| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 64171697000146 - ACCORD FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 1 itens | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -93241,6 +93277,10 @@
                     2
                   ],
                   [
+                    "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+                    2
+                  ],
+                  [
                     "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
                     2
                   ],
@@ -93255,10 +93295,6 @@
                   [
                     "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
                     1
-                  ],
-                  [
-                    "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
-                    1
                   ]
                 ],
                 "n": 6
@@ -93267,7 +93303,7 @@
                 "items": [
                   [
                     "single",
-                    9
+                    10
                   ]
                 ],
                 "n": 1
@@ -93276,7 +93312,7 @@
                 "items": [
                   [
                     "Similar",
-                    4
+                    5
                   ],
                   [
                     "Genérico",
@@ -93293,7 +93329,7 @@
                 "items": [
                   [
                     "AGENTE IMUNOSUPRESSOR",
-                    6
+                    7
                   ],
                   [
                     "OUTROS AGENTES IMUNOSSUPRESSORES",
@@ -93304,9 +93340,9 @@
               }
             },
             "not_marketed": 0,
-            "total": 12,
+            "total": 13,
             "unknown": 0,
-            "valid": 9
+            "valid": 10
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
@@ -93320,8 +93356,8 @@
       "file": "lenvatinib.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 6 registros: 5 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTES ANTINEOPLÁSICOS E IMUNOMODULADORES | 3 |\n| Classe terapêutica | ANTINEOPLASICO | 2 |\n| Categoria regulatória | Genérico | 2 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 5 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |\n| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Lenvatinib têm 7 registros: 6 vigente(s) e 1 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | AGENTES ANTINEOPLÁSICOS E IMUNOMODULADORES | 3 |\n| Classe terapêutica | ANTINEOPLASICO | 2 |\n| Categoria regulatória | Genérico | 3 |\n| Categoria regulatória | Similar | 2 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 6 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 2 |\n| Empresa detentora | 05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA | 2 |\n| Empresa detentora | 68949239000146 - UNITED MEDICAL LTDA | 1 |\n| Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 1 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 6 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -93329,7 +93365,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Lenvatinib",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 1,
             "dist": {
@@ -93346,15 +93382,19 @@
                   [
                     "68949239000146 - UNITED MEDICAL LTDA",
                     1
+                  ],
+                  [
+                    "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+                    1
                   ]
                 ],
-                "n": 3
+                "n": 4
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    5
+                    6
                   ]
                 ],
                 "n": 1
@@ -93363,7 +93403,7 @@
                 "items": [
                   [
                     "Genérico",
-                    2
+                    3
                   ],
                   [
                     "Similar",
@@ -93391,14 +93431,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 6,
+            "total": 7,
             "unknown": 0,
-            "valid": 5
+            "valid": 6
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -93661,8 +93701,8 @@
       "file": "levetiracetam.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levetiracetam têm 57 registros: 52 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 49 |\n| Categoria regulatória | Genérico | 26 |\n| Categoria regulatória | Similar | 19 |\n| Categoria regulatória | Novo | 7 |\n| Composição | Monofármaco | 52 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 10 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 10 |\n| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 4 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |\n| Empresa detentora | mais 14 itens | 21 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 52 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 52 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levetiracetam têm 58 registros: 53 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 50 |\n| Categoria regulatória | Genérico | 26 |\n| Categoria regulatória | Similar | 20 |\n| Categoria regulatória | Novo | 7 |\n| Composição | Monofármaco | 53 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 11 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 10 |\n| Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 4 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |\n| Empresa detentora | mais 14 itens | 21 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -93670,18 +93710,18 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Levetiracetam",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 5,
             "dist": {
               "company": {
                 "items": [
                   [
-                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
-                    10
+                    "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+                    11
                   ],
                   [
-                    "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
                     10
                   ],
                   [
@@ -93759,7 +93799,7 @@
                 "items": [
                   [
                     "single",
-                    52
+                    53
                   ]
                 ],
                 "n": 1
@@ -93772,7 +93812,7 @@
                   ],
                   [
                     "Similar",
-                    19
+                    20
                   ],
                   [
                     "Novo",
@@ -93785,21 +93825,21 @@
                 "items": [
                   [
                     "ANTICONVULSIVANTES",
-                    49
+                    50
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 57,
+            "total": 58,
             "unknown": 0,
-            "valid": 52
+            "valid": 53
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -97482,8 +97522,8 @@
       "file": "metamizole.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metamizole têm 497 registros: 171 vigente(s) e 326 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 103 |\n| Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS | 24 |\n| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS-ASSOCIACOES MEDICAMENTOSAS | 13 |\n| Classe terapêutica | ANALGESICOS | 10 |\n| Classe terapêutica | ANTIESPASMODICOS | 6 |\n| Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 6 |\n| Classe terapêutica | mais 2 itens | 8 |\n| Categoria regulatória | Similar | 101 |\n| Categoria regulatória | Genérico | 58 |\n| Categoria regulatória | Novo | 12 |\n| Composição | Associação | 92 |\n| Composição | Monofármaco | 79 |\n| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 21 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 16 |\n| Empresa detentora | 57507378000365 - EMS S/A | 10 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 8 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 7 |\n| Empresa detentora | mais 37 itens | 109 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 171 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 171 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metamizole têm 498 registros: 172 vigente(s) e 326 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 104 |\n| Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS | 24 |\n| Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS-ASSOCIACOES MEDICAMENTOSAS | 13 |\n| Classe terapêutica | ANALGESICOS | 10 |\n| Classe terapêutica | ANTIESPASMODICOS | 6 |\n| Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 6 |\n| Classe terapêutica | mais 2 itens | 8 |\n| Categoria regulatória | Similar | 102 |\n| Categoria regulatória | Genérico | 58 |\n| Categoria regulatória | Novo | 12 |\n| Composição | Associação | 92 |\n| Composição | Monofármaco | 80 |\n| Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 21 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 16 |\n| Empresa detentora | 57507378000365 - EMS S/A | 10 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 8 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 7 |\n| Empresa detentora | mais 37 itens | 110 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 172 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 172 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -97491,7 +97531,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Metamizole",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 326,
             "dist": {
@@ -97582,15 +97622,15 @@
                     3
                   ],
                   [
+                    "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+                    3
+                  ],
+                  [
                     "10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA.",
                     3
                   ],
                   [
                     "04099395000182 - SANTISA LABORATÓRIO FARMACÊUTICO S/A",
-                    2
-                  ],
-                  [
-                    "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
                     2
                   ],
                   [
@@ -97609,7 +97649,7 @@
                   ],
                   [
                     "single",
-                    79
+                    80
                   ]
                 ],
                 "n": 2
@@ -97618,7 +97658,7 @@
                 "items": [
                   [
                     "Similar",
-                    101
+                    102
                   ],
                   [
                     "Genérico",
@@ -97635,7 +97675,7 @@
                 "items": [
                   [
                     "ANALGESICOS NAO NARCOTICOS",
-                    103
+                    104
                   ],
                   [
                     "ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS",
@@ -97670,14 +97710,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 497,
+            "total": 498,
             "unknown": 0,
-            "valid": 171
+            "valid": 172
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -105174,8 +105214,8 @@
       "file": "pantoprazole.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pantoprazole têm 103 registros: 48 vigente(s) e 55 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIULCEROSOS | 18 |\n| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS SIMPLES | 15 |\n| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 13 |\n| Classe terapêutica | ANTINFLAMATORIOS | 2 |\n| Categoria regulatória | Genérico | 24 |\n| Categoria regulatória | Similar | 21 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 44 |\n| Composição | Associação | 4 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |\n| Empresa detentora | 57507378000365 - EMS S/A | 4 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | mais 21 itens | 27 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 48 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 48 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pantoprazole têm 104 registros: 49 vigente(s) e 55 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIULCEROSOS | 19 |\n| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS SIMPLES | 15 |\n| Classe terapêutica | ANTIACIDOS E ANTIULCEROSOS | 13 |\n| Classe terapêutica | ANTINFLAMATORIOS | 2 |\n| Categoria regulatória | Genérico | 25 |\n| Categoria regulatória | Similar | 21 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 45 |\n| Composição | Associação | 4 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 5 |\n| Empresa detentora | 57507378000365 - EMS S/A | 4 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 3 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | mais 22 itens | 28 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 49 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 49 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -105183,7 +105223,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Pantoprazole",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 55,
             "dist": {
@@ -105250,6 +105290,10 @@
                     1
                   ],
                   [
+                    "12424020000179 - NOVAMED FABRICAÇÃO DE PRODUTOS FARMACEUTICOS LTDA",
+                    1
+                  ],
+                  [
                     "17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA.",
                     1
                   ],
@@ -105284,20 +105328,16 @@
                   [
                     "24633934000129 - CAMBER FARMACEUTICA LTDA",
                     1
-                  ],
-                  [
-                    "61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A.",
-                    1
                   ]
                 ],
-                "n": 26,
-                "other": 1
+                "n": 27,
+                "other": 2
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    44
+                    45
                   ],
                   [
                     "combo",
@@ -105310,7 +105350,7 @@
                 "items": [
                   [
                     "Genérico",
-                    24
+                    25
                   ],
                   [
                     "Similar",
@@ -105327,7 +105367,7 @@
                 "items": [
                   [
                     "ANTIULCEROSOS",
-                    18
+                    19
                   ],
                   [
                     "ANTIACIDOS E ANTIULCEROSOS SIMPLES",
@@ -105346,14 +105386,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 103,
+            "total": 104,
             "unknown": 0,
-            "valid": 48
+            "valid": 49
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -109221,8 +109261,8 @@
       "file": "pregabalin.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 87 registros: 60 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 59 |\n| Classe terapêutica | OUTROS ANTIEPILÉTICOS | 1 |\n| Categoria regulatória | Genérico | 28 |\n| Categoria regulatória | Similar | 24 |\n| Categoria regulatória | Novo | 8 |\n| Composição | Monofármaco | 60 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 7 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 4 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 3 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 3 |\n| Empresa detentora | mais 29 itens | 40 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 60 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 60 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 88 registros: 61 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 59 |\n| Classe terapêutica | OUTROS ANTIEPILÉTICOS | 1 |\n| Categoria regulatória | Genérico | 28 |\n| Categoria regulatória | Similar | 24 |\n| Categoria regulatória | Novo | 9 |\n| Composição | Monofármaco | 61 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 7 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |\n| Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 4 |\n| Empresa detentora | 57507378000365 - EMS S/A | 3 |\n| Empresa detentora | 55980684000127 - ADIUM S.A. | 3 |\n| Empresa detentora | mais 29 itens | 40 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -109230,7 +109270,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Pregabalin",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 27,
             "dist": {
@@ -109241,12 +109281,12 @@
                     7
                   ],
                   [
-                    "62462015000129 - APSEN FARMACEUTICA S/A",
+                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
                     4
                   ],
                   [
-                    "61190096000192 - EUROFARMA LABORATORIOS S.A.",
-                    3
+                    "62462015000129 - APSEN FARMACEUTICA S/A",
+                    4
                   ],
                   [
                     "57507378000365 - EMS S/A",
@@ -109344,7 +109384,7 @@
                 "items": [
                   [
                     "single",
-                    60
+                    61
                   ]
                 ],
                 "n": 1
@@ -109361,7 +109401,7 @@
                   ],
                   [
                     "Novo",
-                    8
+                    9
                   ]
                 ],
                 "n": 3
@@ -109381,14 +109421,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 87,
+            "total": 88,
             "unknown": 0,
-            "valid": 60
+            "valid": 61
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -113765,8 +113805,8 @@
       "file": "safinamida_mesylate.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Safinamida Mesylate têm 3 registros: 3 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIPARKINSONIANOS | 3 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 3 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Safinamida Mesylate têm 4 registros: 4 vigente(s) e 0 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIPARKINSONIANOS | 4 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -113774,7 +113814,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Safinamida Mesylate",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
@@ -113794,21 +113834,21 @@
                 "items": [
                   [
                     "ANTIPARKINSONIANOS",
-                    3
+                    4
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 3,
+            "total": 4,
             "unknown": 0,
-            "valid": 3
+            "valid": 4
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -118291,8 +118331,8 @@
       "file": "tenoxicam.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenoxicam têm 37 registros: 14 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 10 |\n| Classe terapêutica | ANTINFLAMATORIOS | 4 |\n| Categoria regulatória | Genérico | 8 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 14 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |\n| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |\n| Empresa detentora | mais 4 itens | 4 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenoxicam têm 38 registros: 15 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 10 |\n| Classe terapêutica | ANTINFLAMATORIOS | 5 |\n| Categoria regulatória | Genérico | 9 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 15 |\n| Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |\n| Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |\n| Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 2 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |\n| Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |\n| Empresa detentora | mais 5 itens | 5 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -118300,7 +118340,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Tenoxicam",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 23,
             "dist": {
@@ -118339,17 +118379,21 @@
                     1
                   ],
                   [
+                    "58430828000160 - BLAU FARMACÊUTICA S.A.",
+                    1
+                  ],
+                  [
                     "11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA",
                     1
                   ]
                 ],
-                "n": 9
+                "n": 10
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    14
+                    15
                   ]
                 ],
                 "n": 1
@@ -118358,7 +118402,7 @@
                 "items": [
                   [
                     "Genérico",
-                    8
+                    9
                   ],
                   [
                     "Similar",
@@ -118379,21 +118423,21 @@
                   ],
                   [
                     "ANTINFLAMATORIOS",
-                    4
+                    5
                   ]
                 ],
                 "n": 2
               }
             },
             "not_marketed": 0,
-            "total": 37,
+            "total": 38,
             "unknown": 0,
-            "valid": 14
+            "valid": 15
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -120802,8 +120846,8 @@
       "file": "topiramate.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 39 registros: 20 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 20 |\n| Categoria regulatória | Genérico | 13 |\n| Categoria regulatória | Similar | 4 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 20 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 11 itens | 11 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 40 registros: 21 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTICONVULSIVANTES | 21 |\n| Categoria regulatória | Genérico | 14 |\n| Categoria regulatória | Similar | 4 |\n| Categoria regulatória | Novo | 3 |\n| Composição | Monofármaco | 21 |\n| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |\n| Empresa detentora | 57507378000365 - EMS S/A | 2 |\n| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |\n| Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 1 |\n| Empresa detentora | mais 12 itens | 12 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -120811,7 +120855,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Topiramate",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 19,
             "dist": {
@@ -120880,15 +120924,19 @@
                   [
                     "05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
                     1
+                  ],
+                  [
+                    "14806008000154 - MOMENTA FARMACÊUTICA LTDA.",
+                    1
                   ]
                 ],
-                "n": 16
+                "n": 17
               },
               "kind": {
                 "items": [
                   [
                     "single",
-                    20
+                    21
                   ]
                 ],
                 "n": 1
@@ -120897,7 +120945,7 @@
                 "items": [
                   [
                     "Genérico",
-                    13
+                    14
                   ],
                   [
                     "Similar",
@@ -120914,21 +120962,21 @@
                 "items": [
                   [
                     "ANTICONVULSIVANTES",
-                    20
+                    21
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 39,
+            "total": 40,
             "unknown": 0,
-            "valid": 20
+            "valid": 21
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -121432,8 +121480,8 @@
       "file": "travoprost.md",
       "action": "section",
       "before": "^## Considerações de Segurança\\b",
-      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Travoprost têm 29 registros: 10 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIGLAUCOMATOSOS | 10 |\n| Categoria regulatória | Genérico | 5 |\n| Categoria regulatória | Similar | 4 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 9 |\n| Composição | Associação | 1 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n| Empresa detentora | 57507378000365 - EMS S/A | 1 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |\n| Empresa detentora | mais 2 itens | 2 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.\n",
-      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes)",
+      "markdown": "## Resumo dos fatos dos registros no Brasil\n\nEsta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Travoprost têm 30 registros: 11 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.\n\n| Categoria | Item (como consta na ANVISA) | Registros vigentes |\n|------|------|------|\n| Classe terapêutica | ANTIGLAUCOMATOSOS | 11 |\n| Categoria regulatória | Genérico | 5 |\n| Categoria regulatória | Similar | 5 |\n| Categoria regulatória | Novo | 1 |\n| Composição | Monofármaco | 9 |\n| Composição | Associação | 2 |\n| Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |\n| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 3 |\n| Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |\n| Empresa detentora | 57507378000365 - EMS S/A | 1 |\n| Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |\n| Empresa detentora | mais 2 itens | 2 |\n\nFonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.\n",
+      "summary": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes)",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（ANVISA 治療分類、法規類別、單方／複方、持證公司的分布，只數現行有效的登記），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "Os números vêm dos dados de registro usados neste relatório e são recalculados pelo programa sempre que esses dados mudam.",
       "sources": [
@@ -121441,7 +121489,7 @@
           "title": "ANVISA — dados abertos de medicamentos",
           "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
           "drug_name": "Travoprost",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 19,
             "dist": {
@@ -121453,7 +121501,7 @@
                   ],
                   [
                     "03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A",
-                    2
+                    3
                   ],
                   [
                     "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
@@ -121486,7 +121534,7 @@
                   ],
                   [
                     "combo",
-                    1
+                    2
                   ]
                 ],
                 "n": 2
@@ -121499,7 +121547,7 @@
                   ],
                   [
                     "Similar",
-                    4
+                    5
                   ],
                   [
                     "Novo",
@@ -121512,21 +121560,21 @@
                 "items": [
                   [
                     "ANTIGLAUCOMATOSOS",
-                    10
+                    11
                   ]
                 ],
                 "n": 1
               }
             },
             "not_marketed": 0,
-            "total": 29,
+            "total": 30,
             "unknown": 0,
-            "valid": 10
+            "valid": 11
           },
           "via": "snapshots/br_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {

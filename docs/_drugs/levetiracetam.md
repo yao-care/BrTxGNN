@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 404
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 monitor_inn: "LEVETIRACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-description: "Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 57 (ativos: 52)"
+description: "Levetiracetam: nova indicação prevista, Beta-ketothiolase deficiency (nível de evidência L5). No Brasil, registros na ANVISA: 58 (ativos: 53)"
 ---
 
 # Levetiracetam
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **epilepsia visual (visual epilep
 | Nova Indicação Prevista | Beta-ketothiolase deficiency |
 | Pontuação de Previsão TxGNN | 0.9990 |
 | Nível de Evidência | L5 (para a indicação principal); L1 para o estado de mal epiléptico |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 52 de 57) |
-| Número de Registros | 57 (ativos: 52) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 58) |
+| Número de Registros | 58 (ativos: 53) |
 | Decisão Recomendada | Hold (indicação principal); Proceed with Guardrails (estado de mal epiléptico) |
 
 ---
@@ -158,7 +158,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 105730060 | ETIRA INJETÁVEL | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730064 | FRONTLEV | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 57 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 58 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -166,23 +166,23 @@ A tabela mostra até 30 registros (os ativos primeiro), de 57 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levetiracetam têm 57 registros: 52 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Levetiracetam têm 58 registros: 53 vigente(s) e 5 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTICONVULSIVANTES | 49 |
+| Classe terapêutica | ANTICONVULSIVANTES | 50 |
 | Categoria regulatória | Genérico | 26 |
-| Categoria regulatória | Similar | 19 |
+| Categoria regulatória | Similar | 20 |
 | Categoria regulatória | Novo | 7 |
-| Composição | Monofármaco | 52 |
+| Composição | Monofármaco | 53 |
+| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 11 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 10 |
-| Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 10 |
 | Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 4 |
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 4 |
 | Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 3 |
 | Empresa detentora | mais 14 itens | 21 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 52 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-levetiracetam-1 -->
 
@@ -226,7 +226,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | “Não há registros do medicamento no Brasil nos dados compilados, e a situação regulatória deve ser confirmada.” → “A situação regulatória deve ser confirmada.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 52 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

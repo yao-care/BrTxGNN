@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-12-07
+last_modified_at: 2027-01-01
 description: "Ibuprofen: nova indicação prevista, displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (nível de evidência L5). Indicação original: Não consta nos dados loc…"
 ---
 
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) |
 | Pontuação de Previsão TxGNN | 0,9974 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 102 de 219) |
-| Número de Registros | 219 (ativos: 102) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 104 de 221) |
+| Número de Registros | 221 (ativos: 104) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -112,6 +112,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 101750021 | CAPSFEN | CATALENT BRASIL LTDA. | Ativo |
 | 102350961 | IBULIV | EMS S/A | Ativo |
 | 102351435 | IBULIV | EMS S/A | Ativo |
+| 102351517 | IBUPROFENO | EMS S/A | Ativo |
 | 103700076 | IBUPRIL | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700539 | IBUPROFENO | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
 | 103700757 | IBUPROFENO | LABORATÓRIO TEUTO BRASILEIRO S/A | Ativo |
@@ -130,9 +131,8 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 105350220 | IBUPROFENO | LABORATÓRIO GLOBO SA | Ativo |
 | 105350230 | IBUPROFENO | LABORATÓRIO GLOBO SA | Ativo |
 | 105350231 | IBUGLOBO | LABORATÓRIO GLOBO SA | Ativo |
-| 105730370 | DORALIV | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 219 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 221 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -152,27 +152,27 @@ A tabela mostra até 30 registros (os ativos primeiro), de 219 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 219 registros: 102 vigente(s) e 117 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ibuprofen têm 221 registros: 104 vigente(s) e 117 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 75 |
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 77 |
 | Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 21 |
 | Classe terapêutica | ANTINFLAMATORIOS | 4 |
 | Classe terapêutica | OUTRAS PREPARAÇÕES CARDÍACAS | 1 |
 | Categoria regulatória | Similar | 53 |
-| Categoria regulatória | Genérico | 39 |
+| Categoria regulatória | Genérico | 41 |
 | Categoria regulatória | Novo | 10 |
-| Composição | Monofármaco | 98 |
+| Composição | Monofármaco | 100 |
 | Composição | Associação | 4 |
 | Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 7 |
 | Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 7 |
 | Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 7 |
 | Empresa detentora | 30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | 6 |
 | Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 5 |
-| Empresa detentora | mais 30 itens | 70 |
+| Empresa detentora | mais 31 itens | 72 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 102 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 104 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-ibuprofen-1 -->
 
@@ -210,7 +210,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Segundo os dados compilados, o ibuprofeno consta como comercializado no Brasil, com 13 registros válidos e 7 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-11-24 | Removido: “Os dados de registro são parciais, e a lista detalhada de registros não está disponível neste relatório.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 102 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 104 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

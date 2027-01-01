@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "BISOPROLOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
-last_modified_at: 2026-11-24
-description: "Bisoprolol: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 29 (ativos: 20)"
+last_modified_at: 2027-01-01
+description: "Bisoprolol: nova indicação prevista, Doença renal hipertensiva maligna (malignant hypertensive renal disease) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 21)"
 ---
 
 # Bisoprolol
@@ -50,8 +50,8 @@ mas, nos dados compilados para este relatório, há **0 ensaios clínicos** e **
 | Nova Indicação Prevista | Doença renal hipertensiva maligna (malignant hypertensive renal disease) |
 | Pontuação de Previsão TxGNN | 0,9994 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 20 de 29) |
-| Número de Registros | 29 (ativos: 20) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 21 de 30) |
+| Número de Registros | 30 (ativos: 21) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -97,6 +97,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 118190455 | HEMIFUMARATO DE BISOPROLOL | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
 | 123520284 | HEMIFUMARATO DE BISOPROLOL | RANBAXY FARMACÊUTICA LTDA | Ativo |
 | 141070652 | HEMIFUMARATO DE BISOPROLOL | PHARLAB INDÚSTRIA FARMACÊUTICA S.A. | Ativo |
+| 143810311 | HEMIFUMARATO DE BISOPROLOL | CIMED INDUSTRIA S.A | Ativo |
 | 154230368 | HEMIFUMARATO DE BISOPROLOL | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 155840673 | HEMIFUMARATO DE BISOPROLOL | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 156490004 | FUMARATO DE BISOPROLOL+ HIDROCLOROTIAZIDA | UNICHEM FARMACÊUTICA DO BRASIL LTDA | Ativo |
@@ -130,26 +131,26 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bisoprolol têm 29 registros: 20 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Bisoprolol têm 30 registros: 21 vigente(s) e 9 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | BETABLOQUEADORES SIMPLES | 16 |
+| Classe terapêutica | BETABLOQUEADORES SIMPLES | 17 |
 | Classe terapêutica | DIURETICOS ASSOCIADOS A BETABLOQUEADORES | 2 |
 | Classe terapêutica | ANTI-HIPERTENSIVOS-ASSOCIACOES MEDICAMENTOSAS | 1 |
-| Categoria regulatória | Genérico | 12 |
+| Categoria regulatória | Genérico | 13 |
 | Categoria regulatória | Similar | 5 |
 | Categoria regulatória | Novo | 3 |
-| Composição | Monofármaco | 17 |
+| Composição | Monofármaco | 18 |
 | Composição | Associação | 3 |
 | Empresa detentora | 33069212000184 - MERCK S/A | 4 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
 | Empresa detentora | 57507378000365 - EMS S/A | 2 |
 | Empresa detentora | 33078528000132 - TORRENT DO BRASIL LTDA | 2 |
 | Empresa detentora | 10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA. | 2 |
-| Empresa detentora | mais 8 itens | 8 |
+| Empresa detentora | mais 9 itens | 9 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-bisoprolol-1 -->
 
@@ -185,7 +186,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “A situação de mercado no Brasil é de medicamento comercializado, com 13 registros válidos e 7 cancelados” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-11-24 | Removido: “Os registros são parciais (a lista pode estar incompleta), e os detalhes de cada registro não constam nos dados compilados.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 1 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

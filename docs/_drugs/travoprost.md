@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 653
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 monitor_inn: "Travoprost"
 predicted_indications: ["visceral calciphylaxis", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "vascular disease", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis", "idiopathic spontaneous coronary artery dissection", "hemangioendothelioma"]
-description: "Travoprost: nova indicação prevista, Calcifilaxia visceral (visceral calciphylaxis) (nível de evidência L5). No Brasil, registros na ANVISA: 29 (ativos: 10)"
+description: "Travoprost: nova indicação prevista, Calcifilaxia visceral (visceral calciphylaxis) (nível de evidência L5). No Brasil, registros na ANVISA: 30 (ativos: 11)"
 ---
 
 # Travoprost
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **calcifilaxia visceral (visceral
 | Nova Indicação Prevista | Calcifilaxia visceral (visceral calciphylaxis) |
 | Pontuação de Previsão TxGNN | 1.0000 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 10 de 29) |
-| Número de Registros | 29 (ativos: 10) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 11 de 30) |
+| Número de Registros | 30 (ativos: 11) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -110,6 +110,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 118190325 | TRAVOPROSTA | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
 | 154230209 | TRAVOPROSTA | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 154230213 | TRAVOPTIC | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
+| 154230375 | DUO TRAVOPTIC | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 183260249 | TRAVOPROSTA | SANOFI MEDLEY FARMACÊUTICA LTDA. | Ativo |
 | 100230244 | TRAVATAN | ALCON LABORATÓRIOS DO BRASIL LTDA. | Cancelado |
 | 100230266 | DUO-TRAVATAN | ALCON LABORATÓRIOS DO BRASIL LTDA. | Cancelado |
@@ -137,24 +138,24 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Travoprost têm 29 registros: 10 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Travoprost têm 30 registros: 11 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTIGLAUCOMATOSOS | 10 |
+| Classe terapêutica | ANTIGLAUCOMATOSOS | 11 |
 | Categoria regulatória | Genérico | 5 |
-| Categoria regulatória | Similar | 4 |
+| Categoria regulatória | Similar | 5 |
 | Categoria regulatória | Novo | 1 |
 | Composição | Monofármaco | 9 |
-| Composição | Associação | 1 |
+| Composição | Associação | 2 |
 | Empresa detentora | 45992062000165 - GERMED FARMACEUTICA LTDA | 3 |
-| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
+| Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 3 |
 | Empresa detentora | 56994502000130 - NOVARTIS BIOCIENCIAS S.A | 1 |
 | Empresa detentora | 57507378000365 - EMS S/A | 1 |
 | Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 1 |
 | Empresa detentora | mais 2 itens | 2 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 10 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 11 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-travoprost-1 -->
 
@@ -198,7 +199,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 3
 monitor_inn: "Ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 description: "Ketorolac: nova indicação prevista, Transtorno de cefaleia (headache disorder) (nível de evidência L1). No Brasil, registros na ANVISA: 77 (ativos: 52)"
 ---
 
@@ -50,8 +50,8 @@ atualmente com **16 ensaios clínicos** e **18 publicações** apoiando esta dir
 | Nova Indicação Prevista | Transtorno de cefaleia (headache disorder) |
 | Pontuação de Previsão TxGNN | 0,9943 |
 | Nível de Evidência | L1 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 53 de 78) |
-| Número de Registros | 78 (ativos: 53) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 54 de 79) |
+| Número de Registros | 79 (ativos: 54) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 ## Por que Esta Previsão é Razoável?
@@ -122,6 +122,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 |------|------|------|------|
 | 100431476 | TROMETAMOL CETOROLACO | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431488 | VÓRIC | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100431625 | VÓRIC BOLSA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 101470046 | ACULAR | ALLERGAN PRODUTOS FARMACÊUTICOS LTDA | Ativo |
 | 101550252 | INSTANTI SL | MARJAN INDÚSTRIA E COMÉRCIO LTDA | Ativo |
 | 102351200 | TROMETAMOL CETOROLACO | EMS S/A | Ativo |
@@ -149,9 +150,8 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 105831047 | KETHOL | GERMED FARMACEUTICA LTDA | Ativo |
 | 113430198 | TROMETAMOL CETOROLACO | HIPOLABOR FARMACEUTICA LTDA | Ativo |
 | 114620044 | MYTRO | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
-| 114620050 | TROMETAMOL CETOROLACO | MYRALIS INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 78 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 79 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -159,7 +159,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 78 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac têm 78 registros: 53 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Ketorolac têm 79 registros: 54 vigente(s) e 25 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -168,17 +168,17 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | ANTIINFLAMATÓRIOS E ANTIREUMÁTICOS, NÃO ESTEROIDAIS | 2 |
 | Categoria regulatória | Similar | 28 |
 | Categoria regulatória | Genérico | 22 |
-| Categoria regulatória | Novo | 3 |
-| Composição | Monofármaco | 52 |
+| Categoria regulatória | Novo | 4 |
+| Composição | Monofármaco | 53 |
 | Composição | Associação | 1 |
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 6 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
 | Empresa detentora | 44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. | 4 |
-| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 3 |
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 3 |
 | Empresa detentora | mais 19 itens | 34 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 53 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 54 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-ketorolac-1 -->
 
@@ -217,7 +217,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-10-31 | Removido: “: os do indicam apenas um registro cancelado, embora existam” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 54 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

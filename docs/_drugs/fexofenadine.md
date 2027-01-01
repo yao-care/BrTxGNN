@@ -6,7 +6,7 @@ nav_order: 316
 drugbank_id: DB00950
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 description: "Fexofenadine: nova indicação prevista, Conjuntivite da rosácea (rosacea conjunctivitis) (nível de evidência L5). Indicação original: Anti-histamínicos sistêmicos"
 monitor_inn: "Fexofenadine"
 predicted_indications: ["rosacea conjunctivitis"]
@@ -51,8 +51,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Conjuntivite da rosácea (rosacea conjunctivitis) |
 | Pontuação de Previsão TxGNN | 0,9985 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 37 de 64) |
-| Número de Registros | 64 (ativos: 37) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 38 de 65) |
+| Número de Registros | 65 (ativos: 38) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -116,6 +116,7 @@ Principais registros:
 | 104810147 | FEXX | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 105831010 | CLORIDRATO DE FEXOFENADINA | GERMED FARMACEUTICA LTDA | Ativo |
 | 105831021 | CLORIDRATO DE FEXOFENADINA + CLORIDRATO DE PSEUDOEFEDRINA | GERMED FARMACEUTICA LTDA | Ativo |
+| 106890219 | ZALERTYM | KLEY HERTZ FARMACEUTICA S.A | Ativo |
 | 118190293 | CLORIDRATO DE FEXOFENADINA | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
 | 118190294 | CLORIDRATO DE FEXOFENADINA | MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEU | Ativo |
 | 123520142 | CLORIDRATO DE FEXOFENADINA | RANBAXY FARMACÊUTICA LTDA | Ativo |
@@ -127,9 +128,8 @@ Principais registros:
 | 155840712 | CLORIDRATO DE FEXOFENADINA | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 155840731 | DESRINITE | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 156490006 | CLORIDRATO DE FEXOFENADINA | UNICHEM FARMACÊUTICA DO BRASIL LTDA | Ativo |
-| 167730630 | CLORIDRATO DE FEXOFENADINA | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 64 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 65 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -137,26 +137,26 @@ A tabela mostra até 30 registros (os ativos primeiro), de 64 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fexofenadine têm 64 registros: 37 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Fexofenadine têm 65 registros: 38 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 31 |
+| Classe terapêutica | ANTI-HISTAMINICOS SISTEMICOS | 32 |
 | Classe terapêutica | ANTI-HISTAMÍNICOS PARA USO SISTÊMICO | 5 |
 | Classe terapêutica | DESCONGESTIONANTES NASAIS SISTEMICOS | 1 |
+| Categoria regulatória | Similar | 18 |
 | Categoria regulatória | Genérico | 18 |
-| Categoria regulatória | Similar | 17 |
 | Categoria regulatória | Novo | 2 |
-| Composição | Monofármaco | 32 |
+| Composição | Monofármaco | 33 |
 | Composição | Associação | 5 |
 | Empresa detentora | 57507378000365 - EMS S/A | 6 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 4 |
 | Empresa detentora | 02814497000107 - CIMED INDUSTRIA S.A | 3 |
 | Empresa detentora | 05044984000126 - LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | 3 |
-| Empresa detentora | mais 10 itens | 17 |
+| Empresa detentora | mais 11 itens | 18 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 37 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 38 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-fexofenadine-1 -->
 
@@ -208,7 +208,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “Além disso, não há registro válido da fexofenadina no Brasil (todos os 20 estão cancelados), e a via oral sistêmica é pouco adequada para do” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “dado que não há registro válido” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 37 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 38 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 1 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

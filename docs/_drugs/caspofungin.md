@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 200
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Caspofungin: nova indicação prevista, Anormalidade da secreção de gastrina (gastrin secretion abnormality) (nível de evidência L5). Indicação original: Antifúngicos (ANTI-FUNGICOS)"
 monitor_inn: "caspofungin"
 predicted_indications: ["gastrin secretion abnormality"]
@@ -50,8 +50,8 @@ mas atualmente há **0 ensaios clínicos** e **0 publicações** apoiando esta d
 | Nova Indicação Prevista | Anormalidade da secreção de gastrina (gastrin secretion abnormality) |
 | Pontuação de Previsão TxGNN | 0,9944 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 4 de 6) |
-| Número de Registros | 6 (ativos: 4) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 5 de 7) |
+| Número de Registros | 7 (ativos: 5) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -96,6 +96,7 @@ O medicamento está comercializado no Brasil: há registros válidos e cancelado
 |------|------|------|------|
 | 100431107 | ACETATO DE CASPOFUNGINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431156 | BERK | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 116370239 | ACETATO DE CASPOFUNGINA | BLAU FARMACÊUTICA S.A. | Ativo |
 | 151430075 | ACETATO DE CASPOFUNGINA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 151430076 | KAZFONA | DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | Ativo |
 | 100290033 | CANCIDAS | ORGANON FARMACÊUTICA LTDA. | Cancelado |
@@ -107,18 +108,19 @@ O medicamento está comercializado no Brasil: há registros válidos e cancelado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 6 registros: 4 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Caspofungin têm 7 registros: 5 vigente(s) e 2 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTI-FUNGICOS | 4 |
-| Categoria regulatória | Genérico | 2 |
+| Classe terapêutica | ANTI-FUNGICOS | 5 |
+| Categoria regulatória | Genérico | 3 |
 | Categoria regulatória | Similar | 2 |
-| Composição | Monofármaco | 4 |
+| Composição | Monofármaco | 5 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 2 |
 | Empresa detentora | 03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA | 2 |
+| Empresa detentora | 58430828000160 - BLAU FARMACÊUTICA S.A. | 1 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 4 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 5 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-caspofungin-1 -->
 
@@ -170,7 +172,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “já que não há registro válido no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | “5 dos 5 registros são válidos” → “há registros válidos e cancelados (números atualizados no resumo rápido)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

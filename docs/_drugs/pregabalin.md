@@ -5,10 +5,10 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 548
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 monitor_inn: "PREGABALIN"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
-description: "Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 87 (ativos: 60)"
+description: "Pregabalin: nova indicação prevista, Tendinite (tendinitis) (nível de evidência L5). No Brasil, registros na ANVISA: 88 (ativos: 61)"
 ---
 
 # Pregabalin
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **tendinite (tendinitis)**, mas, 
 | Nova Indicação Prevista | Tendinite (tendinitis) |
 | Pontuação de Previsão TxGNN | 0.9971 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 60 de 87) |
-| Número de Registros | 87 (ativos: 60) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 61 de 88) |
+| Número de Registros | 88 (ativos: 61) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -111,6 +111,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 100431306 | PREGABALINA | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431318 | LIMIAR | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100431412 | MOBALE | EUROFARMA LABORATORIOS S.A. | Ativo |
+| 100431626 | LIMIAR XR | EUROFARMA LABORATORIOS S.A. | Ativo |
 | 100470664 | PREGABALINA | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 100630300 | PREGABALINA | INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
 | 101180619 | INSIT | APSEN FARMACEUTICA S/A | Ativo |
@@ -136,9 +137,8 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 105730109 | PREGABALINA | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730457 | DORENE | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 | 105730464 | DORENE TABS | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
-| 105730716 | PREGABALINA | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 87 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 88 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -146,7 +146,7 @@ A tabela mostra até 30 registros (os ativos primeiro), de 87 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 87 registros: 60 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Pregabalin têm 88 registros: 61 vigente(s) e 27 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
@@ -154,16 +154,16 @@ Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos d
 | Classe terapêutica | OUTROS ANTIEPILÉTICOS | 1 |
 | Categoria regulatória | Genérico | 28 |
 | Categoria regulatória | Similar | 24 |
-| Categoria regulatória | Novo | 8 |
-| Composição | Monofármaco | 60 |
+| Categoria regulatória | Novo | 9 |
+| Composição | Monofármaco | 61 |
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 7 |
+| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 4 |
 | Empresa detentora | 62462015000129 - APSEN FARMACEUTICA S/A | 4 |
-| Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
 | Empresa detentora | 57507378000365 - EMS S/A | 3 |
 | Empresa detentora | 55980684000127 - ADIUM S.A. | 3 |
 | Empresa detentora | mais 29 itens | 40 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 60 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 61 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-pregabalin-1 -->
 
@@ -216,7 +216,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 |------|------|------|------|
 | 2026-11-06 | Removido: “e a ausência de registro no Brasil limita o acesso” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-06 | Removido: “já que o fármaco não tem registro no Brasil” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 60 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

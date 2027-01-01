@@ -5,7 +5,7 @@ parent: Apenas Predição do Modelo (L5)
 nav_order: 647
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2027-01-01
 description: "Topiramate: nova indicação prevista, Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm) (nível de evidência L5). Indicação original: Anticonvulsivantes"
 monitor_inn: "TOPIRAMATE"
 predicted_indications: ["trigeminal nerve neoplasm"]
@@ -51,8 +51,8 @@ O modelo TxGNN prevê que pode ser eficaz para **neoplasma do nervo trigêmeo (t
 | Nova Indicação Prevista | Neoplasma do nervo trigêmeo (trigeminal nerve neoplasm) |
 | Pontuação de Previsão TxGNN | 0,9970 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 20 de 39) |
-| Número de Registros | 39 (ativos: 20) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 21 de 40) |
+| Número de Registros | 40 (ativos: 21) |
 | Decisão Recomendada | Hold |
 
 ---
@@ -121,6 +121,7 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 155840597 | TOPIRAMATO | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
 | 156510031 | TOPIRAMATO | ZYDUS NIKKHO FARMACÊUTICA LTDA | Ativo |
 | 167730642 | TOPIRAMATO | LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA | Ativo |
+| 194270123 | TOPIRAMATO | MOMENTA FARMACÊUTICA LTDA. | Ativo |
 | 100430950 | TOPIRAMATO (PORT 344/98 LISTA C1) | EUROFARMA LABORATORIOS S.A. | Cancelado |
 | 100470413 | TOPTIL | SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
 | 101810620 | TOPIRAMATO | MEDLEY INDÚSTRIA FARMACÊUTICA LTDA | Cancelado |
@@ -130,9 +131,8 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 | 103720275 | ÓPERA | SUPERA FARMA LABORATÓRIOS S.A | Cancelado |
 | 104971486 | TOPIRAMATO | UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | Cancelado |
 | 105730387 | TOPIRAMATO | ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | Cancelado |
-| 105830433 | TOPIRAMATO (PORT.344/98 - LISTA C1) | GERMED FARMACEUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 39 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 40 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -154,23 +154,23 @@ A tabela mostra até 30 registros (os ativos primeiro), de 39 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 39 registros: 20 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Topiramate têm 40 registros: 21 vigente(s) e 19 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANTICONVULSIVANTES | 20 |
-| Categoria regulatória | Genérico | 13 |
+| Classe terapêutica | ANTICONVULSIVANTES | 21 |
+| Categoria regulatória | Genérico | 14 |
 | Categoria regulatória | Similar | 4 |
 | Categoria regulatória | Novo | 3 |
-| Composição | Monofármaco | 20 |
+| Composição | Monofármaco | 21 |
 | Empresa detentora | 61190096000192 - EUROFARMA LABORATORIOS S.A. | 3 |
 | Empresa detentora | 57507378000365 - EMS S/A | 2 |
 | Empresa detentora | 60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A | 2 |
 | Empresa detentora | 61230314000175 - LIBBS FARMACÊUTICA LTDA | 1 |
 | Empresa detentora | 61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA | 1 |
-| Empresa detentora | mais 11 itens | 11 |
+| Empresa detentora | mais 12 itens | 12 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 20 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 21 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-topiramate-1 -->
 
@@ -229,7 +229,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-06 | Removido: “(o medicamento está comercializado, com 20 registros válidos)” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-19 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-24 | Removido: “Há outros 15 registros cancelados (por exemplo, Toduze, Ritop, Têmpora e Vidmax), todos com a mesma indicação.” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 20 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 7 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

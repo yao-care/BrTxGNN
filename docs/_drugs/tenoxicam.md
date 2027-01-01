@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Tenoxicam"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "headache disorder", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "trigeminal autonomic cephalalgia", "alopecia"]
-last_modified_at: 2026-11-24
-description: "Tenoxicam: nova indicação prevista, Brachydactyly-syndactyly syndrome (nível de evidência L5). No Brasil, registros na ANVISA: 37 (ativos: 14)"
+last_modified_at: 2027-01-01
+description: "Tenoxicam: nova indicação prevista, Brachydactyly-syndactyly syndrome (nível de evidência L5). No Brasil, registros na ANVISA: 38 (ativos: 15)"
 ---
 
 # Tenoxicam
@@ -49,8 +49,8 @@ O modelo TxGNN prevê que pode ser eficaz para **distúrbio de cefaleia (headach
 | Nova Indicação Prevista | Brachydactyly-syndactyly syndrome |
 | Pontuação de Previsão TxGNN | 0.9980 |
 | Nível de Evidência | L5 |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 14 de 37) |
-| Número de Registros | 37 (ativos: 14) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 15 de 38) |
+| Número de Registros | 38 (ativos: 15) |
 | Decisão Recomendada | Proceed with Guardrails |
 
 > Observação: a previsão em primeiro lugar no ranking do modelo (síndrome de braquidactilia-sindactilia) não tem nenhuma evidência e nenhum mecanismo plausível. Por isso, este relatório avalia a previsão mais bem sustentada, o distúrbio de cefaleia (3ª posição), que é a única com um ensaio clínico direto.
@@ -107,6 +107,7 @@ Nenhum traz texto de indicação aprovada nem forma farmacêutica nos dados comp
 | 109170094 | TENOXICAM | MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | Ativo |
 | 115600188 | TILONAX | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
 | 115600231 | TENOXICAM | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Ativo |
+| 116370238 | TENOXICAM | BLAU FARMACÊUTICA S.A. | Ativo |
 | 154230215 | TENOXICAM | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 154230346 | TITENIL | GEOLAB INDÚSTRIA FARMACÊUTICA S/A | Ativo |
 | 155840092 | TENOXICAM | BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | Ativo |
@@ -127,9 +128,8 @@ Nenhum traz texto de indicação aprovada nem forma farmacêutica nos dados comp
 | 115600044 | TILONAX | CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | Cancelado |
 | 116540064 | TENOBIO | BIOFARMA FARMACÊUTICA LTDA | Cancelado |
 | 123520034 | TENOXICAM | RANBAXY FARMACÊUTICA LTDA | Cancelado |
-| 123520092 | TENOXICAM | RANBAXY FARMACÊUTICA LTDA | Cancelado |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 38 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -143,24 +143,24 @@ A tabela mostra até 30 registros (os ativos primeiro), de 37 registros nos dado
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenoxicam têm 37 registros: 14 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Tenoxicam têm 38 registros: 15 vigente(s) e 23 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
 | Classe terapêutica | ANTINFLAMATORIOS ANTIREUMATICOS | 10 |
-| Classe terapêutica | ANTINFLAMATORIOS | 4 |
-| Categoria regulatória | Genérico | 8 |
+| Classe terapêutica | ANTINFLAMATORIOS | 5 |
+| Categoria regulatória | Genérico | 9 |
 | Categoria regulatória | Similar | 5 |
 | Categoria regulatória | Novo | 1 |
-| Composição | Monofármaco | 14 |
+| Composição | Monofármaco | 15 |
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 2 |
 | Empresa detentora | 17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA. | 2 |
 | Empresa detentora | 17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA | 2 |
 | Empresa detentora | 03485572000104 - GEOLAB INDÚSTRIA FARMACÊUTICA S/A | 2 |
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 2 |
-| Empresa detentora | mais 4 itens | 4 |
+| Empresa detentora | mais 5 itens | 5 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 14 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 15 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-tenoxicam-1 -->
 
@@ -195,7 +195,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | Data da verificação | Item | Ação | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Removido: “Foram listados 5 dos pelo menos 20 registros localizados (a lista pode estar incompleta).” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 14 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 1 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

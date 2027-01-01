@@ -6,7 +6,7 @@ nav_order: 446
 drugbank_id: DB04817
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 description: "Metamizole: nova indicação prevista, Artrite Reumatoide (Rheumatoid Arthritis) (nível de evidência L5). Indicação original: Analgésicos não narcóticos"
 monitor_inn: "Metamizole"
 predicted_indications: ["rheumatoid arthritis", "migraine disorder", "exostosis", "migraine with brainstem aura", "gout", "antithrombin deficiency type 2", "brachydactyly-syndactyly syndrome", "tendinitis", "factor 5 excess with spontaneous thrombosis"]
@@ -50,8 +50,8 @@ O modelo TxGNN prevê que pode ser eficaz para **Artrite Reumatoide (Rheumatoid 
 | Nova Indicação Prevista | Artrite Reumatoide (Rheumatoid Arthritis) |
 | Pontuação de Previsão TxGNN | 0,9978 |
 | Nível de Evidência | L5 (apenas previsão do modelo, sem estudos de eficácia reais) |
-| Situação no Mercado Brasileiro | Comercializado (registros ativos: 171 de 497) |
-| Número de Registros | 497 (ativos: 171) |
+| Situação no Mercado Brasileiro | Comercializado (registros ativos: 172 de 498) |
+| Número de Registros | 498 (ativos: 172) |
 | Decisão Recomendada | Hold |
 
 ## Por que Esta Previsão é Razoável?
@@ -121,12 +121,12 @@ Há registros válidos e cancelados (números atualizados no resumo rápido).
 | 103870076 | DIPIRONA MONOIDRATADA | HYPOFARMA - INSTITUTO DE HYPODERMIA E FARMÁCIA LTD | Ativo |
 | 103920101 | DORALEX | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 103920237 | DIPIRONA MONOIDRATADA | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
+| 103920253 | DIPIVIL | VITAMEDIC INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 104810010 | DORFEBRIL | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 104810122 | SUALIV | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 | 104810133 | RELAXMED | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
-| 104810162 | DIPIRONA MONOIDRATADA | 1FARMA INDUSTRIA FARMACEUTICA LTDA | Ativo |
 
-A tabela mostra até 30 registros (os ativos primeiro), de 497 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
+A tabela mostra até 30 registros (os ativos primeiro), de 498 registros nos dados. A lista completa está na consulta de medicamentos da ANVISA (https://consultas.anvisa.gov.br/#/medicamentos/).
 
 <!-- licenses:end -->
 
@@ -140,30 +140,30 @@ A tabela mostra até 30 registros (os ativos primeiro), de 497 registros nos dad
 
 ## Resumo dos fatos dos registros no Brasil
 
-Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metamizole têm 497 registros: 171 vigente(s) e 326 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
+Esta tabela é gerada pelo programa a partir dos dados abertos de medicamentos da ANVISA usados neste relatório. Os dados de Metamizole têm 498 registros: 172 vigente(s) e 326 cancelado(s). Os números da tabela contam apenas os registros vigentes, e o texto da coluna de itens é transcrito da ANVISA, sem tradução.
 
 | Categoria | Item (como consta na ANVISA) | Registros vigentes |
 |------|------|------|
-| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 103 |
+| Classe terapêutica | ANALGESICOS NAO NARCOTICOS | 104 |
 | Classe terapêutica | ANTIESPASMODICOS E ANTICOLINERGICOS-ASSOC MEDICAMENTOSAS | 24 |
 | Classe terapêutica | RELAXANTES MUSCULARES CENTRAIS-ASSOCIACOES MEDICAMENTOSAS | 13 |
 | Classe terapêutica | ANALGESICOS | 10 |
 | Classe terapêutica | ANTIESPASMODICOS | 6 |
 | Classe terapêutica | PRODUTOS PARA TERAPIA SINTOMATICA DA GRIPE | 6 |
 | Classe terapêutica | mais 2 itens | 8 |
-| Categoria regulatória | Similar | 101 |
+| Categoria regulatória | Similar | 102 |
 | Categoria regulatória | Genérico | 58 |
 | Categoria regulatória | Novo | 12 |
 | Composição | Associação | 92 |
-| Composição | Monofármaco | 79 |
+| Composição | Monofármaco | 80 |
 | Empresa detentora | 61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. | 21 |
 | Empresa detentora | 05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A | 16 |
 | Empresa detentora | 57507378000365 - EMS S/A | 10 |
 | Empresa detentora | 17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A | 8 |
 | Empresa detentora | 60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A | 7 |
-| Empresa detentora | mais 37 itens | 109 |
+| Empresa detentora | mais 37 itens | 110 |
 
-Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 171 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2026-12-25.
+Fonte: dados abertos de medicamentos da ANVISA, conforme os dados usados neste relatório; contagem sobre 172 registros vigentes. O programa recalcula esta tabela sempre que os dados de registro mudam. Consultado em 2027-01-01.
 
 <!-- review:end br-lf-20261225-metamizole-1 -->
 
@@ -207,7 +207,7 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-11-24 | “Todos os 20 registros constam como válidos.” → “Há registros válidos e cancelados (números atualizados no resumo rápido).” | Corrigido (revisado em 2026-11-24; versão anterior guardada no registro) | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-11-24 | Removido: “Abaixo, os 5 principais:” | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-01 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da base de dados ChEMBL | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803) |
-| 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 171 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 172 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 

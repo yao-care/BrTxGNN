@@ -17,8 +17,8 @@
   "drugs_none_current": 7,
   "drugs_without_data": 53,
   "drugs_partial": 0,
-  "items_total": 21101,
-  "items_current": 7710
+  "items_total": 21126,
+  "items_current": 7735
  },
  "reviews": {
   "records": 3217,
@@ -37,6 +37,15 @@
  },
  "top_licensed": [
   {
+   "t": "Metamizole",
+   "u": "/drugs/metamizole/",
+   "l": "L5",
+   "lt": 498,
+   "lv": 172,
+   "r": 5,
+   "i": "rheumatoid arthritis"
+  },
+  {
    "t": "Betamethasone",
    "u": "/drugs/betamethasone/",
    "l": "L4",
@@ -44,15 +53,6 @@
    "lv": 171,
    "r": 3,
    "i": "Mucinose folicular"
-  },
-  {
-   "t": "Metamizole",
-   "u": "/drugs/metamizole/",
-   "l": "L5",
-   "lt": 497,
-   "lv": 171,
-   "r": 5,
-   "i": "rheumatoid arthritis"
   },
   {
    "t": "Amoxicillin",
@@ -64,6 +64,15 @@
    "i": "síndrome de hiperviscosidade policlonal"
   },
   {
+   "t": "Ibuprofen",
+   "u": "/drugs/ibuprofen/",
+   "l": "L5",
+   "lt": 221,
+   "lv": 104,
+   "r": 5,
+   "i": "displasia acromesomélica tipo Hunter-Thompson"
+  },
+  {
    "t": "Diclofenac",
    "u": "/drugs/diclofenac/",
    "l": "L5",
@@ -71,15 +80,6 @@
    "lv": 102,
    "r": 5,
    "i": "Hipotricose simples do couro cabeludo"
-  },
-  {
-   "t": "Ibuprofen",
-   "u": "/drugs/ibuprofen/",
-   "l": "L5",
-   "lt": 219,
-   "lv": 102,
-   "r": 5,
-   "i": "displasia acromesomélica tipo Hunter-Thompson"
   },
   {
    "t": "Dexamethasone",
@@ -94,8 +94,8 @@
    "t": "Dexchlorpheniramine",
    "u": "/drugs/dexchlorpheniramine/",
    "l": "N/A",
-   "lt": 192,
-   "lv": 80,
+   "lt": 193,
+   "lv": 81,
    "r": 2,
    "i": ""
   },
@@ -198,8 +198,8 @@
    "t": "Lenalidomida",
    "u": "/drugs/lenalidomida/",
    "l": "L1",
-   "lt": 12,
-   "lv": 9,
+   "lt": 13,
+   "lv": 10,
    "r": 10,
    "i": "Leucemia mieloide"
   },
@@ -235,8 +235,8 @@
   "t": "Ketorolac",
   "u": "/drugs/ketorolac/",
   "l": "L1",
-  "lt": 78,
-  "lv": 53,
+  "lt": 79,
+  "lv": 54,
   "r": 4,
   "i": "Transtorno de cefaleia"
  },
@@ -248,15 +248,123 @@
    "d": "2027-01-01"
   },
   {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 11 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Topiramate",
+   "u": "/drugs/topiramate/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Tenoxicam",
+   "u": "/drugs/tenoxicam/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 15 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Safinamida Mesylate",
+   "u": "/drugs/safinamida-mesylate/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Pregabalin",
+   "u": "/drugs/pregabalin/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 61 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Pantoprazole",
+   "u": "/drugs/pantoprazole/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 49 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Metamizole",
+   "u": "/drugs/metamizole/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 172 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Levetiracetam",
+   "u": "/drugs/levetiracetam/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 53 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Lenvatinib",
+   "u": "/drugs/lenvatinib/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 6 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
    "t": "Lenalidomida",
    "u": "/drugs/lenalidomida/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 9 registros vigentes)",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 10 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Ketorolac",
+   "u": "/drugs/ketorolac/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 54 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Ivabradina Hydrochloride",
+   "u": "/drugs/ivabradina-hydrochloride/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Ibuprofen",
+   "u": "/drugs/ibuprofen/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 104 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Fexofenadine",
+   "u": "/drugs/fexofenadine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 38 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Empagliflozin",
+   "u": "/drugs/empagliflozin/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 35 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Dexchlorpheniramine",
+   "u": "/drugs/dexchlorpheniramine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 81 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Desloratadine",
+   "u": "/drugs/desloratadine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 57 registros vigentes)",
    "d": "2027-01-01"
   },
   {
    "t": "Cyclosporine",
    "u": "/drugs/cyclosporine/",
-   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 4 registros vigentes)",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Cyclobenzaprine",
+   "u": "/drugs/cyclobenzaprine/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 34 registros vigentes)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Cladribina",
+   "u": "/drugs/cladribina/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 3 registros vigentes)",
    "d": "2027-01-01"
   },
   {
@@ -266,124 +374,16 @@
    "d": "2027-01-01"
   },
   {
-   "t": "Zolpidem Hemitartrate",
-   "u": "/drugs/zolpidem-hemitartrate/",
-   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
+   "t": "Caspofungin",
+   "u": "/drugs/caspofungin/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 5 registros vigentes)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Ziprasidona Monohydrate Hydrochloride",
-   "u": "/drugs/ziprasidona-monohydrate-hydrochloride/",
-   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Oxide",
-   "u": "/drugs/zinc-oxide/",
-   "s": "Ensaios registrados no Brasil: 4 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zidovudina",
-   "u": "/drugs/zidovudina/",
-   "s": "Ensaios registrados no Brasil: 10 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "Ensaios registrados no Brasil: 9 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Warfarin Sodium",
-   "u": "/drugs/warfarin-sodium/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Volanesorsen",
-   "u": "/drugs/volanesorsen/",
-   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamina E",
-   "u": "/drugs/vitamina-e/",
-   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamina B1",
-   "u": "/drugs/vitamina-b1/",
-   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamina A",
-   "u": "/drugs/vitamina-a/",
-   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "Ensaios registrados no Brasil: 3 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vinorelbina",
-   "u": "/drugs/vinorelbina/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vincristine Sulfate",
-   "u": "/drugs/vincristine-sulfate/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "Ensaios registrados no Brasil: 5 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "Ensaios registrados no Brasil: 2 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vareniclina Tartrate",
-   "u": "/drugs/vareniclina-tartrate/",
-   "s": "Ensaios registrados no Brasil: 6 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa)",
-   "d": "2026-12-25"
+   "t": "Bisoprolol",
+   "u": "/drugs/bisoprolol/",
+   "s": "Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 21 registros vigentes)",
+   "d": "2027-01-01"
   }
  ],
  "recent_licence_reviews": [
