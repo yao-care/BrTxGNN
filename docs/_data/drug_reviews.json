@@ -199704,6 +199704,46 @@
       ],
       "checked": "2026-12-25",
       "method": "scripts/build_local_trials.py（.claude/local_trials_lib.py，2026-12-25 建）"
+    },
+    {
+      "id": "br-lic-20270101-fulvestranto-1",
+      "drug": "fulvestranto",
+      "file": "fulvestranto.md",
+      "action": "correct",
+      "claim": "Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.",
+      "replacement": "A tabela acima é gerada por programa a partir dos dados abertos de medicamentos da ANVISA e lista os registros contidos nesses dados; o número e a situação atuais estão no resumo rápido desta página.",
+      "note": "Removido: a contagem fixa (21 registros, 18 válidos e 3 cancelados) e a afirmação de que só constariam 5 vieram do relatório escrito antes de a tabela de registros passar a ser gerada por programa; esses números ficam desatualizados a cada atualização da ANVISA e a tabela já lista todos os registros contidos nos dados.",
+      "finding": "每週許可證排程 2026-12-28、2027-01-01 都停在這頁：ANVISA 資料更新後本句寫死的張數跟事實層（22 筆，19 válidos／3 cancelados）相反，checker M3 擋下整頁、頁面還原，gate 再報「許可證資訊跟快照不一致」。照 2026-12-01「正文寫死的許可證狀態改成不寫死」的做法改成不寫數字。",
+      "sources": [
+        {
+          "title": "ANVISA – Dados abertos de medicamentos",
+          "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "checked": "2027-01-01",
+      "summary": "“Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.” → 不寫死張數，指向快速總覽與程式產生的登記表",
+      "method": "2027-01-01：對照證據包 tfda.records 與 snapshots/br_licenses.json.gz 事實層；checker M3 擋下的句子"
+    },
+    {
+      "id": "br-lic-20270101-fulvestranto-2",
+      "drug": "fulvestranto",
+      "file": "fulvestranto.md",
+      "action": "correct",
+      "claim": "Fulvestranto é um degradador seletivo do receptor de estrogênio (SERD), com 21 registros no Brasil.",
+      "replacement": "Fulvestranto é um degradador seletivo do receptor de estrogênio (SERD); o número de registros no Brasil está no resumo rápido desta página.",
+      "note": "Removido apenas o número fixo de registros, que muda a cada atualização dos dados abertos da ANVISA; o restante da frase não foi alterado.",
+      "finding": "同上：scripts/rewrite_license_counts.py 把這句列為 ambiguous（判斷不了、不改），張數一變就跟事實層不符。",
+      "sources": [
+        {
+          "title": "ANVISA – Dados abertos de medicamentos",
+          "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "checked": "2027-01-01",
+      "summary": "“…com 21 registros no Brasil.” → 不寫死張數，指向快速總覽",
+      "method": "2027-01-01：scripts/rewrite_license_counts.py --list 列出的 ambiguous 句，逐句對照事實層"
     }
   ]
 }

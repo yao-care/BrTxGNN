@@ -39,8 +39,14 @@ Nível de evidência: **L4** | Indicações previstas: **10**
 
 ## Resumo em Uma Frase
 
-Fulvestranto é um degradador seletivo do receptor de estrogênio (SERD), com 21 registros no Brasil.
+Fulvestranto é um degradador seletivo do receptor de estrogênio (SERD); o número de registros no Brasil está no resumo rápido desta página.
 O modelo TxGNN prevê que pode ser eficaz para **Infecção por HIV (HIV infectious disease)**, mas há apenas **0 ensaios clínicos** e **2 publicações** relacionadas, sendo apenas uma delas (um estudo pré-clínico in vitro) diretamente sobre o HIV.
+
+<!-- review:begin br-lic-20270101-fulvestranto-2 -->
+
+> **Correção de verificação (2027-01-01)**: Texto original: “Fulvestranto é um degradador seletivo do receptor de estrogênio (SERD), com 21 registros no Brasil.” Removido apenas o número fixo de registros, que muda a cada atualização dos dados abertos da ANVISA; o restante da frase não foi alterado. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20270101-fulvestranto-2 -->
 
 ## Visão Geral Rápida
 
@@ -128,7 +134,13 @@ Fonte: ClinicalTrials.gov (filtro AREA[LocationCountry]Brazil AND AREA[StudyType
 
 <!-- licenses:end -->
 
-Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.
+A tabela acima é gerada por programa a partir dos dados abertos de medicamentos da ANVISA e lista os registros contidos nesses dados; o número e a situação atuais estão no resumo rápido desta página.
+
+<!-- review:begin br-lic-20270101-fulvestranto-1 -->
+
+> **Correção de verificação (2027-01-01)**: Texto original: “Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.” Removido: a contagem fixa (21 registros, 18 válidos e 3 cancelados) e a afirmação de que só constariam 5 vieram do relatório escrito antes de a tabela de registros passar a ser gerada por programa; esses números ficam desatualizados a cada atualização da ANVISA e a tabela já lista todos os registros contidos nos dados. Fonte: [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv).
+
+<!-- review:end br-lic-20270101-fulvestranto-1 -->
 
 ## Citotoxicidade
 
@@ -192,6 +204,8 @@ Abaixo está o registro de verificação desta página: afirmações conferidas 
 | 2026-12-21 | Frase “não há dados sobre o mecanismo de ação” substituída por trecho da bula dos EUA | Frase sobre a falta de dados do mecanismo de ação substituída por um trecho com fonte | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-25 | Resumo dos fatos dos registros da ANVISA no Brasil (contagem sobre 18 registros vigentes) | Seção com fontes acrescentada | [ANVISA — dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 | 2026-12-25 | Ensaios registrados no Brasil: 12 (selecionados no ClinicalTrials.gov pelo país do centro de pesquisa) | Seção com fontes acrescentada | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | “Lista parcial: são 21 registros no total (18 válidos e 3 cancelados); aqui constam apenas 5.” → 不寫死張數，指向快速總覽與程式產生的登記表 | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
+| 2027-01-01 | “…com 21 registros no Brasil.” → 不寫死張數，指向快速總覽 | Corrigido | [ANVISA – Dados abertos de medicamentos](https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv) |
 
 <!-- review:end log -->
 
