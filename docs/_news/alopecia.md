@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre queda de cabelo (alopecia)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre queda de cabelo (alopecia). 49 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre queda de cabelo (alopecia). 48 notícias, 16 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre queda de cabelo (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre queda de cabelo (alopecia)?">
-<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>49 notícias</strong> e 16 medicamentos relacionados.
+<strong>queda de cabelo (alopecia)</strong> tem atualmente <strong>48 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «queda de cabelo
 </ul>
 </div>
 
-## Notícias relacionadas (49)
+## Notícias relacionadas (48)
 
 ### [Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5)
 
@@ -421,14 +421,6 @@ Fonte: [Portal 6](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmxGekUwd
 2026-12-05
 
 Fonte: [Globo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRkVvMEd3YXpCSmxmMHNMX1g1ZkN0czdhQmRYc1FrTGZMRV84c0FocGdYU2g2OV8xNFFyT0JLWXNrWTNGWjc3U2g0R0VuUFBWQ3ZYR3p1a0VCdlhxVmxtclRZSUhQYXd4NEpKQjQ1R01ERl9ad00zMVhQWmxraHlUbndTMmgyRkNTMjUzWWNJc1hmZDFHZmptek1RUXRNTEtjekl0SlR5VjlBMFJzZnB1NHlhbWNsd0lXQmFFLXNDQ3FWY01aRDZBTk83QUVCTHFuaTNMeXNMWlZRbTlzRkVUekg5bHQzN3p2NUhfNjlKcFdQZnRxSEphQ1pmSdIBigJBVV95cUxPWHl0QkhjM3ZOYjQ5VVplbHdTMU1iX1Zqa281dnV0WURqc1lyem5xSm5OSGpfVkNFeVd5VXJUUUE0amNISDJXMHR3Nnd2WnJ4RE1BbGZyT3NlcWJOOUlTd09IY2c1THh6MTBOeHdhTk55ekdCWDA5TFdKVkpCNy1LUGlkeDJPMGVuVlM1U0M4a3BmM29sbzE1akpoczBDQVFvM1ZMSXVXTUk1YUVPN2JlV2hZSktPVWoyeENwUlcwZ1JJZkF2aHpySHoxTDktQ2dyVUs5dm9TMkZCRlJqV0U0R255a0M3VjVicVduSG90SVFJbE1Cc3ltck9nWkNHaUNhQXlhYUxhOW90Zw?oc=5)
-
----
-
-### [Cientistas criam pente que supera minoxidil contra a calvície](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
-
-2026-12-03
-
-Fonte: [DOL](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0xOVjJJM04xV012dXFwc3czVi10N3dPS3NoUGxNaGw1WHk0YW1XOWtRa21xVEstTHBBMUZERTM1QzdGWnlrY2JOVmdmS0xHYjhsRlNXaXJlQjJaczlzdG95by1QT1pNRjJrb3hGbWZDeVBucmE1cmFlVUNkNWNtT1M3NHBlUy01YmxPUlFuWGVmbm05dVhhQ1BSOVFJb0dnTjRNc1p6enBTTmptVUtGetIBuAFBVV95cUxPOUNtd2hRa0NwU29HRTlaWVlOeFQ1ejBseWc1UXVySlZvdlVYUk44ajBLNC1PRVl4MXZ5LUtQN2g2OTV0bFc4NUc1RlJfUGlESzg1U29Fb1ltZ1ZxTUw1eFNEWWx6c0UtOTBpN0NDUWo0M3F2eUJNdmtGQXM4ckVsUVhZdU01TmhyQ2tqWmE1b0hGWjhwSnNjMXRKbU84Ql82bEpObWdrY3gyZ2JNWWRfdGgzRnNHWURf?oc=5)
 
 ---
 

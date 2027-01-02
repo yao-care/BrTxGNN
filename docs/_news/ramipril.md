@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com RAMIPRIL. 9 indicações previstas."
 permalink: /news/ramipril/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre RAMIPRIL
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre RAMIPRIL?">
-<strong>RAMIPRIL</strong> tem atualmente <strong>16 notícias</strong> e 9 indicações previstas.
+<strong>RAMIPRIL</strong> tem atualmente <strong>20 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Esta página combina as indicações previstas por IA para RAMIPRIL com as notí
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (20)
+
+### [Pressão alta: O médico me instruiu especificamente a fazer isso todos os dias.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjI2cC1sX29zQ19kZW1HNS1Eck1KTlEwdTJDOW85Nmg5WERCN0g1dDFnSzVzMVMwRERpYzA5enFZTUFMV0NOalF5cVF2VmhwbGl3LW1Nb0NjSTIzY1lia09BTUlTdk12TXl4R0JpVUJRaHAxU293VVhnRDFtaTZhbkQxRlp2X2xjT0JXN0hQYw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">pressão alta</span>
+
+<span class="news-basis">Relação: “pressão alta” → indicação original</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjI2cC1sX29zQ19kZW1HNS1Eck1KTlEwdTJDOW85Nmg5WERCN0g1dDFnSzVzMVMwRERpYzA5enFZTUFMV0NOalF5cVF2VmhwbGl3LW1Nb0NjSTIzY1lia09BTUlTdk12TXl4R0JpVUJRaHAxU293VVhnRDFtaTZhbkQxRlp2X2xjT0JXN0hQYw?oc=5)
+
+---
+
+### [Médico de 51 anos morre após AVC hemorrágico e comove Goiânia](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXRVajRlY0NTcUNhVE1VNFBILV9mcWsxWGE2dlNDT3hJOXU0WlIzc1cwSmFZU0Ric25LOVBNc095Q3hXNUJSNU9jdjZ6cTZfVUhWUTJYWFFxQjUzYW5KajZPdC13QldSbEtpN1pkTmViMlhIbXlDNUpWaVA2MzZkbGRqZHlsYXpxeXBMb3JBbHB5SU11ak5WLQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [G5NEWS](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXRVajRlY0NTcUNhVE1VNFBILV9mcWsxWGE2dlNDT3hJOXU0WlIzc1cwSmFZU0Ric25LOVBNc095Q3hXNUJSNU9jdjZ6cTZfVUhWUTJYWFFxQjUzYW5KajZPdC13QldSbEtpN1pkTmViMlhIbXlDNUpWaVA2MzZkbGRqZHlsYXpxeXBMb3JBbHB5SU11ak5WLQ?oc=5)
+
+---
+
+### [Médico e professor Heitor Camargo Godinho morre aos 51 anos após AVC hemorrágico](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXE1MzFLLWNNV3lpdnQ0ZldGa1BpR2V1OGpSZ0FoVDJHOGNMaXJ3N2V0Y2JPNmhBUXAwcGhlRHQ2TzVma3o5MDI1TzJ5bmlENmlMTUZ2QlBsWkZ1VmFqcU5YVm1BS3pNR3Fhd3lFWTRuSFpkVWNWNkFWdzY0WDJYaw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [NCNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXE1MzFLLWNNV3lpdnQ0ZldGa1BpR2V1OGpSZ0FoVDJHOGNMaXJ3N2V0Y2JPNmhBUXAwcGhlRHQ2TzVma3o5MDI1TzJ5bmlENmlMTUZ2QlBsWkZ1VmFqcU5YVm1BS3pNR3Fhd3lFWTRuSFpkVWNWNkFWdzY0WDJYaw?oc=5) · [Jornal Opção](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSEdkalhpaFFtajJjTFZjZDc0STdYQ3ViQVI2RkhuQkNMZExmZXEzb05DV0UyT2pRaTF6Ny1qTVAwU3cxWmxyd1FUUUFoQTRyY0FyUEJwX3o0U1EwTlhTb1ZjWTNhd2tta0lwSmpzYlk0VXRVQmY4UUdabzhNcVRZcU5kdGdORDNKWnlHY0RNQWczQ0NjdUI1UDdzNTlzUmx3cUJSNTV2elFPM0hyZDlNNjUzVTVaOUs4dUxaSFc0NHI1QUhZUUhEOU1CckpSQnBKeVhPWC0wam5jcjVUQmJ4LVEwSFYtd01hZVE?oc=5)
+
+---
+
+### [Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3VRQ1p4NEhrcV83d3VZZ1RLRnNYSlJXbmkyN1REbjRaRFJUZklZZFJHdFVNVTN1NlZBWDluaUxGV3BrRmc0TGttM3EwSUpqdWNZNHNBNWNVaGJDT2Y3VlBPWkJOaFpsMEpINEo0WENFNGRHNzNEVlhCNFBiQ1lKVl84eV9MYVBRcVM3RGVYZkNxd2I0Tm5MOEUyVVo0c1ZJLXBiYnhqaGNzWUczSVVF?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [educativaipora.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3VRQ1p4NEhrcV83d3VZZ1RLRnNYSlJXbmkyN1REbjRaRFJUZklZZFJHdFVNVTN1NlZBWDluaUxGV3BrRmc0TGttM3EwSUpqdWNZNHNBNWNVaGJDT2Y3VlBPWkJOaFpsMEpINEo0WENFNGRHNzNEVlhCNFBiQ1lKVl84eV9MYVBRcVM3RGVYZkNxd2I0Tm5MOEUyVVo0c1ZJLXBiYnhqaGNzWUczSVVF?oc=5) · [G1](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnF3a1dxOTVCOEJqOEU4OXl6YnZXdkE3UEphYkpnSmtIY2p4Qk9vRksteVN1cXo0Tk5SeGFsc3dBRlkxcHBlQm8ybUdyU2pzNjd3VTNWWVZCV1pKbnF6VzMzZFY2bTJQeVdheXdzQmEwemJwaV9FZU9Cb0hTVWRTYkN3a0xtM1cwcng1M9IBmwFBVV95cUxQaV96WUppNGVwcmNFdnd1RV9DYU03bkNTRXprbUJROXd3WHhWUUJLQ2lJazJxODZ1N3NHc3ZLRjFYUEFuLVp6NFZkTExGNC1aeGZ0MHdBdkFjRmZ1STl6dDdqM19pLXFIOHlYMnp6azRNeVVuTGpWNEpiMHN5dkFUZ2NGeHF6QVRabElnZHdOc0tWZ282VkJnMEhSSQ?oc=5)
+
+---
 
 ### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Conjuntivite (conjunctivitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 7 notícias, 7 medicamentos relacionados."
+description: "Notícias de saúde sobre Conjuntivite (conjunctivitis). 10 notícias, 7 medicamentos relacionados."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Conjuntivite (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Conjuntivite (conjunctivitis)?">
-<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>7 notícias</strong> e 7 medicamentos relacionados.
+<strong>Conjuntivite (conjunctivitis)</strong> tem atualmente <strong>10 notícias</strong> e 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ Esta página reúne as notícias de saúde mais recentes sobre «Conjuntivite» 
 </ul>
 </div>
 
-## Notícias relacionadas (7)
+## Notícias relacionadas (10)
+
+### [Oftalmologistas alertam que a conjuntivite viral é altamente contagiosa e se espalha com facilidade no verão, e ensinam como evitar a transmissão dentro da própria casa - Olhar Digital](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFdoSXo0a2NUQmFhdjc3UVhEWGdUSl9oM0FVZzZ0SzBRb2ZSWmpuRTRxaVVNNklMNl9aNTN6dm9abjBOMV9Zc1ZRRGNKTW9DRXpOZWpiWjJyaVcyc1BSSy1VQktuRkM2ZHcyem1lWU1RRXdKUkFmeWZxa3lVaXc0Vm9BdUJpMmhiaDRKYlFFTXVOZk50dTVxVEVBdFgyc2xpS2d2RlpMX0hwZkh3Qjk1TmU3Z2FjV1Jwa3pRa3p1dnRkU3E5YW1GcTBTVnpQYkV4MnlTNzJqbmtNM0FIMkdCZ3ZEdjFXeVI4eGRLZWN4TzhMRnVyTzU0UlhqNWozQi1hZlNsdkV0ZkVHS1dpWk9nWENuZWwwUFh3bm9wdE5kdDgyRVk3M25lbXNfQVJyWUY1aEtJWXVYRDZkVEFKdmJUdDF3?oc=5)
+
+2026-12-29
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFdoSXo0a2NUQmFhdjc3UVhEWGdUSl9oM0FVZzZ0SzBRb2ZSWmpuRTRxaVVNNklMNl9aNTN6dm9abjBOMV9Zc1ZRRGNKTW9DRXpOZWpiWjJyaVcyc1BSSy1VQktuRkM2ZHcyem1lWU1RRXdKUkFmeWZxa3lVaXc0Vm9BdUJpMmhiaDRKYlFFTXVOZk50dTVxVEVBdFgyc2xpS2d2RlpMX0hwZkh3Qjk1TmU3Z2FjV1Jwa3pRa3p1dnRkU3E5YW1GcTBTVnpQYkV4MnlTNzJqbmtNM0FIMkdCZ3ZEdjFXeVI4eGRLZWN4TzhMRnVyTzU0UlhqNWozQi1hZlNsdkV0ZkVHS1dpWk9nWENuZWwwUFh3bm9wdE5kdDgyRVk3M25lbXNfQVJyWUY1aEtJWXVYRDZkVEFKdmJUdDF3?oc=5)
+
+---
+
+### [Como evitar conjuntivite no verão? Confira as dicas de especialista sobre as doenças oculares nesta época do ano - CBN Curitiba](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVhWN3VmNHROTkt1endVbWY4Z25zOU9IUlBMaWNENlJYc193c0dPaUQwY2Q5azVyRG1MeS1YekQxRkx4Q2JCUEhrOVZEblVqOWk2MHVTbnFCQzlkR3pGRmRVVGN1NHRRbkZVemFuNGgwQ3VBNVBCaFMwRHdfeG5aZWI3MzJsZDlseHYtWjRleEpLSHJfS3ZuejhLenZLNzlzM0JydGNaajllSXk1WmxId3E4dnpoUEhpQUl5bVNpdmJwbUp3OFVBNzhsVk1ha2F1bTg2QXR0ZlRtTDM1Nk1YSGNR?oc=5)
+
+2026-12-28
+
+Fonte: [CBN Curitiba](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVhWN3VmNHROTkt1endVbWY4Z25zOU9IUlBMaWNENlJYc193c0dPaUQwY2Q5azVyRG1MeS1YekQxRkx4Q2JCUEhrOVZEblVqOWk2MHVTbnFCQzlkR3pGRmRVVGN1NHRRbkZVemFuNGgwQ3VBNVBCaFMwRHdfeG5aZWI3MzJsZDlseHYtWjRleEpLSHJfS3ZuejhLenZLNzlzM0JydGNaajllSXk1WmxId3E4dnpoUEhpQUl5bVNpdmJwbUp3OFVBNzhsVk1ha2F1bTg2QXR0ZlRtTDM1Nk1YSGNR?oc=5)
+
+---
+
+### [Conjuntivite no verão: olho vermelho depois da piscina pede cuidado e nada de colírio por conta - Portal Canaã](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWxjdkRpT3FRMzlNYmlkZ0FZajRDSjNXZ1lPTGRyOGdJRlNnNUZXMzdSbzlfU2plcTRkb21qakhSbkZYQ0h0YmZpMGlxZmxldVBMUmF1SHlCMjBBRVlVblF3T0FDQXVSaUs3eTlKcC0yczBhbXk2VW1pRkdaQS1LdW5Qck01d3ZyUVhZR0FqakhBN21GUnE0QzJhTXNYRlBEMHZOaFA0MzhnVVBaeVdCdXlQbnJhRTRSMWZwZmlFN3lGVUpXNFA4?oc=5)
+
+2026-12-27
+
+Fonte: [Portal Canaã](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWxjdkRpT3FRMzlNYmlkZ0FZajRDSjNXZ1lPTGRyOGdJRlNnNUZXMzdSbzlfU2plcTRkb21qakhSbkZYQ0h0YmZpMGlxZmxldVBMUmF1SHlCMjBBRVlVblF3T0FDQXVSaUs3eTlKcC0yczBhbXk2VW1pRkdaQS1LdW5Qck01d3ZyUVhZR0FqakhBN21GUnE0QzJhTXNYRlBEMHZOaFA0MzhnVVBaeVdCdXlQbnJhRTRSMWZwZmlFN3lGVUpXNFA4?oc=5)
+
+---
 
 ### [Verão: atenção à otite, conjuntivite e micose; entenda - GPS Brasília](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZ28tOGNsUVlUMzByQ0hkVzhsb2NFd2NKc2FmTkpsRGNpTEdsdGVMM1NUejctakNzS0V0WmtLU3g1Q2NZeWo4SkZoN1VaOTM2OWRlZm1OQW1rUFhuV2FMLWphM1ZldnNCSWJMbVNHZkhFeXlaWWNWZw?oc=5)
 

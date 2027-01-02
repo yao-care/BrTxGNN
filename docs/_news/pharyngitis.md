@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre dor de garganta (pharyngitis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre dor de garganta (pharyngitis). 3 notícias, 15 medicamentos relacionados."
+description: "Notícias de saúde sobre dor de garganta (pharyngitis). 4 notícias, 15 medicamentos relacionados."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre dor de garganta (pharyngitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre dor de garganta (pharyngitis)?">
-<strong>dor de garganta (pharyngitis)</strong> tem atualmente <strong>3 notícias</strong> e 15 medicamentos relacionados.
+<strong>dor de garganta (pharyngitis)</strong> tem atualmente <strong>4 notícias</strong> e 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «dor de garganta
 </ul>
 </div>
 
-## Notícias relacionadas (3)
+## Notícias relacionadas (4)
+
+### [Adenovírus avança nos EUA: veja 7 sintomas, de febre e dor de garganta a pneumonia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+2027-01-01
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+---
 
 ### [Médico é indiciado por violação sexual de jovem que procurou UPA com dor de garganta em Palmas - AF Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTdFaF9hMU5fU2JRNU5ORnNkWW54WG9Hb0ZWU3ZoTmg3cG16dkJpRl8xQWwtNjd6Q2VtQlFaYk5GY2g2QTR6S0ZZOGNsTXVUZm9UYW16NnhMT0lyNmJtSUlIZHVXVlVTZkpSN3ZhZkpibW9aZ3I1V0gyRk1fcVI1TEpOb0J6VzZ1UXAzMlNNc0JjTmx1RmxuV1pOUVpWRUVjVV82aVJUbjl5ZjNITzVMS3VvLXZMU2xZWlBrUkdfQ3pCaXpMT3lSVklqRVQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clobutinol. 10 indicações previstas."
 permalink: /news/clobutinol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Clobutinol
@@ -43,6 +43,16 @@ Esta página combina as indicações previstas por IA para Clobutinol com as not
 </div>
 
 ## Notícias relacionadas (20)
+
+### [Adenovírus avança nos EUA: veja 7 sintomas, de febre e dor de garganta a pneumonia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+---
 
 ### [Entenda quando uma infecção respiratória pode evoluir para pneumonia - Aliados Brasil](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdElHdHVqV2VLN2hHeVBkdFRSU05CaUNMdWg3UGtVTTF1bnFyRVp0d3podi1IRGlsR1BvZ1JnOGYtUmVaRmRYZHllYmRQQ3RKU2dxOXF3czRfSDhaT29KcHFoUjN6eHJhSlN0RFp5cmtTS19CVU9jdUhSVHplRF9INWhrTWNDZXBQRzNxRXEzREx3TFIwcHNNejk4bmNZdzNfYW5pckpWNnh5SGVmM0dYS0laR0NBenM?oc=5)
 
@@ -231,16 +241,6 @@ Fonte: [Patrocínio Online](https://news.google.com/rss/articles/CBMiwgFBVV95cUx
 <span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
 
 Fonte: [Rede D'Or](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXBKSlRfWDkzQ3hRcHlLbmdMWmZXQ1BFZmtQYmJHVndRbmhqVF9NVzRlX2U1UWtxNE9BVURkNjllWm5KWE5Od3g3SWZxcmZaMlF4RXEybEZZaU9OTmJBaEVpQkpYT1B0WXdEVnJQSHEyQ0RvcDRoZmRGdVN4UzI5ZHNCLVlXS1ZKSjNLSXQwa0hteVhrNGNxSHppMFJ2a1FGWVRqcl9MWHhCOUhVRTlIMzYwckl2bVVfRXNTSlE3ZGtld0psMjlLMTZfY1NpNkVFMXU1aWhEYw?oc=5)
-
----
-
-### [Bolsonaro apresenta melhora intestinal, mas segue internado para tratar pneumonia; médicos ainda não preveem alta - gazeta hora1](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdTFzOGpYUFp6TmFJQldIeDRhSjVWMGhvZG8tVmtjbW1jUlB5aDJub1VEaFJUTkJHRGpSLXBCYVlwelFPY2lVSS1oVHN5YmF4eXlVcGVVOGxaUmFwTDZmdndNODBOMVlaYmNXc1RRQlpfbFl0cTdkNzd2d0o0SENwYUh6WDJxSUhkc2FQWTNsN3VBVXNUaVpvLXk4SENoQXk2VVlDOHhNT0E1YmJ5czg2bUZDWkhpaXdlOVJ6cGVWbnRqd3BoR2ZNd0EyQ2YwblktSEhpQXc1cHZtRGlyR3BLdmdLUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Relação: “pneumonia” → indicação prevista «pneumonia» (L5)</span>
-
-Fonte: [gazeta hora1](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdTFzOGpYUFp6TmFJQldIeDRhSjVWMGhvZG8tVmtjbW1jUlB5aDJub1VEaFJUTkJHRGpSLXBCYVlwelFPY2lVSS1oVHN5YmF4eXlVcGVVOGxaUmFwTDZmdndNODBOMVlaYmNXc1RRQlpfbFl0cTdkNzd2d0o0SENwYUh6WDJxSUhkc2FQWTNsN3VBVXNUaVpvLXk4SENoQXk2VVlDOHhNT0E1YmJ5czg2bUZDWkhpaXdlOVJ6cGVWbnRqd3BoR2ZNd0EyQ2YwblktSEhpQXc1cHZtRGlyR3BLdmdLUQ?oc=5)
 
 ---
 

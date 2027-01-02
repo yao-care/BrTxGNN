@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre artrite reumatoide (rheumatoid arthritis)"
+title: "Notícias sobre artrite (rheumatoid arthritis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre artrite reumatoide (rheumatoid arthritis). 11 notícias, 28 medicamentos relacionados."
+description: "Notícias de saúde sobre artrite (rheumatoid arthritis). 12 notícias, 28 medicamentos relacionados."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# Notícias sobre artrite reumatoide (rheumatoid arthritis)
+# Notícias sobre artrite (rheumatoid arthritis)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre artrite reumatoide (rheumatoid arthritis)?">
-<strong>artrite reumatoide (rheumatoid arthritis)</strong> tem atualmente <strong>11 notícias</strong> e 28 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre artrite (rheumatoid arthritis)?">
+<strong>artrite (rheumatoid arthritis)</strong> tem atualmente <strong>12 notícias</strong> e 28 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «artrite reumatoide» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «artrite» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -58,7 +58,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «artrite reumato
 </ul>
 </div>
 
-## Notícias relacionadas (11)
+## Notícias relacionadas (12)
+
+### [Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+2027-01-01
+
+Fonte: [aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+---
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 

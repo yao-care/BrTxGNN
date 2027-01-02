@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Hyaluronidase. 10 indicações previstas."
 permalink: /news/hyaluronidase/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Hyaluronidase
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hyaluronidase?">
-<strong>Hyaluronidase</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Hyaluronidase</strong> tem atualmente <strong>21 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Hyaluronidase com as 
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (21)
+
+### [Alergia a bijuteria e brincos no calor pode ser dermatite de contato por níquel, explica a SBD - Brasil 247](https://news.google.com/rss/articles/CBMi2gFBVV95cUxONE5LZkhRTUJ0WDBrN1BESlpKWm1UekxQYWhLSDU5d2pTWDBZdWFrN0pDVEVjdnNqeWhzUWU5TDI4a3pJaEdSdW9sUTBCWDdQRnNPWWdaa3kwR2djeDJ4UlN0ZzJfY0hvN1JTVUhBMGJ2aHJYR3NXb0dvQlpHQ0ZBNmpnYl90QnJaLTRuZHZoNDNxRUIxZlgxTXdBRlRrVHJXTU5meXY3N0VXRS1GQVNwZ0lYZU9ZNUxTUUJ4NzJ5Mm01b0w5c3BXcEdsZzV4dmJVenFheHplQ3lvZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
+
+Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi2gFBVV95cUxONE5LZkhRTUJ0WDBrN1BESlpKWm1UekxQYWhLSDU5d2pTWDBZdWFrN0pDVEVjdnNqeWhzUWU5TDI4a3pJaEdSdW9sUTBCWDdQRnNPWWdaa3kwR2djeDJ4UlN0ZzJfY0hvN1JTVUhBMGJ2aHJYR3NXb0dvQlpHQ0ZBNmpnYl90QnJaLTRuZHZoNDNxRUIxZlgxTXdBRlRrVHJXTU5meXY3N0VXRS1GQVNwZ0lYZU9ZNUxTUUJ4NzJ5Mm01b0w5c3BXcEdsZzV4dmJVenFheHplQ3lvZw?oc=5)
+
+---
 
 ### [Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
 
@@ -51,6 +61,26 @@ Esta página combina as indicações previstas por IA para Hyaluronidase com as 
 <span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
 
 Fonte: [Ponta Porã Informa](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5)
+
+---
+
+### [Dermatite, alergia a picada de mosquito ou mpox? Descubra como diferenciar lesões na pele - Banda B](https://news.google.com/rss/articles/CBMivAFBVV95cUxNakRFWnZmM0RTaV9rMkg4a2JjZEk1em51UmlkYm5hb3JUaWx5WlpsWjBXUTREQi1qNWZyT2NOczlUcUFTQTBMcDQ1cWlhaGZaM256M3IxXzU0UnlILU1EM05iWG5ZaEtKcGlDZWhzZXlsaldDaWJpZzRQNWdTeVRRcDFTSDdaamdtNnBBQk9ONWFnZTJVSmdDaW9tWXFaSFAtQ0pTZm9JQzM1bWJ1QWNDZHRmeUlKaG1tWU5kadIBwgFBVV95cUxOWTRWeEtieV9ucDI1eWZtRnBXOEVjV0xfb3Qzb1dPNV9MTUJHYVJmd3VEYjdnSjdCNndJd2ZVZXlnVWtmMHVDNk1TY0xlSTV5MFIyclNGcXpnVEhZcVlpcHp3Zk1Kd0t2SXZKUzNMNzEwRWJLMng2aXZFc015THV6Ql82Zk9PVmd0WHVxM3lZZWotQVViTENIdHZETlZKd1NmU0VFYjBEVlYtVGxoLVZZSGY2OXpQYnd4UFUtUlBHSlhpZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
+
+Fonte: [Banda B](https://news.google.com/rss/articles/CBMivAFBVV95cUxNakRFWnZmM0RTaV9rMkg4a2JjZEk1em51UmlkYm5hb3JUaWx5WlpsWjBXUTREQi1qNWZyT2NOczlUcUFTQTBMcDQ1cWlhaGZaM256M3IxXzU0UnlILU1EM05iWG5ZaEtKcGlDZWhzZXlsaldDaWJpZzRQNWdTeVRRcDFTSDdaamdtNnBBQk9ONWFnZTJVSmdDaW9tWXFaSFAtQ0pTZm9JQzM1bWJ1QWNDZHRmeUlKaG1tWU5kadIBwgFBVV95cUxOWTRWeEtieV9ucDI1eWZtRnBXOEVjV0xfb3Qzb1dPNV9MTUJHYVJmd3VEYjdnSjdCNndJd2ZVZXlnVWtmMHVDNk1TY0xlSTV5MFIyclNGcXpnVEhZcVlpcHp3Zk1Kd0t2SXZKUzNMNzEwRWJLMng2aXZFc015THV6Ql82Zk9PVmd0WHVxM3lZZWotQVViTENIdHZETlZKd1NmU0VFYjBEVlYtVGxoLVZZSGY2OXpQYnd4UFUtUlBHSlhpZw?oc=5)
+
+---
+
+### [Creme com probiótico reduz recaídas de dermatite atópica em crianças - Tribuna do Paraná](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM25uRmNwMFE4dnNySlZHVDlkcG5KMDR3SlNDeEN0YUtTcEptcHR1eUM2QTJXeFRDTEQ5bXlSZFFUeko1bk9iZmk2ZzNubXZaaVhMMXpaMzBfZVR3MTByWExvcFpCV0VMQWNVU3ZWQ0l3VERWX2tkeEIxckFPaEVjYjRFdUkzTDMxT3BreC1kMG5McjVlUzlIRkZoMTlvSHpxUWlDNlRnNjc5NGdUUnZFcmFtSm96UnPSAbwBQVVfeXFMTWVjSUtEenVKWThZV0w3cVhkd0NPbVhpeG5XUUYyZU9OaHFPdzFZTlFSSWRIc3NiWThubDYyelBudlBGUzZ3dXZaOEFRdzliY3I3Uld2YU1jRURqR3Zka2tQMmJsSjkxZWVBcnFRTGptZXZNOFVMUmdXRC1SbVlZTUVEei1ENUtYQS1wWEd5UEJWRnFqWjFhR1NoVkFNVmNhSXZhLUpOZkRKN09JNzhIQ09iNDlCaTJaWHBKTGs?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Dermatite</span>
+
+<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
+
+Fonte: [Tribuna do Paraná](https://news.google.com/rss/articles/CBMitwFBVV95cUxPM25uRmNwMFE4dnNySlZHVDlkcG5KMDR3SlNDeEN0YUtTcEptcHR1eUM2QTJXeFRDTEQ5bXlSZFFUeko1bk9iZmk2ZzNubXZaaVhMMXpaMzBfZVR3MTByWExvcFpCV0VMQWNVU3ZWQ0l3VERWX2tkeEIxckFPaEVjYjRFdUkzTDMxT3BreC1kMG5McjVlUzlIRkZoMTlvSHpxUWlDNlRnNjc5NGdUUnZFcmFtSm96UnPSAbwBQVVfeXFMTWVjSUtEenVKWThZV0w3cVhkd0NPbVhpeG5XUUYyZU9OaHFPdzFZTlFSSWRIc3NiWThubDYyelBudlBGUzZ3dXZaOEFRdzliY3I3Uld2YU1jRURqR3Zka2tQMmJsSjkxZWVBcnFRTGptZXZNOFVMUmdXRC1SbVlZTUVEei1ENUtYQS1wWEd5UEJWRnFqWjFhR1NoVkFNVmNhSXZhLUpOZkRKN09JNzhIQ09iNDlCaTJaWHBKTGs?oc=5)
 
 ---
 
@@ -221,26 +251,6 @@ Fonte: [BNews RN](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDVsUjVmQ
 <span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
 
 Fonte: [TV Sim Brasil](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzY3TjBwdE1Oek9KVEFDTFFGa2dPSGhNZWZ2clFsWmtPXzhzV2lObi1tQlVNOUZIR0NCbHhyVXptWUpjSFJ1LU4zQVlNUmhQa2FyRVVnenBMblppNjlQM1dxMUdaQzl5SjFxYUlmS1FfajNCaTRPdWxkUFlGMng4bzBjZTNpaXBDUjlHTXp6SlAzd2FvRDhBZHBWMVV1WE52bUpQZGJEQTNHUUd2ckJmVEo4NUNiOWJ1bEE?oc=5)
-
----
-
-### [Vozes do Advocacy apresenta a campanha sobre Dermatite Atópica e faz apelo para disponibilização da medicação no SUS - Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Dermatite</span>
-
-<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
-
-Fonte: [Consumidor RS](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhU3hwMnVpU2ZMeDg0X0lRRHltYVdJNUVKeU1iRUs0bUdTSk1zV3N6WFBqUmZMSHA4V0ZERlpyVFZNQ1B5LWloaXgwYUpVUlN2NFJlUVA4ajJrQWVwcEJ5MkxHNGNwc3ds?oc=5)
-
----
-
-### [Coceira em cachorro é normal? Veja quando pode ser sintoma de dermatite atópica - Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Dermatite</span>
-
-<span class="news-basis">Relação: “Dermatite” → indicação prevista «Dermatite (dermatitis)» (L5)</span>
-
-Fonte: [Tribuna Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMURMRFNuSDkxcU5NSGJhdnRNZVZOaXZ2b2ZzZ0VNSVJCZm9zZFIxTjNwV1FKTXkxWEI0WUNnRFJraERnaWo3YzljQ204bU9QcmFKS2QxZTQ0eC1oNzhwUU5KazZJN09zUk9RNVRJZk0wNE9jcENMTjc3WXJ3Mi0tcl9mSGJYeXVOdDJMeWRqdmh2dUlFUWI2ZzhCZWVtWkdYWVpFOVpKdVl3SkNweWM1YzF0cmFqdnB5N05sZ1N2Z2ZaV1d4Z1VBVGo5Ym05UlphazNHdjJR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Citarabina. 9 indicações previstas."
 permalink: /news/citarabina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Citarabina
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Citarabina?">
-<strong>Citarabina</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
+<strong>Citarabina</strong> tem atualmente <strong>8 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para Citarabina com as not
 <p><a href="{{ '/drugs/citarabina/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (9)
+## Notícias relacionadas (8)
 
 ### [O câncer de pulmão pode causar complicações silenciosas e perigosas que comprimem o coração.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXJlUzllSTU5eGQwYldKeWFkQi12clRONG1TeGVlR0x0R0xLR3ljMXo2emZ1X3FtakdBQ0FHMVB1WjhBenFZU2tyOC12N3loTmc4S1lWNzQ5ME1DZ2FiNkRGMGJiLXJIaFVRVjNsem9KbjB5aEJEbWFDcnlJX1djbzNMMDJSbGN4M05J?oc=5)
 
@@ -120,16 +120,6 @@ Fonte: [BandNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2I5TzVsc
 <span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «Carcinoma pulmonar de pequenas células (small cell lung carcinoma)» (L5)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGdqUl83OUxzOWNndkpVY3hkcEFuVmVNZ1pRNmprVUZRVnpOT2g3WTZDUkRtMm5DdjRYbWJpY1JyU2huQVNpOGVXRGduMmhyWFVwSUppV3hfTHZ5eEZoaDZHb1daczFCMjNhUUlSOWZjQXF0a2xNaURRcTRpTjU3RERJMm02Z2hwNUxBbkNTNGdzTkdBWWpJ?oc=5)
-
----
-
-### [Muitas pessoas, ao confundirem uma tosse com sintomas pós-Covid-19, descobrem que têm câncer de pulmão ao serem examinadas.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer de pulmão</span>
-
-<span class="news-basis">Relação: “câncer de pulmão” → indicação prevista «Carcinoma pulmonar de pequenas células (small cell lung carcinoma)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZPbU1WMUEza01hMXNqcTV0d0VrN29GODNBTUJ0em1ScXRueFNXTUk0MjA0QVM1QVZFeXV3TmxqblhtY3BGdFJvNFNycVZwS2oxWTgwMXZnTjRHdzRGSnBrZVZKM29rZFJlMXpsaVM4Z21qcmotdUlHVFJVa1dUUDdwVVFOVmg0UURLaDNMdjVMTlM4?oc=5)
 
 ---
 

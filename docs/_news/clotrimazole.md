@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Clotrimazole. 2 indicações previstas."
 permalink: /news/clotrimazole/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Clotrimazole
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Clotrimazole?">
-<strong>Clotrimazole</strong> tem atualmente <strong>17 notícias</strong> e 2 indicações previstas.
+<strong>Clotrimazole</strong> tem atualmente <strong>15 notícias</strong> e 2 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina as indicações previstas por IA para Clotrimazole com as n
 <p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (17)
+## Notícias relacionadas (15)
 
 ### [Musica sem Espinhas Episódio 209 - de 31 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
 
@@ -183,26 +183,6 @@ Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNODhYS3l
 <span class="news-basis">Relação: “síndrome geniturinária da menopausa” → indicação prevista «Vaginite atrófica pós-menopausa (postmenopausal atrophic vaginitis)» (L5)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnNYNy1yMUlOZTFqSTlxVGJuYmpWOXF6b3FndFc0TG4yUG5QSmpXWDZpcFZmaklyazRzckU2WExtQ05tUms4VGlHa1ZZLXFIeERuYXQwemM2UXM4T3Ewa2ZWN3pqWjJMVS1DV0wyejZkMDU3Y1lkSDE5c3lZaFdXQ0d5OG94NC1vSzRtQVVFc1Y5NDNCQjFPWUdPbnh3a0g4M2FZQzNpZlFYd3RxREUtNXk3aw?oc=5)
-
----
-
-### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
----
-
-### [Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Prasugrel. 9 indicações previstas."
 permalink: /news/prasugrel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Prasugrel
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para Prasugrel com as not�
 </div>
 
 ## Notícias relacionadas (24)
+
+### [Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+---
 
 ### [Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5)
 
@@ -270,16 +280,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFF
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
 
 Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
-
----
-
-### [As manchas vermelhas indolores que duraram dois anos revelaram-se ser lepra.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lepra</span>
-
-<span class="news-basis">Relação: “lepra” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
 
 ---
 

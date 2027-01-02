@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notícias sobre hipertensão (hypertension)"
+title: "Notícias sobre pressão alta (hypertension)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre hipertensão (hypertension). 10 notícias, 2 medicamentos relacionados."
+description: "Notícias de saúde sobre pressão alta (hypertension). 11 notícias, 2 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# Notícias sobre hipertensão (hypertension)
+# Notícias sobre pressão alta (hypertension)
 
 [← Voltar à visão geral das notícias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Que notícias há sobre hipertensão (hypertension)?">
-<strong>hipertensão (hypertension)</strong> tem atualmente <strong>10 notícias</strong> e 2 medicamentos relacionados.
+<p class="key-answer" data-question="Que notícias há sobre pressão alta (hypertension)?">
+<strong>pressão alta (hypertension)</strong> tem atualmente <strong>11 notícias</strong> e 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
+Esta página reúne as notícias de saúde mais recentes sobre «pressão alta» e lista separadamente os medicamentos da base de dados BrTxGNN cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «hipertensão» 
 </ul>
 </div>
 
-## Notícias relacionadas (10)
+## Notícias relacionadas (11)
+
+### [Pressão alta: O médico me instruiu especificamente a fazer isso todos os dias.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjI2cC1sX29zQ19kZW1HNS1Eck1KTlEwdTJDOW85Nmg5WERCN0g1dDFnSzVzMVMwRERpYzA5enFZTUFMV0NOalF5cVF2VmhwbGl3LW1Nb0NjSTIzY1lia09BTUlTdk12TXl4R0JpVUJRaHAxU293VVhnRDFtaTZhbkQxRlp2X2xjT0JXN0hQYw?oc=5)
+
+2027-01-01
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjI2cC1sX29zQ19kZW1HNS1Eck1KTlEwdTJDOW85Nmg5WERCN0g1dDFnSzVzMVMwRERpYzA5enFZTUFMV0NOalF5cVF2VmhwbGl3LW1Nb0NjSTIzY1lia09BTUlTdk12TXl4R0JpVUJRaHAxU293VVhnRDFtaTZhbkQxRlp2X2xjT0JXN0hQYw?oc=5)
+
+---
 
 ### [Novas recomendações no tratamento da hipertensão.](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MWQyRmlXYlI0OGQ4d0NIY0FsVU9MeDdORUFlZkROTTRpQ3hiUEhJUGltaEZJNXNvTi1GdmF1U1p5MC1WQVBnOHVpRWtVZkJ0ODQ4QXVhczRmcFBMTzFTRV95YXlfUVdNX3pUc000OEpCNTVObmlCYw?oc=5)
 

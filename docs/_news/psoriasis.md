@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre psoríase (psoriasis)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre psoríase (psoriasis). 13 notícias, 1 medicamentos relacionados."
+description: "Notícias de saúde sobre psoríase (psoriasis). 14 notícias, 1 medicamentos relacionados."
 permalink: /news/psoriasis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre psoríase (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre psoríase (psoriasis)?">
-<strong>psoríase (psoriasis)</strong> tem atualmente <strong>13 notícias</strong> e 1 medicamentos relacionados.
+<strong>psoríase (psoriasis)</strong> tem atualmente <strong>14 notícias</strong> e 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne as notícias de saúde mais recentes sobre «psoríase» e l
 </ul>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (14)
+
+### [Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+2027-01-01
+
+Fonte: [aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+---
 
 ### [Psoríase: novo medicamento pode mudar o jeito de tratar a doença - Guia da Farmácia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXVHYW1tbU5xandLWTFhdUN6VlNraHpmdVJZbHNSa3pNeG9DQVpjSC1WeUdqMmRCWUtQNGVVX0FEWkVaMWdNVUZ5Nm13cFdnVEE0aE1KWGEya2lJU3pVYV8zUnR4MXFzVS1vc2kxYXBQNUF2YVVIZnRpMTNnRXNTWlhralJzay1ZOVBiRk5haGI3eFpMeDFZaVd3?oc=5)
 

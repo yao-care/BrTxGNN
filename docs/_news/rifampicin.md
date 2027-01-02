@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Rifampicin. 10 indicações previstas."
 permalink: /news/rifampicin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Rifampicin?">
-<strong>Rifampicin</strong> tem atualmente <strong>36 notícias</strong> e 10 indicações previstas.
+<strong>Rifampicin</strong> tem atualmente <strong>38 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina as indicações previstas por IA para Rifampicin com as not
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (36)
+## Notícias relacionadas (38)
+
+### [Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
+
+Fonte: [aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+---
 
 ### [Musica sem Espinhas Episódio 209 - de 31 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
 
@@ -114,6 +124,16 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRzd1gySFhy
 
 ---
 
+### [Oftalmologistas alertam que a conjuntivite viral é altamente contagiosa e se espalha com facilidade no verão, e ensinam como evitar a transmissão dentro da própria casa - Olhar Digital](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFdoSXo0a2NUQmFhdjc3UVhEWGdUSl9oM0FVZzZ0SzBRb2ZSWmpuRTRxaVVNNklMNl9aNTN6dm9abjBOMV9Zc1ZRRGNKTW9DRXpOZWpiWjJyaVcyc1BSSy1VQktuRkM2ZHcyem1lWU1RRXdKUkFmeWZxa3lVaXc0Vm9BdUJpMmhiaDRKYlFFTXVOZk50dTVxVEVBdFgyc2xpS2d2RlpMX0hwZkh3Qjk1TmU3Z2FjV1Jwa3pRa3p1dnRkU3E5YW1GcTBTVnpQYkV4MnlTNzJqbmtNM0FIMkdCZ3ZEdjFXeVI4eGRLZWN4TzhMRnVyTzU0UlhqNWozQi1hZlNsdkV0ZkVHS1dpWk9nWENuZWwwUFh3bm9wdE5kdDgyRVk3M25lbXNfQVJyWUY1aEtJWXVYRDZkVEFKdmJUdDF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [Olhar Digital](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFdoSXo0a2NUQmFhdjc3UVhEWGdUSl9oM0FVZzZ0SzBRb2ZSWmpuRTRxaVVNNklMNl9aNTN6dm9abjBOMV9Zc1ZRRGNKTW9DRXpOZWpiWjJyaVcyc1BSSy1VQktuRkM2ZHcyem1lWU1RRXdKUkFmeWZxa3lVaXc0Vm9BdUJpMmhiaDRKYlFFTXVOZk50dTVxVEVBdFgyc2xpS2d2RlpMX0hwZkh3Qjk1TmU3Z2FjV1Jwa3pRa3p1dnRkU3E5YW1GcTBTVnpQYkV4MnlTNzJqbmtNM0FIMkdCZ3ZEdjFXeVI4eGRLZWN4TzhMRnVyTzU0UlhqNWozQi1hZlNsdkV0ZkVHS1dpWk9nWENuZWwwUFh3bm9wdE5kdDgyRVk3M25lbXNfQVJyWUY1aEtJWXVYRDZkVEFKdmJUdDF3?oc=5)
+
+---
+
 ### [Rodrigo Ely volta a treinar com o Almería após a artrite - Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
 
 2026-12-28 <span class="news-indication-tag">artrite</span>
@@ -121,6 +141,16 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRzd1gySFhy
 <span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRrWDc2Z1lZelBBQzZUbnBTcXFZNU1URElrX3VnNGRCckZFSUthanV3R3BTVGh6QjFpVEJHTlVuRFJNM1NJQ0p4VmVqY09oU0VlcDc5NTNzSWlNVVA4MS1waUJlaWw4aTdIUThWaUNHWVd6d0U2Tnk2MHl6dXJ6OVN3TVFZempUaGdPNDQ0V05iZDdwN3FoQ1F2TWxvRkxoVlpmV0FR?oc=5)
+
+---
+
+### [Como evitar conjuntivite no verão? Confira as dicas de especialista sobre as doenças oculares nesta época do ano - CBN Curitiba](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVhWN3VmNHROTkt1endVbWY4Z25zOU9IUlBMaWNENlJYc193c0dPaUQwY2Q5azVyRG1MeS1YekQxRkx4Q2JCUEhrOVZEblVqOWk2MHVTbnFCQzlkR3pGRmRVVGN1NHRRbkZVemFuNGgwQ3VBNVBCaFMwRHdfeG5aZWI3MzJsZDlseHYtWjRleEpLSHJfS3ZuejhLenZLNzlzM0JydGNaajllSXk1WmxId3E4dnpoUEhpQUl5bVNpdmJwbUp3OFVBNzhsVk1ha2F1bTg2QXR0ZlRtTDM1Nk1YSGNR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [CBN Curitiba](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVhWN3VmNHROTkt1endVbWY4Z25zOU9IUlBMaWNENlJYc193c0dPaUQwY2Q5azVyRG1MeS1YekQxRkx4Q2JCUEhrOVZEblVqOWk2MHVTbnFCQzlkR3pGRmRVVGN1NHRRbkZVemFuNGgwQ3VBNVBCaFMwRHdfeG5aZWI3MzJsZDlseHYtWjRleEpLSHJfS3ZuejhLenZLNzlzM0JydGNaajllSXk1WmxId3E4dnpoUEhpQUl5bVNpdmJwbUp3OFVBNzhsVk1ha2F1bTg2QXR0ZlRtTDM1Nk1YSGNR?oc=5)
 
 ---
 
@@ -161,6 +191,16 @@ Fonte: [G1](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWN
 <span class="news-basis">Relação: “artrite” → indicação prevista «Artrite Reumatoide (rheumatoid arthritis)» (L5)</span>
 
 Fonte: [HealthNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVLSXlYaXFjZDhDZXlQMlYxR2ExZXlOY3haNmdHVXh4NDJjblFkamMxQnZScWdVb2tHX3ZBUXZUcnJwc0NnV3lwMlBsXzVqc0xOcEozc2ViOGctcTlaRkVaS0d1Q0I1LU5pajRTeGRseTctcUhLa2kyQTR5ajhLWXRxUTRnLVpSMlBUb2hNbE9fWjRKRTFYb19SZjVxOHpwbmRVbU95eUwzRG8?oc=5)
+
+---
+
+### [Conjuntivite no verão: olho vermelho depois da piscina pede cuidado e nada de colírio por conta - Portal Canaã](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWxjdkRpT3FRMzlNYmlkZ0FZajRDSjNXZ1lPTGRyOGdJRlNnNUZXMzdSbzlfU2plcTRkb21qakhSbkZYQ0h0YmZpMGlxZmxldVBMUmF1SHlCMjBBRVlVblF3T0FDQXVSaUs3eTlKcC0yczBhbXk2VW1pRkdaQS1LdW5Qck01d3ZyUVhZR0FqakhBN21GUnE0QzJhTXNYRlBEMHZOaFA0MzhnVVBaeVdCdXlQbnJhRTRSMWZwZmlFN3lGVUpXNFA4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Conjuntivite</span>
+
+<span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
+
+Fonte: [Portal Canaã](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWxjdkRpT3FRMzlNYmlkZ0FZajRDSjNXZ1lPTGRyOGdJRlNnNUZXMzdSbzlfU2plcTRkb21qakhSbkZYQ0h0YmZpMGlxZmxldVBMUmF1SHlCMjBBRVlVblF3T0FDQXVSaUs3eTlKcC0yczBhbXk2VW1pRkdaQS1LdW5Qck01d3ZyUVhZR0FqakhBN21GUnE0QzJhTXNYRlBEMHZOaFA0MzhnVVBaeVdCdXlQbnJhRTRSMWZwZmlFN3lGVUpXNFA4?oc=5)
 
 ---
 
@@ -381,26 +421,6 @@ Fonte: [Terra](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUTBPLWlSSUpv
 <span class="news-basis">Relação: “Conjuntivite” → indicação prevista «conjuntivite (conjunctivitis)» (L3)</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTjU2MGY2UW96ZGZSZlZrZ09hMmJwcDFyY2NvVjE5cWN6Nmd5UGNuNGtJdXduODRvMFpFQ3dJMkJlOUZIUllPUlVMeERzU2k1bmJlRGI0VzZMSFBpOXdDR0E3bDFBaG1DSXNsVkVGNUt4aWdJTi04V2JMaFBuU1UzLWpWWl90RExRN1ZWZ3U0ZTZRcFhMT0xqYjhnbW5lV0JVaURhUVpjeTNHd0l6cmI4UUMyRnBmRDhqMG1ueUhtSW1DSkZYWThXSG9SbTJLWHVxbWpvRml6eXctNFZYZVNZZUc5Rzk5V3lDMFJ0eERB0gH8AUFVX3lxTE1IZk45YjZDOER0LV9EVWV5RFlnTGZ5ZV8tc2trZWJXbjBydGlWU2hRUFBpTS1Cd1ZOVVdXMnJxdU9MXzlxMWZ2RDlzV3NRazhpY3hFNWdQSjJSYUtNbUNTMzNuTlZobFlkcmhDNGlYRnprVWNZb2hDWmxfZTVBQlpIWHViNUJPYzl0VVQ2YXZnM3RfLWtEQ0FycUpXallBZFFJS0tOWG1hM1NxY25xNUVZVFpUSk9tY3ppMkVyb1lzV1FXV1VDdi04QnRPMmo5UzBJengyc0xyb2FpQVVXOElWb1hDYWc0TUFTSlZ2dnZORzgwVGtHQWk2WndMZg?oc=5)
-
----
-
-### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
----
-
-### [Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
 
 ---
 

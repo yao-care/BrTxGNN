@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Telmisartan. 9 indicações previstas."
 permalink: /news/telmisartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Telmisartan?">
-<strong>Telmisartan</strong> tem atualmente <strong>6 notícias</strong> e 9 indicações previstas.
+<strong>Telmisartan</strong> tem atualmente <strong>9 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina as indicações previstas por IA para Telmisartan com as no
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (6)
+## Notícias relacionadas (9)
+
+### [Médico de 51 anos morre após AVC hemorrágico e comove Goiânia](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXRVajRlY0NTcUNhVE1VNFBILV9mcWsxWGE2dlNDT3hJOXU0WlIzc1cwSmFZU0Ric25LOVBNc095Q3hXNUJSNU9jdjZ6cTZfVUhWUTJYWFFxQjUzYW5KajZPdC13QldSbEtpN1pkTmViMlhIbXlDNUpWaVA2MzZkbGRqZHlsYXpxeXBMb3JBbHB5SU11ak5WLQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [G5NEWS](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXRVajRlY0NTcUNhVE1VNFBILV9mcWsxWGE2dlNDT3hJOXU0WlIzc1cwSmFZU0Ric25LOVBNc095Q3hXNUJSNU9jdjZ6cTZfVUhWUTJYWFFxQjUzYW5KajZPdC13QldSbEtpN1pkTmViMlhIbXlDNUpWaVA2MzZkbGRqZHlsYXpxeXBMb3JBbHB5SU11ak5WLQ?oc=5)
+
+---
+
+### [Médico e professor Heitor Camargo Godinho morre aos 51 anos após AVC hemorrágico](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXE1MzFLLWNNV3lpdnQ0ZldGa1BpR2V1OGpSZ0FoVDJHOGNMaXJ3N2V0Y2JPNmhBUXAwcGhlRHQ2TzVma3o5MDI1TzJ5bmlENmlMTUZ2QlBsWkZ1VmFqcU5YVm1BS3pNR3Fhd3lFWTRuSFpkVWNWNkFWdzY0WDJYaw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [NCNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXE1MzFLLWNNV3lpdnQ0ZldGa1BpR2V1OGpSZ0FoVDJHOGNMaXJ3N2V0Y2JPNmhBUXAwcGhlRHQ2TzVma3o5MDI1TzJ5bmlENmlMTUZ2QlBsWkZ1VmFqcU5YVm1BS3pNR3Fhd3lFWTRuSFpkVWNWNkFWdzY0WDJYaw?oc=5) · [Jornal Opção](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSEdkalhpaFFtajJjTFZjZDc0STdYQ3ViQVI2RkhuQkNMZExmZXEzb05DV0UyT2pRaTF6Ny1qTVAwU3cxWmxyd1FUUUFoQTRyY0FyUEJwX3o0U1EwTlhTb1ZjWTNhd2tta0lwSmpzYlk0VXRVQmY4UUdabzhNcVRZcU5kdGdORDNKWnlHY0RNQWczQ0NjdUI1UDdzNTlzUmx3cUJSNTV2elFPM0hyZDlNNjUzVTVaOUs4dUxaSFc0NHI1QUhZUUhEOU1CckpSQnBKeVhPWC0wam5jcjVUQmJ4LVEwSFYtd01hZVE?oc=5)
+
+---
+
+### [Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3VRQ1p4NEhrcV83d3VZZ1RLRnNYSlJXbmkyN1REbjRaRFJUZklZZFJHdFVNVTN1NlZBWDluaUxGV3BrRmc0TGttM3EwSUpqdWNZNHNBNWNVaGJDT2Y3VlBPWkJOaFpsMEpINEo0WENFNGRHNzNEVlhCNFBiQ1lKVl84eV9MYVBRcVM3RGVYZkNxd2I0Tm5MOEUyVVo0c1ZJLXBiYnhqaGNzWUczSVVF?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AVC hemorrágico</span>
+
+<span class="news-basis">Relação: “AVC hemorrágico” → indicação prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [educativaipora.com.br](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3VRQ1p4NEhrcV83d3VZZ1RLRnNYSlJXbmkyN1REbjRaRFJUZklZZFJHdFVNVTN1NlZBWDluaUxGV3BrRmc0TGttM3EwSUpqdWNZNHNBNWNVaGJDT2Y3VlBPWkJOaFpsMEpINEo0WENFNGRHNzNEVlhCNFBiQ1lKVl84eV9MYVBRcVM3RGVYZkNxd2I0Tm5MOEUyVVo0c1ZJLXBiYnhqaGNzWUczSVVF?oc=5) · [G1](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnF3a1dxOTVCOEJqOEU4OXl6YnZXdkE3UEphYkpnSmtIY2p4Qk9vRksteVN1cXo0Tk5SeGFsc3dBRlkxcHBlQm8ybUdyU2pzNjd3VTNWWVZCV1pKbnF6VzMzZFY2bTJQeVdheXdzQmEwemJwaV9FZU9Cb0hTVWRTYkN3a0xtM1cwcng1M9IBmwFBVV95cUxQaV96WUppNGVwcmNFdnd1RV9DYU03bkNTRXprbUJROXd3WHhWUUJLQ2lJazJxODZ1N3NHc3ZLRjFYUEFuLVp6NFZkTExGNC1aeGZ0MHdBdkFjRmZ1STl6dDdqM19pLXFIOHlYMnp6azRNeVVuTGpWNEpiMHN5dkFUZ2NGeHF6QVRabElnZHdOc0tWZ282VkJnMEhSSQ?oc=5)
+
+---
 
 ### [Idoso com suspeita de AVC hemorrágico é transferido de helicóptero de Goiana para o Recife - Voz de Pernambuco](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWJpZjM5TjVmRE80MUl5VlF4VHJtbUNjVFgwS2JNVlJJSl9zQWl4akltVlJ0b0Zpanp5S29WWnF5SGU3dWRqaEoxUnMyUWdBd3FMOXctQ2NVeDFOaTQ1dm5lOHViSDVtZjNXQVJsWURKWURGVzFYNGF6ODdvVUFKNUFTQ3NFSUZMTENyWF9QYzZCVVdQbDlkUVdHWXRnQ3dSWnJEbUF5VG82WGd4WG4waDFiSFlUekR6TmFIN0xyOGxQbHZkYmxIeUFZcw?oc=5)
 

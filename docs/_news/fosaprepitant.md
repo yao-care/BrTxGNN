@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Fosaprepitant. 10 indicações previstas."
 permalink: /news/fosaprepitant/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Fosaprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Fosaprepitant?">
-<strong>Fosaprepitant</strong> tem atualmente <strong>13 notícias</strong> e 10 indicações previstas.
+<strong>Fosaprepitant</strong> tem atualmente <strong>12 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Fosaprepitant com as 
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (13)
+## Notícias relacionadas (12)
 
 ### [Ao retornar de Angola após quatro anos, o jovem contraiu malária grave, com níveis de parasitas chegando a quase 100.000/mm³ de sangue.](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWF0U21FWDZtWXdMU0ctNlM4VGxwaTBSWmZCYUtsLV8zTDZFMDdWQ05yNmVfRk5TaVRHb1FXSjZ1OFhhSDhRc2htdGxodEY2dTFsZDNmMm5waWxzTk9nblZIN3FqWTJ6WUhNQjFjaFVwN0djRFBKS2RqUWMxeTg2SkhTWllVZXJRTTB2cmpkNGQxV0FXd2paUE12MW12MW5IU09xYVdGWFZFbVhhZUhJSU1jUHhMQTZIVFJFbWF3?oc=5)
 
@@ -161,16 +161,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFF
 <span class="news-basis">Relação: “Hanseníase” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
 
 Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
-
----
-
-### [As manchas vermelhas indolores que duraram dois anos revelaram-se ser lepra.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lepra</span>
-
-<span class="news-basis">Relação: “lepra” → indicação prevista «Hanseníase (leprosy)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
 
 ---
 

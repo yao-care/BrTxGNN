@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Desogestrel. 10 indicações previstas."
 permalink: /news/desogestrel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Desogestrel?">
-<strong>Desogestrel</strong> tem atualmente <strong>20 notícias</strong> e 10 indicações previstas.
+<strong>Desogestrel</strong> tem atualmente <strong>18 notícias</strong> e 10 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina as indicações previstas por IA para Desogestrel com as no
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (20)
+## Notícias relacionadas (18)
 
 ### [Musica sem Espinhas Episódio 209 - de 31 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
 
@@ -221,26 +221,6 @@ Fonte: [Globo](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdUV3R3R2aGVC
 <span class="news-basis">Relação: “menopausa precoce” → indicação prevista «primary ovarian failure» (L5)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMilgJBVV95cUxOWm9ZQUhOeFJDTHJlM0dVWWN3dGIzZ1ROMVRaTGI3YzJ6amU3T0pIT0puNzZDRlplSWpQZVJGVkhCN25hU0MxLUlRd0VqWnZYT2pMYm5DbjBGemtIMmdmN1hhdGp4Ykc1LUFVNnU3T3Q0cmJCTTZveWs4UmpQcDQwNDJaYWNjWk5FTm1Qb2ZrRDNZVzlTYUs3TkhDdk1qZlEtUjFYcTVTUE1xRlZLSENDeGhNWnQ1Nl9tblYxZ1I5a1Fqdy1aVDBBaGthXzB1eVo4ejBValNaNUxNQUd4WlN3U21POERFR3A4VnJxRW9hdnhGV18yQ3d2OFdudFBXUGxLQ3BGQkhsVDRZTFQ0YzlGSThrTi1sZw?oc=5)
-
----
-
-### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
----
-
-### [Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">espinhas</span>
-
-<span class="news-basis">Relação: “espinhas” → indicação prevista «acne (acne (disease))» (L5)</span>
-
-Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
 
 ---
 

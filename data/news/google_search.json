@@ -1,889 +1,1006 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T20:15:07.298771+00:00",
-  "count": 63,
+  "fetched_at": "2027-01-02T06:55:22.417880+00:00",
+  "count": 72,
   "queries": [
-    "doença falciforme",
-    "doença fibrocística da mama",
-    "doença granulomatosa crônica autossômica recessiva",
-    "doença gástrica",
-    "doença hemorrágica do recém-nascido",
-    "doença hemorrágica neonatal",
-    "doença isquêmica",
-    "doença meningocócica",
-    "doença metabólica da biotina",
-    "doença pulmonar intersticial da criança",
-    "doença renal ateroembólica",
-    "doença renal diabética",
-    "doença renal hipertensiva maligna",
-    "doença trofoblástica gestacional",
-    "doença trombótica",
-    "doença ulcerosa péptica",
-    "doença vascular periférica",
-    "doença veno-oclusiva hepática",
-    "doenças do esôfago",
-    "dor de cabeça crônica",
-    "dor de garganta",
-    "dor miofascial",
-    "dor nas juntas",
-    "dor no cóccix",
-    "duodenite hemorrágica",
-    "déficit de atenção e hiperatividade",
-    "ectomesenquimoma",
-    "edema de Quincke",
-    "eflúvio telógeno",
-    "embolia fibrocartilaginosa",
-    "empiema",
-    "encefalite de Rasmussen",
-    "encefalopatia de Wernicke",
-    "encefalopatia epiléptica infantil",
-    "endomiometrite",
-    "enxaqueca basilar",
-    "enxaqueca com aura de tronco encefálico",
-    "enxaqueca com aura do tronco encefálico",
-    "epidermólise bolhosa juncional",
-    "epilepsia de sobressalto",
-    "epilepsia occipital benigna",
-    "epilepsia visual",
-    "episclerite nodular",
-    "episódio maníaco do transtorno bipolar",
-    "equinococose",
-    "equinococose alveolar",
-    "equinococose cística",
-    "eritrodermia ictiosiforme congênita",
-    "esclerodermia difusa",
-    "esclerose de Mönckeberg",
-    "esclerose hepatoportal",
-    "esclerose múltipla",
-    "esclerose múltipla recorrente-remitente",
-    "esclerose múltipla remitente-recorrente",
-    "esclerose sistêmica difusa",
-    "esofagite por cândida",
-    "espinhas",
-    "esquistossomose hematóbia",
-    "esquistossomose urinária",
-    "esquizofrenia"
+    "AVC de tronco encefálico",
+    "AVC do tronco cerebral",
+    "AVC hemorrágico",
+    "AVC isquêmico",
+    "Acidose tubular renal",
+    "Acrodermatite crônica atrófica",
+    "Adenocarcinoma do ligamento uterino",
+    "Adenocarcinoma escamoso da vesícula biliar",
+    "Adenocarcinoma mucinoso de reto",
+    "Agorafobia",
+    "Amenorreia",
+    "Analbuminemia congênita",
+    "Anemia megaloblástica",
+    "Angina de Prinzmetal",
+    "Angioedema adquirido",
+    "Angioedema hereditário com deficiência de C1Inh",
+    "Arteriosclerose Intracraniana",
+    "Artrite Reumatoide",
+    "Artrite bacteriana",
+    "Blastoma Pulmonar",
+    "CRION",
+    "Calcifilaxia visceral",
+    "Candidíase vulvovaginal",
+    "Carcinoma de células renais",
+    "Carcinoma de mama HER2 positivo",
+    "Carcinoma de mama feminina",
+    "Cefaleia",
+    "Cenurose",
+    "Ceratite por exposição",
+    "Ceratoconjuntivite epitelial pontilhada",
+    "Ceratoconjuntivite epitelial punctata",
+    "Ceratoconjuntivite epitelial puntiforme",
+    "Ceratose Seborreica",
+    "Ceratose folicular invertida vulvar",
+    "Cirrose associada ao cobre idiopática",
+    "Coarctação atípica da aorta",
+    "Conjuntivite",
+    "Conjuntivite parasitária",
+    "DAOP",
+    "Deficiência de Cofator 2 da Heparina",
+    "Deficiência de antitrombina tipo 2",
+    "Deficiência de beta-cetotiolase",
+    "Deficiência de vitamina D obsoleta",
+    "Deficiência do cofator II da heparina",
+    "Deficiência do inibidor de C1",
+    "Dermatite",
+    "Dermatite seborreica",
+    "Dispepsia",
+    "Displasia acromesomélica tipo Hunter-Thompson",
+    "Distúrbio inato do metabolismo da bilirrubina",
+    "Distúrbios de movimento psicogênicos",
+    "Doença Brônquica",
+    "Doença arterial coronariana",
+    "Doença congênita de deficiência de protrombina",
+    "Doença da Cavidade Nasal",
+    "Doença da região orbital",
+    "Doença de Paget mamária",
+    "Doença de Tay-Sachs",
+    "Doença infecciosa ectotrix",
+    "Doença infecciosa por HIV"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "893fc43149df",
-      "title": "Teste do Pezinho completa 50 anos no Brasil; saiba quais doenças o exame pode identificar - ClicRDC",
-      "published": "2026-12-31T20:40:04+00:00",
-      "summary": "Teste do Pezinho completa 50 anos no Brasil; saiba quais doenças o exame pode identificar&nbsp;&nbsp;ClicRDC",
-      "sources": [
-        {
-          "name": "ClicRDC",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWGwtNHRLT2NRZUtJTzV5N1lsdW9Ub1I0WXhudnQtZERrN3E4ZnpEOFpGVUlBRWY3dFpqMVJldElXbDNJbjNlZl92NmdRdzRZaFNxNWRKY1hEOUVwMVQwMUsyakhFYWNMZTNvYmlhRndpYU1iTjNuNklvWU90RER2MVpnUWI3QXdfUC1XNEFUZ2t4dFBwb2RTT1FYd3B5OGF6ZkV4UDFITnA0Y3ZzMDBYVDBucS1IZDdsSzFIVEI3bl83WlNwTEpj?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "6016484c86f8",
-      "title": "Estudo aponta desigualdades na saúde de mulheres no Amazonas - Portal Em Tempo",
-      "published": "2026-12-31T14:12:46+00:00",
-      "summary": "Estudo aponta desigualdades na saúde de mulheres no Amazonas&nbsp;&nbsp;Portal Em Tempo",
-      "sources": [
-        {
-          "name": "Portal Em Tempo",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekJIdktVcTc3dWV3SUpTRWVabk1nNGt1c1g1NVdyTExudWxPMExoTUxvMVFSUEtuUUV1MHg4Q1QwOWxFLWF3TXRoWXhtbS1obDZSdzN1R3lZdzliLW8xYi1qNXNkUHlOemM4UndvenF3MjctMkRvZEVTOFQyRTE1UU1ydjM1dGhWOVBYQg?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "324ec788e695",
-      "title": "Boletim epidemiológico identifica desigualdades raciais na saúde das mulheres no Amazonas - reconcavobahia.com.br",
-      "published": "2026-12-30T16:48:05+00:00",
-      "summary": "Boletim epidemiológico identifica desigualdades raciais na saúde das mulheres no Amazonas&nbsp;&nbsp;reconcavobahia.com.br",
-      "sources": [
-        {
-          "name": "reconcavobahia.com.br",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV3JHYWhYb2xBd0JiQUpHMWVlcFVaRzBZM2RHWXlXZVFEby11d1FKMzJOYU82RDk4dHpQTnNyc0pUU2pwd2RWdU9kUmpIQnhnWTljYjR2ZGUzbU9ZZ1pBX1o2SnpiNk1nODBqSExxTE92WV9qcUdqcjNnMXBiZXpwa25rV0NWTVF5YVNjWEFwcjI1NHlNZ1RVTHVKSDJremMzWmNJbmVrVmtWWXpfazE4dS1fYWJFMFR1ZGVCR0QyanpmWDF3X01yeVd0RUxpUQ?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "0887db8ad481",
-      "title": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro - Terra Brasil Notícias",
-      "published": "2026-12-27T18:21:28+00:00",
-      "summary": "Terapia genética reduziu crises de anemia falciforme em 93% em estudo publicado em dezembro&nbsp;&nbsp;Terra Brasil Notícias",
-      "sources": [
-        {
-          "name": "Terra Brasil Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF81ckJtRERwZk1lbDg2WmkzVEtDb3RaaVJ0N0JubTdoaElDNnVFYmdJTy1CVlFWbFVSSUU2RlJmMTBjSG1HdUVVX0JLVzJ5OEExSl83UWUySmhQMFlTMThPQnRmVjRTVmNOQlY1UngxX21ocWd2cUZJaEF5RXE5M19BeHFEUksyd3JWb1BsdG1FVU1Md0hyQnlZR2hpMzhpYWN2Z1F1T3N3WjBiMzBLb2UyTnA3bDNzOUNDZXdCampoM1BkRXZDLVVaaw?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "89471ab05d54",
-      "title": "População deve continuar fazendo doação durante as férias e período de festas - noticiasdepaulinia.com.br",
-      "published": "2026-12-27T13:19:46+00:00",
-      "summary": "População deve continuar fazendo doação durante as férias e período de festas&nbsp;&nbsp;noticiasdepaulinia.com.br",
-      "sources": [
-        {
-          "name": "noticiasdepaulinia.com.br",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVQ1WUFyeGx6SmZOSXFLclE0ZTQ5QzdQa3VaLThMdjdGV3Z6Yk5acC13WFNyODYwZnhmSGdvampvVGdOaFJpRllpRWZuaDJYVGlBb2NaTEtBek5iOThSMzVLZFBaWUhGTDQ0RVAzbm1CTGFQd1FKSUY3ZTlUT0FzOTk1YzRsdjlTY2pSdFYwcGd4dVBudkJldVdRWVl3aVE3cExHdTBHSjNVU2RMNlBWT253?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "4a2173fd7f97",
-      "title": "Com estoque crítico, Hemoba divulga horário de funcionamento no período de final do ano - Bahia Na Política",
-      "published": "2026-12-26T08:05:00+00:00",
-      "summary": "Com estoque crítico, Hemoba divulga horário de funcionamento no período de final do ano&nbsp;&nbsp;Bahia Na Política",
-      "sources": [
-        {
-          "name": "Bahia Na Política",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk50MEtBUFlyb0VTb2VvWXo4Yl9nUDZ1Nno5OFo5aGxQejN3a2JFUWV2VUprMURlbzR4YUxpWkJUN1hGRmZZWjRVYl9LVmN6SEhkaHdJcW5GWkJKVXRtanQtbkZ4OVVvSW1rQU14NU8xZ1UzYW5GM0ZkQnJKbmRiQzlrREtjWDI2UGJsdlo1Q2xqLW5td2k3MVB4dFNMS25sanp3NVpJR1VaODZXZkxJNnIzLW9LYUU5MWc?oc=5"
-        }
-      ],
-      "query": "doença falciforme"
-    },
-    {
-      "id": "f1c1bd109e76",
-      "title": "Vacina experimental protege ratinhos contra cancro do estômago ligado à Helicobacter pylori - HealthNews",
-      "published": "2026-12-26T07:23:26+00:00",
-      "summary": "Vacina experimental protege ratinhos contra cancro do estômago ligado à Helicobacter pylori&nbsp;&nbsp;HealthNews",
-      "sources": [
-        {
-          "name": "HealthNews",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjFSbkktZXNCYm9pYlRkZVlyVkpTR19CMkhHZktOdl9FWXRyVjlQanRiV3Jxb296TVluU1g3ZW0zcnM1OWJNbHREaEZDRlo4VnZSampnQWNiRm5idnYzazNBMUFjdjRoZEo5UDdET0Y0bGRuMERqMnNueFg3MEhINmtGbURLSTlKQ09NYkdvT1NWaHppWFFPNUkzbldMT0ZGVmVOM21JU2w3QTlSaTh3THNXU19YQjV3RXRfZ2ZKSUFsZDg?oc=5"
-        }
-      ],
-      "query": "doença gástrica"
-    },
-    {
-      "id": "82e9bd0913b5",
-      "title": "Pais trocam injeção de vitamina K por gotas não aprovadas; testes mostram riscos - bra1.com.br",
-      "published": "2026-12-29T12:39:11+00:00",
-      "summary": "Pais trocam injeção de vitamina K por gotas não aprovadas; testes mostram riscos&nbsp;&nbsp;bra1.com.br",
-      "sources": [
-        {
-          "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWlXOFhEanlBbGFSSk9SbU9SbHhweEx6RXpIS2U1SVVRV3dRandHb1J6Wm9TM1NTbHRFTXJvaFRES1VHMXRfYzdjdzZRbXFzZ3ctZjVGTmNxaVpacUJ5TTVmS3V3dWlSSG81UHQyLUxQUktqcnFCZEt2R3hWT2Q2MmFLT2t6bnZvNFQ2dzNmbm8xYi1BNzZPUDhqX1BKRldLdFFQWHE4c2hLWEhqU2VFSjkwakRYVFAtUFU4?oc=5"
-        }
-      ],
-      "query": "doença hemorrágica do recém-nascido"
-    },
-    {
-      "id": "c0dc5cb25086",
-      "title": "A dengue e a doença mão-pé-boca continuam a pressionar os serviços de saúde preventiva. - Vietnam.vn",
-      "published": "2027-01-01T05:22:26+00:00",
-      "summary": "A dengue e a doença mão-pé-boca continuam a pressionar os serviços de saúde preventiva.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8f90572f0107",
+      "title": "Um homem de 27 anos sofreu um AVC (acidente vascular cerebral), com sua pressão arterial subindo para 200/120 mmHg. - Vietnam.vn",
+      "published": "2027-01-02T05:55:43+00:00",
+      "summary": "Um homem de 27 anos sofreu um AVC (acidente vascular cerebral), com sua pressão arterial subindo para 200/120 mmHg.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeE5vdDJPM2c0Zm5vNmsxNjJzRjZWb1Rjc1JXSktzVzJmOFhrcVZBTVRkYkVQMWdQRVlJYjZ0MDc5cUozc0xYNkJ4S181UmtSZFJLSlhTV3dWY2NsbnhwUUJ4LWxvZ2F3UWNicmNXNUE0QW5pY3YtbzZZQTdFVlV0LWtIU1NCSXRBSHd1c3BSRXdVbmY0X0doMA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnNSREVBTV9SVkowRV9QeFJOYkhSQ2J4YWN4NzZfMWtoTS1jcThfX0ljR2g1cVlwY2JQMzR0MjdobS00UUdiWnVLcktNRy1lMmJlbzQwa2VKNElFbG5mX2Z6T2oySGswdEZXUzFqUW54ZFREalRoOGczQ0NnMWhEbHZyLWY?oc=5"
         }
       ],
-      "query": "doença meningocócica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "4af54c4cece0",
-      "title": "Tome medidas proativas para prevenir doenças e proteger sua saúde durante as festas de Ano Novo de 2027. - Vietnam.vn",
-      "published": "2026-12-31T04:40:32+00:00",
-      "summary": "Tome medidas proativas para prevenir doenças e proteger sua saúde durante as festas de Ano Novo de 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6cae4f0ba661",
+      "title": "Nos últimos dois anos, o Hospital Nacional da Criança recebeu quase 200 casos de AVC em crianças. - Vietnam.vn",
+      "published": "2027-01-02T04:31:01+00:00",
+      "summary": "Nos últimos dois anos, o Hospital Nacional da Criança recebeu quase 200 casos de AVC em crianças.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQzZDQUR5UlhpYlNVUlRuaVdwNldlRG1xdl82RV9wZDQ3bkk3b3ZvMURZX0VheDdrVGh5ZzhnTzFOeFNwbkwxeFRraFg2Mi1ubk1tR1dua2FXblRQTWhadnNoSXBBQXRJNnpicTZiWWZRMFhXY0dPQ1piTHdoTGdfM25iS1kwV2NsYi1GM2xjeW84TjF2VENGLUlPWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHlqa2xncV9ab2RULTFSZG9iTF9RaC1YX3dQVXg0NVNtdVNwY1ZiUmVuck9aLVl1M3d4OHg0NXlxOG9TQkozYVZPV1JkLWdzTU1xWGJOTU9id1RJSDlKYkJRNXVmcEwwTmJpeGZFNGFkVlE2UnltNkh4ZU9SRG1pY3VmZGlkT1hIclI3c3ExeEVQSm9neU9sUDE4YzRrODlZbnZZTHJmSQ?oc=5"
         }
       ],
-      "query": "doença meningocócica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "3899e4d126bf",
-      "title": "Panorama da situação epidêmica na cidade de Ho Chi Minh em 2026 - Vietnam.vn",
-      "published": "2026-12-30T08:38:07+00:00",
-      "summary": "Panorama da situação epidêmica na cidade de Ho Chi Minh em 2026&nbsp;&nbsp;Vietnam.vn",
+      "id": "77777c205176",
+      "title": "Médico e professor Heitor Camargo Godinho morre aos 51 anos após AVC hemorrágico - NCNews",
+      "published": "2027-01-01T22:03:41+00:00",
+      "summary": "Médico e professor Heitor Camargo Godinho morre aos 51 anos após AVC hemorrágico&nbsp;&nbsp;NCNews",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wT1Mxdkk3WUE5S2h1aDhqNXYzRjBlRHV4R0U3VHJnSDdpLVBXSVltQ3I1SUpEdEtNVDFwNk5OQi1XbEd0Y2lTRDRwUmhlenhhMElMN2R4TnhFd3B4NmVVSHRlWDdGdTJQV3NFTGhjSFZpNlU?oc=5"
+          "name": "NCNews",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXE1MzFLLWNNV3lpdnQ0ZldGa1BpR2V1OGpSZ0FoVDJHOGNMaXJ3N2V0Y2JPNmhBUXAwcGhlRHQ2TzVma3o5MDI1TzJ5bmlENmlMTUZ2QlBsWkZ1VmFqcU5YVm1BS3pNR3Fhd3lFWTRuSFpkVWNWNkFWdzY0WDJYaw?oc=5"
         }
       ],
-      "query": "doença meningocócica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "3b114a6d1d4c",
-      "title": "Retrospectiva: no ano das epidemias, crise e superlotação levaram a saúde de MS ao limite - Midiamax",
-      "published": "2026-12-29T10:49:00+00:00",
-      "summary": "Retrospectiva: no ano das epidemias, crise e superlotação levaram a saúde de MS ao limite&nbsp;&nbsp;Midiamax",
+      "id": "e78bbdd42c6e",
+      "title": "Risco de AVC aumenta 50% em 20 anos; especialistas alertam para reconhecimento dos sintomas - Ceará Agora",
+      "published": "2027-01-01T21:57:48+00:00",
+      "summary": "Risco de AVC aumenta 50% em 20 anos; especialistas alertam para reconhecimento dos sintomas&nbsp;&nbsp;Ceará Agora",
       "sources": [
         {
-          "name": "Midiamax",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRnlUaWVPZEwzdTlMLThuRDBLcHU2cno5YVJpNUVvZ2J5OTdzWDRjaF95ZUo5cE9haEJUc3NFcUg1YVVTNTNRSlpCSUhEWnNXRW9pdkQtN0w4OHJFU0tiQkxCM3ZUbnRZRVJVcWxxbVVFLU9tczUxUTNscmNHWWVkV1pEQkdJbVFyRTNwTjNCSk1PcGJvNTREQnJrdFBualBMTXNMNXdnU0JiVW43ZVdF?oc=5"
+          "name": "Ceará Agora",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQlUwWlAxcXV6aU1DOHBSQXFobEdMUGVUQU9xVjN0bXozRllUMXRuY3RGaEJfVG5lTzBjTk1JLVE0TmVvMU5ZaVNDeXJtRmRyTV96b001Zll3MFZtaUxfQ0Radnk5RVl0MGZOOVFiSHkwSDhleGFKMFdjTnVTLU8wLTVjZmhWeDRJdnNEeWJvN1E2QXYxbUdBZnlyMXZhRHl2SUVDSmlKNDFNeHlVT0M3ZFA2dnZHWFE?oc=5"
         }
       ],
-      "query": "doença meningocócica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "aa928f0f71b0",
-      "title": "Reforçar a vigilância e a detecção de casos nas unidades de saúde, de acordo com os seus respectivos níveis. - Vietnam.vn",
-      "published": "2026-12-28T12:09:32+00:00",
-      "summary": "Reforçar a vigilância e a detecção de casos nas unidades de saúde, de acordo com os seus respectivos níveis.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a0c5353f77dc",
+      "title": "Medicina goiana perde o professor e nefrologista Heitor Godinho - Mais Goiás",
+      "published": "2027-01-01T18:59:03+00:00",
+      "summary": "Medicina goiana perde o professor e nefrologista Heitor Godinho&nbsp;&nbsp;Mais Goiás",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1BPV08yei1hY2pZLXpsbWs3WTB0aXZFVDVXNE40UDVtVGx0d0VHTlpoMjF5aTNQTVdteEwwX19rOUJsTjN5QXhUdGhOaUd6OC15V3V6RWtpQUZNLVM0YW5rZzdqSFFpRC1wUDZtR1ZQM3dFUXh3RlgwcUk1S0VzUnZlcWt6NlF3cWFIVE40OHZHS1RxMGVfU2E2NW0?oc=5"
+          "name": "Mais Goiás",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1VKMmhmRkxkTjc4ZDN1UXdaYUF4YjlRSEI2NnZXR1Jpdk96SHhuakFDSkNVOEhZelN3azVwMTNvSWFyczI4c01ESENmXzNPRTVnLWZhVVpocWs5NEp1anRNYWlqeGdxT3VER3hXUHp5eldfTVUwRUI1SUhWeWhDbHBjWldrUm9CYV9leEJfVlVOSG1GcC1uUE5nOVRBeXRLb1c1RGRvVTRWRHZw?oc=5"
         }
       ],
-      "query": "doença meningocócica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "63e1b585094b",
-      "title": "Mercado de Tiras de Teste de Razão Albumina-Creatinina: rastreamento na atenção primária sustenta crescimento anual de um dígito médio a alto até 2035 - Notícias e Estatísticas - IndexBox",
-      "published": "2026-12-31T06:01:18+00:00",
-      "summary": "Mercado de Tiras de Teste de Razão Albumina-Creatinina: rastreamento na atenção primária sustenta crescimento anual de um dígito médio a alto até 2035 - Notícias e Estatísticas&nbsp;&nbsp;IndexBox",
+      "id": "0b2b6a7498ab",
+      "title": "Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia - educativaipora.com.br",
+      "published": "2027-01-01T15:57:16+00:00",
+      "summary": "Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia&nbsp;&nbsp;educativaipora.com.br",
       "sources": [
         {
-          "name": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY3ZSUlZ6OFVsVUg1MTNGNktHdkNNUFRTSFBBZnRyZVI2QzhLQ0JMelpkV0U3NDdnSFlUd3FzaXExY2dkU05qRlMyWEQ3YzlTZDMxTHd3WmZvMk5uMW5nczhpUjNjV2hxNGd0TzZnVHFMSWQySEZaNE1VaDVEcEhER1JEaFl1QV9RZy1JdUkxTlk3YWl1dzhrY0gxRUZhbWpJNTgwMUJ5R2lOdmlsaVpTQldnNllhUXNpRFNuYmJ0Y3J4c2JibzRJVVJoZzl1aTMySm0yQzFwQXF1ck9jTmhISjlsRWhMQQ?oc=5"
+          "name": "educativaipora.com.br",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3VRQ1p4NEhrcV83d3VZZ1RLRnNYSlJXbmkyN1REbjRaRFJUZklZZFJHdFVNVTN1NlZBWDluaUxGV3BrRmc0TGttM3EwSUpqdWNZNHNBNWNVaGJDT2Y3VlBPWkJOaFpsMEpINEo0WENFNGRHNzNEVlhCNFBiQ1lKVl84eV9MYVBRcVM3RGVYZkNxd2I0Tm5MOEUyVVo0c1ZJLXBiYnhqaGNzWUczSVVF?oc=5"
         }
       ],
-      "query": "doença renal diabética"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "9930285830bc",
-      "title": "Ondas de choque associadas a exercício reduzem dor na neuropatia diabética - Afya | Home",
-      "published": "2026-12-30T18:26:18+00:00",
-      "summary": "Ondas de choque associadas a exercício reduzem dor na neuropatia diabética&nbsp;&nbsp;Afya | Home",
+      "id": "52e12d271c60",
+      "title": "Médico de 51 anos morre após AVC hemorrágico e comove Goiânia - G5NEWS",
+      "published": "2027-01-01T14:11:52+00:00",
+      "summary": "Médico de 51 anos morre após AVC hemorrágico e comove Goiânia&nbsp;&nbsp;G5NEWS",
       "sources": [
         {
-          "name": "Afya | Home",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFNnaktzRWF6QzBDY2Y0YnVrS3VhWmRla1VLWkRMcHJNWXlkZVBaaFR2bll6MF9WRDM4YlM1NUxLVkRXR2kyd1I1SWlVRUtlRU41dzN3RG5lV2lnOWtjeDNReWhxVk9uaHpTVXVDbE1oV0JVR1JlUE9wZDZOYjdPcHJ1S3hycmdwSEtyUmRlMlRqV2hmYlU4ajUwYWpyeFd0ZWxJck42cW95VHdjTUhqTEUxa0lpQzg?oc=5"
+          "name": "G5NEWS",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXRVajRlY0NTcUNhVE1VNFBILV9mcWsxWGE2dlNDT3hJOXU0WlIzc1cwSmFZU0Ric25LOVBNc095Q3hXNUJSNU9jdjZ6cTZfVUhWUTJYWFFxQjUzYW5KajZPdC13QldSbEtpN1pkTmViMlhIbXlDNUpWaVA2MzZkbGRqZHlsYXpxeXBMb3JBbHB5SU11ak5WLQ?oc=5"
         }
       ],
-      "query": "doença vascular periférica"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "0cf5f1a4c9bf",
-      "title": "Hospital de Jaguaruna: 41 mil classificações de risco em 23 meses - instituto ideas",
-      "published": "2027-01-01T04:36:30+00:00",
-      "summary": "Hospital de Jaguaruna: 41 mil classificações de risco em 23 meses&nbsp;&nbsp;instituto ideas",
+      "id": "3294a13ee32b",
+      "title": "Médico e professor Heitor Camargo Godinho morre aos 51 anos após sofrer AVC hemorrágico em Goiânia - Jornal Opção",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "Médico e professor Heitor Camargo Godinho morre aos 51 anos após sofrer AVC hemorrágico em Goiânia&nbsp;&nbsp;Jornal Opção",
       "sources": [
         {
-          "name": "instituto ideas",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RY0VicktuTDh0b2VhYXZmTXItQ196Q3B2bDh6NU1HTWpMZ24xLU5NRWdQYUNuSXFQcy1FWUlwcnpzYTZUVmhvMWhZcUtMcGQtYnRocjRiUXVoYTIx?oc=5"
+          "name": "Jornal Opção",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSEdkalhpaFFtajJjTFZjZDc0STdYQ3ViQVI2RkhuQkNMZExmZXEzb05DV0UyT2pRaTF6Ny1qTVAwU3cxWmxyd1FUUUFoQTRyY0FyUEJwX3o0U1EwTlhTb1ZjWTNhd2tta0lwSmpzYlk0VXRVQmY4UUdabzhNcVRZcU5kdGdORDNKWnlHY0RNQWczQ0NjdUI1UDdzNTlzUmx3cUJSNTV2elFPM0hyZDlNNjUzVTVaOUs4dUxaSFc0NHI1QUhZUUhEOU1CckpSQnBKeVhPWC0wam5jcjVUQmJ4LVEwSFYtd01hZVE?oc=5"
         }
       ],
-      "query": "dor de garganta"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "14dc88e15ae1",
-      "title": "Entenda quando uma infecção respiratória pode evoluir para pneumonia - Aliados Brasil",
-      "published": "2027-01-01T03:11:00+00:00",
-      "summary": "Entenda quando uma infecção respiratória pode evoluir para pneumonia&nbsp;&nbsp;Aliados Brasil",
+      "id": "e5ae74bc1354",
+      "title": "Após AVC - MidiaNews",
+      "published": "2027-01-01T12:00:00+00:00",
+      "summary": "Após AVC&nbsp;&nbsp;MidiaNews",
       "sources": [
         {
-          "name": "Aliados Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdElHdHVqV2VLN2hHeVBkdFRSU05CaUNMdWg3UGtVTTF1bnFyRVp0d3podi1IRGlsR1BvZ1JnOGYtUmVaRmRYZHllYmRQQ3RKU2dxOXF3czRfSDhaT29KcHFoUjN6eHJhSlN0RFp5cmtTS19CVU9jdUhSVHplRF9INWhrTWNDZXBQRzNxRXEzREx3TFIwcHNNejk4bmNZdzNfYW5pckpWNnh5SGVmM0dYS0laR0NBenM?oc=5"
+          "name": "MidiaNews",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1b1dKQXpxajlEUDdVQTRFblB5SDBKLUJuaWRyUDdUZzFyQ1hrLXYwYVpPdDZiNVozMGRTbFJkYmhMU3hVbWRGZnpTX2k4LTltT09hbmcta3JnMEZKUWF6cGNONzhsQWFaWm1R?oc=5"
         }
       ],
-      "query": "dor de garganta"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "6cb99753f841",
-      "title": "Adolescente de 17 anos morre por Covid-19 em Uberaba; cidade registra segunda morte pela doença em 2026 - Patos Já",
-      "published": "2026-12-31T11:44:48+00:00",
-      "summary": "Adolescente de 17 anos morre por Covid-19 em Uberaba; cidade registra segunda morte pela doença em 2026&nbsp;&nbsp;Patos Já",
-      "sources": [
-        {
-          "name": "Patos Já",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmZpNXYzdGhEUEQ5QnhuaDAzeGd5Qnh6bU10dERQVU1kcm1jc3B0NnpuMUxrb1ZoWjZOUGdnMGJXNFpadXlmeE41a01lbHkwRGU0aDRQNGZNY21zREwwbllsSUdCTmNQU0YyTk1CdHFzNzJEZjFfNFdsNXNPdzdOV1Z5aDNrTXBhejJpZkhyREl6UWQ3b1pzRDVnMEFWRDItdXBZUHgyWFBuZlpNQ2lGalc0b2tHQ1BJM0pjS2w0YWlmVWhKYXlnWGo0UWxCTFhjZnFGdk5nWQ?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "83678b7b52eb",
-      "title": "debotuca: Feriado de Ano-Novo: veja onde ser atendido na saúde em Botucatu - sampi.net.br",
-      "published": "2026-12-31T10:32:22+00:00",
-      "summary": "debotuca: Feriado de Ano-Novo: veja onde ser atendido na saúde em Botucatu&nbsp;&nbsp;sampi.net.br",
-      "sources": [
-        {
-          "name": "sampi.net.br",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmVha21rRWljY2IyRVNoWVlFQmk2M0t6TUI5TEtkNFlZbHY4dGxHUUU3WDg3c2ZrM1JoTFdzUG80X0NyR0FsakM5VzFxWDN3RUZVZk5rWWFVa2s5OFBNb1ZvMWpCNU1OS3dPbUQ3LVZDS3djSWtrVkRZTlRFRkRYR0w2OTBoemFTRTc3bnFSOU8tY29wZnp3NWhuTFNHRUJ5M1ZkNTVBMTI3d0FGVGRvQml5cDRVOGZBc3Q3YWVtcEk?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "8e202d77f8d2",
-      "title": "Em Capinzal, Covid-19 passa de 180 casos registrados ao longo do ano - Rádio Nativa FM 98,7",
-      "published": "2026-12-30T19:20:33+00:00",
-      "summary": "Em Capinzal, Covid-19 passa de 180 casos registrados ao longo do ano&nbsp;&nbsp;Rádio Nativa FM 98,7",
-      "sources": [
-        {
-          "name": "Rádio Nativa FM 98,7",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnRadGVxbGRYQzBheFFyY1lVV1h3d3ZWV0RpVl93cFJKS3RabFNvYUlOOWVock02djk0UEU1RDFvOGM5SUVBNW5TM1kxZkFvNFVmTUZoM3ZxLVltejRmRnJLOTZFNFdsX2p4US1hVWxTT3hJTHFKVGdhdkpMZDRqN2hiVVk1N0V5VmtyNURnV0NLUkdrdGhrajVTdE10WWVlMUxOWkZn?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "93605d0ffaf5",
-      "title": "Pedro Leopoldo registra 86 casos confirmados de Covid-19 em dezembro - Por Dentro de Tudo",
-      "published": "2026-12-30T15:49:00+00:00",
-      "summary": "Pedro Leopoldo registra 86 casos confirmados de Covid-19 em dezembro&nbsp;&nbsp;Por Dentro de Tudo",
-      "sources": [
-        {
-          "name": "Por Dentro de Tudo",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFNIalotZUxnaE5jMjgycTZXTHg5Y1VVVFpTMnFWM1lNM1VWaDFOaWxuTU9lQVE1MTRpQlFSSm5OampmclpEd0wyTzFtblhKYjlaSGFvWVV0WnVGbnhBMHdhc1JYck1UT010cE5VaUtqNnQ3alRRaEpsMF80XzdUaXFydEdwNGI1cXhIV253?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "e6b82548574b",
-      "title": "Ano-Novo: confira os serviços de saúde disponíveis durante o feriado prolongado em Botucatu - Prefeitura Municipal de Botucatu",
-      "published": "2026-12-30T13:27:29+00:00",
-      "summary": "Ano-Novo: confira os serviços de saúde disponíveis durante o feriado prolongado em Botucatu&nbsp;&nbsp;Prefeitura Municipal de Botucatu",
-      "sources": [
-        {
-          "name": "Prefeitura Municipal de Botucatu",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX01nc0VIVHpzRGJxZFYtSnFtQzFONDZ6Q0RPVjMwOVNDRDV0T0oxR2U3cWd6RVhRMWFCREROczd0VjUyYWtnQ3R1UXNFcm52MlM5SWNTbmZXZTRTektFMjE5am9vZy1abkZENkNmUHg4NXRhVVRSam0tVnBUejI4Q1IxdTNFOEpyWXM1RjUyWllZNVh6bEZIR0JrOTktWnlkbjBfV25Fb0xhdlhFVERWRmZrM1BGNk1BalY3Vndob1dkb2pBSDdTQngwLTR3UWkxS0VyZWtFd3ZPM1pQWnBpaFF2NA?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "775b2d1314ac",
-      "title": "Barueri inicia a campanha de vacinação contra a gripe - Planeta Osasco",
-      "published": "2026-12-30T08:34:39+00:00",
-      "summary": "Barueri inicia a campanha de vacinação contra a gripe&nbsp;&nbsp;Planeta Osasco",
-      "sources": [
-        {
-          "name": "Planeta Osasco",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1dMRklKc1dVN284NU9Dc0tqOV9MRldzSVJ0R2ptMzZRQmFkVXJMMUVWUDNrZHlFUVFwc1Ezd3pTSElwZW1IbGpCSDgyM2J3VDNhNkhNOUZpVFR5RTZXOFpOc2VPbE51a0ZBLWhsWE5sWDhON0hSUFZ5NEZfc1BtMW93RFR3RVo3V1JyYTVDTktXM2ZpX2pqNWlVV1I?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "6956ce2531dd",
-      "title": "Ao retornar de Angola após quatro anos, o jovem contraiu malária grave, com níveis de parasitas chegando a quase 100.000/mm³ de sangue. - Vietnam.vn",
-      "published": "2026-12-30T01:50:28+00:00",
-      "summary": "Ao retornar de Angola após quatro anos, o jovem contraiu malária grave, com níveis de parasitas chegando a quase 100.000/mm³ de sangue.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWF0U21FWDZtWXdMU0ctNlM4VGxwaTBSWmZCYUtsLV8zTDZFMDdWQ05yNmVfRk5TaVRHb1FXSjZ1OFhhSDhRc2htdGxodEY2dTFsZDNmMm5waWxzTk9nblZIN3FqWTJ6WUhNQjFjaFVwN0djRFBKS2RqUWMxeTg2SkhTWllVZXJRTTB2cmpkNGQxV0FXd2paUE12MW12MW5IU09xYVdGWFZFbVhhZUhJSU1jUHhMQTZIVFJFbWF3?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "7157146a501b",
-      "title": "Jovem encontra-se em estado crítico devido à infecção pelo parasita da malária após viagem ao exterior. - Vietnam.vn",
-      "published": "2026-12-30T00:15:38+00:00",
-      "summary": "Jovem encontra-se em estado crítico devido à infecção pelo parasita da malária após viagem ao exterior.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlUza3ZiZ2F0bXQtMzhQVEFhUTFPZWdXWDdoMzB1UkZTOEZrMkVxczUwS1d0Z0pJQ2Zzd1lfdEdHTlBySFc2TmR4M0d2YVNUU2d6czlqdWdYQ1VFSFZkcWZINVJkNHpYYldaRW1jZFQwT0FUYWxEOHB5N2Q2YmxhN1hwVzNkUVdFRk83ZHZKZkt6SEpnQmVQbDE1NUQtLUt1YWM3OG13?oc=5"
-        }
-      ],
-      "query": "dor de garganta"
-    },
-    {
-      "id": "da53430c2e47",
-      "title": "Dermatologistas e protocolos do SUS alertam que a psoríase é uma doença inflamatória crônica e não contagiosa e ensinam cuidados diários que ajudam a acalmar a pele - Olhar Digital",
-      "published": "2026-12-28T11:07:00+00:00",
-      "summary": "Dermatologistas e protocolos do SUS alertam que a psoríase é uma doença inflamatória crônica e não contagiosa e ensinam cuidados diários que ajudam a acalmar a pele&nbsp;&nbsp;Olhar Digital",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZndaWHlaUXFUUU4xUXVFVXRneUM2YzhJVTRNaWFxcGV4c3J3S1pialBILWJDRkNKeURDTmU0SEMwaUV4SFJrRjJMSnF4cjRsc0FPdkYxN2dsMEN3SGlMeTd2U3I3Rk9YU0ExRUhXelZSdWNWcmxLT25SdERxaU9LckZvMkI4bWpuU2lsanNXdXdGNFVJMEtPTW9hNUMwMG0yLTA2eTR6UFRKeTNiNlhKaHNiSzgyTEtMZDdqVHBlNkJtVGF6NGJPckxoMFRJT29VRWc2aUxuRS04S1prT0J5cFdiMjIzRnBaaDdDdFdkMmpVVzNNMlkxVmZXNkVIUUh4ZnlTbG1IV0RQMUNQLWtQY0Q1N1dXZUNmc3BzeWVoYU9RTlV5Q3pZWFVRSnVxdEVvWGtBRzVsMkF2aDhIWEE?oc=5"
-        }
-      ],
-      "query": "dor nas juntas"
-    },
-    {
-      "id": "172bd5dbda75",
-      "title": "Doença de Crohn: os sinais que levam anos para serem reconhecidos - Tua Saúde",
-      "published": "2026-12-27T21:22:25+00:00",
-      "summary": "Doença de Crohn: os sinais que levam anos para serem reconhecidos&nbsp;&nbsp;Tua Saúde",
-      "sources": [
-        {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGNTVUs0aWVMbm84LVQ5SWlDTzMzMTgzOXZvZGdFOWdYMFhOdG9NU0lfbTQxelJYRnpnYTlmRnZjOHJmZU90Vjh3QXBBajZPU1k2YXp4UHhyeWY4ZURQMFVyb1h0VnZVTWdzMDQ1VmthQ3ZlWlNFanZyRWxuNDJjM1cxUFhHNmc2UHJ6NXRLMzVBRW1KMmc?oc=5"
-        }
-      ],
-      "query": "dor nas juntas"
-    },
-    {
-      "id": "e5e7ae9ae36c",
-      "title": "Brasileiros com deficiências ocultas terão cordão de girassóis pelo SUS - XV Curitiba",
-      "published": "2027-01-01T18:41:24+00:00",
-      "summary": "Brasileiros com deficiências ocultas terão cordão de girassóis pelo SUS&nbsp;&nbsp;XV Curitiba",
-      "sources": [
-        {
-          "name": "XV Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aWDJEcExraWhRdldVSjRUdlhXNUY1WkpNUFEtNW0xdHVtSHJleXNkeEU4QkpiVUlObmVFSDBJd2pST1lzSVZFVW5BWGxsOWNJVk9KSmZZbG9xZVY5d2dSVW5pTmZ3bjdUcUF2RWRmaEhvSmo1SFpz?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "2452aaf8c098",
-      "title": "TDAH na escola: veja como identificar sintomas, adaptar provas e garantir direitos - Diário do Nordeste",
-      "published": "2026-12-31T22:00:46+00:00",
-      "summary": "TDAH na escola: veja como identificar sintomas, adaptar provas e garantir direitos&nbsp;&nbsp;Diário do Nordeste",
-      "sources": [
-        {
-          "name": "Diário do Nordeste",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkNDb0JtVndULTNhdUtUbVkwV2o3bWp6emZDOHd1NHdIVkVwZ2hrdTRYMU00MUF5R3VMcW9vV0pvMVhsQVRpYmhPVUFfUnpvb0NtbE5LX1NwTlpyY1ZCMmg3YzhaOUVRYS1GQWJYRnNkcWE1NmJxbmVVR0VialJyTkxtektqdm1pWjFpOU5xbDFweFNtTm1SNjhyRHRycVhVNklzLU9Gb2hZSk95R0xYWDk1U1NucHdubWhUc2VXWHZfbVlfcTB4UDJRZnRoUHRBV0NQVmQwbTFtVkl4?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "9cd40587bebe",
-      "title": "SUS terá que entregar cordão de girassóis para identificar pessoas com deficiências ocultas - bra1.com.br",
-      "published": "2026-12-30T22:05:50+00:00",
-      "summary": "SUS terá que entregar cordão de girassóis para identificar pessoas com deficiências ocultas&nbsp;&nbsp;bra1.com.br",
-      "sources": [
-        {
-          "name": "bra1.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUZtbjR4NWVQc0x5QWItSWRZb2pNeU9kcjdrNUUwMktBRl9uX3NOZFVEeUxjWFJaakg0bmV6NWlHUFVHd3V3UEFZamo2UFljU09qaTQwQm02dVRjRjkzc01hUVF5VTA3c1RQQk9uVW1TZVpfbzg4eG5BTkF5bFZWV3k5RGFrNy1xY1VoZmNnN2V0cjN6bnhpZF9Geld3UHc4R2RZNjgyaUNMZlE1Y2VHZkFoNl9jUndDZU9JR0NlSmwtbE4yMVVNWFJTNA?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "7ef09302a8c7",
-      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas - Bahia Na Política",
-      "published": "2026-12-30T20:00:00+00:00",
-      "summary": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas&nbsp;&nbsp;Bahia Na Política",
-      "sources": [
-        {
-          "name": "Bahia Na Política",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJrZVF2OFFhbkN1dlVyZ2haaHdWSEtHU1lnOEI4ZW5wVHhPRFBmbFB1ak5jSWhkSVlmZmF4NFlRZmxLTkZXUlR0NHRkVThHM3lrQ1RQc3I1RXdseXFGbUM0U3FJTnNYNlpLUXBOU2VTSENDNGNhNXJEZVVBcmhrRUhSWkNkUnYxU1NWRWZlbkItVWlxMVQzYUk4RTVtUlNCVHNScDlIRVdGMW10bVFhajNCZXAyZlVrVmlRTk1rNnQ?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "aff3e577d039",
-      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas - Portal da Câmara dos Deputados",
-      "published": "2026-12-30T17:06:00+00:00",
-      "summary": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas&nbsp;&nbsp;Portal da Câmara dos Deputados",
-      "sources": [
-        {
-          "name": "Portal da Câmara dos Deputados",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmpiMnU1UUhrVjdpY09ZNDU2X1c3YWIzZ2FqR0s5aXFVQ0pjYVBMNHRRWDJ3M0p2NkhoSEVHbTVuZ3BhdUhLcUZkUUpMZDk2Q0llVXJTWjZlRmNrd19tVlM3Sk41X1NiNTFqWTR4NXk4T0tWRi1vbnJUQmVNSGljZ2prN2Z2ZENkdG0zNDVrRmNzM2V2cTZXSU9PUVdEZGlPRFVhYl9lQXJlckdZN0FJNi1jQWV0UW5iTUpERWY3TFl2bGkyWGNIcExKMm1HRFU?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "04ff8582a717",
-      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas - Tribuna do Sertão",
-      "published": "2026-12-30T16:56:00+00:00",
-      "summary": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas&nbsp;&nbsp;Tribuna do Sertão",
-      "sources": [
-        {
-          "name": "Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeTF3c1BkZGFrdFVwUUZ0N0pON2ZvVDQ0b3piRThvcnRKY1ZVbTJpZHE5TVN3NjNlZndwU25YTFJUdVRYM3Y0eVRGRlN3MElkSnd3MVpEbEkxV1J5MFpRR0J3RnlIUnM2ckFTTTZQRERla0NHV25iVFFyZzFHa3hFblNuS1RVVkhyMUpQcmdxUl9oYjhDMG5YdFpqNG9aMVk2R2owUTM5V3p0WFdWVFo3c0dpZkM0RUw1NV9zeV9DNUlYcUdsV2hNcGRtS2l4MjVBdmpMVkZOVE5wR2RGN19zdmpzYU56Zw?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "15eda90360c5",
-      "title": "Lei prevê distribuição pelo SUS de cordão para pessoas com deficiências ocultas - Tribuna do Agreste",
-      "published": "2026-12-30T16:56:00+00:00",
-      "summary": "Lei prevê distribuição pelo SUS de cordão para pessoas com deficiências ocultas&nbsp;&nbsp;Tribuna do Agreste",
-      "sources": [
-        {
-          "name": "Tribuna do Agreste",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSnkyaWxnSXhsYjhTaC02ZWZqbTBuYWhSaGQzWnFVbG5rTW02U1FPLXJPeUhYNE4xaTljUXM3NzFaWnJYUVNWVnV4MnN4Y3VKWC1DRDlGNk54dTRFMUxSSkxvS1lwZERQdUxIZ0F1VGVXVDJZQXNQOEw4Zk1iUHBpOUd3Sl82SHl3VU15bjlkX3BGcHZXQlhFYktFWF83R3VsTlM4aWNIdWdocE92TVhaeExsWFg1VHFDQWFGVnBGcW9yRnZIVmYyMzBYT1hFZGExWjgzb2F0NA?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "79a20ed48145",
-      "title": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor - Portal Piauí Notícias",
-      "published": "2026-12-30T15:40:00+00:00",
-      "summary": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor&nbsp;&nbsp;Portal Piauí Notícias",
-      "sources": [
-        {
-          "name": "Portal Piauí Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUU5YbUxNYnZISkxjcFFSRXBSclhPR1U1VE52REFPQUtVVE5aTVFjY2Y4QXB0TTFzSTV3dWNiNFVQemJOU0NZQ1ktRU1DSURVRFg4ekEtM3dFQnlLQTZYZi1jQWlYQ3FRUlp5R3hFd2VZRUlLdmJVTDMtakQtTm5YMThFei0zdktuR2xKR0xudHpnb0E4RmMtQ3d1UmFNMFZoODR6X295VmZJUHVYV0xtQXdFR0xMYmF3MzQ4WnpTV0VtY1UyRURQLVVzXzlONkxrQzJqUmJFdWlJa1pESWNVcDVvQ1UxQQ?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "2f7ca258c1cf",
-      "title": "SUS deverá distribuir cordão de girassóis para identificar deficiências ocultas - Amazonas1",
-      "published": "2026-12-30T14:38:00+00:00",
-      "summary": "SUS deverá distribuir cordão de girassóis para identificar deficiências ocultas&nbsp;&nbsp;Amazonas1",
-      "sources": [
-        {
-          "name": "Amazonas1",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcllQNnI2SjBmZlBoeXNOTkFrMFgzbW5fbEh3TVAzWE4tdlRyNGFpRzdKbHdnaWFoMmt3UjhLMUxDdDdwcmNtczQ0MTk1UlZaUkFfSURXZjV0bFFTN3RvY3dWLUZCd0lKMGo4eEhGRmh0bnZ4OUs5UDJmZG1aYjN0SVUwQ1FPYjJwS2xMTzZ0eWF2aTBpVE82MGtWY1kwNWRMY1lPRGxMT3A?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "d5fc0a9120ec",
-      "title": "Onda de calor exige atenção de quem usa antidepressivos e outros medicamentos psiquiátricos - Portal NN1",
-      "published": "2026-12-30T14:29:00+00:00",
-      "summary": "Onda de calor exige atenção de quem usa antidepressivos e outros medicamentos psiquiátricos&nbsp;&nbsp;Portal NN1",
-      "sources": [
-        {
-          "name": "Portal NN1",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnU0NVhHaGY0Uk5abmNjdEstNUpIM3pzUlU2VnlmN3lwcHFtZTBpMWU3eEtQVmF5ZWZXNFlPWkFrUnY3aVRFRzVZc3d2N1RLUEg0MEZrU2pJa0V3NjV1akZEMXZmSnBHS2VBb19rYzZ5UzdQemxHWnU1Vk1WVlZFMXg1c3Npek50TmdUSWl5S3FpU3ZzTUlyZUhuUTc2bDJ2cGw4aGRSWE1FTG1PZ01sbGd4U1RhSTduclRPUnRn?oc=5"
-        }
-      ],
-      "query": "déficit de atenção e hiperatividade"
-    },
-    {
-      "id": "e410035e4417",
-      "title": "Top 6 Mais Acessadas — Edição Manhã · 1 de janeiro de 2027 - Revista Oeste",
-      "published": "2027-01-01T15:00:02+00:00",
-      "summary": "Top 6 Mais Acessadas — Edição Manhã · 1 de janeiro de 2027&nbsp;&nbsp;Revista Oeste",
-      "sources": [
-        {
-          "name": "Revista Oeste",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XVHdhWHppeTJ4Tk52Z3pHbkNONGxSaF9ma2pfMlBKY3gxUGh2QzhDcFJsYVB3YnI3NjFZaVV2Sk9BTUZsZXAwaVd0U05MR3hkUnd6TDF4V2pMZm5aY29udXpvc2xodjBZWDJnZ0EwUndtZ1Y0N29sQg?oc=5"
-        }
-      ],
-      "query": "eflúvio telógeno"
-    },
-    {
-      "id": "e59312e7b7e2",
-      "title": "Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo - Guia da Farmácia",
-      "published": "2026-12-31T12:00:15+00:00",
-      "summary": "Canetas emagrecedoras: 1 em 12 mulheres relata queda de cabelo&nbsp;&nbsp;Guia da Farmácia",
-      "sources": [
-        {
-          "name": "Guia da Farmácia",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJtbFk2eTZpYlpneDExWjRZdXpfT19rd1MwVjQzekRZRXZZWFZtbkFtNnpzckpDM3BmQjVOVXpqSHU3YnAzU2lkOTNoQ0lDZi1WU01ack1iaF9CQ1JLWkFHM29kNHRvUjNfc1VHVE9GWEZTMTQ5YUc0UElpa3VXZ2FiN25rNXNTa1RybnVMbDNQbzNMeldj?oc=5"
-        }
-      ],
-      "query": "eflúvio telógeno"
-    },
-    {
-      "id": "11fdbb055825",
-      "title": "Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas - Novabrasil",
-      "published": "2026-12-26T17:00:00+00:00",
-      "summary": "Queda de cabelo durante uso de canetas emagrecedoras pode ter várias causas&nbsp;&nbsp;Novabrasil",
-      "sources": [
-        {
-          "name": "Novabrasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnI2ZjhlSUR0c2xFUERIZE5HdlY5dEl4R0hEc04xbndYM1NqUVI4UjM4a21rQ2R5YThwNW9zYjhFN2dvazlUaEc4OVdteDVaWmtRSHVkV0VhdWxmTmhFMFVqQWlwQlh1STNDcWhwRFNRekpTeUdLOHBwTDlQWi1KbDU3ZHV6TkU1NlhCSm9Kb1JHYVcyM3diSnhxSmpTdzRYTXNfTThiM1M2Y0NxMGc?oc=5"
-        }
-      ],
-      "query": "eflúvio telógeno"
-    },
-    {
-      "id": "0de9459397cf",
-      "title": "Plano deverá custear fisioterapia especializada fora de rede credenciada - Migalhas",
-      "published": "2027-01-01T20:02:11+00:00",
-      "summary": "Plano deverá custear fisioterapia especializada fora de rede credenciada&nbsp;&nbsp;Migalhas",
-      "sources": [
-        {
-          "name": "Migalhas",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjJ3OXFBeFFFQlR3emMwdm1vbkpyZ3FGVHZjVHBrbjZLWHRBck02ZVllVTNaaWVPcHJLQlU1OERXYVg0VjZ1M2xEQmNabHBhNGpjMUhMVHhuU3ZrbDU4SVFJcFNjczgwYkwwSGRSeV84LXd2TlduV2hlTE5iQ0U3WE45TmdlalBiaGxSeENtblVpYjIxcFhVTUpTWW9maG9RNVBwWkVB?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "dd3823a676f8",
-      "title": "Osváth Zsolt é investigado por suspeita de esclerose múltipla e relata meses de tontura e quedas - 懂球帝",
-      "published": "2027-01-01T11:17:28+00:00",
-      "summary": "Osváth Zsolt é investigado por suspeita de esclerose múltipla e relata meses de tontura e quedas&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sUGNnY05tYUw5SHM4QmkyNE1Bc2RWSVlsazBFSG0tYmtNRTh4aWpPNVI1UVdUZDNwUGFDQUdXa0JmLW9UNTc3ZWNzdUZsMG8?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "27074087b322",
-      "title": "Projeto de Massachusetts amplia acesso à cannabis medicinal - Cannalize",
-      "published": "2026-12-30T14:54:06+00:00",
-      "summary": "Projeto de Massachusetts amplia acesso à cannabis medicinal&nbsp;&nbsp;Cannalize",
-      "sources": [
-        {
-          "name": "Cannalize",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkYtVEhXcjllNjVuZmdWc1FhQTlLdWpPUWktdEIyUFB1MjJKY0hndTZtdGZpazU5QUg1SVg3Yi03dHNYb2JqVkZRUENUTHZOZFk2U09IUl8zd3oyVTZuWHpEYlZuQzNEemVoRFo4d1A0bFlzRW93M1A0dU9oT1V6dzFVN29WYUk?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "0f2562589b0c",
-      "title": "TCC de Medicina do Unisalesiano é publicado na Revista Brasileira de Oftalmologia - Hojemais.com.br",
-      "published": "2026-12-30T14:24:00+00:00",
-      "summary": "TCC de Medicina do Unisalesiano é publicado na Revista Brasileira de Oftalmologia&nbsp;&nbsp;Hojemais.com.br",
-      "sources": [
-        {
-          "name": "Hojemais.com.br",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaGMtOUNCWVh5M0kzTnN2amJDOGM4QjZTODJUaHlZekZ3Q2tVRUlwSVdteDZtbnRkQTZpUWJ1eWlkZWRTemVuMkZJU05NQ1JZRVlQbF9RWUJCdDhHVVlpMjl1TDhCNFltdzkxRnJHdVcyNnhvdENKWE1zUW1tNXpUdkU0c2VmLXFRSTNOZHFnMks3S3pleC1ISGlzdWFHZzRqbnFhMjViUkRzc2N0TWpsSU5fblFnV1BIMHlFWVA0T0tEZERuV1VvQjZZWWVObzFQejJqQnNrWkxFZE9CbjF3S3NkOA?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "0a90ceeb337f",
-      "title": "Cuidar na esclerose múltipla: entre a intervenção precoce e a gestão dos sintomas invisíveis - News Farma",
-      "published": "2026-12-29T16:13:00+00:00",
-      "summary": "Cuidar na esclerose múltipla: entre a intervenção precoce e a gestão dos sintomas invisíveis&nbsp;&nbsp;News Farma",
-      "sources": [
-        {
-          "name": "News Farma",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTdxekFibnFPT2N5WC04TDItVnpfWXRETW5qVzBxMW1FTWpKNnJkZWozSFN3NDQzUU5SQ1BCblJpMDFhRnBwOXFQeEpXT2NMTUFaVkRaQnRKNWx3ME9GU210RlBjejdJeWhGQ2EySlZRMmd0UmlQeHlqX3p6R2NvZVR5NWd2dEY2aTNvMWliVWh1RnVXbzJxTzVZM3laVktMcXc3S3FPMHR3OUNyWkNVNkc0Rkh6SDVvTTl1NktwLTdFaDA?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "486bdcd33b6f",
-      "title": "Aos 28 anos, ela teve o diagnóstico de esclerose múltipla e, aos 61, lidera 3 provas no atletismo, é bicampeã paralímpica e tetracampeã mundial: \"Estamos no caminho certo\" - Diário do Litoral",
-      "published": "2026-12-28T18:09:00+00:00",
-      "summary": "Aos 28 anos, ela teve o diagnóstico de esclerose múltipla e, aos 61, lidera 3 provas no atletismo, é bicampeã paralímpica e tetracampeã mundial: \"Estamos no caminho certo\"&nbsp;&nbsp;Diário do Litoral",
-      "sources": [
-        {
-          "name": "Diário do Litoral",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNTRPdG9xTFdudGp3SWRtMGFIVUo3dUNpa0xqSkEyd2R3VmlWQk9LVGVISzhTZVMxVXFSWjU1SmJxRXNDVzM5TDVyeVJ4REoyVW00WkhRLVFOUW5sWG5va1dHdFdBd0JCOWZIMUNEaUVIWFg1Tk9TVGREWC04bnJyRWFwdFB1ODE1eDlRY0hHMVBYOWtvMEFfUGlSTXB3NXgtYV9JMHN5YVFQRm5kSi1JcnhWdE5KOEhDRmJjdW5EYm5RMVNERkZfcEZQUVhERm9tem5wbHZ5eU45VkU4Y3l4RmxvbEtQbXJhbVRVbUdWN1NDVndxM1A4?oc=5"
-        }
-      ],
-      "query": "esclerose múltipla"
-    },
-    {
-      "id": "74a1352f742f",
-      "title": "Musica sem Espinhas Episódio 209 - de 31 dez 2026 - RTP",
-      "published": "2026-12-31T00:04:20+00:00",
-      "summary": "Musica sem Espinhas Episódio 209 - de 31 dez 2026&nbsp;&nbsp;RTP",
-      "sources": [
-        {
-          "name": "RTP",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "a2af5785d839",
-      "title": "Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica - Agrimidia",
-      "published": "2026-12-30T11:16:11+00:00",
-      "summary": "Tambaqui sem espinhas: Instituto de Pesca avança na genética da característica&nbsp;&nbsp;Agrimidia",
-      "sources": [
-        {
-          "name": "Agrimidia",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmUtVl9iWUJzdTZJVzFZd2l5cGVYMDlGUXkzZWkxMjF2MXE4VmxUTzA0VVREcTl2Y0xTSTg5TXQxT2wySG1WcTdoaUlmRHhscUNlRmNKV0djd3B1cF9TYXBlOEp6NUxwaElOVUdHdEhDWjBwUHJfZ0RlUE4tTjlqWGZMMnBNQlVsM0oycElVeTQ1YXk3ZzkzSF9fQnJwSFZ5VzBwdlVXMUR5b0FrLWhvRWJobV9iZ1VDRzN3RnU4aDlHMVRRTGdxRjMyWExCelhDMXJv?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "354d2a81591c",
-      "title": "Sou nutricionista e garanto: \"Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito\" - Terra",
-      "published": "2026-12-29T15:46:00+00:00",
-      "summary": "Sou nutricionista e garanto: \"Comer sardinhas enlatadas com espinhas fornece duas vezes mais cálcio do que o leite, algo que eu recomendo muito\"&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGx5X3lxQ29YMHh1eEs5ajV3NkYyajBiNmFJOHlyWk10YlhNUHNSOEgxMHdvTV94OXF2WEZ0TlUtWGpNOXY5QkhMTlZKaFVkRWFfaUY3UWZWTzlBOTdKRWMwanFsUVhIM1lfMDc3dmpLc0FGa1NWVGcwY1lFa3JzTWFHYjRNZUtSU0NENEtpSGtHTVc4NFUyZkVSM0VodG9vZVl6cmN1bWQxcEFTNUxLeWhKUnoxRDFOV3JzQnJEWEdlVFdhRU03ZWJ5eVpEZnZscGZlbGZHM0JELThDOEY0TkpMUjNDcXE3OTNFRkotMERQcGxSbzhqQ0d1bWRIWWNOSWhzb2VWbjhhdUJIUlBqaUpOcFZSSE0xcUl0YWY0THR6R0FuRkFCMjlhODUySmw0WUphSkhLMEYxSzUtbmROdTV2eGFQVUlubXRDMmJpcDVaZjg?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "95aef3f7c40e",
-      "title": "Por que a acne piora durante o verão? - Terra",
-      "published": "2026-12-29T09:51:19+00:00",
-      "summary": "Por que a acne piora durante o verão?&nbsp;&nbsp;Terra",
-      "sources": [
-        {
-          "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRzd1gySFhydjdRN2xXb05OZWVxRDJ3cUx6QWl5V0p4VjdyZ1NwbnV3MzVVQmxkX081S2ExUEhzU3lkNk1JSEwzcGZtNHBaQW1naFBtZEk4eWQ5VGJGSE1wVm96RzgyWk5PM05tOVE0NlRDRFItYmhBVkhMTC0wQ1Z1b2NkM2VzR1hRWDJaRzBiR2hBYThyaDlHV0w5VEFxcHJwWnJfRXU0OXRPRlI4NXJQVjBRcEZFNFdqX2hZUmRsSjlWQVBHM2l5YTFhZkNFMVRRTFI5elhxUGFyMk1J?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "bba158778947",
-      "title": "Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026 - RTP",
-      "published": "2026-12-28T00:13:58+00:00",
-      "summary": "Top - 10 mais Sem Espinhas Episódio 50 - de 28 dez 2026&nbsp;&nbsp;RTP",
-      "sources": [
-        {
-          "name": "RTP",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRlNpYVREMjdrM1Y4d1dwYTM3RjlEZEYxekR0S0IxT1lKZHF1VmZ3UjdJckVCcmgyMW85NkxZQXBOM1M3V1dFYTdpdDRWX1FJa0lZeWlWejl5OENVYnNpYkpTdnNhQkxTOVdn?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "6496d711d48d",
-      "title": "Top - 10 mais Sem Espinhas (Semanal) Episódio 50 - de 27 dez 2026 - RTP",
-      "published": "2026-12-27T19:52:43+00:00",
-      "summary": "Top - 10 mais Sem Espinhas (Semanal) Episódio 50 - de 27 dez 2026&nbsp;&nbsp;RTP",
-      "sources": [
-        {
-          "name": "RTP",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWm9fVVkzUjl4cy1wQ2tBay1tLUJMZTFzOGlEU3JZc2QzNWd5RUhDVkZ4MHZSRFRnNWRWamlwOWRLQi1qaEtqV1VmdnNfTHNtSmFsNkFpeE1HV0Rqd0JJcE8wWjZ3SFJEMllNSWJIMGEtNlVrcGJRRXNR?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "126576d856af",
-      "title": "Este \"super alimento\" é natural e oferece mais cálcio que o leite; Conheça! - DOL",
-      "published": "2026-12-27T19:14:15+00:00",
-      "summary": "Este \"super alimento\" é natural e oferece mais cálcio que o leite; Conheça!&nbsp;&nbsp;DOL",
-      "sources": [
-        {
-          "name": "DOL",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3NLb2hfS0VMa21fOVdXVUIyZjJEWjhHOVRkNjV5VXJ2cTFKYTljMHh3R0Qwc3NPWjlsM2F6NXdiVmpabHhPd0FhMU1yUV93cFdmRVRubmxuQmlUU3ZETEVXN01acExIS1NWZVdreEotN3RaMDlaVENZU1N5MFE2NldBdGJNaGNfRGxDSlJIdUMyNEhmaVNqY3VJZWxYeE9SVV93TnltWC0waXQxaVVRVVd5R2hrQdIBvgFBVV95cUxQampDUmZCY004YU1HTWR1UWZPelFuU1E2cExWeFVHNEhwak1sckhzazVxY1A4dU5SQ1Y4UWpFZG1SVXQ2RWdtclQ5UmJXYkh3NndVR2NCZE1oc1E1TDdmS2VPN1lzRW11WlpVdU5wZS1DbEJzZUEzWlV4MGVLRm9HaFZSaDV4QUwtbkJzcXkxb25JMlF1cjhwM1NxVjQydUROV2lBcjFIWnRINHJGc2FmUG84d29mMGppcTNrU0tB?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "6359b618d3b7",
-      "title": "Top do Ano 2026 - RTP África",
-      "published": "2026-12-27T14:17:00+00:00",
-      "summary": "Top do Ano 2026&nbsp;&nbsp;RTP África",
-      "sources": [
-        {
-          "name": "RTP África",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzMlpaVkZpSzlTcGJiNUtQR1U4b1M2bDlmaTNaTkRzWF9DRmI4SENjV2EwX1J6TlRqWGNfTzBrN2tFVWNsMC1HQUk0S2VkZEZYUjVGOEsybExBX1VlWjV6YzRiQVlDT0VPVlAtMkJB?oc=5"
-        }
-      ],
-      "query": "espinhas"
-    },
-    {
-      "id": "c61a5147d722",
-      "title": "Pesquisa da Embrapa altera genética do tambaqui para eliminar espinhas, em Tocantins - G1",
-      "published": "2026-12-27T10:30:06+00:00",
-      "summary": "Pesquisa da Embrapa altera genética do tambaqui para eliminar espinhas, em Tocantins&nbsp;&nbsp;G1",
+      "id": "997275d32eed",
+      "title": "Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia - G1",
+      "published": "2027-01-01T11:45:45+00:00",
+      "summary": "Médico e professor, Heitor Godinho morre após AVC hemorrágico em Goiânia&nbsp;&nbsp;G1",
       "sources": [
         {
           "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGlVd0I1SFVDWWNyMEhkWEM1S0JfRlJYZF9zWGdfZmE0bGxGZjZIVjA4VXFsbGNGQWZQWnMzdERLRHdqcG1BU0pvbUltek84ZVJZVEx3ZmtDcXJSX0VXWlJKNmQ2MGNha1lvb2g3aGl6TmUtRHBrSzlzbUI5UUpZcnU2RGhSci1XYU9GVXJoU3ZkSW56V0xkcVMtb3lRYUh2Y1VwUG14RExZNGJrellLVUdERHhkRERVTktwcnozWDNJbVpzVnZuSnlkdTNycEx3MXNhUWdqSW4xdUdVSXRZU25wWEhEZkFxYnpMWUpEZ3QtbkZsc2JR0gGGAkFVX3lxTE1iX3JpcDRIaDByelVYX1d6aXE4M2RkV2l0eTFaNHg3bGZhR1U2dTdIaHZvOGh5VWJlZUpoVmtyQTNJVXlpeXlxcWxueFBNLTRPblQxUzBBRHNQQklMUHZiQUMzY2tBSUJCb2lCcUpvU3lHQl9YZ0VPQWZNdFhBSkFRRzBhZ3RiU1JIQnRQbGZrMldxZW52YXhFcGRjakdhZkZiR0xYSWZ5M2FPcWk2VG40RmEtWmcxU1lLVmtwS1BHMnRSS1FYN1JiSUkyamxKbnpoZG9BTFBnMUpFM2pna3N4WlAxN2tVLVdIYmd3OTRveWh1dnhYb2o5alk4UjIzTFdfeU5QT1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnF3a1dxOTVCOEJqOEU4OXl6YnZXdkE3UEphYkpnSmtIY2p4Qk9vRksteVN1cXo0Tk5SeGFsc3dBRlkxcHBlQm8ybUdyU2pzNjd3VTNWWVZCV1pKbnF6VzMzZFY2bTJQeVdheXdzQmEwemJwaV9FZU9Cb0hTVWRTYkN3a0xtM1cwcng1M9IBmwFBVV95cUxQaV96WUppNGVwcmNFdnd1RV9DYU03bkNTRXprbUJROXd3WHhWUUJLQ2lJazJxODZ1N3NHc3ZLRjFYUEFuLVp6NFZkTExGNC1aeGZ0MHdBdkFjRmZ1STl6dDdqM19pLXFIOHlYMnp6azRNeVVuTGpWNEpiMHN5dkFUZ2NGeHF6QVRabElnZHdOc0tWZ282VkJnMEhSSQ?oc=5"
         }
       ],
-      "query": "espinhas"
+      "query": "AVC hemorrágico"
     },
     {
-      "id": "26a5cc3245b6",
-      "title": "Lavar o rosto cinco vezes ao dia não controla a pele oleosa e pode \"trazer efeitos adversos\", alerta dermatologista - O NORTÃO",
-      "published": "2026-12-27T07:00:00+00:00",
-      "summary": "Lavar o rosto cinco vezes ao dia não controla a pele oleosa e pode \"trazer efeitos adversos\", alerta dermatologista&nbsp;&nbsp;O NORTÃO",
+      "id": "6b4cf09adf8e",
+      "title": "Altas temperaturas e desidratação elevam o risco de AVC - ContilNet Notícias",
+      "published": "2027-01-01T15:48:57+00:00",
+      "summary": "Altas temperaturas e desidratação elevam o risco de AVC&nbsp;&nbsp;ContilNet Notícias",
       "sources": [
         {
-          "name": "O NORTÃO",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVTZia1hERDRiamRTaHBkMHVJWHNZYXVPNXV6Y0Zpbm9XMnZSRHVHaUZ5WTJvMHVLUnR0eU91MWh5cWlaelQ3Sl9WY016bnYwWFljS0J0bnRBZ244X0s0blZ0MEMtVUJsV05mUmphSFhOWmgyNm5vS01vb0ZkOHcxdXp3?oc=5"
+          "name": "ContilNet Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1hSZ3hUbjZCazNDN1NJOU0yaENXR2VtbHF0SkV0U2pPNTR4OXRndGpfeG9JR2JadktxYkx1WFoyeTQ1SnRvMjVJbWhqaVdjNmhyU0FXNDhOSi05aWJNUEh4aXZyNkI5dkNYaTZyZ3Fpc0dYRFlyNm5UZjBGOGZ2elNGMTlOOUVuWi1Pc3Z3SzRlLTUyYk1VWUR6VGtRNmpVd1NwSUNaZ24?oc=5"
         }
       ],
-      "query": "espinhas"
+      "query": "AVC isquêmico"
     },
     {
-      "id": "a0e0e6f5cc00",
-      "title": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos - Santa Portal",
-      "published": "2026-12-30T19:26:48+00:00",
-      "summary": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos&nbsp;&nbsp;Santa Portal",
+      "id": "d16e79d7368d",
+      "title": "Calor no Brasil: temperaturas elevadas e desidratação aumentam o risco de AVC - PAIPEE -",
+      "published": "2027-01-01T15:18:31+00:00",
+      "summary": "Calor no Brasil: temperaturas elevadas e desidratação aumentam o risco de AVC&nbsp;&nbsp;PAIPEE -",
       "sources": [
         {
-          "name": "Santa Portal",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObnlTcVEzZVVGeFlrS25feVV3QXJBQl9KdGhiSTI0VkROYm95SEd3T0FRRnhLNWFPX2IzV0RRRlFOTFYyR3dzT0JSZ1BpYXN2VXpwYzVEMDZlNWw2ZnVOSl9DbkhoZVZadXJkeURDWGpPUi15TzYyRTBwM1lyX3NjZDZ3MVpXU0N1czJyTTd1LXp1NFNGMWpkOUlPME9UZTBYTDZYLW9FbFBlRENZWTBzQnpVem53eUhMZjdneldmRHNTVlE4Rk1ZSWhCR2Nrbms?oc=5"
+          "name": "PAIPEE -",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2ZtRmUtZmV2N0plSmN0dGMxRW1USE5uT1J3ckRkYVF4SUx4bHJySVh3NmJCX19XTjQ2VVJ5N1BoN0VtdXJPU3R2ZEhtczFpYk9maDdZT1c4WTE0WjcwUm5mWktWcXlhZ01PUzhqb0xiX1VjaldsVnNoQ3VlVTdCS2s2V3BRTEZJMW55X3NUUGRiWS02VDFWR1Ewa2taWlRwN1p5TWczNG1nQllGblVJ?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "AVC isquêmico"
     },
     {
-      "id": "cc18babace6d",
-      "title": "Bombeiros fazem buscas por homem de 32 anos desaparecido em área de mata em Marechal - Portal Nova Santa Rosa",
-      "published": "2026-12-30T18:44:00+00:00",
-      "summary": "Bombeiros fazem buscas por homem de 32 anos desaparecido em área de mata em Marechal&nbsp;&nbsp;Portal Nova Santa Rosa",
+      "id": "bb29cdbb12c0",
+      "title": "AVC: o que é, sintomas, causas, tipos, tratamento e como prevenir - Diário do Nordeste",
+      "published": "2026-12-31T21:30:00+00:00",
+      "summary": "AVC: o que é, sintomas, causas, tipos, tratamento e como prevenir&nbsp;&nbsp;Diário do Nordeste",
       "sources": [
         {
-          "name": "Portal Nova Santa Rosa",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmVaTVBZakFuNGFWVHBFQ2szZjlfT1U3REhnZzBYR3lkZGJQc3RWRW1YRzQ3dkFMZFFnUFdzdmxFTUhBOVU0XzZFWXYzTG9aMk5UYXloRzhTellTYzVqa3JfY1l3eXVIYTlmNnFwSl9xTk1Nc0hROThmWFh2Z3lpUERYMElQY0RmdFJfSTFmNUI0MU9kNXBLMlNuNDJUaHYzMVFsdWo2SlJDbktjOG9XM0ZqTi0yUDZpX1NuY3hBRHpNNUJnUXc?oc=5"
+          "name": "Diário do Nordeste",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelZtcXgwcXptN2xDOG5MbjM3TmZZUmNQbkpBXy1aZkk4Y1daNGZxN2lYeU90em5RY2lmaHB1eVVfRzF4Y2xHWkg3U1Y3ZDlwLTNtY3RCbVduZDAtNHZYTE1xaDNoajhqZFhFWHpqa3FWd2V2eVYwRDVGdnJKU19maEp0aXRKUmYwYUFkMXN5UjQ3SkVyRktnMWJzU2VHUnNJazZsZ0plZVFhd1FXTEpmMEM0X1h0QkZ0azhXX1BmWXVEdw?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "AVC isquêmico"
     },
     {
-      "id": "35c5c4a1beaa",
-      "title": "Estudo vê elo entre poluição e depressão e esquizofrenia - Terra",
-      "published": "2026-12-30T13:08:31+00:00",
-      "summary": "Estudo vê elo entre poluição e depressão e esquizofrenia&nbsp;&nbsp;Terra",
+      "id": "a4d5b0e6eab1",
+      "title": "Médicos alertam para um aumento nos casos de AVC em crianças pequenas devido ao clima frio. - Vietnam.vn",
+      "published": "2026-12-31T16:25:40+00:00",
+      "summary": "Médicos alertam para um aumento nos casos de AVC em crianças pequenas devido ao clima frio.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVB5RVY2X18tS1NxT3JtLUwySWw5cTZvbG91LWNKeXRIN3BwN2RIalAzMHNVMllZS3pYYWhmZWJ5Slh1TzJGODI1VmN3ak5tT3FfV3d6SERkdkhpcThlb25kMXhlQ2lVbGhMU1QwS3V0ZzFRcllrbXRKNHVFc2luaG13MmgyOV9wRXJLOHNUWjNFRkhoUnpHejJKLVJ2dXA5ek1RRTdR?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "95d56c4ffac9",
+      "title": "Protocolo de AVC realizado no HCL devolve movimentos e fala a paciente - Portal Caparaó",
+      "published": "2026-12-31T11:45:46+00:00",
+      "summary": "Protocolo de AVC realizado no HCL devolve movimentos e fala a paciente&nbsp;&nbsp;Portal Caparaó",
+      "sources": [
+        {
+          "name": "Portal Caparaó",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUJYZVNITzIwR0xwamxNVzFGR3g0WlVCX3o1bkZQVFUwYTRaWktvU0xreGh5YmlPRk9PSGEteW5CalJkRURyeGN2blVDUGVrQ2hYaTNpX3pERUVVMjN0Zko4Y1dUM1ZnSUVSeFRlV1F6am9IdXVQTG50VDh0QlFRN0pOQXdPVmFpSWFJdEEzSHhBVVU1b3RTVUhyQnc2NmE4RzZVWFRjd083QVNp?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "92dc084c157f",
+      "title": "Brasil: helicóptero leva paciente com suspeita de AVC de Modelo a Chapecó em 14 minutos - Prensa Mercosur",
+      "published": "2026-12-30T18:55:25+00:00",
+      "summary": "Brasil: helicóptero leva paciente com suspeita de AVC de Modelo a Chapecó em 14 minutos&nbsp;&nbsp;Prensa Mercosur",
+      "sources": [
+        {
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVVxLWJtc3RmMFQyTDlyZVFkRldiQ2tralRDZ0VFb0xtaVNQeXR1QjJWZjRrWXZYNEl0X1R5RXNpODNPaHNYdWFYS1k1OUJzeEJqRlJ0YzFnQWFiM3U0LTRJOVl4bFlXcjBvMTBxYzAwM3hrY3Vwa2ZveGN2TzFXYzBqNkk5OEY2MDFGWVg0emIzMDZueXNjWktFTWdUdU5CbVF0UFhvRGtITi16RFlrdzk1RE5vOUg5NWFMTmliUzRtX2M?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "b58afd8b5779",
+      "title": "Elvis da Amazônia sai da UTI após AVC e tem quadro de saúde atualizado - Diário do Pará",
+      "published": "2026-12-30T18:38:29+00:00",
+      "summary": "Elvis da Amazônia sai da UTI após AVC e tem quadro de saúde atualizado&nbsp;&nbsp;Diário do Pará",
+      "sources": [
+        {
+          "name": "Diário do Pará",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkxBQWlYTDgxcFRQWG1uWGtuclh6bHdvdUNQZDAxRWlYRkJfQU53WkI3X2NIeXpXWUp3UXktd1NyZmRRdzVzTi15dFlCalVLeU1YYjF4eWJqdzlkR1N6QzBRdWdNRlVpSmlqUXBjY0ZZM2wzRFc4RVYtOWxQenVqQkdKQVFVZjJmT3VOLUg1OVBRWG1iNjR3MWRMY1VndmhpajNOOGcyTXA?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "c434202882c5",
+      "title": "Paciente com suspeita de AVC é transferido de helicóptero em apenas 14 minutos no Oeste catarinense - ClicRDC",
+      "published": "2026-12-30T18:26:57+00:00",
+      "summary": "Paciente com suspeita de AVC é transferido de helicóptero em apenas 14 minutos no Oeste catarinense&nbsp;&nbsp;ClicRDC",
+      "sources": [
+        {
+          "name": "ClicRDC",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVmRuTHNpVG1KdVRfbnpEQXpfZV9mTDJFNU12TlllNlZaRk1vMjE2QjhyTk4xZXNCNFB3R1hURFhhZk51SWZ5M2J5SE5UeXJiT3hUa1oxaFNHMFhMS044Y29tZkpxREhxcnZFU0h4enp2WUFzXzgwR0hjQWFWZ19VYjY2YkVKQjdhM2p0V2JDVnVwR0RJWi00cUxERHVCRWxoaVZRYk5mRW1IQjJ0UWNwWXM3Z2xRMkgzd1ZJNHVhYzVwTDVPSG94ME9oalFzWDUza2ZaVHRpM0o?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "c75962eaab05",
+      "title": "Biomarcadores sanguíneos na diferenciação precoce dos subtipos de AVC - Afya | Home",
+      "published": "2026-12-30T17:05:15+00:00",
+      "summary": "Biomarcadores sanguíneos na diferenciação precoce dos subtipos de AVC&nbsp;&nbsp;Afya | Home",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWnZZQm9pVVdva1lyNDRLUEMtWjRsU3N4MDIwMGhvbDlRTGp2YW1pVm9JbFdtLXpHS3hzRW10QWFsNVRmSmRwY1VLS29SOEV1T2lJ?oc=5"
+        }
+      ],
+      "query": "AVC isquêmico"
+    },
+    {
+      "id": "dc2e4b80b4b8",
+      "title": "Mulher vietnamita que vive no exterior e suspeita de ter sido picada por um carrapato enfrenta uma estranha doença. - Vietnam.vn",
+      "published": "2026-12-30T15:00:21+00:00",
+      "summary": "Mulher vietnamita que vive no exterior e suspeita de ter sido picada por um carrapato enfrenta uma estranha doença.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5a0RtZXZJR0VrZXNTS1d1V1VzRWpQczVENlhyakRsTlFfcUoyMmdpUGdzeDVnM05ickxXSmNyYVhfbHotcTBOOHM1QUlEcHZ0NU4xaGRSSk5PWmdrcnhtdkRWY3hOeDYxY2lORU9OYy1ubnc2WWJGblFpdnNVZw?oc=5"
+        }
+      ],
+      "query": "Acrodermatite crônica atrófica"
+    },
+    {
+      "id": "4ec192008313",
+      "title": "Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede - aRede",
+      "published": "2027-01-01T12:00:00+00:00",
+      "summary": "Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede&nbsp;&nbsp;aRede",
+      "sources": [
+        {
+          "name": "aRede",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5"
+        }
+      ],
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "3758e20f733d",
+      "title": "Clima frio prolongado: fique atento a possíveis complicações de saúde perigosas. - Vietnam.vn",
+      "published": "2026-12-31T10:28:02+00:00",
+      "summary": "Clima frio prolongado: fique atento a possíveis complicações de saúde perigosas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFBSbzRoUDZxdTAybWdJYTdodXItZ0g4NTBTNnAtVG1iOTcxcm1FSkVleGY4LXlJVlE4MkFpMjJMMU1YZHptWGxTTTdBTWE3bjRUUnRHaEpza1VDdnpfbEJaZ2ZCMHpfT3RvaVZGOE9wcld1UGVBM2NJS0o4UVpsVEhTcUJnSG1Mbl9QXw?oc=5"
+        }
+      ],
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "d2e22e24744d",
+      "title": "Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo - Olimpíada Todo Dia",
+      "published": "2026-12-30T13:12:21+00:00",
+      "summary": "Treino excêntrico altera pressão de pessoas com artrite reumatoide em estudo&nbsp;&nbsp;Olimpíada Todo Dia",
+      "sources": [
+        {
+          "name": "Olimpíada Todo Dia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXFnb2JZc20xb0hiZlpkWmFrVnNQWlI0TXpYSTVVZ2VFSkJtOHpNZ01kX1pMUFdMRFI0dkdzSV9JY1BDRlFjemRwejI2d3NJcUQwUkRZaEppWFJ2YUFTQk1UWFFNVm1xVVBMcHY4QWo0VTNKSmt4dzR5UVpfbEE2SWowenFEX1NHMV9mOFR3VVFIY0hQSHRFclNtLUJGeGc5RUVVZWNPNzNFcXc?oc=5"
+        }
+      ],
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "169fe67f15b7",
+      "title": "Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária? - Terra",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "Em A Leste do Éden, personagem de Florence Pugh diz ter artrite; doença pode ser hereditária?&nbsp;&nbsp;Terra",
       "sources": [
         {
           "name": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVYzOGEyR1F5Qnd6el95RTRaMm1WWWRlV3NKNDRkVnlDaENETkVKb3hlWVowYzRnRGYtVWtZUUVFbkVHTG1WRURGZmtxN2o5ZVp6Zkh2V01URTYtQjczV1pPWlJ0V2NESVp6YWVqZFNGWGpFbHRETFdxSGVmWlpXRzdWeUJGbnVnaVpFYmxXbHo4WTc5LVAxTTRNakxjMHVjNVVMMDVvcDBWWm4wMEprbzBPdFZLT05rVGFvMnFlR21meVBhdEZHY3RsLVpfaElNYW14bDJxSDAwOXh0WUZQa21YdmhleWlxVW5aX191aw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "Artrite Reumatoide"
     },
     {
-      "id": "f49230bb9ef8",
-      "title": "Homem em surto mobiliza equipes do Samu e Polícia Militar no bairro Guarujá, em Cascavel - CGN",
-      "published": "2026-12-29T02:27:00+00:00",
-      "summary": "Homem em surto mobiliza equipes do Samu e Polícia Militar no bairro Guarujá, em Cascavel&nbsp;&nbsp;CGN",
+      "id": "33ccb96c6353",
+      "title": "Brasil: Reminton, biossimilar do infliximabe, recebe registro para doenças inflamatórias e autoimunes - Prensa Mercosur",
+      "published": "2026-12-29T14:28:46+00:00",
+      "summary": "Brasil: Reminton, biossimilar do infliximabe, recebe registro para doenças inflamatórias e autoimunes&nbsp;&nbsp;Prensa Mercosur",
       "sources": [
         {
-          "name": "CGN",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1veWVpY1pXbWg0OWFlZkJrZlMyLVhnZFBJOVhURlhHdjFwdFBpd0dJWmZ3Qm94ODVpaU01NElucm1scG9CZVZNNEw0MjQxcDVuT3BTVGZKRUlqajNfc090eDFYUnJPQnRSVWsxUjdXMkprTFdlS25hUW9mSTlUNkR0clhjN0FEZlZLMjg1SDJySFU3ZzlwSGVRaUlYTjl4M2tJR3hpTGlGbjJFMDlpRndlcFpKTk9VUl9ZeUN2cw?oc=5"
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2dvNFBmdEZsR3VCaWhTZ0ctU2dldXJlZ3VWSGs1dFNFbTZwdWlFUWhwU0M4ckpNYTZMZUU4emYtTkNidm5Tb0x3X1l3ekdRS1d6SUozNGw0eGRIam1DazVReUREVXhIVGJ2V3JQcXdJbmtxSFZaYVloTjI3bUxTcnAwMmp1ZjVYQ1ExT1pTX29qQlRUaWctWDdEdnNGLWkxOXFNUmI0cFFKTXN3VUNJQ0xUelFpbXpXZGZXUnN2R2UxU2xoNTVzaEdqcHBUcWxQMWVR?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "Artrite Reumatoide"
     },
     {
-      "id": "6dcf443724fd",
-      "title": "O governo quer domar as Big Techs, mas criou dois monstros que não se falam - pravdapt.com",
-      "published": "2026-12-27T09:42:00+00:00",
-      "summary": "O governo quer domar as Big Techs, mas criou dois monstros que não se falam&nbsp;&nbsp;pravdapt.com",
+      "id": "833cce741ae0",
+      "title": "Anvisa libera novos medicamentos para diabetes e doenças inflamatórias - Agência Brasil",
+      "published": "2026-12-28T20:43:00+00:00",
+      "summary": "Anvisa libera novos medicamentos para diabetes e doenças inflamatórias&nbsp;&nbsp;Agência Brasil",
       "sources": [
         {
-          "name": "pravdapt.com",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FMnRQdldOaXBFeE5ZRE9YUW5ROWVkMjZGaHRSTnFCQnQ4b2U3dktOUlR1WmR4c3ZDOFZFRlJmdlMzLXh2LUVLRjZleHJJMHpvTV9HN29mVzREWG16dGVZS0tOanFUb0Y0SGF2RXpMMFlwMHhOWWRGUC13?oc=5"
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOER3NE1yb2N3QXVyTGdLa0ZuWmJHS3lwWGtXNjl4cmJuREt3ampKVTZSa0d2aXI3X01lUzlVeVNib2hvODlfVWJ2eUFFMEQ5dHRLTmYwclBLY29UTXlHTDJfOGlwc3dBY0NfZTRMdzIzbDg2bDNSMm81SnBCelVUNVVjQmRqOTcyWHk2QU1uLUxmaHlVLW1zQWlNSFlVWVNBeGoxd0EwYk5mYlFvdUxiZk5PdlJNaHdiN3BLOXF5LTIzRzA0RW9sU0Q3b09zN1NGQkkwOUFFc3BTekRJTXc?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "Artrite Reumatoide"
     },
     {
-      "id": "1dd583647600",
-      "title": "Mulher tenta arrombar casa de vizinhos durante surto psicótico - Olhar Direto",
-      "published": "2026-12-26T18:47:00+00:00",
-      "summary": "Mulher tenta arrombar casa de vizinhos durante surto psicótico&nbsp;&nbsp;Olhar Direto",
+      "id": "dfdcac1386ae",
+      "title": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes - Portal Tempo Novo",
+      "published": "2026-12-28T20:10:00+00:00",
+      "summary": "Governo Federal aprova novo medicamento para tratar doenças inflamatórias e autoimunes&nbsp;&nbsp;Portal Tempo Novo",
       "sources": [
         {
-          "name": "Olhar Direto",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcldYa2xEWGpIM2JqM0pLNG94RFdSdFBRM1JOc0VLTGVrekdrM0lKRlczV2NjaGRBYWE4eW9WdVg0bUNHMFlmSTdEQkF4MnZCREktS0k2bGxXWlJCcDZpYjRxZndOSWZzRzdHRTAzLVNkSFljT3VzZjZiaDZnU21tbU9qOFJzbW5yaG9xcUFpZEFmbTlHMGNBQlJuOWpzZUhlX3Y5Yg?oc=5"
+          "name": "Portal Tempo Novo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb29aekQwaUlwdmtPMXVFY21UcERPU0ZsZFdlWm5hbHlwdGlGcGtYNlRfb0pjWVFYMzM5dk5nRW9neVEtYnJVN1NBVmFFMU9KeV9WeVNjRkVlUUlHdG1XdThNWVZ1WmwyUU9sRk1hRTdkZ3k3V2x3eTZ4SWI4LV9IU0w1UUs1MWZUUTNDSXlFSzJwWmszTHpBRUpCbERsbU5sdTZKYTREMmZETEJDV3ZITWFBTVRiRlBuc1VQdkstYw?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "Artrite Reumatoide"
     },
     {
-      "id": "064cf0142217",
-      "title": "Mulher sofre crise no Natal, mobiliza PM e Samu, e família pede ajuda em MT - Power Mix",
-      "published": "2026-12-26T12:15:00+00:00",
-      "summary": "Mulher sofre crise no Natal, mobiliza PM e Samu, e família pede ajuda em MT&nbsp;&nbsp;Power Mix",
+      "id": "ecea9cba194e",
+      "title": "Anvisa aprova insulina semanal para diabetes tipo 2 - ONDA SUL",
+      "published": "2026-12-28T18:54:04+00:00",
+      "summary": "Anvisa aprova insulina semanal para diabetes tipo 2&nbsp;&nbsp;ONDA SUL",
       "sources": [
         {
-          "name": "Power Mix",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXNsalQ1dUU1cmlwUC1vSG50NmJGU3doX3gtS1dHUk9aREl1RzZlVVRKZ3lpSmhub1pSQWxsUG40VjIwenpHWEtneXV0MkVlbS1BdDVzZTlwTDZoNmtuRjh5SmUzUEpqeldzNUxBbHo0blhEMnNaamx0WVNOT0x0UGlud2JqeVdlVXEtQUZzRFJMSk10b0FiUlNmSjJiZ1pLb1haYlFXWmt3Z0ZDd3ZpTlo3YndkQQ?oc=5"
+          "name": "ONDA SUL",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1RiUXlua1hvREZQNVlkOWNzc0RnNmFyRmhzWHljNWJwR00waHlLcWtqb2tnUW1TbFJSU2lNSVkxMmMxanc0UWZmT1h2bm53TndsS0xvMHM1ZW5EVW1LWGdJVGVlZEFnaDB3TFE5QkJVY3NRUThBQXJRM2F5YzJGc19meU9DdU1DSUlzNnR3?oc=5"
         }
       ],
-      "query": "esquizofrenia"
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "55f75dac4648",
+      "title": "Anvisa aprova registro de insulina de aplicação semanal - Agência Brasil",
+      "published": "2026-12-28T18:23:00+00:00",
+      "summary": "Anvisa aprova registro de insulina de aplicação semanal&nbsp;&nbsp;Agência Brasil",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUpwa2FEZEYtcC1jLWExdWZhVGJCT2pzSUNNNVlkU1ltXy1STllKS0JGX1ZKX2RBQmZDbkt2ek1BUDdoTHROZ2F6RTJkOVRFbG5SbnYzRmdfdEVKNS1ic1Y2bV8yV0VydmpUUTAxcE9ZWHhLdmE4ay04QTZyekk2UnRLX3dudHl5eUhMV0JaZHdIY1RYbWFUTkN1MGNSYXZBSkJTQnNDSTFJNXRkMmhF?oc=5"
+        }
+      ],
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "dac19c8694ff",
+      "title": "Anvisa aprova insulina semanal para pacientes com diabetes tipo 2 - Campo Grande News",
+      "published": "2026-12-28T18:19:00+00:00",
+      "summary": "Anvisa aprova insulina semanal para pacientes com diabetes tipo 2&nbsp;&nbsp;Campo Grande News",
+      "sources": [
+        {
+          "name": "Campo Grande News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFFmS1BuSjg3aGl0TnV6cklSNU1oLTAtb2dWUGRhbldYRGZVN056X19Pc0FXOHhnVlpBTG8xVzJYZG1mZUx6ek1TMWVqVUhOVFdOeHdEaVdlXzNmZjdBcHJoRFN2TXU2Zy1JRWxYOE90LUczLTg4RXlXbURPSzk1RU1qdWFaZy1EMFVVajVPT0pTS1BheHdPLXRpX01LcWJyRGNZVUdTTkZVZHdUcnZjSVdaWDhzR2N5UUE?oc=5"
+        }
+      ],
+      "query": "Artrite Reumatoide"
+    },
+    {
+      "id": "4cafe4524008",
+      "title": "Chip de Kyoto mostra do que depende um câncer renal raro para formar vasos - O Cafezinho",
+      "published": "2027-01-01T10:00:00+00:00",
+      "summary": "Chip de Kyoto mostra do que depende um câncer renal raro para formar vasos&nbsp;&nbsp;O Cafezinho",
+      "sources": [
+        {
+          "name": "O Cafezinho",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1semJtQXc5QkdkeTVsNUhBRzBuRUQ1WjB3cGI4ZHNlV0tvSnBpUy1ZdzcxWjF5OUdMNUliYnlsZzd1Rm9FcE51YVphSG5ZRFNpVks4bXRHRURTaEVLcnVsekppaEFNN3Q5TWRicVVfZ1ItVXBhWXZxZHdGd2ZMQUk3S3p4enNZcDU1VnZuLV92aktuWFJGSHA0TGxqSGJkOF9seVdNMmllZldaRU9kTWtyWdIBuAFBVV95cUxNLS1pRGRzOUFFbV9kc1JsVFBmRVlIRTdrTVpZZ1NOQ0M5WkZfbERJMkdHbnVLY1pDNGNXQldXUGlFSHJRbFEtUkxsM3JKNzgyYkZRTDFjcmlmV0lQRG1EQ1pkelNibnBXS1JDdkphc0dHZGg4VU5nWHZaT1lEcGxIWEdUb3MtRVpmZVlVWU5xYXJaMmJXR2Q2STZ5QjROQmxLM1hoNFRWbi12U0RjT3pJRkgwVWVkb0wt?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "b30911036300",
+      "title": "Ação da Moderna mira ano recorde com vacina contra câncer e vitória jurídica - Invezz",
+      "published": "2026-12-30T14:10:11+00:00",
+      "summary": "Ação da Moderna mira ano recorde com vacina contra câncer e vitória jurídica&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk1tRUt0MG5zWDRndkhFUHNPanhhX3FSSGdPLTh3UVkxRnpRRXBmR3VtQ1ZtdGFHbGxCTnVZV0lLY2pBVE1wRUVHMUNJaFI2TGs3ZTFlMHFzZUg0YUJJZDNwVU9zTkM0cEpiaEJPcGViRHZzQUhhZGlIVHRPaXl5YmV1VU1HczFPUHA4aXphdXY0WHFqZGNXOFpuZmlQeGtvT3VlOHJaanNNa3ltUnNPcWl5MFFjbEc2Umdr?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "3d2e557791ae",
+      "title": "De Phil Campbell a Deen Castronovo: As perdas do rock e metal em 2026 - Wikimetal",
+      "published": "2026-12-30T12:20:27+00:00",
+      "summary": "De Phil Campbell a Deen Castronovo: As perdas do rock e metal em 2026&nbsp;&nbsp;Wikimetal",
+      "sources": [
+        {
+          "name": "Wikimetal",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56UEtjYW13VFJhVW1kV1lBSTdrTDZJUk0xMVpSQUhPOVhGOFFMWnlTc0txQVVNZmJiLU82c2JWVEpvLW9YdVJONVl0NmJZbEVULWhBMGhqNzBMNG94LTVaSmZB0gFnQVVfeXFMTTNpNGdUd2VhU1RBWXJ1ZFBlZUhfR0xXcTVDTlFsNmZGbWpSUm5YcnJPRlZ5T3E4bV82QXVMUFlFNnZoVmVRMUJsZnlFMVRWVFVMRmhwQVVXMnNsR215SFVmVmw2alR4SQ?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "fb63811313ca",
+      "title": "BofA mantém avaliação da Moderna após decisão favorável em disputa de patentes - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "published": "2026-12-30T10:11:00+00:00",
+      "summary": "BofA mantém avaliação da Moderna após decisão favorável em disputa de patentes&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sources": [
+        {
+          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOWhZQVg5Q01vdG54WTNiMjhybVpNZDcwUEhDLW5nX09aX3h5TmhTMml4OVIwSW1obFlIanZudGRzeXBicmRabVdwUWM2Zlkzc2ZULWRoYml5U1J6WjZiZW43R1VpNVNiU2dtWmROWmpaUm9rMHJ6N1hSeHdhd2J1b05vUEhJZzQ5dGp6MFhFVE4zVXpQeDUydGljeEdvZ3o1aHRiQmtVc3RKRS1DUExnT0RBc0FLY3A5YlVwbEdybFdsaUtpNzFNNjBwcTRuUi1kY1J3?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "6ec808c40b53",
+      "title": "UBS reitera avaliação neutra da Moderna em meio à análise do ensaio RCC - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "published": "2026-12-30T06:38:00+00:00",
+      "summary": "UBS reitera avaliação neutra da Moderna em meio à análise do ensaio RCC&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sources": [
+        {
+          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFFtV2o3dVlhY0tWRFVwa3JZczl0LVJtcl9nRV9CRjg4Q3N4a0VIV0NkZ1NEd2xRWHVpTWxyRFQ3T1Rzd2FRNXJiNmlCWmpLU2FoRk9HU3hhV0RXdXA5NUpZSmRrUFZ3aDgyZzdpMkozbW1KWXpfWVRyclV2akQyc29jOVdJdXFzM0k5Nl93RzdTakNVSzJzLXUteFRwNUQxakpVa3h0a3Fmb2tjQjNjZ1dTN29vVWM4QjdDOVNoV0xmUlBxejJqNl9n?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "08bb54424c0b",
+      "title": "Merck mantém classificação de manutenção da TD Cowen por pressão de LOE - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "published": "2026-12-28T14:38:00+00:00",
+      "summary": "Merck mantém classificação de manutenção da TD Cowen por pressão de LOE&nbsp;&nbsp;Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sources": [
+        {
+          "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPemJpTHhETTVLSlFkSFpfN0dqUTZkTlluVEJtQUlMNXFyUi1WSm53MDI4TXcxSFNNaEVtVU4xWFVrQjVBd2p1WERlRkhGUHJxcGN2S3pkZDRFLU1qTS1fWHpBbndUTENXZm1FOF9MMk5IMEk4MG1xdFMyTE1nWGhkSlhQQmNQYTdmNnNhd3VBZ09JNmpIX3pmNTM5czlYQ1pvakxuenhNdmRDY0FUWXhQNDhBOEM2cmI5S1c3b2RZaVNNcmt1TDBxZ0d3?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "aa054f722a0c",
+      "title": "Cientistas criam chip inovador para desvendar segredos de câncer raro - Correio Braziliense",
+      "published": "2026-12-26T18:10:00+00:00",
+      "summary": "Cientistas criam chip inovador para desvendar segredos de câncer raro&nbsp;&nbsp;Correio Braziliense",
+      "sources": [
+        {
+          "name": "Correio Braziliense",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRGdFZFNGczZnYkRmUWhVbnZtM2E2ZFo1QW9YZXVJX21yUnd2MXJZSzhVR3B4QkxWMHgzQmNGWE5pV3NPMkR5azR4RjNUY3hFRExZX1RaQW00Mkc5REFKYVR3TUkzRHo5clNpTW5FVURTRUJ4NThlMkpKWXF6SmZ5cVlHMW9VX3NwdDZ5cDZ2N3E0WG81WDh5LWxzUHphb19WT0JrUnpfcVk4ODduOTczMXFLbm1sVzltZ3ZkSVpmMHFoeW9UUExzZmJNeDhCQmEzaEk2TDdEWU53WGh00gHiAUFVX3lxTE9IeVp6Rm5TOVhPVE5QcXlKUV9od3hSRWNabDFVVGt2bVZ5SV8wVFB1cklhQW9oZWd3N3VzTm5hdGhQZlhzaWtIWjVoczdHYlBYckhCNlZfcDNCb2JEMkprQTlDOTF0cVN0MU52djlMaVdvNjJVS1BIYWRTOXdnRHB0R0JFNl9HSGZPb2tjdEVwaTM2cUV3Q3BKOU9uT2pialNIcGROVFVkeHp4MVdVa0xQRE4zVU9SeENsT3Y2NUVnN01rb09lR1ZkNENnVEZwTElvVUwtU1NTX1A4c3lxTDh2VVE?oc=5"
+        }
+      ],
+      "query": "Carcinoma de células renais"
+    },
+    {
+      "id": "6a63dca89c12",
+      "title": "Brasil: calor, desidratação e sono irregular elevam o risco de dor de cabeça no verão - Prensa Mercosur",
+      "published": "2027-01-01T15:31:16+00:00",
+      "summary": "Brasil: calor, desidratação e sono irregular elevam o risco de dor de cabeça no verão&nbsp;&nbsp;Prensa Mercosur",
+      "sources": [
+        {
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQckc1eTlVZEUtNkc1SFg0bHlZalhSNmkwNTV2cklYOTdVMGNrUURNel94SWM4UmtSdGRicHItZnhVMEJPWFZzY1hmUnVreU0zMTZmRFNSQzdhdW5fVTU5Y0lMWVJ6dWRwTk9WcGUxcXhoaHd4SEwxUWJpXzRPNkhBLVFqeHNMMmZLaU1oMDVKd0hpRXRoZjBwd3hrbFdaTXh3ZU85Ui1xTUJzVFl5SFV0MThkeUtrRXh5MFl1WWplSQ?oc=5"
+        }
+      ],
+      "query": "Cefaleia"
+    },
+    {
+      "id": "5738a2e58131",
+      "title": "Dor de cabeça no verão: cinco fatores que podem desencadear crises e como evitá-las - Tribuna do Sertão",
+      "published": "2027-01-01T15:01:00+00:00",
+      "summary": "Dor de cabeça no verão: cinco fatores que podem desencadear crises e como evitá-las&nbsp;&nbsp;Tribuna do Sertão",
+      "sources": [
+        {
+          "name": "Tribuna do Sertão",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdVpJOFFyX2t6anJ2RF9sSC1fNDdLeGEyenpKcDRuYkV6NEpkNlhWMWV1cUh2dENrc0R0VXc5RXhFWE5LMnBjaFNIcmJkR052OFg5SDJQRkpseUJhX19YMWk0VFo2NFh5Z0hheDVBLWRHRTZuTVA1bEo3VUctU09HeVFBajE1NU8xWGRLTGh1eW41Wm1HUU5IUllMd0tkZXlHM3h0MmJldjNaNjU4UEY3bHJwTW53MjRkenlVX0NTOVVlX290eW1VVFhNTDR3cnJBai1rcGI3d0pkZFBjdGRhaHpzOA?oc=5"
+        }
+      ],
+      "query": "Cefaleia"
+    },
+    {
+      "id": "ea0b5dadcbc7",
+      "title": "Novas descobertas sobre a verdadeira causa da dor de cabeça do vinho - VEJA RIO",
+      "published": "2027-01-01T08:00:54+00:00",
+      "summary": "Novas descobertas sobre a verdadeira causa da dor de cabeça do vinho&nbsp;&nbsp;VEJA RIO",
+      "sources": [
+        {
+          "name": "VEJA RIO",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlRnLWdKUlBUMmxDVWxobDIxQU1vQ0s2czhhdXh6MkRNZWFaZExESFZoa3VBNm9pYmtvRVlXT3Z4RnptaUNTWC1ENkNidkdaUXBxM2FYUkxMdnBNS1NWMGxXdi1faDBEMlZWQTJIeTZEWGoyNkd6YjRkTU4tbEctRFZRM3VLazRyVjQzQXVVTEZCRW1CTjgtdVhBdXg3aTBrbVVsYjdacG11R0ZXNm1YWHNYbzQ?oc=5"
+        }
+      ],
+      "query": "Cefaleia"
+    },
+    {
+      "id": "0bdb141e9748",
+      "title": "Adenovírus avança nos EUA: veja 7 sintomas, de febre e dor de garganta a pneumonia - bra1.com.br",
+      "published": "2027-01-01T20:53:46+00:00",
+      "summary": "Adenovírus avança nos EUA: veja 7 sintomas, de febre e dor de garganta a pneumonia&nbsp;&nbsp;bra1.com.br",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "15223ca050ab",
+      "title": "Calor e chuva elevam risco de dengue e de outras arboviroses no Paraná - G+ Notícias",
+      "published": "2026-12-31T21:40:16+00:00",
+      "summary": "Calor e chuva elevam risco de dengue e de outras arboviroses no Paraná&nbsp;&nbsp;G+ Notícias",
+      "sources": [
+        {
+          "name": "G+ Notícias",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ2txVUFfRWpyenFfakF4dTUzYkJPZU1tbGkzS2tkZVJlV2U1YUVkSWhZTkJfRmRJb3lYNU9HU0Q3VktxaHFndkU5cVNPd2JQVXFkWV9QLXBYc0QtNk5WTXdiOWdCN2RWcnBCV2NXeGZhdUxremM1YkQwOGI4cUFFMlAzUDh3dTF3S3pLQnRhblhYVFI3VlN1SFd2MnJqSklXdXJzcFZVcDJweTY4RFplRnZGdmkwUHZvYjFVVm1JTldESEJmNGpBU01LbFozUUJDYUo2bFVNdk1VRG5zWThxSDVrekthRlFpaW0yQlZheGZwaXBs?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "791cb115c854",
+      "title": "Bebê venezuelano morre de sarampo em Belém - Terra",
+      "published": "2026-12-31T14:16:06+00:00",
+      "summary": "Bebê venezuelano morre de sarampo em Belém&nbsp;&nbsp;Terra",
+      "sources": [
+        {
+          "name": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYjIwaEV2Vml5Q1FiaDcxUnRHdW1yOGdwNC1UWkdxNzFMQ05SZnM2MTB1eHJSQzVXSF80XzNpMnNLNWdtZW0yaFRCVUtGTUNwcXFZVFVvaXQxR0FqQVFfamVTTlF0NHdVb3RNYy1ibGJHdkc5bGdlSmNwN1M1TkZDUERQdDF1eEZkeVliLTlWVHQ4WjRXYXBxVlE4OFA2ekVEN0VRZE1rR29JUHB1SEF2VXkwUVd6RDVuN2xIdFIyTFF1ODNjbllzREVUV3VMRTc3Z1habHZ1R0tDQ2tG?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "a06ffdf3341e",
+      "title": "Olhos vermelhos depois da piscina: quando é apenas irritação e quando pode ser uma infecção? - Rádio Itatiaia",
+      "published": "2026-12-31T10:01:33+00:00",
+      "summary": "Olhos vermelhos depois da piscina: quando é apenas irritação e quando pode ser uma infecção?&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeGdyQmtQTTcwek1YTk9rYXFxejJhUTNJamh1c2tsT0xCVDcxWFJwbXV5S3BIaF9vWmx5TGd4SVQxWDdqeXgtX2dmMkpZcDZzWjZJcGVpQXVBRmxITXlSQ1loTWRfVkVubTdDcXktSDhGR0JudkR1VlB2bUxfWWQ2c1d0a2Z2V2p2NnpDVlhlM3FLTUw1VlpkMW55bTRUX20yMWE1dmp2UG5fT3ltLXFCdmQ4WmtRejYtRFRPQmhFUmRqYlk?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "baf85b38f463",
+      "title": "Sintomas das variantes COVID-19 (Delta, Ômicron e outras) - Tua Saúde",
+      "published": "2026-12-29T13:12:19+00:00",
+      "summary": "Sintomas das variantes COVID-19 (Delta, Ômicron e outras)&nbsp;&nbsp;Tua Saúde",
+      "sources": [
+        {
+          "name": "Tua Saúde",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vZTBYY2twd2JrTnlzMzV3UjQzYWdUSWZlanJPdlQ3ZFVUXzJYM0Z3RV9hUlRKT0hJblNVOGV6SnQ2STcyRUxyMTR0U0JpQ01ZOENN?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "257de6f2d807",
+      "title": "Oftalmologistas alertam que a conjuntivite viral é altamente contagiosa e se espalha com facilidade no verão, e ensinam como evitar a transmissão dentro da própria casa - Olhar Digital",
+      "published": "2026-12-29T09:47:00+00:00",
+      "summary": "Oftalmologistas alertam que a conjuntivite viral é altamente contagiosa e se espalha com facilidade no verão, e ensinam como evitar a transmissão dentro da própria casa&nbsp;&nbsp;Olhar Digital",
+      "sources": [
+        {
+          "name": "Olhar Digital",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbFdoSXo0a2NUQmFhdjc3UVhEWGdUSl9oM0FVZzZ0SzBRb2ZSWmpuRTRxaVVNNklMNl9aNTN6dm9abjBOMV9Zc1ZRRGNKTW9DRXpOZWpiWjJyaVcyc1BSSy1VQktuRkM2ZHcyem1lWU1RRXdKUkFmeWZxa3lVaXc0Vm9BdUJpMmhiaDRKYlFFTXVOZk50dTVxVEVBdFgyc2xpS2d2RlpMX0hwZkh3Qjk1TmU3Z2FjV1Jwa3pRa3p1dnRkU3E5YW1GcTBTVnpQYkV4MnlTNzJqbmtNM0FIMkdCZ3ZEdjFXeVI4eGRLZWN4TzhMRnVyTzU0UlhqNWozQi1hZlNsdkV0ZkVHS1dpWk9nWENuZWwwUFh3bm9wdE5kdDgyRVk3M25lbXNfQVJyWUY1aEtJWXVYRDZkVEFKdmJUdDF3?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "80f33f6ca72e",
+      "title": "Atriz Matilde Breyner vive Natal difícil devido à saúde da filha: «esta miúda teve tudo» - TVI",
+      "published": "2026-12-29T09:03:00+00:00",
+      "summary": "Atriz Matilde Breyner vive Natal difícil devido à saúde da filha: «esta miúda teve tudo»&nbsp;&nbsp;TVI",
+      "sources": [
+        {
+          "name": "TVI",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnZwVnBCcFNZY0ladnBhRFVpang3SjIxV0JBZ0RMSGZ5MDVVSl93X2JWaVdzQ3IxWVo4SzBsS3FKYk9Ya25RcHo4S0c5emdrVHZBc2dOMHRVSXZJdl9TbXRfQ0prX0hMYUluV1pDTzZNaDF0enBObWRXSVZ1N1FWNU1aUTN3NjJVanA0a0ktOGRld3c0TWU0dlRjOHRDYWluN0NtUTlicjB0MnZBeXdVSXB6bEVzLWE2NVZaU3ktLVZ2aTZQYlc3QkdXV2J2cHM?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "fc1c4620b723",
+      "title": "Como evitar conjuntivite no verão? Confira as dicas de especialista sobre as doenças oculares nesta época do ano - CBN Curitiba",
+      "published": "2026-12-28T18:40:45+00:00",
+      "summary": "Como evitar conjuntivite no verão? Confira as dicas de especialista sobre as doenças oculares nesta época do ano&nbsp;&nbsp;CBN Curitiba",
+      "sources": [
+        {
+          "name": "CBN Curitiba",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVhWN3VmNHROTkt1endVbWY4Z25zOU9IUlBMaWNENlJYc193c0dPaUQwY2Q5azVyRG1MeS1YekQxRkx4Q2JCUEhrOVZEblVqOWk2MHVTbnFCQzlkR3pGRmRVVGN1NHRRbkZVemFuNGgwQ3VBNVBCaFMwRHdfeG5aZWI3MzJsZDlseHYtWjRleEpLSHJfS3ZuejhLenZLNzlzM0JydGNaajllSXk1WmxId3E4dnpoUEhpQUl5bVNpdmJwbUp3OFVBNzhsVk1ha2F1bTg2QXR0ZlRtTDM1Nk1YSGNR?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "25903b523264",
+      "title": "O Diário Interativo Online - O Diário Interativo",
+      "published": "2026-12-27T07:55:31+00:00",
+      "summary": "O Diário Interativo Online&nbsp;&nbsp;O Diário Interativo",
+      "sources": [
+        {
+          "name": "O Diário Interativo",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTlhDVDBpeXl0QUpXT2hkM19WQkowR01HMS1sYTh3SUZ3SkpINGZ3UE5rR2dOeXFpQXMzbmw2NGllMlBvLWYwRVAweU5TSjJfcjdnNHR1R0lRVEdveTFoSm1rb3hlR3B5SVVNdzBKbjd4NTQyTG1XTDZJaWphOG9SQk9YSUpMUFdJVGlV?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "65e603b6e8ef",
+      "title": "Conjuntivite no verão: olho vermelho depois da piscina pede cuidado e nada de colírio por conta - Portal Canaã",
+      "published": "2026-12-27T01:15:00+00:00",
+      "summary": "Conjuntivite no verão: olho vermelho depois da piscina pede cuidado e nada de colírio por conta&nbsp;&nbsp;Portal Canaã",
+      "sources": [
+        {
+          "name": "Portal Canaã",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWxjdkRpT3FRMzlNYmlkZ0FZajRDSjNXZ1lPTGRyOGdJRlNnNUZXMzdSbzlfU2plcTRkb21qakhSbkZYQ0h0YmZpMGlxZmxldVBMUmF1SHlCMjBBRVlVblF3T0FDQXVSaUs3eTlKcC0yczBhbXk2VW1pRkdaQS1LdW5Qck01d3ZyUVhZR0FqakhBN21GUnE0QzJhTXNYRlBEMHZOaFA0MzhnVVBaeVdCdXlQbnJhRTRSMWZwZmlFN3lGVUpXNFA4?oc=5"
+        }
+      ],
+      "query": "Conjuntivite"
+    },
+    {
+      "id": "3bad6121451b",
+      "title": "Itália: Documentação eletrônica para remessa de azeitonas já está em vigor - Olive Oil Times",
+      "published": "2026-12-31T19:39:00+00:00",
+      "summary": "Itália: Documentação eletrônica para remessa de azeitonas já está em vigor&nbsp;&nbsp;Olive Oil Times",
+      "sources": [
+        {
+          "name": "Olive Oil Times",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkJrVVd1d2NmT2RDQ1F4SDZLSWxMOHA4aTJoU09ONWhlWHRnMFlfbEtlTUszV0tmYkl6SFVaMGF1a3RoLV90M3FiWDYtdVVCVF85Rl9ndjhFNE5XQjJVVnFpVUJ5VjR5YjRHWmt1UXFkMmVwV0dJYnU1emp2MmM3QlcxZXN3c2VucDJOdFNlTHlMdXh0dV9iQ3NHLUhwSFpQM2JCUG5iTQ?oc=5"
+        }
+      ],
+      "query": "DAOP"
+    },
+    {
+      "id": "4b5c86b2bffe",
+      "title": "Resolução normativa ANS 662/2026 (DOU): Altera o anexo II da Resolução Normativa - RN nº 465, de 24… - atlaspublico.com.br",
+      "published": "2027-01-01T14:30:14+00:00",
+      "summary": "Resolução normativa ANS 662/2026 (DOU): Altera o anexo II da Resolução Normativa - RN nº 465, de 24…&nbsp;&nbsp;atlaspublico.com.br",
+      "sources": [
+        {
+          "name": "atlaspublico.com.br",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1g5NlpEaVhxLUdPTDFTS29zU3lhQ2RVNEJiQjRMTHFxUGtuNWp1UFpkcVBfbzhiZ2VsWjhYMHlnS2psZHNtNE1mZWxzbjlyMFpMam9aUnBuaURyRlQ1dkZjVHhOUm9lMFJDNjhLRzl6SUJ6bXNlUUNDV1JlNDBhbGQyTm1LYUQ5X1l0dEI0c3dQVm1FUG1BcXJueVJaeHJkbUlTZFR3?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "2fbe70daf8ba",
+      "title": "Além dos espirros: conheça as alergias mais prevalentes no País - Guia da Farmácia",
+      "published": "2026-12-31T14:00:47+00:00",
+      "summary": "Além dos espirros: conheça as alergias mais prevalentes no País&nbsp;&nbsp;Guia da Farmácia",
+      "sources": [
+        {
+          "name": "Guia da Farmácia",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE51ZHV2LTgtSWNPajBjN2xISEk2X2ZNMXBEZnRka2xGZFdsdWtRY2s0VE1GWXhKaThzWURsTTJ6QmNJNVBiOXdNZ241OElzcG5FVXRzbWl1RVBOejJHN013SG5weW1zZkt6SnQ5c0VBdENhbTFEZDBTdEZudktVXzdHeGxkbEp1dTRXLVg2dmdyeFpvaFNHSg?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "db3230d5b320",
+      "title": "Alergia a bijuteria e brincos no calor pode ser dermatite de contato por níquel, explica a SBD - Brasil 247",
+      "published": "2026-12-30T11:45:00+00:00",
+      "summary": "Alergia a bijuteria e brincos no calor pode ser dermatite de contato por níquel, explica a SBD&nbsp;&nbsp;Brasil 247",
+      "sources": [
+        {
+          "name": "Brasil 247",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONE5LZkhRTUJ0WDBrN1BESlpKWm1UekxQYWhLSDU5d2pTWDBZdWFrN0pDVEVjdnNqeWhzUWU5TDI4a3pJaEdSdW9sUTBCWDdQRnNPWWdaa3kwR2djeDJ4UlN0ZzJfY0hvN1JTVUhBMGJ2aHJYR3NXb0dvQlpHQ0ZBNmpnYl90QnJaLTRuZHZoNDNxRUIxZlgxTXdBRlRrVHJXTU5meXY3N0VXRS1GQVNwZ0lYZU9ZNUxTUUJ4NzJ5Mm01b0w5c3BXcEdsZzV4dmJVenFheHplQ3lvZw?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "b77012046d96",
+      "title": "Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele - Ponta Porã Informa",
+      "published": "2026-12-29T18:40:00+00:00",
+      "summary": "Dermatite, alergia ou mpox? Médico explica como diferenciar lesões na pele&nbsp;&nbsp;Ponta Porã Informa",
+      "sources": [
+        {
+          "name": "Ponta Porã Informa",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZekgzb2ZGQ3FiWXkwN0VZR08wTzQ2aFVoS1hDbHBZSVBQMUxEMEdNVDZFM1U1ajlsdGF4U0tJM0cxTG5EcG4zb2NiSHF6dVVDWGJINjJzc0FrUkdfVV91QU1CenNyYkp0TTVWQURUVHN2Unc2ZnlkVldGckljcG8?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "3d8e4dfee2b3",
+      "title": "Dermatite, alergia a picada de mosquito ou mpox? Descubra como diferenciar lesões na pele - Banda B",
+      "published": "2026-12-29T14:33:00+00:00",
+      "summary": "Dermatite, alergia a picada de mosquito ou mpox? Descubra como diferenciar lesões na pele&nbsp;&nbsp;Banda B",
+      "sources": [
+        {
+          "name": "Banda B",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakRFWnZmM0RTaV9rMkg4a2JjZEk1em51UmlkYm5hb3JUaWx5WlpsWjBXUTREQi1qNWZyT2NOczlUcUFTQTBMcDQ1cWlhaGZaM256M3IxXzU0UnlILU1EM05iWG5ZaEtKcGlDZWhzZXlsaldDaWJpZzRQNWdTeVRRcDFTSDdaamdtNnBBQk9ONWFnZTJVSmdDaW9tWXFaSFAtQ0pTZm9JQzM1bWJ1QWNDZHRmeUlKaG1tWU5kadIBwgFBVV95cUxOWTRWeEtieV9ucDI1eWZtRnBXOEVjV0xfb3Qzb1dPNV9MTUJHYVJmd3VEYjdnSjdCNndJd2ZVZXlnVWtmMHVDNk1TY0xlSTV5MFIyclNGcXpnVEhZcVlpcHp3Zk1Kd0t2SXZKUzNMNzEwRWJLMng2aXZFc015THV6Ql82Zk9PVmd0WHVxM3lZZWotQVViTENIdHZETlZKd1NmU0VFYjBEVlYtVGxoLVZZSGY2OXpQYnd4UFUtUlBHSlhpZw?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "6627f871ec93",
+      "title": "SMS orienta a população sobre os cuidados com manchas de óleo - Prefeitura Municipal do Natal",
+      "published": "2026-12-29T11:34:03+00:00",
+      "summary": "SMS orienta a população sobre os cuidados com manchas de óleo&nbsp;&nbsp;Prefeitura Municipal do Natal",
+      "sources": [
+        {
+          "name": "Prefeitura Municipal do Natal",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00RTVpYUtPVXNwN3dTOGFxWnoxZWcyN3V4UjdyYnFneF9RU21jVXl2UFgtSE9WbmNvcGNoOTBJQ2FqcDBJTGZZOWNPeWRmY1lQLWc?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "92443c3ed71b",
+      "title": "Deliberações da 16ª Reunião Extraordinária da Diretoria Colegiada de 2026 da ANS - Governo Federal",
+      "published": "2026-12-28T18:55:00+00:00",
+      "summary": "Deliberações da 16ª Reunião Extraordinária da Diretoria Colegiada de 2026 da ANS&nbsp;&nbsp;Governo Federal",
+      "sources": [
+        {
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcFBreDV3cTE0cWlFSDZWVWNNRmJnaWFqd1RDcmtCUV9KU2t0blZhNE8tRGlLMzRXS0w5dDZRMUJieHJzNWxoRkRRNHVaYXE1dlcxenNPd1JHaTBiS0xTYUZCZHdQamhwTzRFbV8xRTVudHBZNzZjQTVQU3pJU3RBc1pyMml0anN6UFBwOGlhUk0xSTcyUTlRbFRBZnd0cEdiQXJuRHRjMWllcnZxQ1VwOU9FYWYxUURfNjVfeTU5TnA2ZUdVNi1tLVBfN21BaDBSTzdn?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "73d520e7b9fe",
+      "title": "Verão exige atenção redobrada à saúde da pele depois dos 50 anos de idade - viva.com.br",
+      "published": "2026-12-27T13:52:00+00:00",
+      "summary": "Verão exige atenção redobrada à saúde da pele depois dos 50 anos de idade&nbsp;&nbsp;viva.com.br",
+      "sources": [
+        {
+          "name": "viva.com.br",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQUVITFBUeFR1VWNuTlZfc3pqanYwT0ZVXzBCUzBmQ0tGMUdTTndPUDVGeFBxTzF3VFYtWGJ6SjV6NFRxSklKQVhsYzFhazVzOHc1VU1UeS1QM2c5ME9VY3R3RmpzU0RvbFhlZFNGcUtkcnBTZ3lEc1RXWXBKYVFiU3ZFTlh6cUlobXduWXVTMndza0xiTUhrb0RLNUszM193Ry14amYxMUl5ZW5USkNyREUwV2pPUHc?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "95c2ae30fea2",
+      "title": "Creme com probiótico reduz recaídas de dermatite atópica em crianças - Tribuna do Paraná",
+      "published": "2026-12-27T11:07:00+00:00",
+      "summary": "Creme com probiótico reduz recaídas de dermatite atópica em crianças&nbsp;&nbsp;Tribuna do Paraná",
+      "sources": [
+        {
+          "name": "Tribuna do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM25uRmNwMFE4dnNySlZHVDlkcG5KMDR3SlNDeEN0YUtTcEptcHR1eUM2QTJXeFRDTEQ5bXlSZFFUeko1bk9iZmk2ZzNubXZaaVhMMXpaMzBfZVR3MTByWExvcFpCV0VMQWNVU3ZWQ0l3VERWX2tkeEIxckFPaEVjYjRFdUkzTDMxT3BreC1kMG5McjVlUzlIRkZoMTlvSHpxUWlDNlRnNjc5NGdUUnZFcmFtSm96UnPSAbwBQVVfeXFMTWVjSUtEenVKWThZV0w3cVhkd0NPbVhpeG5XUUYyZU9OaHFPdzFZTlFSSWRIc3NiWThubDYyelBudlBGUzZ3dXZaOEFRdzliY3I3Uld2YU1jRURqR3Zka2tQMmJsSjkxZWVBcnFRTGptZXZNOFVMUmdXRC1SbVlZTUVEei1ENUtYQS1wWEd5UEJWRnFqWjFhR1NoVkFNVmNhSXZhLUpOZkRKN09JNzhIQ09iNDlCaTJaWHBKTGs?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "68e246a8ba2f",
+      "title": "O que diz médica sobre a lata azul da Nivea para as rugas? \"Não é um creme antirrugas propriamente dito, mas...\" - versa - lifestyle",
+      "published": "2026-12-27T08:27:08+00:00",
+      "summary": "O que diz médica sobre a lata azul da Nivea para as rugas? \"Não é um creme antirrugas propriamente dito, mas...\"&nbsp;&nbsp;versa - lifestyle",
+      "sources": [
+        {
+          "name": "versa - lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYnBLdmI3ZE9oWWp2ZjBPdFkwa0lYZzVtcXphd04wRzMza3dQLWRrYXZiRTRCM2hsLWtrX1BINTFfT29HUkxzeHBFZHR0TDIxbGFqaG9zdzlDcFdHb2pYWFBWMXdFcGliVF9GX3hEeklwa05FUlZCekVsLUtQVXphNVNmZzFsdzB6NDdIRWpVNlBVaHZkZ2NSRndDd3QtQmRnRHlsWFVDM29qdVlHeF9CWk9obGctakRvZTZXWmtZYlZTNnVZRlhicU5aSE9uTjN2LTlObGFSV0Y4R3JxWGFVdnJVZThESmtYTzFxTHVZaVZ4Szd6ZXZ5REswYVh1OHV1N21FVHUzWUlFYkFCR0s0?oc=5"
+        }
+      ],
+      "query": "Dermatite"
+    },
+    {
+      "id": "86fa10c7b761",
+      "title": "Bibá Pitta celebra os 29 anos de Madalena com pedido especial cumprido - Caras Portugal",
+      "published": "2026-12-29T12:25:00+00:00",
+      "summary": "Bibá Pitta celebra os 29 anos de Madalena com pedido especial cumprido&nbsp;&nbsp;Caras Portugal",
+      "sources": [
+        {
+          "name": "Caras Portugal",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkppZlJBTTRpdkJkUU5aUU5JNlU3XzNUVUZVTUVtbzluSkRsaHJZWklEb2p5ZlJwRklnOVdQMXd5NXYxemRwcjhQQUxKazB1YW1NUnFHeERrWnRXVVN4MXhnWnc4aU9aemxObEFYRFY4N3Y2Z0VwWFpQVXdGX0NhUEFidnhMX21OTmJEam51ODZ5bDR0ZXM4dFF2RXhqU1ZtbFJsU1gzM3F1TDQ?oc=5"
+        }
+      ],
+      "query": "Dermatite seborreica"
+    },
+    {
+      "id": "d5bf37d97bb3",
+      "title": "Pressão alta: O médico me instruiu especificamente a fazer isso todos os dias. - Vietnam.vn",
+      "published": "2027-01-01T18:24:19+00:00",
+      "summary": "Pressão alta: O médico me instruiu especificamente a fazer isso todos os dias.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjI2cC1sX29zQ19kZW1HNS1Eck1KTlEwdTJDOW85Nmg5WERCN0g1dDFnSzVzMVMwRERpYzA5enFZTUFMV0NOalF5cVF2VmhwbGl3LW1Nb0NjSTIzY1lia09BTUlTdk12TXl4R0JpVUJRaHAxU293VVhnRDFtaTZhbkQxRlp2X2xjT0JXN0hQYw?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "834c4bb824e2",
+      "title": "O Hospital Saint Paul tem um novo diretor após mais de dois meses de vacância. - Vietnam.vn",
+      "published": "2027-01-01T04:55:19+00:00",
+      "summary": "O Hospital Saint Paul tem um novo diretor após mais de dois meses de vacância.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEhYLXRDcmRNNFVsVDI4YjIxM3V3Y2p4WG05WnYtRndaRlNuVTNNMkdCT2ZCOFhKOTdBMzZYTFpQeHRFS1EyOXlhRXExUG9fcVRwWHJzMERrMHgwclpRYmxzN0ZFd2xvblNmVktMMGNIaEdxTG5RdTF6Q2JveXB4MlIxajJGSHU2WTRpWWpUTFZKcG1W?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "e4274f8e2b37",
+      "title": "Um professor da Universidade Duy Tan recebe a medalha comemorativa \"Para a Jovem Geração\" por suas notáveis ​​conquistas em pesquisa científica. - Vietnam.vn",
+      "published": "2026-12-30T11:33:53+00:00",
+      "summary": "Um professor da Universidade Duy Tan recebe a medalha comemorativa \"Para a Jovem Geração\" por suas notáveis ​​conquistas em pesquisa científica.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlpMSDNnN2Y1ckZ0Nl82VWdtbEdwWlVOdXlXb2t2dVU0NWdVdWRiTTBmMlc1RXVnYUlfWjRlYVJTNzRHalMyT09GakwyLVY0MG8tTGFqYjBOc19iZDYyOUl5TDJnazA0a1NzR3ZZOVI4TlRWS3djNkpwSlFxOXlBTFdydmFscXFFUm9TNngydE0tdG5WMHRQYnQyb2tSdEhQbWt0Y0RMX09sR0h1LXBHY3J3?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "40db753b2132",
+      "title": "Médicos do Hospital Popular 115 alertam que o estresse \"destrói\" o coração silenciosamente. - Vietnam.vn",
+      "published": "2026-12-30T05:04:17+00:00",
+      "summary": "Médicos do Hospital Popular 115 alertam que o estresse \"destrói\" o coração silenciosamente.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzllR3FYTjk2b2VwWndNdnMxM1lhcXFYaTZvbEFDeXVzSHpuQ1FHSllQdHRUdF9fVWNpZEpSNjNxWEZHbGhhaTUtMlpXWnJvZHMwcW5KclNNUGVwOVRlR1NreE9RTFBzTTRfRWs2dWNsazJRck1uZ1FQXzBRbWJKSDM4YnlVY2wzcGM0NnIzNkZfRGhfVWVOR18tT08xUU1La0E?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "f97afdd5e1c0",
+      "title": "METS-IR elevado associa-se a risco 75% maior de doença cardiovascular - Afya | Home",
+      "published": "2026-12-29T18:51:41+00:00",
+      "summary": "METS-IR elevado associa-se a risco 75% maior de doença cardiovascular&nbsp;&nbsp;Afya | Home",
+      "sources": [
+        {
+          "name": "Afya | Home",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1RlQjNfS05vN29CZnQ3WXhoakRhNnM5NElIenhBa1lETEtjOVhtZnRsN1Z1RW1EOXpQak5CaS1LalM0Tm11ZU5Ebjl2em04d0hnb1RSVEcyX1hhNWM4QWpsbzB1VW80UE5JOXQyYXBFdmYtZ0J2YlprM2pTVnpVTEpNVUZOa3NheDFNYU1rUFdNOWFxU210aGZJd25reG9WWUd4a2FLZFpSMDA?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "0338adc30a38",
+      "title": "HSRC investe em software de IA para angioplastia coronária - portal jornal do norte",
+      "published": "2026-12-29T14:02:00+00:00",
+      "summary": "HSRC investe em software de IA para angioplastia coronária&nbsp;&nbsp;portal jornal do norte",
+      "sources": [
+        {
+          "name": "portal jornal do norte",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTY1ejlXb0dmWFlWaXZVc1hrTUdWdW4yQ0paZFJmc1BFZ2NnVmlvS0U3a0VnS0JndjltZ19fSUNDdW9ZZTJTVWRaNGxVRlg0OU5ueV9tSVBPeGNyS0kyMHNHV3VNS2hXak5BUEZaVGdNT3BYUjZTVXU3NG4zWXBzOEc0QUpOb1cxYzROX2FaWDEyUG9SQUtVcWR3?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "405f927f8c65",
+      "title": "Fim de ano: como aproveitar as festas sem descuidar do coração - Hojemais.com.br",
+      "published": "2026-12-29T10:46:00+00:00",
+      "summary": "Fim de ano: como aproveitar as festas sem descuidar do coração&nbsp;&nbsp;Hojemais.com.br",
+      "sources": [
+        {
+          "name": "Hojemais.com.br",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUZnN0FkWTJBYkdKWWVCQ1BvWldUd00tWnpaRlpwZy0xRFVabUw3dkw5QTV0RzVESFZVZk5kRC1Wd25JbWtNbjh4YXVTaGtzaU5lVENjTVBONzdSTktMUWs2QU1ub1lTa192c3ZiRmZyc3VpbExvZk0yRkN6ZDg4Qi1wSEpOMkZ5N2l5Tm16eGFVTm9HSjNCZjBVTlFsNUFpelZralNDSzlKaGtNRWNSSHczSlE5QQ?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "d5bc4c426727",
+      "title": "RNAs circulares podem revolucionar diagnóstico de doenças - Tribuna do Paraná",
+      "published": "2026-12-29T10:07:00+00:00",
+      "summary": "RNAs circulares podem revolucionar diagnóstico de doenças&nbsp;&nbsp;Tribuna do Paraná",
+      "sources": [
+        {
+          "name": "Tribuna do Paraná",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZnc2U1QtRGNTX19SU2JVTGREUkRFbnRuZWh6clc2ZkdLT3JvNjJqeG85Qml4U0dNdWVCV1J0N2lKeURvV1JXa1RfbjZ3TGRxeHRqN1g0S1lUUWMxX2ZYTndsWVVwNE1hMTViUmwxcllEV1VVUlpVMDlhREEyNjJWQTNfSXFWTXQ3WmstVEdtMWhXM2h5RXlJbk5WZjR0R014ZkhxV2FqeHTSAa4BQVVfeXFMUHBvUS0tN19tUHBXXzdsemh0Q2JkZ1JuVHY1cTVZWnM4T0pmRDdDX1o5bkxxdzNpYTJkcUZBWkQ5dXB1S193TnVRMEtkMUFERi13TkkzNDZ2RHprSXNPcVR0LWtiR0NuMlo4Q2hicThYa2loNXl5UmpBYUJDVk1hWkRsdUN1VktHUEdweGpWck16T2l4Sjhka2JQRVF5ajIwVC1yX19oc2hOSms3ZExB?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "0a560a582e38",
+      "title": "Domínio da técnica IVUS, intervenção bem-sucedida em um caso complexo de doença arterial coronariana. - Vietnam.vn",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Domínio da técnica IVUS, intervenção bem-sucedida em um caso complexo de doença arterial coronariana.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFc4bElteHpSaGE4cmt6bkc2VVlRbVRqdGxsWmxkVzZfeWs1UGRNZ1lxM3UtcjNad0pWVGZqbHdSVVpiZzJLTzV2TnVwTVFXTnhCdUxJZlp0TlJrNHh2ck9jX2N1WlIwdTVrekF1aklrSmtMVkRkNFoyNVJEZXBQallNSGFmTnJrYkVReS13eFoySFR3OWtFRzNkZw?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
+    },
+    {
+      "id": "e42aa64c37cd",
+      "title": "Quando o frio se torna um teste para a saúde. - Vietnam.vn",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Quando o frio se torna um teste para a saúde.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FYVBpQ1dFM1k1bnp5RmR0MjNLVTRrOHE1SlJNdXF3WGIxbFJrV05BUnhDZXlsckVVZXB2NnA3ZnV3TkE0VnRHRXpTdF9KbFctUDRkT2tCVm9GeTNhTUowcVZCM2tnMzhOdHVCckdSc3pSUENIYk1yNWFfUnlTVTA?oc=5"
+        }
+      ],
+      "query": "Doença arterial coronariana"
     }
   ]
 }

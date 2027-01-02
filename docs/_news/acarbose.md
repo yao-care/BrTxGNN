@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com ACARBOSE. 9 indicações previstas."
 permalink: /news/acarbose/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre ACARBOSE
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre ACARBOSE?">
-<strong>ACARBOSE</strong> tem atualmente <strong>22 notícias</strong> e 9 indicações previstas.
+<strong>ACARBOSE</strong> tem atualmente <strong>21 notícias</strong> e 9 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina as indicações previstas por IA para ACARBOSE com as notí
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (22)
+## Notícias relacionadas (21)
 
 ### [Obesidade e diabetes elevam risco de hérnia abdominal em até 52% - Tribuna do Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhRUFRvb3U0UWJHbVBPTjVIbm9mZzhrenE3WV9Rb2RjOXR6TGVBTDdkOVkzT1BRNW5SZmhzMm9OQ0V2QldqTVhZQkNXNy1pZy0tZFBnZGZaZDVsaXJuWi1acVdQeUZPcjAzTnZmamtOWW9hZmdmbFdISUI1bXFQZEFiclg5U004S0RwdFM0cWJkWWNMdjNtR2lramllM0w0SFFtTXVSdURnZzJfX0c1adIBtgFBVV95cUxOLTVGRFNYUXI4UEl1azNDVmIzdTM5QVViYThBaUJya1NOSWRDdTNTeXRUZzB5UVNlUFZZNmtQYzhJWWNULURwUnk0YkpsYXRublZjS3Nuel9nclhOVndLRlplQUJjOEJfZlliTFNNcnl6Z3I1bkNFNDJqVTgxTjYxTS1jRXRTMFlRaElQSDB4MGE3LVNKb1BhWnZQZHh2ZnZVQ0V4cld3aTVmeG81NkFVV1NZWVliZw?oc=5)
 
@@ -250,16 +250,6 @@ Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMihgJBVV95cUxNR1FLcnlFMm
 <span class="news-basis">Relação: “diabetes” → indicação original</span>
 
 Fonte: [O GLOBO](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVpWVDZEdkh4WUdmOTM5UUY0Mi1qTmdZbkE1WnJXZVAyX3pEVU0tWE4weF9XTzNUUEtDbWgzc1JMVm9aREZIRlI2TThUblFIRGpLVnRodzJYeWNlb2d1VjBWMUtfQnkwQmF0Sm91Rng5MU5aRDRwa2t6aHFKdkRPUkVQRW5SSkx2TVoyTGtrOTBJQ0RKMnd3QlNocmdPaXM4OGNwV0xyby1RLXQ2ZFpxRzNhZXhlQ0VENEJ5MmJUOTRqRWh6NU5uOUV30gHYAUFVX3lxTE5XRFJMa0J2Qmp6Rm9EdmFTc1loaHJiY1J0UFZ5aFJqT2NJenlTbGVCbGc3TXFfWVJCeU5iSVlNZlBUeDNxYUhJV2kwaDMtRk1id3h6N1d0MlRWSVZMVW1vOTVmeUt4V043N1k2UjA3R3JRUHJ1WGRHN2hsWVJXY0t6aDVkdWZhNWRaOHY3MXdpS0l5cFh5YXcyLUlnelhjU1p0V1dyUi1mam85cE5YQXByaEU4X3RnT1JraXNKbVhHZFc1d1hRVXlIaU9OZGVSWU90cmJiZmNmNg?oc=5)
-
----
-
-### [Cubiu: a fruta amazônica usada contra diabetes que a ciência não comprovou em humanos - Cura pela Natureza - Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWlvRV9abzhneHNkeFlJMXhWMGdqbHpjNkhxOHF5Q3NSbmJfRDZ2a3BnOUhCRVFQRkhNT2VrcERQVEctQk9GWXpTaGVWdHVFVnphWkthcWd5OFhxMDVTcFlTNHlKQ3FlNzJLY0otcFM2enU3OVREUnp0NFljdWFBdnpNODhWRHlvS3pwbXdvZ0lzLXlnSXJ4bUxNcTlEUXlMeXdvaThrUDQ5X0lLelpLN09kU1pPUzc2aURPcHk0RGRGaHFZbmczZEJWa3g2TWVJWERGcQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Relação: “diabetes” → indicação original</span>
-
-Fonte: [Portal do Holanda](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWlvRV9abzhneHNkeFlJMXhWMGdqbHpjNkhxOHF5Q3NSbmJfRDZ2a3BnOUhCRVFQRkhNT2VrcERQVEctQk9GWXpTaGVWdHVFVnphWkthcWd5OFhxMDVTcFlTNHlKQ3FlNzJLY0otcFM2enU3OVREUnp0NFljdWFBdnpNODhWRHlvS3pwbXdvZ0lzLXlnSXJ4bUxNcTlEUXlMeXdvaThrUDQ5X0lLelpLN09kU1pPUzc2aURPcHk0RGRGaHFZbmczZEJWa3g2TWVJWERGcQ?oc=5)
 
 ---
 

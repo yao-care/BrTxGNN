@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre glaucoma"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre glaucoma. 21 notícias, 3 medicamentos relacionados."
+description: "Notícias de saúde sobre glaucoma. 20 notícias, 3 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre glaucoma?">
-<strong>glaucoma</strong> tem atualmente <strong>21 notícias</strong> e 3 medicamentos relacionados.
+<strong>glaucoma</strong> tem atualmente <strong>20 notícias</strong> e 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «glaucoma» e li
 </ul>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (20)
 
 ### [A cilastatina atenua o dano neuronal do glaucoma em ratos machos e fêmeas](https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1JYc1R5UUhfaVdYeXpwQU1STXVVdEdPV3hGdTJqS0xvQ3RTNWNBU2k4dk1sdE42SFRtY1BURzdNT05Yam1MMW4wenBYSUNnZXVvcU5ocUJyUXg0SFBWNVdLX0Y0N09EU1NPVU9fdVQxTi0yckJjcjRiRXZDUVJOY1pMd0xSakM1QllNc2ZGNkVMV2E0U2JlMDZVeXZiMV9DWVc5TWtUMUNUQXZI0gGyAUFVX3lxTE1ncEtpemwxTlljWjc2dHZxTjFVblRqbmtLM2ZZYmh1TEJDb3Y4MWFDWE41OUVIQVdGdEtUNmx3N0lrcFNleURrMlhRci1RUFJoWkVlVVZiTTd3cWVrajdZVHBKOGtBb2ZScEdmcXl4ZUg0UFBIcFV6S1daUFFkVDZkMmFBaTVTbWxsWWg0WFFwWGlrS0NhaG16OVAyTkdLcWpYVVRJd1NxY1kzeTVsc1hNZ0E?oc=5)
 
@@ -190,14 +190,6 @@ Fonte: [A Crítica de Campo Grande](https://news.google.com/rss/articles/CBMikAF
 2026-12-03
 
 Fonte: [Correio Braziliense](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYmZiSHRDR2lCREVIZTgwcUJla291LW5ybThJVUItbEtxdm5YZU11NTN0d0l0QUxKUGJxOVdGelhiVERET3VvWXVHNDBwaG4xN2JnSzVHWVUzNHVlUF9KMGxScEZWUnpkaEt3M1kwZWlod1dlZ29NOW5yNFlDQzVpaXU0QkROZU5reDZ3bUJfcnRQZk5QUG1yS011NzE3ODBxRmlCbzk0a09wa3dPbncwSzVtUUFwT1MtOXFqbUFZT0VQM051MENGam9iSUtLVEtHWXNheGRmRWZJcUFQbXfSAeMBQVVfeXFMUFlOZmQyNG83UjNRNzBSV05kNHVmXzhqcTRYM0FLSmYwRUg1RUc4LXd3UzRnTVMxdFdxRTJaS1Y0M0k3NHZOYnprSkxjTG5VTkVpYVA1NWhZVkZaNDRZWFduRERfb19QTFNEamE4M29CeFI2WHJxVWNnWUFoSnFJaGl4UHFCMnJZWTdSZWFtUVpoSDlYOU50NUdmakF5UmJ0MkxFZVNQNGV5OURoNEpSOVYwNGFlS1VIMkFlUTBWWjJWUDdpa0VYZVpuVG95cUI3aW1MVkdJZ0JzTTJLejlxRWNZeGs?oc=5)
-
----
-
-### [Remédio contra glaucoma vira produto para crescer cílios e abre novo mercado à Allergan - Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
-
-2026-12-03
-
-Fonte: [Gazeta Mercantil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGJVMnJ3MlU3UkM1QzNtLXN4NFVQNV9CTW05SFhJT0czVGd1TXhLYl9XRmstZTVKa3VOM0JRNHJwQzJGOUZFbVJoUk12RUU4WUtXWFJxNmVBY3ZSUW51WmZpMlRJcEtyR3JnVkdMWk1FbVR5RlJjdGE5aGszaDVWNTR5dEtNRkRpN3VR?oc=5)
 
 ---
 

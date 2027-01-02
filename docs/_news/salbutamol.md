@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Salbutamol. 8 indicações previstas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Salbutamol?">
-<strong>Salbutamol</strong> tem atualmente <strong>18 notícias</strong> e 8 indicações previstas.
+<strong>Salbutamol</strong> tem atualmente <strong>19 notícias</strong> e 8 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina as indicações previstas por IA para Salbutamol com as not
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (18)
+## Notícias relacionadas (19)
+
+### [Adenovírus avança nos EUA: veja 7 sintomas, de febre e dor de garganta a pneumonia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">dor de garganta</span>
+
+<span class="news-basis">Relação: “dor de garganta” → indicação prevista «Faringite (pharyngitis)» (L5)</span>
+
+Fonte: [bra1.com.br](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VWM0NScGtNcWdrX0g1TTZtU3pKVEtsbEtwc0ZWaVp6TXpkRVNtTTl3azZyaVVjRVd3VS0xR2Z2dmpnWWIxdnBmdVV4dC1ZQXhyRkxTS0g3eHZQSnpYTWdzRnV5VUNIbExLaDN3ZmVWZUdadUY3MUFfV0xlekxJMF9KOTloQnQzdGNONm90SG5Udm9yNzJhWW1oQWQtY1MxQWdqam9aeUhrMW1tTVBwMHJEMWg0bU5MVGppdQ?oc=5)
+
+---
 
 ### [Atenção para o risco de anafilaxia devido a um prato especial.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9mV0xxSDBhTWdGLUZXbXFZeGpCcGh0NEN2bDNSUU1ScjA2T29Na1o2cTZPZG1CLWxiSDlSTEEtWUxoQWVZR1hRbHhBaWJaaGxqLVF5SVRCb2UzajZFUngyb3V5cWd0ZEk5SlhtLUhKYVV2N0cwQmtn?oc=5)
 

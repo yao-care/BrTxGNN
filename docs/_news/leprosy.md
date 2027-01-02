@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre Hanseníase (leprosy)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre Hanseníase (leprosy). 12 notícias, 6 medicamentos relacionados."
+description: "Notícias de saúde sobre Hanseníase (leprosy). 11 notícias, 6 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Hanseníase (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre Hanseníase (leprosy)?">
-<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>12 notícias</strong> e 6 medicamentos relacionados.
+<strong>Hanseníase (leprosy)</strong> tem atualmente <strong>11 notícias</strong> e 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «Hanseníase» e
 </ul>
 </div>
 
-## Notícias relacionadas (12)
+## Notícias relacionadas (11)
 
 ### [Mato Grosso intensifica ações de conscientização diante da alta incidência de hanseníase no Estado - Agora MT](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBzdlJuakJpTzBMZklTS0dIaWZNdllBZkdLODU1bXp0OGlzU1NJSGhtSUtHemJwand3dks1THJyTWpyeDhFc2h6UXRncTgxLWhYZHN2NlhUQ3BwdWU4aWw1dlZqQ1ZjelBjU2FWYy12T1prXzlyV0FGeDJpdnAwTUUxMzRFZWhJVWNIVlRILV9GV2cwN3g4dFI3X1VnMkd6Uk9LU21Za3l6clcwV1J5MFlvRWo?oc=5)
 
@@ -121,14 +121,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWxZWFF
 2026-12-04
 
 Fonte: [JBNEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDVKVWR2RHhPUmM5SlBhZDJmNzF2TGJkX3FYZ0RGX3hpYlJ3TkpMbFlfQllWWDdYWFpNOW1zenA2MlpGa0hQUUZmX0hyWjEwUmw3Q01xRk05bjE3cE9VdWtIMTRuSXBFVkRrMGNxTW9HOUJsUFNMem9PTjl3eHM1WUkzQ3RUQWxkaUVWLXQ0NTF2a2I2YjhJUmI3MW04X0g2LUNWMURpS00zUDJRcng2UXpUWkFTWEo1N3FoZlFmZUNheHp2dk9WeW9HYmRFUQ?oc=5)
-
----
-
-### [As manchas vermelhas indolores que duraram dois anos revelaram-se ser lepra.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
-
-2026-12-03
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnh3VGlPZEk4THJ5aVYycjl0TmpweFcyZG56TjRnZS0yUy1DdndaNEozM04zWDBHLUV5OGVxamJJTjJkTHRSZmItMTJNZnhzYnp1Y0NoSEpraFg0VmdneHV3MVBXZFd2ZEZRUFZ2MUlqSVV2VmRQc1FsUGplYVFQa2xwblN0aEVVbG1v?oc=5)
 
 ---
 

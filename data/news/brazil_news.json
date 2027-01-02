@@ -1,15 +1,39 @@
 {
   "source": "brazil_news",
-  "fetched_at": "2027-01-01T20:15:00.020489+00:00",
-  "total_fetched": 68,
-  "unique_count": 68,
-  "health_related_count": 17,
+  "fetched_at": "2027-01-02T06:55:15.104396+00:00",
+  "total_fetched": 70,
+  "unique_count": 70,
+  "health_related_count": 20,
   "news": [
+    {
+      "id": "d8753dc7f4d3",
+      "title": "O que Maria Branyas revela sobre a saúde dos supercentenários, segundo a ciência - Rádio Itatiaia",
+      "published": "2027-01-01T19:49:27+00:00",
+      "summary": "O que Maria Branyas revela sobre a saúde dos supercentenários, segundo a ciência&nbsp;&nbsp;Rádio Itatiaia",
+      "sources": [
+        {
+          "name": "Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlRKOGtfSHdGcU51cm9oYVJTM2t2OTZ2dUN2U3NJYUZMQmwtYWpCTHJVTDRUcHRyRmd5Wk9wNy1vczAtTU5peWpHSXFLZE1CajN4cjQxSEtWcjRjekRLbGJjb0hIVzhyR3JTTTBkWURab0dhQnNtWG1HUnE5ZlJxY3JtNDFxR19qdTZicUtWRGQzZmZ6NVZjNWhITVF1c1VHTzZUQWF1RXFwZkNQdmlVb3A1M0hBdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "88a54e3ccaac",
+      "title": "Piauí termina 2026 com 51 casos de Mpox e 77 suspeitas da doença - CidadeVerde.com",
+      "published": "2027-01-01T19:06:00+00:00",
+      "summary": "Piauí termina 2026 com 51 casos de Mpox e 77 suspeitas da doença&nbsp;&nbsp;CidadeVerde.comFalta de vacina contra mpox deixa rede municipal de São Paulo sem primeiras doses&nbsp;&nbsp;Folha de S.PauloParaíba recebe nova remessa com 150 frascos da vacina contra Mpox&nbsp;&nbsp;G1Secretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista&nbsp;&nbsp;agenciasp.sp.gov.brVacinação contra a Mpox: Piauí recebe mais de 400 doses da vacina contra a doença&nbsp;&n",
+      "sources": [
+        {
+          "name": "CidadeVerde.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEJGOHJfSXVGY0JFWEFYSW5pOGIzbUkzTmVVLWJfODdKcmJPTktoLWxFaGMxaFNfa3FvU0VvSjhLMlM0emQ1NnlwZmtBOFNXdnBYT0NSaFNGdnpYaFdNZFA0S1pIQnBTMmJjMGxKeWR2TGplclM4OEttTEg5c29USFpUeW5LcklZVzZ4RktBU0dQalBSVnl3TXdSNkNMNVFpRlk2TlR3?oc=5"
+        }
+      ]
+    },
     {
       "id": "d6f0616fef5d",
       "title": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa - G1",
       "published": "2027-01-01T18:51:16+00:00",
-      "summary": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa&nbsp;&nbsp;G1Saúde investiga possível morte de adolescente por dengue em Londrina&nbsp;&nbsp;Folha de LondrinaMorte de adolescente é investigada pela Saúde de Londrina&nbsp;&nbsp;CatveDengue em Londrina, Paraná é citada em certidão de jovem morta&nbsp;&nbsp;Ubiratã Online Notícias",
+      "summary": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa&nbsp;&nbsp;G1Saúde investiga possível morte de adolescente por dengue em Londrina&nbsp;&nbsp;Folha de LondrinaAdolescente de 17 anos morre no Paraná com suspeita de dengue&nbsp;&nbsp;Tribuna do ParanáMorte de adolescente é investigada pela Saúde de Londrina&nbsp;&nbsp;CatveColégio estadual de Londrina lamenta morte de estudante de 17 anos&nbsp;&nbsp;Tarobá",
       "sources": [
         {
           "name": "G1",
@@ -30,22 +54,10 @@
       ]
     },
     {
-      "id": "634d5fdc47f1",
-      "title": "Relações tóxicas podem acelerar a idade biológica, aponta estudo - Diário do Centro do Mundo",
-      "published": "2027-01-01T12:49:50+00:00",
-      "summary": "Relações tóxicas podem acelerar a idade biológica, aponta estudo&nbsp;&nbsp;Diário do Centro do Mundo",
-      "sources": [
-        {
-          "name": "Diário do Centro do Mundo",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkpwUVo0RUhuUUNJYnNySVIyTUFORGdZZ1NCb0pwRU5La25zMlNhWTBWbE9kY1ZEbmpHVVNnTnpReFVuODk4VFY5RkwwM3ltOUg5OWpFa3hiZXVnZEtNRnpueHNFYnkyOThfZzhybnZHQnNFZU9OWDl5TDVjeGRfYnRIRTF2RF84ZjgxdjJPdTEyMFhVOGVFTmNGczl6MjQtckE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1eb07e7188c7",
       "title": "Nova ferramenta de IA detecta inflamação oculta associada ao risco de ataque cardíaco - Público",
       "published": "2027-01-01T12:20:00+00:00",
-      "summary": "Nova ferramenta de IA detecta inflamação oculta associada ao risco de ataque cardíaco&nbsp;&nbsp;PúblicoNova IA identifica sinais de risco de infarto anos antes de um ataque cardíaco&nbsp;&nbsp;ExameReino Unido: investigadores de Oxford criam IA que prevê risco de enfarte anos antes&nbsp;&nbsp;Euronews.comNova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos&nbsp;&nbsp;ExpressoExames cardíacos com IA de Oxford revelam inflamação oculta&nbsp;&nbsp;remio",
+      "summary": "Nova ferramenta de IA detecta inflamação oculta associada ao risco de ataque cardíaco&nbsp;&nbsp;PúblicoNova IA identifica sinais de risco de infarto anos antes de um ataque cardíaco&nbsp;&nbsp;ExameNova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos&nbsp;&nbsp;ExpressoReino Unido: investigadores de Oxford criam IA que prevê risco de enfarte anos antes&nbsp;&nbsp;Euronews.comInvestigação permite detectar sinais associados ao enfarte através de relógio inteligente&nbsp;&",
       "sources": [
         {
           "name": "Público",
@@ -66,6 +78,42 @@
       ]
     },
     {
+      "id": "052c12c91f90",
+      "title": "Jaraqui, peixe símbolo de Manaus, é apontado por pesquisa do Inpa como o mais rico em ômega-3 entre peixes amazônicos - Portal do Holanda",
+      "published": "2027-01-01T05:41:00+00:00",
+      "summary": "Jaraqui, peixe símbolo de Manaus, é apontado por pesquisa do Inpa como o mais rico em ômega-3 entre peixes amazônicos&nbsp;&nbsp;Portal do Holanda",
+      "sources": [
+        {
+          "name": "Portal do Holanda",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeTF3cXdRbkdhWjlUaVlUeFREd044X1hKQUJPTzludy1xUERoNTk2WkZ1NnQ0eUVrVVI1Q3FBZnRXTlN4c2ZnalIxdmIzenJHenAtbmdoNFNoTXdJMTllcnV0ZTFGRTlsaHpUbTFjaU15MUdiMmtpbW9tYkhvZzRiX2pqY1Q1MU5IanpSLW9ES2plbUdpLTd0N3pST0NMc2p0NnNrRjVJRGZwbWV6ekNsMFc2M2VVU2Rjb3I2SWlSTTVGekg2c3JNanBXTkgzTThnZU9peEFKbkQ0em1CU1R3YnlvMHM5aFhEMjBwRzNrR25IczB3dTExbUpHZ0I1Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb29cdbb12c0",
+      "title": "AVC: o que é, sintomas, causas, tipos, tratamento e como prevenir - Diário do Nordeste",
+      "published": "2026-12-31T21:30:00+00:00",
+      "summary": "AVC: o que é, sintomas, causas, tipos, tratamento e como prevenir&nbsp;&nbsp;Diário do NordesteRisco de AVC aumenta 50% em 20 anos; especialistas alertam para reconhecimento dos sintomas&nbsp;&nbsp;Ceará Agora",
+      "sources": [
+        {
+          "name": "Diário do Nordeste",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelZtcXgwcXptN2xDOG5MbjM3TmZZUmNQbkpBXy1aZkk4Y1daNGZxN2lYeU90em5RY2lmaHB1eVVfRzF4Y2xHWkg3U1Y3ZDlwLTNtY3RCbVduZDAtNHZYTE1xaDNoajhqZFhFWHpqa3FWd2V2eVYwRDVGdnJKU19maEp0aXRKUmYwYUFkMXN5UjQ3SkVyRktnMWJzU2VHUnNJazZsZ0plZVFhd1FXTEpmMEM0X1h0QkZ0azhXX1BmWXVEdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fb8720c0b03c",
+      "title": "Em áudio | 4 pesquisas científicas que pareciam absurdas, mas tiveram resultados brilhantes - BBC",
+      "published": "2026-12-31T20:03:45+00:00",
+      "summary": "Em áudio | 4 pesquisas científicas que pareciam absurdas, mas tiveram resultados brilhantes&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93ZXM3LVpfbWhsRm9WSHRGejVIeDRBRGZ5eExCUWdyRW1KYURnV2ZBcHIweUJRNFlwNTdWZWZjLXk0SXNJUVBURTFWRTY2RjltTUtVT0lkYXFpcFZGZm5sedIBZkFVX3lxTE1VUWh3M3pXc3dTb0pYNy1DYmllMWhvc3dPM3VzZEhFMFpnV1EwU0dDNGZybjNOUnhiSnhKcjBNMmE1UnFhUTlTaXVnM0J5T2pkRjkwZXJjSDlwQzRwcUF4SFoyMi03Zw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b1089bcdb955",
       "title": "Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração - Metrópoles",
       "published": "2026-12-31T19:44:00+00:00",
@@ -74,18 +122,6 @@
         {
           "name": "Metrópoles",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0FlMy12bUlzbnptaldteVoyOThkd2d2bEN5S2ZtZ1N3NlJMaFpjS1R2UlFxY2JQbnh5d05uN1R6NEpOVGg1eTFqX3hzVlpWZnBGVk1qS3Y3dkIzakRNVS1ZOVJiUmZCdl9OOTdXbk92WXZNdmtwX1BIa0NKeUxXSHQwajFwRGdmeWhjbkRwQlpTaFQwU3BVT0JrQ09XWjlHX3NMTDZjU2pjazMxTzVSV3hUTnRfeDhzRmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9acfed93c7c2",
-      "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações - Agência Brasil",
-      "published": "2026-12-31T14:49:00+00:00",
-      "summary": "Covid-19: crianças e idosos concentram 74% das hospitalizações&nbsp;&nbsp;Agência BrasilCovid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação&nbsp;&nbsp;Governo FederalMais de 90% das crianças menores de 2 anos internadas por covid-19 não estavam vacinadas, aponta Ministério da Saúde&nbsp;&nbsp;Bahia NotíciasMinistério da Saúde recomenda reforço do esquema vacinal contra COVID-19&nbsp;&nbsp;G1Covid: crianças e idosos concentram 74% ",
-      "sources": [
-        {
-          "name": "Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRk1RNnZNOFlEekdzYlk1eXhJUUwyMlkwMzJ3OFp1UHRuNWxDaWZCTTZraTZ6eEhlMDVOOTFDMWNXN3RTd0RaS0Z6eWszNlA0ZG4yRF9GcEptcnFrbVNTdU82bGU0ajZ1REFrSjFhdFd5QXh0YTgxUHNpOUpsSTNDRzVfZ0R6QmxMX3pjTmd3NFZ1eHFCdVBGemE2OExTaHdDdm5lS3MtZG1TWl9EbVZUSXhER2pIUQ?oc=5"
         }
       ]
     },
@@ -102,14 +138,14 @@
       ]
     },
     {
-      "id": "365ef108710c",
-      "title": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca - G1",
-      "published": "2026-12-31T13:49:04+00:00",
-      "summary": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca&nbsp;&nbsp;G1Ressaca de ano novo merece atenção especial e alimentação mais leve&nbsp;&nbsp;G1Ressaca após festas de fim de ano? Médico explica como se recuperar dos excessos&nbsp;&nbsp;CNN BrasilVai beber na festa de Ano-Novo? O que comer antes (e depois) para evitar a ressaca&nbsp;&nbsp;Folha de S.PauloReceitinhas contra a ressaca viralizam, mas será que funcionam mesmo?&nbsp;&nbsp;Metrópoles",
+      "id": "a034a4414fcd",
+      "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação - Governo Federal",
+      "published": "2026-12-31T12:26:06+00:00",
+      "summary": "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação&nbsp;&nbsp;Governo FederalCovid-19 no Brasil: saiba quais faixas etárias concentram a maioria das hospitalizações hoje&nbsp;&nbsp;VEJAMais de 90% das crianças menores de 2 anos internadas por covid-19 não estavam vacinadas, aponta Ministério da Saúde&nbsp;&nbsp;Bahia NotíciasBaixa vacinação contra covid: 95% dos idosos e gestantes estão com doses atrasadas&nbsp;&nbsp;Jornal GGNCo",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSENrdjlNRDdVTzlKR3VjS1ltN1JZSFNWaldrM2JLTTQ2cmNjR2xpR3B1MDQ1ZVp6aGUyVGFaa3ozaTJrUmM2MHU5NTdkdXFMWERRVDloVnRFc09JYlV3bDk2dElBc0F4eHZ5LXVQYUNWS0xYWDZ6MG8wYjN4TUJLSEpuRGpyRzJjTXVRVVJhZ1Zpb2JWdGRjR3F1TDZMUXdXOGVMeXdZRnQyNmNHbU9DYmd3YnFaR3NDUTk0dnNtNndJd0I4b0NUcGYxMNIB2gFBVV95cUxQLXZSWHNVemZSdmZiTU9zUFFZV2RLMVNYa0d6X0R5ZWRRZ0xQU2hGYkN2RGNrVjYzRnBXaEpnZ21IV3hQZDV4anlRdUNQcmtpcnRVTDVmekUtbFRwRHl0eXBLSXg5a2FHSjFhZWJic2VRRmRKVDlmZjZVYmZWTmk5U2Z3RE5LSjVCRUR6MXAyUzJmeUp1V051cnpTZWxWblVGZnRyR0lfNVRMbWFKbDUxYkFKNTZqcnBSNjNtdUN3Q1VpVl9PMl9TOWNBTXpCUTNIeF9qUk9rRkhhUQ?oc=5"
+          "name": "Governo Federal",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQmJTbHdCMVNGc0Y4ZEhDTGJEQzh5T3N5UFZ2YkRpYUtfaEFQS3lPeUpJY3JyVVoxNnQ5NUdWREpieWxNOUNZSjJvMGpTTzRUYVY1TFBjM1g5YXhiZEFxQXh5YWg0bzhqLWxUQ20tTjkwZmJSUm9xSVNFSzdmUHJFV0NXSS1GQV9XSDJkWk1QdGI5VE9UVlFIaEJKSUJ2YlE2dy01TnRsSnNXTjltOVc0V29OUVJsVUJPQ0NKNzRhMjRXTW5WdjlPRk4wUWNBN2xfZnJGLVdhWW5LSm5MODl0QU9La0xtU25KWHR6OVhDUkxnU09mdjFDVk5kSVBXN0RMRWhMaThQZjdpdw?oc=5"
         }
       ]
     },
@@ -150,14 +186,14 @@
       ]
     },
     {
-      "id": "06dbe5dad986",
-      "title": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor - G1",
-      "published": "2026-12-30T05:00:01+00:00",
-      "summary": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor&nbsp;&nbsp;G1Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão arterial&nbsp;&nbsp;CNN BrasilCalor afeta a saúde mental? Entenda o elo com ansiedade e irritação&nbsp;&nbsp;Assine AbrilRemédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos&nbsp;&nbsp;Folha de S.PauloCan",
+      "id": "661fab0e35ad",
+      "title": "Uso indiscriminado de drogas pelo ânus durante o sexo preocupa médicos - UOL Notícias",
+      "published": "2026-12-30T08:30:00+00:00",
+      "summary": "Uso indiscriminado de drogas pelo ânus durante o sexo preocupa médicos&nbsp;&nbsp;UOL NotíciasDrogas pelo ânus durante o sexo: médica alerta para riscos de lesões, infarto, AVC e overdose&nbsp;&nbsp;Jornal OpçãoConsumo de drog*s pelo ân*s durante o s*xo cresce e médicos alertam sobre riscos&nbsp;&nbsp;Blog do BGUso de cocaína pelo ânus durante o sexo preocupa médicos pelos riscos à saúde&nbsp;&nbsp;Diário do Pará“Cucaína”: uso de drogas pelo ânus durante o sexo preocupa médicos no Brasil&nbsp;&n",
       "sources": [
         {
-          "name": "G1",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEpEeHdPOGJPWjdXN0lSc2FwSEx1MnRjXzNyVUJrd0RyclJoNmlfR3ZwM2FJZ0ZpbmpaM3lpZFhLRmg3VG14RUJmWGhSdHJweGhZWXNDY0VDcjdrYWoyaEw4SUdDN3NyOGVCMGhfQTFwZ1ZIZUJfSWxFSE9jbzdQeXc1M05JTDF0VjJoZU5QcmJ6TzdWRlA2UXRaNTFIaHhmNXpBZXhnYWRzOGljOEpDbFh6c0vSAcMBQVVfeXFMT21yR1pQcko3ZzJiallqMlJxSTNQR3NDZENWeW1wZGg0V0xabU9zSmJWUVpYc2EwbkxQWmdYbURMTmcwUWZ4NHBVajlHNF9LWFVObjVmeW1xLV84akJJRlJYZEZKcDU0bEdOZmtvT1JUN1FZWVFJVHY4c2o5aXF5SWducnRBNWJWTUxIRGsxeXdRNG1tb3IyeXBkWTJnUlB2V0VVYjlIRzNZYTFEYUF0RHE5YjNHaTRKbWYwREUtNFBFN05B?oc=5"
+          "name": "UOL Notícias",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXZVdEFxYXVhX3g1UW14dkNrdmFNNjVmWkZibUl1YU11eUFKZUY3THljbG1sMHpNTThqdzBweFRXbXo3T1V3cVVBWGN5UnlSenk0UFZyM3F4VEN0bFdPQldXZzEtLUZPNnIwZVZDMjZVS215NWRCTkIwMGpLZXJQRkhEOXp2ZmFFV2NvakhsNE9KM1dncXV4ZXhJMEViMzJOd215czI3YzRES0I5bUUtYkFkMnNVNnFHcDJLZWdxTHZHNGFy?oc=5"
         }
       ]
     },
@@ -189,7 +225,7 @@
       "id": "b116fa3e2889",
       "title": "Caneta emagrecedora pode causar cegueira súbita - Superinteressante",
       "published": "2026-12-28T17:00:00+00:00",
-      "summary": "Caneta emagrecedora pode causar cegueira súbita&nbsp;&nbsp;SuperinteressanteAgonistas do receptor de GLP-1 aumentam o risco de perda visual?&nbsp;&nbsp;Afya | HomeCaneta emagrecedora: FDA exige aviso na bula sobre risco de cegueira súbita&nbsp;&nbsp;Espaço do PovoERIS alerta para risco de falência renal, pancreatite e perda súbita de visão associada a medicamentos para emagrecer&nbsp;&nbsp;Expresso das Ilhas",
+      "summary": "Caneta emagrecedora pode causar cegueira súbita&nbsp;&nbsp;SuperinteressanteArtigos sobre Boletim de Farmacovigilância&nbsp;&nbsp;Expresso das IlhasCaneta emagrecedora: FDA exige aviso na bula sobre risco de cegueira súbita&nbsp;&nbsp;Espaço do PovoAutoridade dos EUA confirma: canetas para emagrecer podem levar à perda de visão&nbsp;&nbsp;New in ÉvoraERIS alerta para risco de falência renal, pancreatite e perda súbita de visão associada a medicamentos para emagrecer&nbsp;&nbsp;Expresso das Ilhas",
       "sources": [
         {
           "name": "Superinteressante",

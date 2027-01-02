@@ -3,9 +3,9 @@ layout: default
 title: "Notícias sobre espinhas (acne)"
 parent: Notícias de Saúde
 nav_exclude: true
-description: "Notícias de saúde sobre espinhas (acne). 16 notícias, 16 medicamentos relacionados."
+description: "Notícias de saúde sobre espinhas (acne). 14 notícias, 16 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre espinhas (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre espinhas (acne)?">
-<strong>espinhas (acne)</strong> tem atualmente <strong>16 notícias</strong> e 16 medicamentos relacionados.
+<strong>espinhas (acne)</strong> tem atualmente <strong>14 notícias</strong> e 16 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ Esta página reúne as notícias de saúde mais recentes sobre «espinhas» e li
 </ul>
 </div>
 
-## Notícias relacionadas (16)
+## Notícias relacionadas (14)
 
 ### [Musica sem Espinhas Episódio 209 - de 31 dez 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnNYN01HMmlWM3U1Z3dUeHExdEtWNTl3bUYtZU84NG8tTVRCUnd4eEMyaFNlc0NWdkVGcVd3ZDlBWWlqMFI3Nnl6T1lTTnhQSURLNER6QndidDlCUGFPcVdnY0liTTVk?oc=5)
 
@@ -162,22 +162,6 @@ Fonte: [RTP](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyb01kdEk2c1JrZ2
 2026-12-17
 
 Fonte: [Brasil 247](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNODhYS3lMdjNWekFxUE5rMWd6eXdnOEpWSU5hQUVYQjRvV09NdjJ3VjhmYjVUblVXZEF4RC1XNExjNDFGWDNmNmExTnVteS1UUTBfbzBwLXVLZndFejJTenU1RUp6MWZfb1BfTVJoelNkYmRsd3ljSERQN0x4a1Z2S0hRd1JveVFTMEFGeDlTWXdRYzR4eW83UXJpamRhYWNneHlTNmExWmpHQ1FEU0FrZk9xNVpZUUpvTXlUU053ZEVxcjFobVJEYXlmTVFwT3hlc0NiSlBRSFdtaDZqU1JueUFFZWE0MHpCZDF0Xw?oc=5)
-
----
-
-### [Pesquisa da Embrapa busca criar tambaqui sem espinhas com edição genética - Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
-2026-12-03
-
-Fonte: [Fato Paulista](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDdieW1oLUVrMUJHSWUzZjdTZXhBVklvbjJYNjdTWGlPRkhGVHZZSVhKM2czdm5TQ2JLc05QTU0zSzJLRUNxTS1EVWUzRVhtUXIxZGhlQVVTRnFyVjlROGcxc2RMMUJJWS1fdllmTDF5MzU5TjF1ZHNxSmRjSXpNcmwzVWQ0TExKX1hN?oc=5)
-
----
-
-### [Com edição genética, pesquisadores da Embrapa trabalham para criar um tambaqui sem as espinhas que atrapalham na hora de comer - Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
-
-2026-12-03
-
-Fonte: [Catraca Livre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWERnMmEwWkNpY1lqTGJFWUFHZ21zSkxtT0otdmZUU2R4aHUxb3JrUWZ1Zm9ldWwxb3RiYlo3Y0dGd19kR0FSTkpIZG9scHFpbGFqNHM1Tm5fbXdBWncydTVucGtYQkRlT1QyeXoxMUpkWm83QUxtZVB3c3RiR2QxOVhVc1N3aHRabV9fSUJaTlBRQ25BLWNWNW1adldVNWpXSlVtNFg1bEhVMms0QXBhRnltcnFOeGFBRmVBeER5MXZhempOdzVSTGFuSzJVbkpuX29qRkFtVm1WTVpmcjVGQlhOMVBHU3VzZ0hHRWdqMzQwX0hHTXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com CELECOXIB. 7 indicações previstas."
 permalink: /news/celecoxib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre CELECOXIB
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Que notícias há sobre CELECOXIB?">
-<strong>CELECOXIB</strong> tem atualmente <strong>21 notícias</strong> e 7 indicações previstas.
+<strong>CELECOXIB</strong> tem atualmente <strong>23 notícias</strong> e 7 indicações previstas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina as indicações previstas por IA para CELECOXIB com as not�
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver o relatório completo do medicamento →</a></p>
 </div>
 
-## Notícias relacionadas (21)
+## Notícias relacionadas (23)
+
+### [Governo aprova novo medicamento para tratar artrite, psoríase e doença de Crohn - aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">artrite</span> <span class="news-indication-tag">psoríase</span>
+
+<span class="news-basis">Relação: “artrite” → indicação original</span>
+
+Fonte: [aRede](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9wbU42T0JfUUVXckkwR19jdElaUUJMZnVRR2ExcXgzeDNISlhfUUZCeHhPcE9fdXVSdlhSYm15czV2anl3OEcwMmZoaTQwTWtOdWxlbHJPU0o3NV9wN19KT1Bmekxicm93eDN5emhjbi01YVVQUmM2TmVOc3NGd3pKeEx3OHRKRkw4cFZ5Z3o4RTNqTkt6dDBJZjVpV05QOXFiaWd1ZWNmd2p2OFA2eXdIaFjSAbwBQVVfeXFMUGl1b0N4UFlCYVVyUG5lYzNscWVkWmJjdGNxSzJTVHcyWkhoQkUzaVZyLW5wTVZWR05oNlMzY1UzS29GVzFENzJxeTFUTUZnU1lMbWFGQzdrM3h3dE9OclpBd3JfRUZOQVNXTVY3eW1ycHFtXzJZY1BQcTAzcHNlOGxITzhrTHlMZTVzOHkxMjBYVldFRkFERUFBeklKVmlkbnpOM2d3VG55MzNGZkdPdmhuOHUtTHdNOHVmSkk?oc=5)
+
+---
 
 ### [Goiano estudante de Biologia entra na lista Forbes Under 30 e celebra vitória da onça-pintada - Diário da Manhã](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2JKQkhUNXVYRHk4bHAxVGlpUThJcEZLR2FZTUN6aUV0Nkg1LWlHaUFmenpJTVFDREhaTkpjUkotRS1tUklzSVR2ODNhaVI0V0ZnM0ZMdEZPQjdnLTNjWkFabXBSLTNKaDRmd1BwOXVRM253N2xoSWg0MlF2QVlkazh4QW9UdHhKRnh0LS1rU0hJbk1tM21QRl9jbk5rTzA4bTN6d0VxbzdHRTFZSU81TEtUYkQ2ZFpNaE94UGdndktCMDg?oc=5)
 
@@ -68,6 +78,16 @@ Fonte: [Olimpíada Todo Dia](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 <span class="news-basis">Relação: “artrite” → indicação original</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMilAJBVV95cUxOaVdBdnd3bWdPb3ljMEVuYjB6QnB1ZFpqRVc3eURVSmxmQVYzVEJfRkNiRHlyUWxFX2dyVTh2QzY3VTBySGhLMzFPS2E5ZnRsd2w2ZFlua09rU2R4Si1jNXNYNHJrMnFnZndod21OaVNmWncwY3p3Tm5yUUFueGVjTmZyazRpZ3R6TjFudUU1cE5aMjNPMlpqc1M5OVRzdlAzdUh2UjdHZHdUZFpVTkZMTUVpWHMxMjZJSWZibzJHYm5GMkRnaDJaX1JGQnJqbjYxS2FpejNCZmY0V25Ib0Y0d21Fc1lnckptYmR2b09QcDhCZ2JaR1lFcjA2LWtLQ09OcGNZZXlvZ2gtakg1RDA2YVRkMVU?oc=5)
+
+---
+
+### [Bibá Pitta celebra os 29 anos de Madalena com pedido especial cumprido - Caras Portugal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkppZlJBTTRpdkJkUU5aUU5JNlU3XzNUVUZVTUVtbzluSkRsaHJZWklEb2p5ZlJwRklnOVdQMXd5NXYxemRwcjhQQUxKazB1YW1NUnFHeERrWnRXVVN4MXhnWnc4aU9aemxObEFYRFY4N3Y2Z0VwWFpQVXdGX0NhUEFidnhMX21OTmJEam51ODZ5bDR0ZXM4dFF2RXhqU1ZtbFJsU1gzM3F1TDQ?oc=5)
+
+2026-12-29 <span class="news-drug-tag">CELECOXIB</span>
+
+<span class="news-basis">Relação: “CELEBRA” → a notícia menciona este medicamento</span>
+
+Fonte: [Caras Portugal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkppZlJBTTRpdkJkUU5aUU5JNlU3XzNUVUZVTUVtbzluSkRsaHJZWklEb2p5ZlJwRklnOVdQMXd5NXYxemRwcjhQQUxKazB1YW1NUnFHeERrWnRXVVN4MXhnWnc4aU9aemxObEFYRFY4N3Y2Z0VwWFpQVXdGX0NhUEFidnhMX21OTmJEam51ODZ5bDR0ZXM4dFF2RXhqU1ZtbFJsU1gzM3F1TDQ?oc=5)
 
 ---
 

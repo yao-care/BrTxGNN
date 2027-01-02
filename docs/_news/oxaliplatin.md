@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Oxaliplatin. 4 indicações previstas."
 permalink: /news/oxaliplatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Oxaliplatin
@@ -38,6 +38,16 @@ Esta página combina as indicações previstas por IA para Oxaliplatin com as no
 
 ## Notícias relacionadas (50)
 
+### [Chip de Kyoto mostra do que depende um câncer renal raro para formar vasos - O Cafezinho](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1semJtQXc5QkdkeTVsNUhBRzBuRUQ1WjB3cGI4ZHNlV0tvSnBpUy1ZdzcxWjF5OUdMNUliYnlsZzd1Rm9FcE51YVphSG5ZRFNpVks4bXRHRURTaEVLcnVsekppaEFNN3Q5TWRicVVfZ1ItVXBhWXZxZHdGd2ZMQUk3S3p4enNZcDU1VnZuLV92aktuWFJGSHA0TGxqSGJkOF9seVdNMmllZldaRU9kTWtyWdIBuAFBVV95cUxNLS1pRGRzOUFFbV9kc1JsVFBmRVlIRTdrTVpZZ1NOQ0M5WkZfbERJMkdHbnVLY1pDNGNXQldXUGlFSHJRbFEtUkxsM3JKNzgyYkZRTDFjcmlmV0lQRG1EQ1pkelNibnBXS1JDdkphc0dHZGg4VU5nWHZaT1lEcGxIWEdUb3MtRVpmZVlVWU5xYXJaMmJXR2Q2STZ5QjROQmxLM1hoNFRWbi12U0RjT3pJRkgwVWVkb0wt?oc=5)
+
+2027-01-01 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1semJtQXc5QkdkeTVsNUhBRzBuRUQ1WjB3cGI4ZHNlV0tvSnBpUy1ZdzcxWjF5OUdMNUliYnlsZzd1Rm9FcE51YVphSG5ZRFNpVks4bXRHRURTaEVLcnVsekppaEFNN3Q5TWRicVVfZ1ItVXBhWXZxZHdGd2ZMQUk3S3p4enNZcDU1VnZuLV92aktuWFJGSHA0TGxqSGJkOF9seVdNMmllZldaRU9kTWtyWdIBuAFBVV95cUxNLS1pRGRzOUFFbV9kc1JsVFBmRVlIRTdrTVpZZ1NOQ0M5WkZfbERJMkdHbnVLY1pDNGNXQldXUGlFSHJRbFEtUkxsM3JKNzgyYkZRTDFjcmlmV0lQRG1EQ1pkelNibnBXS1JDdkphc0dHZGg4VU5nWHZaT1lEcGxIWEdUb3MtRVpmZVlVWU5xYXJaMmJXR2Q2STZ5QjROQmxLM1hoNFRWbi12U0RjT3pJRkgwVWVkb0wt?oc=5)
+
+---
+
 ### [Câncer de boca: padrões imunológicos podem indicar lesões de alto risco - Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
 
 2026-12-30 <span class="news-indication-tag">câncer</span>
@@ -55,6 +65,16 @@ Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRV
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+---
+
+### [Ação da Moderna mira ano recorde com vacina contra câncer e vitória jurídica](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk1tRUt0MG5zWDRndkhFUHNPanhhX3FSSGdPLTh3UVkxRnpRRXBmR3VtQ1ZtdGFHbGxCTnVZV0lLY2pBVE1wRUVHMUNJaFI2TGs3ZTFlMHFzZUg0YUJJZDNwVU9zTkM0cEpiaEJPcGViRHZzQUhhZGlIVHRPaXl5YmV1VU1HczFPUHA4aXphdXY0WHFqZGNXOFpuZmlQeGtvT3VlOHJaanNNa3ltUnNPcWl5MFFjbEc2Umdr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fonte: [Invezz](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk1tRUt0MG5zWDRndkhFUHNPanhhX3FSSGdPLTh3UVkxRnpRRXBmR3VtQ1ZtdGFHbGxCTnVZV0lLY2pBVE1wRUVHMUNJaFI2TGs3ZTFlMHFzZUg0YUJJZDNwVU9zTkM0cEpiaEJPcGViRHZzQUhhZGlIVHRPaXl5YmV1VU1HczFPUHA4aXphdXY0WHFqZGNXOFpuZmlQeGtvT3VlOHJaanNNa3ltUnNPcWl5MFFjbEc2Umdr?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Fonte: [Batatais 24h](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMzQyY
 <span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZLZ1hDdTRXX0g5MmJKdVIwbFFWWmNySUxJcUxqUEhTOGZmR2FXUlRPNllpbVBqZmVTbDk5Wkw3Rkl4LVFmUWR6dTA4TmI3azdtSTEyeFE5S2dKR044R3ROTHZ1cl9iSnNiZXFhcFBzUEtMaTV6blBSdjNrVGxKOTFGZUNjSUtHSTdkU216UldVUzEwMjladnp0bkl4MFNsWHpsakhYVkI?oc=5)
-
----
-
-### [Aos 66 anos, Tony Bellotto fala sobre tratamento contra câncer e diz: 'Cada dia é uma vitória' - Jornal Correio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlB6MDAwYmNBcFBjZG1GVm9Ta3ZKNGlNc0wtSDV6dWo0X0hqU3N6N202ZVN0cGZBZEJzV291THBHMGJyZVFnenB4Szd3QVdzbkdiZ0l6Z29IUzZOUkJ3MVlRVjMxb3dUNDd3cXNQMElNY2xEWlppUkwyLUNSR3FHaGpreVJQeUZKTnNBY2Y4bjlSOHJMLU56c3p0ejdBZjZ5REgtNWpqeFVwSDQ5OV8ycm11VXRlYXJrdHd6blFTM0NKZFZsRmU1dVRBeE9nRXhpWEVz?oc=5)
-
-2026-12-27 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Jornal Correio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlB6MDAwYmNBcFBjZG1GVm9Ta3ZKNGlNc0wtSDV6dWo0X0hqU3N6N202ZVN0cGZBZEJzV291THBHMGJyZVFnenB4Szd3QVdzbkdiZ0l6Z29IUzZOUkJ3MVlRVjMxb3dUNDd3cXNQMElNY2xEWlppUkwyLUNSR3FHaGpreVJQeUZKTnNBY2Y4bjlSOHJMLU56c3p0ejdBZjZ5REgtNWpqeFVwSDQ5OV8ycm11VXRlYXJrdHd6blFTM0NKZFZsRmU1dVRBeE9nRXhpWEVz?oc=5)
-
----
-
-### [Viu esta? Fibras da pitanga têm efeito sobre células de câncer em laboratório - Floresta Notícias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUJDcHZDNEFpMXZBWGV0eWZUaUdWOVpHUGdETUtiRDByVU5zUGFKYmJlaGFBU1VxYnR4eWVJS0NTWXJVcU9VTUhZbm54dkNlMTZ3TjBWTUFWUzVhRGczUFg5ZU10NTF0RlJBaXpHaVFUUzFDbFBGX2pYV0hWdldFZFoxSUZHYlBJMENOVHo4U0NfWHhXY2JmWnNhREFNcmw3bHZMVngzRTg3Mzg2S3VhR3ZnaW9wOGU3T0d5bWRn?oc=5)
-
-2026-12-26 <span class="news-indication-tag">câncer</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Mesotelioma Pleural Maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fonte: [Floresta Notícias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUJDcHZDNEFpMXZBWGV0eWZUaUdWOVpHUGdETUtiRDByVU5zUGFKYmJlaGFBU1VxYnR4eWVJS0NTWXJVcU9VTUhZbm54dkNlMTZ3TjBWTUFWUzVhRGczUFg5ZU10NTF0RlJBaXpHaVFUUzFDbFBGX2pYV0hWdldFZFoxSUZHYlBJMENOVHo4U0NfWHhXY2JmWnNhREFNcmw3bHZMVngzRTg3Mzg2S3VhR3ZnaW9wOGU3T0d5bWRn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notícias de Saúde
 nav_exclude: true
 description: "Notícias de saúde relacionadas com Mercaptopurina. 8 indicações previstas."
 permalink: /news/mercaptopurina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notícias sobre Mercaptopurina
@@ -42,6 +42,16 @@ Esta página combina as indicações previstas por IA para Mercaptopurina com as
 
 ## Notícias relacionadas (50)
 
+### [Chip de Kyoto mostra do que depende um câncer renal raro para formar vasos - O Cafezinho](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1semJtQXc5QkdkeTVsNUhBRzBuRUQ1WjB3cGI4ZHNlV0tvSnBpUy1ZdzcxWjF5OUdMNUliYnlsZzd1Rm9FcE51YVphSG5ZRFNpVks4bXRHRURTaEVLcnVsekppaEFNN3Q5TWRicVVfZ1ItVXBhWXZxZHdGd2ZMQUk3S3p4enNZcDU1VnZuLV92aktuWFJGSHA0TGxqSGJkOF9seVdNMmllZldaRU9kTWtyWdIBuAFBVV95cUxNLS1pRGRzOUFFbV9kc1JsVFBmRVlIRTdrTVpZZ1NOQ0M5WkZfbERJMkdHbnVLY1pDNGNXQldXUGlFSHJRbFEtUkxsM3JKNzgyYkZRTDFjcmlmV0lQRG1EQ1pkelNibnBXS1JDdkphc0dHZGg4VU5nWHZaT1lEcGxIWEdUb3MtRVpmZVlVWU5xYXJaMmJXR2Q2STZ5QjROQmxLM1hoNFRWbi12U0RjT3pJRkgwVWVkb0wt?oc=5)
+
+2027-01-01 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [O Cafezinho](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1semJtQXc5QkdkeTVsNUhBRzBuRUQ1WjB3cGI4ZHNlV0tvSnBpUy1ZdzcxWjF5OUdMNUliYnlsZzd1Rm9FcE51YVphSG5ZRFNpVks4bXRHRURTaEVLcnVsekppaEFNN3Q5TWRicVVfZ1ItVXBhWXZxZHdGd2ZMQUk3S3p4enNZcDU1VnZuLV92aktuWFJGSHA0TGxqSGJkOF9seVdNMmllZldaRU9kTWtyWdIBuAFBVV95cUxNLS1pRGRzOUFFbV9kc1JsVFBmRVlIRTdrTVpZZ1NOQ0M5WkZfbERJMkdHbnVLY1pDNGNXQldXUGlFSHJRbFEtUkxsM3JKNzgyYkZRTDFjcmlmV0lQRG1EQ1pkelNibnBXS1JDdkphc0dHZGg4VU5nWHZaT1lEcGxIWEdUb3MtRVpmZVlVWU5xYXJaMmJXR2Q2STZ5QjROQmxLM1hoNFRWbi12U0RjT3pJRkgwVWVkb0wt?oc=5)
+
+---
+
 ### [Câncer de boca: padrões imunológicos podem indicar lesões de alto risco - Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRVJxcklTU0I3eFVLTlhBeVpUNjdVX25PczUyT0hsaUoyek0zcWNnUWt1bGZCR3VCT0Q3Y011c050REwzc1hhNW1vZWlOcVJQRVotWk5ySk1Kc2RkU1J2bzFyZWdQaERFTEpoSFQ5VU1rMVZZeTFBX2VLa0dUZlNlRVpiYzNpZjZPekxUeXZQUjJ3aFRBaWtTellldjRxU0tpNURHSnJBSG8?oc=5)
 
 2026-12-30 <span class="news-indication-tag">câncer</span>
@@ -59,6 +69,16 @@ Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVJRV
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Afya | Home](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9fX1FQUXFzTVotUUt5WDIzM2xIenVhZWtrb0JreHdCZUVFaUwwUGhrWXU4THBqa1Bzcy1RVTExM3RqcFRmOGIzRkRQTTNxdUNsTzlsN1I1ZTJLQUpGNDY5MWVlQTNhWVhGaHR6cUNCM2hURnhXOWxsNVp3M2hINm9SVWk0MGs4QzBrUWRDdi1BeXBiekd0aU04VDlBRVV4Z2NfOHh5WS0xd3k4cXBNS01TTFlhWVBI?oc=5)
+
+---
+
+### [Ação da Moderna mira ano recorde com vacina contra câncer e vitória jurídica](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk1tRUt0MG5zWDRndkhFUHNPanhhX3FSSGdPLTh3UVkxRnpRRXBmR3VtQ1ZtdGFHbGxCTnVZV0lLY2pBVE1wRUVHMUNJaFI2TGs3ZTFlMHFzZUg0YUJJZDNwVU9zTkM0cEpiaEJPcGViRHZzQUhhZGlIVHRPaXl5YmV1VU1HczFPUHA4aXphdXY0WHFqZGNXOFpuZmlQeGtvT3VlOHJaanNNa3ltUnNPcWl5MFFjbEc2Umdr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">câncer</span>
+
+<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fonte: [Invezz](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk1tRUt0MG5zWDRndkhFUHNPanhhX3FSSGdPLTh3UVkxRnpRRXBmR3VtQ1ZtdGFHbGxCTnVZV0lLY2pBVE1wRUVHMUNJaFI2TGs3ZTFlMHFzZUg0YUJJZDNwVU9zTkM0cEpiaEJPcGViRHZzQUhhZGlIVHRPaXl5YmV1VU1HczFPUHA4aXphdXY0WHFqZGNXOFpuZmlQeGtvT3VlOHJaanNNa3ltUnNPcWl5MFFjbEc2Umdr?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Fonte: [Portal do Triângulo](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fonte: [Terra](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTdxQzhMNkd2OEdnRUIteUI0c0FZRkJRQ005MFM0RFdEZWdPUW5xUWFjVTBncmRTU2FBSFlKZ1lIc0h2bVRtVWlWWkpReUdFZlhBdWd6REpzajI5TlNoU1R4WTRZLVFBVlBzVWNxdWRLbnVxT1I4Nk1uUFVJMElITENGWVFlVzFaVm42SmQ1SW1OalRTazBVaV9HRk8tOVJpWHBpcnZhQl91OUNMZzdNWXlBd0p0YmtXV21iRGVPdzBsT1pRenJGbDluTEVNNFRsSHNyLXRfQVZrVWxkU2x5Y21tb3RMTkk?oc=5)
-
----
-
-### [Unipar integra projeto de pesquisa sobre efeitos da quimio em pacientes com câncer colorretal - Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRabXJ5UXdPeE9OeFdkMHJJSUNmUDVra2ZGU09WUHluRmp3Q2Qta0pEMG9kM2RyQ2lNODlCMTlqcXozdk5rLVhxVEhGU21BWFNhX3FZZUM0aE1YLXphUk1CU01oV2V1a3hYMEl6a1NXUU9yZE9MRU9lcWcza0tjYzZPWV82QVdPaHJaNEVVNzBkTjZBUEd3MklhMDdacVJ5ZXpERi05WjRQNjBPRW9qS1JycDc5TF85X01nN2hDel8zMVhOb2NSLVpzRnpnRkx6Uy1NajU5cw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">câncer</span> <span class="news-indication-tag">câncer colorretal</span>
-
-<span class="news-basis">Relação: “câncer” → indicação prevista «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fonte: [Jornal de Beltrão](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRabXJ5UXdPeE9OeFdkMHJJSUNmUDVra2ZGU09WUHluRmp3Q2Qta0pEMG9kM2RyQ2lNODlCMTlqcXozdk5rLVhxVEhGU21BWFNhX3FZZUM0aE1YLXphUk1CU01oV2V1a3hYMEl6a1NXUU9yZE9MRU9lcWcza0tjYzZPWV82QVdPaHJaNEVVNzBkTjZBUEd3MklhMDdacVJ5ZXpERi05WjRQNjBPRW9qS1JycDc5TF85X01nN2hDel8zMVhOb2NSLVpzRnpnRkx6Uy1NajU5cw?oc=5)
-
----
-
-### [Gonçalo foi diagnosticado com um linfoma de Hodgkin quando estava a terminar o curso de Enfermagem - Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">linfoma</span> <span class="news-indication-tag">linfoma de Hodgkin</span>
-
-<span class="news-basis">Relação: “linfoma de Hodgkin” → indicação prevista «Hodgkins lymphoma» (L5)</span>
-
-Fonte: [Correio da Manhã](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlZKbUEwZkg0aXg4NUlDQzN4ZVFJWlp4Zm9rQUlEaVkyVnpwMnJWRVRHV0tRSHlJRmtLbzVvSm0yWmZIdTFHU2tWVzZxckdHdWtQajhZcHctc3BGU1ZURTNvVjNWbTlPT2RDMFZhbldPeEQ0NjdyM3g5VlNIcExzZHlxQzZCUnoyRmdmMjQxaXZLQUlZS3QyVURoaVFXd3ptRllHRGg0eDFNTS0xNUQ4U2c0N1prbm9PQWlydXlYMEhLc1hYYWUza2ZjRHQtWmNzei1EZjNndTlGZw?oc=5)
 
 ---
 
